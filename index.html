@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Madrid · A-Live Twin · BioBrains</title>
+<link rel="icon" href="assets/biobrains-mark.png" />
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/deck.gl@9.0.38/dist.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0a0e18;
+    --panel: rgba(12, 16, 28, 0.8);
+    --line: rgba(150, 175, 255, 0.14);
+    --txt: #eef2fc;
+    --mut: #8d97b5;
+    --hosp: #3fdcff;
+    --pharma: #ff5ccf;
+    --inst: #ffc94d;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--txt); font-family: Inter, system-ui, sans-serif; overflow: hidden; }
+  #map { position: absolute; inset: 0; z-index: 0; }
+  .maplibregl-ctrl-attrib { background: rgba(0,0,0,.4) !important; color: #7c86a3; font-size: 10px; }
+  .maplibregl-ctrl-attrib a { color: #9aa4c0; }
+  .glass { background: var(--panel); backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+  /* marca */
+  #brand { position: absolute; top: 16px; left: 16px; display: flex; align-items: center; gap: 10px; z-index: 5; padding: 9px 13px 9px 10px; }
+  #brand .logo { width: 32px; height: 32px; display: block; filter: drop-shadow(0 0 8px rgba(40,220,240,.35)); }
+  #brand b .live { color: #2fe3ef; }
+  #brand b .dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #ff3b5c; box-shadow: 0 0 8px #ff3b5c; margin: 0 2px 1px 0; animation: blink 1.6s infinite; vertical-align: middle; }
+  #brand b { font-size: 12.5px; letter-spacing: .16em; }
+  #brand small { display: block; font-size: 10px; color: var(--mut); letter-spacing: .06em; }
+
+  /* reloj + interruptor AUTO / MANUAL */
+  #top { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 7px; }
+  #clock { font-size: 11px; letter-spacing: .1em; color: var(--mut); text-transform: uppercase; white-space: nowrap; text-shadow: 0 1px 6px #000; }
+  #clock b { font-family: "JetBrains Mono", monospace; color: var(--txt); font-size: 13px; letter-spacing: .04em; margin-left: 6px; }
+  #mode { display: flex; padding: 4px; border-radius: 999px; position: relative; }
+  #mode button { position: relative; z-index: 1; padding: 7px 18px; font-size: 11px; font-weight: 600; letter-spacing: .14em; color: var(--mut); transition: color .25s; }
+  #mode button.on { color: #0a0e18; }
+  #mode .knob { position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc(50% - 4px); border-radius: 999px; background: #eef2fc; transition: transform .3s cubic-bezier(.3,.9,.3,1); }
+  #mode.manual .knob { transform: translateX(100%); }
+
+  /* info derecha */
+  #info { position: absolute; top: 16px; right: 16px; z-index: 5; padding: 8px 12px; font-size: 10.5px; color: var(--mut); text-align: right; line-height: 1.55; max-width: 300px; }
+  #legend { font-size: 10px; }
+  @media (max-width: 1250px) { #legend { display: none; } }
+  #info b { color: var(--txt); font-weight: 600; }
+  #legend { display: flex; gap: 9px; justify-content: flex-end; align-items: center; margin-top: 2px; }
+  #legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; vertical-align: -0.5px; }
+
+  /* directorio (oculto) */
+  #dirBtn { position: absolute; top: 70px; left: 16px; z-index: 5; padding: 7px 11px; font-size: 11px; color: var(--mut); letter-spacing: .08em; }
+  #dirBtn:hover, #newsBtn:hover { color: var(--txt); }
+  #newsBtn { position: absolute; top: 108px; left: 16px; z-index: 5; padding: 7px 11px; font-size: 11px; color: var(--mut); letter-spacing: .08em; display: flex; align-items: center; gap: 7px; }
+  #newsBtn .badge { background: #ff3b5c; color: #fff; font-size: 9.5px; font-weight: 700; border-radius: 999px; padding: 1px 6px; letter-spacing: 0; }
+  #newsBtn .badge:empty { display: none; }
+  #bulletin { position: absolute; top: 0; right: 0; bottom: 0; width: 380px; max-width: 100%; z-index: 8; border-radius: 14px 0 0 14px; transform: translateX(105%); transition: transform .35s cubic-bezier(.3,.9,.3,1); display: flex; flex-direction: column; }
+  #bulletin.open { transform: none; }
+  #bulletin header { display: flex; align-items: center; justify-content: space-between; padding: 18px 18px 6px; font-size: 11px; letter-spacing: .16em; font-weight: 600; }
+  #bulletin header button { color: var(--mut); font-size: 18px; }
+  #bulletin .sub { padding: 0 18px 10px; font-size: 11px; color: var(--mut); border-bottom: 1px solid var(--line); }
+  #bfilter { display: flex; gap: 6px; padding: 10px 14px 4px; flex-wrap: wrap; }
+  #bfilter button { font-size: 10px; letter-spacing: .08em; padding: 4px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--mut); }
+  #bfilter button.on { background: #eef2fc; color: #0a0e18; border-color: #eef2fc; }
+  #blist { overflow-y: auto; flex: 1; padding: 4px 8px 16px; }
+  #blist::-webkit-scrollbar { width: 6px; } #blist::-webkit-scrollbar-thumb { background: rgba(255,255,255,.12); border-radius: 3px; }
+  .bi { display: block; padding: 11px 10px; border-radius: 8px; text-decoration: none; color: var(--txt); border-bottom: 1px solid var(--line); cursor: pointer; }
+  .bi:hover { background: rgba(255,255,255,.04); }
+  .bi .m { display: flex; align-items: center; gap: 7px; font-size: 10px; color: var(--mut); letter-spacing: .04em; }
+  .bi .m .sd { font-weight: 700; color: var(--c); letter-spacing: .06em; }
+  .bi .m .tm { margin-left: auto; font-family: "JetBrains Mono", monospace; white-space: nowrap; }
+  .bi .t { font-size: 12.5px; line-height: 1.38; margin-top: 5px; }
+  .bi .kind { margin: 5px 0 0; }
+  .bi.fresh { background: rgba(255,59,92,.07); }
+  .bi.fresh .tm { color: #ff6b84; }
+  #drawer { position: absolute; top: 0; left: 0; bottom: 0; width: 310px; z-index: 8; border-radius: 0 14px 14px 0; transform: translateX(-105%); transition: transform .35s cubic-bezier(.3,.9,.3,1); display: flex; flex-direction: column; }
+  #drawer.open { transform: none; }
+  #drawer header { display: flex; align-items: center; justify-content: space-between; padding: 18px 18px 8px; font-size: 11px; letter-spacing: .16em; font-weight: 600; }
+  #drawer header button { color: var(--mut); font-size: 18px; }
+  #q { margin: 4px 14px 8px; padding: 9px 11px; border-radius: 8px; border: 1px solid var(--line); background: rgba(255,255,255,.04); color: var(--txt); font: inherit; font-size: 12.5px; outline: none; }
+  #dir { overflow-y: auto; padding: 0 8px 16px; flex: 1; }
+  #dir h4 { margin: 14px 10px 6px; font-size: 10px; letter-spacing: .16em; color: var(--mut); font-weight: 600; }
+  .row { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+  .row:hover { background: rgba(255,255,255,.05); }
+  .row .d { width: 8px; height: 8px; border-radius: 2px; flex: none; }
+  .row .n { font-size: 12.5px; }
+  .row .a { font-size: 10.5px; color: var(--mut); }
+  .row .c { margin-left: auto; font-family: "JetBrains Mono", monospace; font-size: 10.5px; color: var(--mut); }
+  #dir::-webkit-scrollbar, #card .list::-webkit-scrollbar { width: 6px; }
+  #dir::-webkit-scrollbar-thumb, #card .list::-webkit-scrollbar-thumb { background: rgba(255,255,255,.12); border-radius: 3px; }
+
+  /* tarjeta */
+  #card { position: absolute; left: 16px; bottom: 34px; width: 390px; max-width: calc(100% - 32px); z-index: 6; padding: 16px 18px 14px; opacity: 0; transform: translateY(10px); pointer-events: none; transition: opacity .45s, transform .45s; border-top: 2px solid var(--c, var(--line)); }
+  #card.show { opacity: 1; transform: none; pointer-events: auto; }
+  #card .who { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: .08em; }
+  #card .who .ico { width: 18px; height: 18px; border-radius: 5px; display: grid; place-items: center; font-size: 11px; font-weight: 800; color: #0a0e18; }
+  #card .who .x { margin-left: auto; color: var(--mut); font-size: 17px; line-height: 1; }
+  #card .area { font-size: 10.5px; color: var(--mut); margin: 2px 0 10px 26px; }
+  .kind { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 9.5px; letter-spacing: .08em; padding: 2px 6px; border-radius: 4px; margin-bottom: 6px; }
+  .k-noticia { background: rgba(255,198,92,.14); color: #ffc65c; }
+  .k-publicacion { background: rgba(63,220,255,.12); color: #7fe6ff; }
+  .k-ensayo { background: rgba(160,140,255,.15); color: #b9a8ff; }
+  .k-innovacion { background: rgba(75,227,124,.14); color: #6ef0a0; }
+  #card .t { font-size: 14.5px; line-height: 1.38; font-weight: 500; }
+  #card .src { font-size: 11px; color: var(--mut); margin-top: 6px; }
+  #card a.go { display: inline-block; margin-top: 10px; font-size: 11.5px; color: var(--txt); text-decoration: none; border-bottom: 1px solid var(--line); }
+  #card a.go:hover { border-color: var(--txt); }
+  #card .nav { margin-left: auto; display: flex; align-items: center; gap: 4px; font-family: "JetBrains Mono", monospace; font-size: 10.5px; color: var(--mut); font-weight: 500; letter-spacing: 0; }
+  #card .nav button { width: 26px; height: 26px; border-radius: 7px; border: 1px solid var(--line); color: var(--txt); font-size: 14px; line-height: 1; display: grid; place-items: center; }
+  #card .nav button:hover { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.3); }
+  #card .bar { height: 2px; margin-top: 12px; background: rgba(255,255,255,.07); border-radius: 2px; overflow: hidden; }
+  #card .bar i { display: block; height: 100%; width: 0; background: var(--c, var(--txt)); opacity: .8; }
+  #card .list { max-height: 46vh; overflow-y: auto; margin: 0 -6px; }
+  #card .it { display: block; padding: 9px 6px; border-top: 1px solid var(--line); text-decoration: none; color: var(--txt); }
+  #card .it:hover { background: rgba(255,255,255,.04); }
+  #card .it .t { font-size: 12.5px; }
+  #card .it .src { margin-top: 3px; font-size: 10.5px; }
+  #card .empty { font-size: 12px; color: var(--mut); padding: 8px 0; border-top: 1px solid var(--line); }
+
+  #tools { position: absolute; right: 16px; bottom: 34px; z-index: 5; display: flex; flex-direction: column; gap: 6px; }
+  #tools button { width: 36px; height: 36px; border-radius: 10px; font-size: 15px; color: var(--mut); }
+  #tools button:hover { color: var(--txt); }
+
+  /* letreros de sede */
+  .mk { display: flex; flex-direction: column; align-items: center; cursor: pointer; --c: #fff; }
+  .mk .sign { display: flex; align-items: center; gap: 7px; padding: 5px 10px 5px 5px; border-radius: 8px; background: rgba(9,12,22,.9); border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); box-shadow: 0 0 22px color-mix(in srgb, var(--c) 28%, transparent); white-space: nowrap; transition: transform .25s, opacity .25s; }
+  .mk .ico { width: 20px; height: 20px; border-radius: 5px; background: var(--c); color: #0a0e18; display: grid; place-items: center; font-size: 12px; font-weight: 800; line-height: 1; }
+  .mk .nm { font-size: 12.5px; font-weight: 700; color: var(--txt); letter-spacing: .01em; }
+  .mk .ty { display: block; font-size: 9px; font-weight: 600; letter-spacing: .14em; color: var(--c); margin-top: 1px; }
+  .mk .stem { width: 2px; height: 34px; background: linear-gradient(var(--c), transparent); opacity: .8; }
+  .mk .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c); box-shadow: 0 0 12px var(--c); margin-top: -2px; }
+  .mk.active .sign { transform: scale(1.12); background: rgba(9,12,22,.97); }
+  .mk.mini .sign, .mk.mini .stem { display: none; }
+  .mk.mini:hover .sign { display: flex; position: absolute; bottom: 14px; }
+  .mk.mini .dot { border: 2px solid rgba(255,255,255,.85); }
+
+
+  /* bocadillo de noticia saliendo del edificio */
+  .bub { pointer-events: auto; cursor: pointer; width: 270px; padding: 10px 12px; border-radius: 10px; background: rgba(9,12,22,.94); border: 1px solid color-mix(in srgb, var(--c) 55%, transparent); box-shadow: 0 0 30px color-mix(in srgb, var(--c) 30%, transparent); animation: rise 9s ease forwards; position: relative; }
+  .bub::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 10px; height: 10px; background: inherit; border-right: 1px solid color-mix(in srgb, var(--c) 55%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--c) 55%, transparent); transform: translateX(-50%) rotate(45deg); }
+  .bub .h { font-size: 9.5px; font-weight: 700; letter-spacing: .14em; color: var(--c); display: flex; align-items: center; gap: 6px; }
+  .bub .h i { width: 6px; height: 6px; border-radius: 50%; background: #ff3b5c; box-shadow: 0 0 8px #ff3b5c; animation: blink 1.2s infinite; }
+  .bub .t { font-size: 12px; line-height: 1.35; margin-top: 4px; }
+  @keyframes rise { 0% { opacity: 0; transform: translateY(30px) scale(.9); } 8% { opacity: 1; transform: translateY(0) scale(1); } 85% { opacity: 1; transform: translateY(-14px); } 100% { opacity: 0; transform: translateY(-26px); } }
+  @keyframes blink { 50% { opacity: .25; } }
+
+  #loader { position: absolute; inset: 0; background: var(--bg); z-index: 20; display: flex; align-items: center; justify-content: center; transition: opacity .8s; font-size: 11px; letter-spacing: .24em; color: var(--mut); }
+
+  @media (max-width: 760px) {
+    #info { display: none; }
+    #card { bottom: 20px; }
+    #brand small { display: none; }
+    #top { top: 70px; }
+  }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="loader"><img src="assets/biobrains-mark.png" alt="" style="width:46px;margin-right:14px" />MADRID · A-LIVE TWIN</div>
+
+<div id="brand" class="glass"><img class="logo" src="assets/biobrains-mark.png" alt="BioBrains" /><div><b>MADRID · <span class="dot"></span><span class="live">A-LIVE</span> TWIN</b><small>Gemelo digital biomédico · BioBrains</small></div></div>
+<div id="top">
+  <div id="clock">—</div>
+  <div id="mode" class="glass"><span class="knob"></span><button data-m="auto" class="on">AUTO</button><button data-m="manual">MANUAL</button></div>
+</div>
+<div id="info" class="glass">
+  <div id="weekline">Cargando la semana…</div>
+  <div id="trafficline">Tráfico: conectando…</div>
+  <div id="legend"><span><i style="background:#4be37c"></i>fluido</span><span><i style="background:#ffd34a"></i>denso</span><span><i style="background:#ff8a3c"></i>retención</span><span><i style="background:#ff3d4d"></i>atasco</span></div>
+</div>
+<button id="dirBtn" class="glass">☰ DIRECTORIO</button>
+<button id="newsBtn" class="glass">◉ BOLETÍN <span class="badge" id="nbadge"></span></button>
+<aside id="bulletin" class="glass">
+  <header><span>BOLETÍN · EN DIRECTO</span><button id="bClose" aria-label="Cerrar">×</button></header>
+  <div class="sub" id="bsub">Lo último de las sedes, de más reciente a menos.</div>
+  <div id="bfilter"><button data-k="" class="on">TODO</button><button data-k="noticia">NOTICIAS</button><button data-k="innovacion">INNOVACIÓN</button><button data-k="publicacion">PUBLICACIONES</button><button data-k="ensayo">ENSAYOS</button></div>
+  <div id="blist"></div>
+</aside>
+
+<aside id="drawer" class="glass">
+  <header><span id="dirTitle">DIRECTORIO</span> <button id="dirClose" aria-label="Cerrar">×</button></header>
+  <input id="q" placeholder="Buscar sede…" autocomplete="off" />
+  <div id="dir"></div>
+</aside>
+
+<div id="card" class="glass"></div>
+<div id="tools"><button class="glass" id="tHome" title="Vista general">⌂</button><button class="glass" id="tAir" title="Barajas">✈</button></div>
+
+<script>
+/* ============================================================
+   CONFIGURACIÓN
+   ============================================================ */
+const TYPES = {
+  hospital:    { rgb: [63, 220, 255],  hex: "#3fdcff", ico: "+", label: "HOSPITAL",      plural: "HOSPITALES" },
+  pharma:      { rgb: [255, 92, 207],  hex: "#ff5ccf", ico: "◆", label: "FARMACÉUTICA",  plural: "FARMACÉUTICAS" },
+  institucion: { rgb: [255, 201, 77],  hex: "#ffc94d", ico: "▲", label: "INSTITUCIÓN",   plural: "INSTITUCIONES" },
+};
+const HOME = { center: [-3.6930, 40.4335], zoom: 14.15, pitch: 63, bearing: 0 }; // desde z14 los tiles traen todos los edificios // de sur a norte
+const DWELL = 11000;          // ms por avance en AUTO
+const FAR_ZOOM = 12.6;        // por debajo, solo puntos
+const TRAFFIC_URL = "https://informo.madrid.es/informo/tmadrid/pm.xml"; // sensores del Ayuntamiento (cada 5 min)
+const LVL_COLOR = [[75, 227, 124], [255, 211, 74], [255, 138, 60], [255, 61, 77]];
+const LVL_SPEED = [1, 0.55, 0.28, 0.1];
+
+const MAIN_STREETS = [
+  "Paseo de la Castellana", "Calle de Serrano", "Calle de Velázquez", "Calle de la Princesa", "Calle de Cea Bermúdez",
+  "Calle de Alberto Aguilera", "Calle de Carranza", "Calle de Sagasta", "Calle de Génova", "Gran Vía", "Calle de Alcalá",
+  "Paseo del Prado", "Paseo de Recoletos", "Calle de José Abascal", "Calle de María de Molina", "Calle de Francisco Silvela",
+  "Avenida de América", "Calle de Joaquín Costa", "Calle de Raimundo Fernández Villaverde", "Calle de O'Donnell",
+  "Calle de Goya", "Calle de Juan Bravo", "Calle del Príncipe de Vergara", "Calle de Bravo Murillo", "Calle de Ferraz",
+  "Calle de Bailén", "Calle de Toledo", "Calle de Atocha", "Paseo de las Delicias", "Paseo de Santa María de la Cabeza",
+  "Calle del Doctor Esquerdo", "Avenida de la Reina Victoria", "Calle de Arturo Soria", "Avenida del General Perón",
+  "Calle de Sinesio Delgado", "Calle de Ortega y Gasset", "Calle de Fuencarral", "Calle de Santa Engracia",
+  "Paseo de la Habana", "Calle de López de Hoyos", "Calle de Diego de León", "Calle Mayor", "Calle de Alfonso XII",
+  "Avenida de Menéndez Pelayo", "Avenida de la Ciudad de Barcelona", "Ronda de Atocha", "Ronda de Toledo",
+  "Ronda de Segovia", "Ronda de Valencia", "Paseo de la Infanta Isabel", "Avenida de Brasil", "Calle de Orense",
+];
+const RINGS = ["M-30", "M-40", "M-50", "M-11", "M-12", "M-607"];
+
+// Pistas reales de Barajas (OpenStreetMap). Configuración norte: llegadas 32L/32R, salidas 36L/36R.
+const RUNWAYS = {
+  "32L": { from: [-3.54635, 40.45565], to: [-3.57600, 40.48485] },
+  "32R": { from: [-3.53218, 40.46960], to: [-3.55830, 40.49535] },
+  "36L": { from: [-3.57461, 40.49256], to: [-3.57490, 40.52410] },
+  "36R": { from: [-3.55910, 40.48700], to: [-3.55930, 40.52600] },
+};
+const BARAJAS = { center: [-3.5640, 40.4900], zoom: 13.6, pitch: 62, bearing: -20 };
+
+/* ============================================================
+   UTILIDADES
+   ============================================================ */
+const D2R = Math.PI / 180, R = 6371000;
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const KIND = { noticia: "NOTICIA", innovacion: "INNOVACIÓN", publicacion: "PUBLICACIÓN", ensayo: "ENSAYO CLÍNICO" };
+function toM(lng, lat, o) { return [(lng - o[0]) * D2R * R * Math.cos(o[1] * D2R), (lat - o[1]) * D2R * R]; }
+function toLL(x, y, o) { return [o[0] + x / (R * Math.cos(o[1] * D2R)) / D2R, o[1] + y / R / D2R]; }
+function dist(a, b) { const [x, y] = toM(b[0], b[1], a); return Math.hypot(x, y); }
+const fmtDate = (d) => { if (!d) return ""; const t = new Date(d); return isNaN(t) ? d : t.toLocaleDateString("es-ES", { day: "numeric", month: "short" }); };
+function rel(d) {
+  // "hace 12 min", "hace 3 h", "ayer", "hace 4 días" (las fechas sin hora se tratan por días)
+  if (!d) return "";
+  const hasTime = String(d).includes("T"), t = new Date(d);
+  if (isNaN(t)) return "";
+  if (hasTime) {
+    const m = Math.max(0, Math.round((Date.now() - t) / 60000));
+    if (m < 1) return "ahora";
+    if (m < 60) return `hace ${m} min`;
+    if (m < 24 * 60) return `hace ${Math.round(m / 60)} h`;
+  }
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const day = new Date(hasTime ? t : d + "T00:00:00"); day.setHours(0, 0, 0, 0);
+  const n = Math.round((today - day) / 864e5);
+  return n <= 0 ? "hoy" : n === 1 ? "ayer" : `hace ${n} días`;
+}
+const ago = (d) => { const days = Math.round((Date.now() - new Date(d)) / 864e5); return days <= 0 ? "HOY" : days === 1 ? "AYER" : `HACE ${days} DÍAS`; };
+// UTM huso 30N (ETRS89 ≈ WGS84) → lng/lat
+function utm30(E, N) {
+  const a = 6378137, f = 1 / 298.257223563, k0 = 0.9996, e2 = f * (2 - f), ep2 = e2 / (1 - e2);
+  const x = E - 500000, mu = N / k0 / (a * (1 - e2 / 4 - 3 * e2 * e2 / 64 - 5 * e2 ** 3 / 256));
+  const e1 = (1 - Math.sqrt(1 - e2)) / (1 + Math.sqrt(1 - e2));
+  const fp = mu + (3 * e1 / 2 - 27 * e1 ** 3 / 32) * Math.sin(2 * mu) + (21 * e1 ** 2 / 16 - 55 * e1 ** 4 / 32) * Math.sin(4 * mu) + (151 * e1 ** 3 / 96) * Math.sin(6 * mu);
+  const s = Math.sin(fp), c = Math.cos(fp), t = Math.tan(fp);
+  const C1 = ep2 * c * c, T1 = t * t, N1 = a / Math.sqrt(1 - e2 * s * s), R1 = a * (1 - e2) / Math.pow(1 - e2 * s * s, 1.5), D = x / (N1 * k0);
+  const lat = fp - (N1 * t / R1) * (D * D / 2 - (5 + 3 * T1 + 10 * C1 - 4 * C1 * C1 - 9 * ep2) * D ** 4 / 24);
+  const lon = -3 * D2R + (D - (1 + 2 * T1 + C1) * D ** 3 / 6 + (5 - 2 * C1 + 28 * T1 - 3 * C1 * C1 + 8 * ep2 + 24 * T1 * T1) * D ** 5 / 120) / c;
+  return [lon / D2R, lat / D2R];
+}
+function inRing(pt, ring) {
+  let ins = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > pt[1]) !== (yj > pt[1]) && pt[0] < ((xj - xi) * (pt[1] - yi)) / (yj - yi) + xi) ins = !ins;
+  }
+  return ins;
+}
+
+/* ============================================================
+   RELOJ
+   ============================================================ */
+function tickClock() {
+  const now = new Date();
+  const d = now.toLocaleDateString("es-ES", { timeZone: "Europe/Madrid", weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const t = now.toLocaleTimeString("es-ES", { timeZone: "Europe/Madrid", hour: "2-digit", minute: "2-digit", second: "2-digit" });
+  document.getElementById("clock").innerHTML = `${esc(d)} <b>${t}</b>`;
+}
+tickClock(); setInterval(tickClock, 1000);
+
+/* ============================================================
+   MAPA
+   ============================================================ */
+const map = new maplibregl.Map({
+  container: "map", style: "https://tiles.openfreemap.org/styles/dark",
+  center: HOME.center, zoom: HOME.zoom, pitch: HOME.pitch, bearing: HOME.bearing,
+  maxPitch: 78, antialias: true, attributionControl: { compact: true },
+});
+
+let SEDES = [], WEEK = null, overlay = null;
+
+map.once("style.load", () => {
+  for (const l of map.getStyle().layers) {
+    const sl = l["source-layer"] || "", id = l.id;
+    try {
+      if (l.type === "symbol" || sl === "building" || sl === "boundary" || sl === "housenumber" || sl === "poi") { map.setLayoutProperty(id, "visibility", "none"); continue; }
+      if (l.type === "background") map.setPaintProperty(id, "background-color", "#0b0f19");
+      else if (sl === "water" && l.type === "fill") map.setPaintProperty(id, "fill-color", "#0c1a33");
+      else if (sl === "waterway") map.setPaintProperty(id, "line-color", "#123160");
+      else if (sl === "park" || /park|wood|grass|forest/.test(id)) { if (l.type === "fill") { map.setPaintProperty(id, "fill-color", "#0f261c"); map.setPaintProperty(id, "fill-opacity", 0.9); } }
+      else if (sl === "landcover" && l.type === "fill") map.setPaintProperty(id, "fill-color", "#0e1d18");
+      else if (sl === "landuse" && l.type === "fill") map.setPaintProperty(id, "fill-color", "#0d1220");
+      else if (sl === "aeroway") { if (l.type === "fill") map.setPaintProperty(id, "fill-color", "#252d45"); if (l.type === "line") map.setPaintProperty(id, "line-color", "#2c3552"); }
+      else if (sl === "transportation" && l.type === "line") map.setPaintProperty(id, "line-color", "#1a2134");
+    } catch (e) {}
+  }
+
+  // edificios genéricos: discretos, los altos algo más claros
+  map.addLayer({
+    id: "bld", type: "fill-extrusion", source: "openmaptiles", "source-layer": "building", minzoom: 12,
+    paint: {
+      "fill-extrusion-color": ["interpolate", ["linear"], ["coalesce", ["get", "render_height"], 8],
+        0, "#1c2439", 15, "#232d48", 30, "#2f3c62", 70, "#435490", 150, "#7383d4"],
+      "fill-extrusion-height": ["interpolate", ["linear"], ["zoom"], 11.5, 0, 12.8, ["coalesce", ["get", "render_height"], 8]],
+      "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
+      "fill-extrusion-opacity": 0.92,
+      "fill-extrusion-vertical-gradient": true,
+    },
+  });
+
+  // edificios de las sedes (se rellenan al cargar los tiles)
+  map.addSource("sede-bld", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  map.addLayer({ id: "sede-glow", type: "line", source: "sede-bld",
+    paint: { "line-color": ["get", "col"], "line-width": 10, "line-blur": 8, "line-opacity": 0.55 } }, "bld");
+  map.addLayer({ id: "sede-bld", type: "fill-extrusion", source: "sede-bld",
+    paint: {
+      "fill-extrusion-color": ["get", "col"],
+      "fill-extrusion-height": ["max", ["*", ["get", "h"], 1.25], 34],
+      "fill-extrusion-base": 0,
+      "fill-extrusion-opacity": 0.95,
+      "fill-extrusion-vertical-gradient": true,
+    } });
+
+  // calles principales y rondas
+  const isMain = ["in", ["coalesce", ["get", "name"], ""], ["literal", MAIN_STREETS]];
+  const isRing = ["in", ["coalesce", ["get", "ref"], ""], ["literal", RINGS]];
+  const isRadial = ["all", ["==", ["get", "class"], "motorway"], ["==", ["slice", ["coalesce", ["get", "ref"], "xx"], 0, 2], "A-"]];
+  const lineLayer = (id, filter, paint) => map.addLayer({ id, type: "line", source: "openmaptiles", "source-layer": "transportation_name", filter,
+    layout: { "line-cap": "round", "line-join": "round" }, paint }, "bld");
+  lineLayer("ring", isRing, { "line-color": "#a88f68", "line-opacity": 0.32, "line-width": ["interpolate", ["linear"], ["zoom"], 10, 1, 16, 3.5] });
+  lineLayer("radial", isRadial, { "line-color": "#5b7bd6", "line-opacity": 0.3, "line-width": ["interpolate", ["linear"], ["zoom"], 10, 0.8, 16, 3] });
+  lineLayer("main", isMain, { "line-color": "#b9ab84", "line-opacity": ["interpolate", ["linear"], ["zoom"], 11, 0.16, 15, 0.26], "line-width": ["interpolate", ["linear"], ["zoom"], 11, 0.6, 16, 2.2] });
+
+  const N = ["coalesce", ["get", "name"], ""];
+  const short = ["case",
+    ["==", ["slice", N, 0, 12], "Calle de la "], ["slice", N, 12],
+    ["==", ["slice", N, 0, 10], "Calle del "], ["slice", N, 10],
+    ["==", ["slice", N, 0, 9], "Calle de "], ["slice", N, 9],
+    ["==", ["slice", N, 0, 12], "Paseo de la "], ["slice", N, 12],
+    ["==", ["slice", N, 0, 9], "Paseo de "], ["slice", N, 9],
+    ["==", ["slice", N, 0, 14], "Avenida de la "], ["slice", N, 14],
+    ["==", ["slice", N, 0, 12], "Avenida del "], ["slice", N, 12],
+    ["==", ["slice", N, 0, 11], "Avenida de "], ["slice", N, 11],
+    N];
+  map.addLayer({ id: "main-label", type: "symbol", source: "openmaptiles", "source-layer": "transportation_name", filter: isMain, minzoom: 13,
+    layout: { "symbol-placement": "line", "text-field": short, "text-font": ["Noto Sans Regular"], "text-size": 10.5, "text-transform": "uppercase", "text-letter-spacing": 0.14, "symbol-spacing": 420, "text-max-angle": 30 },
+    paint: { "text-color": "#e3d4a6", "text-opacity": 0.8, "text-halo-color": "#0b0f19", "text-halo-width": 1.6 } }, "sede-glow"); // bajo los edificios: no los atraviesan
+  map.addLayer({ id: "ring-label", type: "symbol", source: "openmaptiles", "source-layer": "transportation_name", filter: isRing, minzoom: 11,
+    layout: { "symbol-placement": "line", "text-field": ["get", "ref"], "text-font": ["Noto Sans Bold"], "text-size": 10, "symbol-spacing": 500, "text-letter-spacing": 0.1 },
+    paint: { "text-color": "#e0bd85", "text-halo-color": "#0b0f19", "text-halo-width": 1.6 } }, "sede-glow");
+  map.addLayer({ id: "places", type: "symbol", source: "openmaptiles", "source-layer": "place",
+    filter: ["in", ["get", "class"], ["literal", ["suburb", "town", "city"]]], maxzoom: 14.5,
+    layout: { "text-field": ["coalesce", ["get", "name:es"], ["get", "name"]], "text-font": ["Noto Sans Regular"], "text-size": ["match", ["get", "class"], "city", 13, 10], "text-transform": "uppercase", "text-letter-spacing": 0.25 },
+    paint: { "text-color": "rgba(175,188,230,0.45)", "text-halo-color": "#0b0f19", "text-halo-width": 1.2 } });
+
+  map.setLight({ anchor: "map", color: "#d6defc", intensity: 0.6, position: [1.3, 210, 40] });
+
+  overlay = new deck.MapboxOverlay({ interleaved: true, layers: [] });
+  map.addControl(overlay);
+  start();
+});
+
+/* ============================================================
+   DATOS DE LA SEMANA
+   ============================================================ */
+let seenUrls = null, freshUrls = new Set(), unread = 0, bKind = "";
+async function loadWeek(first) {
+  let w = null;
+  try { w = await (await fetch("data/week.json", { cache: "no-cache" })).json(); } catch (e) {}
+  if (!w) { if (first) document.getElementById("weekline").textContent = "Sin datos de esta semana"; return; }
+  const fresh = [];
+  SEDES.forEach((s) => {
+    s.items = w.sedes?.[s.id] || [];
+    if (seenUrls) s.items.forEach((it) => !seenUrls.has(it.url) && fresh.push({ s, it }));
+  });
+  seenUrls = new Set(SEDES.flatMap((s) => s.items.map((i) => i.url)));
+  WEEK = w;
+  const total = SEDES.reduce((n, s) => n + s.items.length, 0);
+  document.getElementById("weekline").innerHTML = `${fmtDate(w.since)} – ${fmtDate(w.until)} · <b>${total}</b> avances · <b>${SEDES.filter((s) => s.items.length).length}</b> sedes`;
+  renderDir(document.getElementById("q").value);
+  fresh.forEach(({ it }) => freshUrls.add(it.url));
+  if (fresh.length && !bulletinEl.classList.contains("open")) unread += fresh.length;
+  renderBulletin();
+  fresh.slice(0, 3).forEach(({ s, it }, k) => setTimeout(() => bubble(s, it, "NUEVO"), k * 6000)); // novedades: salen del edificio
+}
+
+/* ============================================================
+   TRÁFICO EN TIEMPO REAL (sensores Informo · Ayuntamiento de Madrid)
+   ============================================================ */
+let sensors = [], sensorGrid = new Map(), trafficTime = null, trafficLive = false;
+const GC = 0.003;
+const gkey = (lng, lat) => Math.floor(lng / GC) + "," + Math.floor(lat / GC);
+function level(p) {
+  // nivelServicio: 0 fluido, 1 lento, 2 retenciones, 3 congestión; afinamos con la carga (0-100)
+  let l = Math.max(0, Math.min(3, p.ns));
+  if (l === 0 && p.carga >= 55) l = 1;
+  if (l <= 1 && p.carga >= 80) l = 2;
+  return l;
+}
+async function loadTraffic() {
+  try {
+    const txt = await (await fetch(TRAFFIC_URL, { cache: "no-cache" })).text();
+    const out = [];
+    for (const m of txt.matchAll(/<pm>([\s\S]*?)<\/pm>/g)) {
+      const g = (n) => (m[1].match(new RegExp(`<${n}>([^<]*)</${n}>`)) || [])[1];
+      if (g("error") !== "N") continue;
+      const ns = +g("nivelServicio"); if (!(ns >= 0)) continue;
+      const x = parseFloat((g("st_x") || "").replace(",", ".")), y = parseFloat((g("st_y") || "").replace(",", "."));
+      if (!x || !y) continue;
+      const [lng, lat] = utm30(x, y);
+      out.push({ lng, lat, ns, carga: +g("carga") || 0 });
+    }
+    if (!out.length) throw new Error("sin datos");
+    sensors = out; sensors.forEach((p) => (p.l = level(p)));
+    sensorGrid = new Map();
+    for (const p of sensors) { const k = gkey(p.lng, p.lat); if (!sensorGrid.has(k)) sensorGrid.set(k, []); sensorGrid.get(k).push(p); }
+    trafficTime = ((txt.match(/<fecha_hora>([^<]*)<\/fecha_hora>/) || [])[1] || "").split(" ")[1]?.slice(0, 5);
+    trafficLive = true;
+    const c = [0, 0, 0, 0]; sensors.forEach((p) => c[p.l]++);
+    document.getElementById("trafficline").innerHTML = `Tráfico real ${trafficTime || ""} · <b style="color:#ff6b5c">${c[2] + c[3]}</b> retenciones`;
+    assignLevels(); respawnCars();
+  } catch (e) {
+    trafficLive = false;
+    document.getElementById("trafficline").textContent = "Tráfico simulado";
+  }
+}
+function nearestSensor(lng, lat, maxM) {
+  let best = null, bd = maxM;
+  const cx = Math.floor(lng / GC), cy = Math.floor(lat / GC), r = Math.ceil(maxM / 250);
+  for (let i = -r; i <= r; i++) for (let j = -r; j <= r; j++) {
+    const a = sensorGrid.get(cx + i + "," + (cy + j)); if (!a) continue;
+    for (const p of a) { const d = dist([lng, lat], [p.lng, p.lat]); if (d < bd) { bd = d; best = p; } }
+  }
+  return best;
+}
+
+/* ============================================================
+   CALLES Y COCHES (geometría de los tiles + nivel de los sensores)
+   ============================================================ */
+const ROAD_W = { motorway: 1, trunk: 0.9, primary: 0.7, secondary: 0.45, tertiary: 0.2 };
+let roads = [], cars = [], trafficRoads = [];
+function rebuildRoads() {
+  const out = [];
+  for (const f of map.querySourceFeatures("openmaptiles", { sourceLayer: "transportation" })) {
+    const w = ROAD_W[f.properties.class]; if (!w) continue;
+    const lines = f.geometry.type === "LineString" ? [f.geometry.coordinates] : f.geometry.type === "MultiLineString" ? f.geometry.coordinates : [];
+    for (const c of lines) {
+      if (c.length < 2) continue;
+      const cum = [0];
+      for (let i = 1; i < c.length; i++) cum.push(cum[i - 1] + dist(c[i - 1], c[i]));
+      const len = cum[cum.length - 1]; if (len < 60) continue;
+      out.push({ c, cum, len, w, fast: w >= 0.9, oneway: f.properties.oneway === 1, lvl: null });
+    }
+  }
+  if (!out.length) return;
+  roads = out;
+  assignLevels(); respawnCars();
+}
+function assignLevels() {
+  if (!sensors.length) return;
+  for (const r of roads) {
+    const reach = r.fast ? 260 : 120;
+    const pts = [r.c[0], r.c[(r.c.length / 2) | 0], r.c[r.c.length - 1]];
+    let lvl = null;
+    for (const p of pts) { const s = nearestSensor(p[0], p[1], reach); if (s && (lvl === null || s.l > lvl)) lvl = s.l; }
+    r.lvl = lvl;
+  }
+  trafficRoads = roads.filter((r) => r.lvl !== null && r.lvl >= 1);
+}
+function roadWeight(r) { return r.w * (r.lvl === null ? 0.55 : [1, 1.5, 2.1, 2.8][r.lvl]); }
+let totalW = 0;
+function respawnCars() {
+  if (!roads.length) return;
+  totalW = roads.reduce((s, r) => s + r.len * roadWeight(r), 0);
+  const n = Math.min(1900, Math.round(totalW / 230));
+  cars = Array.from({ length: n }, spawnCar);
+}
+function spawnCar() {
+  let x = Math.random() * totalW, r = roads[0];
+  for (const q of roads) { x -= q.len * roadWeight(q); if (x <= 0) { r = q; break; } }
+  const base = (r.fast ? 24 : 11) * (0.75 + Math.random() * 0.5);
+  return { r, d: Math.random() * r.len, dir: r.oneway ? 1 : Math.random() < 0.5 ? 1 : -1, v: base * (r.lvl === null ? 0.8 : LVL_SPEED[r.lvl]) };
+}
+function along(r, d, side) {
+  let lo = 0, hi = r.cum.length - 1;
+  while (lo < hi - 1) { const m = (lo + hi) >> 1; if (r.cum[m] < d) lo = m; else hi = m; }
+  const a = r.c[lo], b = r.c[hi], seg = r.cum[hi] - r.cum[lo] || 1, t = (d - r.cum[lo]) / seg;
+  const p = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+  const [dx, dy] = toM(b[0], b[1], a), L = Math.hypot(dx, dy) || 1;
+  return toLL((dy / L) * side, (-dx / L) * side, p);
+}
+
+/* ============================================================
+   EDIFICIOS DE LAS SEDES: el edificio real se pinta de su color
+   ============================================================ */
+const sedeBld = new Map(); // key -> feature
+function scanSedeBuildings() {
+  if (!SEDES.length) return;
+  const b = map.getBounds(), pad = 0.01;
+  const near = SEDES.filter((s) => s.lng > b.getWest() - pad && s.lng < b.getEast() + pad && s.lat > b.getSouth() - pad && s.lat < b.getNorth() + pad);
+  if (!near.length) return;
+  const feats = map.querySourceFeatures("openmaptiles", { sourceLayer: "building" });
+  let changed = false;
+  for (const s of near) {
+    const radius = s.type === "hospital" ? 120 : 0;
+    const cand = []; let nearest = null, nd = 70;
+    for (const f of feats) {
+      const polys = f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.type === "MultiPolygon" ? f.geometry.coordinates : [];
+      for (const poly of polys) {
+        const ring = poly[0]; if (!ring || ring.length < 3) continue;
+        if (Math.abs(ring[0][0] - s.lng) > 0.004 || Math.abs(ring[0][1] - s.lat) > 0.003) continue;
+        let cx = 0, cy = 0; for (const p of ring) { cx += p[0]; cy += p[1]; } cx /= ring.length; cy /= ring.length;
+        const d = dist([s.lng, s.lat], [cx, cy]);
+        if (inRing([s.lng, s.lat], ring) || d < radius) cand.push([f, poly]);
+        else if (d < nd) { nd = d; nearest = [f, poly]; }
+      }
+    }
+    if (!cand.length && nearest) cand.push(nearest);
+    for (const [f, poly] of cand) {
+      const key = s.id + ":" + f.id + ":" + poly[0][0].join(",");
+      if (sedeBld.has(key)) continue;
+      sedeBld.set(key, { type: "Feature", id: sedeBld.size + 1,
+        properties: { sid: s.id, bid: f.id, col: TYPES[s.type].hex, h: f.properties.render_height || 12 },
+        geometry: { type: "Polygon", coordinates: poly } });
+      s.hasBld = true; changed = true;
+    }
+  }
+  if (!changed) return;
+  const fc = { type: "FeatureCollection", features: [...sedeBld.values()] };
+  map.getSource("sede-bld").setData(fc);
+  const ids = [...new Set(fc.features.map((f) => f.properties.bid).filter((x) => x != null))];
+  map.setFilter("bld", ["!", ["in", ["id"], ["literal", ids]]]);
+  paintActive();
+}
+function paintActive() {
+  // la sede activa crece y brilla más; el resto mantiene su color
+  map.setPaintProperty("sede-bld", "fill-extrusion-height", activeId
+    ? ["case", ["==", ["get", "sid"], activeId], ["max", ["*", ["get", "h"], 1.45], 46], ["max", ["*", ["get", "h"], 1.25], 34]]
+    : ["max", ["*", ["get", "h"], 1.25], 34]);
+  map.setPaintProperty("sede-glow", "line-opacity", activeId ? ["case", ["==", ["get", "sid"], activeId], 1, 0.45] : 0.55);
+  map.setPaintProperty("sede-glow", "line-width", activeId ? ["case", ["==", ["get", "sid"], activeId], 18, 9] : 10);
+}
+
+/* ============================================================
+   LETREROS DE SEDE
+   ============================================================ */
+let activeId = null;
+const markers = {};
+function addMarkers() {
+  for (const s of SEDES) {
+    const T = TYPES[s.type];
+    const el = document.createElement("div");
+    el.className = `mk ${s.type}`; el.style.setProperty("--c", T.hex);
+    el.innerHTML = `<div class="sign"><span class="ico">${T.ico}</span><span><span class="nm">${esc(s.name)}</span><span class="ty">${T.label}</span></span></div><span class="stem"></span><span class="dot"></span>`;
+    el.addEventListener("click", (e) => { e.stopPropagation(); setMode("manual"); openSede(s.id); });
+    markers[s.id] = new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, 4] }).setLngLat([s.lng, s.lat]).addTo(map);
+  }
+  let dq = null;
+  map.on("move", () => { if (!dq) dq = setTimeout(() => { dq = null; declutter(); }, 120); });
+  map.on("moveend", declutter);
+  addEventListener("resize", declutter);
+  declutter();
+}
+// Letreros sin solaparse: los más cercanos a la cámara (abajo en pantalla) y la sede activa ganan;
+// el resto se queda en un punto (al pasar el ratón muestra su nombre).
+function declutter() {
+  const W = innerWidth, far = map.getZoom() < FAR_ZOOM;
+  const reserved = [[W / 2 - 240, 0, W / 2 + 240, 100], [0, 0, 300, 150], [W - 450, 0, W, 110]];
+  const placed = [];
+  const order = SEDES.map((s) => ({ s, p: map.project([s.lng, s.lat]) }))
+    .sort((a, b) => (b.s.id === activeId) - (a.s.id === activeId) || b.p.y - a.p.y);
+  for (const { s, p } of order) {
+    const el = markers[s.id]?.getElement(); if (!el) continue;
+    const w = 46 + s.name.length * 7.4, x0 = p.x - w / 2, box = [x0 - 10, p.y - 92, x0 + w + 10, p.y - 34];
+    const hit = s.id !== activeId && (far || p.y < 70 || [...placed, ...reserved].some((b) => !(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3])));
+    el.classList.toggle("mini", hit);
+    if (!hit) placed.push(box);
+  }
+}
+function setActive(id) {
+  activeId = id;
+  for (const k in markers) markers[k].getElement().classList.toggle("active", k === id);
+  declutter();
+  if (map.getLayer("sede-bld")) paintActive();
+}
+
+/* ---------- bocadillo que sale del edificio ---------- */
+function bubble(s, it, tag) {
+  const T = TYPES[s.type];
+  const el = document.createElement("div");
+  el.className = "bub"; el.style.setProperty("--c", T.hex);
+  el.innerHTML = `<div class="h"><i></i>${esc(tag || ago(it.date))} · ${esc(s.name.toUpperCase())}</div><div class="t">${esc(it.title.length > 120 ? it.title.slice(0, 120) + "…" : it.title)}</div>`;
+  el.onclick = (e) => { e.stopPropagation(); setMode("manual"); openSede(s.id); };
+  // el marcador se posiciona con transform: la animación va en un hijo para no pisarlo
+  const wrap = document.createElement("div"); wrap.style.zIndex = 3; wrap.appendChild(el);
+  const m = new maplibregl.Marker({ element: wrap, anchor: "bottom", offset: [0, -118] }).setLngLat([s.lng, s.lat]).addTo(map);
+  setTimeout(() => m.remove(), 9200);
+}
+function ambientBubble() {
+  // de vez en cuando, una sede visible "cuenta" su última noticia
+  const b = map.getBounds();
+  const vis = SEDES.filter((s) => s.id !== activeId && s.items.length && b.contains([s.lng, s.lat]));
+  if (!vis.length) return;
+  const s = vis[(Math.random() * vis.length) | 0];
+  const it = s.items.find((i) => i.kind === "noticia") || s.items[0];
+  bubble(s, it);
+}
+
+/* ============================================================
+   VUELOS: avioncitos 3D sobre las pistas reales
+   ============================================================ */
+const PLANE_MESH = (() => {
+  const P = [], Nn = [];
+  const box = (x0, x1, y0, y1, z0, z1) => {
+    const v = [[x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]];
+    const faces = [[0,1,2,3,[0,0,-1]],[4,7,6,5,[0,0,1]],[0,4,5,1,[0,-1,0]],[2,6,7,3,[0,1,0]],[1,5,6,2,[1,0,0]],[0,3,7,4,[-1,0,0]]];
+    for (const [a, b, c, d, n] of faces) for (const i of [a, b, c, a, c, d]) { P.push(...v[i]); Nn.push(...n); }
+  };
+  box(-1.9, 1.9, -17, 17, 0, 3.8); box(-1.2, 1.2, 17, 20, 0.5, 3.2); box(-17, 17, -3, 3, 1.4, 2);
+  box(-6.5, 6.5, -17, -13.5, 2.6, 3); box(-0.3, 0.3, -17, -12.5, 3.8, 10);
+  return { topology: "triangle-list", attributes: {
+    positions: { value: new Float32Array(P), size: 3 }, normals: { value: new Float32Array(Nn), size: 3 },
+    texCoords: { value: new Float32Array((P.length / 3) * 2), size: 2 } } };
+})();
+const RW = Object.fromEntries(Object.entries(RUNWAYS).map(([k, r]) => {
+  const [x, y] = toM(r.to[0], r.to[1], r.from), len = Math.hypot(x, y);
+  return [k, { ...r, len, ux: x / len, uy: y / len, hdg: (Math.atan2(x, y) / D2R + 360) % 360 }];
+}));
+const planes = [];
+function spawnPlane(i, p = {}) {
+  const arr = i % 2 === 0;
+  p.rw = RW[arr ? (Math.random() < 0.5 ? "32L" : "32R") : (Math.random() < 0.5 ? "36L" : "36R")];
+  p.arr = arr; p.trail = [];
+  if (arr) { p.s = -9000 - Math.random() * 16000; p.v = 72; } else { p.s = -Math.random() * 7000; p.v = 0; }
+  p.h = p.rw.hdg; p.x = 0; p.y = 0;
+  p.tgt = arr ? p.rw.hdg : [255, 280, 300, 215, 20][(Math.random() * 5) | 0]; // rumbo tras el despegue
+  // la mitad de los despegues "se dejan ver": viran y cruzan Madrid por encima del centro
+  p.city = !arr && i % 4 === 1;
+  if (p.city) { const c = [-3.705 + (Math.random() - 0.5) * 0.05, 40.43 + (Math.random() - 0.5) * 0.04]; p.wp = toM(c[0], c[1], p.rw.from); }
+  return p;
+}
+for (let i = 0; i < 12; i++) planes.push(spawnPlane(i));
+// al arrancar, cada avión ya va por un punto distinto de su ciclo (si no, tardan minutos en aparecer)
+setTimeout(() => planes.forEach((p, i) => { const n = 40 + ((i * 97) % 10) * 45; for (let k = 0; k < n; k++) stepPlane(p, 0.5); p.trail = []; }), 0);
+function stepPlane(p, dt) {
+  if (p.arr) { if (p.s > 0) p.v = Math.max(18, p.v - 3.2 * dt); p.s += p.v * dt; if (p.s > 2400) spawnPlane(planes.indexOf(p), p); }
+  else {
+    if (p.s < 0) { p.s += 80 * dt; return null; }
+    p.v = Math.min(85, p.v + 2.6 * dt);
+    if (p.s < 4200) { p.s += p.v * dt; p.x = p.rw.ux * p.s; p.y = p.rw.uy * p.s; }
+    else {
+      // viraje suave hacia su destino
+      if (p.city && p.wp && Math.hypot(p.wp[0] - p.x, p.wp[1] - p.y) > 1500) p.tgt = (Math.atan2(p.wp[0] - p.x, p.wp[1] - p.y) / D2R + 360) % 360;
+      else if (p.city) p.wp = null; // ya ha pasado: sigue recto
+      let dh = ((p.tgt - p.h + 540) % 360) - 180;
+      p.h = (p.h + Math.sign(dh) * Math.min(Math.abs(dh), 2.2 * dt) + 360) % 360;
+      p.s += p.v * dt; p.x += Math.sin(p.h * D2R) * p.v * dt; p.y += Math.cos(p.h * D2R) * p.v * dt;
+    }
+    if (p.s > (p.city ? 36000 : 30000)) spawnPlane(planes.indexOf(p), p);
+  }
+  // altitudes "a escala de maqueta": se ven desde la cámara
+  const alt = p.arr ? Math.max(0, -p.s * 0.0524) : Math.max(0, (p.s - 1900) * 0.11);
+  const ll = p.arr ? toLL(p.rw.ux * p.s, p.rw.uy * p.s, p.rw.from) : toLL(p.x, p.y, p.rw.from);
+  return [ll[0], ll[1], Math.min(alt, p.city ? 420 : 900) + 3, p.arr ? p.rw.hdg : p.h];
+}
+
+/* ============================================================
+   BUCLE
+   ============================================================ */
+let last = performance.now(), T = 0;
+function frame(dt) {
+  T += dt;
+  const carData = [];
+  for (let i = 0; i < cars.length; i++) {
+    const c = cars[i];
+    c.d += c.v * dt * c.dir * 2;
+    if (c.d > c.r.len || c.d < 0) { cars[i] = spawnCar(); continue; }
+    const col = c.r.lvl === null ? [205, 214, 235] : LVL_COLOR[c.r.lvl];
+    carData.push({ p: along(c.r, c.d, c.dir * (c.r.fast ? 4 : 2.5)), c: col, a: c.r.lvl === null ? 140 : 255 });
+  }
+  const planeData = [];
+  for (const p of planes) {
+    const pos = stepPlane(p, dt * 1.5); if (!pos) continue;
+    p.trail.push(pos); if (p.trail.length > 60) p.trail.shift();
+    planeData.push({ pos: pos.slice(0, 3), hdg: pos[3], trail: p.trail.map((q) => q.slice(0, 3)) });
+  }
+  const pulse = (T % 2.6) / 2.6;
+  const active = SEDES.find((s) => s.id === activeId);
+  const towers = SEDES.filter((s) => !s.hasBld);
+
+  overlay?.setProps({ layers: [
+    new deck.ColumnLayer({ id: "towers", data: towers, diskResolution: 4, angle: 45, radius: 24, extruded: true,
+      getPosition: (s) => [s.lng, s.lat], getElevation: 55, getFillColor: (s) => TYPES[s.type].rgb, updateTriggers: { data: towers.length } }),
+    new deck.ScatterplotLayer({ id: "pulse", data: active ? [active] : [], getPosition: (s) => [s.lng, s.lat], filled: false, stroked: true,
+      getRadius: 60 + pulse * 380, getLineColor: (s) => [...TYPES[s.type].rgb, 255 * (1 - pulse)], lineWidthMinPixels: 2,
+      updateTriggers: { getRadius: T, getLineColor: T } }),
+    new deck.ScatterplotLayer({ id: "cars", data: carData, getPosition: (d) => d.p, getFillColor: (d) => [...d.c, d.a],
+      getRadius: 3.2, radiusMinPixels: 1.6, radiusMaxPixels: 4.4, updateTriggers: { getPosition: T } }),
+    new deck.PathLayer({ id: "trails", data: planeData, getPath: (d) => d.trail, getColor: [255, 255, 255, 70], getWidth: 1.5, widthUnits: "pixels",
+      updateTriggers: { getPath: T } }),
+    new deck.ScatterplotLayer({ id: "plane-lights", data: planeData, getPosition: (d) => d.pos, getRadius: 30,
+      radiusMinPixels: 2.6, radiusMaxPixels: 6, getFillColor: () => ((T * 1.4) % 1 < 0.15 ? [255, 70, 90, 255] : [255, 255, 255, 220]),
+      updateTriggers: { getPosition: T, getFillColor: T } }),
+    new deck.SimpleMeshLayer({ id: "planes", data: planeData, mesh: PLANE_MESH, sizeScale: 3,
+      getPosition: (d) => d.pos, getOrientation: (d) => [0, -d.hdg, 0], getColor: [238, 242, 255],
+      material: { ambient: 0.55, diffuse: 0.6, shininess: 40 }, updateTriggers: { getPosition: T } }),
+  ] });
+}
+function loop(now) { frame(Math.min(0.1, (now - last) / 1000)); last = now; requestAnimationFrame(loop); }
+window.__twin = { step(n = 30) { for (let i = 0; i < n; i++) frame(1 / 30); map.redraw(); } }; // depuración
+
+/* ============================================================
+   TARJETA
+   ============================================================ */
+const card = document.getElementById("card");
+const head = (s, right) => {
+  const T = TYPES[s.type];
+  return `<div class="who"><span class="ico" style="background:${T.hex}">${T.ico}</span>${esc(s.name.toUpperCase())}${right}</div>
+    <div class="area">${esc(s.area)} · ${T.label.toLowerCase()}</div>`;
+};
+function storyCard(s, it, idx, total) {
+  card.style.setProperty("--c", TYPES[s.type].hex);
+  card.innerHTML = `${head(s, `<span class="nav"><button data-d="-1" title="Anterior (←)">‹</button><span>${idx}/${total}</span><button data-d="1" title="Siguiente (→)">›</button></span>`)}
+    <span class="kind k-${it.kind}">${KIND[it.kind] || it.kind}</span>
+    <div class="t">${esc(it.title)}</div>
+    <div class="src">${esc(it.source)} · ${esc(fmtDate(it.date))}</div>
+    <a class="go" href="${esc(it.url)}" target="_blank" rel="noopener">Leer en la fuente →</a>
+    <div class="bar"><i></i></div>`;
+  card.classList.add("show");
+  card.querySelectorAll(".nav button").forEach((b) => (b.onclick = () => autoStep(+b.dataset.d)));
+  const bar = card.querySelector(".bar i");
+  bar.style.transition = "none"; bar.style.width = "0";
+  setTimeout(() => { bar.style.transition = `width ${DWELL}ms linear`; bar.style.width = "100%"; }, 30);
+}
+function sedeCard(s) {
+  card.style.setProperty("--c", TYPES[s.type].hex);
+  const items = s.items.slice(0, 8).map((it) => `
+    <a class="it" href="${esc(it.url)}" target="_blank" rel="noopener"><span class="kind k-${it.kind}">${KIND[it.kind] || it.kind}</span>
+    <div class="t">${esc(it.title)}</div><div class="src">${esc(it.source)} · ${esc(fmtDate(it.date))}</div></a>`).join("");
+  card.innerHTML = `${head(s, '<button class="x" id="cx" aria-label="Cerrar">×</button>')}
+    <div class="list">${items || '<div class="empty">Sin avances registrados esta semana.</div>'}</div>`;
+  card.classList.add("show");
+  document.getElementById("cx").onclick = () => { card.classList.remove("show"); setActive(null); };
+}
+
+function sideOffset() {
+  const w = innerWidth;
+  return w > 760 ? [Math.round(Math.min(260, w * 0.17)), Math.round(innerHeight * 0.05)] : [0, -Math.round(innerHeight * 0.12)];
+}
+
+/* ============================================================
+   MODOS
+   ============================================================ */
+let mode = "auto", autoToken = 0;
+function setMode(m) {
+  if (m === mode) return;
+  mode = m;
+  document.getElementById("mode").classList.toggle("manual", m === "manual");
+  document.querySelectorAll("#mode button").forEach((b) => b.classList.toggle("on", b.dataset.m === m));
+  autoToken++;
+  map.stop();
+  card.classList.remove("show");
+  if (m === "auto") runAuto(); else setActive(null);
+}
+document.querySelectorAll("#mode button").forEach((b) => (b.onclick = () => setMode(b.dataset.m)));
+["mousedown", "touchstart", "wheel"].forEach((ev) => map.getCanvas().addEventListener(ev, () => mode === "auto" && setMode("manual"), { passive: true }));
+
+function playlist() {
+  const left = SEDES.filter((s) => s.items.length), route = [];
+  let cur = { lng: -3.7038, lat: 40.4168 };
+  while (left.length) {
+    left.sort((a, b) => dist([cur.lng, cur.lat], [a.lng, a.lat]) - dist([cur.lng, cur.lat], [b.lng, b.lat]));
+    cur = left.shift(); route.push(cur);
+  }
+  const list = [];
+  const isNews = (i) => i.kind === "noticia" || i.kind === "innovacion";
+  for (const s of route) {
+    const news = s.items.filter(isNews).sort((a, b) => (b.kind === "innovacion") - (a.kind === "innovacion")).slice(0, 2);
+    const other = s.items.find((i) => !isNews(i));
+    [...news, ...(news.length < 2 && other ? [other] : [])].forEach((it) => list.push({ s, it }));
+  }
+  return list;
+}
+// espera interrumpible: las flechas la cortan para pasar al anterior / siguiente
+let skipNow = null, autoJump = 0;
+const wait = (ms, tok) => new Promise((res) => {
+  const t = setTimeout(() => { skipNow = null; res(tok === autoToken); }, ms);
+  skipNow = () => { clearTimeout(t); skipNow = null; res(tok === autoToken); };
+});
+function autoStep(d) { if (mode !== "auto" || !skipNow || !card.classList.contains("show")) return; autoJump = d; skipNow(); }
+addEventListener("keydown", (e) => { if (e.target.tagName === "INPUT") return; if (e.key === "ArrowRight") autoStep(1); if (e.key === "ArrowLeft") autoStep(-1); });
+async function runAuto() {
+  const tok = ++autoToken;
+  let i = 0, prev = null;
+  while (tok === autoToken) {
+    const list = playlist();
+    if (!list.length) { map.flyTo({ ...HOME, duration: 4000 }); return; }
+    if (i > 0 && i % 8 === 0 && !autoJump && list[i % list.length].s !== prev) {
+      card.classList.remove("show"); setActive(null);
+      map.flyTo({ ...HOME, duration: 6000, essential: true });
+      if (!(await wait(9000, tok))) return;
+      prev = null;
+    }
+    const { s, it } = list[i % list.length];
+    if (s !== prev) {
+      card.classList.remove("show");
+      card.style.setProperty("--c", TYPES[s.type].hex);
+      setActive(s.id);
+      const bearing = -25 + Math.random() * 50;
+      map.flyTo({ center: [s.lng, s.lat], zoom: 16.4, pitch: 64, bearing, offset: sideOffset(), duration: 6500, curve: 1.3, essential: true });
+      if (!(await wait(6700, tok))) return;
+      const stay = list[(i + 1) % list.length].s === s ? 2 : 1;
+      map.easeTo({ bearing: bearing + (Math.random() < 0.5 ? -1 : 1) * 22, around: [s.lng, s.lat], duration: DWELL * stay, easing: (t) => t });
+    }
+    storyCard(s, it, (i % list.length) + 1, list.length);
+    prev = s;
+    autoJump = 0;
+    if (!(await wait(DWELL, tok))) return;
+    if (autoJump < 0) { i = Math.max(0, i - 1); prev = null; } else i++; // atrás: vuelve a volar a la sede anterior
+    if (autoJump) map.stop();
+    autoJump = 0;
+  }
+}
+
+function openSede(id) {
+  const s = SEDES.find((x) => x.id === id); if (!s) return;
+  setActive(id);
+  map.flyTo({ center: [s.lng, s.lat], zoom: 16.4, pitch: 62, bearing: -15 + Math.random() * 30, offset: sideOffset(), duration: 2800, essential: true });
+  sedeCard(s);
+  document.getElementById("drawer").classList.remove("open");
+  bulletinEl.classList.remove("open");
+}
+
+/* ============================================================
+   DIRECTORIO
+   ============================================================ */
+function renderDir(q = "") {
+  const qq = q.trim().toLowerCase();
+  const group = (type) => {
+    const T = TYPES[type];
+    const rows = SEDES.filter((s) => s.type === type && (!qq || (s.name + " " + s.area).toLowerCase().includes(qq)))
+      .map((s) => `<div class="row" data-id="${s.id}"><span class="d" style="background:${T.hex}"></span><div><div class="n">${esc(s.name)}</div><div class="a">${esc(s.area)}</div></div><span class="c">${s.items?.length || "·"}</span></div>`).join("");
+    return rows ? `<h4>${T.plural}</h4>${rows}` : "";
+  };
+  const dir = document.getElementById("dir");
+  dir.innerHTML = group("hospital") + group("pharma") + group("institucion") || '<div class="a" style="padding:10px">Sin resultados</div>';
+  dir.querySelectorAll(".row").forEach((r) => (r.onclick = () => { setMode("manual"); openSede(r.dataset.id); }));
+}
+const bulletinEl = document.getElementById("bulletin");
+function renderBulletin() {
+  const all = SEDES.flatMap((s) => s.items.map((it) => ({ s, it })))
+    .filter(({ it }) => !bKind || it.kind === bKind)
+    .sort((a, b) => (Date.parse(b.it.date) || 0) - (Date.parse(a.it.date) || 0));
+  document.getElementById("blist").innerHTML = all.slice(0, 150).map(({ s, it }) => {
+    const T = TYPES[s.type];
+    return `<a class="bi${freshUrls.has(it.url) ? " fresh" : ""}" href="${esc(it.url)}" target="_blank" rel="noopener" data-id="${s.id}" style="--c:${T.hex}">
+      <div class="m"><span class="sd">${T.ico} ${esc(s.name.toUpperCase())}</span><span class="tm">${esc(rel(it.date))}</span></div>
+      <span class="kind k-${it.kind}">${KIND[it.kind] || it.kind}</span>
+      <div class="t">${esc(it.title)}</div>
+      <div class="m" style="margin-top:4px">${esc(it.source)}</div></a>`;
+  }).join("") || '<div class="a" style="padding:14px;color:var(--mut);font-size:12px">Sin novedades todavía.</div>';
+  document.getElementById("nbadge").textContent = unread ? String(unread) : "";
+  const gen = WEEK?.generated ? rel(WEEK.generated) : "";
+  document.getElementById("bsub").textContent = `Lo último de las ${SEDES.length} sedes, de más reciente a menos${gen ? " · actualizado " + gen : ""}.`;
+}
+document.getElementById("blist").addEventListener("click", (e) => {
+  const a = e.target.closest(".bi"); if (!a || e.ctrlKey || e.metaKey) return;
+  // clic en la sede = ir a ella; el enlace se abre con el título
+  if (!e.target.closest(".t")) { e.preventDefault(); setMode("manual"); openSede(a.dataset.id); }
+});
+document.querySelectorAll("#bfilter button").forEach((b) => (b.onclick = () => {
+  bKind = b.dataset.k; document.querySelectorAll("#bfilter button").forEach((x) => x.classList.toggle("on", x === b)); renderBulletin();
+}));
+document.getElementById("newsBtn").onclick = () => { bulletinEl.classList.add("open"); unread = 0; renderBulletin(); };
+document.getElementById("bClose").onclick = () => bulletinEl.classList.remove("open");
+setInterval(() => bulletinEl.classList.contains("open") && renderBulletin(), 60000);
+document.getElementById("dirBtn").onclick = () => document.getElementById("drawer").classList.add("open");
+document.getElementById("dirClose").onclick = () => document.getElementById("drawer").classList.remove("open");
+document.getElementById("q").oninput = (e) => renderDir(e.target.value);
+document.getElementById("tHome").onclick = () => { setMode("manual"); card.classList.remove("show"); setActive(null); map.flyTo({ ...HOME, duration: 3000 }); };
+document.getElementById("tAir").onclick = () => { setMode("manual"); card.classList.remove("show"); setActive(null); map.flyTo({ ...BARAJAS, duration: 3500 }); };
+
+/* ============================================================
+   ARRANQUE
+   ============================================================ */
+async function start() {
+  SEDES = await (await fetch("data/sedes.json")).json();
+  SEDES.forEach((s) => (s.items = []));
+  document.getElementById("dirTitle").textContent = `DIRECTORIO · ${SEDES.length} SEDES`;
+  addMarkers();
+  renderDir();
+  await loadWeek(true);
+  loadTraffic();
+  let started = false;
+  const go = () => {
+    if (started) return; started = true;
+    document.getElementById("loader").style.opacity = 0;
+    setTimeout(() => document.getElementById("loader").remove(), 900);
+    rebuildRoads(); scanSedeBuildings();
+    requestAnimationFrame(loop);
+    setTimeout(() => mode === "auto" && runAuto(), 2500);
+  };
+  map.once("idle", go); setTimeout(go, 3500);
+  map.on("moveend", () => {
+    clearTimeout(rebuildRoads.t);
+    rebuildRoads.t = setTimeout(() => { rebuildRoads(); scanSedeBuildings(); }, 500);
+  });
+  map.on("idle", () => { clearTimeout(scanSedeBuildings.t); scanSedeBuildings.t = setTimeout(scanSedeBuildings, 300); });
+  setInterval(() => { if (!roads.length) rebuildRoads(); }, 1500);
+  setInterval(loadTraffic, 5 * 60 * 1000);      // sensores: cada 5 min
+  setInterval(() => loadWeek(false), 10 * 60 * 1000); // novedades: cada 10 min
+  setInterval(ambientBubble, 24000);
+}
+</script>
+</body>
+</html>
