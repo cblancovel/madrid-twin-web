@@ -106,7 +106,7 @@
   #dir::-webkit-scrollbar-thumb, #card .list::-webkit-scrollbar-thumb { background: rgba(255,255,255,.12); border-radius: 3px; }
 
   /* tarjeta */
-  #card { position: absolute; left: 16px; bottom: 34px; width: 390px; max-width: calc(100% - 32px); z-index: 6; padding: 16px 18px 14px; opacity: 0; transform: translateY(10px); pointer-events: none; transition: opacity .45s, transform .45s; border-top: 2px solid var(--c, var(--line)); }
+  #card { position: absolute; left: 16px; bottom: 34px; width: 410px; max-width: calc(100% - 32px); z-index: 6; padding: 16px 18px 14px; opacity: 0; transform: translateY(10px); pointer-events: none; transition: opacity .45s, transform .45s; border-top: 2px solid var(--c, var(--line)); }
   #card.show { opacity: 1; transform: none; pointer-events: auto; }
   #card .who { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: .08em; }
   #card .who .ico { width: 18px; height: 18px; border-radius: 5px; display: grid; place-items: center; font-size: 11px; font-weight: 800; color: #0a0e18; }
@@ -117,6 +117,26 @@
   .k-publicacion { background: rgba(63,220,255,.12); color: #7fe6ff; }
   .k-ensayo { background: rgba(160,140,255,.15); color: #b9a8ff; }
   .k-innovacion { background: rgba(75,227,124,.14); color: #6ef0a0; }
+  .k-prensa { background: rgba(215,221,232,.12); color: #d7dde8; }
+  #card .qt { display: flex; align-items: center; gap: 8px; margin: -5px 0 10px 26px; font-size: 10.5px; color: var(--mut); white-space: nowrap; }
+  #card .qt b { font-family: "JetBrains Mono", monospace; color: var(--txt); font-size: 12px; font-weight: 600; }
+  #card .qt svg { width: 60px; height: 16px; flex: none; }
+  .up { color: #4be37c; } .dn { color: #ff5d6c; } .nt { color: var(--mut); }
+  #card .tabs { display: flex; gap: 2px; margin: 0 -2px 4px; border-bottom: 1px solid var(--line); }
+  #card .tabs button { font-size: 10px; font-weight: 600; letter-spacing: .12em; padding: 6px 9px 7px; color: var(--mut); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  #card .tabs button.on { color: var(--txt); border-color: var(--c); }
+  #card .tabs button i { font-style: normal; font-family: "JetBrains Mono", monospace; font-weight: 500; opacity: .65; margin-left: 5px; letter-spacing: 0; }
+  #card .sec { padding: 9px 6px 4px; font-size: 9.5px; letter-spacing: .14em; color: var(--mut); font-weight: 600; }
+  #card .sec small { letter-spacing: .02em; font-weight: 400; display: block; margin-top: 2px; color: #6f7894; }
+  #card .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 2px 6px 10px; }
+  #card .g3 > div { padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: rgba(255,255,255,.02); }
+  #card .g3 .l { font-size: 9.5px; color: var(--mut); letter-spacing: .06em; }
+  #card .g3 .v { font-family: "JetBrains Mono", monospace; font-size: 15px; font-weight: 600; margin-top: 3px; }
+  #card .g3 .v small { font-size: 10px; color: var(--mut); font-weight: 400; }
+  #card .g3 .d { font-size: 10px; margin-top: 2px; color: var(--mut); }
+  #card .big { display: flex; align-items: baseline; gap: 8px; padding: 2px 6px 8px; font-size: 11.5px; color: var(--mut); }
+  #card .big b { font-family: "JetBrains Mono", monospace; font-size: 22px; color: var(--txt); }
+  #card .note { font-size: 10px; color: #6f7894; padding: 8px 6px 2px; line-height: 1.45; }
   #card .t { font-size: 14.5px; line-height: 1.38; font-weight: 500; }
   #card .src { font-size: 11px; color: var(--mut); margin-top: 6px; }
   #card a.go { display: inline-block; margin-top: 10px; font-size: 11.5px; color: var(--txt); text-decoration: none; border-bottom: 1px solid var(--line); }
@@ -130,6 +150,7 @@
   #card .it { display: block; padding: 9px 6px; border-top: 1px solid var(--line); text-decoration: none; color: var(--txt); }
   #card .it:hover { background: rgba(255,255,255,.04); }
   #card .it .t { font-size: 12.5px; }
+  #card .it .t.med { font-size: 11.5px; letter-spacing: .01em; }
   #card .it .src { margin-top: 3px; font-size: 10.5px; }
   #card .empty { font-size: 12px; color: var(--mut); padding: 8px 0; border-top: 1px solid var(--line); }
 
@@ -189,7 +210,7 @@
 <aside id="bulletin" class="glass">
   <header><span>BOLETÍN · EN DIRECTO</span><button id="bClose" aria-label="Cerrar">×</button></header>
   <div class="sub" id="bsub">Lo último de las sedes, de más reciente a menos.</div>
-  <div id="bfilter"><button data-k="" class="on">TODO</button><button data-k="noticia">NOTICIAS</button><button data-k="innovacion">INNOVACIÓN</button><button data-k="publicacion">PUBLICACIONES</button><button data-k="ensayo">ENSAYOS</button></div>
+  <div id="bfilter"><button data-k="" class="on">TODO</button><button data-k="noticia">NOTICIAS</button><button data-k="innovacion">INNOVACIÓN</button><button data-k="publicacion">PUBLICACIONES</button><button data-k="ensayo">ENSAYOS</button><button data-k="prensa">PRENSA</button></div>
   <div id="blist"></div>
 </aside>
 
@@ -211,6 +232,8 @@ const TYPES = {
   pharma:      { rgb: [255, 92, 207],  hex: "#ff5ccf", ico: "◆", label: "FARMACÉUTICA",  plural: "FARMACÉUTICAS" },
   institucion: { rgb: [255, 201, 77],  hex: "#ffc94d", ico: "▲", label: "INSTITUCIÓN",   plural: "INSTITUCIONES" },
   universidad: { rgb: [167, 139, 250], hex: "#a78bfa", ico: "U", label: "UNIVERSIDAD",   plural: "UNIVERSIDADES" },
+  tecnologica: { rgb: [184, 240, 64],  hex: "#b8f040", ico: "T", label: "TECNOLOGÍA SANITARIA", plural: "TECNOLOGÍA SANITARIA" },
+  medio:       { rgb: [215, 221, 232], hex: "#d7dde8", ico: "M", label: "MEDIO",         plural: "MEDIOS DE COMUNICACIÓN" },
 };
 const HOME = { center: [-3.6930, 40.4335], zoom: 14.15, pitch: 63, bearing: 0 }; // desde z14 los tiles traen todos los edificios // de sur a norte
 const DWELL = 11000;          // ms por avance en AUTO
@@ -398,6 +421,32 @@ map.once("style.load", () => {
    DATOS DE LA SEMANA
    ============================================================ */
 let seenUrls = null, freshUrls = new Set(), unread = 0, bKind = "";
+let EXTRA = null, QUOTES = null;
+async function loadExtra() {
+  try { EXTRA = await (await fetch("data/extra.json", { cache: "no-cache" })).json(); } catch (e) {}
+  refreshCard();
+}
+// cotizaciones: se refrescan cada 5 min en el repositorio; se lee la copia más reciente
+const QUOTE_URLS = ["data/quotes.json", ...(location.hostname.endsWith("github.io") ? ["https://raw.githubusercontent.com/cblancovel/madrid-twin-web/main/data/quotes.json"] : [])];
+async function loadQuotes() {
+  const got = await Promise.allSettled(QUOTE_URLS.map(async (u) => (await fetch(u + "?t=" + Math.floor(Date.now() / 60000), { cache: "no-cache" })).json()));
+  for (const g of got) if (g.status === "fulfilled" && g.value?.q && (!QUOTES || g.value.generated > QUOTES.generated)) QUOTES = g.value;
+  document.querySelectorAll("#card .qt[data-id]").forEach((el) => { const s = SEDES.find((x) => x.id === el.dataset.id); if (s) el.outerHTML = quoteHTML(s); });
+}
+const num = (n, d = 0) => n == null ? "—" : n.toLocaleString("es-ES", { minimumFractionDigits: d, maximumFractionDigits: d });
+function spark(a, up) {
+  if (!a || a.length < 2) return "";
+  const mn = Math.min(...a), mx = Math.max(...a), w = 60, h = 16;
+  const pts = a.map((v, i) => `${(i / (a.length - 1) * w).toFixed(1)},${(h - 2 - (mx === mn ? 0.5 : (v - mn) / (mx - mn)) * (h - 4)).toFixed(1)}`).join(" ");
+  return `<svg viewBox="0 0 ${w} ${h}"><polyline points="${pts}" fill="none" stroke="${up ? "#4be37c" : "#ff5d6c"}" stroke-width="1.3" stroke-linejoin="round"/></svg>`;
+}
+function quoteHTML(s) {
+  const q = s.ticker && QUOTES?.q?.[s.ticker];
+  if (!q || q.p == null) return "";
+  const up = (q.ch ?? 0) >= 0, cur = q.cur === "GBp" ? "GBX" : q.cur;
+  const when = q.open ? `abierto · ${rel(q.t).toLowerCase()}` : "cierre";
+  return `<div class="qt" data-id="${s.id}" title="Cotización pública con el retraso habitual de cada mercado"><span>${esc(s.ticker)}</span><b>${num(q.p, q.p < 10 ? 3 : 2)} ${esc(cur)}</b><span class="${up ? "up" : "dn"}">${up ? "▲" : "▼"} ${num(Math.abs(q.ch ?? 0), 2)} %</span>${spark(q.spark, up)}<span>${esc(q.ex)} · ${when}</span></div>`;
+}
 async function loadWeek(first) {
   let w = null;
   try { w = await (await fetch("data/week.json", { cache: "no-cache" })).json(); } catch (e) {}
@@ -801,9 +850,10 @@ const head = (s, right) => {
 function storyCard(s, it, idx, total) {
   card.style.setProperty("--c", TYPES[s.type].hex);
   card.innerHTML = `${head(s, `<span class="nav"><button data-d="-1" title="Anterior (←)">‹</button><span>${idx}/${total}</span><button data-d="1" title="Siguiente (→)">›</button></span>`)}
+${quoteHTML(s)}
     <span class="kind k-${it.kind}">${KIND[it.kind] || it.kind}</span>
     <div class="t">${esc(it.title)}</div>
-    <div class="src">${esc(it.source)} · ${esc(fmtDate(it.date))}</div>
+    <div class="src">${esc(it.source)} · ${esc(rel(it.date))}</div>
     <a class="go" href="${esc(it.url)}" target="_blank" rel="noopener">Leer en la fuente →</a>
     <div class="bar"><i></i></div>`;
   card.classList.add("show");
@@ -812,16 +862,68 @@ function storyCard(s, it, idx, total) {
   bar.style.transition = "none"; bar.style.width = "0";
   setTimeout(() => { bar.style.transition = `width ${DWELL}ms linear`; bar.style.width = "100%"; }, 30);
 }
-function sedeCard(s) {
-  card.style.setProperty("--c", TYPES[s.type].hex);
-  const items = s.items.slice(0, 8).map((it) => `
-    <a class="it" href="${esc(it.url)}" target="_blank" rel="noopener"><span class="kind k-${it.kind}">${KIND[it.kind] || it.kind}</span>
-    <div class="t">${esc(it.title)}</div><div class="src">${esc(it.source)} · ${esc(fmtDate(it.date))}</div></a>`).join("");
-  card.innerHTML = `${head(s, '<button class="x" id="cx" aria-label="Cerrar">×</button>')}
-    <div class="list">${items || '<div class="empty">Sin avances registrados esta semana.</div>'}</div>`;
-  card.classList.add("show");
-  document.getElementById("cx").onclick = () => { card.classList.remove("show"); setActive(null); };
+const itemHTML = (it) => `<a class="it" href="${esc(it.url)}" target="_blank" rel="noopener"><span class="kind k-${it.kind}">${KIND[it.kind] || it.kind}</span>
+    <div class="t">${esc(it.title)}</div><div class="src">${esc(it.source)} · ${esc(fmtDate(it.date))}</div></a>`;
+const trend = (v, pv, unit, lowerIsBetter = true) => {
+  if (v == null || pv == null) return "";
+  const d = v - pv; if (Math.abs(d) < 0.5) return `<span class="nt">= año anterior</span>`;
+  const good = lowerIsBetter ? d < 0 : d > 0;
+  return `<span class="${good ? "up" : "dn"}">${d > 0 ? "▲" : "▼"} ${num(Math.abs(d))}${unit}</span>`;
+};
+const shortObs = (o) => /^Existe\/n otro\/s medicamento\/s con (el mismo principio activo|los mismos principios activos)/i.test(o) ? "Hay alternativas con el mismo principio activo." : o;
+function cimaHTML(list) {
+  return list.map((m) => `<a class="it" href="${m.nr ? `https://cima.aemps.es/cima/publico/detalle.html?nregistro=${esc(m.nr)}` : "https://cima.aemps.es/cima/publico/listadesabastecimiento.html"}" target="_blank" rel="noopener">
+    <div class="t med">${esc(m.name)}</div><div class="src">${m.lab ? esc(m.lab) + " · " : ""}desde ${esc(fmtDate(m.ini))}${m.fin ? " · fin previsto " + esc(fmtDate(m.fin)) : ""}</div>
+    ${m.obs ? `<div class="src" style="opacity:.8">${esc(shortObs(m.obs))}</div>` : ""}</a>`).join("");
 }
+// pestañas: solo las que tienen algo (sin saturar)
+function sedeTabs(s) {
+  const x = EXTRA?.sedes?.[s.id] || {};
+  const nov = s.items.filter((i) => i.kind !== "ensayo");
+  const ensNew = s.items.filter((i) => i.kind === "ensayo");
+  const tabs = [];
+  tabs.push({ k: "nov", n: "NOVEDADES", c: nov.length, html: () => nov.slice(0, 10).map(itemHTML).join("") || '<div class="empty">Sin avances registrados esta semana.</div>' });
+  if (x.trials?.total || ensNew.length) tabs.push({ k: "ens", n: "ENSAYOS", c: x.trials?.total || ensNew.length, html: () => {
+    let h = "";
+    if (ensNew.length) h += `<div class="sec">ACTUALIZADOS ESTA SEMANA</div>` + ensNew.map(itemHTML).join("");
+    if (x.trials?.total) h += `<div class="sec">RECLUTANDO AHORA · ${num(x.trials.total)} ENSAYOS<small>${s.type === "hospital" ? "Con este hospital como centro participante" : "Promovidos por la compañía, con centro en Madrid"} · ClinicalTrials.gov</small></div>`
+      + x.trials.list.map((t) => `<a class="it" href="https://clinicaltrials.gov/study/${esc(t.id)}" target="_blank" rel="noopener"><span class="kind k-ensayo">${esc(t.id)}${t.phase ? " · " + esc(t.phase) : ""}</span>
+        <div class="t">${esc(t.title)}</div><div class="src">${esc([t.cond, t.sponsor].filter(Boolean).join(" · "))}</div></a>`).join("");
+    return h;
+  } });
+  const le = ["q", "c", "p"].map((k) => x["le_" + k] && { k, ...x["le_" + k] }).filter(Boolean);
+  const cima = s.id === "aemps" ? EXTRA?.aemps : x.cima;
+  if (le.length || cima) tabs.push({ k: "dat", n: "DATOS", c: "", html: () => {
+    let h = "";
+    if (le.length) {
+      const L = { q: "Cirugía", c: "Consultas", p: "Pruebas" };
+      h += `<div class="sec">LISTAS DE ESPERA<small>Comunidad de Madrid · datos abiertos, dato anual (${[...new Set(le.map((v) => v.year))].join(" y ")})</small></div><div class="g3">`
+        + le.map((v) => `<div><div class="l">${L[v.k]} · ${v.year}</div><div class="v">${num(v.dem)} <small>días</small></div>
+          <div class="d">${trend(v.dem, v.prevDem, " d")}</div><div class="d">${num(v.pac)} pacientes</div></div>`).join("") + "</div>";
+    }
+    if (cima) {
+      h += `<div class="sec">SUMINISTRO DE MEDICAMENTOS<small>AEMPS · CIMA · problemas de suministro activos${s.id === "aemps" ? "" : " de sus medicamentos"}</small></div>
+        <div class="big"><b>${num(cima.total)}</b> ${cima.total === 1 ? "presentación afectada" : "presentaciones afectadas"}${cima.nuevos7 != null ? ` · <span class="dn">${cima.nuevos7} nuevas en 7 días</span>` : ""}</div>`
+        + (cima.list?.length ? `<div class="sec">LAS MÁS RECIENTES</div>` + cimaHTML(cima.list) : "");
+    }
+    return h;
+  } });
+  return tabs;
+}
+let cardSede = null, cardTab = "nov";
+function sedeCard(s, tab) {
+  cardSede = s; if (tab) cardTab = tab;
+  card.style.setProperty("--c", TYPES[s.type].hex);
+  const tabs = sedeTabs(s);
+  const cur = tabs.find((t) => t.k === cardTab) || tabs[0];
+  card.innerHTML = `${head(s, '<button class="x" id="cx" aria-label="Cerrar">×</button>')}${quoteHTML(s)}
+    ${tabs.length > 1 ? `<div class="tabs">${tabs.map((t) => `<button data-k="${t.k}" class="${t === cur ? "on" : ""}">${t.n}${t.c ? `<i>${num(t.c)}</i>` : ""}</button>`).join("")}</div>` : ""}
+    <div class="list">${cur.html()}</div>`;
+  card.classList.add("show");
+  card.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => sedeCard(s, b.dataset.k)));
+  document.getElementById("cx").onclick = () => { card.classList.remove("show"); setActive(null); cardSede = null; };
+}
+function refreshCard() { if (cardSede && mode === "manual" && card.classList.contains("show")) sedeCard(cardSede); }
 
 function sideOffset() {
   const w = innerWidth;
@@ -839,26 +941,24 @@ function setMode(m) {
   document.querySelectorAll("#mode button").forEach((b) => b.classList.toggle("on", b.dataset.m === m));
   autoToken++;
   map.stop();
-  card.classList.remove("show");
+  card.classList.remove("show"); cardSede = null;
   if (m === "auto") runAuto(); else setActive(null);
 }
 document.querySelectorAll("#mode button").forEach((b) => (b.onclick = () => setMode(b.dataset.m)));
 ["mousedown", "touchstart", "wheel"].forEach((ev) => map.getCanvas().addEventListener(ev, () => mode === "auto" && setMode("manual"), { passive: true }));
 
+const tms = (d) => Date.parse(d) || 0;
 function playlist() {
-  const left = SEDES.filter((s) => s.items.length), route = [];
-  let cur = { lng: -3.7038, lat: 40.4168 };
-  while (left.length) {
-    left.sort((a, b) => dist([cur.lng, cur.lat], [a.lng, a.lat]) - dist([cur.lng, cur.lat], [b.lng, b.lat]));
-    cur = left.shift(); route.push(cur);
-  }
+  // como mucho 3 por sede (las más recientes de cada una), todo junto de más nuevo a más antiguo
+  const pool = SEDES.flatMap((s) => [...s.items].sort((a, b) => tms(b.date) - tms(a.date)).slice(0, 3).map((it) => ({ s, it })))
+    .sort((a, b) => tms(b.it.date) - tms(a.it.date));
   const list = [];
-  const isNews = (i) => i.kind === "noticia" || i.kind === "innovacion";
-  for (const s of route) {
-    const news = s.items.filter(isNews).sort((a, b) => (b.kind === "innovacion") - (a.kind === "innovacion")).slice(0, 2);
-    const other = s.items.find((i) => !isNews(i));
-    [...news, ...(news.length < 2 && other ? [other] : [])].forEach((it) => list.push({ s, it }));
+  while (pool.length) {
+    const k = pool.findIndex((x) => x.s !== list.at(-1)?.s); // la más nueva que no sea de la misma sede que la anterior
+    if (k < 0) break;
+    list.push(pool.splice(k, 1)[0]);
   }
+  while (list.length > 2 && list.at(-1).s === list[0].s) list.pop(); // al dar la vuelta tampoco se repite
   return list;
 }
 // espera interrumpible: las flechas la cortan para pasar al anterior / siguiente
@@ -889,8 +989,7 @@ async function runAuto() {
       const bearing = -25 + Math.random() * 50;
       map.flyTo({ center: [s.lng, s.lat], zoom: 16.4, pitch: 64, bearing, offset: sideOffset(), duration: 6500, curve: 1.3, essential: true });
       if (!(await wait(6700, tok))) return;
-      const stay = list[(i + 1) % list.length].s === s ? 2 : 1;
-      map.easeTo({ bearing: bearing + (Math.random() < 0.5 ? -1 : 1) * 22, around: [s.lng, s.lat], duration: DWELL * stay, easing: (t) => t });
+      map.easeTo({ bearing: bearing + (Math.random() < 0.5 ? -1 : 1) * 22, around: [s.lng, s.lat], duration: DWELL, easing: (t) => t });
     }
     storyCard(s, it, (i % list.length) + 1, list.length);
     prev = s;
@@ -904,6 +1003,7 @@ async function runAuto() {
 
 function openSede(id) {
   const s = SEDES.find((x) => x.id === id); if (!s) return;
+  cardTab = "nov";
   setActive(id);
   map.flyTo({ center: [s.lng, s.lat], zoom: 16.4, pitch: 62, bearing: -15 + Math.random() * 30, offset: sideOffset(), duration: 2800, essential: true });
   sedeCard(s);
@@ -923,30 +1023,30 @@ function renderDir(q = "") {
     return rows ? `<h4>${T.plural}</h4>${rows}` : "";
   };
   const dir = document.getElementById("dir");
-  dir.innerHTML = group("hospital") + group("pharma") + group("institucion") + group("universidad") || '<div class="a" style="padding:10px">Sin resultados</div>';
+  dir.innerHTML = ["hospital", "pharma", "tecnologica", "institucion", "universidad", "medio"].map(group).join("") || '<div class="a" style="padding:10px">Sin resultados</div>';
   dir.querySelectorAll(".row").forEach((r) => (r.onclick = () => { setMode("manual"); openSede(r.dataset.id); }));
 }
 const bulletinEl = document.getElementById("bulletin");
 function renderBulletin() {
-  const all = SEDES.flatMap((s) => s.items.map((it) => ({ s, it })))
-    .filter(({ it }) => !bKind || it.kind === bKind)
+  const all = [...SEDES.flatMap((s) => s.items.map((it) => ({ s, it }))), ...(WEEK?.prensa || []).map((it) => ({ s: null, it }))]
+    .filter(({ s, it }) => !bKind || (bKind === "prensa" ? !s || s.type === "medio" : it.kind === bKind))
     .sort((a, b) => (Date.parse(b.it.date) || 0) - (Date.parse(a.it.date) || 0));
   document.getElementById("blist").innerHTML = all.slice(0, 150).map(({ s, it }) => {
-    const T = TYPES[s.type];
-    return `<a class="bi${freshUrls.has(it.url) ? " fresh" : ""}" href="${esc(it.url)}" target="_blank" rel="noopener" data-id="${s.id}" style="--c:${T.hex}">
-      <div class="m"><span class="sd">${T.ico} ${esc(s.name.toUpperCase())}</span><span class="tm">${esc(rel(it.date))}</span></div>
+    const T = s ? TYPES[s.type] : TYPES.medio, nm = s ? s.name : it.outlet;
+    return `<a class="bi${freshUrls.has(it.url) ? " fresh" : ""}" href="${esc(it.url)}" target="_blank" rel="noopener" data-id="${s ? s.id : ""}" style="--c:${T.hex}">
+      <div class="m"><span class="sd">${T.ico} ${esc(nm.toUpperCase())}</span><span class="tm">${esc(rel(it.date))}</span></div>
       <span class="kind k-${it.kind}">${KIND[it.kind] || it.kind}</span>
       <div class="t">${esc(it.title)}</div>
       <div class="m" style="margin-top:4px">${esc(it.source)}</div></a>`;
   }).join("") || '<div class="a" style="padding:14px;color:var(--mut);font-size:12px">Sin novedades todavía.</div>';
   document.getElementById("nbadge").textContent = unread ? String(unread) : "";
   const gen = WEEK?.generated ? rel(WEEK.generated) : "";
-  document.getElementById("bsub").textContent = `Lo último de las ${SEDES.length} sedes, de más reciente a menos${gen ? " · actualizado " + gen : ""}.`;
+  document.getElementById("bsub").textContent = `Lo último de las ${SEDES.length} sedes y la prensa sanitaria, de más reciente a menos${gen ? " · actualizado " + gen : ""}.`;
 }
 document.getElementById("blist").addEventListener("click", (e) => {
   const a = e.target.closest(".bi"); if (!a || e.ctrlKey || e.metaKey) return;
   // clic en la sede = ir a ella; el enlace se abre con el título
-  if (!e.target.closest(".t")) { e.preventDefault(); setMode("manual"); openSede(a.dataset.id); }
+  if (!e.target.closest(".t") && a.dataset.id) { e.preventDefault(); setMode("manual"); openSede(a.dataset.id); }
 });
 document.querySelectorAll("#bfilter button").forEach((b) => (b.onclick = () => {
   bKind = b.dataset.k; document.querySelectorAll("#bfilter button").forEach((x) => x.classList.toggle("on", x === b)); renderBulletin();
@@ -970,7 +1070,7 @@ async function start() {
   addMarkers();
   renderDir();
   await loadWeek(true);
-  loadTraffic();
+  loadTraffic(); loadExtra(); loadQuotes();
   let started = false;
   const go = () => {
     if (started) return; started = true;
@@ -991,6 +1091,8 @@ async function start() {
   setInterval(loadTraffic, 5 * 60 * 1000);      // sensores: cada 5 min
   setInterval(() => loadWeek(false), 10 * 60 * 1000); // novedades: cada 10 min
   setInterval(ambientBubble, 24000);
+  setInterval(loadQuotes, 60 * 1000);           // cotizaciones: cada minuto (el repositorio las renueva cada 5)
+  setInterval(loadExtra, 30 * 60 * 1000);       // ensayos, listas de espera, CIMA: cada 30 min
 }
 </script>
 </body>

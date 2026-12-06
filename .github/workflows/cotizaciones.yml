@@ -1,0 +1,33 @@
+name: Cotizaciones
+
+# Cada 5 minutos en horario de mercado (Tokio → Nueva York): actualiza data/quotes.json.
+# La web lo lee directamente del repositorio, sin volver a publicarse.
+on:
+  schedule:
+    - cron: "*/5 0-21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cotizaciones
+  cancel-in-progress: true
+
+jobs:
+  cotizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/quotes.mjs
+      - name: Guardar
+        run: |
+          git config user.name "madrid-twin-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/quotes.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Cotizaciones $(date -u +'%H:%M') UTC"
+          for i in 1 2 3; do git pull --rebase -q -X theirs && git push -q && break; sleep 4; done

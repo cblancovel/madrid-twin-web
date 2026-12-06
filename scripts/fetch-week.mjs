@@ -1,5 +1,5 @@
 // Recoge los avances de la última semana de cada sede y los guarda en data/week.json.
-// Fuentes públicas: Europe PMC (publicaciones), ClinicalTrials.gov (ensayos) y Google News (noticias).
+// Fuentes públicas: Europe PMC (publicaciones), ClinicalTrials.gov (ensayos) y Google News (noticias y prensa).
 // Uso: node scripts/fetch-week.mjs   (Node 18+, sin dependencias)
 import { readFile, writeFile } from "node:fs/promises";
 
@@ -27,7 +27,7 @@ async function getJSON(url, tries = 2) {
 
 async function pubs(s) {
   if (!s.aff) return [];
-  const who = s.type === "pharma" ? `AFF:"${s.aff}" AND (AFF:"Spain" OR AFF:"Madrid")` : s.affExtra ? `AFF:"${s.aff}" AND AFF:"${s.affExtra}"` : `AFF:"${s.aff}"`;
+  const who = s.type === "pharma" || s.type === "tecnologica" ? `AFF:"${s.aff}" AND (AFF:"Spain" OR AFF:"Madrid")` : s.affExtra ? `AFF:"${s.aff}" AND AFF:"${s.affExtra}"` : `AFF:"${s.aff}"`;
   const q = `${who} AND FIRST_PDATE:[${iso(since)} TO ${iso(until)}]`;
   const j = await getJSON(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${encodeURIComponent(q)}&format=json&pageSize=3&resultType=lite&sort=${encodeURIComponent("P_PDATE_D desc")}`);
   return (j.resultList?.result || []).map((r) => ({
@@ -40,7 +40,7 @@ async function pubs(s) {
 }
 
 async function trials(s) {
-  if (s.type === "institucion" || s.type === "universidad") return [];
+  if (s.type === "institucion" || s.type === "universidad" || s.type === "medio") return [];
   const p = new URLSearchParams({
     pageSize: "2", sort: "LastUpdatePostDate:desc",
     fields: "NCTId,BriefTitle,LastUpdatePostDate,OverallStatus",
@@ -79,6 +79,8 @@ async function newsQuery(q) {
 const fold = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const keyOf = (s) => s.key || s.news.replace(/^(Hospital Universitario de |Hospital Universitario |Hospital de |Hospital |Laboratorios )/, "").replace(/ España$/, "");
 async function news(s) {
+  // medios de comunicación: sus titulares de salud, tal cual
+  if (s.type === "medio") return (await newsQuery(`${s.newsQ} when:${DAYS}d`)).slice(0, 8);
   // dos búsquedas: lo general y lo de innovación; primero lo innovador y lo más reciente
   const base = s.newsQ || `"${s.news}"`;
   const [a, b] = await Promise.allSettled([newsQuery(`${base} when:${DAYS}d`), newsQuery(`${base} ${INNOV_Q} when:${DAYS}d`)]);
@@ -106,5 +108,11 @@ for (const s of sedes) {
   console.log(s.id.padEnd(10), out.sedes[s.id].length);
   await sleep(700);
 }
+// prensa sanitaria especializada (sin sede en el mapa: sale en el Boletín)
+const PRENSA = [["Redacción Médica", "redaccionmedica.com"], ["ConSalud", "consalud.es"], ["Gaceta Médica", "gacetamedica.com"], ["iSanidad", "isanidad.com"]];
+const pr = await Promise.allSettled(PRENSA.map(([o, site]) => newsQuery(`site:${site} when:2d`).then((l) => l.slice(0, 8).map((x) => ({ ...x, outlet: o })))));
+pr.forEach((p, i) => p.status === "rejected" && console.warn("prensa", PRENSA[i][0], p.reason.message));
+out.prensa = pr.flatMap((p) => p.value || []).sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0)).slice(0, 30);
+console.log("prensa", out.prensa.length);
 await writeFile(new URL("week.json", root), JSON.stringify(out, null, 1));
 console.log("OK", Object.values(out.sedes).reduce((n, l) => n + l.length, 0), "items");

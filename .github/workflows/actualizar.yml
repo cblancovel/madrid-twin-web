@@ -2,10 +2,11 @@ name: Actualizar y publicar
 
 on:
   schedule:
-    - cron: "15 * * * *"   # cada hora: recoge las novedades y publica la web
+    - cron: "15 * * * *"   # cada hora: noticias, ensayos, listas de espera, CIMA y cotizaciones
   workflow_dispatch:
   push:
     branches: [main]
+    paths-ignore: ["data/quotes.json"]
 
 permissions:
   contents: write
@@ -27,15 +28,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Recoger avances de la semana
-        run: node scripts/fetch-week.mjs
+      - name: Recoger avances y datos
+        run: |
+          node scripts/fetch-week.mjs
+          node scripts/fetch-data.mjs || echo "datos: fallo parcial"
+          node scripts/quotes.mjs || true
       - name: Guardar datos
         run: |
           git config user.name "madrid-twin-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/week.json
+          git add data/week.json data/extra.json data/cima-labs.json data/quotes.json
           git diff --cached --quiet || git commit -m "Avances $(date -u +'%F %H:%M') UTC"
-          git push
+          for i in 1 2 3; do git pull --rebase -q -X ours && git push && break; sleep 5; done
       - name: Preparar la web
         run: |
           mkdir _site
