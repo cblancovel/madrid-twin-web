@@ -26,6 +26,15 @@
   #map { position: absolute; inset: 0; z-index: 0; }
   .maplibregl-ctrl-attrib { background: rgba(0,0,0,.4) !important; color: #7c86a3; font-size: 10px; }
   .maplibregl-ctrl-attrib a { color: #9aa4c0; }
+  .fl-pop .maplibregl-popup-content { background: rgba(9,12,22,.95); color: var(--txt); border: 1px solid rgba(150,175,255,.25); border-radius: 10px; padding: 9px 12px 8px; font: 12px Inter, system-ui, sans-serif; box-shadow: 0 6px 24px rgba(0,0,0,.45); }
+  .fl-pop .maplibregl-popup-tip { border-top-color: rgba(9,12,22,.95); border-bottom-color: rgba(9,12,22,.95); }
+  .fl-pop .maplibregl-popup-close-button { color: var(--mut); font-size: 15px; padding: 2px 6px; }
+  .fl-pop b { font-family: "JetBrains Mono", monospace; font-size: 12.5px; letter-spacing: .04em; }
+  .fl-pop .al { color: var(--mut); font-size: 11px; margin-left: 4px; }
+  .fl-pop .rt { margin-top: 5px; font-size: 12.5px; }
+  .fl-pop .rt span { color: var(--mut); font-size: 10.5px; letter-spacing: .1em; display: block; }
+  .fl-pop .st { margin-top: 5px; font-size: 10.5px; color: var(--mut); }
+  .fl-pop .sim { margin-top: 6px; font-size: 9.5px; color: #6f7894; letter-spacing: .06em; }
   .glass { background: var(--panel); backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
   button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 
@@ -650,10 +659,48 @@ const RW = Object.fromEntries(Object.entries(RUNWAYS).map(([k, r]) => {
   const [x, y] = toM(r.to[0], r.to[1], r.from), len = Math.hypot(x, y);
   return [k, { ...r, len, ux: x / len, uy: y / len, hdg: (Math.atan2(x, y) / D2R + 360) % 360 }];
 }));
+// Vuelos SIMULADOS con rutas y aerolíneas habituales de Barajas (no son datos en tiempo real)
+const AIRLINES = { IB: "Iberia", UX: "Air Europa", VY: "Vueling", FR: "Ryanair", I2: "Iberia Express", BA: "British Airways", AF: "Air France", LH: "Lufthansa", KL: "KLM", TP: "TAP Air Portugal", AZ: "ITA Airways", EK: "Emirates", QR: "Qatar Airways", AA: "American Airlines", LA: "LATAM", AV: "Avianca", AM: "Aeroméxico", TK: "Turkish Airlines" };
+const ROUTES = [
+  ["IB", "Londres", "LHR"], ["BA", "Londres", "LHR"], ["IB", "París", "ORY"], ["AF", "París", "CDG"], ["LH", "Fráncfort", "FRA"], ["KL", "Ámsterdam", "AMS"],
+  ["TP", "Lisboa", "LIS"], ["AZ", "Roma", "FCO"], ["I2", "Barcelona", "BCN"], ["VY", "Barcelona", "BCN"], ["I2", "Gran Canaria", "LPA"], ["UX", "Tenerife Norte", "TFN"],
+  ["FR", "Palma", "PMI"], ["UX", "Palma", "PMI"], ["IB", "Nueva York", "JFK"], ["AA", "Miami", "MIA"], ["IB", "Ciudad de México", "MEX"], ["AM", "Ciudad de México", "MEX"],
+  ["LA", "São Paulo", "GRU"], ["AV", "Bogotá", "BOG"], ["IB", "Buenos Aires", "EZE"], ["UX", "Lima", "LIM"], ["EK", "Dubái", "DXB"], ["QR", "Doha", "DOH"],
+  ["TK", "Estambul", "IST"], ["IB", "Bilbao", "BIO"], ["VY", "Sevilla", "SVQ"], ["FR", "Bruselas", "CRL"], ["IB", "Santiago de Compostela", "SCQ"], ["UX", "Málaga", "AGP"],
+];
+function newFlight() {
+  const [al, city, iata] = ROUTES[(Math.random() * ROUTES.length) | 0];
+  const num = al === "FR" ? 1000 + ((Math.random() * 8999) | 0) : 100 + ((Math.random() * 7899) | 0);
+  return { code: al + num, al, airline: AIRLINES[al], city, iata };
+}
+let flPopup = null, flPlane = null;
+// desplazamiento en pantalla entre el suelo y el avión en altura (el popup de MapLibre va pegado al suelo)
+function altOffset(pos) { try { const vp = overlay._deck.getViewports()[0]; const a = vp.project([pos[0], pos[1], pos[2]]), g = vp.project([pos[0], pos[1], 0]); return a[1] - g[1]; } catch { return 0; } }
+function flightHTML(p, pos) {
+  const f = p.fl, alt = Math.round(pos[2] / 10) * 10;
+  const st = p.arr ? (pos[2] < 8 ? `Rodando en pista ${p.rwName}` : `Aproximación a pista ${p.rwName} · ${alt} m`)
+                   : (p.s < 0 ? `Esperando en cabecera ${p.rwName}` : pos[2] < 8 ? `Despegando por ${p.rwName}` : `Ascenso · ${alt} m`);
+  return `<b>${f.code}</b><span class="al">${esc(f.airline)}</span>
+    <div class="rt"><span>${p.arr ? "PROCEDENTE DE" : "DESTINO"}</span>${esc(f.city)} (${f.iata}) ${p.arr ? "→ Madrid" : ""}</div>
+    <div class="st">${st}</div><div class="sim">VUELO SIMULADO</div>`;
+}
+function openFlight(p, pos) {
+  flPlane = p;
+  flPopup?.remove();
+  flPopup = new maplibregl.Popup({ className: "fl-pop", closeOnClick: false, offset: 14, maxWidth: "240px" })
+    .setLngLat([pos[0], pos[1]]).setOffset([0, altOffset(pos) - 16]).setHTML(flightHTML(p, pos)).addTo(map);
+  flPopup.on("close", () => { flPlane = null; });
+  flPopup._at = performance.now();
+}
+// clic en otro sitio del mapa: se cierra el letrero (no con el mismo clic que lo abre)
+function closeFlightOnMapClick() { if (flPopup && performance.now() - (flPopup._at || 0) > 350) { flPopup.remove(); flPopup = null; flPlane = null; } }
 const planes = [];
 function spawnPlane(i, p = {}) {
   const arr = i % 2 === 0;
-  p.rw = RW[arr ? (Math.random() < 0.5 ? "32L" : "32R") : (Math.random() < 0.5 ? "36L" : "36R")];
+  p.rwName = arr ? (Math.random() < 0.5 ? "32L" : "32R") : (Math.random() < 0.5 ? "36L" : "36R");
+  p.rw = RW[p.rwName];
+  p.fl = newFlight();
+  if (flPlane === p) { flPopup?.remove(); flPlane = null; }
   p.arr = arr; p.trail = [];
   if (arr) { p.s = -9000 - Math.random() * 16000; p.v = 72; } else { p.s = -Math.random() * 7000; p.v = 0; }
   p.h = p.rw.hdg; p.x = 0; p.y = 0;
@@ -706,7 +753,8 @@ function frame(dt) {
   for (const p of planes) {
     const pos = stepPlane(p, dt * 1.5); if (!pos) continue;
     p.trail.push(pos); if (p.trail.length > 60) p.trail.shift();
-    planeData.push({ pos: pos.slice(0, 3), hdg: pos[3], trail: p.trail.map((q) => q.slice(0, 3)) });
+    planeData.push({ p, pos: pos.slice(0, 3), hdg: pos[3], trail: p.trail.map((q) => q.slice(0, 3)), label: p.fl.code + " · " + p.fl.airline });
+    if (flPlane === p && flPopup) { flPopup.setLngLat([pos[0], pos[1]]); flPopup.setOffset([0, altOffset(pos) - 16]); if ((T * 2 | 0) !== (flPlane._t | 0)) { flPlane._t = T * 2; flPopup.setHTML(flightHTML(p, pos)); } }
   }
   const pulse = (T % 2.6) / 2.6;
   const active = SEDES.find((s) => s.id === activeId);
@@ -725,6 +773,13 @@ function frame(dt) {
     new deck.ScatterplotLayer({ id: "plane-lights", data: planeData, getPosition: (d) => d.pos, getRadius: 30,
       radiusMinPixels: 2.6, radiusMaxPixels: 6, getFillColor: () => ((T * 1.4) % 1 < 0.15 ? [255, 70, 90, 255] : [255, 255, 255, 220]),
       updateTriggers: { getPosition: T, getFillColor: T } }),
+    new deck.ScatterplotLayer({ id: "plane-pick", data: planeData, getPosition: (d) => d.pos, getRadius: 60, radiusMinPixels: 14,
+      getFillColor: [255, 255, 255, 1], pickable: true, onClick: (info) => { if (info.object) { setMode("manual"); openFlight(info.object.p, info.object.pos); return true; } },
+      updateTriggers: { getPosition: T } }),
+    new deck.TextLayer({ id: "plane-labels", data: map.getZoom() > 11.5 ? planeData : [], getPosition: (d) => d.pos, getText: (d) => d.label,
+      getSize: 11, getColor: [220, 228, 250, 185], getPixelOffset: [0, -17], fontFamily: "Segoe UI, Helvetica Neue, Arial, sans-serif", fontWeight: 500,
+      characterSet: "auto", fontSettings: { sdf: true, fontSize: 64, buffer: 6 }, outlineWidth: 3, outlineColor: [9, 12, 22, 230],
+      updateTriggers: { getPosition: T } }),
     new deck.SimpleMeshLayer({ id: "planes", data: planeData, mesh: PLANE_MESH, sizeScale: 3,
       getPosition: (d) => d.pos, getOrientation: (d) => [0, -d.hdg, 0], getColor: [238, 242, 255],
       material: { ambient: 0.55, diffuse: 0.6, shininess: 40 }, updateTriggers: { getPosition: T } }),
@@ -925,6 +980,7 @@ async function start() {
     setTimeout(() => mode === "auto" && runAuto(), 2500);
   };
   map.once("idle", go); setTimeout(go, 3500);
+  map.on("click", closeFlightOnMapClick);
   map.on("moveend", () => {
     clearTimeout(rebuildRoads.t);
     rebuildRoads.t = setTimeout(() => { rebuildRoads(); scanSedeBuildings(); }, 500);
