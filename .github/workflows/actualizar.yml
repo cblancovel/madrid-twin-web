@@ -28,10 +28,8 @@ jobs:
         with:
           node-version: 22
       - name: Recoger avances de la semana
-        if: github.event_name != 'push'
         run: node scripts/fetch-week.mjs
       - name: Guardar datos
-        if: github.event_name != 'push'
         run: |
           git config user.name "madrid-twin-bot"
           git config user.email "actions@users.noreply.github.com"
