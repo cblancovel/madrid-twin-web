@@ -210,6 +210,7 @@ const TYPES = {
   hospital:    { rgb: [63, 220, 255],  hex: "#3fdcff", ico: "+", label: "HOSPITAL",      plural: "HOSPITALES" },
   pharma:      { rgb: [255, 92, 207],  hex: "#ff5ccf", ico: "◆", label: "FARMACÉUTICA",  plural: "FARMACÉUTICAS" },
   institucion: { rgb: [255, 201, 77],  hex: "#ffc94d", ico: "▲", label: "INSTITUCIÓN",   plural: "INSTITUCIONES" },
+  universidad: { rgb: [167, 139, 250], hex: "#a78bfa", ico: "U", label: "UNIVERSIDAD",   plural: "UNIVERSIDADES" },
 };
 const HOME = { center: [-3.6930, 40.4335], zoom: 14.15, pitch: 63, bearing: 0 }; // desde z14 los tiles traen todos los edificios // de sur a norte
 const DWELL = 11000;          // ms por avance en AUTO
@@ -922,7 +923,7 @@ function renderDir(q = "") {
     return rows ? `<h4>${T.plural}</h4>${rows}` : "";
   };
   const dir = document.getElementById("dir");
-  dir.innerHTML = group("hospital") + group("pharma") + group("institucion") || '<div class="a" style="padding:10px">Sin resultados</div>';
+  dir.innerHTML = group("hospital") + group("pharma") + group("institucion") + group("universidad") || '<div class="a" style="padding:10px">Sin resultados</div>';
   dir.querySelectorAll(".row").forEach((r) => (r.onclick = () => { setMode("manual"); openSede(r.dataset.id); }));
 }
 const bulletinEl = document.getElementById("bulletin");

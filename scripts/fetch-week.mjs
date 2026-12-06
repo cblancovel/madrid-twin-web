@@ -40,7 +40,7 @@ async function pubs(s) {
 }
 
 async function trials(s) {
-  if (s.type === "institucion") return [];
+  if (s.type === "institucion" || s.type === "universidad") return [];
   const p = new URLSearchParams({
     pageSize: "2", sort: "LastUpdatePostDate:desc",
     fields: "NCTId,BriefTitle,LastUpdatePostDate,OverallStatus",
