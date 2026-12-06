@@ -1,0 +1,50 @@
+name: Actualizar y publicar
+
+on:
+  schedule:
+    - cron: "15 * * * *"   # cada hora: recoge las novedades y publica la web
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Recoger avances de la semana
+        if: github.event_name != 'push'
+        run: node scripts/fetch-week.mjs
+      - name: Guardar datos
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "madrid-twin-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/week.json
+          git diff --cached --quiet || git commit -m "Avances $(date -u +'%F %H:%M') UTC"
+          git push
+      - name: Preparar la web
+        run: |
+          mkdir _site
+          cp -r index.html assets data .nojekyll _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
