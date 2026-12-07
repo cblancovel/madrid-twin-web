@@ -33,11 +33,12 @@ jobs:
           node scripts/fetch-week.mjs
           node scripts/fetch-data.mjs || echo "datos: fallo parcial"
           node scripts/quotes.mjs || true
+          node scripts/fetch-centros.mjs || true
       - name: Guardar datos
         run: |
           git config user.name "madrid-twin-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/week.json data/extra.json data/cima-labs.json data/quotes.json
+          git add data/week.json data/extra.json data/cima-labs.json data/quotes.json data/centros.json
           git diff --cached --quiet || git commit -m "Avances $(date -u +'%F %H:%M') UTC"
           for i in 1 2 3; do git pull --rebase -q -X ours && git push && break; sleep 5; done
       - name: Preparar la web

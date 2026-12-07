@@ -70,6 +70,26 @@
   #newsBtn { position: absolute; top: 108px; left: 16px; z-index: 5; padding: 7px 11px; font-size: 11px; color: var(--mut); letter-spacing: .08em; display: flex; align-items: center; gap: 7px; }
   #newsBtn .badge { background: #ff3b5c; color: #fff; font-size: 9.5px; font-weight: 700; border-radius: 999px; padding: 1px 6px; letter-spacing: 0; }
   #newsBtn .badge:empty { display: none; }
+  #netBtn { position: absolute; top: 146px; left: 16px; z-index: 5; padding: 7px 11px; font-size: 11px; color: var(--mut); letter-spacing: .08em; }
+  #netBtn:hover, #netBtn.on { color: var(--txt); }
+  #netPanel { position: absolute; top: 184px; left: 16px; z-index: 7; width: 290px; padding: 10px 8px 8px; display: none; font-size: 11.5px; }
+  #netPanel.open { display: block; }
+  #netPanel .ttl { font-size: 9.5px; letter-spacing: .14em; color: var(--mut); font-weight: 600; padding: 0 6px 6px; }
+  #netPanel .cr { display: flex; align-items: center; gap: 8px; width: 100%; padding: 6px; border-radius: 6px; text-align: left; color: var(--txt); }
+  #netPanel .cr:hover { background: rgba(255,255,255,.05); }
+  #netPanel .cr i { width: 9px; height: 9px; border-radius: 50%; flex: none; box-shadow: 0 0 0 2px rgba(9,12,22,.9); }
+  #netPanel .cr b { margin-left: auto; font-family: "JetBrains Mono", monospace; font-weight: 500; font-size: 10.5px; color: var(--mut); }
+  #netPanel .cr.off { opacity: .35; }
+  #netPanel .src { font-size: 9.5px; color: #6f7894; padding: 6px 6px 0; }
+  #card .kv { padding: 8px 6px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.45; }
+  #card .kv > span { display: block; font-size: 9.5px; letter-spacing: .14em; color: var(--mut); font-weight: 600; margin-bottom: 2px; }
+  #card .clamp { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+  #card .clamp.full { -webkit-line-clamp: unset; }
+  #card .links { display: flex; gap: 16px; padding: 4px 6px 0; }
+  #dir h4.ctog { cursor: pointer; display: flex; align-items: center; gap: 7px; }
+  #dir h4.ctog i { width: 8px; height: 8px; border-radius: 50%; }
+  #dir h4.ctog:hover { color: var(--txt); }
+  .deck-tooltip { font: 11.5px Inter, system-ui, sans-serif !important; }
   #bulletin { position: absolute; top: 0; right: 0; bottom: 0; width: 380px; max-width: 100%; z-index: 8; border-radius: 14px 0 0 14px; transform: translateX(105%); transition: transform .35s cubic-bezier(.3,.9,.3,1); display: flex; flex-direction: column; }
   #bulletin.open { transform: none; }
   #bulletin header { display: flex; align-items: center; justify-content: space-between; padding: 18px 18px 6px; font-size: 11px; letter-spacing: .16em; font-weight: 600; }
@@ -207,6 +227,8 @@
 </div>
 <button id="dirBtn" class="glass">☰ DIRECTORIO</button>
 <button id="newsBtn" class="glass">◉ BOLETÍN <span class="badge" id="nbadge"></span></button>
+<button id="netBtn" class="glass">◎ RED ASISTENCIAL</button>
+<div id="netPanel" class="glass"></div>
 <aside id="bulletin" class="glass">
   <header><span>BOLETÍN · EN DIRECTO</span><button id="bClose" aria-label="Cerrar">×</button></header>
   <div class="sub" id="bsub">Lo último de las sedes, de más reciente a menos.</div>
@@ -412,7 +434,9 @@ map.once("style.load", () => {
 
   map.setLight({ anchor: "map", color: "#d6defc", intensity: 0.6, position: [1.3, 210, 40] });
 
-  overlay = new deck.MapboxOverlay({ interleaved: true, layers: [] });
+  overlay = new deck.MapboxOverlay({ interleaved: true, layers: [],
+    getTooltip: ({ layer, object }) => layer?.id === "centros" && object ? { html: `<b>${esc(object.n)}</b><br><span style="opacity:.7">${esc(CCAT[object.c].one)} · ${esc(object.d)}</span>`,
+      style: { background: "rgba(9,12,22,.94)", color: "#eef2fc", border: "1px solid rgba(150,175,255,.25)", borderRadius: "8px", padding: "6px 9px", fontSize: "11.5px", maxWidth: "260px" } } : null });
   map.addControl(overlay);
   start();
 });
@@ -422,6 +446,68 @@ map.once("style.load", () => {
    ============================================================ */
 let seenUrls = null, freshUrls = new Set(), unread = 0, bKind = "";
 let EXTRA = null, QUOTES = null;
+/* ---------- Red asistencial (Ayuntamiento de Madrid · datos abiertos) ---------- */
+const CCAT = {
+  primaria:       { rgb: [94, 234, 212],  hex: "#5eead4", label: "Centros de salud",            one: "centro de salud" },
+  especialidades: { rgb: [147, 197, 253], hex: "#93c5fd", label: "Centros de especialidades",   one: "especialidades" },
+  mental:         { rgb: [249, 168, 212], hex: "#f9a8d4", label: "Salud mental",                one: "salud mental" },
+  adicciones:     { rgb: [253, 186, 116], hex: "#fdba74", label: "Adicciones",                  one: "adicciones" },
+  publica:        { rgb: [253, 230, 138], hex: "#fde68a", label: "Salud pública y prevención",  one: "salud pública" },
+  exterior:       { rgb: [196, 181, 253], hex: "#c4b5fd", label: "Sanidad exterior · vacunación internacional", one: "sanidad exterior" },
+};
+let CENTROS = [], centData = [], selCentro = null;
+const centOn = new Set(Object.keys(CCAT));
+const NO_DATA = [];
+async function loadCentros() {
+  try { CENTROS = (await (await fetch("data/centros.json")).json()).centros || []; } catch (e) {}
+  centData = CENTROS.filter((c) => centOn.has(c.c));
+  renderNet(); renderDir(document.getElementById("q").value);
+}
+function renderNet() {
+  const el = document.getElementById("netPanel");
+  el.innerHTML = `<div class="ttl">RED ASISTENCIAL · CIUDAD DE MADRID</div>` + Object.entries(CCAT).map(([k, K]) =>
+    `<button class="cr${centOn.has(k) ? "" : " off"}" data-k="${k}"><i style="background:${K.hex}"></i>${K.label}<b>${CENTROS.filter((c) => c.c === k).length}</b></button>`).join("")
+    + `<div class="src">Pincha un punto del mapa para ver su ficha · Ayuntamiento de Madrid, datos abiertos</div>`;
+  el.querySelectorAll(".cr").forEach((b) => (b.onclick = () => {
+    const k = b.dataset.k; centOn.has(k) ? centOn.delete(k) : centOn.add(k);
+    centData = CENTROS.filter((c) => centOn.has(c.c)); renderNet();
+  }));
+  document.getElementById("netBtn").classList.toggle("on", centOn.size > 0);
+}
+function nearestHospital(c) {
+  let best = null, bd = 1e12;
+  for (const h of SEDES) if (h.type === "hospital") { const d = dist([c.lng, c.lat], [h.lng, h.lat]); if (d < bd) { bd = d; best = h; } }
+  return best && { h: best, km: bd / 1000 };
+}
+function openCentro(c) {
+  selCentro = c; setActive(null);
+  map.flyTo({ center: [c.lng, c.lat], zoom: Math.max(map.getZoom(), 16.2), pitch: 60, offset: sideOffset(), duration: 2200, essential: true });
+  centroCard(c);
+  document.getElementById("drawer").classList.remove("open");
+  document.getElementById("netPanel").classList.remove("open");
+}
+function centroCard(c) {
+  cardSede = null;
+  const K = CCAT[c.c], nh = c.c === "primaria" && nearestHospital(c);
+  const sched = c.h && !/siguiente enlace/i.test(c.h) ? c.h : "";
+  card.style.setProperty("--c", K.hex);
+  card.innerHTML = `<div class="who"><span class="ico" style="background:${K.hex}">+</span>${esc(c.n.toUpperCase())}<button class="x" id="cx" aria-label="Cerrar">×</button></div>
+    <div class="area">${esc(c.d)}${c.b ? " · " + esc(c.b) : ""} · ${K.one}</div>
+    <div class="list">
+      <div class="kv"><span>DIRECCIÓN</span>${esc(c.a)}</div>
+      <div class="kv"><span>HORARIO</span>${sched ? esc(sched) : "Consultar en la ficha oficial"}</div>
+      ${nh ? `<div class="kv"><span>HOSPITAL MÁS CERCANO</span><a href="#" data-sede="${nh.h.id}" style="color:var(--txt)">${esc(nh.h.name)}</a> · ${num(nh.km, 1)} km</div>` : ""}
+      ${c.s ? `<div class="kv"><span>SERVICIOS</span><div class="clamp" title="Pincha para ver todo">${esc(c.s)}</div></div>` : ""}
+      ${c.x ? `<div class="kv"><span>INFORMACIÓN</span><div class="clamp" title="Pincha para ver todo">${esc(c.x)}</div></div>` : ""}
+      <div class="links">${c.u ? `<a class="go" href="${esc(c.u)}" target="_blank" rel="noopener">Ficha oficial →</a>` : ""}<a class="go" href="https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lng}" target="_blank" rel="noopener">Cómo llegar →</a></div>
+      <div class="note">Ayuntamiento de Madrid · datos abiertos (Centros de atención médica)</div>
+    </div>`;
+  card.classList.add("show");
+  card.querySelectorAll(".clamp").forEach((el) => (el.onclick = () => el.classList.toggle("full")));
+  card.querySelector("[data-sede]")?.addEventListener("click", (e) => { e.preventDefault(); selCentro = null; openSede(e.target.dataset.sede); });
+  document.getElementById("cx").onclick = () => { card.classList.remove("show"); selCentro = null; };
+}
+document.getElementById("netBtn").onclick = () => document.getElementById("netPanel").classList.toggle("open");
 async function loadExtra() {
   try { EXTRA = await (await fetch("data/extra.json", { cache: "no-cache" })).json(); } catch (e) {}
   refreshCard();
@@ -816,6 +902,13 @@ function frame(dt) {
     new deck.ScatterplotLayer({ id: "pulse", data: active ? [active] : [], getPosition: (s) => [s.lng, s.lat], filled: false, stroked: true,
       getRadius: 60 + pulse * 380, getLineColor: (s) => [...TYPES[s.type].rgb, 255 * (1 - pulse)], lineWidthMinPixels: 2,
       updateTriggers: { getRadius: T, getLineColor: T } }),
+    new deck.ScatterplotLayer({ id: "centros", data: map.getZoom() >= 12 ? centData : NO_DATA, getPosition: (c) => [c.lng, c.lat],
+      getRadius: 14, radiusMinPixels: 3, radiusMaxPixels: 6.5, getFillColor: (c) => [...CCAT[c.c].rgb, 215], stroked: true,
+      getLineColor: [9, 12, 22, 230], lineWidthMinPixels: 1.2, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 230],
+      onClick: (info) => { if (info.object) { setMode("manual"); openCentro(info.object); return true; } } }),
+    new deck.ScatterplotLayer({ id: "centro-sel", data: selCentro ? [selCentro] : NO_DATA, getPosition: (c) => [c.lng, c.lat], filled: false, stroked: true,
+      getRadius: 20 + pulse * 140, getLineColor: (c) => [...CCAT[c.c].rgb, 255 * (1 - pulse)], lineWidthMinPixels: 2,
+      updateTriggers: { getRadius: T, getLineColor: T } }),
     new deck.ScatterplotLayer({ id: "cars", data: carData, getPosition: (d) => d.p, getFillColor: (d) => [...d.c, d.a],
       getRadius: 3.2, radiusMinPixels: 1.6, radiusMaxPixels: 4.4, updateTriggers: { getPosition: T } }),
     new deck.PathLayer({ id: "trails", data: planeData, getPath: (d) => d.trail, getColor: [255, 255, 255, 70], getWidth: 1.5, widthUnits: "pixels",
@@ -941,7 +1034,7 @@ function setMode(m) {
   document.querySelectorAll("#mode button").forEach((b) => b.classList.toggle("on", b.dataset.m === m));
   autoToken++;
   map.stop();
-  card.classList.remove("show"); cardSede = null;
+  card.classList.remove("show"); cardSede = null; selCentro = null;
   if (m === "auto") runAuto(); else setActive(null);
 }
 document.querySelectorAll("#mode button").forEach((b) => (b.onclick = () => setMode(b.dataset.m)));
@@ -1003,7 +1096,7 @@ async function runAuto() {
 
 function openSede(id) {
   const s = SEDES.find((x) => x.id === id); if (!s) return;
-  cardTab = "nov";
+  cardTab = "nov"; selCentro = null;
   setActive(id);
   map.flyTo({ center: [s.lng, s.lat], zoom: 16.4, pitch: 62, bearing: -15 + Math.random() * 30, offset: sideOffset(), duration: 2800, essential: true });
   sedeCard(s);
@@ -1014,6 +1107,7 @@ function openSede(id) {
 /* ============================================================
    DIRECTORIO
    ============================================================ */
+const dirOpen = new Set();
 function renderDir(q = "") {
   const qq = q.trim().toLowerCase();
   const group = (type) => {
@@ -1023,8 +1117,20 @@ function renderDir(q = "") {
     return rows ? `<h4>${T.plural}</h4>${rows}` : "";
   };
   const dir = document.getElementById("dir");
-  dir.innerHTML = ["hospital", "pharma", "tecnologica", "institucion", "universidad", "medio"].map(group).join("") || '<div class="a" style="padding:10px">Sin resultados</div>';
-  dir.querySelectorAll(".row").forEach((r) => (r.onclick = () => { setMode("manual"); openSede(r.dataset.id); }));
+  const cgroup = (k) => {
+    const K = CCAT[k], all = CENTROS.filter((c) => c.c === k);
+    const hit = all.filter((c) => !qq || (c.n + " " + c.d + " " + c.b + " " + c.a).toLowerCase().includes(qq));
+    if (!hit.length) return "";
+    const open = qq || dirOpen.has(k);
+    return `<h4 class="ctog" data-c="${k}"><i style="background:${K.hex}"></i>${K.label.toUpperCase()} · ${hit.length} ${open ? "▾" : "▸"}</h4>`
+      + (open ? hit.slice(0, 60).map((c) => `<div class="row" data-cid="${c.id}"><span class="d" style="background:${K.hex}"></span><div><div class="n">${esc(c.n)}</div><div class="a">${esc(c.d)}${c.b ? " · " + esc(c.b) : ""}</div></div></div>`).join("") : "");
+  };
+  const sedesHTML = ["hospital", "pharma", "tecnologica", "institucion", "universidad", "medio"].map(group).join("");
+  const redHTML = Object.keys(CCAT).map(cgroup).join("");
+  dir.innerHTML = (sedesHTML + (redHTML ? `<h4 style="margin-top:22px;color:var(--txt)">RED ASISTENCIAL</h4>` + redHTML : "")) || '<div class="a" style="padding:10px">Sin resultados</div>';
+  dir.querySelectorAll(".row[data-id]").forEach((r) => (r.onclick = () => { setMode("manual"); openSede(r.dataset.id); }));
+  dir.querySelectorAll(".row[data-cid]").forEach((r) => (r.onclick = () => { setMode("manual"); openCentro(CENTROS.find((c) => c.id === r.dataset.cid)); }));
+  dir.querySelectorAll("h4.ctog").forEach((h) => (h.onclick = () => { const k = h.dataset.c; dirOpen.has(k) ? dirOpen.delete(k) : dirOpen.add(k); renderDir(q); }));
 }
 const bulletinEl = document.getElementById("bulletin");
 function renderBulletin() {
@@ -1070,7 +1176,7 @@ async function start() {
   addMarkers();
   renderDir();
   await loadWeek(true);
-  loadTraffic(); loadExtra(); loadQuotes();
+  loadTraffic(); loadExtra(); loadQuotes(); loadCentros();
   let started = false;
   const go = () => {
     if (started) return; started = true;
