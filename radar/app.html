@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Radar · Panel del cliente</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0a0e18; --panel:#10162a; --line:rgba(150,175,255,.14); --txt:#eef2fc; --mut:#8d97b5; --acc:#3fdcff; --alta:#ff5c6c; --media:#ffc94d; --baja:#8d97b5; --ok:#5eead4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:14px/1.45 Inter,system-ui,sans-serif; }
+  a { color:var(--acc); }
+  header { display:flex; align-items:center; gap:18px; padding:16px 28px; border-bottom:1px solid var(--line); position:sticky; top:0; background:rgba(10,14,24,.92); backdrop-filter:blur(8px); z-index:5; }
+  .brand { font:600 11px JetBrains Mono,monospace; letter-spacing:.2em; color:var(--mut); }
+  .brand b { color:var(--acc); }
+  .client { font-weight:700; }
+  nav { display:flex; gap:4px; margin-left:auto; }
+  nav button { background:none; border:1px solid transparent; color:var(--mut); font:600 12px JetBrains Mono,monospace; letter-spacing:.1em; padding:8px 14px; border-radius:8px; cursor:pointer; }
+  nav button.on { color:var(--txt); border-color:var(--line); background:var(--panel); }
+  nav .n { color:var(--alta); margin-left:4px; }
+  main { max-width:1180px; margin:0 auto; padding:24px 28px 60px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .chip { border:1px solid var(--line); background:var(--panel); color:var(--mut); border-radius:999px; padding:6px 13px; font-weight:600; font-size:12.5px; cursor:pointer; }
+  .chip.on { color:#0a0e18; background:var(--acc); border-color:var(--acc); }
+  .search { display:flex; gap:8px; margin-left:auto; }
+  .search input { background:var(--panel); border:1px solid var(--line); color:var(--txt); border-radius:8px; padding:8px 12px; width:260px; font:inherit; }
+  .search button { background:var(--acc); color:#04101a; border:0; border-radius:8px; padding:8px 14px; font-weight:700; cursor:pointer; }
+  .meta { color:var(--mut); font-size:12.5px; margin:14px 0 18px; }
+  .meta b { color:var(--txt); }
+  .c { display:grid; grid-template-columns:34px 1.6fr 1.2fr 70px 80px 90px 1.3fr; gap:12px; align-items:center; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:var(--panel); margin-bottom:8px; cursor:pointer; }
+  .c.hd { background:none; border:0; cursor:default; color:var(--mut); font:600 10.5px JetBrains Mono,monospace; letter-spacing:.08em; text-transform:uppercase; padding:0 14px 4px; }
+  .rk { font:600 13px JetBrains Mono,monospace; color:var(--mut); }
+  .nm { font-weight:700; }
+  .nm small { display:block; font-weight:500; color:var(--mut); font-size:11.5px; }
+  .tag { display:inline-block; font:600 9.5px JetBrains Mono,monospace; letter-spacing:.06em; color:var(--acc); border:1px solid rgba(63,220,255,.35); border-radius:4px; padding:0 4px; margin-left:6px; vertical-align:2px; }
+  .bar { display:flex; height:8px; border-radius:4px; overflow:hidden; background:rgba(255,255,255,.06); }
+  .bar i { display:block; height:100%; }
+  .sc { font:800 18px Inter; color:var(--acc); text-align:right; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  .num small { color:var(--mut); display:block; font-size:11px; }
+  .pi { color:var(--mut); font-size:12.5px; }
+  .det { grid-column:1/-1; display:none; border-top:1px dashed var(--line); padding-top:10px; margin-top:4px; font-size:12.5px; }
+  .c.open .det { display:block; }
+  .det .tr { display:flex; gap:10px; padding:3px 0; }
+  .det .tr code { color:var(--mut); font:500 11.5px JetBrains Mono,monospace; min-width:104px; }
+  .legend { display:flex; gap:14px; font-size:11.5px; color:var(--mut); margin-top:8px; }
+  .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:5px; vertical-align:-1px; }
+  .al { border:1px solid var(--line); border-left:3px solid var(--baja); background:var(--panel); border-radius:10px; padding:12px 16px; margin-bottom:8px; }
+  .al.alta { border-left-color:var(--alta); } .al.media { border-left-color:var(--media); }
+  .al .k { font:600 10.5px JetBrains Mono,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--mut); }
+  .al.alta .k { color:var(--alta); } .al.media .k { color:var(--media); }
+  .al .t { font-weight:650; margin:3px 0; }
+  .al .t a { color:var(--txt); text-decoration:none; } .al .t a:hover { text-decoration:underline; }
+  .al .d { color:var(--mut); font-size:12.5px; }
+  iframe { width:100%; height:calc(100vh - 130px); border:1px solid var(--line); border-radius:12px; background:#f6f7fb; }
+  .empty { color:var(--mut); padding:40px; text-align:center; border:1px dashed var(--line); border-radius:12px; }
+  .spin { display:inline-block; width:12px; height:12px; border:2px solid var(--line); border-top-color:var(--acc); border-radius:50%; animation:s 1s linear infinite; vertical-align:-2px; margin-right:6px; }
+  @keyframes s { to { transform:rotate(360deg); } }
+  #login { position:fixed; inset:0; z-index:20; display:grid; place-items:center; background:radial-gradient(800px 500px at 70% -10%, rgba(63,220,255,.12), transparent 60%), var(--bg); }
+  #login[hidden] { display:none; }
+  #login form { width:min(420px,92vw); background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:32px; }
+  #login h1 { font-size:24px; margin:10px 0 6px; letter-spacing:-.02em; }
+  #login p { color:var(--mut); margin:0 0 20px; font-size:14px; }
+  #login input { width:100%; background:#0b1122; border:1px solid var(--line); color:var(--txt); border-radius:10px; padding:13px 14px; font:600 17px "JetBrains Mono",monospace; letter-spacing:.06em; text-transform:uppercase; }
+  #login input:focus { outline:2px solid rgba(63,220,255,.45); border-color:transparent; }
+  #login button { width:100%; margin-top:12px; background:var(--acc); color:#04101a; border:0; border-radius:10px; padding:13px; font-weight:700; font-size:15px; cursor:pointer; }
+  #login .e { color:var(--alta); font-size:13px; min-height:1.2em; margin-top:10px; }
+  #login .rem { display:flex; gap:8px; align-items:center; color:var(--mut); font-size:13px; margin-top:12px; }
+  #login .alt { margin-top:18px; font-size:13px; color:var(--mut); }
+  .out { background:none; border:1px solid var(--line); color:var(--mut); border-radius:8px; padding:7px 10px; font:600 11px "JetBrains Mono",monospace; cursor:pointer; margin-left:8px; }
+  @media (max-width:900px) { .c { grid-template-columns:28px 1fr 60px; } .c > :nth-child(n+4):not(.det):not(.sc) { display:none; } .search { margin-left:0; width:100%; } .search input { flex:1; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><b>◉ RADAR</b> · EPISTEMAI</div>
+  <div class="client" id="client">…</div>
+  <nav>
+    <button data-v="centros" class="on">SELECCIÓN DE CENTROS</button>
+    <button data-v="alertas">ALERTAS<span class="n" id="nAlta"></span></button>
+    <button data-v="resumen">RESUMEN SEMANAL</button>
+    <button class="out" id="salir" title="Cerrar sesión">SALIR</button>
+  </nav>
+</header>
+<main id="view"></main>
+<div id="login" hidden>
+  <form id="lf" autocomplete="off">
+    <div class="brand"><b>◉ RADAR</b> · EPISTEMAI</div>
+    <h1>Acceso de clientes</h1>
+    <p>Introduce el código de acceso que te hemos enviado.</p>
+    <input name="k" placeholder="RADAR-XXXX-XXXX-XXXX" aria-label="Código de acceso" spellcheck="false" required>
+    <label class="rem"><input type="checkbox" name="r" checked style="width:auto"> Recordar en este dispositivo</label>
+    <button>Entrar</button>
+    <div class="e" id="le" role="alert"></div>
+    <div class="alt">¿No tienes código? <a href="./">Solicita acceso</a></div>
+  </form>
+</div>
+
+<script type="module">
+import { siteSelection } from "./engine/core.mjs";
+import { fileId, open } from "./engine/vault.mjs";
+
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[m]);
+const fmt = (d) => d ? new Date(d).toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" }) : "";
+
+/* ---------- Acceso por código ---------- */
+const CDIR = location.pathname.includes("/radar/") && /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? "pub/c/" : "c/";
+async function unlock(code) {
+  const r = await fetch(CDIR + (await fileId(code)) + ".json", { cache: "no-store" });
+  if (!r.ok) throw new Error("codigo");
+  return open(code, await r.json());
+}
+let DATA = null;
+const saved = localStorage.getItem("radarCode") || sessionStorage.getItem("radarCode");
+if (saved) { try { DATA = await unlock(saved); } catch { localStorage.removeItem("radarCode"); sessionStorage.removeItem("radarCode"); } }
+if (!DATA) DATA = await new Promise((done) => {
+  const L = document.getElementById("login"), F = document.getElementById("lf"), E = document.getElementById("le");
+  L.hidden = false; F.k.focus();
+  F.onsubmit = async (e) => {
+    e.preventDefault(); E.textContent = ""; const code = F.k.value.trim();
+    const btn = F.querySelector("button"); btn.disabled = true; btn.textContent = "Comprobando…";
+    try {
+      const d = await unlock(code);
+      (F.r.checked ? localStorage : sessionStorage).setItem("radarCode", code);
+      L.hidden = true; done(d);
+    } catch { E.textContent = "Código no válido o sin acceso activo."; btn.disabled = false; btn.textContent = "Entrar"; }
+  };
+});
+document.getElementById("salir").onclick = () => { localStorage.removeItem("radarCode"); sessionStorage.removeItem("radarCode"); location.reload(); };
+
+const client = DATA.cliente, SITES = DATA.sites;
+document.getElementById("client").textContent = client?.nombre || "";
+document.title = `Radar · ${client?.nombre || "Panel"}`;
+const ALERTS = DATA.alerts || [];
+const nA = ALERTS.filter((a) => a.nivel === "alta").length;
+document.getElementById("nAlta").textContent = nA ? ` ${nA}` : "";
+
+const areas = SITES?.areas || [];
+let cur = 0, live = null, alFilter = "todas";
+const PARTS = [["industria", "#3fdcff", "Industria"], ["experiencia", "#8b7bff", "Volumen"], ["fasesTempranas", "#ff5ccf", "Fases tempranas"], ["disponibilidad", "#5eead4", "Disponibilidad"]];
+const W = { industria: .45, experiencia: .25, fasesTempranas: .15, disponibilidad: .15 };
+
+function centros() {
+  const a = live || areas[cur];
+  const chips = areas.map((x, i) => `<button class="chip ${!live && i === cur ? "on" : ""}" data-a="${i}">${esc(x.nombre)}</button>`).join("") + (live ? `<button class="chip on">${esc(live.nombre)}</button>` : "");
+  let body = "";
+  if (!a) body = `<div class="empty">Aún no hay áreas analizadas para este cliente.</div>`;
+  else body = `
+    <div class="meta"><b>${a.totalEnsayos}</b> ensayos con centros en la Comunidad de Madrid desde ${a.since.slice(0, 4)} · ${a.centros.length} centros con actividad
+      ${a.sitiosAnonimos ? ` · ${a.sitiosAnonimos} participaciones en centros que el promotor no identifica` : ""} · actualizado ${fmt(a.generated)}
+      <div class="legend">${PARTS.map(([k, c, l]) => `<span><i style="background:${c}"></i>${l} (${W[k] * 100}%)</span>`).join("")}</div></div>
+    <div class="c hd"><span>#</span><span>Centro</span><span>Puntuación</span><span style="text-align:right">0–100</span><span style="text-align:right">Ensayos</span><span style="text-align:right">Reclutando</span><span>Investigador/a principal</span></div>
+    ${a.centros.slice(0, 25).map((c, i) => `
+    <div class="c">
+      <span class="rk">${String(i + 1).padStart(2, "0")}</span>
+      <span class="nm">${esc(c.name)}${c.sede ? '<span class="tag">GEMELO</span>' : ""}<small>${esc(c.topSponsors.slice(0, 2).map((s) => s.n).join(" · "))}</small></span>
+      <span class="bar">${PARTS.map(([k, col]) => `<i style="width:${(c.parts[k] * W[k] * 100).toFixed(1)}%;background:${col}"></i>`).join("")}</span>
+      <span class="sc">${c.score}</span>
+      <span class="num">${c.n}<small>${c.ind} industria</small></span>
+      <span class="num">${c.act}<small>${c.actComp ? c.actComp + " competencia" : "&nbsp;"}</small></span>
+      <span class="pi">${esc(c.investigadores.map((p) => p.n).join(", ") || "—")}</span>
+      <div class="det">
+        ${c.listaEspera ? `<div style="margin-bottom:8px;color:var(--mut)">Volumen asistencial (${c.listaEspera.year}): <b style="color:var(--txt)">${(c.listaEspera.consultas ?? 0).toLocaleString("es-ES")}</b> pacientes en espera de consulta · <b style="color:var(--txt)">${(c.listaEspera.quirurgica ?? 0).toLocaleString("es-ES")}</b> de cirugía</div>` : ""}
+        <div style="margin-bottom:6px;color:var(--mut)">Promotores más frecuentes: ${esc(c.topSponsors.map((s) => `${s.n} (${s.k})`).join(" · "))} · ${c.early} en fases tempranas</div>
+        ${c.recent.map((t) => `<div class="tr"><code>${esc(t.id)}</code><span><a href="https://clinicaltrials.gov/study/${esc(t.id)}" target="_blank" rel="noopener">${esc(t.title)}</a> <span style="color:var(--mut)">· ${esc(t.phase || "")} · ${esc(t.sponsor)} · ${esc(t.start)}</span></span></div>`).join("")}
+      </div>
+    </div>`).join("")}`;
+  view.innerHTML = `<div class="row">${chips}
+    <form class="search" id="q"><input name="q" placeholder="Otra área (en inglés): p. ej. psoriasis, obesity…" autocomplete="off"><button>Analizar</button></form></div>${body}`;
+  view.querySelectorAll("[data-a]").forEach((b) => (b.onclick = () => { cur = +b.dataset.a; live = null; centros(); }));
+  view.querySelectorAll(".c:not(.hd)").forEach((r) => (r.onclick = (e) => { if (!e.target.closest("a")) r.classList.toggle("open"); }));
+  document.getElementById("q").onsubmit = async (e) => {
+    e.preventDefault();
+    const q = e.target.q.value.trim(); if (!q) return;
+    view.querySelector(".meta, .empty")?.insertAdjacentHTML("beforebegin", `<div class="meta"><span class="spin"></span>Analizando ensayos de «${esc(q)}» en Madrid…</div>`);
+    try { live = { nombre: q, ...(await siteSelection({ cond: q, competitors: client?.competidores || [] })) }; }
+    catch (err) { alert("No se pudo consultar ClinicalTrials.gov: " + err.message); }
+    centros();
+  };
+}
+
+const TIPO = { "ensayo-nuevo": "Ensayo nuevo", "ensayo-estado": "Cambio de estado", "ensayo-centro": "Centro nuevo", "ensayo-cierra": "Ensayo cerrado", "suministro-nuevo": "Suministro", "suministro-resuelto": "Suministro resuelto", noticia: "Prensa", sistema: "Radar" };
+const FILTROS = { todas: () => true, alta: (a) => a.nivel === "alta", ensayos: (a) => a.tipo.startsWith("ensayo"), suministro: (a) => a.tipo.startsWith("suministro"), prensa: (a) => a.tipo === "noticia" };
+function alertas() {
+  const list = ALERTS.filter(FILTROS[alFilter]);
+  view.innerHTML = `<div class="row">${Object.keys(FILTROS).map((k) => `<button class="chip ${k === alFilter ? "on" : ""}" data-f="${k}">${k[0].toUpperCase() + k.slice(1)} (${ALERTS.filter(FILTROS[k]).length})</button>`).join("")}</div>
+    <div class="meta">Comprobado cada día contra ClinicalTrials.gov, AEMPS·CIMA y prensa. Las alertas de nivel alto llegan al momento por email o Slack.</div>
+    ${list.map((a) => `<div class="al ${a.nivel}"><div class="k">● ${TIPO[a.tipo] || a.tipo} · ${fmt(a.fecha || a.t)}</div>
+      <div class="t">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a>` : esc(a.titulo)}</div><div class="d">${esc(a.detalle)}</div></div>`).join("") || `<div class="empty">Sin alertas con este filtro.</div>`}`;
+  view.querySelectorAll("[data-f]").forEach((b) => (b.onclick = () => { alFilter = b.dataset.f; alertas(); }));
+}
+function resumen() {
+  if (!DATA.digest) { view.innerHTML = `<div class="empty">El primer resumen llega el próximo lunes.</div>`; return; }
+  const url = URL.createObjectURL(new Blob([DATA.digest], { type: "text/html" }));
+  view.innerHTML = `<div class="meta">El resumen de cada lunes. <a href="${url}" target="_blank">Abrir aparte ↗</a></div><iframe sandbox="allow-popups allow-popups-to-escape-sandbox" src="${url}"></iframe>`;
+}
+const V = { centros, alertas, resumen };
+const view = document.getElementById("view");
+document.querySelectorAll("nav button").forEach((b) => (b.onclick = () => {
+  document.querySelectorAll("nav button").forEach((x) => x.classList.toggle("on", x === b)); V[b.dataset.v]();
+}));
+centros();
+</script>
+</body>
+</html>

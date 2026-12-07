@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar biomédico Madrid · Solicitar acceso · EpistemAI</title>
+<meta name="description" content="Selección de centros para ensayos, alertas de competidores y desabastecimientos, y un resumen semanal del ecosistema biomédico de Madrid. Solicita acceso al piloto.">
+<meta property="og:title" content="Radar biomédico Madrid · EpistemAI">
+<meta property="og:description" content="Qué centros de Madrid elegir para tu ensayo, qué mueve tu competencia y qué medicamentos faltan. Cada día, con fuentes públicas y trazables.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0a0e18; --panel:#10162a; --panel2:#141b33; --line:rgba(150,175,255,.14); --txt:#eef2fc; --mut:#8d97b5; --acc:#3fdcff; --pink:#ff5ccf; --gold:#ffc94d; --ok:#5eead4; --alta:#ff5c6c; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.55 Inter,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  body::before { content:""; position:fixed; inset:0; z-index:-1; background:radial-gradient(900px 500px at 80% -10%, rgba(63,220,255,.13), transparent 60%), radial-gradient(700px 500px at -10% 30%, rgba(255,92,207,.08), transparent 60%); }
+  a { color:var(--acc); }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 28px; }
+  .mono { font-family:"JetBrains Mono",monospace; }
+  nav.top { display:flex; align-items:center; gap:16px; padding:22px 0; }
+  .logo { font:600 12px "JetBrains Mono",monospace; letter-spacing:.22em; color:var(--mut); text-decoration:none; }
+  .logo b { color:var(--acc); }
+  nav.top .sp { flex:1; }
+  nav.top a.l { color:var(--mut); text-decoration:none; font-size:14px; }
+  .btn { display:inline-block; background:var(--acc); color:#04101a; font-weight:700; text-decoration:none; border:0; border-radius:10px; padding:13px 22px; cursor:pointer; font-size:15px; }
+  .btn.ghost { background:none; color:var(--txt); border:1px solid var(--line); }
+  .hero { display:grid; grid-template-columns:1.05fr .95fr; gap:48px; align-items:center; padding:48px 0 30px; }
+  .eyebrow { font:600 12px "JetBrains Mono",monospace; letter-spacing:.16em; color:var(--acc); text-transform:uppercase; }
+  h1 { font-size:clamp(34px,4.6vw,54px); line-height:1.06; letter-spacing:-.025em; margin:14px 0 18px; font-weight:800; }
+  h1 em { font-style:normal; background:linear-gradient(90deg,var(--acc),var(--pink)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .lead { color:#c3cbe0; font-size:18px; max-width:540px; }
+  .cta { display:flex; gap:12px; margin-top:28px; flex-wrap:wrap; }
+  .live { display:flex; gap:28px; margin-top:34px; flex-wrap:wrap; }
+  .live div { min-width:120px; }
+  .live b { display:block; font-size:28px; font-weight:800; letter-spacing:-.02em; }
+  .live span { color:var(--mut); font-size:12.5px; }
+  .live .dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--ok); box-shadow:0 0 0 0 rgba(94,234,212,.6); animation:p 2s infinite; margin-right:6px; vertical-align:1px; }
+  @keyframes p { 70% { box-shadow:0 0 0 8px rgba(94,234,212,0); } 100% { box-shadow:0 0 0 0 rgba(94,234,212,0); } }
+  /* maqueta del panel */
+  .mock { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px; box-shadow:0 30px 80px rgba(0,0,0,.45); }
+  .mock .bar { display:flex; gap:6px; margin-bottom:14px; }
+  .mock .bar i { width:9px; height:9px; border-radius:50%; background:#2a3352; }
+  .mock .t { font:600 10.5px "JetBrains Mono",monospace; letter-spacing:.12em; color:var(--mut); margin-bottom:10px; }
+  .mrow { display:grid; grid-template-columns:22px 1fr 110px 34px; gap:10px; align-items:center; padding:9px 0; border-top:1px solid var(--line); font-size:13.5px; }
+  .mrow .r { color:var(--mut); font:600 11px "JetBrains Mono",monospace; }
+  .mrow .n small { display:block; color:var(--mut); font-size:11px; }
+  .mrow .b { height:7px; border-radius:4px; background:rgba(255,255,255,.06); overflow:hidden; display:flex; }
+  .mrow .b i { display:block; height:100%; }
+  .mrow .s { font-weight:800; color:var(--acc); text-align:right; }
+  .malert { margin-top:14px; border-left:3px solid var(--alta); background:var(--panel2); border-radius:8px; padding:10px 12px; font-size:13px; }
+  .malert .k { font:600 10px "JetBrains Mono",monospace; letter-spacing:.08em; color:var(--alta); }
+  section { padding:70px 0; }
+  h2 { font-size:clamp(26px,3vw,36px); letter-spacing:-.02em; line-height:1.15; margin:10px 0 14px; }
+  .sub { color:var(--mut); max-width:640px; }
+  .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:34px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:24px; }
+  .card .ic { width:38px; height:38px; border-radius:10px; display:grid; place-items:center; font:700 16px "JetBrains Mono",monospace; margin-bottom:14px; }
+  .card h3 { margin:0 0 8px; font-size:19px; }
+  .card p { color:#b6bfd6; margin:0 0 12px; font-size:15px; }
+  .card ul { margin:0; padding-left:18px; color:var(--mut); font-size:14px; }
+  .card li { margin:4px 0; }
+  .who { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:30px; }
+  .who div { border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .who b { display:block; margin-bottom:6px; }
+  .who span { color:var(--mut); font-size:14px; }
+  .src { display:flex; gap:10px; flex-wrap:wrap; margin-top:24px; }
+  .src span { border:1px solid var(--line); border-radius:999px; padding:6px 14px; color:#c3cbe0; font-size:13.5px; }
+  /* formulario */
+  .formwrap { display:grid; grid-template-columns:.85fr 1.15fr; gap:48px; align-items:start; }
+  form { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:28px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  label { display:block; font-size:13px; color:var(--mut); margin-bottom:14px; }
+  label > span { display:block; margin-bottom:6px; }
+  input[type=text], input[type=email], select, textarea { width:100%; background:#0b1122; border:1px solid var(--line); color:var(--txt); border-radius:10px; padding:11px 12px; font:inherit; font-size:15px; }
+  input:focus, select:focus, textarea:focus { outline:2px solid rgba(63,220,255,.45); border-color:transparent; }
+  textarea { min-height:84px; resize:vertical; }
+  fieldset { border:0; padding:0; margin:0 0 14px; }
+  legend { font-size:13px; color:var(--mut); margin-bottom:8px; }
+  .opts { display:flex; flex-wrap:wrap; gap:8px; }
+  .opts label { margin:0; }
+  .opts input { position:absolute; opacity:0; pointer-events:none; }
+  .opts span { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:7px 13px; color:#c3cbe0; font-size:13.5px; cursor:pointer; margin:0; }
+  .opts input:checked + span { background:rgba(63,220,255,.14); border-color:var(--acc); color:var(--txt); }
+  .opts input:focus-visible + span { outline:2px solid var(--acc); }
+  .consent { display:flex; gap:10px; align-items:flex-start; font-size:13px; color:var(--mut); margin:6px 0 18px; }
+  .consent input { margin-top:3px; accent-color:var(--acc); }
+  .hp { position:absolute; left:-9999px; }
+  .ok { display:none; text-align:center; padding:30px 10px; }
+  .ok b { display:block; font-size:22px; margin-bottom:8px; }
+  .err { color:var(--alta); font-size:13px; margin-top:10px; min-height:1em; }
+  .steps { margin:26px 0 0; padding:0; list-style:none; counter-reset:s; }
+  .steps li { counter-increment:s; position:relative; padding:0 0 18px 44px; color:#c3cbe0; }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:-2px; width:28px; height:28px; border-radius:50%; border:1px solid var(--line); display:grid; place-items:center; font:600 12px "JetBrains Mono",monospace; color:var(--acc); }
+  .steps b { color:var(--txt); }
+  details { border-top:1px solid var(--line); padding:16px 0; }
+  details summary { cursor:pointer; font-weight:600; list-style:none; }
+  details summary::after { content:"+"; float:right; color:var(--mut); }
+  details[open] summary::after { content:"–"; }
+  details p { color:var(--mut); margin:10px 0 0; }
+  footer { border-top:1px solid var(--line); padding:30px 0 50px; color:var(--mut); font-size:13px; }
+  @media (max-width:900px) {
+    .hero, .formwrap { grid-template-columns:1fr; }
+    .cards { grid-template-columns:1fr; }
+    .who { grid-template-columns:1fr 1fr; }
+    .grid2 { grid-template-columns:1fr; }
+    nav.top a.l { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="logo" href="#"><b>◉ RADAR</b> · EPISTEMAI</a>
+    <span class="sp"></span>
+    <a class="l" href="#producto">Producto</a>
+    <a class="l" href="#fuentes">Fuentes</a>
+    <a class="l" href="https://cblancovel.github.io/madrid-twin-web/" target="_blank" rel="noopener">Gemelo de Madrid ↗</a>
+    <a class="l" href="https://cblancovel.github.io/madrid-twin-web/radar/app.html">Acceso clientes</a>
+    <a class="btn" href="#acceso" style="padding:9px 16px;font-size:14px">Solicitar acceso</a>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <div class="eyebrow">Piloto · plazas limitadas</div>
+      <h1>Decide <em>antes que tu competencia</em> en el ecosistema biomédico de Madrid.</h1>
+      <p class="lead">Qué centros elegir para tu próximo ensayo, qué mueve cada competidor y qué medicamentos empiezan a faltar. Lo vigilamos cada día y te avisamos solo cuando importa.</p>
+      <div class="cta">
+        <a class="btn" href="#acceso">Solicitar acceso al piloto</a>
+        <a class="btn ghost" href="#producto">Ver qué incluye</a>
+      </div>
+      <div class="live" id="live" aria-live="polite">
+        <div><b id="kTrials">—</b><span><i class="dot"></i>ensayos reclutando ahora en Madrid</span></div>
+        <div><b id="kCima">—</b><span>problemas de suministro activos (AEMPS)</span></div>
+        <div><b id="kNew">—</b><span>nuevos esta semana</span></div>
+      </div>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <div class="t">SELECCIÓN DE CENTROS · CÁNCER DE PULMÓN</div>
+      <div class="mrow"><span class="r">01</span><span class="n">H. U. 12 de Octubre<small>154 ensayos · 119 reclutando</small></span><span class="b"><i style="width:44%;background:#3fdcff"></i><i style="width:25%;background:#8b7bff"></i><i style="width:14%;background:#ff5ccf"></i><i style="width:5%;background:#5eead4"></i></span><span class="s">88</span></div>
+      <div class="mrow"><span class="r">02</span><span class="n">H. U. Fundación Jiménez Díaz<small>113 ensayos · 83 reclutando</small></span><span class="b"><i style="width:42%;background:#3fdcff"></i><i style="width:23%;background:#8b7bff"></i><i style="width:13%;background:#ff5ccf"></i><i style="width:4%;background:#5eead4"></i></span><span class="s">82</span></div>
+      <div class="mrow"><span class="r">03</span><span class="n">HM Sanchinarro (CIOCC)<small>69 ensayos · 49 reclutando</small></span><span class="b"><i style="width:39%;background:#3fdcff"></i><i style="width:21%;background:#8b7bff"></i><i style="width:13%;background:#ff5ccf"></i><i style="width:5%;background:#5eead4"></i></span><span class="s">78</span></div>
+      <div class="mrow"><span class="r">04</span><span class="n">H. G. U. Gregorio Marañón<small>76 ensayos · 62 reclutando</small></span><span class="b"><i style="width:40%;background:#3fdcff"></i><i style="width:21%;background:#8b7bff"></i><i style="width:9%;background:#ff5ccf"></i><i style="width:4%;background:#5eead4"></i></span><span class="s">74</span></div>
+      <div class="malert"><div class="k">● ALERTA · SUMINISTRO</div>Nuevo problema de suministro de un principio activo que vigilas · previsto hasta mayo</div>
+    </div>
+  </header>
+</div>
+
+<section id="producto">
+  <div class="wrap">
+    <div class="eyebrow">Qué incluye</div>
+    <h2>Tres herramientas, un mismo radar.</h2>
+    <p class="sub">Configuramos contigo tus áreas terapéuticas, tus competidores y los principios activos que te importan. A partir de ahí, el Radar trabaja solo.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ic" style="background:rgba(63,220,255,.14);color:var(--acc)">◎</div>
+        <h3>Selección de centros</h3>
+        <p>Para cada área, el ranking de hospitales de la Comunidad de Madrid donde colocar un ensayo, con su porqué.</p>
+        <ul><li>Experiencia reciente con la industria y en fases tempranas</li><li>Investigadores principales más activos</li><li>Competencia por pacientes: cuántos ensayos ya reclutan allí</li><li>Volumen asistencial del hospital</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic" style="background:rgba(255,92,108,.14);color:var(--alta)">!</div>
+        <h3>Alertas</h3>
+        <p>Te avisamos al momento por email o Slack de lo que cambia, y nada más.</p>
+        <ul><li>Un competidor abre un ensayo en Madrid o empieza a reclutar</li><li>Un hospital se suma a un ensayo de tu área</li><li>Aparece o se resuelve un problema de suministro de un medicamento que vigilas</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic" style="background:rgba(255,201,77,.14);color:var(--gold)">≡</div>
+        <h3>Resumen semanal</h3>
+        <p>Cada lunes, una página con lo importante para tu equipo médico, de acceso al mercado y de operaciones clínicas.</p>
+        <ul><li>Lo que ha movido tu competencia</li><li>Centros recomendados por área</li><li>Suministro y prensa relevante</li></ul>
+      </div>
+    </div>
+
+    <div class="who">
+      <div><b>Farmacéuticas</b><span>Departamentos médicos, operaciones clínicas y acceso al mercado.</span></div>
+      <div><b>Medtech</b><span>Estudios clínicos, adopción hospitalaria y competencia.</span></div>
+      <div><b>CROs</b><span>Propuestas de centros más rápidas y mejor argumentadas.</span></div>
+      <div><b>Hospitales y fundaciones</b><span>Posicionamiento para atraer ensayos de industria.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="fuentes" style="padding-top:20px">
+  <div class="wrap">
+    <div class="eyebrow">Fuentes</div>
+    <h2>Todo trazable. Cada dato enlaza a su origen.</h2>
+    <p class="sub">El Radar cruza fuentes públicas oficiales que nadie tiene tiempo de vigilar a diario, y las convierte en decisiones. Es el mismo motor que mueve el <a href="https://cblancovel.github.io/madrid-twin-web/" target="_blank" rel="noopener">gemelo digital biomédico de Madrid</a>.</p>
+    <div class="src"><span>ClinicalTrials.gov</span><span>AEMPS · CIMA</span><span>Comunidad de Madrid · datos abiertos</span><span>Ayuntamiento de Madrid · datos abiertos</span><span>Europe PMC</span><span>Prensa general y sanitaria</span></div>
+  </div>
+</section>
+
+<section id="acceso">
+  <div class="wrap formwrap">
+    <div>
+      <div class="eyebrow">Piloto</div>
+      <h2>Solicita acceso.</h2>
+      <p class="sub">Estamos abriendo el piloto a un grupo reducido de compañías. Cuéntanos qué necesitas y te enseñamos el Radar con tus propias áreas y competidores.</p>
+      <ol class="steps">
+        <li><b>Rellenas el formulario</b> (1 minuto).</li>
+        <li><b>Te escribimos en 48 h</b> para una demo de 20 minutos con tus datos.</li>
+        <li><b>Configuramos tu Radar</b>: áreas, competidores y principios activos.</li>
+        <li><b>Lo usas 30 días</b> antes de decidir.</li>
+      </ol>
+      <p style="color:var(--mut);font-size:14px;margin:0 0 6px">¿Ya tienes código? <a href="https://cblancovel.github.io/madrid-twin-web/radar/app.html">Entra a tu Radar →</a></p>
+      <details><summary>¿Qué datos usáis?</summary><p>Solo fuentes públicas y oficiales. No usamos datos de pacientes ni información confidencial de nadie.</p></details>
+      <details><summary>¿Solo Madrid?</summary><p>El piloto cubre la Comunidad de Madrid. Si te interesa otra región o España entera, indícalo en el formulario.</p></details>
+      <details><summary>¿Cómo me llegan las alertas?</summary><p>Por email o en un canal de Slack o Teams. Tú eliges qué nivel de importancia te llega al momento y qué esperas al resumen del lunes.</p></details>
+    </div>
+
+    <form id="f" novalidate>
+      <div class="grid2">
+        <label><span>Nombre y apellidos *</span><input type="text" name="nombre" required autocomplete="name"></label>
+        <label><span>Email profesional *</span><input type="email" name="email" required autocomplete="email"></label>
+        <label><span>Empresa *</span><input type="text" name="empresa" required autocomplete="organization"></label>
+        <label><span>Cargo</span><input type="text" name="cargo" autocomplete="organization-title"></label>
+      </div>
+      <label><span>Tipo de organización *</span>
+        <select name="tipo" required>
+          <option value="">Elige una opción</option>
+          <option>Farmacéutica</option><option>Biotech</option><option>Tecnología sanitaria (medtech)</option><option>CRO</option>
+          <option>Hospital o fundación de investigación</option><option>Administración pública</option><option>Inversión / consultoría</option><option>Otra</option>
+        </select></label>
+      <fieldset>
+        <legend>¿Qué te interesa? *</legend>
+        <div class="opts">
+          <label><input type="checkbox" name="interes" value="Selección de centros"><span>Selección de centros</span></label>
+          <label><input type="checkbox" name="interes" value="Alertas de competencia"><span>Alertas de competencia</span></label>
+          <label><input type="checkbox" name="interes" value="Desabastecimientos"><span>Desabastecimientos</span></label>
+          <label><input type="checkbox" name="interes" value="Resumen semanal"><span>Resumen semanal</span></label>
+          <label><input type="checkbox" name="interes" value="Gemelo a medida"><span>Gemelo a medida para mi región o evento</span></label>
+        </div>
+      </fieldset>
+      <label><span>Áreas terapéuticas o productos</span><input type="text" name="areas" placeholder="p. ej. oncología de pulmón, alzheimer, diabetes…"></label>
+      <label><span>¿Algo más que debamos saber?</span><textarea name="mensaje"></textarea></label>
+      <input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" name="consent" required><span>Acepto que EpistemAI trate estos datos solo para responder a mi solicitud, según su <a href="#" id="privacy">política de privacidad</a>. *</span></label>
+      <button class="btn" type="submit" style="width:100%">Solicitar acceso</button>
+      <div class="err" id="err" role="alert"></div>
+      <div class="ok" id="ok"><b>¡Recibido!</b>Te escribiremos en menos de 48 horas.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© EpistemAI · BioBrains · Radar biomédico Madrid · Información orientativa elaborada a partir de fuentes públicas; verifica cada dato en su origen antes de actuar.</div>
+</footer>
+
+<script>
+/* ===== CONFIGURACIÓN =====
+   Las solicitudes llegan por email a `email`. Se prueban, por orden:
+   1. Web3Forms (fiable, gratis): pega aquí la clave que te envían al registrar el correo en web3forms.com
+   2. FormSubmit (sin registro; la primera vez manda un correo de activación)
+   3. Si ninguno responde, se abre el correo del visitante con la solicitud ya escrita.
+   privacy: URL de la política de privacidad de la web de EpistemAI. */
+const RADAR = {
+  email: "cblancovel@gmail.com",
+  web3formsKey: "",
+  privacy: "",
+};
+if (RADAR.privacy) document.getElementById("privacy").href = RADAR.privacy;
+
+// Cifras en directo (fuentes públicas)
+(async () => {
+  const fmt = (n) => Number(n).toLocaleString("es-ES");
+  try {
+    const j = await fetch("https://clinicaltrials.gov/api/v2/studies?query.locn=Madrid&filter.overallStatus=RECRUITING&countTotal=true&pageSize=1&fields=NCTId").then((r) => r.json());
+    if (j.totalCount) document.getElementById("kTrials").textContent = fmt(j.totalCount);
+  } catch {}
+  try {
+    const x = await fetch("https://raw.githubusercontent.com/cblancovel/madrid-twin-web/main/data/extra.json").then((r) => r.json());
+    if (x.aemps) { document.getElementById("kCima").textContent = fmt(x.aemps.total); document.getElementById("kNew").textContent = fmt(x.aemps.nuevos7); }
+  } catch {}
+})();
+
+// Envío del formulario
+const f = document.getElementById("f"), err = document.getElementById("err");
+f.addEventListener("submit", async (e) => {
+  e.preventDefault(); err.textContent = "";
+  const d = new FormData(f);
+  if (d.get("web")) return;                                     // bots
+  const data = {
+    nombre: d.get("nombre").trim(), email: d.get("email").trim(), empresa: d.get("empresa").trim(), cargo: d.get("cargo").trim(),
+    tipo: d.get("tipo"), interes: d.getAll("interes"), areas: d.get("areas").trim(), mensaje: d.get("mensaje").trim(),
+    origen: location.href, fecha: new Date().toISOString(),
+  };
+  const bad = !data.nombre ? "Indica tu nombre." : !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email) ? "Revisa el email." : !data.empresa ? "Indica tu empresa." :
+    !data.tipo ? "Elige el tipo de organización." : !data.interes.length ? "Marca al menos un interés." : !d.get("consent") ? "Necesitamos tu consentimiento para responderte." : "";
+  if (bad) { err.textContent = bad; return; }
+  const btn = f.querySelector("button"); btn.disabled = true; btn.textContent = "Enviando…";
+  try {
+    const subject = `Radar · solicitud de acceso · ${data.empresa} (${data.tipo})`;
+    const fields = {
+      Nombre: data.nombre, Email: data.email, Empresa: data.empresa, Cargo: data.cargo || "—", Tipo: data.tipo,
+      Interés: data.interes.join(", "), "Áreas": data.areas || "—", Mensaje: data.mensaje || "—", Origen: data.origen,
+    };
+    const post = async (url, body) => {
+      try {
+        const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body), signal: AbortSignal.timeout(12000) });
+        return r.ok && String((await r.json()).success) === "true";
+      } catch { return false; }
+    };
+    let ok = false;
+    if (RADAR.web3formsKey) ok = await post("https://api.web3forms.com/submit", { access_key: RADAR.web3formsKey, subject, from_name: "Radar EpistemAI", replyto: data.email, ...fields });
+    if (!ok) ok = await post(`https://formsubmit.co/ajax/${RADAR.email}`, { _subject: subject, _template: "table", _captcha: "false", _replyto: data.email, ...fields });
+    if (!ok) {
+      const body = Object.entries(fields).map(([k, v]) => `${k}: ${v}`).join("\n");
+      location.href = `mailto:${RADAR.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      document.getElementById("ok").innerHTML = "<b>Casi listo</b>Se ha abierto tu correo con la solicitud escrita: solo tienes que pulsar Enviar. Si no se abre, escríbenos a <a href=\"mailto:" + RADAR.email + "\">" + RADAR.email + "</a>.";
+    }
+    [...f.children].forEach((el) => el.id !== "ok" && (el.style.display = "none"));
+    document.getElementById("ok").style.display = "block";
+  } catch (x) {
+    err.textContent = "No se pudo enviar ahora mismo. Inténtalo de nuevo en unos minutos.";
+    console.warn("Radar:", x.message);
+    btn.disabled = false; btn.textContent = "Solicitar acceso";
+  }
+});
+</script>
+</body>
+</html>
