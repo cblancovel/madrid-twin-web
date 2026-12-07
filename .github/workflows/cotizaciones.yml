@@ -1,33 +1,50 @@
-name: Cotizaciones
+name: Motor
 
-# Cada 5 minutos en horario de mercado (Tokio → Nueva York): actualiza data/quotes.json.
-# La web lo lee directamente del repositorio, sin volver a publicarse.
+# Motor de la web: cada 5 minutos renueva las cotizaciones (data/quotes.json, que la web lee del
+# repositorio sin volver a publicarse) y, al cabo de ~55 minutos, lanza la actualización completa
+# (noticias, ensayos, listas de espera, CIMA, red asistencial) y se relanza a sí mismo.
+# Así no depende de los horarios programados de GitHub, que a menudo se retrasan o se saltan.
+# El "schedule" queda solo de respaldo por si la cadena se corta.
 on:
   schedule:
-    - cron: "*/5 0-21 * * 1-5"
+    - cron: "7 */2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
-  group: cotizaciones
-  cancel-in-progress: true
+  group: motor
+  cancel-in-progress: false
 
 jobs:
-  cotizar:
+  motor:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/quotes.mjs
-      - name: Guardar
+      - name: Cotizaciones cada 5 minutos (~55 min)
         run: |
           git config user.name "madrid-twin-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/quotes.json
-          git diff --cached --quiet && exit 0
-          git commit -q -m "Cotizaciones $(date -u +'%H:%M') UTC"
-          for i in 1 2 3; do git pull --rebase -q -X theirs && git push -q && break; sleep 4; done
+          for i in $(seq 1 11); do
+            git pull -q --rebase -X theirs || true
+            node scripts/quotes.mjs || true
+            git add data/quotes.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Cotizaciones $(date -u +'%H:%M') UTC"
+              for t in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+            fi
+            [ $i -lt 11 ] && sleep 290
+          done
+      - name: Actualización completa y relevo
+        if: always()
+        run: |
+          gh workflow run actualizar.yml -R ${{ github.repository }}
+          gh workflow run cotizaciones.yml -R ${{ github.repository }}

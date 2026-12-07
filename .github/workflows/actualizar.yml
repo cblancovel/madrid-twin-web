@@ -1,8 +1,9 @@
 name: Actualizar y publicar
 
+# La lanza el Motor cada hora (ver cotizaciones.yml); el "schedule" es solo de respaldo.
 on:
   schedule:
-    - cron: "15 * * * *"   # cada hora: noticias, ensayos, listas de espera, CIMA y cotizaciones
+    - cron: "40 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -50,4 +51,12 @@ jobs:
         with:
           path: _site
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub Pages a veces responde "Deployment failed, try again later": se reintenta
+      - name: Esperar y reintentar
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4

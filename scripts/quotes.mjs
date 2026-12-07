@@ -24,5 +24,8 @@ await Promise.all(syms.map(async (sym) => {
     };
   } catch (e) { console.warn(sym, e.message); if (prev[sym]) q[sym] = prev[sym]; }
 }));
+// sin cambios de precio no se reescribe (evita commits vacíos fuera de horario de mercado)
+const sig = (o) => JSON.stringify(Object.keys(o).sort().map((k) => [k, o[k].p, o[k].t, o[k].open]));
+if (sig(q) === sig(prev)) { console.log("OK quotes sin cambios"); process.exit(0); }
 await writeFile(new URL("quotes.json", root), JSON.stringify({ generated: new Date().toISOString(), q }));
 console.log("OK quotes", Object.keys(q).length, "/", syms.length);
