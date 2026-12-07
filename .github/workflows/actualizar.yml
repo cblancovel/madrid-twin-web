@@ -45,7 +45,7 @@ jobs:
       - name: Preparar la web
         run: |
           mkdir _site
-          cp -r index.html assets data .nojekyll _site/
+          cp -r index.html assets data .nojekyll _site/ && if [ -d radar ]; then cp -r radar _site/; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
