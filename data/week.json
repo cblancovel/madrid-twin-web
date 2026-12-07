@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:27:43.987Z",
+ "generated": "2026-12-07T22:16:26.353Z",
  "since": "2026-11-30",
  "until": "2026-12-07",
  "sedes": {
@@ -77,7 +77,7 @@
    {
     "kind": "noticia",
     "title": "Un trasplante para toda la vida: el nuevo reto de la medicina española",
-    "source": "Euronews.com",
+    "source": "Euronews",
     "date": "2026-12-02T05:01:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVm1sU2NfYXo1WHFJOW42UlYyNWVnMlFsR3NTUGRJa1ZFZ2RPMXlSWG5LbENqTWVPVlA2T2I2LVEzbEp3S0ctN3VpMjRFMjJUQU9MdjlPZ0M4V2lEemtfeVFMZldSREZDZ1hERDkxaGxhU0xIWFhDOEhONHV3SDFXZmlEN0RnWmdSN3dfSW8xNC1uZldNWWV4blIzYno3VDVIZlRqRU9HRndsRFkwcmNr?oc=5"
    },
@@ -490,6 +490,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El Clínico San Cecilio reúne a expertos de varios países en ictus y fibrilación auricular",
+    "source": "Granada Hoy",
+    "date": "2026-12-03T19:31:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFRDLVNXUUZBV1RyRklsV2wxWXpQWERiazV1R1lOR2Q1TjJuNGZ1Ykl2RUVuc3BWeE0wazd5TzkwVkJ2aUxYQUNPT0FMVVQ0RnhoLVpTenpBNUltU1VpZHFJTWZ6dG9rdDRfdjRVUlJlaThHSGdNOWxzQTh0MUFkVjRsUVljbHpFZzdOT1NFeDnSAZYBQVVfeXFMTUY5QTVJLU9GOUxYeTJwYnFXUjNSdnFhbXJJMlI2d2Nkc21KZ2k3YW0zaTM1NWdkZE4zUC02MzJtQWszVDlQZ2ttV2xCTTJWb3V5SWRrQl9jWlJnbDBzeG1aUHJ6RHpIN0FCZXB3cXdzSXlxWERjSGhVcE4xVU1zM1BRTUZEdDJURFVVc2hzNGZSY185WVFR?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Clínico San Cecilio reúne en Granada a un centenar de especialistas internacionales en ictus y fibrilación auricular",
     "source": "Granada es Noticia",
     "date": "2026-12-03T17:09:37.000Z",
@@ -536,13 +543,6 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-11-30T17:04:35.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc1FSMERyMHFSdlFMRGZlOE1hNVlfRlE4RWl2dTFEZEJQcDlwM2ZsSDJjY2lHc09QWm9udE1uUnJNZzF2NmtrNUFIeEcyNFc4cGRrYUxnRXNtRXdaTC0tWWNuVlhaZS1URzQwYUNUb1kzaWZxRDctVFZha3dXTk9wWUFBejctYkxZWHRPMzZhUWF1UlB4MTJUWVJPdEZTX2FlczlxVmROMlA4UjRNX2YwdDhLMlBHYm93a2lvcFBVaEJ4c29Ha1V2R1NyZTN1M2xIeDNfUVN4X20wNEota0RzSTVNSUVWQ3ZVdEFxRzcyMXU?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Sin cita previa y con atención en el mismo día: así es la nueva consulta de Madrid para adolescentes con ITS",
-    "source": "El Periódico de España",
-    "date": "2026-11-30T12:12:43.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNenNRRWh2Tm5QODFtQ1hJeGtqaDU0MUpvVEVxOWp2V05uZUpxd09lZHdNaTRoN2FEMDNxaWFXWHR4VXJMUmFkOTZiX1FEQWIzVm92VEJwQ2ZvTGVEZzhzVW41MFFWdmh6Ukd3ZzJxcGd1Z2RhUGIxY0pDVmwtQjduNG5uazE2anNnTHZpcG9pQ3JqTTdQNzkxM2Y4SEktdDVjM2FiUmREYXdLU2ZkRlFuN9IBsAFBVV95cUxPcTgzeGhIUXRLNUdHWEQxUHd4TmVMUnRVV3NPYWlMamhSeGhJbmliTnlLMG1DejhVWXRma2I2dm1IWG5RRE13Ymgzbi04bFktNDQ5bDV3Tlhva3UwNmx6OWZadVp5emkwd3g5SmVLWnNjQkVCdThJSWhzWGdZTEx0Z1BBenlzY0sxdlBsOXlkLUh2SnRtUlZ6RjZRdVZpdHlqaEswUUw5Mlo2SEtxSm5MWA?oc=5"
    }
   ],
   "fjd": [
@@ -621,7 +621,7 @@
     "title": "Actualizar conocimientos, facilitar el manejo práctico y optimizar la coordinación entre Atención Primaria y Especializada para avanzar hacia una atención dermatológica más ágil, eficiente y de mayor calidad",
     "source": "Quirónsalud",
     "date": "2026-12-03T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDBOM2xGcEpfUndibW5GTklUaEt6bG5tWUwxQmtQcG1FQTRLQnAwRTVQVDNjZlh1YXR4VTRrVE1hRzFpM2FkS3FfLUVaVWdTYjFOU3V1RVY4NlpWYVN0b0toeWVXdjJGRjVUdTU0eFdxUEM0dGwwSE03alVXXzI3Q1gxNThaWXFVa2lkaEc2aGJlaG1iVWRobzh2VVhrQVlLSmZ1ZnVhQnAzVzlLdW90S1MtWmY?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDVHVEc3bEtCRlVKQTVabEY2VWl3ai05T1lDWGhSSllwRHBmX0V3MU9BUmZlWHJZamhVQ3E4U2N3bjJCUkNiT2t1QmFkd0pFWUs4dXNSamh2ak5PemJCMWlYcTBJNmFsQ0Jrdmo2NVNpV25UY0JlUDdobnc1VzF2NGFVbm9ubE1ScEc5ZDdwTmp0S1A2a3RyNUdYR1YyaUlSOFJlekRtbHpjRFRQMGJ0RGJ3ZHM?oc=5"
    },
    {
     "kind": "innovacion",
@@ -1084,6 +1084,13 @@
   ],
   "ileonor": [
    {
+    "kind": "innovacion",
+    "title": "Tetraneuron incorpora a José Manuel Otero a su Consejo Asesor Científico tras más de 20 años en biotecnología",
+    "source": "Revista Pharma Market",
+    "date": "2026-12-04T11:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT3hLcmFSa2lUd1l4SDlORm13cV9XQXY0bkRXTWxFNWhoNjJXakxIWmduRS1VZGdYYWR5dFl5d3B0N3Y2YTh4UmdnTDNsdVpIMl9sLTBCMDlRMGgxblprTGxqX0pneDYxZ1lMYVlweEFLdkt5bmVpRUs1dnFSc1dGNXdsXzZOSjc5NGE0djBGN2luQUtXN1NBV3hLQkEwelpYMFpCR002SVZSUnQxVk91TDgxclBpWUV5UGx0RExHd3VCSTFRa1paMGM1MS02cmpGaFAxeHFkMk81VzQ?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of Brenipatide (LY3537031) in Adult Participants With Major Depressive Disorder",
     "source": "ClinicalTrials.gov · NCT07775300 · recruiting",
@@ -1145,6 +1152,13 @@
     "source": "Gaceta Médica",
     "date": "2026-12-03T11:35:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXh0VnA1N0lmM2xfSjlQZExnVk1RRDVKM2hWMV9CWUxnLTRqakExQ0djMU5zM2RDNXRIQmVPY3VzT1JOY0NNX2d6UHYwTkJRblJmYVMxUVZYYUR0VndTUVlNZmNDNzlUdVp4WGRiME9WcDBVbWw5WlhpRzVybjAxNEdkcTd2VU9aMDRIRnQzVm03VHNiX09wUFIwR3BtbXJnUHFsUF9R?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Siemens Healthineers nombra a Alberto Martínez nuevo director general de la Zona Sur de Europa",
+    "source": "Revista Pharma Market",
+    "date": "2026-12-02T06:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUElFU3ZGdjZxNWNNSnFYVkNwVTBDZzZnRlRkTjd6NkdQc2EyVUlySWRBNG44QXJzcEg4ZHF1Q3BxY3oyNFFUNVdaVVpaT1RLNDN5ZGRzMWFqYnVwWWd6WDlacTRjeHBiRVhOUk13NFBxMXJSWEJpdXlURFJIbzJiQlBuMGJkbXBsMEFITGhGMjNsbUtKUGF1RUZBTzJ4Qi0zVEtTYmRESktHcnBGNjBXWFZfUm96THBDMnhOWlI4WGhqM0ZSVTBN?oc=5"
    }
   ],
   "ninojesus": [
@@ -2671,6 +2685,13 @@
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTRiYnFPZExPOVcwRnVKNnNOb0xjMS1rVHlPcVN2X3NOV3JmLVkwRG8xbFdKb2YyVDBXbERsMTdHN3RnRnV4MmR0eUdDbFdLZmJjS0lsWDBhLUtTTVlCekxucUZjd2ZZYkNmSDhGckxSR2RBaHBPbkxkakpsWXdnX2VYTWVVbVNIeFYzbnVkSkl0SUNRaWJtTlpzS1MxX1l6eWRIS2N3Y0w5X19DMXhKakEwMVU1N3k3TzRXUzFnZnc4dnNMWjllWmhnNXA5MFBJN3BxVGNPRlF0NmtUaGc3T1JLejl2QnFKbWU4NFBCVE5FMEtwSjRXcHd0djQwQ1pCVkE?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "La proteína PRIMPOL, posible clave hacia futuros tratamientos contra el cáncer",
+    "source": "Noticias de la Ciencia y la Tecnología",
+    "date": "2026-12-03T11:07:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYV9FXzE5d0pDWUhNQmVZbHQ5Sl94VUxLSXB4NDFzS05rMy1JN3h3Nm5FSzRWbm5sVG1yM3Y1M0lIbmNRTlpiQk94NF8tTXFpQWRYUk9PdkFTSFdoekhPNEh4c0RLWVJmb0lpTmxDdEp1dlUwZ2hETG1FLWtCRnVWaE5sV2dpbWt1djV2THNjUC1DUE1sVzEtUTRjUlY4YWhSMWItaGs3dEVQWGxFSTBZM2hDNDJOMkxMNEVB?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Los supervivientes de cáncer infantil lo hacen con secuelas por la toxicidad de las terapias: “Curamos a más del 80 %, pero no bien”",
     "source": "Infobae",
@@ -3036,6 +3057,13 @@
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RaEtTbHNxZWJPZWh5eE9lM1gtc0dLWGNCNzJSWU9PaXFwQm83ZlR0TVpBUXptMmVkeEwteHFoWWNrcnVhc3VaNTBibktkUUNaSmM5UVUtcEQwRE0tVU5Sd2pKN0NCR2k2d3VZMUtTU3Y4U05La05GT09wY0w?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "Ciencia y Universidades destina 39,4 millones a atraer a España a 38 investigadores de excelencia internacional",
+    "source": "La Moncloa. Gobierno de España",
+    "date": "2026-12-02T12:49:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSC01Tjg1NHloODBSakgxSkkxUGJOWXZnR2JNeHh5Z1ZIUGk1UnEtY045RFBKYkV4VXlobFdsN3U1ejVpYkprdmk2X1pONHpvbUZmenpnYkc2VjFkQ3Z5Rk1ha3BaTmJSTG5FZFhvYXp2NWxqcDIxT3pGS0pIVzhBRkxVOHZtRzh1RUpYaVNISUVlREc0MU1ueml6TEgzZnAxbFVsSDV5bEpGWS1jUE0xUmw0Z0djUVBHZ0JNMW9TaE5YN0tEMVY3bUE0c200YnhzWlF4Z2JKUW11UV9oTzNXUTI1M3c?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Uno de los ganadores de MasterChem recibe una mención de honor en el concurso internacional Ciencia en Acción",
     "source": "Universidad de Murcia",
@@ -3058,10 +3086,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Ciencia, Innovación y Universidades habilita el portal para solicitar las becas Medrano y facilitar la movilidad entre universidades con 900 euros al mes por estudiante",
-    "source": "La Moncloa. Gobierno de España",
+    "title": "El Ministerio de Ciencia, Innovación y Universidades pone en marcha el portal para solicitar las becas Medrano para facilitar la movilidad entre universidades españolas con 900 euros mensuales para cada estudiante",
+    "source": "Ministerio de Ciencia, Innovación y Universidades",
     "date": "2026-11-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPallUNkR2RUdXcGExMDU3WmdPU0hzTFRjT1pVT3hXUXhzTkZMRGpQT09ueWwxZ1JXaGxuN3dKWW5pa0hJdGxxS05UZE02VVh0NVZkY044VEZpOG5qQjQyeE9udnEyZ3NTWXA4Vkl2X1NkUHM2LXFvRzR0bXl6YUdyYWtyemh4MWx0TkJ3ZUJSQy1neDk0aFhvUmR6VkEtRERWbWh6Y2RQVTJXbm1BOE9hYTc1ekYxY3pibGRjOFdoOGc0dVo4ZFZ0RENtVTVsOVhEVWxQTg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1Q3V1VQQnZWNUlhNV80QW51WUNGU2xydlRPM0Q1eEIxOVZ5YkdWbnpFSlVEUjdUbWd1MlQ1cmYyZ1VvODN5eDdNSlFMSTBTQWdPQTBRaHFxQXJvRUQzT2dubW4zM2FSOUhFNi11RVhjdEtmb3BGVUFUWEpNNFhGS1RBQ1pWcVhwd2Vlb3hLS1Y2cS1oVkhTRDdzSQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3069,13 +3097,6 @@
     "source": "Ministerio de Ciencia, Innovación y Universidades",
     "date": "2026-11-13T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWFoZktxbHdNLUI0QzhKazdCUjY0b3VwbDBWbDEzaTluSHJjX2JleGZMSjZOWWtQOWlnWVJwQ1VMUkpIUlRZbUM3ODhlemxRLWo0MWNjeV9lTTFXaUdfUlJEeVNWbWVfTmpyem1xN2M3LVhXNXBtUjFRZXMtODJUT3lTWTNTYVY5YUZQRHUtcHd2b1U?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Distinción de ciudades por la ciencia y la innovación",
-    "source": "Ministerio de Ciencia, Innovación y Universidades",
-    "date": "2026-11-13T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTjEzbEVnSGpSQTJMSDdjMS1pbXRSaXh2SFU2Rmt2cFNXSFlaeFdHSV9PeFd1TG1qMFQ2WUN5djlTOUcwNEYteXU4Nms2eDBUZG84VUVmcjQtSDhB?oc=5"
    }
   ],
   "consejeria": [
@@ -3102,10 +3123,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3339,6 +3360,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Los sanitarios de Ceuta, premiados por la Real Academia Nacional de Medicina por su compromiso solidario",
+    "source": "Ceuta al Día",
+    "date": "2026-12-03T10:15:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcXFORS1LN21UYTBXaFN4Nmh4RXJIMWZYYzFyOXNfcnpBUzNnNS1JUGw3T3pYUUJCZ0wwSmFrSU1Sazg0UWVnNmVGbHRlZVRuTWcxNjZoYjRUaFpzamZPTk9NREJ4QjktTDgtNG5HM1JRY0FNc0x3MmlZYTlwSzYyd3VLVlpldjlrTDIwdXlfQ2lhdU40VUpOcEQ0TXZlVzJ2bGdCeXNUYTNZZjJWcWp0bVZQX2FKcjlhV0RNekFaeEZ3d1d6ckxWUnFuZEhFRXFCODVydTJwQWZZb093dVhF0gHkAUFVX3lxTE1yc3ZDWGhLQ0pSREpVZndQYTFna1p5MlZNdEl1TjI4TERkRzV5a24xUTVvZDVSNlJ3YlBFZFFFTzR5enhXYzV4ZkJMYzNYMWpURlBLaEhpZWRIYzJCZElzUUZ0NDBfWmRvd1p4WDJMb0YtRUczb3FCTEZTRnZEVGhTdXlRQmFfQWpVai02S2NzT0tVOTA4ci03T2xzVlE5N3EtYXBPcHlYMzZZUkJWMVJmQy1jWTVFU1FaeThoRllwbi11WE81ZGxueTJIRV9sTjUzRW5VZHZFeXNVdllpbUp2MXhLNQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Premios Anuales de la Academia 2026: listado de ganadores",
     "source": "Real Academia Nacional de Medicina",
     "date": "2026-12-01T23:23:59.000Z",
@@ -3461,13 +3489,6 @@
     "url": "https://doi.org/10.1038/s41388-026-04053-8"
    },
    {
-    "kind": "noticia",
-    "title": "IBERO y Universidad Autónoma de Madrid impulsan movilidad estudiantil y formación doctoral conjunta",
-    "source": "Prensa Ibero",
-    "date": "2026-11-27T21:15:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZnBoMm1yMEt1X3NZWjgwWVBDOVJtRGdYWmFiSW03M25BQkd6djFPR1RyS2dyb252Z2hKUjlTMUFFNWlMVTFaY3BZNS00NmZrNUxBc3ZYVFdNWTZqb3g3V0MyWF96anVCcENISTVPMlJtLU5rVWdDOTNKbEZaTzdJMmFvTm5FU2oxLXQ4cVY3Z0dyRjN3TWd2djJZQk1lc2F3QURRR0lONnNFT1NrVGFXTEthbjlfMG5rYWFIWTVORGJBX05iekJqeW5NVVVzZ00?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "La Princesa y el Niño Jesús celebran 50 años de formación e investigación junto a la Universidad Autónoma",
     "source": "El Diario de Madrid",
@@ -3501,6 +3522,20 @@
     "source": "elDiario.es",
     "date": "2026-05-21T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRENFTFoySk1NNWp2bFlSRmN1OWlVbTNhbjcxaG5lT01PMXd5aS1ZVTA3M1JIRUEzY0FhQWZuM3lESVdDbFFzeFhldVo5Z2VKUU4yRDlza2MtcU9hZVNLZm1vUUw3ZzhIQWVmQS1lQ25sbHhQZUY4MjJ0Wm05MVlwX0lQOWRkbTFYUnZuT3RPQVBmZVEtVS1SbngxR3pCampaV3duWUYzamhoaUVtc3RLZzVxdWxvRjdCVk83ZXZ4OHU1Z0k3TnliY29EdnhZMlRR0gHWAUFVX3lxTE5sSGR5TXd5VGcxeFZ5ckl2NF9GZzQ5T1drWGJ5dTJfb1UtNzVNd2JUY0ctTTFvR1oxR1VSbVBVZXBsS1VJVDgyd29sQk0yVUFQWkpFSlV1UlJUbnJYNm12T3k1ZEMwNXR3eUtFNGVFVURJX040UTFnejYtUE5RQ1ppZTlyZUdscDNReWRQNVBncUxRN3dKdENiRDZHeTNLb0VMaGYtSTh5VGZEQ19mcFN1YW1sbVJlZ254WkFlNjF6ZzFTdk1FSWRsWUlMSnRDWVdnbk1KZ1E?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Universidad Autónoma de Madrid (UAM)",
+    "source": "El Español",
+    "date": "2026-05-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjhrM21mTzlvYVlra1ltZkxOcWh5RDBsMGFyOEhhRnpESVhmRi10Z2hFQklzalBIZnN5Q2NxZTVHWDF5Smp3NEdpNjI1MkVPbjloSW1pYnhCeFBSMDVQa1ZoVHNMZEVnZ2pQdEdHQnlnM2Vwc0I2ZEdFZndid3U3TXJIOWhadktOeW5ySXI0M3BQcVRSYkgtT2ZxRVRScDlsby1DWjZaVVJSa0p6dW5wc0lXbVQwY2JNaDVGcW16WDlmU203TGFF0gHMAUFVX3lxTE1OZW5hdHNTazFfWUk3cGU5LW80TnNtdUFwemdNYWotejc5c21zazUxdmNpcWd2dDExSGk4ZUpITzA5VU43UHVYY0dsMEdzeFlkb1o3N0J2MEdZSnNPWlhHb3M4RTdSTTREeW9YQmdMR3FhcV9IM0J4MjJ3MnRNdWRoWFlpWlZscVFCZDIzZk51NFhBTDliOHlzZ0FwbU5WRUtheTVnMGpidHRITmhYZGpvRWxfdUUyeExzYzVwcHJBY2hXRWw4bi05VGw0Mg?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "AbbVie y la Universidad Autónoma de Madrid renuevan su acuerdo marco para impulsar la formación en investigación clínica",
+    "source": "Revista Pharma Market",
+    "date": "2026-01-29T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeEtiY0RpQ3V5b1Z6OFFTaHduTlRsQi14VXptNzV6dzRBcWJYYkNxZGd6OEg4WkgyaXdHMWZtd3ZFb1ZhQmdKa3NHOHMwLTM1YjdhQzAwSlNkTVkwTWxHSFM4WlctWm5xdUdVX3FucGxTalNWbm5HUGVyMXRsNlpCLTlvX1BmY2thTWtVWUlYYWZRcFhndFRMSkdBd2t0azFQa2F4cjdpUlFFSWVGN0J6UlFidDJ4bXV5dld1c2lZVERobmZkNm5Mc1R4M1JPc25UZmE2MHRyV01PcHNJ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3622,13 +3657,6 @@
     "source": "La Web de la Salud",
     "date": "2026-04-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZmtPVC1hS0NZNkdyUVRTcHVtazA4ZklNNVVIcUswTkU2emtvZEhhTE5VMjFkZ1l0Q2ZCanllcldNODZPYWYyVzkzSEVNX3I4ek5BOVYwdC1KcDEyYUl3VG9MWXFXRG03dFNGMXZZOWtLV2pIdlJvVFdGaGFoLTZJMk9QdVdoeEJjMFAyRXRhczJ5TThDWWo2OWo0dVdBY3dOZFJOQ1NPeHhlZzIxNWNMcUhDQktIYTEwTDEtcVZCbDNIbEUzWlloRy1BWEwyUVpvemVERXItMEQ5TlZucWpLbkVmb0ZWb09zdGViNThaTWE5Zw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Politécnica acerca la investigación en Matadero: IA, drones y el futuro de la sanidad",
-    "source": "Telemadrid",
-    "date": "2026-03-18T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRjNxdzk4R3lCVklsQW5PcjJzSFFwZWc2OE5jSDJ3Ul9hM3FwYldKMTlzaFJIMjY1c1Y3Rnlma3NQSDgxQVY5dUtoOFJUM1FPczZId3F4WXNsWTdDMXAwLW9sRnNqNkJBYXFZU1hpMmV3QVFJX3ZIRzZGYWZ4WEdSSVZyREdWekZnaEdqcU1FVkRsTmZkeXpZRjlydFVFYU9nRENqN182eGx0Znc0ZzVEVXVEeTVrOTBmNjFsa2FoVHBEa3dNSjlucXItS3otci1jdm9pUUMydGphaVg2dnJwUXU2S2pXeEphT2VvakRqczVIcUgzaHhuQ1I0Yk05MzVW0gGGAkFVX3lxTE1JaW5zN0xoMWhGNlNkSFl2S2VGb3JKTEZMVzUzc2lhSUVjNVBfY1VpZEtSMDhydHJSNm5jMGdET3ZKNW5SOWhmU3ZIaFBPTGtOZEltQ0l5WDhaZlV3dm9hSks1RjBRbW1pYUpLb2hpa3Q0X3RzMDVWR21seXlpdWtjN0w4cEJ1MEVUSTlFRXVIdGxFdW1UdFltZGtWeC1YaDBkMVp4Qnc2RFBoQ0JVcmJveU1oVVpyT3ZzVk1KY3RJS2V0UkhVME8xVWowcWF3SmRuV2E1UmhZV05pTWtneGE5YnNkbVo1VVRrandVMk52WEwzRmkyU3lCeU1YRGhRdmpoZmhLVVE?oc=5"
    }
   ],
   "uc3m": [
@@ -3669,13 +3697,6 @@
    },
    {
     "kind": "noticia",
-    "title": "Profesor Patricio Lazo dicta conferencias sobre fraude a la ley en la Universidad Carlos III de Madrid y en la Sapienza de Roma",
-    "source": "Pontificia Universidad Católica de Valparaíso",
-    "date": "2026-11-05T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNEdFQ3h1amo3NWhIRVVZNFFYZlUtcUhHMFdWcDg2czgxaURIbWJzb2N3Z3NsX08tV1F4YnZEbVJwSmszZlVvZTNFRFpRYVFZcExNekFpSHN2VkhpTzdJMlA0V2JjS3hmcEtCTUdyYlhqYnVHZHRIazVvamcxTHFUbGFWYWQwUUhBVjhtbzZVdnpha1VXaDZPQS1hSnpmOEUxV2xoaU1ueFg2SnFHeTQ3c0t3VUFfSTA?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Profesor Pablo Aguayo participa en actividades académicas en la Universidad Carlos III de Madrid y en la Universidad de Valencia",
     "source": "Facultad de Derecho - Universidad de Chile",
     "date": "2026-10-20T07:00:00.000Z",
@@ -3687,6 +3708,13 @@
     "source": "Real Federación Española de Golf",
     "date": "2026-10-01T03:55:25.000Z",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmZpanhnQ2M0c2dvMFNaNzRwUTVaQ1lXdUpDYUp6NTFaV2czRGswQVR5OWFwTDRCTE1oRWpTTWM1MG5oT0ctMU1lX1c4a2ZfMzduNXNfRHhJRTE1RnNuaks5d0U4VHEzSW92Zk1vSEpUa25vUWtQNjVEZXBVNEFKUnZVbTdsMV85MkNZZWRLQ0dmd3FsTWJ6NXhUYy1YeHpJaHBLZU51SWszeXEyLXluVnVDTF9IRXM?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La princesa Leonor empieza Ciencias Políticas en la Universidad Carlos III de Madrid este lunes",
+    "source": "El Diario de Madrid",
+    "date": "2026-09-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNEFlZjYwR2lTcUZ0aVRjNXRTWUNnWHBwN01nMi1qTlhlVkloa1pOVHR5OHZhV1Zfd01Rc3hKOUFXYkFPcFZCZ2NGTG5BSEFNSHdVM29lQmRTaFMxM283YkY1NXVfaWtDLThMNHVRaGxPVFlqNVlxRkZSb3N2WTI3aTBfeXkyeVo5bnlnVUs1TkdWZjh0b2doZDBvNXJGOHZNQ2NYVmlhUTNjN0dwazZOaFVBU0VCdHI0emdiNS1maHRGX3J3NFpMUzRZRW02RkFjOWRHU0swR2XSAd4BQVVfeXFMTWlHallRbTMxVF8tcmZycXVHVFdrdGNVTExqZVlvS01PbDdyVldjeDF3QXJiQ0gtLUdhdElROFZlR1BtUFhzdDdDWFNQRk9XV05GUkRpUnVqV0psaWFsWWdKb1RWLURHdVNBSU91Z2dDWlJqTDNwVkd0WFRqMWNZaU52Nmh1X21BZXhlXzlkalNQWjlaR3Bxb0N5OHU0Zjg2RWJFaGpQTDB4Wk5ENVAwamlWQ3VuOWU0d0JhQ2ljZE5DbE0yQ2ZOVVJGRDdvbGd5Q3RyXzBUZkdGeXdXS0ZB?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4056,13 +4084,6 @@
   ],
   "abc": [
    {
-    "kind": "innovacion",
-    "title": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
-    "source": "ABC",
-    "date": "2026-12-07T15:39:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcjZXc2ZHMGpHbHBfLUZtUW1HN0xxOW9mNkQzMmV2VWM0YmhoVlprV3F6dWRBSGx1cmN1dnhNRFdLN1UxQXRTOVJfOWpfTDYwT2VTMm9qdDB2dG9IaWI1YnlWY3g0N2RUR0RFaGR5SVB5c3VFWVVDOExQYWJIeTQxdndwRlFYUEJ4NlJaank4eXVodGhNbGQ0QtIBngFBVV95cUxPcHUyMnJrUlNCSWRQeWZ6RFV4QkQ3LXd1TTAwclhNMEpycDNZa3E5TjVBdExlMTdULTNOTG5fdk1PZzl1aWNoRXpGdU9sd0cteGNsRFA2Nm5uZWxtRXZMb2xGQW9idzFtcGhRX09xQUFwQkE4QjlKcGhmMUoxWkFJS3lEMnN4ZWtNNjNZVF9EQ1NQT2R0a2x6Nzh4UGw0UQ?oc=5"
-   },
-   {
     "kind": "noticia",
     "title": "El nuevo Centro de Salud de Albadalejo (Ciudad Real) podría ser una realidad en 15 meses",
     "source": "ABC",
@@ -4103,6 +4124,13 @@
     "source": "ABC",
     "date": "2026-12-07T10:24:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkVmMGtqRXZ1bmgxQW5fQlBhX0phYnpDdlZ6TkxHSzUzcmVCYWVJNDJSa29CeTJ5YnlicEdMN3MtWUZkX05ZUkM1bncyQ1BTZGlXREdzeWFYWDlhYVBDTkp2blBiV1JTcnFIVEh0MUlPcUhGVWFKUm9qRF82TXgzNGE4SmxQaXlPRnVvMEhGcGVfWjUwS19pb1ZMM1VfekVKVllzWDBuVzJsRkItQUJHcUtETHJhVG5xT1NIYndXLUvSAcYBQVVfeXFMUGtJNHRtR0piQzZJN280NGIyaUNQUm44SWFPWW5aSWN4UkozMUcwUld6aXREUldLUEhYY090LWtteXZvaU5GWGNnaThSNkxWbFVmYjFGdWliLUZwVWpIbjFpTm1aMEJzeFREUXRheENsbkhJVHpXNzRuYTBkSDBvRjU5N0ExZ3czLUg0eEVxX1ZnSXFVQXVvcVdPOXJMd3ZjSXdGekttZGMwaVN6R0F2UzZCWXpWTnl0dGVqTlE2TjFWRTE2NUxB?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
+    "source": "ABC",
+    "date": "2026-12-07T09:27:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcjZXc2ZHMGpHbHBfLUZtUW1HN0xxOW9mNkQzMmV2VWM0YmhoVlprV3F6dWRBSGx1cmN1dnhNRFdLN1UxQXRTOVJfOWpfTDYwT2VTMm9qdDB2dG9IaWI1YnlWY3g0N2RUR0RFaGR5SVB5c3VFWVVDOExQYWJIeTQxdndwRlFYUEJ4NlJaank4eXVodGhNbGQ0QtIBngFBVV95cUxPcHUyMnJrUlNCSWRQeWZ6RFV4QkQ3LXd1TTAwclhNMEpycDNZa3E5TjVBdExlMTdULTNOTG5fdk1PZzl1aWNoRXpGdU9sd0cteGNsRFA2Nm5uZWxtRXZMb2xGQW9idzFtcGhRX09xQUFwQkE4QjlKcGhmMUoxWkFJS3lEMnN4ZWtNNjNZVF9EQ1NQT2R0a2x6Nzh4UGw0UQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -4407,6 +4435,14 @@
   },
   {
    "kind": "noticia",
+   "title": "De residuo a aliado del cerebro: las hojas de fresa frenan el párkinson en ratones",
+   "source": "Redacción Médica",
+   "date": "2026-12-07T14:53:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNl9vMmIzR1F3ZE16QXdxTGpSOTV2UmZCWnZteGJMMVBKVkpySlVCZ1BPbjVmZE83eU0zUXVVbDZ3SXBpUVFvbG94SmFRM3hITDhqdmdFQXVOMWQ4S0VvSVNlNXlSNkJfT0x1SkRTaHZGVUZrNFdQX3dIQUdPTUx0SnFpMGRMQkVveWprTkdRYjMybURlcXZmQ3hSUUc2NXMzMF8zVDhLemp4em9tMzM0WTRsWTBzTzM3RThMS3ZJRERhRVNCUWV6MlkwUFA0eTJSY3I2akpCdXZwWXNpelHSAeMBQVVfeXFMTnYwOHU2bEUtRi1iWWo3bC14YVV0dHBQM0NNMjhJYURHOURhS2ctdDNlc2xqbTJ2Z0dFTV80MlhoWnd2Ym82VWxFVVRjbWRQdGYzQWJZeG5VUHR2a1A2OC1iUjFSVGRMczBlcmxSUGdPV19IWlQ1Z2xGWDdmYXpPLU9MRkdONlJ5ZXFfczRoTlBfUHBzWlduR1l6VkZxUzZRbkdUUGJwdlhVY3V1aldYTzgyU1B2TFM2TUlMandOLUd0TXo4emQ5NXVHZXZXbnRWT3JPMDV2S09vcnJjRlFEN0ZxV28?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "El desconocido rol del veterinario deportivo: \"Tienes que tener una formación adicional\"",
    "source": "Redacción Médica",
    "date": "2026-12-07T13:23:35.000Z",
@@ -4427,14 +4463,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-07T12:42:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYkVGWFlVeG15dXhjWFhnOXFaVDBjVHpNalhTTlY2cFV0R3FqaXk2VmNsaVNnVjBqenFXTnAwcHVicHNQTFVrd1JtTGdxdVpJaVpPQVRpbDFlRUxLNEo4OHZfeDNNZ0hGYkoxRUU3ODFUSnZPTno1R3dxRncwc3VHZWxKbFhpRGdqcV9SUkxCSzhScHdMdXB1ZllRbkZrdDZnc3lBQ01PbEwteW45Q0xLTWQ4NW5iOTh6S3BVdXgyeXJxYlVCZGF0ZVBGZU1CYUozZUxSd09qdzZQdExxLWIyU3M1cWE1Vy1E0gHuAUFVX3lxTE5mYnQyRHBtYmRNaERGWldaQkxDVjVDTWlZRHhIazNuTXNQVXJadjkwWkZlaENHVW1vRHJPendjMEhTTWdIQzZlclkzOGhtc0ROR2lLOUVkalpaTW9vM1NyUnBXbXNGeU14eGV3ME54dkNSSUxfckpab3hOb0xmN0F3aVZNODBhQ2pyRVlWY1ExeThCS0tMTGotS2RFMkV5a0tqZ09GOExNNlRoT0lHS0JKM0pEMzJYTXlJMi1rWWhDbEhWSFhXdjhLQzRXS21RYVgxeUxqQWlOQklzWW9uemNpTDVfNE8wdUxfemczX3c?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Cataluña refuerza su escudo frente al VRS: vacuna para los adultos más vulnerables",
-   "source": "Redacción Médica",
-   "date": "2026-12-07T11:19:17.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR1FoT2puRk05aG1sWEtyd0doT3NySnJlMFZ3WTk1N2FIeXdEX01MZERkekJ4Zlkwc3ZRam1hdWVONGdkWTE4d1RlVFVOQXk2Rk9GN2JWcFZ3dXFnUi1wajJ3ekRUTXdDTTExLU1pWUhfNGY1amdNMDVSaVRqTmhnTmZyRjlxMlVJOXNyeEVsSFN3ZVZsNnVqREplZkZhaUFTcUZ3VncwT25FZUZIaC1sZHZpcEFuSUJzZlJ1VnhGaW40WHU3bTRBOGNmcF9tdWFBSGlobmp6NEJOWnZNVUItTE1ScDE2LVViazVKV1Nn0gHzAUFVX3lxTE5YdVV2UmdVUk1hNjR3bDZKbWlFU1o3OGtTc1hTSF9NOE55QTc1UWVaX0NDSEEyZzlOZENhdHlVZlZiZDcxNi1TT2pnelhhN19zWDhnUHc2OVZhUHFTM2stcnExem9zLUYxeFVUSnRMWjNQZWR2cTVjbDdXd3FLWTJ2cGF6VEdxbDhLSlJGd29najRiekhJMkJqTXdUV3c0T0xxeFB6SkF3V3dGYjAzMVBiYVRnb0ZmbkRWQndUNzFnajZHYXJ3QTJCYVRaU2pHb2xITVF4eDlDR2NkR1hIUzVaWFpVem1MbkYtalVLMzZPa2NTNA?oc=5",
    "outlet": "Redacción Médica"
   },
   {
