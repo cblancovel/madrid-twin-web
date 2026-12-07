@@ -198,8 +198,8 @@ function resumen() {
 }
 const V = { centros, alertas, resumen };
 const view = document.getElementById("view");
-document.querySelectorAll("nav button").forEach((b) => (b.onclick = () => {
-  document.querySelectorAll("nav button").forEach((x) => x.classList.toggle("on", x === b)); V[b.dataset.v]();
+document.querySelectorAll("nav button[data-v]").forEach((b) => (b.onclick = () => {
+  document.querySelectorAll("nav button[data-v]").forEach((x) => x.classList.toggle("on", x === b)); V[b.dataset.v]();
 }));
 centros();
 </script>
