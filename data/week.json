@@ -5,6 +5,13 @@
  "sedes": {
   "lapaz": [
    {
+    "kind": "publicacion",
+    "title": "Increased risk of wheezing episodes in the first year after RSV associated hospitalization in children ≤ 2 years.",
+    "source": "Eur J Pediatr",
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1007/s00431-026-07105-z"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study in Participants Previously Enrolled in a Genentech- and/or F. Hoffmann-La Roche Ltd-Sponsored Atezolizumab Study (IMbrella A)",
     "source": "ClinicalTrials.gov · NCT03148418 · active not recruiting",
@@ -17,6 +24,13 @@
     "source": "ClinicalTrials.gov · NCT04663347 · active not recruiting",
     "date": "2026-12-08",
     "url": "https://clinicaltrials.gov/study/NCT04663347"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Investigating the impact of cognitive reserve on the efficacy of functional remediation in bipolar disorder.",
+    "source": "J Affect Disord",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1016/j.jad.2026.122832"
    },
    {
     "kind": "ensayo",
@@ -101,20 +115,6 @@
     "source": "Euronews.com",
     "date": "2026-12-02T05:01:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVm1sU2NfYXo1WHFJOW42UlYyNWVnMlFsR3NTUGRJa1ZFZ2RPMXlSWG5LbENqTWVPVlA2T2I2LVEzbEp3S0ctN3VpMjRFMjJUQU9MdjlPZ0M4V2lEemtfeVFMZldSREZDZ1hERDkxaGxhU0xIWFhDOEhONHV3SDFXZmlEN0RnWmdSN3dfSW8xNC1uZldNWWV4blIzYno3VDVIZlRqRU9HRndsRFkwcmNr?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Los supervivientes de cáncer infantil lo hacen con secuelas por la toxicidad de las terapias: “Curamos a más del 80 %, pero no bien”",
-    "source": "Infobae",
-    "date": "2026-12-01T19:12:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN09ZMHR4dHRfR0xBM3A2aklYU0pLYWRGSk54bVBxcWFqMXVscTc5T2UxeENwT2NQOXU1RkNwdGNyakJ5MVdUeHYwYUR4UkkxMGlGOUJOVXk5alpSRWtTcTA4R2t4Y2RnaHFEMGMtV05qZXBraXRnTnpUa0ZkNG9OcENQS0V4UjhlZnZ3VTdNRENEOGsxT0J2MlczQlVjNk1HeVhJaEpuUXVWbmxWeXQ1MmVmZV9sTzBPcnJ3dWZpWnRpTWhwMnBzQnZCd1JraEVoZ0V4UmVjUjNGak5tRmF0bEUwYkh1bFhqelZYMkpUZTlkeGEyQW15T2FQcTlrd9IBmAJBVV95cUxPUXR0MjhMSkN6VHBhU0VzQUNaQ1Z1MWhaVHhibGwwUTVPSDJJclIwQUNjOUkxdXN0M2pXTm5FLXJhLVptQktfVzl5ZVJMMXhhZm9jbHgtV2VFTHdKUlhXWDJZR3dwUjBCakpsaFJoa2owUEZDX0pKRUtQNktoRFpYWFhVckNBMXhURVZpTUhLV0NBLVVQcDQ0akpzbGhfejhfS2xwaTZoeEhVTVlGSk5nemFWMU5BV2huMXBkYTF3NzN0LTZMeVM2RnhuelR3cGVidFoyWTAtLXRrdmIwcXNTb3UydHU3M0YxT3BQU0VmX0Q2SXFjLXpVRTUwU3cxeFQwcEx4WGNvZEhSSUJoYm1jb0RabWtIOG5q?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Hospitales especializados y más investigación: las medidas para que niños y niñas con cáncer puedan beneficiarse de terapias avanzadas que ya se aplican a adultos",
-    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-01T13:43:15.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR0hQSDJ0eTFncXFZa2gwNHhBVkctUFV4cVpDc1I5QjRlXzRtRUJLMF9TZVJldzN0YmRKTFd6cWFIRXgxcHdjNnpMbzJOMjBQb3hheDlNZ3QzTFVZeVdYbGlsUTZvd0dZWVdmcWVXRVBKc3BNUG5zN2k0Z1p3THkxZ0RvR2VjNGx2UFRKWkVENG9wTVpSb3RwRERXcU1WcGlhMzRWWjREZ1NpU0NYZXpvZzYwajFOMmc1a3pQaVNxUG1sUlVyd19xaTU3NUpMVEJXZkJKZHo2YWtHemcteTJ3RVpmZGdUVVVJZEdfcGhVSTVDVHdyU1R4Q3UxZXNnamZ5T1M5OUpCRVBvVmpMNkllNzZNTHZLZ0oxQ1Zz?oc=5"
    }
   ],
   "doce": [
@@ -462,6 +462,13 @@
   "clinico": [
    {
     "kind": "noticia",
+    "title": "Man attacks woman and nine-year-old son with knife in Leganés home",
+    "source": "todoalicante.es",
+    "date": "2026-12-08T13:12:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTY4b2Z5MGFLMElUd1J6ZG1ZZDQ5TGotcEIyOUtNekx4Y1VJZUZMTXhLOXpfRFJ3c2lPOXdLcVV0bDlock03bmV4Q0E2cTNGSVdfeVMwcTVVN2xKN2lDcVVuVk41M1FWS0NzaGp4N2hhWUVycEFwMGktcEVUMXR6NGZ1aXh2SWxfRTVzTU5nc9IBjwFBVV95cUxPaTY4b2Z5MGFLMElUd1J6ZG1ZZDQ5TGotcEIyOUtNekx4Y1VJZUZMTXhLOXpfRFJ3c2lPOXdLcVV0bDlock03bmV4Q0E2cTNGSVdfeVMwcTVVN2xKN2lDcVVuVk41M1FWS0NzaGp4N2hhWUVycEFwMGktcEVUMXR6NGZ1aXh2SWxfRTVzTU5ncw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Ni el Marañón ni La Paz: este es el hospital madrileño que lidera España en plazas MIR 2027 de Oftalmología",
     "source": "Redacción Médica",
     "date": "2026-12-08T04:00:00.000Z",
@@ -796,7 +803,7 @@
    {
     "kind": "noticia",
     "title": "El Hospital Puerta de Hierro, premiado por su contribución a la formación de futuros profesionales sanitarios",
-    "source": "PozueloIN",
+    "source": "Pozuelo IN",
     "date": "2026-12-02T09:39:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0ZPMlNKTFNycFlqZ0FFT20wLTBUYVhPVnpxZGJYWDhoTHg1aDdYejdHVFdGNzdEbzBZOFdxcGtyUmcyWEtlZ2lMQWJKV0xlR2VHQy1DMk1wXzlEa1VqUHdBTXdwamlkUmhOYmhpMFZ5UXgwSHNTNkl1aDRHeHNxMC00NUFzWFkzZ2hKWF81RG11ZHI5a1dLVmYyYy13REFyZm9rMFhVZ1VJaExxSFRSaUMyVU51MnBLOW1kWmh5Ti01Yk5ndTR6cTV5Y25WOC1pOU8ybGhyZFdOOXFlTDhSQQ?oc=5"
    }
@@ -829,6 +836,13 @@
     "source": "El Mundo",
     "date": "2026-12-07T23:09:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWks1bHJ0aFB1elF5Si1haWhGWjFHMlhybXlBTGVBb2ZLZml2dTNGc29kTVFmWERkdjlIM1lMNXczcklZSFVQdkZsaHIwdVBZMDZZOGptZ21BclBzMjhVTTBoUnFEbFVzVEVLRlFMeFNtZUlVUUZsMXhxRkRjVmN0a1h2MC1LOFpiNTNz0gGLAUFVX3lxTE9QTE1ZRXc1aGFGV1pFMmpQcHpGeTUzSWxQZll0Z0FCQkNoNHVyaGdnbmVaWWdFNW9kQmUwcnduRjRNUkF1R1l3Zlp1VERJTndJOTQtMC1vUXgxZG9sYkxnOXQtNXh5MFRPWkRBX3RvTlBSaW1VdjhLR1VBS2ltYkJHem14UFFNYjBfd2c?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Early-onset chondrocalcinosis: Beyond a degenerative arthropathy. Association with Gitelman syndrome and review of the literature.",
+    "source": "Reumatol Clin (Engl Ed)",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1016/j.reumae.2026.502284"
    },
    {
     "kind": "ensayo",
@@ -906,13 +920,6 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-12-02T14:09:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UaGVQUVpZdGFoZTJYNVZtNzNrZ21xQXE0UDQ1NWpmU01VSzAtcVZlZkhwNTVJY01EckFuS1JKbEFKMWlSNnZlWTctU2VMTHZUZ2RaVmZJSk5DZ3VJcGszVmE3TmQ0aTVyaFJ6bnlCSWdwaUZreDRPTVhMVQ?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-    "source": "Alzheimers Dement",
-    "date": "2026-12-01",
-    "url": "https://doi.org/10.1002/alz71965_002649"
    }
   ],
   "getafe": [
@@ -966,18 +973,18 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UaGVQUVpZdGFoZTJYNVZtNzNrZ21xQXE0UDQ1NWpmU01VSzAtcVZlZkhwNTVJY01EckFuS1JKbEFKMWlSNnZlWTctU2VMTHZUZ2RaVmZJSk5DZ3VJcGszVmE3TmQ0aTVyaFJ6bnlCSWdwaUZreDRPTVhMVQ?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
-    "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
-    "date": "2026-12-02",
-    "url": "https://clinicaltrials.gov/study/NCT05947955"
-   },
-   {
     "kind": "publicacion",
     "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
     "source": "Travel Med Infect Dis",
     "date": "2026-12-02",
     "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
+    "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
+    "date": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT05947955"
    },
    {
     "kind": "publicacion",
@@ -994,6 +1001,13 @@
     "source": "elpuerta.com",
     "date": "2026-12-08T06:42:09.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzhHNVlKU2xWUm9TR0swS19IQzhycElxdkticlZKdGNtb1B2VzRaTmQ0QUptRXlaTVV3a2lHbzhZSEFDQ2ExTE9weGtKUVVDZG9PcThTemlKWWZST3RCblpYUWxjSHM3SHBoN2lFMGxsbUpwbjNLVVlFbGlmcE9nMUlteDFRUkk0X1hEUWtuQ0dtWUJRdjhHVm1JWFJoSUdkQTBKUzROZS1xdUZOUm5Ca2RldHEtcU50S3hLbHMyR09zcU1m0gHKAUFVX3lxTE9BcnkzREQzTzVGaXVnUHF5S0tMS0s5Sm9LWmNqZEJuQ0hRWFJUZEhWbTU3Q0dGempfb0NMRFlGZzlwTTJhcGZ5NDZPRUxPSUdhQmd2U0pIdzl5ZmR3MndaTmlXNENrSXE2MENySzlyT09WeWlJQ2RycEZ5UTVKTy0zaDd0SXk3d1d2NmU2WEVqZjVpbnpUcDJkQm1aa1dlMEo0ZkM3UVRCYi1mZklDaERmMWw2b0Nnaklha1RvR3BUblB2Tmc4QWp6N2c?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical guidelines for fertility preservation in breast cancer patients: an update from the Spanish Fertility Society.",
+    "source": "J Assist Reprod Genet",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1007/s10815-026-04052-4"
    },
    {
     "kind": "publicacion",
@@ -1038,18 +1052,18 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUh6U0otd2hSQks0RmRwakV5NEN2ZEkzUmpWTUF0R3NBcGI0Z0Y4UVkwMDZ6YkUtTFl3QlJRR255b3VvWkc1WTlDS1JlVVNjMnE5MkhWSnZ4d0pjdlkwYnhCTlR4d284czZsYkVPd0hxaFdiVFBqVGszNjh5QUVYWGQzMGlTQmtDVVZYblV2VzlxYlI5RHpQZnUybnRFcDdwbF9nVW5PNjgxRFV0SUVBTF83ckFNMU1hdFc3ZDNR?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "ALND vs ART in Positive Sentinel Node After Neoadjuvant Therapy in Breast Cancer",
-    "source": "ClinicalTrials.gov · NCT04889924 · recruiting",
-    "date": "2026-12-04",
-    "url": "https://clinicaltrials.gov/study/NCT04889924"
-   },
-   {
     "kind": "publicacion",
     "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
     "source": "Rev Endocr Metab Disord",
     "date": "2026-12-04",
     "url": "https://doi.org/10.1007/s11154-026-10108-8"
+   },
+   {
+    "kind": "ensayo",
+    "title": "ALND vs ART in Positive Sentinel Node After Neoadjuvant Therapy in Breast Cancer",
+    "source": "ClinicalTrials.gov · NCT04889924 · recruiting",
+    "date": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT04889924"
    },
    {
     "kind": "ensayo",
@@ -1262,10 +1276,24 @@
    },
    {
     "kind": "publicacion",
+    "title": "sRAGE in children with cystic fibrosis: a two-center observational study.",
+    "source": "Eur J Pediatr",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1007/s00431-026-07710-y"
+   },
+   {
+    "kind": "publicacion",
     "title": "Further delineation of snRNA neurodevelopmental disorders: novel genetic contributors and refined phenotypic characterization.",
     "source": "Eur J Hum Genet",
     "date": "2026-12-05",
     "url": "https://doi.org/10.1038/s41431-026-02272-x"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
+    "source": "Neuro Oncol",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1093/neuonc/noag293"
    },
    {
     "kind": "ensayo",
@@ -1280,13 +1308,6 @@
     "source": "ClinicalTrials.gov · NCT07549321 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT07549321"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
-    "source": "Neuro Oncol",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1093/neuonc/noag293"
    },
    {
     "kind": "noticia",
@@ -2696,6 +2717,13 @@
     "url": "https://clinicaltrials.gov/study/NCT07190196"
    },
    {
+    "kind": "publicacion",
+    "title": "Circulating Tumor DNA Analyses from the FIRSTANA, PROSELICA and CARD Randomized Taxane Trials for Metastatic Prostate Cancer.",
+    "source": "Eur Urol Oncol",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1016/j.euo.2026.11.018"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Investigate the Safety and Effectiveness of SAR448851 in Participants With Early Alzheimer's Disease",
     "source": "ClinicalTrials.gov · NCT07688213 · recruiting",
@@ -3026,6 +3054,13 @@
     "source": "Infobae",
     "date": "2026-12-03T14:46:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONmVDdFJja1A4MjdrSXUweFdtYWF0NkRoSWxnOEc4c1FYSGZ0YXFEY0xxaUZtRG5YTnVsWmk5U1Rham5JLU05bGdPeVhqREVyYWxwbE5hT3dTYy1jYkN0aTJCUHE2akJPc2JlTUQ4RFB5Q3R2S0ZQN2RRQVdZSmpYbTNNUVIyX29UT3hJX0tLeDBHUWlXVXk5enQ1NlhRWU1aX1huVUFDQ1pvSVQ1dWlHb0hHazIxOE02YUktM0JxYVVrel9ZNXY4V1dkRHM1MjZvYTNDWmFVdnplWC1FWVA5eVBERS1jQ1lMZWtfakJ2Y05rY0XSAY4CQVVfeXFMUDBNdGlDa2tCVHk2QlJlTjRDc21aUThIUmVzaENCY3U5TTFXNFlCRzAtMUtwOXlYVGNxVnlnbnpVRGEyWmZfZDhZa2hwbkF3U3dWb1ZEbXhqSlFBTHBQU2o2cFMyaGh5Z0xqQklWSWxNYUxkNHVVM0wyTnZQX2dTQnpFYnM5UDZseU8zU2dSemNabUMwenYxTUpUMGdVUTQtM0N1cTZQQnpGRXZUcENxeF9YYk5vM1NMWEdKZnhXR0p4N2E3U3J1X3BRNUJ5ajVuMVIzWHNBTC1oTTRTc0NiXzdtUGhQZ1NBa2FKYzhqTW04RUNlcTR3QVF6NWVLRm51cS01Y1Q1N3lsOGYwc3RR?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIO halla rasgos genéticos que protegen frente al cáncer de páncreas y mejoran la supervivencia",
+    "source": "Demócrata",
+    "date": "2026-12-03T14:14:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa2VPd1BnR2J6LW1nSEZtbmY2M1QtR0VHRzR0ZjJJc08wTnN6bDhiVGlHZUsyTGFTWWY1WENoOGowUTF2TTZURUgyMmtHR2RsNDg5cVRFYm9jbzcyRFB6V3pwdng3bFotakJXNmZ4ZERKTGJzY2RaTExVU0lCd05LdTNISm5WUU9lLVhtaUV2eVh4NEtJbWdJM2lkY0JSNXJpbVBDbVdXQTZoekQ2YWg2SFc5Ynd5MHpSR1NlTkh1SEg0WnpfcHBDS1U0Mjc2d9IB0wFBVV95cUxOR0ViOGc2WXR6MXlIZFpxb2t1ajlWR1BTeGdLZm5idjMzLVBjQmZPLTdGamt0dkRpdWlfX0hmTlpVQnM2QlQ2d1JfTUtJVlBlRS1hdnF4ellYeWg4V3ZmSl9CM1lXWVFERlNTUXZFV0pQb0V4cC0zd2QwNTk0cklPYkVWWDU5VUp6NnJ0Q0dlMVNEeDQ5dm45a0NyY2c5RnhhR0NkbXVTa19iZDZmVHZ4MGg0WEJMaEZMblZGelFvQXlnbkhkNk9WaW1FQW5GQmt3UkxZ?oc=5"
    },
    {
     "kind": "innovacion",
