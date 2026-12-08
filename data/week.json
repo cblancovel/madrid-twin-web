@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:31:38.072Z",
+ "generated": "2026-12-08T02:20:40.317Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -447,13 +447,6 @@
     "url": "https://doi.org/10.1016/j.jtho.2026.106248"
    },
    {
-    "kind": "publicacion",
-    "title": "The SMARTi reporting framework: call for collaboration.",
-    "source": "Lancet Digit Health",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1016/j.landig.2026.101127"
-   },
-   {
     "kind": "ensayo",
     "title": "Intermittent Androgen Deprivation Therapy in the Era of AR Pathway Inhibitors",
     "source": "ClinicalTrials.gov · NCT05974774 · recruiting",
@@ -466,6 +459,13 @@
     "source": "ClinicalTrials.gov · NCT06330064 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT06330064"
+   },
+   {
+    "kind": "publicacion",
+    "title": "The SMARTi reporting framework: call for collaboration.",
+    "source": "Lancet Digit Health",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.landig.2026.101127"
    },
    {
     "kind": "publicacion",
@@ -706,8 +706,8 @@
     "kind": "noticia",
     "title": "El Hospital público Puerta de Hierro recibe un premio de la Universidad Camilo José Cela por la formación práctica que brinda a sus alumnos",
     "source": "Comunidad de Madrid |",
-    "date": "2026-12-01T15:12:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeVZmLWpuLTJsYkpsaFE5cmJUeU5KTUtHN2d6bVUxQzM4QlRzMHZrOEdFZUdhdTZfaDk3RDY2RHpsbDVydk14RjlUeVdKZmFVWXhYV1huS204MGsxNk4yNmNyQTJ6SDk0YVJKcnVpd3R4TzZiQi1aTjMxRkFBT1BXa1JTUDRGbmpobFpmRTN3aXZEcFNrZC1XVWFnOFRZVkJKVFdyTWs3LVhCemo2WmNvVHdxaHJsRjV4a2cwd29XZXBSaEpzZzZQZm4ycUNlR0RZeXh3S0RIcTBtczhVZUpLVEhtY0tuamF0b2xRVEFoaGFQUQ?oc=5"
+    "date": "2026-12-01T10:34:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdDVROC1vNFhMMDhJbWgtV281NER6bUVpbzRjRVlMMUZnM0JQUUZ4N252b2QxZEcyOUphRmpXZl9adFkxYTVHWnlnYnNXdFFIUjZQUHJlM1ByLUpKN2RXbV83dnRFaHpBSzRTOUhkM2NZVG40NjUtZ0pLX19mbkhuZEdNQlZKb0pNUmI3VGx1UE9NVHpEUEFRWGtaR1RQR3dFek1TZjl4Y0xpaGpoUXpYMHJub2NHQl9nVGVGLUhXM1B1cy1ZN29hNklDNmM0MnhHR3RxaWYydnRUNmFJYjBNUUtWT3JtZTY4Qzc1bw?oc=5"
    },
    {
     "kind": "publicacion",
@@ -854,18 +854,18 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2FUMzFjNWVYelNJMXgyUG1iUXk5RHJVZFZDbjNzd0o4aVBqSm5RNFQzdkFlYlpqbE9jLUtmeGNjbmZOWjlqMU51RnQxMllOcnhhUGpqZGRQT0ViWVkyMG95Sm44TFljZmVzOGtfYWlzZVdSQVhVU1VLb29WOUdHaUxnWUZZUjhCU1FtRlRzZko2U1NzZDNFY1lnTnFvSFBRV3JpQ3hSbkFOUk9IUWxnVzlIbklkZHVwbUUwOWJYWXkzM0NY?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
-    "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
-    "date": "2026-12-02",
-    "url": "https://clinicaltrials.gov/study/NCT05947955"
-   },
-   {
     "kind": "publicacion",
     "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
     "source": "Travel Med Infect Dis",
     "date": "2026-12-02",
     "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
+    "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
+    "date": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT05947955"
    },
    {
     "kind": "publicacion",
@@ -919,18 +919,18 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUh6U0otd2hSQks0RmRwakV5NEN2ZEkzUmpWTUF0R3NBcGI0Z0Y4UVkwMDZ6YkUtTFl3QlJRR255b3VvWkc1WTlDS1JlVVNjMnE5MkhWSnZ4d0pjdlkwYnhCTlR4d284czZsYkVPd0hxaFdiVFBqVGszNjh5QUVYWGQzMGlTQmtDVVZYblV2VzlxYlI5RHpQZnUybnRFcDdwbF9nVW5PNjgxRFV0SUVBTF83ckFNMU1hdFc3ZDNR?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
-    "source": "Rev Endocr Metab Disord",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1007/s11154-026-10108-8"
-   },
-   {
     "kind": "ensayo",
     "title": "ALND vs ART in Positive Sentinel Node After Neoadjuvant Therapy in Breast Cancer",
     "source": "ClinicalTrials.gov · NCT04889924 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT04889924"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
+    "source": "Rev Endocr Metab Disord",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1007/s11154-026-10108-8"
    },
    {
     "kind": "ensayo",
@@ -1364,7 +1364,7 @@
     "title": "El Hospital de Medina del Campo incorporará un sistema de cirugía robótica para ampliar su capacidad quirúrgica",
     "source": "El Español",
     "date": "2026-12-07T15:36:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMUtYSTIxVTdJOERBYnNRSTRvOVVsY2pJY29PWXZ2SEtkMGRtSkk2ZGQ0MXl2SlRPWDZ0WVpIWkFyUnBkMXp1cXh1OTVsY1lQTkpUQjlMMmFSa0MyeXpzY2Z2a1NXR2gxc0Z5ZVppWjZxbjktVFNUTmdrTUM1YVdTSlJFNC1za0xGcW1hZ1BHdWVtNy1relE5TmkyLTRPWW1PY3o4MUZHNF90LVU0SmR5LXE2TWVCTGZUNUFKNVR6NnQ0V2hoODNUNU9vSm9SRnBSTXdGaGc1cE5JRnR1NXpNZWZlaDFNZkc3cllXUzh3YWhYYk5RNWRReEpFTFc4bjB5VnBadm1RRkHSAY4CQVVfeXFMTkRJOGZ3TUpUVHF5LUl6Ynl6RGJacHpQOXpqS2duSXJ5bnN5VG5Bazk2NnZLVkg3andBMzFzMU9hUFVfN2tiNHVSMnZyckZhd2NsN2t2RTBpcEZvRzVNUE1JRWVoRjFva2xQLTVqX0paR2Nxb1VZR2tpR3RxbnVLdTEybjRKeW9heF9TYm1ram5qQm9SelpEUW55MmhUVllFb0EzVzdQcjdEekRFZFdXYXY0UXExdzlIQW5FMXkwSXptc2pFVklpalQ3TDlDaHl5TXU2cUpaemEyMFo0MnNXN2FjTjFXUC1YMDktTkhKdnpPTkhhMkVOeVplQzYxUk52TEdsUTlXZ1pHbkxxamF3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMUtYSTIxVTdJOERBYnNRSTRvOVVsY2pJY29PWXZ2SEtkMGRtSkk2ZGQ0MXl2SlRPWDZ0WVpIWkFyUnBkMXp1cXh1OTVsY1lQTkpUQjlMMmFSa0MyeXpzY2Z2a1NXR2gxc0Z5ZVppWjZxbjktVFNUTmdrTUM1YVdTSlJFNC1za0xGcW1hZ1BHdWVtNy1relE5TmkyLTRPWW1PY3o4MUZHNF90LVU0SmR5LXE2TWVCTGZUNUFKNVR6NnQ0V2hoODNUNU9vSm9SRnBSTXdGaGc1cE5JRnR1NXpNZWZlaDFNZkc3cllXUzh3YWhYYk5RNWRReEpFTFc4bjB5VnBadm1RRkE?oc=5"
    },
    {
     "kind": "noticia",
@@ -3524,6 +3524,13 @@
     "source": "Plant Genome",
     "date": "2026-12-01",
     "url": "https://doi.org/10.1002/tpg2.70321"
+   },
+   {
+    "kind": "noticia",
+    "title": "Ferrol acerca el puerto a los alumnos de la Universidad Politécnica de Madrid y refuerza su compromiso con la formación",
+    "source": "Naucher",
+    "date": "2026-11-26T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTEVaT2FaQ0REcWRBWmRPbDFnekdERFJBRHk5NmpaLURUckZUeUJMT0VWR0I3YVh6VnpPY0R0SUxTdEJsNFJsei1rSDlQUnhYSmpNdzBhYmtlTnhSc1pnR1hVQks1dmthRFlFQW96S05kYS1NaV9qS3p4RVBXSVgxdDJGQjJjeFFrVjlITEc0Z0tGS2xPOVFzczB4MUI2eU9mVy1XdGJ6MUxzT3BvTlh5TFU0QjhMZkN5clpOb2tac2hxVmpHczhmNGR6ejlLVzFqYUhNdnZkNlZuZVZM?oc=5"
    }
   ],
   "uc3m": [
