@@ -70,7 +70,21 @@
   #login .rem { display:flex; gap:8px; align-items:center; color:var(--mut); font-size:13px; margin-top:12px; }
   #login .alt { margin-top:18px; font-size:13px; color:var(--mut); }
   .out { background:none; border:1px solid var(--line); color:var(--mut); border-radius:8px; padding:7px 10px; font:600 11px "JetBrains Mono",monospace; cursor:pointer; margin-left:8px; }
-  @media (max-width:900px) { .c { grid-template-columns:28px 1fr 60px; } .c > :nth-child(n+4):not(.det):not(.sc) { display:none; } .search { margin-left:0; width:100%; } .search input { flex:1; } }
+  .ag-day { font:600 11px "JetBrains Mono",monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--acc); margin:22px 0 8px; }
+  .ag-day small { color:var(--mut); letter-spacing:.06em; margin-left:8px; }
+  .ev { display:grid; grid-template-columns:58px 1fr auto; gap:14px; align-items:start; padding:12px 16px; border:1px solid var(--line); border-radius:12px; background:var(--panel); margin-bottom:7px; }
+  .ev .h { font:600 13px "JetBrains Mono",monospace; color:var(--txt); padding-top:2px; }
+  .ev .h.no { color:var(--mut); }
+  .ev .t { font-weight:650; line-height:1.35; }
+  .ev .t a { color:var(--txt); text-decoration:none; } .ev .t a:hover { text-decoration:underline; }
+  .ev .m { color:var(--mut); font-size:12.5px; margin-top:4px; }
+  .ev .m b { color:#c3cbe0; font-weight:600; }
+  .ev .d { color:var(--mut); font-size:12.5px; margin-top:4px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .bd { display:inline-block; font:600 9.5px "JetBrains Mono",monospace; letter-spacing:.06em; text-transform:uppercase; border-radius:4px; padding:1px 6px; margin-right:6px; vertical-align:1px; border:1px solid currentColor; }
+  .ics { background:none; border:1px solid var(--line); color:var(--mut); border-radius:8px; padding:6px 9px; font:600 11px "JetBrains Mono",monospace; cursor:pointer; white-space:nowrap; }
+  .ics:hover { color:var(--txt); border-color:var(--acc); }
+  .agq { background:var(--panel); border:1px solid var(--line); color:var(--txt); border-radius:8px; padding:8px 12px; font:inherit; width:220px; margin-left:auto; }
+  @media (max-width:900px) { .ev { grid-template-columns:46px 1fr; } .ev .ics { display:none; } .agq { width:100%; margin-left:0; } .c { grid-template-columns:28px 1fr 60px; } .c > :nth-child(n+4):not(.det):not(.sc) { display:none; } .search { margin-left:0; width:100%; } .search input { flex:1; } }
 </style>
 </head>
 <body>
@@ -80,6 +94,7 @@
   <nav>
     <button data-v="centros" class="on">SELECCIÓN DE CENTROS</button>
     <button data-v="alertas">ALERTAS<span class="n" id="nAlta"></span></button>
+    <button data-v="agenda">AGENDA</button>
     <button data-v="resumen">RESUMEN SEMANAL</button>
     <button class="out" id="salir" title="Cerrar sesión">SALIR</button>
   </nav>
@@ -191,12 +206,69 @@ function alertas() {
       <div class="t">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a>` : esc(a.titulo)}</div><div class="d">${esc(a.detalle)}</div></div>`).join("") || `<div class="empty">Sin alertas con este filtro.</div>`}`;
   view.querySelectorAll("[data-f]").forEach((b) => (b.onclick = () => { alFilter = b.dataset.f; alertas(); }));
 }
+/* ---------- Agenda del sector ---------- */
+const AG = DATA.agenda?.eventos || [];
+const AGT = {
+  gobierno: ["Gobierno regional", "#3fdcff"], "altos-cargos": ["Altos cargos", "#8b7bff"], ministerio: ["Ministerio", "#ffc94d"],
+  industria: ["Industria", "#ff5ccf"], hospitales: ["Hospitales", "#5eead4"], medios: ["Medios y foros", "#d7dde8"], instituciones: ["Instituciones", "#fdba74"],
+};
+let agTipo = "todo", agPasado = false, agQ = "";
+const madridYMD = (off = 0) => new Date(Date.now() + off * 864e5).toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
+const dayLabel = (f) => {
+  const d = new Date(f + "T12:00:00"), l = d.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
+  return f === madridYMD(0) ? `Hoy<small>${l}</small>` : f === madridYMD(1) ? `Mañana<small>${l}</small>` : f === madridYMD(-1) ? `Ayer<small>${l}</small>` : l;
+};
+function icsFor(e) {
+  const dt = e.fecha.replace(/-/g, ""), hh = (e.hora || "").replace(":", "");
+  const start = hh ? `DTSTART;TZID=Europe/Madrid:${dt}T${hh}00` : `DTSTART;VALUE=DATE:${dt}`;
+  const end = hh ? `DTEND;TZID=Europe/Madrid:${dt}T${String((+hh.slice(0, 2) + 1) % 24).padStart(2, "0")}${hh.slice(2)}00` : "";
+  const clean = (t) => String(t || "").replace(/[\;,]/g, (m) => "\\" + m).replace(/\n/g, " ");
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//EpistemAI//Radar//ES", "BEGIN:VEVENT", `UID:${dt}-${Math.abs([...e.titulo].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7))}@radar`,
+    `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`, start, end, `SUMMARY:${clean(e.titulo)}`, `LOCATION:${clean(e.lugar)}`,
+    `DESCRIPTION:${clean([e.org, e.quien, e.url].filter(Boolean).join(" · "))}`, "END:VEVENT", "END:VCALENDAR"].filter(Boolean).join("\r\n");
+}
+function agenda() {
+  const hoy = madridYMD(0), semana = madridYMD(-7);
+  const q = agQ.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const base = AG.filter((e) => (agPasado ? e.fecha < hoy && e.fecha >= semana : e.fecha >= hoy));
+  const list = base.filter((e) => (agTipo === "todo" || e.tipo === agTipo) &&
+    (!q || [e.titulo, e.org, e.quien, e.externos, e.lugar, e.detalle].join(" ").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().includes(q)));
+  if (agPasado) list.reverse();
+  const n = (t) => base.filter((e) => t === "todo" || e.tipo === t).length;
+  const chips = ["todo", ...Object.keys(AGT)].filter((t) => t === "todo" || n(t))
+    .map((t) => `<button class="chip ${t === agTipo ? "on" : ""}" data-t="${t}">${t === "todo" ? "Todo" : AGT[t][0]} (${n(t)})</button>`).join("");
+  let html = "", last = "";
+  list.forEach((e, i) => {
+    if (e.fecha !== last) { html += `<div class="ag-day">${dayLabel(e.fecha)}</div>`; last = e.fecha; }
+    const [lab, col] = AGT[e.tipo] || ["Otros", "#8d97b5"];
+    const meta = [e.org && `<b>${esc(e.org)}</b>`, e.quien && `Asisten: ${esc(e.quien)}`, e.externos && `Con: ${esc(e.externos)}`, e.lugar && `📍 ${esc(e.lugar)}`].filter(Boolean).join(" · ");
+    html += `<div class="ev"><span class="h ${e.hora ? "" : "no"}">${e.hora || "—"}</span>
+      <div><div class="t"><span class="bd" style="color:${col}">${lab}</span>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titulo)}</a>` : esc(e.titulo)}</div>
+      ${meta ? `<div class="m">${meta}</div>` : ""}${e.detalle && e.detalle !== e.titulo ? `<div class="d">${esc(e.detalle)}</div>` : ""}
+      <div class="m" style="font-size:11.5px">Fuente: ${esc(e.fuente)}</div></div>
+      ${agPasado ? "<span></span>" : `<button class="ics" data-i="${i}" title="Añadir a mi calendario">+ CALENDARIO</button>`}</div>`;
+  });
+  view.innerHTML = `<div class="row">
+      <button class="chip ${agPasado ? "" : "on"}" data-p="0">Próximos</button><button class="chip ${agPasado ? "on" : ""}" data-p="1">Últimos 7 días</button>
+      <input class="agq" id="agq" placeholder="Buscar persona, hospital, empresa…" value="${esc(agQ)}"></div>
+    <div class="row" style="margin-top:10px">${chips}</div>
+    <div class="meta">Consejeros/as y directores/as generales de la Comunidad de Madrid, Ministerio de Sanidad, Farmaindustria y actos anunciados en la prensa sanitaria y en las noticias de las 63 sedes del gemelo. Se actualiza dos veces al día${DATA.agenda?.generated ? ` · última: ${new Date(DATA.agenda.generated).toLocaleString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}` : ""}.</div>
+    ${html || `<div class="empty">${agPasado ? "Sin actos registrados en los últimos 7 días con este filtro." : "No hay actos anunciados con este filtro. Las agendas oficiales suelen publicarse uno o dos días antes."}</div>`}`;
+  view.querySelectorAll("[data-t]").forEach((b) => (b.onclick = () => { agTipo = b.dataset.t; agenda(); }));
+  view.querySelectorAll("[data-p]").forEach((b) => (b.onclick = () => { agPasado = b.dataset.p === "1"; agenda(); }));
+  const qi = document.getElementById("agq");
+  qi.oninput = () => { agQ = qi.value; const pos = qi.selectionStart; agenda(); const n2 = document.getElementById("agq"); n2.focus(); n2.setSelectionRange(pos, pos); };
+  view.querySelectorAll(".ics").forEach((b) => (b.onclick = () => {
+    const e = list[+b.dataset.i], a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([icsFor(e)], { type: "text/calendar" })); a.download = `radar-${e.fecha}.ics`; a.click();
+  }));
+}
 function resumen() {
   if (!DATA.digest) { view.innerHTML = `<div class="empty">El primer resumen llega el próximo lunes.</div>`; return; }
   const url = URL.createObjectURL(new Blob([DATA.digest], { type: "text/html" }));
   view.innerHTML = `<div class="meta">El resumen de cada lunes. <a href="${url}" target="_blank">Abrir aparte ↗</a></div><iframe sandbox="allow-popups allow-popups-to-escape-sandbox" src="${url}"></iframe>`;
 }
-const V = { centros, alertas, resumen };
+const V = { centros, alertas, agenda, resumen };
 const view = document.getElementById("view");
 document.querySelectorAll("nav button[data-v]").forEach((b) => (b.onclick = () => {
   document.querySelectorAll("nav button[data-v]").forEach((x) => x.classList.toggle("on", x === b)); V[b.dataset.v]();
