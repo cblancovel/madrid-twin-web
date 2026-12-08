@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:29:27.673Z",
+ "generated": "2026-12-08T20:18:11.497Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -5180,14 +5180,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Un nuevo estudio revela que hay un método anticonceptivo más extendido de lo que se pensaba",
-   "source": "ConSalud",
-   "date": "2026-12-08T11:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1pGdnZzei1Gb1htWGw1SG5zNHFXcjV2U1BJaFZhN0xVTDF2WHZJd1V2bWZudFNzT1ZMXzQ1ekhucXpqZ0JRM19TdmdrWUM1RElCbnVpVDhjWVZVTk1mazUzUEphOHVhSHYtNEtTWlMwakVUZEFmb3VFQ09sLXBNYVBHZlg5cFBzMFFfU0tRTU1VTjBmNXpNX2xfcFdlNVYxZjRWMXo2Nzhna1c0Q1NYeVBtNjRGYmc2SU1ic0NETmJGWEtVbXNBemdB?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Cantabria convoca cuatro plazas de Medicina vinculadas al Hospital Universitario Marqués de Valdecilla",
    "source": "Redacción Médica",
    "date": "2026-12-08T10:53:47.000Z",
@@ -5200,14 +5192,6 @@
    "source": "ConSalud",
    "date": "2026-12-08T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3JfSjZDcExyTVFxOGFIUWY3czJQTThxSE1KTUI5Qnp1eUtsYjExMms5c0F4eVd0UER5WGVwWFMwUlNsR2x3Wnhud2NIMERwZ1RDZFFrRlB6b0NoV0Zjc0kybU9aQkE3UUNRMU5fX3djTTd5NEVwc2hZbC0wUmdaZ0pYVnhjcFVTQmx2WDZlV2JuU2pXUDVCMkpnMXhqOVRhRU1DaExPTnFqYnBEUkU0cmZqN25hX09HelBORWt4SEh4Q29YVGVIWmlrNA?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Más de un millón de muertes en Europa podrían haberse evitado: la vacunación sigue lejos de los objetivos",
-   "source": "ConSalud",
-   "date": "2026-12-08T10:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN3pRTEk1NnFRSnlPbHdWbHlrN1VOX0M0YmFsSWdHYTIxYmd6aFlKV3MxN0g4X1I3RDFfSDJFNzhFTFFXVXZsVHFneUtlR1hUTE15bVNzZGRNc1p5VWwwSDJibXJFWUMyU3ItYjluTDQ5UlBiaVE2YW1QQUNtb0llVi1jaUJFMHMtOGE5NGJLTUNJaTY4QWwxMy1xYVNENXN1b0tmbTRpSmJMUEZCTDc5SlFlckdEN2lrSlYxMHRTMFJYbVlpQnFGZWdiNGVLY19hRVVmUHhnMzFWek0?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5244,11 +5228,19 @@
   },
   {
    "kind": "innovacion",
-   "title": "La solución de IA para dermatología de Legit.Health obtiene la certificación europea de producto sanitario de Clase IIb",
+   "title": "Una solución española de IA para dermatología obtiene la certificación europea de producto sanitario de Clase IIb",
    "source": "iSanidad",
    "date": "2026-12-08T07:01:07.000Z",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHdGaXNpcXk5T3RnYmY3dTZvSFAzNm44MWQzOHZabUpHa0taV2txYlY0c1B6YkplRjVEaXpDamZhSVdtTFllb01fM1U5SDc1R0l3MVNyVUNXczdtVXlpMzk4cnZ6YS1MNHVBek1iU3NZUmFEdFpzbzB3aEt6WUFvLXVVVkRMRWJUd1cyaUU5a0xkMGtEZE15b1gydDdFUDJiYlk5aThIS0dWZjdvdHlCNU1hai1mR3lrWTRkVXp3?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "La galectina-3 modifica las placas del alzhéimer y podría contribuir al daño de las neuronas",
+   "source": "ConSalud",
+   "date": "2026-12-08T07:00:01.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWU3anI5NVprdWVuMEV5d0JJOUU2UXJTQVVKUUZSUHN1NFM1RzAya2VQNEZ2OGhnZG5XdUx1Qlpud2ZYUkRpX0xEdzNLZjl3eEUzRFV6bURfVjRvOVo2SVFNRWc0WHFXOXJRVnhQYzZmT1JXMnA2STZkbUFLT2oxUWhSQTlzSXoyeEhVZWdSYVUwZGFWY3pZcHluOGJtQldRYjl3TE96TVhzSW13cjRFbmVmN18zbTNsa3Z6VHFUVE9ZYkphNE43Q0VtUjhxSHdn?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5352,6 +5344,14 @@
    "source": "ConSalud",
    "date": "2026-12-07T06:00:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUXczY0FGakx1aVgzSGc0OUxMSUVFbkVOeDN3SXRQRmxid3JIZUQ2OXl5Y1llSnU0OVVoMTk0NTdLQklaeWIxRER4ZDJWaENWSnBwSnAxMjZ1RnU4X0YxMWpkSUw3ZHBZa1YxVnVOREI5U1pQVExUekdRcHExUmlGRHg0Z0p3ZlJnNGlWR1F3QVdldzRqR2J2cHpIUXBuQmpxOFFKTzU3SHB5Sm4zd1RCNWdBMHJmRVhWQVY2bGF5eGRsbVVYSE5aMjI3Ti1ITmVkWFBFNXl6ZVB3QVloY2gzNWUtTU1rdw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "La resistencia a los antibióticos avanza: los casos aumentan un 25% y ya se detecta en un 6% más de países",
+   "source": "ConSalud",
+   "date": "2026-12-07T06:00:01.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZzNfQ25DMU0ta3h6dzBtSHZveTVBbVBYTU8yZ01TR2xQQk9fS180V2RNbUNTazlOVDBQZlRJN3Q3ZG4wNVRmNEFnOHg5V2xrb1A2UlE2aFQxcU1UMkNKVkNMdVFjYlNiQTZQc0MxVFVJeUpEOW4zbWU3MXhncVhqdDBfUHhUMmNOa3pEbENPSzZsSTZyVVBxeEVSd1Y0Q2I0TGJ4SWxFRVlkN3BuSzhpZi03NVo1T2tXaTNQWERjY3R6dFd5WGZzekhVWlp5Vk5hOVdyN0VqRFo2NHdqN1Jnb3ZuYzlHcnIzVE1FSXpjZFJEMURtZVE?oc=5",
    "outlet": "ConSalud"
   }
  ]
