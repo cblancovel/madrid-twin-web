@@ -1031,18 +1031,18 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUh6U0otd2hSQks0RmRwakV5NEN2ZEkzUmpWTUF0R3NBcGI0Z0Y4UVkwMDZ6YkUtTFl3QlJRR255b3VvWkc1WTlDS1JlVVNjMnE5MkhWSnZ4d0pjdlkwYnhCTlR4d284czZsYkVPd0hxaFdiVFBqVGszNjh5QUVYWGQzMGlTQmtDVVZYblV2VzlxYlI5RHpQZnUybnRFcDdwbF9nVW5PNjgxRFV0SUVBTF83ckFNMU1hdFc3ZDNR?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
-    "source": "Rev Endocr Metab Disord",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1007/s11154-026-10108-8"
-   },
-   {
     "kind": "ensayo",
     "title": "ALND vs ART in Positive Sentinel Node After Neoadjuvant Therapy in Breast Cancer",
     "source": "ClinicalTrials.gov · NCT04889924 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT04889924"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
+    "source": "Rev Endocr Metab Disord",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1007/s11154-026-10108-8"
    },
    {
     "kind": "ensayo",
@@ -1387,6 +1387,13 @@
     "source": "ClinicalTrials.gov · NCT07928245 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT07928245"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Fundación Alcorcón supera los 25.000 procedimientos en Hemodinámica y Cardiología Intervencionista",
+    "source": "Espacio Diario",
+    "date": "2026-12-03T10:26:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmwzd3poNXRGZTd5UGd2Mi0xaW1FUk5ZVEZBNzBXSXRGcVYxX19VWjNpeVduWHFCUU1EeU9nQ3drVHNSdDk3aG03RzFTWEY1a3p1T0lWQXRwNGttbHBRUVh2RV9DSGM2dXc4cHhUazBCXzFaSlRVTVRyeTk0SjhfVlFWZU4teGdkeERSclVCWE1uQjliT2NKUC10RDE4RmNGZlNtd3JXU21iWjlOUmIwUG5ndjI4UU1EUFlZZmdHdFoyVEpkal9oN2x1bjlsck42enRj?oc=5"
    },
    {
     "kind": "publicacion",
@@ -2858,6 +2865,13 @@
   ],
   "isciii": [
    {
+    "kind": "publicacion",
+    "title": "Increased risk of wheezing episodes in the first year after RSV associated hospitalization in children ≤ 2 years.",
+    "source": "Eur J Pediatr",
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1007/s00431-026-07105-z"
+   },
+   {
     "kind": "innovacion",
     "title": "Una investigadora del Campus de Ponferrada recibe un premio nacional por su trabajo para reducir el uso innecesario de antibióticos",
     "source": "elDiario.es",
@@ -2870,6 +2884,13 @@
     "source": "Gaceta Médica",
     "date": "2026-12-07T09:36:44.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmVfOHlpd256Z2pRcXRkbjRxQlhDMWRrOWRFdllQOTZhVV9HSE9CYXdDcTZMQy1ES0lkTmtaUzdHZ191QmhrN1NENnNRYnJGTV9jQV9OLVRxSVljelU3cEhNYWdZZ0RlVjNreGNoOVh3cU5aUGFVWXBGbENSV01PN1ZPcWN1X0xzVVlvY0ZWSEU5cUk4YXlMOE5QRnVzcHQ5WVQtNUF6elhGbUk?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Comparative Effectiveness of Fluticasone Furoate/Umeclidinium/Vilanterol and Beclomethasone Dipropionate/Glycopyrronium Bromide/Formoterol Fumarate in Patients with Chronic Obstructive Pulmonary Disease Stepping Up from Dual Therapy in the United Kingdom.",
+    "source": "Adv Ther",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1007/s12325-026-03885-w"
    },
    {
     "kind": "publicacion",
@@ -2898,6 +2919,13 @@
     "source": "Cadena SER",
     "date": "2026-12-06T11:00:06.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQWhCc0V2aUVVZWoxNnAtZnRhYTlDOFVDYzJCODYtUE5TQVlxakxzQkdNODhfTGw0WXFkLUJ6S2taWS1jZkdUSEt5bnNXcC1vb0s5SGc2RHRuTUhZZ0k2b1hkX2VEcGZzQVdEWHYxTEZNYUdWc0hjQXI5dl8yZkNBUjM0SW9qeHV2R2d3MU5GenlBaWlEbjV5bkJEbWdmbno3SFloak5NOEx1bTdudDFUbVIwenpuTldERFdON18yWDlYbTQ0S0pPdmlyY3RMdGZseWJwZFBrMnQweVRxT09aTTdNMXBOUGpoeGZsSEtmQTBEdlo3LUhlek8tRGFac0o0MW9mOVRHTkJMeW5GRXdackFsNWZjSkNoTWw2U1dMQVUxdnJoM0RrMWJ30gGqAkFVX3lxTE1BaEJzRXZpRVVlajE2cC1mdGFhOUM4VUNjMkI4Ni1QTlNBWXFqTHNCR004OF9MbDRZcWQtQnpLa1pZLWNmR1RIS3luc1dwLW9vSzlIZzZEdG5NSFlnSTZvWGRfZURwZnNBV0RYdjFMRk1hR1ZzSGNBcjl2XzJmQ0FSMzRJb2p4dXZHZ3cxTkZ6eUFpaURuNXluQkRtZ2ZuejdIWWhqTk04THVtN250MVRtUjB6em5OV0REV043XzJYOVhtNDRLSk92aXJjdEx0Zmx5YnBkUGsydDB5VHFPT1pNN00xcE5Qamh4ZmxIS2ZBMER2WjctSGV6Ty1EYVpzSjQxb2Y5VEdOQkx5bkZFd1pyQWw1ZmNKQ2hNbDZTV0xBVTF2cmgzRGsxYnc?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Antimicrobial resistance among child deaths in community settings compared with healthcare facilities in the Child Health and Mortality Prevention Surveillance (CHAMPS) network.",
+    "source": "BMJ Paediatr Open",
+    "date": "2026-12-06",
+    "url": "https://doi.org/10.1136/bmjpo-2026-005311"
    },
    {
     "kind": "publicacion",
@@ -2947,27 +2975,6 @@
     "source": "Univadis",
     "date": "2026-12-03T13:18:19.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPME15WGZKb3oybFRDNk1TUHhrRjNidm16XzltTERlSmdUV2RJNUtfdG9oMGJkd283aV91YThmLVVJcFJPOExjWE1CVEZjWGJESHU0RUJLM1VWUnE1SGtmNTZMaFBkRGFSWTFlcHVnaGJmZzhkb0hyZ3B6a2dmNHZJeXE4WEVzRWR1VzZNR1RLZGdxTlVveUlfdWxZc3JjeC1tLTFVVndlZ3Fndw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El personal investigador del CIBERFES se reúne en el ISCIII para impulsar el proyecto FRAILFES",
-    "source": "CIBERFES",
-    "date": "2026-12-02T16:43:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTVJYbGNUN3hQdlZpeWNURURKQTkyb3NDMHN1RzZBV3BKTGlMcUFIU2NYRzlobTJYeFpKZW1iSmpZWXhjdWVoSW00czF4d1B6NEY5NFdNQWVDdklrRjlPWS1obUR4Q2k3bmRQVmMzcXBtSUM5NjZ3a2dtQVY3TWtxU3I3OFA5S2xhVUxWNkJFWlhRZEc3V3dZTkFDc2NsSjYzMWRLQUI2TE1qOGpZTXBIb29GRmJCN1hYczFVRXEwd1U5OTBaOEE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Consenso sanitario para impulsar la investigación clínica en Atención Primaria",
-    "source": "Diariofarma",
-    "date": "2026-12-02T16:32:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWg1MEpPNDZ6SlladVhTNU5qN3M0am90T2NvZE5ZM2JwaGpCSlF3Umdmb1lrUlRUbGxqN3p1WlRTMHJLdDFoZEVIU2tmZWRYTTJlc3VqZTcwZG1tSERvMFd1VGt2UFlOQlQ2YWdHR2NZeWVVdFhEX3pQZjN2X0tBTVZqdDhBYmJuai1vTTE2SldHSW5iUWVWTmxKSFdLeHZ4M1VkR0ZseHlyTVM4ME85Y2RsYw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "SEMERGEN propone reservar parte de la jornada laboral de los médicos de Atención Primaria a la investigación",
-    "source": "notiecuador",
-    "date": "2026-12-02T14:19:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb0ppVjhwemRqWFR3Q0VuclpmZnhPazRtdV9MeG9yckZ5TzNZazZZWFFKTTdYRXRWeXpnWlBSYVl3WE8xQ3ZkQ1E5elY5N1lZcEdHTGpiV0ZvS0hlc0Z4V3dxN1FxZEZ5ajZjeTUwUUwzM25HOUFBZmFtNkFSLTBndHVSbEdDY1hxQ0Z3R2JpRE1oRFVqMXlNMUxPS0dpcVQtVDFVV2VkQkc5cXV1NFY4TS1JWERmcldsdl9uZGZvOXFXZ1VTVTA0a0pKOTdETHprLXJCM2wzWW9Hek5XSmNMQjVlaEpvNlpTQ3B2Nw?oc=5"
    }
   ],
   "cnio": [
@@ -3830,6 +3837,20 @@
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRGtDQTdUeDRQSUpQM0ZPMi1OUko4ZVE0UDRjTzBMMkNaalVEaUJCMDluTVNjUmpQQUtTQUY3V09zc2F4cXg5N1hGTFN1WkR6VnNTbEx5Zk1KMjBBRHQ4ZjBnUlpoeFZ6dHNqNEVnR0tLZWNxcjdQM3hvbjg0VjRtTWJ4TTJXTW5CaXlqWDlFdUNCUkxwdjFqSnVGVkJvazR0Z2U4blNINkNTODAwSHk3TlJkRlRTM25tcUUzQWl2VFB3bTlyX1pwendwa3ZJRE1xYV85aQ?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Proteomic profiling of the interactome of phosphorylated tau aggregates identifies putative modulators of Alzheimer's disease.",
+    "source": "Neurobiol Dis",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1016/j.nbd.2026.107700"
+   },
+   {
+    "kind": "publicacion",
+    "title": "The universality of postpartum-specific anxiety: A cross-cultural measurement invariance analysis in seven countries.",
+    "source": "Arch Womens Ment Health",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1007/s00737-026-01797-w"
+   },
+   {
     "kind": "innovacion",
     "title": "La Dra. Sandra García-Botella, cirujana general y hepatobiliopancreática del Clínico San Carlos, nueva secretaria de la Asociación Española de Cirugía",
     "source": "Noroeste Madrid",
@@ -3919,23 +3940,30 @@
     "source": "MuyComputerPRO",
     "date": "2026-11-18T14:44:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnNSdzlqOExkaHVWZlZkVXotRWxOYkowM3dmMUFHRW1TZzdwdnZmTlRRUmY1VmtjZVFEcVdCcWJBUHdXcDJSZFBWUjBiNlBULTB1WktXWmlhS1ZsVHdwWVFQc3dZUXVUeDFwUWFxbmlvSkxzSG9CRFJxRzVPQkJUOFNoQjJDQUoyXzhFa1UzaWVsRWl1di1vR2N0aWxERE1oQmw5bXpPcEc0cU9WaEF0amFmT29YcElmWUFBbQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Un informe jurídico acusa a la Policía de actuar \"gratuitamente e innecesariamente\" en las cargas de la Complutense",
-    "source": "RTVE.es",
-    "date": "2026-10-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnJNdlhYaGVMQmp1OXhiZXVGWTM2OVJvUkpjNnlMZlJ0QVNfWWZEN0tlZzM5YzZBN1hrTkRSQ0xLblhaQ2xkOG9LVkNWbTFfb3VHSS1MRl9scXpkc3g2aEhKeEdWalcxNDBWOHhJakhyNHV1NEwwalNuckF3d2N4UjJNTDFaUlU2bHZVSmpkQXhyT0o2LXdlUXg0cHZ4XzExQlBqOXJoemtpS2ZWMGZ5SnJWMExCSkVa?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Delegado del Gobierno en Madrid anuncia una investigación por las cargas policiales \"inaceptables\" en la Complutense",
-    "source": "RTVE.es",
-    "date": "2026-10-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWdTTEFOOGR4TGVtelREWEhrSjNQUDNTeE5NYUJIVTAzNm9KdlJpLU5xWklMVlNqd091bjN2VzFSZ3puRUd1cGVkUVlwSkx2NDVqWnA3MWdfbjU0SUh2X0EwRHR5YmFKUzZDTGdsVEdVT0wwQ1RLalFFcUVGQ3hIU2p6VTNySW5rTFptLThBNkJVOF8wZlFyb1c3MWg0TC1RZWJWWHh3dGZwQ3FLQXdsRldMVkpxeXB1emR4TFhmNXBNTVE4TWhLUHY2SDNTYzg4eEM5SkhSdFBPSU9mTHV2ZS11UFBwdw?oc=5"
    }
   ],
   "uam": [
+   {
+    "kind": "publicacion",
+    "title": "Increased risk of wheezing episodes in the first year after RSV associated hospitalization in children ≤ 2 years.",
+    "source": "Eur J Pediatr",
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1007/s00431-026-07105-z"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Investigating the impact of cognitive reserve on the efficacy of functional remediation in bipolar disorder.",
+    "source": "J Affect Disord",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1016/j.jad.2026.122832"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Proteomic profiling of the interactome of phosphorylated tau aggregates identifies putative modulators of Alzheimer's disease.",
+    "source": "Neurobiol Dis",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1016/j.nbd.2026.107700"
+   },
    {
     "kind": "innovacion",
     "title": "Premios de Investigación de Madrid: seis ganadores",
@@ -4357,6 +4385,13 @@
    }
   ],
   "uah": [
+   {
+    "kind": "publicacion",
+    "title": "Investigating the impact of cognitive reserve on the efficacy of functional remediation in bipolar disorder.",
+    "source": "J Affect Disord",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.1016/j.jad.2026.122832"
+   },
    {
     "kind": "noticia",
     "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
