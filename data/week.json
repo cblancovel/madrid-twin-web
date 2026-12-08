@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:40:41.938Z",
+ "generated": "2026-12-08T19:29:27.673Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -24,6 +24,13 @@
     "source": "ClinicalTrials.gov · NCT04663347 · active not recruiting",
     "date": "2026-12-08",
     "url": "https://clinicaltrials.gov/study/NCT04663347"
+   },
+   {
+    "kind": "noticia",
+    "title": "Un muerto y dos heridos graves, uno con las piernas amputadas, al chocar un coche contra un árbol en Colmenar Viejo",
+    "source": "El Mundo",
+    "date": "2026-12-07T13:47:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIRGRiQkhsdDh3YS0yWXZTRU0zbzlTVF9kTms5YWlWa1k3dTdCWS1seW9zbjZWMVZqMlB5cXpuVkhpeHJzS1c2YlhQZHg4b084RkJxSUNxeGVkdS1QY2NFQmlNTXhuUmt5OVBONzdWel9XVUsxUkFac0Jn0gF6QVVfeXFMUFNpaHUxSGFMUWFtUnRQM3hMcmlwS0JNNnFYa3g0MWRaUmNGMGs0dGFLY1FQY1BYZkRpQ3BJcU9HZkE1bndfeXVVOGZaX0hnZ3VCZThJUDNkU25IT1N6Y2JvSFpKN01vTElOeGUxbU04M3Y2UDd6MklzT0E?oc=5"
    },
    {
     "kind": "publicacion",
@@ -108,13 +115,6 @@
     "source": "El Faro de La Palma",
     "date": "2026-12-02T14:01:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1ZkY3I1OC1WVk9XUFJVSFV2QmhJeDY4QUt2SzFxVUFiNTZHdm5PMGVOd1AxeUVvTTdoMW5OT2tYWGhkZkFVRjd4eWREN0Rfc1FqV3BidXA5dXl2V2xZY2hnaGlZbmtqaVdJUWx0Z0RreVBvZFhtMGpvYVNPbDVnYWhiUjVhbDQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Un trasplante para toda la vida: el nuevo reto de la medicina española",
-    "source": "Euronews.com",
-    "date": "2026-12-02T05:01:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVm1sU2NfYXo1WHFJOW42UlYyNWVnMlFsR3NTUGRJa1ZFZ2RPMXlSWG5LbENqTWVPVlA2T2I2LVEzbEp3S0ctN3VpMjRFMjJUQU9MdjlPZ0M4V2lEemtfeVFMZldSREZDZ1hERDkxaGxhU0xIWFhDOEhONHV3SDFXZmlEN0RnWmdSN3dfSW8xNC1uZldNWWV4blIzYno3VDVIZlRqRU9HRndsRFkwcmNr?oc=5"
    }
   ],
   "doce": [
@@ -2661,7 +2661,7 @@
     "title": "Un investigador de Sevilla conquista un prestigioso premio nacional por un trabajo para vencer la resistencia del cáncer a los tratamientos",
     "source": "Diario de Sevilla",
     "date": "2026-12-04T17:52:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONkFkVWlZY01iOXNEdXBWOUJLbG0tYWFGcTJ3MHdqZlp2WFBxNjUwTndwbnF0N2hYRmQ5ZnhLMG9pdVFOUVBnY0pTZ2xMejlaR01LdEZzQTdxMklQbmhmbU9JVXJpLVozaGNlcXlNaDMxN0NqNEVlcjI1LU9pUzV2ZXV3elAzWlhfOGNXLXVYTFhlbTBlOG9Wdk9rVzBhTWVpc1dUNzAxWXhpUE9JT1FOQzROb0J0WUhoNTQ1N1VXcWZoLUFiQmcyS0pYLWxDRWExUzVPVzZWUl9pZ3Y1WW9mZQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONkFkVWlZY01iOXNEdXBWOUJLbG0tYWFGcTJ3MHdqZlp2WFBxNjUwTndwbnF0N2hYRmQ5ZnhLMG9pdVFOUVBnY0pTZ2xMejlaR01LdEZzQTdxMklQbmhmbU9JVXJpLVozaGNlcXlNaDMxN0NqNEVlcjI1LU9pUzV2ZXV3elAzWlhfOGNXLXVYTFhlbTBlOG9Wdk9rVzBhTWVpc1dUNzAxWXhpUE9JT1FOQzROb0J0WUhoNTQ1N1VXcWZoLUFiQmcyS0pYLWxDRWExUzVPVzZWUl9pZ3Y1WW9mZdIB5gFBVV95cUxNa1ZBc1BTYVhQaFpZUHU0VVRfUWpmS2lUVHo5WmczeVFLeEh5dHFQalZBcG9lU3NpRjhiWG5DWFJlOFI0OTJIakdsejBVb2xjZW13bjZGWG15azktRDRxN1pvNXZZNDlHSVFmTFlEYVNfX1prUUVqWURUY3FHeUpyRW5fZVhpQ3JZNlFJVUd3bk5DRW03TU16OTljOU9ZY2dZc05tUklKU0NNdktmNUN0OXNKNDBNT3Y0b3I4VmtSbUJDQzBlQ1B6bi1tdUQyWDlLQnFVX2J3RFJwWm1lTVNRZ2dBekZIQQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3364,6 +3364,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Sanidad presenta el primer Atlas asistencial centrado en la atención al trauma grave",
+    "source": "Ministerio de Sanidad",
+    "date": "2026-12-04T11:19:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10UVVDZUVFekl0em8teUNZZ3FOeVJEd2NtSk9KanA4U2lHZnREeV9OajBmMzNmOVlpMkEzbDI2S195MTFlc0ZpUU1rY3dRT29tTUJyVW5vUWlzWUFmNnFkTlVzVUtqcTRnelE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Ministerio de Sanidad acredita Oncología Radioterápica del Hospital de Toledo como Unidad Docente",
     "source": "Objetivo CLM Noticias",
     "date": "2026-12-04T10:40:50.000Z",
@@ -3796,6 +3803,13 @@
     "source": "Diariofarma",
     "date": "2026-12-02T16:32:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWg1MEpPNDZ6SlladVhTNU5qN3M0am90T2NvZE5ZM2JwaGpCSlF3Umdmb1lrUlRUbGxqN3p1WlRTMHJLdDFoZEVIU2tmZWRYTTJlc3VqZTcwZG1tSERvMFd1VGt2UFlOQlQ2YWdHR2NZeWVVdFhEX3pQZjN2X0tBTVZqdDhBYmJuai1vTTE2SldHSW5iUWVWTmxKSFdLeHZ4M1VkR0ZseHlyTVM4ME85Y2RsYw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Ocho proyectos y dos trayectorias reciben los XII Premios Somos Pacientes en Madrid",
+    "source": "Diariofarma",
+    "date": "2026-12-02T15:52:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV3JJWmh6ZWNsX3BaazJRa0xWZFRqYWdiRWEyMVp1czNxdnpLeV9SYkRVTzRBa1VlcDF5ek00Wm15YkJDanhqeGF3M05reHZVYWhiU001azh1Y1ZDOFhoN3FxU1k5Zk1TVE83T2JzUHBjYUk0RndmdEFCbGVRcGhCd1ozLS1EVEc1NWpTeFVTUlk3NUYxTVUydXlNN1hkOHBQSVBSbVY1TUNOT2JTV1lLa3ZZOTdveWJUX3c?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5102,6 +5116,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "atención 24/7 Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-08T19:33:09.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5NnhwRzJfU0pDQzZQUU9TRHBpbjZFNGNqVUNQZk80a08xX0xyS3N1SkpPMGRrdG5sSU5FZFQyN2MtMXloWGhaSXE3WWVCQnRkMFhGVkRn?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Los traumatismos oculares provocados por el pickleball pueden aumentar el riesgo de glaucoma",
    "source": "ConSalud",
    "date": "2026-12-08T15:00:02.000Z",
@@ -5158,6 +5180,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Un nuevo estudio revela que hay un método anticonceptivo más extendido de lo que se pensaba",
+   "source": "ConSalud",
+   "date": "2026-12-08T11:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1pGdnZzei1Gb1htWGw1SG5zNHFXcjV2U1BJaFZhN0xVTDF2WHZJd1V2bWZudFNzT1ZMXzQ1ekhucXpqZ0JRM19TdmdrWUM1RElCbnVpVDhjWVZVTk1mazUzUEphOHVhSHYtNEtTWlMwakVUZEFmb3VFQ09sLXBNYVBHZlg5cFBzMFFfU0tRTU1VTjBmNXpNX2xfcFdlNVYxZjRWMXo2Nzhna1c0Q1NYeVBtNjRGYmc2SU1ic0NETmJGWEtVbXNBemdB?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Cantabria convoca cuatro plazas de Medicina vinculadas al Hospital Universitario Marqués de Valdecilla",
    "source": "Redacción Médica",
    "date": "2026-12-08T10:53:47.000Z",
@@ -5170,6 +5200,14 @@
    "source": "ConSalud",
    "date": "2026-12-08T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3JfSjZDcExyTVFxOGFIUWY3czJQTThxSE1KTUI5Qnp1eUtsYjExMms5c0F4eVd0UER5WGVwWFMwUlNsR2x3Wnhud2NIMERwZ1RDZFFrRlB6b0NoV0Zjc0kybU9aQkE3UUNRMU5fX3djTTd5NEVwc2hZbC0wUmdaZ0pYVnhjcFVTQmx2WDZlV2JuU2pXUDVCMkpnMXhqOVRhRU1DaExPTnFqYnBEUkU0cmZqN25hX09HelBORWt4SEh4Q29YVGVIWmlrNA?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Más de un millón de muertes en Europa podrían haberse evitado: la vacunación sigue lejos de los objetivos",
+   "source": "ConSalud",
+   "date": "2026-12-08T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN3pRTEk1NnFRSnlPbHdWbHlrN1VOX0M0YmFsSWdHYTIxYmd6aFlKV3MxN0g4X1I3RDFfSDJFNzhFTFFXVXZsVHFneUtlR1hUTE15bVNzZGRNc1p5VWwwSDJibXJFWUMyU3ItYjluTDQ5UlBiaVE2YW1QQUNtb0llVi1jaUJFMHMtOGE5NGJLTUNJaTY4QWwxMy1xYVNENXN1b0tmbTRpSmJMUEZCTDc5SlFlckdEN2lrSlYxMHRTMFJYbVlpQnFGZWdiNGVLY19hRVVmUHhnMzFWek0?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5214,14 +5252,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La galectina-3 modifica las placas del alzhéimer y podría contribuir al daño de las neuronas",
-   "source": "ConSalud",
-   "date": "2026-12-08T07:00:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWU3anI5NVprdWVuMEV5d0JJOUU2UXJTQVVKUUZSUHN1NFM1RzAya2VQNEZ2OGhnZG5XdUx1Qlpud2ZYUkRpX0xEdzNLZjl3eEUzRFV6bURfVjRvOVo2SVFNRWc0WHFXOXJRVnhQYzZmT1JXMnA2STZkbUFLT2oxUWhSQTlzSXoyeEhVZWdSYVUwZGFWY3pZcHluOGJtQldRYjl3TE96TVhzSW13cjRFbmVmN18zbTNsa3Z6VHFUVE9ZYkphNE43Q0VtUjhxSHdn?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Más del 60% de los niños europeos no consume verduras a diario: la actividad física también cae en la adolescencia",
    "source": "ConSalud",
    "date": "2026-12-08T06:00:01.000Z",
@@ -5234,14 +5264,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-08T05:28:37.000Z",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NYkV3U2JFY01LeVZaTkhMWU9uUmpxRDZnZXc1MjlGeFExVVNaYWFFYWY1bE5Hd3VTclJYaUdIYjRzdkp4YTFHQkg3UjFaQUpOR29ydUtXZjEzbFgx?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "laboratorios Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-08T04:17:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVFF4RkVfREdBaXBBdktjcUdodzAtSy1YaWsxMjFjRTZwNG1qT1YtdXRrcy1DMTExVzNlUWctQ2NYNU9sdERYWGdHVHBTYjdVVGh4Ng?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -5330,14 +5352,6 @@
    "source": "ConSalud",
    "date": "2026-12-07T06:00:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUXczY0FGakx1aVgzSGc0OUxMSUVFbkVOeDN3SXRQRmxid3JIZUQ2OXl5Y1llSnU0OVVoMTk0NTdLQklaeWIxRER4ZDJWaENWSnBwSnAxMjZ1RnU4X0YxMWpkSUw3ZHBZa1YxVnVOREI5U1pQVExUekdRcHExUmlGRHg0Z0p3ZlJnNGlWR1F3QVdldzRqR2J2cHpIUXBuQmpxOFFKTzU3SHB5Sm4zd1RCNWdBMHJmRVhWQVY2bGF5eGRsbVVYSE5aMjI3Ti1ITmVkWFBFNXl6ZVB3QVloY2gzNWUtTU1rdw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La resistencia a los antibióticos avanza: los casos aumentan un 25% y ya se detecta en un 6% más de países",
-   "source": "ConSalud",
-   "date": "2026-12-07T06:00:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZzNfQ25DMU0ta3h6dzBtSHZveTVBbVBYTU8yZ01TR2xQQk9fS180V2RNbUNTazlOVDBQZlRJN3Q3ZG4wNVRmNEFnOHg5V2xrb1A2UlE2aFQxcU1UMkNKVkNMdVFjYlNiQTZQc0MxVFVJeUpEOW4zbWU3MXhncVhqdDBfUHhUMmNOa3pEbENPSzZsSTZyVVBxeEVSd1Y0Q2I0TGJ4SWxFRVlkN3BuSzhpZi03NVo1T2tXaTNQWERjY3R6dFd5WGZzekhVWlp5Vk5hOVdyN0VqRFo2NHdqN1Jnb3ZuYzlHcnIzVE1FSXpjZFJEMURtZVE?oc=5",
    "outlet": "ConSalud"
   }
  ]
