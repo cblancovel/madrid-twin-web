@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T08:51:32.764Z",
+ "generated": "2026-12-08T09:40:32.457Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -552,6 +552,13 @@
     "source": "Br J Cancer",
     "date": "2026-12-06",
     "url": "https://doi.org/10.1038/s41416-026-03674-w"
+   },
+   {
+    "kind": "noticia",
+    "title": "Doce hospitales de Madrid se suman a la Semana de la Ciencia",
+    "source": "Madrid Actual",
+    "date": "2026-12-05T10:18:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTTFkbHVnTFBvLWNFZmNQZERMbjYyX0M4UVlGSmtVakthallXdmxkYnpJd1lCRWkwZ3VtdXQtdGRrZ1pQckREVDZ0cUp4a1BIeHNXMVlZeU9TU1ViVEVwY21fbWxSZkM1NXhheUE1TFR5UE1mM3pvWnU4RkZja0ZyeGpZUEFiSlIxSkhoNHNscEoxV21lUnM4YXQyVlpneVVka0MwNDJYOUNUbGhteHRIWjB0MWZkQm1QNVZqNjZqMmZ1RFl0UXllUTdoRHVmX3A5bVJyR1VkSUVRQQ?oc=5"
    },
    {
     "kind": "publicacion",
@@ -1206,6 +1213,13 @@
    }
   ],
   "alcorcon": [
+   {
+    "kind": "noticia",
+    "title": "El Hospital de Alcorcón alcanza un nuevo hito: 25.000 cateterismos en 23 años de trayectoria",
+    "source": "Noticias para Municipios",
+    "date": "2026-12-08T09:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORlZqYVNHeG5NT1ZyTk9WNW5kZC1PYjN1N1pYQktNazA4SjZSaVQ5bmhoQ0ozM0g4dnhlcFJGT1FfdXpxeTZzTHJ0N0ZraUtmdXh4LWhBejRYZ2J6cmpNLTB5Z3RDc3JDRm92RXFvZ1NVTmEtZHJ6Ynd5aTBJWVFLZDZqYl85czlZZm9OZWd3OV8wbTd1QUMxYWkycWw0dE1ZYXc?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La jefa del Servicio de Oncología Médica del Hospital público Ramón y Cajal recibe el premio 'Mujeres por la Oncología' de la Sociedad europea de la especialidad",
@@ -3780,6 +3794,13 @@
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUFIzbnVyR00zSnE0ZnVBVTlCRmpuY25JN0ZfMHpGRE84dk9XN0RsaUFpQmJmV2h6ODRvUHZuWXROTmxrUkc1c01RbXUycDhKRVNpWUl1RVZnbWx6ZjlQR3hqNGdsZU1LTFJtYk9mMElWU0NtZ1N1QzhkNFEySDhicEx0Qk5yejI0R1J6eGR3UlN6d05PV3JmY21mVFdrVW9tWlQ4cW55NTRKck9rWWRGVHZpbUNHNDdvLVh3c1NzSTd3ODkwZGZVdVc3Yw?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "La Universidad Carlos III identifica el uso de palabras codificadas en vídeos antivacunas para esquivar el filtro de TikTok",
+    "source": "El Periódico de España",
+    "date": "2026-12-02T08:42:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHc3WUN3eXhsZHVhMEpCV3JPMEFMY3FmNnExMHZsVEQ5WkgzLVJWZ0JFd0tBc1QtQ3hOcFN5aXpKTjNlZVh5enIwWG1wV1V6ZjRIOVhxNUlkdU5NOVlQemlaLUJ0VHBNMWpqem5VZVZDa0lhbzl5UUpWRnlVRjdiRGpfMV9Wdi1tN2kxZUpxVWwtb3ZP0gGUAUFVX3lxTE1hUTJHYjZMOV9SNWthaktfdEpyUjViUmlIZTJITjhEWEpMZmJrTjk4NmpyNllBTWIwVmUxaG5rR3hUMmMzQzVxQ0J2ZHMzUVh4ZWk1U1FDRXF5VkFDeVdrTUE4akVsc2RHcktqcjlOWEROR2JrM1ZoUzFiNURvUzhTX3pjQ29YZXNqS25rZnFKZklQbEg?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "3D-bioprinted delivery of a multifunctional small molecule promotes diabetic wound healing.",
     "source": "J Control Release",
@@ -3855,13 +3876,6 @@
     "source": "Indra Group",
     "date": "2026-06-26T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid crean una cátedra de investigación en tecnologías cuánticas, espaciales, radiofrecuencia y electromagnetismo",
-    "source": "Indra Group",
-    "date": "2026-02-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNLVNJYmM5dHFsb1EwTkh2RnZ5X2VKQlFmUVNsVnA2NFpTNEJ2VkZSMFdOWElZQUpqYWNDOW12blFubmF6b3g4SmxKYlpIa0JBS21QSng4STJDeUEwRHFsdUJvOGx0Z2g0UG0wSnZaaEYyTzVCMmh5MHM2Vnc0Ry1NbjhXcUh5aG1kVGh2S01JTjZjMDBOU3k4WGRJR1lPd3A3UDhCZER5d0t3ZmJPclF2NnlnVGVXWnlGakQ3TWlydlo3bzBrWVlsQ2I4Y3JzcmMwUFpXLUlIek1BN2FrakxjNEgtOWltR3dJY1dfeHZLWkw1MGZETUFSSUtZWWc5V3c4dlh3UVZTLWhpbmxWbGE3Q2xTcjFUNEIxWmdhWDFfRHo?oc=5"
    }
   ],
   "urjc": [
@@ -4045,7 +4059,7 @@
    {
     "kind": "innovacion",
     "title": "Una investigación en la que participa la Universidad de Alcalá confirma la degradación global del permafrost",
-    "source": "Portal de Comunicación UAH",
+    "source": "Universidad de Alcalá (UAH)",
     "date": "2026-09-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWQ4eGVWZ1Z0Uk9xUDJqSHllRGNJc1ppNEZjNVgzdzUxOFFMZDJHWlhMdUxNZExQUXlQbDhFTEFLZDU1VzhMd0NTZWhqcGZyVjlfMlU1TXVZemRFSVZsWUl0a3JfT1ZBN0xYbmFMcnI0NkRydVNZN2dhMlZMdDU4MTc2b0JRdjc5V19FUkRkeWhvUVBydVk4ZFlNdzJkcnR2X0ZUNlBqNTgtVFowWUJNeWZyQWxrUy1iVGw3VGJhMy1wczI3V0FCWGp0MldleVhpZzNvc2RkZ3pTREVfM0g4cURxY1FiTEVkQUJr?oc=5"
    },
@@ -4065,6 +4079,13 @@
    }
   ],
   "elpais": [
+   {
+    "kind": "noticia",
+    "title": "Morir de dengue mientras se espera una cama de hospital en Perú",
+    "source": "EL PAÍS",
+    "date": "2026-12-08T09:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUtvUE00V2QwNWlVcHp4VUJpOVEwT3JJZ3VBUFBUVnlReENhNkszQ2FmcTdWWHRmb1pYTUtQbEJMaFVZVG41NzdmSzBQdjVnZ1F4VGFMMjBLTGp6VmJVSEU4Q3I5V1hVemdTNHFReFdBb28zaFI5aG51alFmQnJ3Z2ZmelJzRC1SenV3R3hsU3hKMVN6QUlhdUtvVkxnMWhjRzNMYmU3bXhyb0g5QmhmNUNYONIBxwFBVV95cUxQWnBKbF90bkdXUC1OUWlDQUtpNTJCSkZqazJ2V2I1M3lmR2l0ZzBNSmVBMlRjZlJfMDZlbjYwdjdUd2xhLVptaFBCckNYUVJMWW5JSDc2M2k3ckw2U2NrbGFWeFhQdlhRYl8xZlp3RUlmenRjaEFEUF90Z24xTUZoMmdOd290LWhtbUVCOGRwTWoxaVhSenhHc2RCMW1yeHVvSlRSaXkwX2RyaVh3NUFvVjE4bmZGRElycFJ6akJwaUpudmItUWV3?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El dolor lumbar afecta a 635 millones de personas y se ensaña con las mujeres",
@@ -4106,6 +4127,13 @@
     "source": "EL PAÍS",
     "date": "2026-12-06T09:30:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYlJZUGdOLVlMSEU1SGc3ckxvZDN2cnNvUWJnRklWUks1bXZUdnFSWG1LbWxLeEpudUFPV0s5RHl4QzNwRWpvNmhmb3lhV3BfOHd1b1JnMXBBbHNJUjVJMVlOZXp5Vlh3U0hocDdfcTFjYURRZE03eFNyWDRXRWYxNUR1c3c3eHMxbi1GaVg4d3RWTmZCNjlrZzZ6VVhPeWdud0d2ZkhfY3NRd0p4T0daaFRWNzRjeVExRlZpVU93MGZlWnlKRWl4dl9NZ2tIc0RjY2hTMTJfeGxYbmpwcnFQUUhnX1cwRGQzZ0ljbFdUaVBfdTZjVEVKQS00VHhGR0ZWVEZkQjJB0gGaAkFVX3lxTE8zUEhWdFlzUlhhSmVfVm5xNEQzU1Z6eVJreU1heEg0TlhjeHdGTFloTk9SZXY4RFk5NGhNRi1iWk5uT2JvVzNlcE1WVXd2UEJVcFF5Q1VlN3ljSW9MVzV1VWptX2NKLWVaUXVVb0hHUXBOLUhYeko5TXl6bFo1RmxBVzVvWVVfdUR6ZmlmWmdCYlJwTmhYb2lGU29Bb0Jna3JyRDhpTmY5NmYyS1A1Qko5ZzFKVDl2Tzlkakd2Q0FxRjFMbHVxZEQ0S2tnaU1vdXQtV3FzUE5XMFkwT3dWWU95Y255Ty1NOGExRWdFQ2h4U1V0RHdFVVhudDVOXzFEUWR5MHhuYkQ2UGpuT2JNd0h4T09DVU40N3llQQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "¿Dónde juegan los niños? Los coches, el miedo y la tecnología los han encerrado en sus casas",
+    "source": "EL PAÍS",
+    "date": "2026-12-06T04:30:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUE8zWU9VYlJWZDI2bkhwWDJLRUVDa2JqTnhXSndicnRkakxibm1obmJLdHFKTWhybHBhdHV3MF9ad04xVEtuVHI4ZXlQdzRfVEF3OGUtQU5GRGxsN2RqNWFZZG51LTNYdmFSV0N3OWIxaGtURG5xX3o3Sm84UHA0b0xfSDJmM2E2TC1aSVV4OGV4a0NGOURlZmplSEphVEloZHJLT21kU3IwQUZ1OURaa2kyY1p2cFlCYm9zQlgwQXM0ZXFiY0tHY1lnZ2w5SXdQelotY25vdnlpUdIB7gFBVV95cUxOUnRZUDFjb0VnY1prS3FPTXFJa0VycVhXUXN5QkN3SG9vVWdiN3RrcEpBamsycjVPMjNPQmtLMXI1OFFiZGNMZ3I4enRldnFKR3ZBRm1XclpVUG56NmRUb1V6a2l3QnF5X0stV1NnRU1XQktlQjJQZXhEN2NjNWpoM1BoRFBOaWpuNVVvS1hFRXRadm10eE5DNkhyY2pIa09DWmY0R3hKc2VVc3ZCeEo1dll6OVRxeXV6U0E5VENVOFR3Y01HeGg5WHJsaXQ2VnZtZVZFc1dfazkxVW5CZmpXOXBFTWhRT291UXRVLTJB?oc=5"
    },
    {
     "kind": "noticia",
@@ -4269,7 +4297,7 @@
     "kind": "noticia",
     "title": "Ganar tiempo al cáncer de pulmón: el camino hacia la detección precoz en Andalucía",
     "source": "ABC",
-    "date": "2026-12-08T05:56:32.000Z",
+    "date": "2026-12-08T09:36:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGZTcDkxUHpXcV8tSmliS01xS2Ewd29mUFBiMnBTaG5rSndVRjN1SG1lNWpBaFdRWkhrNi1IYy1KNldJalh3Tkw4SlMtbHdOTzM1OWZPNzRiVjI3X3NvcDdtZDlLQXoyc2tIM1Fla1gwNTRhOHZJUVBfcFQ4RlQzbGlKZkUtN1hvcFdieU4xOXJSUG56VnhYeG83NnlGSTJvRUFmOHhzRDh6dk3SAbABQVVfeXFMTUxMakNPUHhGekUyVTJXQUhvTUdwSFBHSDhXbUZBZnVuZzQwcXRlVV9YdXRGRHdNN0pEU1FGekNpQjNDZTJ6cC1lM3ZpOTFsMGFGYkMyeGx5MHNFNjF6SEVHOFZHMTNMbWpGNHlKZDJwT3RRZzh4NGJ1OHpjcjREem1DeElkR0EyVklYTy1UaExRSWJoVHBmLVl0ZkJKMUJWVmtwZHlpbENQa3hjQ21MTEM?oc=5"
    },
    {
@@ -4606,6 +4634,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Desarrollan un hilo dental que permite detectar indicadores metabólicos y cambios asociados a la periodontitis",
+   "source": "iSanidad",
+   "date": "2026-12-08T08:20:06.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjBHbFN4akd2RU5iLVpHNGdsYnllR2RJX2pOYW5BRzQzWk9kRGlmNGI4dW10dFBBUGhSb2R0VEo2TkJlU1BCemlhREpkOV9hR1JKdTEtNElEV1ZjYzdXcDlZQUlWbVhrbVVaZ1JEUUxBYzRzUmpWNGtsQkNLcHpWNUJOMkxmTzJZeksyN25VWTREcGZ0Xy1KVkxrNlVDWk55dUUwY2dQU1VSQnhqZ1FRQkZnRWVZVHkzbmNVbWZKTi1HZ0E?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "El 70% de los niños oncológicos arrastra secuelas: \"Cuesta que las compañías amplíen los ensayos a menores de 12 años\"",
    "source": "iSanidad",
    "date": "2026-12-08T08:20:01.000Z",
@@ -4618,14 +4654,6 @@
    "source": "iSanidad",
    "date": "2026-12-08T08:17:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iTWdjZllVTnpWQ2x5OG8xS0QtQ1NlN2pmYkJVal9MT0IzZzZjUTF4cHJjTXA1bDR2YjNJcGtGOHJwOV96V1Fka3hHOTJEVlZ1MkdtdDI3dHdmUUJDZjlaMVVTQUJSN2dwcUd6d1hlX3Noc0F4ZWc?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sandra Ibarra: \"Es hora de que se escuche a la otra mitad en todos los ámbitos, también en la salud\"",
-   "source": "iSanidad",
-   "date": "2026-12-08T07:36:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLTc3R0w2eU4tQ1dvRGVFNk94OUljY1p5Y29PY3l4OW1zai0zNnNLVTVoOC02WW1veWM5N0FoSG4zVmlKekJKclF3UTloSDZTZTNub1NLdThPYWwwbl9LemFFemMwclI1c01yeHQ4SHZPTmRrOGxsdWxzTDMxdjVxRWx1ZGhvOHdQdndPNENvMlZCT2VYek95U1k5UVo2U0JyZ19lYWFmalVxUEctT04xb0FBMVZtcEFRd0dTZHllNjdPQlU?oc=5",
    "outlet": "iSanidad"
   },
   {
