@@ -454,13 +454,6 @@
     "url": "https://doi.org/10.1016/j.jtho.2026.106248"
    },
    {
-    "kind": "publicacion",
-    "title": "The SMARTi reporting framework: call for collaboration.",
-    "source": "Lancet Digit Health",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1016/j.landig.2026.101127"
-   },
-   {
     "kind": "ensayo",
     "title": "Intermittent Androgen Deprivation Therapy in the Era of AR Pathway Inhibitors",
     "source": "ClinicalTrials.gov · NCT05974774 · recruiting",
@@ -473,6 +466,13 @@
     "source": "ClinicalTrials.gov · NCT06330064 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT06330064"
+   },
+   {
+    "kind": "publicacion",
+    "title": "The SMARTi reporting framework: call for collaboration.",
+    "source": "Lancet Digit Health",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.landig.2026.101127"
    },
    {
     "kind": "publicacion",
@@ -4366,6 +4366,13 @@
   ],
   "rtve": [
    {
+    "kind": "noticia",
+    "title": "El azúcar de las golosinas provoca picos en sangre y daña la salud infantil",
+    "source": "RTVE Stories",
+    "date": "2026-12-07T19:35:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNakIxTlEwVlBEdHdmby1kNDFQanhaNUE4UEtfaUN0N1ItbHFMZ2hOeWJUZ1pIU1h2Y1B5OFdUOEdReFh4c0FzSy1ERWk0QlhhSGQxUF9HcWpyMmpibWlkSzdwUEgzR3VOR1pWMTk0d2RhNFpFd2VYckp2VDN4Yk42ZUNmMjU?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "PP y Vox impulsarán una comisión de investigación sobre las garantías del sistema electoral",
     "source": "RTVE.es",
@@ -4794,10 +4801,10 @@
   },
   {
    "kind": "noticia",
-   "title": "Identifican una posible estrategia para frenar los linfomas de células T con tacrolimus",
+   "title": "Volver a casa: habitar la periferia",
    "source": "iSanidad",
-   "date": "2026-12-06T07:36:40.000Z",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc01GRUg1LUZLSU5seDB6d0ZiWHZucEw3TnAwZ3dkZmlNcnFZbmw2QTZzVXpyRFVHVTBwLU1wY2pzV3RBRjhESjJjU01YMlh0UmhRbEY0WUM1SFJFUDFhclJhUGhjVXY4Y2hfZDNoTGhrT2RSOWRLeEtNQ244c05GdFB3MzFlanJhMTlhcVd5SWpOdzhKVmhuS3gtVnFheXpVSEpRclAydGR0SXdYbnNYNG9ybWxVZU0?oc=5",
+   "date": "2026-12-06T08:21:49.000Z",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pdl9GejFiSWthdlhRUjdQTmxOaVdwbkFBMDVrU3RjZ0hSS2FZT3FaSmo1OW1YckowZ3Z5OWl1Zm53SEVYR1ZjT0hGano4bnV2Mi1RUzJrSFJQbkRnWkRyVEh2QllYNkN5ZDF1ekpRa1E?oc=5",
    "outlet": "iSanidad"
   }
  ]
