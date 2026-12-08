@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:13:48.395Z",
+ "generated": "2026-12-08T08:02:45.676Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -454,6 +454,13 @@
     "url": "https://doi.org/10.1016/j.jtho.2026.106248"
    },
    {
+    "kind": "publicacion",
+    "title": "The SMARTi reporting framework: call for collaboration.",
+    "source": "Lancet Digit Health",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.landig.2026.101127"
+   },
+   {
     "kind": "ensayo",
     "title": "Intermittent Androgen Deprivation Therapy in the Era of AR Pathway Inhibitors",
     "source": "ClinicalTrials.gov · NCT05974774 · recruiting",
@@ -466,13 +473,6 @@
     "source": "ClinicalTrials.gov · NCT06330064 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT06330064"
-   },
-   {
-    "kind": "publicacion",
-    "title": "The SMARTi reporting framework: call for collaboration.",
-    "source": "Lancet Digit Health",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1016/j.landig.2026.101127"
    },
    {
     "kind": "publicacion",
@@ -1763,17 +1763,17 @@
    },
    {
     "kind": "noticia",
-    "title": "Sebastián Álvaro: \"Si hay algo que peligra, es nuestra especie. El planeta encontrará otro equilibrio sin nosotros\"",
-    "source": "El Confidencial",
-    "date": "2026-12-04T04:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQVg0VE9mN3VSeENMd0FweEZmOXN6SGJZRnRrem1sTmQ3cmZUTGlZTGFEOENxMENPSF9jdkFhRVRrbFdycGN0OFFKVlpCWHZ2SlF0Mnl2cWc0ZElrX3VXbTViUFFENTZzTDFyNDRZRVJKd19zcWxwNFdQZUw0Y19VUVVIR2V1T0pQS0dvM0hyRVA1SEc2SHF6UjQ5SEZ0a0xoSkptUTZnUFdpazdpMjJ1RldQbEZveG4yNGpaZkxB?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Foro 'Ideas con valor', en imágenes",
     "source": "El Confidencial",
     "date": "2026-12-04T04:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUxmcmNkNmNrQVBqSk5RSnR3Q2hQQVU3aHVnb3JDSkRaODJqWS1HU2xWUXVPTHpHLS1heU94M1BORUl4eGZ0aXdpUU9zbDNLOVNpX1B4QjdqR3BLRUktR1hWTmtuRVpITzY1SFRWU09WMnZMVDhNNnJwQ0h2emJrbXR4WlFKRWp3eWhkcWdsWV9JRFJDcjVjZEw3UjBrck11ZEtaNUlodkhwc1NrcU5GUUZ3?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Sebastián Álvaro: \"Si hay algo que peligra, es nuestra especie. El planeta encontrará otro equilibrio sin nosotros\"",
+    "source": "El Confidencial",
+    "date": "2026-12-04T04:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQVg0VE9mN3VSeENMd0FweEZmOXN6SGJZRnRrem1sTmQ3cmZUTGlZTGFEOENxMENPSF9jdkFhRVRrbFdycGN0OFFKVlpCWHZ2SlF0Mnl2cWc0ZElrX3VXbTViUFFENTZzTDFyNDRZRVJKd19zcWxwNFdQZUw0Y19VUVVIR2V1T0pQS0dvM0hyRVA1SEc2SHF6UjQ5SEZ0a0xoSkptUTZnUFdpazdpMjJ1RldQbEZveG4yNGpaZkxB?oc=5"
    },
    {
     "kind": "innovacion",
@@ -2509,6 +2509,13 @@
   "isciii": [
    {
     "kind": "innovacion",
+    "title": "Una investigadora del Campus de Ponferrada recibe un premio nacional por su trabajo para reducir el uso innecesario de antibióticos",
+    "source": "elDiario.es",
+    "date": "2026-12-07T17:41:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU0ZpcHQ1N1dsVDVOZENXdXRsT2N3aFdMT2VONHpDN2QyM1dDdWhHQTV3aDNXcVlhVmx6MHN1ZzVhYXA1SEVRU3dvRG1BOHk2UXRMelpyM18wOG9BMGZ4NnRzX2dWalR4eDJJQnV1RXFfOXR0a3gtRDhjNzJIUlFOck13OHdrMEs3emlvV092bWx5R0Y1eFpkY1lfUEJTSjNiNzRoNnRCaTF2T0lrOWxhTDdYenNkSUVaMzQ5XzZLMHVUeUYxLWFmdXNFODMxNzh4V1o3ZzdnX19rR2JYNENnNVJPNnNVUDBLZG9v0gHrAUFVX3lxTE1TRmlwdDU3V2xUNU5kQ1d1dGxPY3doV0xPZU40ekM3ZDIzV0N1aEdBNXdoM1dxWWFWbHowc3VnNWFhcDVIRVFTd29EbUE4eTZRdEx6WnIzXzA4b0EwZng2dHNfZ1ZqVHh4MklCdXVFcV85dHRreC1EOGM3MkhSUU5yTXc4d2swSzd6aW9XT3ZtbHlHRjV4WmRjWV9QQlNKM2I3NGg2dEJpMXZPSWs5bGFMN1h6c2RJRVozNDlfNkswdVR5RjEtYWZ1c0U4MzE3OHhXWjdnN2dfX2tHYlg0Q2c1Uk82c1VQMEtkb28?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Las claves de la hoja de ruta acordada por las 17 comunidades para fomentar la investigación en Atención Primaria",
     "source": "Gaceta Médica",
     "date": "2026-12-07T09:36:44.000Z",
@@ -2611,13 +2618,6 @@
     "source": "Médicos y Pacientes",
     "date": "2026-12-02T14:05:38.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2w5d1Exem54Yk5VWE1qV0hqVW54TjctdGxLSGlabmdRaGFMMHlwRHVMTWJ2SGNKdjU5b3g4UDl4azhXcE1TdUwyLW43ZDRIZHhSUUdzLWpEQ1EwRkNHMFJaR3czRWpFVWhmbHBUYzFMNGJtbWtCZkItZWN4a2U5S010cGZIb015WVhoS3ZkRTBDZXZaTE9IQWxNZHptdFkza2tXalluZlpwVmJfRnVtVlNlSFVJWjVWSzNrcHpTM1pYdw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Las comunidades autónomas acuerdan 12 propuestas para impulsar la investigación en Primaria",
-    "source": "Redacción Médica",
-    "date": "2026-12-02T12:42:57.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTUlzaThLdUJlajctLTRLRlVMLXVMMjBYVVhUWWNSNDBVOE1KUzNBdy0zVUxrU2xmRnRBR3ctMWRLTkU4S3NRYXdKZ29GdV9CLUZQdzVHY0tXRklwdW1IaEIzdnVyLVFyLVhIQkd4TlotNUFzVExNbU9seTVpSHhqVDRCLVIzenktWVJZNGNhcXhGUXUzLTdqSjA5aEZxbHZDd2tHQXJ6dlZNbTJlaU1HeUs3MU1mcXJRdjJRN0dMNmQ4RG5UN3JEeS1BSGVCSi1xdkZDT0Q5NE5sdklJU2pkNE9qRjNMUi11MnpLTjRpOTFDZW9hRFlYeERDNkRWTmdCUV9XYW5zRlVtSnFZ0gGSAkFVX3lxTFBiMUlXYUpGVEhMOV93RDltNVBOTlF0YTlQaXN6T01aTlBZTHh3RmFTQV92QzVqcnJoYzVHS2k1NXZXLXpnLUlyek0xTVotVkh2bEtBMG9Na3Z0U1pOd0RFYUVxSjBmbzdXTG5tVmhUNU5xUm1lelZuSVd4b1NwUHhWMTRDR21yYlNHRHZtalZsVmNIUnBKSkhzVU12NzZjd3p1eHdkQ1FnOG51M01zOG1nTFdoTUtQWGpvNDdjcmliOXNaMGxhQ3J2b0x1OFJvU0ZSdFc2SWZiSDFrcERaaHRVR3VWSkVfcWN5WUVhdmJZQjlxSl9XUzR2SUJ5MzNmUWRMam83eHNhSmdqNk1XYUZNTVE?oc=5"
    }
   ],
   "cnio": [
@@ -3304,6 +3304,13 @@
     "source": "Diariofarma",
     "date": "2026-12-01T11:19:29.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN2NtUUEtQmowTk4yTkhySy1kb043d1NJdEF5UkFraFFlQUM5NmhaMEYxQjNPRHFGMDUyY2NDV3ltcEtPSlpjX2s1YV9EZTNkZ184R2JneHBvd0xUYXhEdFpiQjJhMlA2TVhWVlcyOGliakdZdWl2dTBUZ29BV2doWm05WXZGZHZMOFFPV2EzSDFzbWJZTDVoS3VIMVFQb3AtZmlUQVR1X3duZnZWcHNTMS00QWdYajktSXQzY2Y2eTlrUUU?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La AEMPS publica una nueva ronda de IPT: consulta aquí los últimos cuatro informes",
+    "source": "El Globalfarma",
+    "date": "2026-12-01T09:53:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlJaX21ZWTFJdHV0UGhUeXMtRHE4aFRMcDhHZDBWaG5fQ190bF8yUkVKbGFaRWtFSndzX3VfekZEMG1mQmxsV1l3SmQ5b3VPeWJrR2pyX1VzTGtadDkyRXRkQkJPNUpYNUxfb2F4aGxkbDNmeHdSZzMwZTJOMVh6RkczekpGSTRUOEE?oc=5"
    }
   ],
   "farmaindustria": [
@@ -3628,7 +3635,7 @@
     "title": "La Universidad Politécnica de Madrid celebra sus 50 años de Campus Sur con una carrera contra la ELA",
     "source": "MARCA",
     "date": "2026-12-07T09:03:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHEzMnc4bFBvc1lqMmllSDlrZUdKeFdleHlYU1JZcmNnUnhyT2ktb1hPeFh6aWJvd3pjWHFQVE9PYmdwNS1BSjVZSEdPd2xrUFBwV1JmYWtudzJpamRVRDgtSEY2Zk1zRkFIelc4M0NUcWNsZ3RaYXFtZVBndDFUYzNMMkFnb296Z0ZZR3cyOERlRUMyd0VZcXFvSm1nWUVLTkdBalF2MEhCa3hZLVJjbHpDTlBYQnhPZ0dKR0J4UQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHEzMnc4bFBvc1lqMmllSDlrZUdKeFdleHlYU1JZcmNnUnhyT2ktb1hPeFh6aWJvd3pjWHFQVE9PYmdwNS1BSjVZSEdPd2xrUFBwV1JmYWtudzJpamRVRDgtSEY2Zk1zRkFIelc4M0NUcWNsZ3RaYXFtZVBndDFUYzNMMkFnb296Z0ZZR3cyOERlRUMyd0VZcXFvSm1nWUVLTkdBalF2MEhCa3hZLVJjbHpDTlBYQnhPZ0dKR0J4UdIBvwFBVV95cUxOODVicjJSeXhSYndmMUhwVDV2R1ZxTHZwUUI5dFVaa1h0ZTZNLW90b3hWTjk5NTFGV2Vla2VuUTU5X2VmRUFzdXNOQWZUekhQTmRQN25QQm1iQVhlM3QyR19LYTg4S3BJaTAwbnpfUFlvR09YOHd4aWpMR0lvMnBJSWs3aHhiWWpadjBWRVpYcmJzbUxvTHJPM1ZVQlVreFRnNG5MUFl0MGl5dWt1ZUo0TXUzc2V2QmVjbzRpNVNvdw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4031,7 +4038,7 @@
    {
     "kind": "innovacion",
     "title": "Una investigación en la que participa la Universidad de Alcalá confirma la degradación global del permafrost",
-    "source": "Universidad de Alcalá (UAH)",
+    "source": "Portal de Comunicación UAH",
     "date": "2026-09-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWQ4eGVWZ1Z0Uk9xUDJqSHllRGNJc1ppNEZjNVgzdzUxOFFMZDJHWlhMdUxNZExQUXlQbDhFTEFLZDU1VzhMd0NTZWhqcGZyVjlfMlU1TXVZemRFSVZsWUl0a3JfT1ZBN0xYbmFMcnI0NkRydVNZN2dhMlZMdDU4MTc2b0JRdjc5V19FUkRkeWhvUVBydVk4ZFlNdzJkcnR2X0ZUNlBqNTgtVFowWUJNeWZyQWxrUy1iVGw3VGJhMy1wczI3V0FCWGp0MldleVhpZzNvc2RkZ3pTREVfM0g4cURxY1FiTEVkQUJr?oc=5"
    },
@@ -4056,7 +4063,7 @@
     "title": "El dolor lumbar afecta a 635 millones de personas y se ensaña con las mujeres",
     "source": "EL PAÍS",
     "date": "2026-12-08T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTkhZcl9mOVRYNEFPcHRPSHpxc2kwd3lFX1VOb0I5SG5udDV5d1d5QVVEeTZmM2oteEticXBFYnp5WHZ2Rk1sdzE0MDFSWUtiWUNqSUVCY2VweVdNLUZkOTR1SnNKN0lLdEliU1pxLTdpcmUxR0FxT2pfOS1GMnFtdUxHWWNNYW51azl6WUlkLTNTT3c1SGdzQTJGdTFFdEtEV2hBNllGdFA3Rkk3cWJEcGNQaUQ4S0QyWG90Rk5Mb0UtVHJaRnY1MU9scy0zbDZpX3JROU1ya05TT3FjMXfSAd4BQVVfeXFMTU5IWXJfZjlUWDRBT3B0T0h6cXNpMHd5RV9VTm9COUhubnQ1eXdXeUFVRHk2ZjNqLXhLYnFwRWJ6eVh2dkZNbHcxNDAxUllLYllDaklFQmNlcHlXTS1GZDk0dUpzSjdJS3RJYlNacS03aXJlMUdBcU9qXzktRjJxbXVMR1ljTWFudWs5ellJZC0zU093NUhnc0EyRnUxRXRLRFdoQTZZRnRQN0ZJN3FiRHBjUGlEOEtEMlhvdEZOTG9FLVRyWkZ2NTFPbHMtM2w2aV9yUTlNcmtOU09xYzF3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORkdJaHZJS1RhVHd5WFBvc0hKWEMyZEdBRmR1N1ZmMWRWNG9DZ01xajhFemJlaWQ3Vm8xbmpXNHQwLVdsYUFUazJ3aTNLODExNC1HQWZKZEE5ampUQXB4QWVOQkJ3VEZkWnJGRmpuZkFBcFBCQUU5MndJQ0pMU05ubkVwWE1JdEZzT3NTSkZoYUpyX3RhUEgxLUxiWFVCd3RTaVZwZmRfMVBwNlZRb29ZdG03V3BNM2hqWngwTlhHM0RDOF9YZ0Q0ZUtR0gHeAUFVX3lxTE1OSFlyX2Y5VFg0QU9wdE9IenFzaTB3eUVfVU5vQjlIbm50NXl3V3lBVUR5NmYzai14S2JxcEVienlYdnZGTWx3MTQwMVJZS2JZQ2pJRUJjZXB5V00tRmQ5NHVKc0o3SUt0SWJTWnEtN2lyZTFHQXFPal85LUYycW11TEdZY01hbnVrOXpZSWQtM1NPdzVIZ3NBMkZ1MUV0S0RXaEE2WUZ0UDdGSTdxYkRwY1BpRDhLRDJYb3RGTkxvRS1UclpGdjUxT2xzLTNsNmlfclE5TXJrTlNPcWMxdw?oc=5"
    },
    {
     "kind": "noticia",
@@ -4577,6 +4584,22 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Noticias breves. 8 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-08T08:17:01.000Z",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iTWdjZllVTnpWQ2x5OG8xS0QtQ1NlN2pmYkJVal9MT0IzZzZjUTF4cHJjTXA1bDR2YjNJcGtGOHJwOV96V1Fka3hHOTJEVlZ1MkdtdDI3dHdmUUJDZjlaMVVTQUJSN2dwcUd6d1hlX3Noc0F4ZWc?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Sandra Ibarra: \"Es hora de que se escuche a la otra mitad en todos los ámbitos, también en la salud\"",
+   "source": "iSanidad",
+   "date": "2026-12-08T07:36:14.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLTc3R0w2eU4tQ1dvRGVFNk94OUljY1p5Y29PY3l4OW1zai0zNnNLVTVoOC02WW1veWM5N0FoSG4zVmlKekJKclF3UTloSDZTZTNub1NLdThPYWwwbl9LemFFemMwclI1c01yeHQ4SHZPTmRrOGxsdWxzTDMxdjVxRWx1ZGhvOHdQdndPNENvMlZCT2VYek95U1k5UVo2U0JyZ19lYWFmalVxUEctT04xb0FBMVZtcEFRd0dTZHllNjdPQlU?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "La galectina-3 modifica las placas del alzhéimer y podría contribuir al daño de las neuronas",
    "source": "ConSalud",
    "date": "2026-12-08T07:00:01.000Z",
@@ -4745,14 +4768,6 @@
   },
   {
    "kind": "noticia",
-   "title": "TDAH en adultos: nadie debería necesitar media vida para entender qué le pasa",
-   "source": "iSanidad",
-   "date": "2026-12-07T07:46:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkxZZEZaOTNxUG9XQkQwYW9STDA4R2pITHRfVkllMHZhd0hoQTBBclBCZzlQYUNNSDFFdzdjYmgweTJoMjNQQ0JNTWROMEVTV01ZcUJZSV9ITGlhZUF2Qk9QRG1TS21yYXB2c3AtLXA5Zk83TmRkeUNKUnNvb09HOGFaTGxucTdkWDJiUGNienR6WjJYeU41S1V4VUNkT04yRWZoM0FHR0o?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "Así es el agente de contraste (basado en nanopartículas) para obtener imágenes cuantitativas de pH mediante resonancia magnética",
    "source": "ConSalud",
    "date": "2026-12-07T07:00:02.000Z",
@@ -4793,18 +4808,10 @@
   },
   {
    "kind": "noticia",
-   "title": "¿Qué ejes guiarán la acción de un Gobierno PP-Vox en sanidad?",
+   "title": "China concentra ya el 22,5% de los ensayos clínicos mundiales, frente al 11,6% de Europa",
    "source": "iSanidad",
-   "date": "2026-12-06T08:21:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmtHUklTVWpNVk5nR0REZHNRX2FfV3lQUXJoa1loek9vUURybTdKNEJ5M0l0NHlFbktqZFliUmRSWjdLcTQzbW1vakdRWEcxOVZXVkYtNXlrSUtkUVJHOTVycU5WVTJtUDlVYkdQTFUzM05Cd2dGcXFFX1hmWEpjdkx0MWZybnZOczJ1ZXFwSzFxQQ?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Volver a casa: habitar la periferia",
-   "source": "iSanidad",
-   "date": "2026-12-06T08:21:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pdl9GejFiSWthdlhRUjdQTmxOaVdwbkFBMDVrU3RjZ0hSS2FZT3FaSmo1OW1YckowZ3Z5OWl1Zm53SEVYR1ZjT0hGano4bnV2Mi1RUzJrSFJQbkRnWkRyVEh2QllYNkN5ZDF1ekpRa1E?oc=5",
+   "date": "2026-12-06T08:56:29.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcnVlZVJDR0JRSkFLeE1BY0t4N3Z4TGxNT1JCcS1Sb0s0eVBhVW5pdmw0WFJDSUx2QWZicmdXVmVlaDNoWU1SRWd5UV90VHR6NXNHVVc5OG44Sm9hUjAyaHNqNkQ0Q08zWjRrdnRRUHp1am01MWp5Z0EwYTdFNFNYOURQWWRxVncyQTNTWldSbDF5N2d4bmI0djlYNWtwb0xWM3p2S2ZrOHlOYmdmMFd6Y0tLTQ?oc=5",
    "outlet": "iSanidad"
   }
  ]
