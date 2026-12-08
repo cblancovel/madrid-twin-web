@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar biomédico Madrid · Solicitar acceso · EpistemAI</title>
+<title>CÓRTEX · Radares biomédicos de Madrid · Solicitar acceso · EpistemAI</title>
 <meta name="description" content="Selección de centros para ensayos, alertas de competidores y desabastecimientos, y un resumen semanal del ecosistema biomédico de Madrid. Solicita acceso al piloto.">
-<meta property="og:title" content="Radar biomédico Madrid · EpistemAI">
+<meta property="og:title" content="CÓRTEX · Radares biomédicos de Madrid · EpistemAI">
 <meta property="og:description" content="Qué centros de Madrid elegir para tu ensayo, qué mueve tu competencia y qué medicamentos faltan. Cada día, con fuentes públicas y trazables.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -53,7 +53,7 @@
   section { padding:70px 0; }
   h2 { font-size:clamp(26px,3vw,36px); letter-spacing:-.02em; line-height:1.15; margin:10px 0 14px; }
   .sub { color:var(--mut); max-width:640px; }
-  .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:34px; }
+  .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:34px; }
   .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:24px; }
   .card .ic { width:38px; height:38px; border-radius:10px; display:grid; place-items:center; font:700 16px "JetBrains Mono",monospace; margin-bottom:14px; }
   .card h3 { margin:0 0 8px; font-size:19px; }
@@ -101,7 +101,7 @@
   footer { border-top:1px solid var(--line); padding:30px 0 50px; color:var(--mut); font-size:13px; }
   @media (max-width:900px) {
     .hero, .formwrap { grid-template-columns:1fr; }
-    .cards { grid-template-columns:1fr; }
+    .cards { grid-template-columns:1fr 1fr; }
     .who { grid-template-columns:1fr 1fr; }
     .grid2 { grid-template-columns:1fr; }
     nav.top a.l { display:none; }
@@ -111,7 +111,7 @@
 <body>
 <div class="wrap">
   <nav class="top">
-    <a class="logo" href="#"><b>◉ RADAR</b> · EPISTEMAI</a>
+    <a class="logo" href="#"><b>◉ CÓRTEX</b> · EPISTEMAI</a>
     <span class="sp"></span>
     <a class="l" href="#producto">Producto</a>
     <a class="l" href="#fuentes">Fuentes</a>
@@ -150,8 +150,8 @@
 <section id="producto">
   <div class="wrap">
     <div class="eyebrow">Qué incluye</div>
-    <h2>Tres herramientas, un mismo radar.</h2>
-    <p class="sub">Configuramos contigo tus áreas terapéuticas, tus competidores y los principios activos que te importan. A partir de ahí, el Radar trabaja solo.</p>
+    <h2>Un cerebro, varios radares.</h2>
+    <p class="sub">Configuramos contigo tus áreas terapéuticas, tus competidores y los principios activos que te importan. A partir de ahí, CÓRTEX trabaja solo. Cada lóbulo es un radar: hoy, <b>Ensayos y centros</b> (selección de centros, alertas y resumen semanal) y <b>Agenda del sector</b>.</p>
     <div class="cards">
       <div class="card">
         <div class="ic" style="background:rgba(63,220,255,.14);color:var(--acc)">◎</div>
@@ -170,6 +170,12 @@
         <h3>Resumen semanal</h3>
         <p>Cada lunes, una página con lo importante para tu equipo médico, de acceso al mercado y de operaciones clínicas.</p>
         <ul><li>Lo que ha movido tu competencia</li><li>Centros recomendados por área</li><li>Suministro y prensa relevante</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic" style="background:rgba(177,140,255,.16);color:#b18cff">◷</div>
+        <h3>Agenda del sector</h3>
+        <p>Quién va a estar dónde, en una sola vista y con un clic para llevarlo a tu calendario.</p>
+        <ul><li>Consejeros/as y directores/as generales de la Comunidad de Madrid, con quién asiste</li><li>Ministerio de Sanidad y Farmaindustria</li><li>Jornadas, congresos y actos de hospitales y medios</li></ul>
       </div>
     </div>
 
@@ -203,7 +209,7 @@
         <li><b>Configuramos tu Radar</b>: áreas, competidores y principios activos.</li>
         <li><b>Lo usas 30 días</b> antes de decidir.</li>
       </ol>
-      <p style="color:var(--mut);font-size:14px;margin:0 0 6px">¿Ya tienes código? <a href="https://cblancovel.github.io/madrid-twin-web/radar/app.html">Entra a tu Radar →</a></p>
+      <p style="color:var(--mut);font-size:14px;margin:0 0 6px">¿Ya tienes código? <a href="https://cblancovel.github.io/madrid-twin-web/radar/app.html">Entra a CÓRTEX →</a></p>
       <details><summary>¿Qué datos usáis?</summary><p>Solo fuentes públicas y oficiales. No usamos datos de pacientes ni información confidencial de nadie.</p></details>
       <details><summary>¿Solo Madrid?</summary><p>El piloto cubre la Comunidad de Madrid. Si te interesa otra región o España entera, indícalo en el formulario.</p></details>
       <details><summary>¿Cómo me llegan las alertas?</summary><p>Por email o en un canal de Slack o Teams. Tú eliges qué nivel de importancia te llega al momento y qué esperas al resumen del lunes.</p></details>
@@ -244,7 +250,7 @@
 </section>
 
 <footer>
-  <div class="wrap">© EpistemAI · BioBrains · Radar biomédico Madrid · Información orientativa elaborada a partir de fuentes públicas; verifica cada dato en su origen antes de actuar.</div>
+  <div class="wrap">© EpistemAI · BioBrains · CÓRTEX, radares biomédicos de Madrid · Información orientativa elaborada a partir de fuentes públicas; verifica cada dato en su origen antes de actuar.</div>
 </footer>
 
 <script>

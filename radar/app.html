@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Radar · Panel del cliente</title>
+<title>CÓRTEX · EpistemAI</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -84,25 +84,62 @@
   .ics { background:none; border:1px solid var(--line); color:var(--mut); border-radius:8px; padding:6px 9px; font:600 11px "JetBrains Mono",monospace; cursor:pointer; white-space:nowrap; }
   .ics:hover { color:var(--txt); border-color:var(--acc); }
   .agq { background:var(--panel); border:1px solid var(--line); color:var(--txt); border-radius:8px; padding:8px 12px; font:inherit; width:220px; margin-left:auto; }
+  /* ---------- CÓRTEX: portada con el cerebro ---------- */
+  .brand { background:none; border:0; padding:0; cursor:pointer; }
+  .brand:hover b { text-shadow:0 0 12px var(--acc); }
+  .rtitle { font:600 11px "JetBrains Mono",monospace; letter-spacing:.14em; text-transform:uppercase; padding:4px 10px; border-radius:6px; border:1px solid currentColor; }
+  body.hub nav button[data-v], body.hub .rtitle { display:none; }
+  .hub-wrap { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:34px; align-items:center; min-height:calc(100vh - 150px); }
+  .hub-head { grid-column:1/-1; text-align:center; margin-top:6px; }
+  .hub-head h1 { font-size:44px; letter-spacing:.32em; margin:0; font-weight:800; background:linear-gradient(90deg,#3fdcff,#b18cff,#ff5ccf); -webkit-background-clip:text; background-clip:text; color:transparent; padding-left:.32em; }
+  .hub-head p { color:var(--mut); margin:6px 0 0; font-size:15px; }
+  .brain { width:100%; height:auto; overflow:visible; }
+  .lobe path.shape { stroke-width:1.6; transition:fill .25s, filter .25s, transform .25s; transform-box:fill-box; transform-origin:center; }
+  .lobe.on { cursor:pointer; }
+  .lobe.on path.shape { fill-opacity:.2; animation:pulse 3.2s ease-in-out infinite; }
+  .lobe.on:hover path.shape, .lobe.on.hl path.shape { fill-opacity:.42; filter:drop-shadow(0 0 14px var(--c)); transform:scale(1.025); animation:none; }
+  .lobe.soon path.shape { fill:rgba(150,175,255,.05); stroke:rgba(150,175,255,.28); stroke-dasharray:4 5; }
+  .lobe.soon:hover path.shape, .lobe.soon.hl path.shape { fill:rgba(150,175,255,.1); }
+  .lobe .gyri { fill:none; stroke-width:1.2; stroke-linecap:round; opacity:.45; pointer-events:none; }
+  .lobe.soon .gyri { stroke:rgba(150,175,255,.25); }
+  .lobe text { pointer-events:none; text-anchor:middle; font-family:"JetBrains Mono",monospace; }
+  .lobe .ln { font-size:13px; font-weight:600; letter-spacing:.12em; fill:#eef2fc; }
+  .lobe .ls { font-size:9.5px; letter-spacing:.14em; fill:#8d97b5; }
+  .stem { fill:rgba(150,175,255,.06); stroke:rgba(150,175,255,.2); }
+  .syn { fill:#fff; opacity:0; animation:syn 4s linear infinite; }
+  @keyframes pulse { 50% { fill-opacity:.3; } }
+  @keyframes syn { 0% { opacity:0; } 10% { opacity:.9; } 40% { opacity:0; } }
+  .rcards { display:flex; flex-direction:column; gap:10px; }
+  .rc { display:block; text-align:left; width:100%; border:1px solid var(--line); background:var(--panel); border-radius:14px; padding:16px 18px; color:var(--txt); font:inherit; cursor:pointer; transition:border-color .2s, transform .2s, box-shadow .2s; }
+  .rc .k { font:600 10.5px "JetBrains Mono",monospace; letter-spacing:.16em; text-transform:uppercase; }
+  .rc h3 { margin:4px 0 4px; font-size:18px; }
+  .rc p { margin:0; color:var(--mut); font-size:13px; }
+  .rc .st { margin-top:9px; font:600 12px "JetBrains Mono",monospace; color:var(--txt); }
+  .rc.on:hover, .rc.on.hl { border-color:var(--c); box-shadow:0 0 0 1px var(--c), 0 10px 30px -12px var(--c); transform:translateX(4px); }
+  .rc.soon { cursor:default; opacity:.55; padding:11px 18px; }
+  .rc.soon h3 { font-size:14.5px; margin:2px 0 0; }
+  .rc.soon.hl { opacity:.8; }
+  @media (max-width:900px) { .hub-wrap { grid-template-columns:1fr; } .hub-head h1 { font-size:30px; } }
   @media (max-width:900px) { .ev { grid-template-columns:46px 1fr; } .ev .ics { display:none; } .agq { width:100%; margin-left:0; } .c { grid-template-columns:28px 1fr 60px; } .c > :nth-child(n+4):not(.det):not(.sc) { display:none; } .search { margin-left:0; width:100%; } .search input { flex:1; } }
 </style>
 </head>
 <body>
 <header>
-  <div class="brand"><b>◉ RADAR</b> · EPISTEMAI</div>
+  <button class="brand" id="home" title="Volver al cerebro"><b>◉ CÓRTEX</b> · EPISTEMAI</button>
   <div class="client" id="client">…</div>
+  <span class="rtitle" id="rtitle"></span>
   <nav>
-    <button data-v="centros" class="on">SELECCIÓN DE CENTROS</button>
-    <button data-v="alertas">ALERTAS<span class="n" id="nAlta"></span></button>
-    <button data-v="agenda">AGENDA</button>
-    <button data-v="resumen">RESUMEN SEMANAL</button>
+    <button data-v="centros" data-r="ensayos" class="on">SELECCIÓN DE CENTROS</button>
+    <button data-v="alertas" data-r="ensayos">ALERTAS<span class="n" id="nAlta"></span></button>
+    <button data-v="resumen" data-r="ensayos">RESUMEN SEMANAL</button>
+    <button data-v="agenda" data-r="agenda">AGENDA</button>
     <button class="out" id="salir" title="Cerrar sesión">SALIR</button>
   </nav>
 </header>
 <main id="view"></main>
 <div id="login" hidden>
   <form id="lf" autocomplete="off">
-    <div class="brand"><b>◉ RADAR</b> · EPISTEMAI</div>
+    <div class="brand"><b>◉ CÓRTEX</b> · EPISTEMAI</div>
     <h1>Acceso de clientes</h1>
     <p>Introduce el código de acceso que te hemos enviado.</p>
     <input name="k" placeholder="RADAR-XXXX-XXXX-XXXX" aria-label="Código de acceso" spellcheck="false" required>
@@ -147,7 +184,7 @@ document.getElementById("salir").onclick = () => { localStorage.removeItem("rada
 
 const client = DATA.cliente, SITES = DATA.sites;
 document.getElementById("client").textContent = client?.nombre || "";
-document.title = `Radar · ${client?.nombre || "Panel"}`;
+document.title = `CÓRTEX · ${client?.nombre || "EpistemAI"}`;
 const ALERTS = DATA.alerts || [];
 const nA = ALERTS.filter((a) => a.nivel === "alta").length;
 document.getElementById("nAlta").textContent = nA ? ` ${nA}` : "";
@@ -270,10 +307,85 @@ function resumen() {
 }
 const V = { centros, alertas, agenda, resumen };
 const view = document.getElementById("view");
-document.querySelectorAll("nav button[data-v]").forEach((b) => (b.onclick = () => {
-  document.querySelectorAll("nav button[data-v]").forEach((x) => x.classList.toggle("on", x === b)); V[b.dataset.v]();
-}));
-centros();
+/* ---------- CÓRTEX: cada lóbulo del cerebro es un radar ---------- */
+const hoyYMD = madridYMD(0);
+const RADARES = [
+  { id: "ensayos", lobe: "frontal", color: "#3fdcff", tab: "centros", k: "Radar 01 · lóbulo frontal", name: "Ensayos y centros",
+    sub: "Qué hospitales elegir para tus ensayos, qué hacen tus competidores en Madrid y qué medicamentos tienen problemas de suministro.",
+    stat: () => `${ALERTS.length} alertas${nA ? ` · ${nA} importantes` : ""} · ${areas.length} áreas` },
+  { id: "agenda", lobe: "temporal", color: "#b18cff", tab: "agenda", k: "Radar 02 · lóbulo temporal", name: "Agenda del sector",
+    sub: "Quién va a estar dónde: consejeros/as, directores/as generales, Ministerio, industria, hospitales y medios.",
+    stat: () => { const n = AG.filter((e) => e.fecha >= hoyYMD).length; return `${n} acto${n === 1 ? "" : "s"} próximo${n === 1 ? "" : "s"} · ${AG.length} en total`; } },
+  { id: "financiacion", lobe: "parietal", soon: true, k: "Radar 03 · lóbulo parietal", name: "Financiación y licitaciones" },
+  { id: "ciencia", lobe: "occipital", soon: true, k: "Radar 04 · lóbulo occipital", name: "Ciencia y publicaciones" },
+  { id: "talento", lobe: "cerebelo", soon: true, k: "Radar 05 · cerebelo", name: "Talento e investigadores" },
+];
+const LOBES = {
+  frontal: { d: "M118,276 C78,240 64,160 120,108 C162,72 228,56 292,56 C300,100 300,140 296,182 L258,238 C214,256 168,276 118,276 Z", x: 188, y: 168,
+    g: ["M110,200 C130,170 120,140 150,120", "M150,240 C170,210 160,170 190,150 C210,135 220,110 250,95", "M200,250 C215,225 240,215 250,190", "M120,150 C150,140 170,110 210,92", "M255,150 C270,130 262,105 282,80"] },
+  parietal: { d: "M292,56 C362,50 432,64 474,96 C462,132 446,168 432,202 L332,212 L296,182 C300,140 300,100 292,56 Z", x: 380, y: 122,
+    g: ["M310,90 C335,80 360,95 390,82 C410,75 430,82 450,95", "M312,150 C340,135 365,150 395,138 C420,128 440,140 452,130", "M340,195 C360,175 395,185 425,170"] },
+  occipital: { d: "M474,96 C522,126 548,182 538,238 C526,268 498,280 470,280 L432,202 C446,168 462,132 474,96 Z", x: 492, y: 196,
+    g: ["M480,125 C505,150 495,175 520,195", "M462,190 C480,210 500,215 512,245", "M455,240 C475,250 490,262 505,262"] },
+  temporal: { d: "M258,238 L296,182 L332,212 L432,202 L470,280 C432,306 362,314 302,304 C262,298 232,280 222,258 C232,248 244,242 258,238 Z", x: 350, y: 258,
+    g: ["M250,262 C290,250 330,262 370,248 C400,238 425,245 445,232", "M262,288 C300,280 340,292 380,280 C410,272 435,280 455,268"] },
+  cerebelo: { d: "M392,300 C420,284 470,276 505,282 C540,292 546,326 518,346 C488,366 430,362 402,340 C388,328 384,312 392,300 Z", x: 466, y: 320,
+    g: ["M405,312 C440,300 480,300 525,308", "M408,330 C445,322 485,322 520,330", "M425,348 C455,344 485,344 505,346"] },
+};
+const NS = "http://www.w3.org/2000/svg";
+function hub() {
+  document.body.classList.add("hub");
+  document.getElementById("rtitle").textContent = "";
+  const lobes = RADARES.map((r) => {
+    const L = LOBES[r.lobe], c = r.color || "#8d97b5";
+    return `<g class="lobe ${r.soon ? "soon" : "on"}" data-id="${r.id}" style="--c:${c}" ${r.soon ? "" : `role="button" tabindex="0" aria-label="Abrir ${r.name}"`}>
+      <path class="shape" d="${L.d}" fill="${c}" stroke="${c}"/>
+      ${L.g.map((g) => `<path class="gyri" d="${g}" stroke="${c}"/>`).join("")}
+      <text class="ln" x="${L.x}" y="${L.y}">${r.soon ? "" : r.name.split(" ")[0].toUpperCase()}</text>
+      <text class="ls" x="${L.x}" y="${L.y + (r.soon ? 4 : 16)}">${r.soon ? "PRÓXIMAMENTE" : "RADAR " + String(RADARES.indexOf(r) + 1).padStart(2, "0")}</text>
+    </g>`;
+  }).join("");
+  // sinapsis: puntitos que se encienden por todo el cerebro
+  const syn = Array.from({ length: 26 }, (_, i) => `<circle class="syn" r="1.8" cx="${110 + ((i * 97) % 420)}" cy="${80 + ((i * 53) % 230)}" style="animation-delay:${(i * 0.37) % 4}s"/>`).join("");
+  view.innerHTML = `<div class="hub-wrap">
+    <div class="hub-head"><h1>CÓRTEX</h1><p>Los radares de inteligencia biomédica de EpistemAI sobre Madrid. Elige una parte del cerebro.</p></div>
+    <svg class="brain" viewBox="40 30 540 400" aria-label="Cerebro: cada lóbulo es un radar">
+      <path class="stem" d="M360,298 C368,330 372,370 380,410 L410,410 C406,372 404,336 404,306 Z"/>
+      <defs><clipPath id="bclip">${Object.values(LOBES).map((l) => `<path d="${l.d}"/>`).join("")}</clipPath></defs>
+      ${lobes}<g clip-path="url(#bclip)" style="pointer-events:none">${syn}</g>
+    </svg>
+    <div class="rcards">${RADARES.map((r) => r.soon
+      ? `<div class="rc soon" data-id="${r.id}"><div class="k" style="color:var(--mut)">${r.k}</div><h3>${r.name} · próximamente</h3></div>`
+      : `<button class="rc on" data-id="${r.id}" style="--c:${r.color}"><div class="k" style="color:${r.color}">${r.k}</div><h3>${r.name}</h3><p>${r.sub}</p><div class="st">${r.stat()} →</div></button>`).join("")}
+    </div></div>`;
+  const hl = (id, on) => view.querySelectorAll(`[data-id="${id}"]`).forEach((el) => el.classList.toggle("hl", on));
+  view.querySelectorAll("[data-id]").forEach((el) => {
+    el.onmouseenter = () => hl(el.dataset.id, true);
+    el.onmouseleave = () => hl(el.dataset.id, false);
+    const r = RADARES.find((x) => x.id === el.dataset.id);
+    if (r.soon) return;
+    el.onclick = () => { location.hash = r.id; };
+    el.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); location.hash = r.id; } };
+  });
+}
+function openRadar(r, tab) {
+  document.body.classList.remove("hub");
+  const t = document.getElementById("rtitle");
+  t.textContent = r.name; t.style.color = r.color;
+  document.querySelectorAll("nav button[data-v]").forEach((b) => { b.hidden = b.dataset.r !== r.id; b.classList.toggle("on", b.dataset.v === tab); });
+  V[tab]();
+  scrollTo(0, 0);
+}
+function route() {
+  const [rid, tab] = location.hash.slice(1).split("/");
+  const r = RADARES.find((x) => x.id === rid && !x.soon);
+  if (!r) return hub();
+  openRadar(r, V[tab] && document.querySelector(`nav button[data-v="${tab}"][data-r="${r.id}"]`) ? tab : r.tab);
+}
+document.querySelectorAll("nav button[data-v]").forEach((b) => (b.onclick = () => { location.hash = `${b.dataset.r}/${b.dataset.v}`; }));
+document.getElementById("home").onclick = () => { history.pushState(null, "", location.pathname + location.search); route(); };
+addEventListener("hashchange", route);
+route();
 </script>
 </body>
 </html>
