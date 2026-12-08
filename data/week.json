@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:12:31.323Z",
+ "generated": "2026-12-08T16:55:36.959Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -959,18 +959,18 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UaGVQUVpZdGFoZTJYNVZtNzNrZ21xQXE0UDQ1NWpmU01VSzAtcVZlZkhwNTVJY01EckFuS1JKbEFKMWlSNnZlWTctU2VMTHZUZ2RaVmZJSk5DZ3VJcGszVmE3TmQ0aTVyaFJ6bnlCSWdwaUZreDRPTVhMVQ?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
-    "source": "Travel Med Infect Dis",
-    "date": "2026-12-02",
-    "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
-   },
-   {
     "kind": "ensayo",
     "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
     "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
     "date": "2026-12-02",
     "url": "https://clinicaltrials.gov/study/NCT05947955"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
+    "source": "Travel Med Infect Dis",
+    "date": "2026-12-02",
+    "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
    },
    {
     "kind": "publicacion",
@@ -1261,13 +1261,6 @@
     "url": "https://doi.org/10.1038/s41431-026-02272-x"
    },
    {
-    "kind": "publicacion",
-    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
-    "source": "Neuro Oncol",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1093/neuonc/noag293"
-   },
-   {
     "kind": "ensayo",
     "title": "Efficacy, Safety, and Pharmacokinetics of Tirzepatide (LY3298176) Once Weekly Versus Placebo in Pediatric Participants 6 to Less Than 12 Years of Age Who Have Obesity (ADVANCE-SURMOUNT-KIDS)",
     "source": "ClinicalTrials.gov · NCT07817875 · recruiting",
@@ -1280,6 +1273,13 @@
     "source": "ClinicalTrials.gov · NCT07549321 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT07549321"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
+    "source": "Neuro Oncol",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1093/neuonc/noag293"
    },
    {
     "kind": "noticia",
@@ -1707,6 +1707,13 @@
   ],
   "vithas": [
    {
+    "kind": "noticia",
+    "title": "El esperado reencuentro entre Julián Álvarez y Simeone se produce con normalidad en el entrenamiento del At...",
+    "source": "OkDiario",
+    "date": "2026-12-08T10:06:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMTFyVktQdUZ1NXpKWkNhQklZSWMxYmI5SXVyZkNUQTVWcUtVT29RMlFKOXJaLU1FVlY1SXAwVjdVSjQtS1VCRnVvNVNOc1NFWWt6QXc0dU95eFdwRldTYjRSZTFJRlFRUzNNSjlQN2UtYjgzVy1uX0c5U2JSeDJEX0VyZ04wTWR4OWVFakU4TWwxOTNVQVhpZUYwOGtnNzJ6czVtZ29KT1hBbzBDMGpSNHBDZXNWbWFSWmM4NEJ2NnVnQ25tRUw00gHMAUFVX3lxTE43TjN4TXowU3RfRHFSc25GSVo5S3FPN1lncXA1YlhSclk1M3VKZnZEZUhoVVFpYnJiZ3ktemVuRHM5WlhuQ3BpUUtrNXBHMU5SMUtJS1ZfeFZhNW42MHN5cWpmWkhvYUlPM2swczhxMTFaclBUS1Zyd0xhelJJbjJLWXhqdDJuaXZpRERjTDVVRG4wcXVPd1JVclhQMEJMeDJVZVRkU2ZqN1ZRZlVpWG9nVzRpcjFfdVdJSkpkYkxlby0xRXJQc1JkdDVBag?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity",
     "source": "ClinicalTrials.gov · NCT05556512 · active not recruiting",
@@ -1810,13 +1817,6 @@
     "source": "Int J Dermatol",
     "date": "2026-12-01",
     "url": "https://doi.org/10.1111/ijd.70808"
-   },
-   {
-    "kind": "publicacion",
-    "title": "High-Penetrance and Polygenic Germline Determinants of Early-Onset Colorectal Cancer: Insights From a Prospective Cohort.",
-    "source": "United European Gastroenterol J",
-    "date": "2026-12-01",
-    "url": "https://doi.org/10.1002/ueg2.70332"
    }
   ],
   "pfizer": [
@@ -2788,6 +2788,13 @@
   ],
   "siemenshc": [
    {
+    "kind": "noticia",
+    "title": "La lista de espera quirúrgica aumenta un 7,7% y alcanza los 897.259 pacientes",
+    "source": "iSanidad",
+    "date": "2026-12-03T08:52:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVUdXMnVEYmppYktUQzJVdVBwYThmMTMtUFhDN3N1N1FCREU2TF95OTFQYjRRSTFjWHlpLVJFSFZHaG5VVWpSS1g0TmNNX19KMGliRjQ1Umd1MUhTYWVfNk9kRHh0ZlJXQmZZZ0kwOXFlRFZYLW9QYy1Ga1JVTDVHZkFZYlZpcnBrQmYyeHZOMWp0TXFaNlVxSS01QkVKZnpzLU5abWtqNA?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La inteligencia artificial y el diagnóstico molecular abren paso a un abordaje más personalizado del cáncer de próstata",
     "source": "iSanidad",
@@ -3278,10 +3285,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "La AEMPS autoriza el ensayo clínico del fármaco contra la ELA del CSIC: comenzará en abril",
-    "source": "Madridinforma",
-    "date": "2026-09-09T15:11:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHk3Yk1PTElfLWQ4MnBWTjFGMzZxTFUxdkRXdjdnOVE2RVlhV3doVW1qZHpZWDNmbjE1V3ZuLVlGdWd1ZXo0OExyTnhVSjloSFNqNVdIdWVMRjR1YW9Da0c2NHd1VTlraWNSeGpMajZ5NEhrOEE2M0gxVG9oeUVUeDZ1emtPeTVLQm50dDNBMEVPWGlsSkdmSy1JRWZhMllfdGpQRGU5eHQyU1VIRGFETFVBRWJCdw?oc=5"
+    "title": "La tecnología gestada en el CSIC que 'lee' el sudor para atajar los golpes de calor en trabajos en exteriores y la industria",
+    "source": "El Español",
+    "date": "2026-08-12T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVTNwNEw0QWQtRlhJbVN4cDhZR2Z3WjlWWGpsMVZoZzNON2J3ZjJfdkJ6UUdIV3RqNWhDTkxIUG8wU1ZlSkJwc3BUWGdDSnc5WC1NUUVvZjg4N0FjT2lLakxRb2IwUVo5RGNuaEhBWjd2QlQxZF9qUi1heThKWW9RelZIb1lNWk15QWllaFRjMjlFSm1SYmxsLXBnRHBJckpCVlVJUzE0ZEtXM1FqSVhIalQ2MGNfOUdoZklDNjhXSDg3X1gxWDd5UW52VkFmdmNoRmMyV2V0NlMxYVh5Y3k2by1wTnZ5MV9ua3FlbzIzWm5wOGI4Y2RNX1R6VHpxTThMZURxTE81YzRSc0NaREs4dW5adGd1NXPSAZwCQVVfeXFMUDA4a1JhZVFhbnJHbWQ1RlYzeE9HaHI5cXN1RElXZEt4M1VNSUxUUXVSMTlDOTZldkpSTFEtMlhzaXI2eWxGamI5TWFhQVNrMnluT2RObU0yXzFac1AtcTVQaXlUSGd5S3BOSEJTRVNZNkRjX09JNjFBRDFXZGx5YkZvd2d0ajZqT2pwT0x2enZ5VnAyTUJLS3lUUnV4MDlJbjJzT25YSzN4akdPZVlxeTlBb3BTbHlReExvbjFneFJwdjFQUm1rdldZYkx2enZIX25tdjFOQjhOYTZndnB0OUs4N2RWWGI0TTRzQS1WRURGM2Q4UVgtZU9ReDk5b3BNQmdmenB3RlBKdktfbDFCemJfQ3dLZ1NXdEhycHo?oc=5"
    }
   ],
   "sanidad": [
@@ -3550,10 +3557,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4138,6 +4145,13 @@
   "uc3m": [
    {
     "kind": "innovacion",
+    "title": "Identifican el uso de palabras codificadas en vídeos antivacunas para esquivar el filtro de TikTok",
+    "source": "Andalucía Información",
+    "date": "2026-12-08T13:11:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPci1uSE9CV0FsWmJVRWRJME1ydnMyU2E5OGplYmI2bDBfMTVzUnItZkd5TE9HSE5DQ0lNZ25ncGllT0k3Y0tEa3pDWk85YnhwTWFvZ3RKU2JrVnQxLV93aldWbXJxWUMyeG9jd1U2VWFOMmdaUUtLRmpIZFlVS1JvNklfR3JrYU1LU293bEdSZ3hTZHN3WlFoTFNKbkNFQUtiYUJudXVKUlRkMDBZbjlZVEpaemQzcTB4TXVkaDhEUl9BSVN6VWZ1TEREWU5kZXdDTVJ3cWc5OHo1ejYydGJkZ2RR0gHnAUFVX3lxTE5qaEpwUXFpcVRpcFZQVzgtT1pCNUlxQ0tyZmlubGxGUDlqeWEtelVXVU5SR0xHWDRUZmFxSmh3c3dlWnZCTWp6NEJialRnVWhyQVBLc0t1Z3Nka0RkTFA5Y2lOYVlCbzNKQlN2dmtEanZOcUtfbW1vZm8tSllZclloR1I4LVFKMXdnZW5TXzZyOWJKWUlMYmdWeUFlYmQtblVIUmVIOGdUbl9od015UFFHMlRXYzJQeTRNdlgtMFYzTW5hWVVOSXBjTlkzbGs4Q21pd0FfYTBGdW9FYjJMalN2WVFKSzlqcw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "De la inteligencia artificial al urbanismo: seis investigaciones jurídicas llegan a la final en II edición del Premio Internacional impulsado por Administrativando Abogados y La Universidad Villanueva",
     "source": "Lawyerpress NEWS",
     "date": "2026-12-07T11:45:57.000Z",
@@ -4226,27 +4240,6 @@
     "source": "Leganews Comunicación",
     "date": "2026-12-01T06:50:21.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWdpZC0yRlJBX2RCTlZBYWVnZFdhZkNkeHV1SVl2M21yQTh5UVNlSGo4NmV2aDlTZTU0MU52WW8yemg0cmFmNzkwWkZRQlQ1Q25RcnYySHV3WnJHUjNsdWxLYnVNUjBwUVFlMHZoYjZ4aFV1ZWxLYzMwRVpKZ3UtdlFDeUd3V3VrREduMXp0N0hVcmRyTldOcmhGTjI?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Profesor Pablo Aguayo participa en actividades académicas en la Universidad Carlos III de Madrid y en la Universidad de Valencia",
-    "source": "Facultad de Derecho - Universidad de Chile",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFRYLVNKSlI2eHVSbUd5UEZubmpiWFN1YnFVVnJaNENhcWMybXJua2ZrTDNuYmtSN19ZREp0RFZxSzJCbk85NlJzWk52T1dqSTllN3pLZHRKTEQ5ZFRSWUU0WGNEcm45SFhDeVZoYTZ2SThHSjZFR1dTZmlBVDFjVmlBNGFOOGVNOTZDZ2tialZUWDJBREhaX1g2YWU0Q1BmZFVaMnFaYkZ2MVAyZmc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Inauguración del Centro Deportivo Seve Ballesteros de la Universidad Carlos III de Madrid – RFEG",
-    "source": "Real Federación Española de Golf",
-    "date": "2026-10-01T03:55:25.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmZpanhnQ2M0c2dvMFNaNzRwUTVaQ1lXdUpDYUp6NTFaV2czRGswQVR5OWFwTDRCTE1oRWpTTWM1MG5oT0ctMU1lX1c4a2ZfMzduNXNfRHhJRTE1RnNuaks5d0U4VHEzSW92Zk1vSEpUa25vUWtQNjVEZXBVNEFKUnZVbTdsMV85MkNZZWRLQ0dmd3FsTWJ6NXhUYy1YeHpJaHBLZU51SWszeXEyLXluVnVDTF9IRXM?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La princesa Leonor empieza Ciencias Políticas en la Universidad Carlos III de Madrid este lunes",
-    "source": "El Diario de Madrid",
-    "date": "2026-09-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNEFlZjYwR2lTcUZ0aVRjNXRTWUNnWHBwN01nMi1qTlhlVkloa1pOVHR5OHZhV1Zfd01Rc3hKOUFXYkFPcFZCZ2NGTG5BSEFNSHdVM29lQmRTaFMxM283YkY1NXVfaWtDLThMNHVRaGxPVFlqNVlxRkZSb3N2WTI3aTBfeXkyeVo5bnlnVUs1TkdWZjh0b2doZDBvNXJGOHZNQ2NYVmlhUTNjN0dwazZOaFVBU0VCdHI0emdiNS1maHRGX3J3NFpMUzRZRW02RkFjOWRHU0swR2XSAd4BQVVfeXFMTWlHallRbTMxVF8tcmZycXVHVFdrdGNVTExqZVlvS01PbDdyVldjeDF3QXJiQ0gtLUdhdElROFZlR1BtUFhzdDdDWFNQRk9XV05GUkRpUnVqV0psaWFsWWdKb1RWLURHdVNBSU91Z2dDWlJqTDNwVkd0WFRqMWNZaU52Nmh1X21BZXhlXzlkalNQWjlaR3Bxb0N5OHU0Zjg2RWJFaGpQTDB4Wk5ENVAwamlWQ3VuOWU0d0JhQ2ljZE5DbE0yQ2ZOVVJGRDdvbGd5Q3RyXzBUZkdGeXdXS0ZB?oc=5"
    }
   ],
   "urjc": [
