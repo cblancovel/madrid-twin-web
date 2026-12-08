@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:34:35.481Z",
+ "generated": "2026-12-08T15:23:41.036Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -1111,6 +1111,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Más de 1.300 sanitarios del Hospital de Fuenlabrada se integran en el Sermas al pasar el centro a este servicio",
+    "source": "Cadena SER",
+    "date": "2026-12-03T10:57:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSlF2OWdnRXZpSHBEUmh5U3VneW1PekQxdWhER1Y4bmdGUEcteWZNbHV6UGNfRi1zRVoyZWVyaGxPVWJWNXRKWHhVNzFycmFYa1A5TjBQcy1tcXN1WU1sV08wbHNfZU9RbGZqdWJ0TTRfc3ZIdlpRZmZ3ZW9PUWtSc244eUQ4aWtFS0xEb29IRU5maTE0bmRlWldRaGVJYVVIcGdVcXY4WFZ6UWRSbUtUa3pacjVENXpJSHhxNlY2X0dpNU14cE5qYkJOSERNeWk2YUg4MUtmNUFHUW9hQW5nelNNRk9ndmZRclZWTGQta1l4WmlFNFREdFY0QdIBjwJBVV95cUxNeVVfVUdHZXh6XzltUWl3Wi1pbkJ3X1luVjMyWU1KTkhlSm12WFk1WWVWMDFTNEw0bUVLRjYzaW9NOEp4bnprZEc5LV8xNVRFaUY3MER2RFV2U1VWcGV3aTVhc1dnR2hBTTh4YXNNZ2ZrUVh5RGdlMnBsWi1GVjNZbF9HUTJHSGRmZkhZVG0xckl4UUsxZ0oxd2Jab3l4RmVqalBLN01na1lDbG1pX0x3ZjZtanpqV1RRTWVaaHJXeWllS1ZTazV2MS05QkJFTXdmNHlYZHdMTFNuNVhieUxkc2xNc3ZBZzN5cFlnUnJmQk5OSEMzU2ROUmNZYTFvSzFuelQ4WlAxb0RCVUJxY1Fr?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital de Fuenlabrada suma más de una década formando a profesionales en electrocardiografía",
     "source": "ConSalud",
     "date": "2026-12-03T09:07:35.000Z",
@@ -1254,13 +1261,6 @@
     "url": "https://doi.org/10.1038/s41431-026-02272-x"
    },
    {
-    "kind": "publicacion",
-    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
-    "source": "Neuro Oncol",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1093/neuonc/noag293"
-   },
-   {
     "kind": "ensayo",
     "title": "Efficacy, Safety, and Pharmacokinetics of Tirzepatide (LY3298176) Once Weekly Versus Placebo in Pediatric Participants 6 to Less Than 12 Years of Age Who Have Obesity (ADVANCE-SURMOUNT-KIDS)",
     "source": "ClinicalTrials.gov · NCT07817875 · recruiting",
@@ -1273,6 +1273,13 @@
     "source": "ClinicalTrials.gov · NCT07549321 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT07549321"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
+    "source": "Neuro Oncol",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1093/neuonc/noag293"
    },
    {
     "kind": "noticia",
@@ -2834,7 +2841,7 @@
     "title": "Una investigadora del Campus de Ponferrada recibe un premio nacional por su trabajo para reducir el uso innecesario de antibióticos",
     "source": "elDiario.es",
     "date": "2026-12-07T17:41:13.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU0ZpcHQ1N1dsVDVOZENXdXRsT2N3aFdMT2VONHpDN2QyM1dDdWhHQTV3aDNXcVlhVmx6MHN1ZzVhYXA1SEVRU3dvRG1BOHk2UXRMelpyM18wOG9BMGZ4NnRzX2dWalR4eDJJQnV1RXFfOXR0a3gtRDhjNzJIUlFOck13OHdrMEs3emlvV092bWx5R0Y1eFpkY1lfUEJTSjNiNzRoNnRCaTF2T0lrOWxhTDdYenNkSUVaMzQ5XzZLMHVUeUYxLWFmdXNFODMxNzh4V1o3ZzdnX19rR2JYNENnNVJPNnNVUDBLZG9v0gHrAUFVX3lxTE1TRmlwdDU3V2xUNU5kQ1d1dGxPY3doV0xPZU40ekM3ZDIzV0N1aEdBNXdoM1dxWWFWbHowc3VnNWFhcDVIRVFTd29EbUE4eTZRdEx6WnIzXzA4b0EwZng2dHNfZ1ZqVHh4MklCdXVFcV85dHRreC1EOGM3MkhSUU5yTXc4d2swSzd6aW9XT3ZtbHlHRjV4WmRjWV9QQlNKM2I3NGg2dEJpMXZPSWs5bGFMN1h6c2RJRVozNDlfNkswdVR5RjEtYWZ1c0U4MzE3OHhXWjdnN2dfX2tHYlg0Q2c1Uk82c1VQMEtkb28?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWw5d1dQZ180NGRCbU9wWVllbjJXTFNMMVVBblFCNkkwcEh1QnNsUG44ekt6WXZmNkItSHV0ZzNtZEtmNlYzdGl1eVlZYnJEWkRHUGJRck9mT1FBTnlzSXJEdWpId2cyMld0cFlFdDdLUndKVkxCb09Zd2RSdWFjd1c2RlBZeGNiN2FKdExtYVA0ZG5UaUVZOGcwZFBlWG1mNmF4aEVYaHAyWFBuLVpFV3VSZmtEWnZGZVhGeG92Y0gzeHVMcFNJYlJhN2p3cVNTOFFSbE1SXzZmNW84cFNlcHpqMGxEQdIB6wFBVV95cUxNU0ZpcHQ1N1dsVDVOZENXdXRsT2N3aFdMT2VONHpDN2QyM1dDdWhHQTV3aDNXcVlhVmx6MHN1ZzVhYXA1SEVRU3dvRG1BOHk2UXRMelpyM18wOG9BMGZ4NnRzX2dWalR4eDJJQnV1RXFfOXR0a3gtRDhjNzJIUlFOck13OHdrMEs3emlvV092bWx5R0Y1eFpkY1lfUEJTSjNiNzRoNnRCaTF2T0lrOWxhTDdYenNkSUVaMzQ5XzZLMHVUeUYxLWFmdXNFODMxNzh4V1o3ZzdnX19rR2JYNENnNVJPNnNVUDBLZG9v?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3886,21 +3893,28 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnNSdzlqOExkaHVWZlZkVXotRWxOYkowM3dmMUFHRW1TZzdwdnZmTlRRUmY1VmtjZVFEcVdCcWJBUHdXcDJSZFBWUjBiNlBULTB1WktXWmlhS1ZsVHdwWVFQc3dZUXVUeDFwUWFxbmlvSkxzSG9CRFJxRzVPQkJUOFNoQjJDQUoyXzhFa1UzaWVsRWl1di1vR2N0aWxERE1oQmw5bXpPcEc0cU9WaEF0amFmT29YcElmWUFBbQ?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Un informe jurídico acusa a la Policía de actuar \"gratuitamente e innecesariamente\" en las cargas de la Complutense",
-    "source": "RTVE.es",
-    "date": "2026-10-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnJNdlhYaGVMQmp1OXhiZXVGWTM2OVJvUkpjNnlMZlJ0QVNfWWZEN0tlZzM5YzZBN1hrTkRSQ0xLblhaQ2xkOG9LVkNWbTFfb3VHSS1MRl9scXpkc3g2aEhKeEdWalcxNDBWOHhJakhyNHV1NEwwalNuckF3d2N4UjJNTDFaUlU2bHZVSmpkQXhyT0o2LXdlUXg0cHZ4XzExQlBqOXJoemtpS2ZWMGZ5SnJWMExCSkVa?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El Delegado del Gobierno en Madrid anuncia una investigación por las cargas policiales \"inaceptables\" en la Complutense",
     "source": "RTVE.es",
     "date": "2026-10-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWdTTEFOOGR4TGVtelREWEhrSjNQUDNTeE5NYUJIVTAzNm9KdlJpLU5xWklMVlNqd091bjN2VzFSZ3puRUd1cGVkUVlwSkx2NDVqWnA3MWdfbjU0SUh2X0EwRHR5YmFKUzZDTGdsVEdVT0wwQ1RLalFFcUVGQ3hIU2p6VTNySW5rTFptLThBNkJVOF8wZlFyb1c3MWg0TC1RZWJWWHh3dGZwQ3FLQXdsRldMVkpxeXB1emR4TFhmNXBNTVE4TWhLUHY2SDNTYzg4eEM5SkhSdFBPSU9mTHV2ZS11UFBwdw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Policía abre una investigación por las cargas contra estudiantes en la Complutense",
+    "source": "Madridiario",
+    "date": "2026-10-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWZ5ZTdySUxEQVgzSEktLVNjTWdvbEFLdnF1M2tiM2tZS1ZrYWt4UDVoN01HMHRnSlFxQURuZjQycnFRMDB4QTc0NzNXT1kwbjRNUzdFSGt4b0ZPR2NKMHhQR2xHZVdKVlFDNTVzOUxqdklUaTJQcWljemZwajFIX1lhZFNPN0YzLVViQlNjakNaR3JSYkE?oc=5"
    }
   ],
   "uam": [
+   {
+    "kind": "innovacion",
+    "title": "Premios de Investigación de Madrid: seis ganadores",
+    "source": "En Pozuelo",
+    "date": "2026-12-06T09:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS3plVTNaXy1LMlhpUjBsb2d0VWtJNVR0aHdyQy1tYXRnb1QtMG41a1Jvc25CYzF3OHhOQ1RDVjVleHJxN1IweThKUVFzRzlkVHJJYlNPY2wwZ01mcTQzNXU4bzB1QV8wQTI0UTVsaFBEWDFNa2lxVDV4cWI3MEp1Ny1qdXVzQmxmY2Y4Sk55alBiQ0E0NV9UVWh1RVpRblRqVHBOeDlDUEJIMUZlSDFrWFRpczNEdw?oc=5"
+   },
    {
     "kind": "publicacion",
     "title": "Further delineation of snRNA neurodevelopmental disorders: novel genetic contributors and refined phenotypic characterization.",
@@ -3977,20 +3991,6 @@
     "source": "Revista Pharma Market",
     "date": "2026-01-29T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeEtiY0RpQ3V5b1Z6OFFTaHduTlRsQi14VXptNzV6dzRBcWJYYkNxZGd6OEg4WkgyaXdHMWZtd3ZFb1ZhQmdKa3NHOHMwLTM1YjdhQzAwSlNkTVkwTWxHSFM4WlctWm5xdUdVX3FucGxTalNWbm5HUGVyMXRsNlpCLTlvX1BmY2thTWtVWUlYYWZRcFhndFRMSkdBd2t0azFQa2F4cjdpUlFFSWVGN0J6UlFidDJ4bXV5dld1c2lZVERobmZkNm5Mc1R4M1JPc25UZmE2MHRyV01PcHNJ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Universidad Autónoma de Madrid, a través de la FUAM, junto con la Fundación Instituto de Investigación Sanitaria Fundación Jiménez Díaz renuevan la Cátedra en Circulación Extracorpórea y Perfusión",
-    "source": "Quirónsalud",
-    "date": "2025-12-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0tZSHdKLWFXOWRTSEpuWVJpX1M5MFNrekRjQlZPRXQxVnM0UWV3U0NTNWpJSXRTcFhnTE8zQzJyX0t6R1hTQ2dzVUJVdmoyTHhRR2FwQVdSaXJabndHTlAxT1BZTjJEa1ZhbjVER2R2R05HbTQ1VTdHbjE0YnFaenFHM1N6MFpaVS0xYTNrTnRkRjh2eTRuQ3loN2NxTW5qRFVDdjloTmtRSHlqczNWdnJmMWM?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Universidad Autónoma de Madrid y el Instituto de Investigación Sanitaria de la Fundación Jiménez Díaz impulsan la creación de la Cátedra UAM-FIIS-FJD en Neurointervencionismo",
-    "source": "Quirónsalud",
-    "date": "2025-09-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONl9WZDlsemxYdUZXYzVzM2dvX2NQYXFrYVFnY0NxQU16bUg4TzRhZktDZ0d3NS1udldxdENMRWNrd1RCTjRFbHRPZ01MV2tBU24xWXQtZENYY25STTFYbHdYcHJFNUpBTUU4Y1pxeFpKdHJqcHlVZEg4Z0dKSE5MSWM3UHdwYTZ4THZGTzVMOXA3alpzcS01eVhJQnpXMWpSSzFBVTlYeHU3eHNsa0haYmF1M18?oc=5"
    }
   ],
   "upm": [
@@ -4137,6 +4137,13 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYnk1VVdJbS1UUnJSUFpBYlRKajBwN3ZWcDF4SERsdkRmZTM5N21nZ2x2Z1FKQjRLV292OWpNbnFxTHN4QnVKY2l5N0w0NzJnU18wRTVfNENBS2VqcmM5bnZ5cDBQaHM5c0kzTHlJUm45ekg1WGVRS2NEZ0lpOGpLbHAxVnVzdFVwdk5fTHhlbGJXMTd1S1Fya083UUpHNUNuWGI0ZHJIQ3pWa2FyMFVBS2RIeEFwX0F6Q3FGc0lvVnRNZW5EQ0dPeQ?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "UC3M: así burlan los antivacunas los filtros de TikTok",
+    "source": "Noticias para Municipios",
+    "date": "2026-12-03T06:36:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0J6ZnQ3UWdzQWlTUktBUGlDYzhVbEdfVkM0LUtmSFNOTVppS2FjaVFsTEFrQXN4VW9kVy1qRXlkMDlKQWlsbHdNMnZYMXpIWEx4Tzh1anAtV2JnekxodHd4ZUlXdU54M1ZxT3pjNnBlbVJweUFxUFFFWGJTNldubHljUzVJbk5SMk85TnM0MFZ4OEFiQkpSUm1hNG5HYzY5OVBaZ29OMGk?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La herramienta que adapta a los pacientes los informes médicos",
     "source": "RTVE.es",
@@ -4212,13 +4219,6 @@
     "source": "El Diario de Madrid",
     "date": "2026-09-06T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNEFlZjYwR2lTcUZ0aVRjNXRTWUNnWHBwN01nMi1qTlhlVkloa1pOVHR5OHZhV1Zfd01Rc3hKOUFXYkFPcFZCZ2NGTG5BSEFNSHdVM29lQmRTaFMxM283YkY1NXVfaWtDLThMNHVRaGxPVFlqNVlxRkZSb3N2WTI3aTBfeXkyeVo5bnlnVUs1TkdWZjh0b2doZDBvNXJGOHZNQ2NYVmlhUTNjN0dwazZOaFVBU0VCdHI0emdiNS1maHRGX3J3NFpMUzRZRW02RkFjOWRHU0swR2XSAd4BQVVfeXFMTWlHallRbTMxVF8tcmZycXVHVFdrdGNVTExqZVlvS01PbDdyVldjeDF3QXJiQ0gtLUdhdElROFZlR1BtUFhzdDdDWFNQRk9XV05GUkRpUnVqV0psaWFsWWdKb1RWLURHdVNBSU91Z2dDWlJqTDNwVkd0WFRqMWNZaU52Nmh1X21BZXhlXzlkalNQWjlaR3Bxb0N5OHU0Zjg2RWJFaGpQTDB4Wk5ENVAwamlWQ3VuOWU0d0JhQ2ljZE5DbE0yQ2ZOVVJGRDdvbGd5Q3RyXzBUZkdGeXdXS0ZB?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Universidad Carlos III de Madrid nombra catedrático de Economía al investigador Jan Stuhler",
-    "source": "Getafe Central -",
-    "date": "2026-08-29T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2VzTmlmUWVnZTZoQWUzaUM3LW1HOXJnVWNaV1N1VWxYbzNoXzVxRWlkSnRRZEt0R1dzTDVYTkZtX2FLd0RFdVdQMEtRckhrTXlsNHRseV8zLTM4ZmMzQUxlX0RMZlFxNldoRndRREVrYjIyZkhMN2VuaXdpWEd2aFB6ODlRc1BPb3ROZURmZlFOWVVaMHZucGw2eG1SUFJTN2pVa2ExLTFmMXVybF9zVGtlVVFzMzJFNlpCR1pyWmtzcHBCZUNpMkV5d2pNUUhoVGc?oc=5"
    }
   ],
   "urjc": [
@@ -4336,6 +4336,13 @@
    }
   ],
   "uah": [
+   {
+    "kind": "noticia",
+    "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
+    "source": "La Crónica de Guadalajara",
+    "date": "2026-12-04T06:17:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHNER05zRkttdW9qcmF4QTJiTTY4bkFkZzZOeEJZVEd2YVEydVktYmI3WV9CLUJ2V2N1UFM4UVowWkU3eXZ1T0NjYXZtWThOcDZ5RFA3N1R1dmVfU0ozVjhDY1pVNmZ1QnhwMlRQbXpCeWt1cjNyMGk4b1dVQzNYZUFuS0NOODU4dG9MUktYRTU1bmdkRUxB?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El Gobierno de Castilla-La Mancha y la Universidad de Alcalá impulsan una cátedra universitaria sobre memoria LGTBI",
@@ -4976,6 +4983,22 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Los traumatismos oculares provocados por el pickleball pueden aumentar el riesgo de glaucoma",
+   "source": "ConSalud",
+   "date": "2026-12-08T15:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmZHN3R1UWt6MVlxV3MxNHY3MktsWVRMN0lLLWU3cUxYZ1UxY0FjVkNIaTI1RmhpV2NZdzQ3WWRrUER4Z25OZXRzcHVqa25qOXB1bUlEd2UwejVNVHVEdlBRUFczd20zQUJGRV9UcERNNTFFb0tfQVFRWE9Hc3JzY0NjY1hNakFFZTRqbFZGSzVVZFlSclg0eHBkOUVtakRBQWY0aEZ3RHNfQlpXclptNHFQWExRZW1sVF9IUUdpWnlfU1lqa0llLXRkYw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "ITS en máximos históricos y con más riesgo de resistencia antibiótica: ¿qué hacemos ahora para combatirlas?",
+   "source": "Redacción Médica",
+   "date": "2026-12-08T14:00:19.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdE03ZGQxUVB3YmRrRFUtczVpZHNYSTBMSkxpQXYwdE9wci1za012TjQxUDBVcGg5MjYwZUp4Q2ROU3U4ZjVrWkpYay1WbzdqcVRTRDk2My1HLTBacGtZcXotMHJpbUZUenhSY2plMGtpWVlneUpZd0czLW83QTRaUG8zZmNzOUx1M1dRV2hFZ19nLTBiRlN3bzNWdDF2V05fS3JTNGRQZXZhZUZRaW1rM25GTDhxOEVGVDJXekppRlV6UlZlUUQyRnZpQktvOHlSbEZiRjFVSlprbG00UGxtU3U0Qnc3UmtZXzlMZnVoalJQWmFqdF95b19kcmdNTDNhNVp6a2NYb9IBjAJBVV95cUxNNjRhcXFoNmZpQTBScVpSSVZqbjZ3Y2dyMGlTWXg3dEhUX0lTeVNJdW4xRmo1SkxBVVBHcDNWQW9EaXFybW1jeXpqWVFNRGJ3STF0Y1JUblZrU21iZnNjTVQ2U0xTUEs3dkJTYzg4VDdtRHBPS1FGZmhkZllMSGRQUlY3RjFfWGJDWUxFcF9IX2Z1T2kzaEFrcHZsM05raXVtREJuY2tvSjNFVms2VkZlTHVQQmt0V28zUnpkVXBmM0RnaHpkb1pJdUt3bjVhQUd0ZmZabVZsS3FQQmY1ckJ5bVdKSUpfSVFtNUUzUk9mbGVKQWxYbXRMRHFpU1dYdlAxOVExNU8yWXBwbDY3?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Afrontar la muerte en la clínica veterinaria: \"Muchos profesionales sufren desgaste emocional y no pueden\"",
    "source": "Redacción Médica",
    "date": "2026-12-08T13:01:01.000Z",
@@ -5087,14 +5110,6 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "noticia",
-   "title": "laboratorios Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-08T04:17:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVFF4RkVfREdBaXBBdktjcUdodzAtSy1YaWsxMjFjRTZwNG1qT1YtdXRrcy1DMTExVzNlUWctQ2NYNU9sdERYWGdHVHBTYjdVVGh4Ng?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "Joan, el pediatra que acompaña a sus pacientes con su violín: \"La atención debe ir más allá del diagnóstico y los fármacos\"",
    "source": "Redacción Médica",
@@ -5112,22 +5127,6 @@
   },
   {
    "kind": "noticia",
-   "title": "RICAPPS Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-08T01:12:15.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13MFlWb2w1cFpMSUszb2ZKVE03YnFQbnQyVXJDUHN5RG5TU3lObGVMN3VRUnZLZ295eXRMcjhDRHUxenNjeFVodndRTVVHZw?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El PP reclama al Gobierno conocer los gastos detallados de Sanidad para el traspaso de poderes",
-   "source": "Redacción Médica",
-   "date": "2026-12-07T17:07:15.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0RMNzNMQVMxeG1lU3JSV3lBRE1NcldEZzZTeTMxNzRxN1d5X3h0MGN1b0tLNmVZbHJoLV9YOWJmdndMaVRtLUhjbXVkd1NMdzFYWWg5MDZqWXRJR3FSQXFTRmZaNTVsWVpFZ21WLVpVLWhoOU1EMU9xYW9Jby1lRUlSUy14cXdMWVNwTVlWc0lMWDN5RDVQbHRncWw0YjNCVlF2VTlyYVhGb0l5NzdmOGp3MkRwaXF5LVpvVWhxc3NpYTZvUzlDdWhBcUtrRDF2Q0Z4SGdLNzhhbzExQ3B0LTh4YkdaMHZNV2c00gHwAUFVX3lxTE03MHN1U29fZEhlcGo5MHM0d3lES2xkVUxINXc5Tmxhd0dkbmtEbVdiZ2duSWxSZ3d1amdvQmNDQy1FeHdZdFZkVjlyRzRmbzB0aEN3aWRnaGRQaUtnYkxFbDgyNmN2Wk1SU1RMRjlGc2x0QnJhNUYyWnMtVFNLZzJrSjJEMUxlcm1YdVAyMDQ0dnVlNWRIZ3ZHS25NdWhId3VJeDJGWnRUV2FWVVg0QVRJWWFyMUFWTUVhVm03akxGZTBCR2puUEVDX1FMMEloQl9zZHE4SkJrQmIzOTZQakhzRk9yQzN6MU1rZWIxNC1nYQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "La radiación cósmica altera el sistema inmunitario de forma distinta según el sexo biológico",
    "source": "ConSalud",
    "date": "2026-12-07T15:00:02.000Z",
@@ -5141,30 +5140,6 @@
    "date": "2026-12-07T10:00:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2FhTUJTcUs4QktlUzczMWlxM2NBQ2hLak9rVW5QTkVSaFh5VG9Vcm9qclc0bldZT0V1TEFOZnhzZ24tWWhKcmt6Qk1sdzhwVktFc3l5X3o4ME94ZV9FWVJ4UVdyT2xUVFFseXFsNVl4Nl93Yy1hRG80UU9SdXItN01iQWRmc1A3X3lPVmFwaXJQTmNKdFFTNkViR2pVcjFtS3Fubkp0c0NfSklabkIxa2dkQk0xcGtwRVFhT2h5STJsTkd3RWtPVGN3MjdfUEJua0NMRWdBcjhNYW03N04tSm8zcG5fMnNp?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La SEIMC urge a reforzar las plantillas de Microbiología Clínica los 365 días del año para acelerar los diagnósticos críticos",
-   "source": "Gaceta Médica",
-   "date": "2026-12-07T09:36:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXFGc0F1NnVEYjRLNDJ1STdhQlZIdlJkWEpwQld0X1J3VlNLOWwyTmY0WUNNM0pMNnlCUEpOMVpXaTV3QlBGWnVDc19WNHd4aVFLVUFTVGNaMnYyZGI4ZnhiMGVUb1c5NkdDNnY2Nm9zMmNMbjkzc19aelBoNHlOMlpDRnlHVGtkUEJUR2MzaE82Z1FTcTNPZU95ZWZLbXVTRDV6UThQeVAyeDQ4ZW9uSVdDWHRGeWo2Q2J0MlRlNGcxN3lDYXc?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Profesión",
-   "source": "Gaceta Médica",
-   "date": "2026-12-07T09:36:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtTzBLVUpYUm5NU2xNdzRWVGY2eUhMSjVzV2llXzRrZ3BOckxaZXo1ZGZUeHJBWXdMZGNlVUNObnlaMUluaURkdDNSdFhvTlVBd180QkpucGNLeVNaM2ZIcTZ3?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Las claves de la hoja de ruta acordada por las 17 comunidades para fomentar la investigación en Atención Primaria",
-   "source": "Gaceta Médica",
-   "date": "2026-12-07T09:36:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmVfOHlpd256Z2pRcXRkbjRxQlhDMWRrOWRFdllQOTZhVV9HSE9CYXdDcTZMQy1ES0lkTmtaUzdHZ191QmhrN1NENnNRYnJGTV9jQV9OLVRxSVljelU3cEhNYWdZZ0RlVjNreGNoOVh3cU5aUGFVWXBGbENSV01PN1ZPcWN1X0xzVVlvY0ZWSEU5cUk4YXlMOE5QRnVzcHQ5WVQtNUF6elhGbUk?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -5196,14 +5171,6 @@
    "source": "ConSalud",
    "date": "2026-12-07T06:00:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZzNfQ25DMU0ta3h6dzBtSHZveTVBbVBYTU8yZ01TR2xQQk9fS180V2RNbUNTazlOVDBQZlRJN3Q3ZG4wNVRmNEFnOHg5V2xrb1A2UlE2aFQxcU1UMkNKVkNMdVFjYlNiQTZQc0MxVFVJeUpEOW4zbWU3MXhncVhqdDBfUHhUMmNOa3pEbENPSzZsSTZyVVBxeEVSd1Y0Q2I0TGJ4SWxFRVlkN3BuSzhpZi03NVo1T2tXaTNQWERjY3R6dFd5WGZzekhVWlp5Vk5hOVdyN0VqRFo2NHdqN1Jnb3ZuYzlHcnIzVE1FSXpjZFJEMURtZVE?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La exposición combinada al calor y a la contaminación aumenta hasta un 25% el riesgo de sufrir lesiones oculares graves",
-   "source": "ConSalud",
-   "date": "2026-12-06T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkxJNDVfQUZPdjZGa18waGJkSHhucmhMbmFsQld1RDJFZmJvVjRZc3MwVE9XekZkRVZ4bG1EQXlydEpyUnpVNzRwTDIzWGNoS0ZpRzBORlVFREJhamhMZ3JxaGg4YUxnRHBFUkVKTmw4NU8welVtbkJCTmZUclJRbXIzTDBHYndQcnJhamVoVmhuUXVxQkxFeW5STG11dV9PWnZLX0xPa2l3ckp0UVI4WHpqMVo1bzV2cXc2eE1oYUpqYU5sb0tlVzlyNGdET2FjTFBXMnl2R0hpdmtzcEdkcE1UdkRNamRURGRHRFdR?oc=5",
    "outlet": "ConSalud"
   }
  ]
