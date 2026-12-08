@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:25:05.071Z",
+ "generated": "2026-12-08T07:13:48.395Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -97,6 +97,13 @@
    }
   ],
   "doce": [
+   {
+    "kind": "noticia",
+    "title": "Ignacio Paños, director de Seguridad del HU 12 de Octubre",
+    "source": "Cuadernos de Seguridad",
+    "date": "2026-12-08T06:17:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oOFhtWDhaRVVPTVJmOVhpcFhXN2xWNXYwVnEwT3JKMnZlbmFBVlUzT0FhTV9VZ285aldCWE1fczVfNV93QThFM0tUVlYtNU56aXM1b00xUGtOd3JWejhQUjJGbW10TkhidlFrb1o2VQ?oc=5"
+   },
    {
     "kind": "ensayo",
     "title": "Efficacy and Safety of Nemtabrutinib (MK-1026) in Participants With Hematologic Malignancies (MK-1026-003)",
@@ -201,13 +208,6 @@
     "source": "ConSalud",
     "date": "2026-12-03T09:49:49.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYk54cXJaX3h4Q1NXM1l3bmJpdWh5ZHlYYUJ6cEVzdUhrQ1g5b1JUV20yVjBicWhIRzZib1NqeTVsblh4UnpyZjVpemNON2g2Qk1CNV83NDlwZG9MLWxLMkVMaXY2Q0Z4cFZ0R2U0bkpzcHA2Uy0yR3ltRG9Sbm9jcEhuWEx0UzU1Y294NDEzamlOVGxBRVlQU0JmbTdXRS01QW9aQTBERG1rOWppNGJocU8wWGZQdEVOVEF0aTBSWjB0OVVRZlBlbUFmazR4R3RiUUhPeXVkS3o5elBxNHM0?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Rodrigo Sánchez-Bayona, galardonado con el Premio ASEICA al Talento Investigador Joven Clínico 2026",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-02T16:33:09.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWmFvWnlfNEdIQ1ZpbXBFLWNqdGdxLWtJc1d6R3RWbU5zeV8tQXZFVjk5WW93dHZWdFdQb2M2NVB4R2JWWW0zbDQzaTBYWlAyWTBvcDhTTnpnSXpGVnpTTm1jOXc4bjdubTItbTZDT2dDdkdjTW5PVWlBMzUtTl8xeVpoSFFZdUx2bXhCU1dQLS0xOUdqa0FHTEcxd29FaExkMHFTVm5nQTR6MTZYai1FZk1yeG0xbGhoS2FmYWtxS001MGt6akkzdEFYc2I3d3l5V2J1VFJpV01QN1BO?oc=5"
    }
   ],
   "gmaranon": [
@@ -764,8 +764,8 @@
     "kind": "noticia",
     "title": "El Hospital público de La Princesa recibe a profesionales europeos en una jornada sobre el papel de la arquitectura en la mejora del bienestar de los pacientes",
     "source": "Comunidad de Madrid |",
-    "date": "2026-12-04T13:36:25.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQmNZVDM1U01UaGpSR2hsZXVPSmlUcjJfN0V3V2ctQWNRM2pWYTc5QkpTcVFEMHRwLWYwU2FvT1ZXQnZFRlhKdjBiQU1KUVVVZzFSWElqbXhDQ1NESmhmdm4xNEFCN2JDYU5maU5VdHZSeTVNWDcyaGxIWUZaZVdUWFlmbzJvYXdXNERzekt2UE5pb21sb0U3OGR4VmNGc3lQVEFrdktubVRNVDJ2YlpwYndzMzdSa1pob0lBanB0Wm1NUURJSU8zUWt5V3NiMUo0OU9XamR2T3Y5T2p1aHpHV1h5VUhES0o3eFdzRA?oc=5"
+    "date": "2026-12-04T13:36:24.000Z",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZUtiTWd5RWdHN0FORDl5Tloxc3VlbTN3MkU3TU0wc2VqTi1kb3NFZWtNQXYyaU9Nanl6MkRXQjdpRlppOExqcmdEdnNnRzViN0tYVUg0YnI2bS1JQUNxQjlyMGZITkZpaVJSbXk2LUw?oc=5"
    },
    {
     "kind": "publicacion",
@@ -1131,6 +1131,13 @@
     "source": "Revista Pharma Market",
     "date": "2026-12-02T06:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUElFU3ZGdjZxNWNNSnFYVkNwVTBDZzZnRlRkTjd6NkdQc2EyVUlySWRBNG44QXJzcEg4ZHF1Q3BxY3oyNFFUNVdaVVpaT1RLNDN5ZGRzMWFqYnVwWWd6WDlacTRjeHBiRVhOUk13NFBxMXJSWEJpdXlURFJIbzJiQlBuMGJkbXBsMEFITGhGMjNsbUtKUGF1RUZBTzJ4Qi0zVEtTYmRESktHcnBGNjBXWFZfUm96THBDMnhOWlI4WGhqM0ZSVTBN?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "VIH (Virus de la Inmunodeficiencia Humana)",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-01T15:46:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zRjk5VG5zcFhFdEMxeFRDUlN2SjVPTEN6cWZzZ0NPZ1g3MjVUNlZubUpiVUJTTFBXa2JOOGdyU0xmQ1dXUTNJZUZFNHpXQ3E4bGZnTElqdmhxWFNJWDhHeEl5Zzk4OEtKSnFhMmJKZ3JLUjdTRFcxWA?oc=5"
    }
   ],
   "ninojesus": [
@@ -1756,6 +1763,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Sebastián Álvaro: \"Si hay algo que peligra, es nuestra especie. El planeta encontrará otro equilibrio sin nosotros\"",
+    "source": "El Confidencial",
+    "date": "2026-12-04T04:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQVg0VE9mN3VSeENMd0FweEZmOXN6SGJZRnRrem1sTmQ3cmZUTGlZTGFEOENxMENPSF9jdkFhRVRrbFdycGN0OFFKVlpCWHZ2SlF0Mnl2cWc0ZElrX3VXbTViUFFENTZzTDFyNDRZRVJKd19zcWxwNFdQZUw0Y19VUVVIR2V1T0pQS0dvM0hyRVA1SEc2SHF6UjQ5SEZ0a0xoSkptUTZnUFdpazdpMjJ1RldQbEZveG4yNGpaZkxB?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Foro 'Ideas con valor', en imágenes",
     "source": "El Confidencial",
     "date": "2026-12-04T04:00:00.000Z",
@@ -1918,6 +1932,41 @@
     "source": "ClinicalTrials.gov · NCT06178614 · recruiting",
     "date": "2026-12-02",
     "url": "https://clinicaltrials.gov/study/NCT06178614"
+   },
+   {
+    "kind": "noticia",
+    "title": "Johnson & Johnson presenta ‘Diario de Vida’, un documental que acerca a la realidad de las personas con cáncer de pulmón",
+    "source": "El Globalfarma",
+    "date": "2026-11-17T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWpidWsyZ1dQdklPeDZraDkxQm9Kb0FFT0lOcXpfQW4xNlVlZVR3NmlTNHFPa2dUTEtQcnFBT29Vay1pLXdLUVBBdEI5S0h6X1JSOHZ1N0lYT1A4VnhoQWRzM1Awd3ItcHgtMEl5ai1UMERxNGx3UVpnU1Z5WXAwNFh0aXVGbHotQkxhaVcwMWNEZ2dhSm9TWmlfVkg2R3M?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Imaavy (Johnson & Johnson), disponible en España para adultos y adolescentes a partir de 12 años con miastenia gravis generalizada",
+    "source": "El Globalfarma",
+    "date": "2026-11-05T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbk5PbV9VWEdzcnlyd19xWlJKdERSSkh4M3c2SEJrMEJlcEFlN3YwWjFpVHY1QTRvT3NVcW9LR3NsY19rbEhsWXl0MThXVzZsZ2l1U2x6RFp5VE0yR1JoeldWdlRlYUNJNDFBVGVOc1lwa2Z0Q0oxa0hBbWlKVGppRV8yQ1NyZTNYSGxDTkEyT2hMRHNmeC1JV1hFeVRCdDZmUjBSTmpYWEJ0cmU5LWdfZ3FkRHIyOWFD?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Johnson & Johnson actualiza su Modelo Afectivo-Efectivo: «La innovación alcanza su verdadero valor cuando ofrece una atención más humana",
+    "source": "Gaceta Médica",
+    "date": "2026-10-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2VtSW56UnJXNzBiM1dBNktrNVRjVXVQRVNMbmxDMEJDMmRmaVJ1MHpJMlhiYVBmR2Y3VXhKRWo5cGZxUERyRVA5MU5GWGdMS21WSmRZeDlOR0ktVWRJN3BPQ0QyZ1R0N29sWXNjemgyazZaTG53ZVAwcE9mejZ2SmlnaGg3aTdjRXhnQmowZUVwaWJzc0hScW5kZjQxNDlZM3dXcE5MVDB6djgxUlc0UkRfYw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "David Beas (Johnson & Johnson): \"La innovación biomédica debe evaluarse más por su alto valor social\"",
+    "source": "El Español",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPeXBPTy1nUW5EUmhiU1ZjZUJIRkRtRUR0STVsY3VjQXd3MnN4Ti1sRHYzSVZBcDd1YzVQekVXSmpxRzd5SDYtUkhsN0tDdzBsU0lINW5ES1J6S3ZtbVRvQldMWUhGNFd5RER6QVFYTTRlY3Vpbmt0UlhvaGFaTDVWUGJselZhYTBjNGx1cXVDTE15WmdWUGQwYmRZWG1zcU9xWVBNcmhpcFAxUVZMNUJudmFwaGttN1MwN2FDZVU5MTdQRFhZRmZ4VHRIM2h5QUJ4bFpPSmp1R1dUd3l4TU5ka1NVX0Q0aGZiUjdZajV0U0c3S3JrSFpERkVvMEEzeVN6eHFwbEZ5MUZDWVJfOVI2cUpNai1IU0xp0gGeAkFVX3lxTFBrZEk5ZVpfTXM1ME5vdzhHSlZ0OEFyR3NkT0xlbHZneV82ZXE5RmpiSjJPUzBkMmR5ZEliZ3oyMzBTSDVYaDI0Mzc5Q2RvSUtWZkJvZm5leEFSamhzTnAxZFFDSFd4aG9OZHlTZFlpN09Cd01vVVpCN1N1WmoxckkzTnZBZmZac3VMNnRxT0UtbWx6SGpZcjM5STJVbVlHLW5TQ3BkaENNRGtPbzd5Z0lhNGZQNFUyaVdCQkRrT0VRaU05RHFkVFNaRFFtX0RBNVhuSzFvdEdFMW1OWVJfNGx0Q0kyUFYzQXFOSjNtRGwzV1BGaGFrZmVMZk05N0FDbndsbkdLQTZ3Q3RxSE14MW5RMmxyU1c4X3gtNndHNXc?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Llega a España 'Tremfya' de Johnson & Johnson para pacientes con enfermedad de Crohn y colitis ulcerosa",
+    "source": "Infosalus",
+    "date": "2026-05-11T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2RJOElEeXdKOWJ3VGNGUWlmUUZpZEFqZGFYb1Z2empmbnZKY1dENXJ5Tl90SEVqMkFrQWlPMngtTElSVTJiUV9tSmNWS2N1TERzSEFJS0ctRzJPQ2hjbFlmdTRNbHUzdDV6LTBfWmN1a0xxaVlic2hJSVlmNUVDWVVBNFRHLXdhUHhObVdyNEhpZjM1RlJJNW5oMU9OdnhQZDFsbUpVS1pIYXlwTW5MZ1A5aFhJMHBxa0ZUU0YtQVdBeUNVdDZjeG8zdXlCcUVUTXM5U001ekpuVjlFdmI5cVBCUmYwUms?oc=5"
    }
   ],
   "roche": [
@@ -3116,10 +3165,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3757,6 +3806,48 @@
     "source": "Leganews Comunicación",
     "date": "2026-12-01T06:50:21.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWdpZC0yRlJBX2RCTlZBYWVnZFdhZkNkeHV1SVl2M21yQTh5UVNlSGo4NmV2aDlTZTU0MU52WW8yemg0cmFmNzkwWkZRQlQ1Q25RcnYySHV3WnJHUjNsdWxLYnVNUjBwUVFlMHZoYjZ4aFV1ZWxLYzMwRVpKZ3UtdlFDeUd3V3VrREduMXp0N0hVcmRyTldOcmhGTjI?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Profesor Pablo Aguayo participa en actividades académicas en la Universidad Carlos III de Madrid y en la Universidad de Valencia",
+    "source": "Facultad de Derecho - Universidad de Chile",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFRYLVNKSlI2eHVSbUd5UEZubmpiWFN1YnFVVnJaNENhcWMybXJua2ZrTDNuYmtSN19ZREp0RFZxSzJCbk85NlJzWk52T1dqSTllN3pLZHRKTEQ5ZFRSWUU0WGNEcm45SFhDeVZoYTZ2SThHSjZFR1dTZmlBVDFjVmlBNGFOOGVNOTZDZ2tialZUWDJBREhaX1g2YWU0Q1BmZFVaMnFaYkZ2MVAyZmc?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Inauguración del Centro Deportivo Seve Ballesteros de la Universidad Carlos III de Madrid – RFEG",
+    "source": "Real Federación Española de Golf",
+    "date": "2026-10-01T03:55:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmZpanhnQ2M0c2dvMFNaNzRwUTVaQ1lXdUpDYUp6NTFaV2czRGswQVR5OWFwTDRCTE1oRWpTTWM1MG5oT0ctMU1lX1c4a2ZfMzduNXNfRHhJRTE1RnNuaks5d0U4VHEzSW92Zk1vSEpUa25vUWtQNjVEZXBVNEFKUnZVbTdsMV85MkNZZWRLQ0dmd3FsTWJ6NXhUYy1YeHpJaHBLZU51SWszeXEyLXluVnVDTF9IRXM?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La princesa Leonor empieza Ciencias Políticas en la Universidad Carlos III de Madrid este lunes",
+    "source": "El Diario de Madrid",
+    "date": "2026-09-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNEFlZjYwR2lTcUZ0aVRjNXRTWUNnWHBwN01nMi1qTlhlVkloa1pOVHR5OHZhV1Zfd01Rc3hKOUFXYkFPcFZCZ2NGTG5BSEFNSHdVM29lQmRTaFMxM283YkY1NXVfaWtDLThMNHVRaGxPVFlqNVlxRkZSb3N2WTI3aTBfeXkyeVo5bnlnVUs1TkdWZjh0b2doZDBvNXJGOHZNQ2NYVmlhUTNjN0dwazZOaFVBU0VCdHI0emdiNS1maHRGX3J3NFpMUzRZRW02RkFjOWRHU0swR2XSAd4BQVVfeXFMTWlHallRbTMxVF8tcmZycXVHVFdrdGNVTExqZVlvS01PbDdyVldjeDF3QXJiQ0gtLUdhdElROFZlR1BtUFhzdDdDWFNQRk9XV05GUkRpUnVqV0psaWFsWWdKb1RWLURHdVNBSU91Z2dDWlJqTDNwVkd0WFRqMWNZaU52Nmh1X21BZXhlXzlkalNQWjlaR3Bxb0N5OHU0Zjg2RWJFaGpQTDB4Wk5ENVAwamlWQ3VuOWU0d0JhQ2ljZE5DbE0yQ2ZOVVJGRDdvbGd5Q3RyXzBUZkdGeXdXS0ZB?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Universidad Carlos III de Madrid nombra catedrático de Economía al investigador Jan Stuhler",
+    "source": "Getafe Central -",
+    "date": "2026-08-29T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2VzTmlmUWVnZTZoQWUzaUM3LW1HOXJnVWNaV1N1VWxYbzNoXzVxRWlkSnRRZEt0R1dzTDVYTkZtX2FLd0RFdVdQMEtRckhrTXlsNHRseV8zLTM4ZmMzQUxlX0RMZlFxNldoRndRREVrYjIyZkhMN2VuaXdpWEd2aFB6ODlRc1BPb3ROZURmZlFOWVVaMHZucGw2eG1SUFJTN2pVa2ExLTFmMXVybF9zVGtlVVFzMzJFNlpCR1pyWmtzcHBCZUNpMkV5d2pNUUhoVGc?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Indra Group y la Universidad Carlos III de Madrid crean el primer Grado Dual en Ingeniería en Tecnologías Cuánticas de España para formar a los ingenieros del futuro",
+    "source": "Indra Group",
+    "date": "2026-06-26T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Indra Group y la Universidad Carlos III de Madrid crean una cátedra de investigación en tecnologías cuánticas, espaciales, radiofrecuencia y electromagnetismo",
+    "source": "Indra Group",
+    "date": "2026-02-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNLVNJYmM5dHFsb1EwTkh2RnZ5X2VKQlFmUVNsVnA2NFpTNEJ2VkZSMFdOWElZQUpqYWNDOW12blFubmF6b3g4SmxKYlpIa0JBS21QSng4STJDeUEwRHFsdUJvOGx0Z2g0UG0wSnZaaEYyTzVCMmh5MHM2Vnc0Ry1NbjhXcUh5aG1kVGh2S01JTjZjMDBOU3k4WGRJR1lPd3A3UDhCZER5d0t3ZmJPclF2NnlnVGVXWnlGakQ3TWlydlo3bzBrWVlsQ2I4Y3JzcmMwUFpXLUlIek1BN2FrakxjNEgtOWltR3dJY1dfeHZLWkw1MGZETUFSSUtZWWc5V3c4dlh3UVZTLWhpbmxWbGE3Q2xTcjFUNEIxWmdhWDFfRHo?oc=5"
    }
   ],
   "urjc": [
@@ -3940,7 +4031,7 @@
    {
     "kind": "innovacion",
     "title": "Una investigación en la que participa la Universidad de Alcalá confirma la degradación global del permafrost",
-    "source": "Portal de Comunicación UAH",
+    "source": "Universidad de Alcalá (UAH)",
     "date": "2026-09-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWQ4eGVWZ1Z0Uk9xUDJqSHllRGNJc1ppNEZjNVgzdzUxOFFMZDJHWlhMdUxNZExQUXlQbDhFTEFLZDU1VzhMd0NTZWhqcGZyVjlfMlU1TXVZemRFSVZsWUl0a3JfT1ZBN0xYbmFMcnI0NkRydVNZN2dhMlZMdDU4MTc2b0JRdjc5V19FUkRkeWhvUVBydVk4ZFlNdzJkcnR2X0ZUNlBqNTgtVFowWUJNeWZyQWxrUy1iVGw3VGJhMy1wczI3V0FCWGp0MldleVhpZzNvc2RkZ3pTREVfM0g4cURxY1FiTEVkQUJr?oc=5"
    },
@@ -3965,7 +4056,7 @@
     "title": "El dolor lumbar afecta a 635 millones de personas y se ensaña con las mujeres",
     "source": "EL PAÍS",
     "date": "2026-12-08T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORkdJaHZJS1RhVHd5WFBvc0hKWEMyZEdBRmR1N1ZmMWRWNG9DZ01xajhFemJlaWQ3Vm8xbmpXNHQwLVdsYUFUazJ3aTNLODExNC1HQWZKZEE5ampUQXB4QWVOQkJ3VEZkWnJGRmpuZkFBcFBCQUU5MndJQ0pMU05ubkVwWE1JdEZzT3NTSkZoYUpyX3RhUEgxLUxiWFVCd3RTaVZwZmRfMVBwNlZRb29ZdG03V3BNM2hqWngwTlhHM0RDOF9YZ0Q0ZUtR0gHeAUFVX3lxTE1OSFlyX2Y5VFg0QU9wdE9IenFzaTB3eUVfVU5vQjlIbm50NXl3V3lBVUR5NmYzai14S2JxcEVienlYdnZGTWx3MTQwMVJZS2JZQ2pJRUJjZXB5V00tRmQ5NHVKc0o3SUt0SWJTWnEtN2lyZTFHQXFPal85LUYycW11TEdZY01hbnVrOXpZSWQtM1NPdzVIZ3NBMkZ1MUV0S0RXaEE2WUZ0UDdGSTdxYkRwY1BpRDhLRDJYb3RGTkxvRS1UclpGdjUxT2xzLTNsNmlfclE5TXJrTlNPcWMxdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTkhZcl9mOVRYNEFPcHRPSHpxc2kwd3lFX1VOb0I5SG5udDV5d1d5QVVEeTZmM2oteEticXBFYnp5WHZ2Rk1sdzE0MDFSWUtiWUNqSUVCY2VweVdNLUZkOTR1SnNKN0lLdEliU1pxLTdpcmUxR0FxT2pfOS1GMnFtdUxHWWNNYW51azl6WUlkLTNTT3c1SGdzQTJGdTFFdEtEV2hBNllGdFA3Rkk3cWJEcGNQaUQ4S0QyWG90Rk5Mb0UtVHJaRnY1MU9scy0zbDZpX3JROU1ya05TT3FjMXfSAd4BQVVfeXFMTU5IWXJfZjlUWDRBT3B0T0h6cXNpMHd5RV9VTm9COUhubnQ1eXdXeUFVRHk2ZjNqLXhLYnFwRWJ6eVh2dkZNbHcxNDAxUllLYllDaklFQmNlcHlXTS1GZDk0dUpzSjdJS3RJYlNacS03aXJlMUdBcU9qXzktRjJxbXVMR1ljTWFudWs5ellJZC0zU093NUhnc0EyRnUxRXRLRFdoQTZZRnRQN0ZJN3FiRHBjUGlEOEtEMlhvdEZOTG9FLVRyWkZ2NTFPbHMtM2w2aV9yUTlNcmtOU09xYzF3?oc=5"
    },
    {
     "kind": "noticia",
@@ -4341,6 +4432,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "Del Hospital de Paraplejicos a subcampeón del mundo de Tenis de Mesa en 10 años",
+    "source": "EFE - Agencia de noticias",
+    "date": "2026-12-08T07:02:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDJFTmVNZWJEZjJDWnBSWlFLaTRFS0xub1FWSWZkSWRRZ2JzYmE3dFhHblNaNXhMWHd6WWdFdFd1NTRZZnF4VE5pQng0MnhWaHZmeU02cWRwVkN6bHVQd2szVDdYY0JrSUZXNVdYdEJmRUhTVDl3aWtsQXlUbFl1MENESHhIOERjYTlIZUVCeF9MRlQ4dVNoYjAxZE4wTmJURk1kTV9MNkxWbXBGNnU1TE55RkVVY2J5?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Lula asegura estar «libre de cáncer de piel» tras la retirada de «cinco manchas»",
     "source": "EFE - Agencia de noticias",
     "date": "2026-12-06T17:24:21.000Z",
@@ -4470,6 +4568,14 @@
   ]
  },
  "prensa": [
+  {
+   "kind": "noticia",
+   "title": "La galectina-3 modifica las placas del alzhéimer y podría contribuir al daño de las neuronas",
+   "source": "ConSalud",
+   "date": "2026-12-08T07:00:01.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWU3anI5NVprdWVuMEV5d0JJOUU2UXJTQVVKUUZSUHN1NFM1RzAya2VQNEZ2OGhnZG5XdUx1Qlpud2ZYUkRpX0xEdzNLZjl3eEUzRFV6bURfVjRvOVo2SVFNRWc0WHFXOXJRVnhQYzZmT1JXMnA2STZkbUFLT2oxUWhSQTlzSXoyeEhVZWdSYVUwZGFWY3pZcHluOGJtQldRYjl3TE96TVhzSW13cjRFbmVmN18zbTNsa3Z6VHFUVE9ZYkphNE43Q0VtUjhxSHdn?oc=5",
+   "outlet": "ConSalud"
+  },
   {
    "kind": "noticia",
    "title": "Más del 60% de los niños europeos no consume verduras a diario: la actividad física también cae en la adolescencia",
@@ -4660,14 +4766,6 @@
    "source": "consalud.es",
    "date": "2026-12-06T21:46:27.000Z",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Kc0FjMGptM3JaaS1FZldBMkRRc2p0cTEyTGlhSEROc25RTmRQaGt2d1F2dHZjUHZlXzBEVXdHdlZ3YTRpLXJHMFB1U3Q2ZlpXN3NOTE1TWQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La exposición combinada al calor y a la contaminación aumenta hasta un 25% el riesgo de sufrir lesiones oculares graves",
-   "source": "ConSalud",
-   "date": "2026-12-06T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkxJNDVfQUZPdjZGa18waGJkSHhucmhMbmFsQld1RDJFZmJvVjRZc3MwVE9XekZkRVZ4bG1EQXlydEpyUnpVNzRwTDIzWGNoS0ZpRzBORlVFREJhamhMZ3JxaGg4YUxnRHBFUkVKTmw4NU8welVtbkJCTmZUclJRbXIzTDBHYndQcnJhamVoVmhuUXVxQkxFeW5STG11dV9PWnZLX0xPa2l3ckp0UVI4WHpqMVo1bzV2cXc2eE1oYUpqYU5sb0tlVzlyNGdET2FjTFBXMnl2R0hpdmtzcEdkcE1UdkRNamRURGRHRFdR?oc=5",
    "outlet": "ConSalud"
   },
   {
