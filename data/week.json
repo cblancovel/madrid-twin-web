@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:55:49.619Z",
+ "generated": "2026-12-08T22:44:28.680Z",
  "since": "2026-12-01",
  "until": "2026-12-08",
  "sedes": {
@@ -796,7 +796,7 @@
    {
     "kind": "noticia",
     "title": "El Hospital Puerta de Hierro, premiado por su contribución a la formación de futuros profesionales sanitarios",
-    "source": "Pozuelo IN",
+    "source": "PozueloIN",
     "date": "2026-12-02T09:39:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0ZPMlNKTFNycFlqZ0FFT20wLTBUYVhPVnpxZGJYWDhoTHg1aDdYejdHVFdGNzdEbzBZOFdxcGtyUmcyWEtlZ2lMQWJKV0xlR2VHQy1DMk1wXzlEa1VqUHdBTXdwamlkUmhOYmhpMFZ5UXgwSHNTNkl1aDRHeHNxMC00NUFzWFkzZ2hKWF81RG11ZHI5a1dLVmYyYy13REFyZm9rMFhVZ1VJaExxSFRSaUMyVU51MnBLOW1kWmh5Ti01Yk5ndTR6cTV5Y25WOC1pOU8ybGhyZFdOOXFlTDhSQQ?oc=5"
    }
@@ -5160,6 +5160,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Mónica García reclama una normativa europea más \"estricta\" frente a los nuevos productos de tabaco",
+   "source": "Redacción Médica",
+   "date": "2026-12-08T16:06:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMHd4RXkzZ1N4Q2pZOEhHZmxrTFdleEMzZWRVd3pzUXpNUmd6Vy1XUHFsQ3o2M21vcTYzMmZFbVFYVE9vRmZGbHk5RGEyVWZmVHdzMElqRXpEWUdwUDNMQnkzSzJnNXZUcDIzMTdNU0lzUDBWUnBQbmFMdU40RDdFNEQ2WlV5bUpGSXRrVDRVNXV2QUVnSktuV0VBRWNsd0hsdWE5Z1FiSlR1Q2NnWTNWMlNuZ1VfeTFOcTFqV1JHSTRFQ1V6NTdONWxNVDV5d2hMTEUwT2lUOHF3TDJlQTVGcGp6LXZGRTc5UXQwZURTblh3SmxFa3BZY3pWRTg0Z2vSAYQCQVVfeXFMTm9kdW4xUklVYjdyR0RDeVJjSWNxdDZNWlRtMFlKbTF1YlNWLWRXY2wxWE13ZzBnNURTTlhHNnp2VUE3RHBOQXEwT2o5eEZxbUV1cGpScGR0bjl3MFBQT0gzUzdwNy1XTmpBUUV1OHhicU9FVnlYN29QMnY4YlY0QVJud0RfbjdQSXpQS3R5V3B6Y09ZeV8wbm5UQmxhNW1VSFRoeGYtblY4SHFWRTVaSVFyUUpCS0pmSjhHM2x6YkVXZkV3WXM3LXFiS1ljTkphdlJuQ3p2YjlTdE5UMS1KM1ZqdFYwTlVFVWJWdW9rN0h4V1BXRUZVQ2xsZzlvTmFkREZvQXg?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Los traumatismos oculares provocados por el pickleball pueden aumentar el riesgo de glaucoma",
    "source": "ConSalud",
    "date": "2026-12-08T15:00:02.000Z",
@@ -5229,14 +5237,6 @@
    "date": "2026-12-08T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3JfSjZDcExyTVFxOGFIUWY3czJQTThxSE1KTUI5Qnp1eUtsYjExMms5c0F4eVd0UER5WGVwWFMwUlNsR2x3Wnhud2NIMERwZ1RDZFFrRlB6b0NoV0Zjc0kybU9aQkE3UUNRMU5fX3djTTd5NEVwc2hZbC0wUmdaZ0pYVnhjcFVTQmx2WDZlV2JuU2pXUDVCMkpnMXhqOVRhRU1DaExPTnFqYnBEUkU0cmZqN25hX09HelBORWt4SEh4Q29YVGVIWmlrNA?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Madurez y visión territorial: el salvoconducto para entrar nuevas tecnologías dentro del sistema sanitario catalán",
-   "source": "Redacción Médica",
-   "date": "2026-12-08T09:09:12.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbXNfcW01RDBDcnNBTUoyS20yQkU0Mk1jNFQ4RlpyRjl5SHpnZElELV9xZE5aM0tNQ3ZzWGpLX3lnUjdEMElxUl9yMkstWVZ6X0NYN1huS1NUR01xRVZDdF9iWTBOR3ZFdnN5X3VrZlliazNpQVluZ1RyWjJPb1VPUVRKdjNTQTFtellUWWtscXlkUDRQR0RDRmNsQ2ZTbmFka3AxV2ZSWjV6aktUUmRxQ0ZpajJHN05qdWgtLWMwN0RNTWozMUlFTUlPbnZ0LS1hOU1BM0hlMW5DN2xBMFZaTnZSaXBTbHBjTk5EUGNNbmg1OFByY0NINXJ2c1pLZEplZ2F5dTBxd2t2M2V4cjg3MnZwY2FKUdIBmwJBVV95cUxQdFdVaVBvVzhLQVl1b3JkZU9SX1AtVWYtaTd3a1NRWUdKVnl3SU9PNWdfLVFFY1k4NVNhMjJ0cnNlcnpsM0ZrQkd0SWJHSFRrMHlQMFNNbzF0dVJvRGtuVW9BR09pQnB2Zl91bFZjdDhfYTh2MmE4T0MybjMwbVlTc2lla0VUVXlCTDgzVXktMExNNlI3enUyOWFqbF9ienJPUmtQbWp0YnIwWG92bzNhZHYzYWZmOFJUN05OUGVVVEVkMGtvelE2VU0zVW1hNFVfN3NVVVI2QUkwRkg1ZHlrTWxBb2NHQ3ZOZHlWUVZHUHVYYVhUVVFyVVR5ZzNZMVQxZkwyVnNIaVlLSC1sUGhYYkJrMUIzRFpuMGVR?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
