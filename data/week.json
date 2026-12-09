@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:19:01.253Z",
+ "generated": "2026-12-09T19:58:39.680Z",
  "since": "2026-12-02",
  "until": "2026-12-09",
  "sedes": {
@@ -3068,6 +3068,13 @@
   ],
   "cnio": [
    {
+    "kind": "noticia",
+    "title": "El talento científico más joven del CNIO, ¡de premio!",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-09T13:31:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTG9JRmIxVGo4MFNTUXZ1dWtMenhhbVQwZFRfbHJoSkNlVkNGVXFnX0NMRXlJQW5fMUtad051YVRoN09oTDBaVWY0WlhZeDZzUTFUcGlkUjN1Wk1fekswUUhDbE8xSXMzWHkyZmtxWmMyOGdZZnJsdDY1M3BRcUM4MU1pd1FqNHpsMEVweFk0MzBZZEtxMDJjeXlKTUZXX2dicU0xMENB?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Identifican rasgos genéticos que reducen el riesgo de cáncer de páncreas y mejoran su pronóstico",
     "source": "LaSexta",
@@ -3367,17 +3374,17 @@
    },
    {
     "kind": "innovacion",
-    "title": "Un nuevo fármaco descubierto por el CSIC podría frenar la progresión de la ELA",
-    "source": "Servimedia",
-    "date": "2026-03-30T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzFCdEN0d1VSWG5TQ3lQcHdrR29lTEhpalhYSFo2RjVTZFU5MzdhU3g5YjFlc0phQ1kwV3RTM21ldS1SOU5pX1pnLUg2YkZMcVF5R1hoemxheEY5ZWo5b3FfeDkwa0E2RUJtQlBpajVxV2NKYk5ZSFJtRDk3a09QUWRiYVlGN3V2VWtDSEVDXzFLQ0REZWxuZGtBcllkczBpOHVyT3hueVk?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Un fármaco del CSIC que podría cambiar el curso de la ELA inicia su ensayo en humanos",
     "source": "El Independiente",
     "date": "2026-03-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLURNSkE1UEpCYnI0dlJkZ0RTa3BnTEI1ZzdFVjBmYnRUV0ZCMUNraGRHMVA0Q0c3MU8zMlpvLVhYLUIyR3pubFBNaDkzZ3ZsLVo0c2hXYzEtdXN5Qy1zbDNiWkhGU1IxR2JhMG9SRldaYWhXZ0MzOS1FVXJDQXpiSThXNExkYVVaOVBRVTMzaldtb2pydU5iMjhPUldHREZYT3B6TVpNOFlVNmkzbTNiMXRZOHk1M1lfd3BOSFF2ajZmb1FxLXN0dnNqZjFqUXZ5eDVyejctcVpOQkxKeHc?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Aemps autoriza el ensayo clínico de un potencial fármaco contra la ELA descubierto en el CSIC",
+    "source": "iSanidad",
+    "date": "2026-03-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdndlhHRWVpREF2OHUwRmo4R29yajZRN2ZPbDBLTWpPVFpNT205RjhscTRGbVBsblZzT2xndV9WS3ByekotLXQtalY4WkRWTXJoTmFmRFpFX0pXdlJLYkF0NkJCaEVSOFNHX0pkdVc5VFJHV0d2bXpsODZObkZ6UHJGaEZzdG9mZ01SV2VNUEZwR3RZNnhNWFZQWXNIZk1hRkVMUFRGcy11NGhMTUNVR0VRZnVUY2xscmFfajhWbGpHWWM?oc=5"
    }
   ],
   "sanidad": [
@@ -3497,6 +3504,13 @@
   "ciencia": [
    {
     "kind": "innovacion",
+    "title": "Las Rozas renueva el título de 'Ciudad de la Ciencia y la Innovación' por sus 90 proyectos ejecutados",
+    "source": "Servimedia",
+    "date": "2026-12-09T19:12:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPODFkMmx2VHlUQUVFOUJManZmUHp0Y2s0UGxXakQ0RmVGRlV6VGZvN3ExZG9MMnc5V2VtbHVWMnRmektRXzFMWk1mX09zQnlfTkJSa201NlpaWEc0Z0JVQ3hkZkZDWk1jekttTzFwM0VjN2pQZnhHejJNeWZaMUJiaEhLdm5ld2VVMnBLSUQzLXM4YWdEZlQzV1BXWUdxZXFsX0htdjVlOWRZNlkwRjVJQURnNUVrWGM?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Las Rozas renueva el título de “Ciudad de la Ciencia e Innovación”",
     "source": "Espacio Diario",
     "date": "2026-12-09T16:26:11.000Z",
@@ -3599,13 +3613,6 @@
     "source": "La Voz de Galicia",
     "date": "2026-12-04T04:00:51.000Z",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMUVuSDR6R08tQ3BoZk00WGhFUjZqRExkUS1scDM1OVh5MWZPV1ZtRVF6N1M1cWlYMEtkZ2JvdGx1QnFQdWZWdjE4SF9ITUdJalBzV3VSelYzcHJ5WHNsSHlTaXlyOEhWTTlrRDBudk96OXpxWFotWEQ0V0FBVURJcHFUMWhqdHZYZ0RTZGpPM3NLYTU3c3FCUjl6bkgxMFZLS0FxQnNpbnlENDhyUDlqaDVIeGQyaEt1ZDVGdnNBeVJlYVdKQ2o1WU80MTZ3UXPSAesBQVVfeXFMTTFSZi0zYW1rTlJ0NzVLVE8zVzVLQXJVbFJISGVjNlF0T2tQUzlENUtpcWRwOVVrVzEyT092cVRXa0twemd6aVRrakJ3b2twVVdJQUxDUEZLdmpRTXdxY1BnSEZiRWhDcTVYZkRwMHBESkxJbWxJYUNoMzZCQkdONnRYZWV5ZkZDUGtQWGYzWVRzcmplVWxRa296TDFycjdfZ0lwM2N6aVFiaXNERGhwNnlKWERydjhHb1psdDlTYVNlY0U3Ui02MXViYWJ1VzRYUi1mX3VfWF9LMzRUUnhZM3BLbXNyV2JoWWxmaw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "España aprueba la Estrategia Nacional de la Cultura Científica y de la Innovación para mejorar la comunicación de clases ciencia y la participación ciudadana",
-    "source": "Industrias pesqueras",
-    "date": "2026-12-02T14:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RaEtTbHNxZWJPZWh5eE9lM1gtc0dLWGNCNzJSWU9PaXFwQm83ZlR0TVpBUXptMmVkeEwteHFoWWNrcnVhc3VaNTBibktkUUNaSmM5UVUtcEQwRE0tVU5Sd2pKN0NCR2k2d3VZMUtTU3Y4U05La05GT09wY0w?oc=5"
    }
   ],
   "consejeria": [
@@ -3660,6 +3667,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
+    "source": "Madridiario",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3692,13 +3706,6 @@
     "source": "Telemadrid",
     "date": "2026-07-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
-    "source": "Gaceta Médica",
-    "date": "2026-02-11T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4246,6 +4253,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "La Comunidad creará junto a la Universidad Politécnica un laboratorio de investigación e innovación urbana con proyección internacional",
+    "source": "Espacio Diario",
+    "date": "2026-12-06T10:19:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSEN5RlJSdmkzZjJKaDhDWFBja1dKWDR2dmp3UDQ5ZWl5RE9aOGg0dlVRRmc0T3cwZE1aUnhyRTVHQ0dEbjJWSU1WNWJjdlVFSlBWVXVrVFV5aTJZOHh6QW9ITlFpQjFtZVh2aDdoWWlkYW9jQlY2WFlsbk1Rd2lJSnhYWkVuQUZnZnhJVG1DU0F2TW1Mb2duTDBWRDF6ODlkZC1oeExPSWI0Q2E3ejlqYzlOQUhqYlFNajh3NHFuSHdQRF94VlpsNVJuRm9xeXBPSlZSWFFqLWJJaHpqVWZWa05aR0lTa2RYMU03Z1h1ZWFoenlu?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La Comunidad de Madrid creará junto a la Universidad Politécnica un laboratorio de investigación e innovación urbana con proyección internacional",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-05T18:41:29.000Z",
@@ -4313,13 +4327,6 @@
     "source": "El Diario de Madrid",
     "date": "2026-12-02T13:34:58.000Z",
     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNS042VU9fY0c1aHhRS3lGTDJWWXBfUWpqeEhwWXlrYnJ5akVGLXpuMVZEZGtzeWRQbmFJbXlEZjlSNmJoeGxyLTVLeUlrWUtJZnRSR2phVE1xOFZxNHhxUFhmd2xlY3dVcnVPZl9QZTA2YWcwNjNTc21rNW1JOXVVR2RKQkNUVWtER09FbUc0V0loSE5zZ25xNVEtbXNNZHFBWTVTa0pvQWVaLXBvekRDc1dFY3JnWVFOWHphNFlHQmVmRU5EVjk1R1ZWSXN4c2c1MWJyWVpWTEFielQyR094WUQ3N3FhUnV5TXpERzNnLVBYYlZwaG9FcHNhcHBKRXJHMkZxMdIBigJBVV95cUxQa3Zoa0xSS0RaZHhaT1MzVWFOX1RSaWdxdkxUUVVGZWtUeUtJRFZydFVEeXFPVnlLeENoTTdZS2NSclF1eWJidHJ6NXo3aGcyRGV0X2hKOHJOS1RxNnB3UnpfOEt4QjVHVllYU2RFaDJBZkdKVVhfT2tJT2JaRnlzem02bjJfSmtzX3F4VXJoT1p2VUhHc0NWSHRERGxmbkZOV0NQUDhacWtqZVhJTTVBTWg1Qm9uMVVqdVN0aTlRb2haQW5Na1pVSl9QT0w0QjRQeS1LSHZJbV9XaTZfMm5HTU5lUFhqU3dkTUNRVzZwc1NqNlFyUXExTThSNkZ4bTc0RG9TaklHbDU1UQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Carlos Álvaro Benito: innovación en Lácteas del Jarama",
-    "source": "El Diario de Madrid",
-    "date": "2026-12-02T09:41:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHhkM2ZyUk5fcHd2cTllYTVwSm5CZmpXbmNVVDh6UkVndU04MW43WS1aSFc1cWNmWGlrTEc4NjdOWjhvVkFwdkZYMDQtajA2RmNSYW5mSktnWWlBYUpLNVJzMmFnWVM5S08yRVh6NFFkT2k3UVVvdENXMm4xX3liU1Q5bm1xdXQ1Sm5ld2JoYUZ0c2pLc1hoemFTaUI0ZlczeVZka21LcGE0bEI2a01wSGp5RkFSb2vSAbwBQVVfeXFMTkIxVmFDbTBSRk9UUmQ4ODB4NWU2UXVfMEdxUXl0ME9rRC1UZmJlQjFjT2lzLWs3YWdCbzllNk9KTUc0NUNGQktpZjlGNFUwOXA5d2lJeGR1endjQmdONnp4QUttN29ibW5GanRmV0dlWEo5Xy1hMjY4bjkwN3I1TDRKcldmNEdoVzl6T18zRlMwWUZoaEtzbFhkWlhsd0FQQmV0eFlRYWg2M085VEpuMlRJVURkNUZFRmtJQy0?oc=5"
    }
   ],
   "uc3m": [
@@ -5289,6 +5296,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Sanidad admite a 42.573 aspirantes para las 12.850 plazas de la FSE 2026-2027",
+   "source": "ConSalud",
+   "date": "2026-12-09T19:44:47.000Z",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEVqMFJkeU1uQWJfTmpWcGRxZGM4eUtKczRGNkZfLUMzc0hyOVdSS2pOV2IycjJsOTNNMnJjdGtIUVd0aXVPNjYzd2FtYl8yMkVQQW4yWU9rOGZSWTJhOUpDeUgzU0JsckUzcmdkWjU4THdxdnJVaE40MDhick5pRFdJT2lWMVQ2akRudENvVGtEcGhaaTlBUkZrWXJmMS1sbHYwb1RBWGtwOU1pbDJsT25WVm4?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Noticias breves. 9 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-09T18:18:47.000Z",
@@ -5342,14 +5357,6 @@
    "date": "2026-12-09T14:00:51.000Z",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQQUdmZTJORUhvYjRTUS13NXhacUJTUGhVLWxZbDVPNks4cW52QzdpSGh3dzItUE5jSlpYUXl5aFY3eUdjOHZkXzNzUl9tTVJEenlxcW54b1luQ2JVTHhZYkp6d3ozTG9KRThoRU5YUWo3dU1Bb2VUeVhZd0RkNFJDcXV1WFd6VEdwX2kxRkY2TFBGWGh2R2NXV0xzMXZqSW9IaTNxMlRudHpQRHdpSHZtTXpPR3BoZkozb01SMVJzdTJVVVhSTWJKMktmVW5oOXpfakhxbC03a2JrMjR5V1BjTWkxN0tqN2VWcUtENVVUdklXVXB3RGdzMkZRVjlxaEItNUlmOUo0bklXS2gzdDNfQU0tMzPSAZoCQVVfeXFMTXlfdGZlU0U1UUFJLTBoVlVZT203ZlU5MDdxdG1jc3ViY3hVaEdDSEJwR1Q5UjNCb0l4OTRaX3U0OWR0QWQ0UjRXWlZjNWdUQ3ZaNVh0eEg5a3E2ZnJ1TVppWk50RnF3aU1jMUFCT1o3S2xTZlp1RTlfLUNuR09XeldnU0w4VTlKREhyYjZKQnFGUzc3cU5tZHdXNDZ3bmxUcUV6Zjk2YjhoMmQ1dlBxSkhrZ0s3VVBvZ0owVUNKc25HSkprN1pJekFRWW9DV0V3MVppSmRTTlpOejJyRTFqbnNIbmRWRmFNM2pBamR0TVVVclBaRTdTMjJTbmZkLTFXRldUdWZnMi1KUzFMZHZ1QVRmY3BYeUM4Y2F3?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Feijóo busca \"experiencia gestora\" para su Gobierno: ¿La sanidad, entre los perfiles técnicos de Feijóo?",
-   "source": "ConSalud",
-   "date": "2026-12-09T13:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdlllRlNBWWZ2Z1pURHp6MklDUi1EUGtFYWRPNW9hSjhrM2VGRkZNRmFBUi03UFFXZ2RCZThaZkxsZEkxb1ZhWTcteHhwWk93WGlzZmVYZWJrV3pNc2ppV25uQ0YtZHZiUUJ5V2dfV1FYYXB5Um5Nd1U2MFdfNmVfNnRmVmVCYTZoS0JTVW9RZGU5WGp3NWJvRUJERWhLQ2QtYXp4eXJLb1VvYjMwQ1JrYlZOY2dMc3pCSUFLalFuZVFKN2pkN3RPZ19pWXVVZXVhTUFBaTJicklBQXNkQk83U0VYU3RKRlVJUEV5cVRCSkNrdms?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "innovacion",
