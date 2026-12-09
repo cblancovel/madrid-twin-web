@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-09T07:42:19.132Z",
+ "generated": "2026-12-09T08:31:16.767Z",
  "since": "2026-12-02",
  "until": "2026-12-09",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "publicacion",
+    "title": "Increased risk of wheezing episodes in the first year after RSV associated hospitalization in children ≤ 2 years.",
+    "source": "Eur J Pediatr",
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1007/s00431-026-07105-z"
+   },
    {
     "kind": "ensayo",
     "title": "A Study in Participants Previously Enrolled in a Genentech- and/or F. Hoffmann-La Roche Ltd-Sponsored Atezolizumab Study (IMbrella A)",
@@ -17,13 +24,6 @@
     "source": "ClinicalTrials.gov · NCT04663347 · active not recruiting",
     "date": "2026-12-08",
     "url": "https://clinicaltrials.gov/study/NCT04663347"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Increased risk of wheezing episodes in the first year after RSV associated hospitalization in children ≤ 2 years.",
-    "source": "Eur J Pediatr",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.1007/s00431-026-07105-z"
    },
    {
     "kind": "noticia",
@@ -582,6 +582,13 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQckJLdExXOXIwNjAweUJjVlI4aUltRW1ISzJFZWdNTjFITmN2VmNrRllGZkZVOEswWmx3a2VWX3dSWWFKOHh3dEdtY1JtMF85elRjRm1sVHZZSGc3blg3dldfbzgxUFRlbE1PZHZtS3QyVk1IUjJwVWhVMzgzZWwtbGN6NTdSNzQ4dU05ZklvanBaemZ4c1lPbDZjc1hSbUEzMDVEbGM5bw?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Lipoprotein(a), achieved LDL-cholesterol, and long-term cardiovascular risk in familial hypercholesterolemia.",
+    "source": "Eur J Prev Cardiol",
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1093/eurjpc/zwag611"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity",
     "source": "ClinicalTrials.gov · NCT05556512 · active not recruiting",
@@ -594,13 +601,6 @@
     "source": "ClinicalTrials.gov · NCT05768139 · recruiting",
     "date": "2026-12-08",
     "url": "https://clinicaltrials.gov/study/NCT05768139"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Lipoprotein(a), achieved LDL-cholesterol, and long-term cardiovascular risk in familial hypercholesterolemia.",
-    "source": "Eur J Prev Cardiol",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.1093/eurjpc/zwag611"
    },
    {
     "kind": "publicacion",
@@ -966,18 +966,18 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UaGVQUVpZdGFoZTJYNVZtNzNrZ21xQXE0UDQ1NWpmU01VSzAtcVZlZkhwNTVJY01EckFuS1JKbEFKMWlSNnZlWTctU2VMTHZUZ2RaVmZJSk5DZ3VJcGszVmE3TmQ0aTVyaFJ6bnlCSWdwaUZreDRPTVhMVQ?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
-    "source": "Travel Med Infect Dis",
-    "date": "2026-12-02",
-    "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
-   },
-   {
     "kind": "ensayo",
     "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
     "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
     "date": "2026-12-02",
     "url": "https://clinicaltrials.gov/study/NCT05947955"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
+    "source": "Travel Med Infect Dis",
+    "date": "2026-12-02",
+    "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
    }
   ],
   "pasturias": [
@@ -4209,6 +4209,13 @@
    },
    {
     "kind": "noticia",
+    "title": "La Junta y la Universidad de Alcalá impulsan una cátedra universitaria sobre memoria LGTBI",
+    "source": "ABC",
+    "date": "2026-12-03T19:17:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGtEbC1nZ0djVGN3bHJvYnZDeUZyRVNYdFJBUnpHelZFRDZOYWxoaVdNU0ZTMDRGck1fUkxOYXFMczNQdjkwWW1lSnVTbjdDcjVtdWhiQmJTQ2x0NmJBNmxJcjJURk5YZ2hjcFRQMFkyRFhBX05EN3NiVF9SWEpGZFNuTzRJVUUtQWc1X1czT0RZampTUFc4WFhGdjFLTWcyS3BfcENHcS1BSWJCcW02MV96bkp0bDhWY0hQZGU0ZXFzRGtZMFlWdNIBzgFBVV95cUxNSV9MY2RjRmQ3SERmNU0wdUpXME16TmprVTl2dEJOV0g2OExpT2RXcGdPT1VEMDhKbGpwZHN3NU9neVdnVDBsSUxLZ1Z1NUhJWEF3aVRsUUF4QWtxUTFfaUFtRHl0bWthaXpMMVlFMG11WEhzaDdYVzh0Z1E1N0JQbnZSaEdsTWY4Tng4UzdnQ1Izb0lnTGZWUExsMGdSX3ZyY2VPb2s0UnA2eTdreTJuS0xwSXRTcGM3SFBiVW5yNWotMUU5am1FeFdJUHJ4UQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Gobierno de Castilla-La Mancha y la Universidad de Alcalá impulsan una cátedra universitaria sobre memoria LGTBI",
     "source": "Nueva Alcarria.com",
     "date": "2026-12-03T18:21:00.000Z",
@@ -4451,6 +4458,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Bolsonaro recibe el alta tras dos semanas hospitalizado y vuelve a prisión domiciliaria",
+    "source": "El Mundo",
+    "date": "2026-12-06T00:20:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ25kbFB2RHpsNTl6OXlId0I1X09lWndLTjNCX0o4Ynk4d2JVMWFrQ21mZlAzWUFpTHNvazJlV0lrZTg0ZlVDb1Z6VGVKdkZUd1B1NGNGSFAtczhEQ25tTDhPMnhZU2g0eEx0VzQ1NGxZU1MweHhLUU1JMVd4M1gzV1M2Y9IBgwFBVV95cUxOX2kzLWlCaTMwNnA3OGZzMnlHWjJycVU1RDFHMHhMUjczMDVBckRGN0JlQXBId3ZMUzREdVZDM29mcHJJMDFTa0VWSkZBVkpwZ25sS0lQOGU3R2UtWlMzdWpDaGRPczlKdWZDdFpIT182TlVkdHc1NnRLRVpkN2hfcUZQYw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El secreto del timo, la glándula olvidada del pecho que entrena nuestras defensas contra el cáncer y las enfermedades autoinmunes",
     "source": "El Mundo",
     "date": "2026-12-06T00:08:58.000Z",
@@ -4530,6 +4544,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Los químicos ocultos en la dieta que disparan el riesgo de hipertensión, diabetes o infarto",
+    "source": "ABC",
+    "date": "2026-12-07T19:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzJvdGJqLTltUXpaRnBGeFgxT2ZlNUpxRVlrV3hhTkI1Nl9YVWwyWFc0bGx2YVhkdTY2ZVNpRGJFMS1BdzU0WGJVUnZWVWlqeG4tbnNIaGduUFBJN0pORERCZjZmSTlhWFZJMlV4UURaMGpnRGdRb2cxYTd6ZFBURVBTOTFfLUJYazdvM1prWmhqSHl5dGdHTjZZTGl3bzl0T0F1VS1YTFp1X01kV3ZJ0gG0AUFVX3lxTE5YWUc4V2xKZGh5RkZPX0xzcXVLQ01QaFRaT0VUUGlzRG9uQk03eVQ5azB1dEI3N2FqdTB0dEgtbzhZNDNDeUJyS01FcnM0OUlVQnltRUlBQVZhN2dua0h5Z2JicjRsdVdLT1Y0cWRxdnlZQnVhRzVuaGNKcnc3ZGF5eHBPdGV3dUgyUmFmcHNZblVHVWo2NFJ3aE1ZRVE3azVGeldHTXVSSzhVZERxNHdzcHZObA?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El nuevo Centro de Salud de Albadalejo (Ciudad Real) podría ser una realidad en 15 meses",
     "source": "ABC",
     "date": "2026-12-07T13:58:03.000Z",
@@ -4597,13 +4618,6 @@
     "source": "ABC",
     "date": "2026-12-06T12:53:52.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOczFQUERzN1JKcWY1eTMxNktUSjc3UVM3UDdoY3BIVndPV3h3LXNscVY3a3VtUkR1TEl5RGZMejZ1T1Y4Z2RvTUdER08tMV9reHdXYjd4TU5IazVfaVM1aU1MTXNJSW5BdlZWUi1CR2I5bHdnaVpUQjczTmhKZHJZMm9ZRDh6dGRfWXgySEtqX0JUa09tblktU245Qy1pbnU5SzRQRl9jUHRVN19reXM4OdIBtgFBVV95cUxQb09wUllBQnRZUDR0T01ZN2ZFOFV3RER2bWdmUkk5QmpFZ1AzSmgtRnFxWkwxdjlnejVVTXhOQkthRjFUUHYxd1gzUENxaGRDNmZ3dWlwcmc0U0NXa2h0LW9KS0xicEROTFpwVkhmbzZLY3poU2lCUXNvWTdtRG9EVE5GYU1OR0xndWpianVhMFBhcTVEV2duMmZfZk1UQnZsbndXWng5VzZ4dklLT21ISE9rVDVjUQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La iglesia del Hospital de la Caridad acaricia su reapertura con una eucaristía presidida por el arzobispo de Sevilla",
-    "source": "ABC",
-    "date": "2026-12-06T12:39:49.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWgtOE1UTGtXSkpQVWFtMk4zRmM0cDdtc2lCZ0lXcGVIX0FRSWF2YnF2ZVRvREpWWEtvek83TTllUVRGcjBybU9hOTRvR0pPeEZQRG9DaDFGYXdUZHJYNTgybzdLc1hVQnlKckcwa29mZVRHNE5MRjlfOTNITWRvb1JRTTlmM0dmZ3lkdVVKV2J4Qm9DdG1scDR3MER2MWg3MUx3NXh4RTVqejJnanB1OGRSdUhwUl95akFtVkRNMk_SAcYBQVVfeXFMUEM2NEZkRTgzRHI1QktHalI3dVptX0lWR0lWNEFtTzk3V25EaDhfNWxGSk1OeUlIbW12UWdPc182WTZQRnpwY2dPOHJCdmNtRFMxaS1YNlFaWkREdlBiRVM1QzdfVmVqcjVZNFpNMC1nS1VoMWpyTVE1OG1DcGszdHVyZ2xRX1ViUXd2OHVCUnpOZmprYWRoYVN1YmRtWVVRcEM5U2Izd3BSZFhReTMwbFlaOUZiM01uUXZqRjQ1aDM4a0Vqc19B?oc=5"
    }
   ],
   "rtve": [
@@ -4788,6 +4802,13 @@
   "diariomedico": [
    {
     "kind": "noticia",
+    "title": "Las apariencias engañan… (XXX)",
+    "source": "Diario Médico",
+    "date": "2026-12-09T07:32:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTRWV25mVUlnaXE2YW1fTGZaNlhqQTJqRTNTOFNuRTlZS21CQkNqNXRvTTlITFloamlHbzZPay1UZ3BjSUhqVUg1ZldiZmpjcDAtMWNwY2g5cm5VNmNsN1dQV2dnSXVJLTZ6dUlqTTBMRWZPZTZQcS1Bc0Vzc285Skt0aU9BTUJzaFE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Edición 2026 del ‘Diccionario de la lengua española’ (I)",
     "source": "Diario Médico",
     "date": "2026-12-07T07:10:00.000Z",
@@ -4845,6 +4866,30 @@
   ]
  },
  "prensa": [
+  {
+   "kind": "innovacion",
+   "title": "La vacunación contra la gripe estacional puede ayudar a preparar al sistema inmunitario frente al virus aviar H5N1",
+   "source": "Gaceta Médica",
+   "date": "2026-12-09T08:08:21.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZnl2T2d6eVd1Q3Y2MXoyUmFFNUd0WENkaFhnaG1yRGJWZ2h0czBqOFZ0ZFBnWXY2QlhLSlJvTkE4YkFzd2JaN0E0b29FakhfVERMa1h5dEx1eFlQa2dVQk9BTjFwQlhMcTA3RjlvM01rMDlhdUlJQ3FIRHZpX21wQWhiY2U3QWhZS1lxelJJdjA0SFBkV1ZNSFNPT0VoYmk2ZU5mNEV1OUhycnZEYlBzQS1YcTl6bVNIWW43VQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "El laberinto de Infecciosas: cuatro años, tres prórrogas y «una oportunidad perdida»",
+   "source": "Gaceta Médica",
+   "date": "2026-12-09T08:07:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX3M4Y0xEdkxEcnpZZ3REZUJUd2VoazBKa2xvUC1GcjAzYnFVU3I3ZmJfNm4xaER1b1I4aEJ2NzZVVTlLSjdDN2xTYmRGVEU4UHhycEVyOTU3ZHpwQnRjMzNQcEsxbE8tSGNHNVkzZnJUalkxQUlTemdZSlphanNuZ2VMTnoxd1lmdHNfai1NUGQwd1BaTWRoRXB3?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "El ECDC constata una aplicación desigual de los planes de preparación ante emergencias sanitarias",
+   "source": "Gaceta Médica",
+   "date": "2026-12-09T08:06:26.000Z",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMEpmWE80dFRzQnJYT040YmFSc183OFBUcnpJcDNmcHliSXM2akFzSVl0NVhuM3d0VE9DQV9QQXVjSDlNLW05T3dYT1FMV1c4TXB3ZnRmNGt2c09iQjlqWU9sLVpNbEtlNjl0VGhaU0NHNTMzek00SEg3eUUyT21Kc1paSEUzOUR6N0FuSUFUUlM?oc=5",
+   "outlet": "Gaceta Médica"
+  },
   {
    "kind": "noticia",
    "title": "¿Nos estamos pasando con los retoques estéticos? Los riesgos de transformar nuestro rostro",
@@ -4908,6 +4953,14 @@
    "date": "2026-12-08T13:43:06.000Z",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMzVhTW9vZTVPeHk1Z3JzSHFmTjh1bFg0czdwem91ZllweHlGRjlqRmZEV1F0Y0s0S2EzaFFaUGYyYTVENE53ZUtWTTRJWTU2UFpDYzB6YkFQdFRiUVZCWm0xbDk2VTZieThMT3BiZFhlTVE0SFROMXF4U1NTZ0ZaZTJJWWYzRnAwc1ZhdGRDeEEwckU2R0dDNEpILTFyVWpVMXBPSXE2Z2x5UkMwSnhiNkNJLXh4RFk4eDJMU2N4LXBtTGhDbUJDa1ExUVNuT1daSV9IQlFUUDFXY2I3THVlTjJ5OVJTdVZ2OWt0YXFRONIB9AFBVV95cUxQQng5TDdORGR6LS00Yy1IOVh1VXBCWTl1cEdWbnUyaUxNS285VVl5enJPMFU5T3kyYmtyaFMtTGw1enE2YnNRYjhsT0RUYmNpWkM5R0lkY081QXVEalRoZzllR1NkYk9TaTNTRGZyN0plckExMXJLcTBTaFlRTzBYNUtIUUFTMUI4N1ZaRlJLcWd3SDJGZGk5STFkcm1IbzlQX1VQSEVYSG5uUlUwUnRNSWNlMHVzWkpzRGZTNWdqSnpOalpPeEVFSmFZbnpRVi03WnpLUnhiQWprNnBBUFZ1QnJCcEN0TTVhbmdmd1JSTkZoT2lS?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Hemeroteca Archives - Página 559 de 789",
+   "source": "Gaceta Médica",
+   "date": "2026-12-08T13:06:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lMEhGMlVMYy13WnJpY2dNWUw4MXNreVdvWFNVZ1h4SlhkSHkyT1V5VlhOZy1WQU5renFfUUZKcTVyMHU0eHlXdDhiQVJzMkk3U1Z4M2FRSy1rY3pVS2hQajQ2ZUpsbTV1MFVaUGJGTFhYNUY3ZW5DUQ?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -5023,19 +5076,35 @@
   },
   {
    "kind": "noticia",
-   "title": "GingiFarma+, el servicio que conecta farmacias y clínicas dentales de Sevilla para mejorar la atención en diabetes y periodontitis",
-   "source": "iSanidad",
-   "date": "2026-12-07T09:12:40.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOFRDZmttNi1BOGhIQlEySDVfeGNmNHhlTVE0WktON0MwX2tuTXc4WTJmZ3k2amZZVFpXZmRYTEhHcUpfV0I2N0FtcWVYSzBjRHNrQ01hQXdKZllSTFFoejJ6QnZWeVJaVGhKSDEweWhIWlhLUkZrNG8tMDlYTHdGWEdlbHJfY2p2eHJoMEMtdkxxTkZmQk5nb3lHbzgzaVFSbkFJSDhzS3JvRU9WLWg5dEJXLUNfeko4RGR5WlNUTk5uUEdZSThnYldYbi1LUmw3T3dUUTkxcmVLNk9SM0RtZXAySW9PX3Y0M0Y5TXpB?oc=5",
-   "outlet": "iSanidad"
+   "title": "Profesión",
+   "source": "Gaceta Médica",
+   "date": "2026-12-07T09:36:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtTzBLVUpYUm5NU2xNdzRWVGY2eUhMSjVzV2llXzRrZ3BOckxaZXo1ZGZUeHJBWXdMZGNlVUNObnlaMUluaURkdDNSdFhvTlVBd180QkpucGNLeVNaM2ZIcTZ3?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "La SEIMC urge a reforzar las plantillas de Microbiología Clínica los 365 días del año para acelerar los diagnósticos críticos",
+   "source": "Gaceta Médica",
+   "date": "2026-12-07T09:36:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXFGc0F1NnVEYjRLNDJ1STdhQlZIdlJkWEpwQld0X1J3VlNLOWwyTmY0WUNNM0pMNnlCUEpOMVpXaTV3QlBGWnVDc19WNHd4aVFLVUFTVGNaMnYyZGI4ZnhiMGVUb1c5NkdDNnY2Nm9zMmNMbjkzc19aelBoNHlOMlpDRnlHVGtkUEJUR2MzaE82Z1FTcTNPZU95ZWZLbXVTRDV6UThQeVAyeDQ4ZW9uSVdDWHRGeWo2Q2J0MlRlNGcxN3lDYXc?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "RICAPPS Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-07T09:36:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13MFlWb2w1cFpMSUszb2ZKVE03YnFQbnQyVXJDUHN5RG5TU3lObGVMN3VRUnZLZ295eXRMcjhDRHUxenNjeFVodndRTVVHZw?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
-   "title": "“Con las terapias biológicas, se ha visto que cuando la mucosa cicatriza, cambia la evolución de la colitis ulcerosa”",
-   "source": "iSanidad",
-   "date": "2026-12-07T08:31:35.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa05CaXBmSHBVcFpUa19mbUJ6cXBVdms0YjZxNGF6ZXBoM0VpOEN6WXFVSzBqOW1LV1BQTVJ4NTVzY2RRb1JSOUdxVkdvTERiNm1COEZDbUZXdm4tUUNIRnVhb01tWVQ0SmRmRnVRMEFZeGhUNHlUdzZENUQwOGJLUjlKODZJUVlfUnNsNDlVQ2s3dW05RjNTU3BNN0c4YU5ybTBfS0FFWjlTQ3R0VFhPWXN1Zk9SZnBrd21HWDFvWS02eWZB?oc=5",
-   "outlet": "iSanidad"
+   "title": "Las claves de la hoja de ruta acordada por las 17 comunidades para fomentar la investigación en Atención Primaria",
+   "source": "Gaceta Médica",
+   "date": "2026-12-07T09:36:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmVfOHlpd256Z2pRcXRkbjRxQlhDMWRrOWRFdllQOTZhVV9HSE9CYXdDcTZMQy1ES0lkTmtaUzdHZ191QmhrN1NENnNRYnJGTV9jQV9OLVRxSVljelU3cEhNYWdZZ0RlVjNreGNoOVh3cU5aUGFVWXBGbENSV01PN1ZPcWN1X0xzVVlvY0ZWSEU5cUk4YXlMOE5QRnVzcHQ5WVQtNUF6elhGbUk?oc=5",
+   "outlet": "Gaceta Médica"
   }
  ]
 }
