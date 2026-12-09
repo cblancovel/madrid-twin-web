@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T04:26:29.063Z",
+ "generated": "2026-12-09T05:15:45.712Z",
  "since": "2026-12-02",
  "until": "2026-12-09",
  "sedes": {
@@ -89,6 +89,13 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUTY2SjRuMWZCLVZLaWh2a1k0T2NZSE9iRVJQbkV5MUNWSnZ1eF8xTEdZOWFNcFVUR2tDN0FZVmJ0dXpYR29ybXNXNnV1dHVMU05JTnphTWZLU3Y0RnZvSzVyZ0xCckNVdzh1Y1hGQnpWSkJFV3BhN3FGVHFXVE9vNTRXQXA1N1c3WU9NSUpNemRWMGVHRks3Vkp5Y2RLMjZtdVpucHR0V3d1ODdWWVZYRmd0UGNxa0ZSZ1pTazVtT05rY2xHRlN1QWxHMXRCeVNoSHpCNWs4RFY2eVdxRjZidmpCQkZ3R08z0gHuAUFVX3lxTE1henE2SUJWNmYzWV9DSmY4eEZOVnN5STAxV0ppa0RKTW1SZFhXMDhwcVd0dE9ZVEdpaC1Vc2tHTVlYMGxZQTFLUHlDbnFzcE50MG5RT21oN3hGYm44OG1hTmJmTGxOZ1lpMXJFNVl4eC1rWDJjNFFoYUhRWnVDcy1oSlMxSVFpbFJya3VhZlpfS0VOMjdBZ3hQWjFvZEh5R2hERnVLTGtTaENvTVJQSHdkTl9wLXprNWtlOW1YOUVURkdqUUtOclFlRWthLVBtNWt3d2xiNmpod09Fc0E5Qmx0dGt6am9iWU1NQU4zYmc?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Paula Echevarría rompe a llorar al presentar el cuento solidario ‘Guerrera’",
+    "source": "Cotilleo",
+    "date": "2026-12-04T03:48:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWENzVktwTjl1SE1FUDZFaDlNQlMwXzk5TUZIb29wdFN5dE5oNDdwZmNZcThURm8waEVGUmo2UmhXZTBDUG8zekRtVUlwZ25DeEhQRTZ4aUo2QWVTSGtfYVRKakExalJ6dExHTmhFQUlMM0gzd3RkbG1UV1pKVldJcA?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of 36-Week Refill Exchanges of Port Delivery System (PDS) With Ranibizumab in nAMD",
     "source": "ClinicalTrials.gov · NCT06847542 · recruiting",
@@ -108,13 +115,6 @@
     "source": "Neurol Neuroimmunol Neuroinflamm",
     "date": "2026-12-03",
     "url": "https://doi.org/10.1212/nxi.0000000000200682"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Obesity and Outcomes With Long-Acting Cabotegravir Plus Rilpivirine in the Spanish RELATIVITY Cohort.",
-    "source": "Open Forum Infect Dis",
-    "date": "2026-12-03",
-    "url": "https://doi.org/10.1093/ofid/ofag791"
    }
   ],
   "doce": [
@@ -347,6 +347,13 @@
   ],
   "rycajal": [
    {
+    "kind": "innovacion",
+    "title": "El Sermas destina 23 millones al nuevo fármaco de la biotecnológica Vertex contra la fibrosis quística",
+    "source": "Economía Digital",
+    "date": "2026-12-09T03:55:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSE84S3ZfMGMwT0RELW1ZMlU1dlVGRmlNUjRtaUpDby1DU2JhU1ZfeVFJQ2hHclAtZ0RiUTZlQ29mSWZwS18za3BORy1zc1RYWVV4eVNJTmI5eXQ1ODFnaVFhbkdiVE8zajhCdjhlLVN0M2cwblNzOG5QczBfUm9YVk54WTRhRGxHN2JzY2tXektSdFFYRERfZ1hOV1VXLWJMWF9Z0gGoAUFVX3lxTE1JWGpkOFRFZWs2bTEtTHJKRzBJWmY4NmNWVUJxVmxUVWlZZDF0S2ZKckFwdWpraDREclEzYWdITWVPUktDNWI5SzhiYzlPX1FydWVrZEdYcm5nQTVqWFc4UzctbTB6aVdTVklWX3paU3hKcDhOUlpweHJLcm50alN1X2hIZjF6MUFaZGowd0xrVTNjbXE2cUVLR3ZGdXVCbUpHQ0cwR0pXTQ?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Lipoprotein(a), achieved LDL-cholesterol, and long-term cardiovascular risk in familial hypercholesterolemia.",
     "source": "Eur J Prev Cardiol",
@@ -450,13 +457,6 @@
     "source": "ClinicalTrials.gov · NCT05968326 · active not recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT05968326"
-   },
-   {
-    "kind": "ensayo",
-    "title": "An Extension Study of Subjects Who Received an Avalyn Inhaled Antifibrotic Agent (SAIL)",
-    "source": "ClinicalTrials.gov · NCT06951217 · recruiting",
-    "date": "2026-12-04",
-    "url": "https://clinicaltrials.gov/study/NCT06951217"
    }
   ],
   "clinico": [
@@ -578,7 +578,7 @@
     "kind": "innovacion",
     "title": "Quirónsalud tiene cirugía robótica Da Vinci en 22 de sus hospitales",
     "source": "infoperiodistas",
-    "date": "2026-12-08T23:17:23.000Z",
+    "date": "2026-12-09T03:23:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQckJLdExXOXIwNjAweUJjVlI4aUltRW1ISzJFZWdNTjFITmN2VmNrRllGZkZVOEswWmx3a2VWX3dSWWFKOHh3dEdtY1JtMF85elRjRm1sVHZZSGc3blg3dldfbzgxUFRlbE1PZHZtS3QyVk1IUjJwVWhVMzgzZWwtbGN6NTdSNzQ4dU05ZklvanBaemZ4c1lPbDZjc1hSbUEzMDVEbGM5bw?oc=5"
    },
    {
@@ -1268,13 +1268,6 @@
     "url": "https://doi.org/10.1038/s41431-026-02272-x"
    },
    {
-    "kind": "publicacion",
-    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
-    "source": "Neuro Oncol",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1093/neuonc/noag293"
-   },
-   {
     "kind": "ensayo",
     "title": "Efficacy, Safety, and Pharmacokinetics of Tirzepatide (LY3298176) Once Weekly Versus Placebo in Pediatric Participants 6 to Less Than 12 Years of Age Who Have Obesity (ADVANCE-SURMOUNT-KIDS)",
     "source": "ClinicalTrials.gov · NCT07817875 · recruiting",
@@ -1287,6 +1280,13 @@
     "source": "ClinicalTrials.gov · NCT07549321 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT07549321"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
+    "source": "Neuro Oncol",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1093/neuonc/noag293"
    },
    {
     "kind": "noticia",
@@ -1664,6 +1664,13 @@
    }
   ],
   "vithas": [
+   {
+    "kind": "noticia",
+    "title": "La microbiota gana terreno en los hospitales con nuevas unidades y pruebas: el 43% de diez adultos presentan trastornos del eje intestino-cerebro",
+    "source": "El Periódico",
+    "date": "2026-12-09T05:01:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTWtjRzQ3eFNjM0YzMFNUVkR4NVpTaXpLYkRJSENiSERxelpFOHdPX3VDdVZ2R1hBeklPclh2M2pRNkY1bXp2cVBOTkNIWXF6cEFrUjBEa2Z1SEZmR3U3R21LVThzdnNwSmRabkdaUDlXYU5FS3VNMHlsc2gzdm95N1VXZFg2dHBLeDFUOWU3dnRVbFR3THNIbUI5YlZoQ0dOb0oxbk1fRlh1dG03aDJ1SDljNHk0eUVYemhYWjBqdWVLTlVXVDkxRkZ6azFyZl83WEtxWnhVZ3VwbVVJM3NrT0FBdmx4emc4a1FPNGJTYzNwWDhsenRR0gH3AUFVX3lxTFBtbTBPYktxcm5rNm1YbHpYWERaaEF5SWNXQ3VPbW52SnhLcEFvMXk5LWx2UE1HQlduZTdsamplZzBOWlNSanQ2bjh6d2R3MWJ2TWI2QUVKTWhZTDJRamZ6ODRLT2p1bzZqWWpvXzFUaGVUYTF6dF9pTHlGbXNnQ0U4TzdWZUJ2MDlMV1ZCbFFUUjZZcG5CajYtTXZOT2ZJYlp0dWlhWHhjXzI1a1pIM0F4VE5WVlYybFBzMC05WVk1WTFKTllGOEdWaXdiTm5VYkNDcDdXbE1CY1R4Qk1LMlhBaUZXSkZVYm5oTUU3NG5BSG1JbV93WW8?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El esperado reencuentro entre Julián Álvarez y Simeone se produce con normalidad en el entrenamiento del At...",
@@ -2159,7 +2166,7 @@
    },
    {
     "kind": "noticia",
-    "title": "Empresas.- Llega a España 'Tremfya' de Johnson & Johnson para pacientes con enfermedad de Crohn y colitis ulcerosa",
+    "title": "Llega a España 'Tremfya' de Johnson & Johnson para pacientes con enfermedad de Crohn y colitis ulcerosa",
     "source": "Infosalus",
     "date": "2026-05-11T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2RJOElEeXdKOWJ3VGNGUWlmUUZpZEFqZGFYb1Z2empmbnZKY1dENXJ5Tl90SEVqMkFrQWlPMngtTElSVTJiUV9tSmNWS2N1TERzSEFJS0ctRzJPQ2hjbFlmdTRNbHUzdDV6LTBfWmN1a0xxaVlic2hJSVlmNUVDWVVBNFRHLXdhUHhObVdyNEhpZjM1RlJJNW5oMU9OdnhQZDFsbUpVS1pIYXlwTW5MZ1A5aFhJMHBxa0ZUU0YtQVdBeUNVdDZjeG8zdXlCcUVUTXM5U001ekpuVjlFdmI5cVBCUmYwUms?oc=5"
@@ -3093,10 +3100,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "La AEMPS autoriza el ensayo clínico del fármaco contra la ELA del CSIC: comenzará en abril",
-    "source": "Madridinforma",
-    "date": "2026-09-09T15:11:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHk3Yk1PTElfLWQ4MnBWTjFGMzZxTFUxdkRXdjdnOVE2RVlhV3doVW1qZHpZWDNmbjE1V3ZuLVlGdWd1ZXo0OExyTnhVSjloSFNqNVdIdWVMRjR1YW9Da0c2NHd1VTlraWNSeGpMajZ5NEhrOEE2M0gxVG9oeUVUeDZ1emtPeTVLQm50dDNBMEVPWGlsSkdmSy1JRWZhMllfdGpQRGU5eHQyU1VIRGFETFVBRWJCdw?oc=5"
+    "title": "La tecnología gestada en el CSIC que 'lee' el sudor para atajar los golpes de calor en trabajos en exteriores y la industria",
+    "source": "El Español",
+    "date": "2026-08-12T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVTNwNEw0QWQtRlhJbVN4cDhZR2Z3WjlWWGpsMVZoZzNON2J3ZjJfdkJ6UUdIV3RqNWhDTkxIUG8wU1ZlSkJwc3BUWGdDSnc5WC1NUUVvZjg4N0FjT2lLakxRb2IwUVo5RGNuaEhBWjd2QlQxZF9qUi1heThKWW9RelZIb1lNWk15QWllaFRjMjlFSm1SYmxsLXBnRHBJckpCVlVJUzE0ZEtXM1FqSVhIalQ2MGNfOUdoZklDNjhXSDg3X1gxWDd5UW52VkFmdmNoRmMyV2V0NlMxYVh5Y3k2by1wTnZ5MV9ua3FlbzIzWm5wOGI4Y2RNX1R6VHpxTThMZURxTE81YzRSc0NaREs4dW5adGd1NXPSAZwCQVVfeXFMUDA4a1JhZVFhbnJHbWQ1RlYzeE9HaHI5cXN1RElXZEt4M1VNSUxUUXVSMTlDOTZldkpSTFEtMlhzaXI2eWxGamI5TWFhQVNrMnluT2RObU0yXzFac1AtcTVQaXlUSGd5S3BOSEJTRVNZNkRjX09JNjFBRDFXZGx5YkZvd2d0ajZqT2pwT0x2enZ5VnAyTUJLS3lUUnV4MDlJbjJzT25YSzN4akdPZVlxeTlBb3BTbHlReExvbjFneFJwdjFQUm1rdldZYkx2enZIX25tdjFOQjhOYTZndnB0OUs4N2RWWGI0TTRzQS1WRURGM2Q4UVgtZU9ReDk5b3BNQmdmenB3RlBKdktfbDFCemJfQ3dLZ1NXdEhycHo?oc=5"
    }
   ],
   "sanidad": [
@@ -3379,17 +3386,17 @@
    },
    {
     "kind": "innovacion",
+    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
+    "source": "Gaceta Médica",
+    "date": "2026-02-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
     "source": "Gaceta Médica",
     "date": "2024-02-01T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La sanidad madrileña, primera de España con un brazo robótico para operaciones de columna vertebral",
-    "source": "Comunidad de Madrid |",
-    "date": "2024-01-03T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanJkam1jWjJyX1QwTGc0Sm5nR016ODkzdmxDMTZqSmstRUVTN2lKSE96cFBGYUs2RlZ1RlIzdlNvV2VGYTVWTzZiM3JYVGlNcVJvMlNzN0dDY0FuQ0VFQlVSWnY2M2J1ZzUyTzFGQ2pYek92VEFKVlh6NW9UM0lhRjllTkpkQWljRW1jR3A4V3N3ZmdFTUxyU0UzaXBBM2lFb3o4ZGVLTTlNSVVIdUVuOU1HQzNLMVc1T1YxOUFfVmxNeG5HNk1SOQ?oc=5"
    }
   ],
   "aemps": [
@@ -4267,6 +4274,20 @@
   "elpais": [
    {
     "kind": "noticia",
+    "title": "Por salud, por vanidad o por cumplir con lo que mandan los tiempos: ¿por qué nos obsesiona estar fuertes en el siglo XXI?",
+    "source": "EL PAÍS",
+    "date": "2026-12-09T04:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkhVV1ZQNXk2Ui1Dd2NaNm9FbFJ3TTl4Qk5SZUlvNVdxYmJOQi1MWE5nQ3pKRmxVVWZZVnp5d3hqNGJsTXFfaGhTQ1I4MDJmZ0NGSFFhOURTM2NOTWdvVG1vMzFQUXllRFpvczE5MWZCbTkzWWRfdVY5Ujl6X3l5NXBKSm44YXhFejhESVBKUzU5Y2s2WFhqNFotRnQ1eThsUkh3dWtXTGdmV0pEMXR4ekF5S3hCMWZ3QUlVX2k3R3pGd294eTRqZm0xcUltVWQ0Rnd2Vjh1d010cHV6ZUFFekM4LUM0N0NEREhrRjB30gGCAkFVX3lxTE8yYzNnZGFfM1ozeXRzZlBJU2RQNDdZZGRneEpnVXlwVDQyU2RnSUFwbG8tbXplbHJwbU9BdUp2QkpfVDNLeTV5akVEeU9ienl3UUIyRTBQRDkyNFZ2bEphOTl4aFdIdGlEQWt2RnM0SzFaYWYtSHZFQlhWeDdlWWRHZDgzWVZ6bVJXWThUVUZwejd5UEM3U2gxaGV5bEpUbzFXRThLcTFQeHlrRG5QakxYd0QxTUtQUVhRaWV3WGNOTEN3WjBMVE05bElZMWZHbE94bDRRdTNPTzAtNFhUWHB5VkxSbmgxcG4xTGV2WFY1enc0QndNdGQxZlBpRkNiTTR2UQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Vecinos que se cuidan: cuando compartir la vida se convierte en una herramienta de salud",
+    "source": "EL PAÍS",
+    "date": "2026-12-09T04:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0Z6OGpnNGNaMWlqLUpBLVliRHNDNzJnUkNIVGQ5SVdOcDhXMHdFSkthb2lyRGQ2VUVZODc4TVV1bFNUdnJvbUdOTEhJVWlZNEJxWi13ZjY5TzlEYUN4eW01T0VMay1PLW1MdTVIalVxZDdfdnp0VzVfRkRsZFNQbzNiWnJXdDJTSzlIa0c1akJVRUlzNUhoMUxET2pUTmlHMGZfY0xkWkNKay1QSngzODkzUGRnX184cjhTSjNxY1d0X2xjRjU3b2ZEc9IB3wFBVV95cUxPcEVDbzk5bkJHenJqZGtCZVlHOERDV3JXdHFQVU1QeW5qLXp5dHZwdnd5NlU4cDVtUDR3ZzRxaHAxTTVzTWJzSFdOcUluaHJBV19lazBiNzB2WVJpNkpaVEJZZG4wWFpFc1NtZk05X3N5ckp3Z04zMzZIVVlSVzdHRWFsSnhpQjBtTjhyMFdZYXhTTFRUTzU4TVpYMVZQTFNfODVET194Mmt4czQ5M0tfb2dMZHhoN05kanFRc1hXWmN2eVZlcUtRWXBYQ3pvM3Z2WEFYc1lnWVlRT0dTVXJj?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Supremo de Kenia anula el acuerdo de financiación de salud con EE UU porque abre la puerta a compartir datos confidenciales",
     "source": "EL PAÍS",
     "date": "2026-12-08T12:49:43.000Z",
@@ -4362,20 +4383,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-04T11:26:57.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWsydXFXVW82WUJRR2loV004SE5LeW1PVmVjbTdiWEVwNHlya2RUU0dOeC1Bc1NERkFjTkNSUGc4Nkd3NnFMeFVHT1VqcTVUSlkzd2ppckVJekNacndwZzJ3LTE4ZVJpbWE4a2JaYTZBZ1FIUU5tUFhVSnJ1bnQ1bms2RzhUdHhQT2cxcnVMNXJWa19XZXd0WVNJbmhrdHhqNzZWRGF5NzBrUzNTV01Ta0RjazJNWkh4X2cyVWpKX3Y2UGE4T0xQRUU4cWdRS29GZWhvQWpOYkR3WVcy0gHwAUFVX3lxTE9OWU5QZ0ExYWdrdktLT3BSSGVtdnBfMnRQRmNmMHctR0d1em56RFVfVFRPZkJ3ZlhyUmlrQndSNEUwa2NPMjVISXZyQUpJc3dHQTJwa3ZiQ0RWMGc2aTRqTDZ4OU4zQV9FeTJIZ0lHMVRHRVltdUxXODZPcmhFRFFDUDhUSTBUYTVhZTdUbWM4R2hYZnFLU0JfWGVaTjZLaVFJakN3VUlzQWxQQVFubXBQbjJnZkRfQnlyMm1RZk5nY09ZTTEyQ09HX2dPZnMxb3VicTB6aEJGRkxBTkhxald2RThTaVdjOFhhWXlyLThfOA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Radiografía de la salud mental en Cataluña: el malestar emocional afecta el doble a las chicas durante la etapa escolar",
-    "source": "EL PAÍS",
-    "date": "2026-12-04T10:35:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNT3d2R3ZQTHFVYVRBVlhHSGlsb05KVkFnaGNnanhtWWlLNjFNeTBKdU03MDlGeEp3Rm9RN0x3dVRQNU9TN1doeEZ2QWRyMkNhQThGRDRmQlY1dmNBMkN3R2VlV09oVm9JUzVOVEVyRVUtNFpTcUZRdl9sX2t0V0IyUVdQbEJScGkxMFdOTlM0X2ZaRkNKRm5KYzBCUWFKN1ZmeUxBZlBaNzVYTVlmTHRKTXlGZ01Tc3BweUFLeWNXaC11Y0FHc2M1VGdpZ1V2SmVQYUdZczhubENGRGZmWGNjc1JzNVQ2VU53WmlwSjVIUHhBZTRDczl6R0pwLVVXMDhYay13Zk9kVHlHQdIBngJBVV95cUxORFhmRDZZb1JURjZSbmVrX0hEaWt1ZkZFck5QcTNENEc4RlZFOFpSMzNqQ0VIcHliUWlSRl9aZ285Tl9EVGlwV1MwbUd2MnMza0xQR2N3M1JHWkNnSEhoR0luVE93d1dhTEdST19sWlh1VXZPdHZiXzNfWkYxU3pzajlnVVRhbkpDM1RyWFpLUFVuR2dFZFVjdFFaWjgzLXNtTnJXRTRxUFRMTWJybEwwUFdCaHU3OGZJUkFaMmtZMUVuaUFPeDN5LUM0d0RKRkxrTU02Zmd4TGxhd2F1d0ZsRlpUNVp5QUl3ZWRoN1laZ3NTWG51VHpXLWg1a1g1NndJeU0xSm9hUl9BV2o1QUlrQWhOTUc3azJmLW85WkRB?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
-    "source": "EL PAÍS",
-    "date": "2026-12-04T08:59:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODZ6UmlxWkU3ZDh6cVJleEtyczYwLXhZSDBoWWFob08xaS1iZFFiUTA5RFNRT2kxWGVhYlg1X3NtZmEwMkw4NElkNTFScEtYMjNZSWJGZzFNbGswZzJ1UENJeHJsckkzYzlSUnlORVNvNkdiVjN0S3hwVlFIaVYwZDFILS1xLVlMcktYeVJSQ0FMMTBualR6NnBSVTlQUlhsZk1PbmpjSHlKaXlmQ0xNa0NqMTZHWDBMX2ZKNlhHUDBRZjZPeEJoM0NOckR3LWNXQ1pZdld5aC3SAewBQVVfeXFMTm82RVdzX0M5VFUzNmFKT2g0M2ZXajZPMU9JUTlEX1c3a2d4em9abjBMc0hxcmt2el94UHNTcEN4MFl0YTRsbkRxVGs0LTdmUlBVc0pmbURGRWFaQjVzcnE2RkFGZDFtcVoxdGs2Q1lFc0NGT1Bvd0xMdWJRRnM2TG9WVUdvUHB1UjR0RTZ5ZzJFSUFMaXBHel96SjctelliS0Y1T2l2WGpvQ05hUXFvcDluZjJuaFQxemYyZmtoSlF2T1VqR1JMdlB5bGxFQVVrWWtwVVl5dkUzaHhlaktKdVRjUDl3cDhId0tUeUw?oc=5"
    }
   ],
   "elmundo": [
@@ -4913,14 +4920,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Los cuidados paliativos en oncología evolucionan hacia un modelo basado en las necesidades del paciente y no en su pronóstico",
-   "source": "iSanidad",
-   "date": "2026-12-08T11:03:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOE9ZWmhKN0JZSURLRUZpTDh4QjBjUS1UcHRxTW94TDRfcmV2U05qZFpxVERiemtLNWxMODBLajdNZGEyaGgwQnhHbjJ2TnFKQkdyOWZWRzNSd1NYNXc5dUI3YVhudVlZX0lLQUFwZF9rQjFlVUgtcXNTQ0NIVmw2THNpalROU3lBZ21Ec0JsMGhBT1lTcDBUa2ZxTFo1QUNZdWxkSzNaMEpEWE95Z1pEeGpHd2JEMl85MWNlajRhZlpnOFVqT2hrRlVySUcycWxSUC1haXFSalBBNW1xTERleGRYaDlVekstc2c?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "La atención a las personas con ELA no puede depender del código postal",
    "source": "iSanidad",
    "date": "2026-12-08T11:02:50.000Z",
@@ -5053,6 +5052,14 @@
    "source": "iSanidad",
    "date": "2026-12-07T07:46:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeG8tWF9mcXpYeFVTSUdwY2tQZlBoeGtGT3pCa0dZbnlwYjhxNExqdTd2S0llcFpESDBlVDU5cW14ekxEeDQ4X0lTYlVCbEV6MlR2N2s0QlZnZ3B4MjBQRUpVOFFpWnZFWWxyNHV6S3RzRWRuaGgxY3ZwNUxFVmpkNnJyM21Sc1JybjhFMXBLVTFIcFRKVHZobThXVm5MLXNiOWNLWHN3THEwU0RJb0ZVd0RvcnpGbGJxN3BhSU1oM1g5bjhxR1N3X3l4UllpVE1KVlhrcWdCUnhIa2t0eG1QbGhlcXR4VlRjb3c?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "TDAH en adultos: nadie debería necesitar media vida para entender qué le pasa",
+   "source": "iSanidad",
+   "date": "2026-12-07T07:46:26.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkxZZEZaOTNxUG9XQkQwYW9STDA4R2pITHRfVkllMHZhd0hoQTBBclBCZzlQYUNNSDFFdzdjYmgweTJoMjNQQ0JNTWROMEVTV01ZcUJZSV9ITGlhZUF2Qk9QRG1TS21yYXB2c3AtLXA5Zk83TmRkeUNKUnNvb09HOGFaTGxucTdkWDJiUGNienR6WjJYeU41S1V4VUNkT04yRWZoM0FHR0o?oc=5",
    "outlet": "iSanidad"
   },
   {
