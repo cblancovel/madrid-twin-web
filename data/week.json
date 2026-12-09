@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:25:14.563Z",
+ "generated": "2026-12-09T23:13:55.363Z",
  "since": "2026-12-02",
  "until": "2026-12-09",
  "sedes": {
@@ -690,6 +690,13 @@
   "phierro": [
    {
     "kind": "noticia",
+    "title": "El Hospital Puerta de Hierro recibe un reconocimiento por hospitalizar a mayores en sus residencias",
+    "source": "Boadilladigital",
+    "date": "2026-12-09T16:59:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQkV3Ni0tbUVGMmpUbkxYTjhZRzhpdjdtVlB3NnJ2RjBGdWE3XzZhc2JCSi1kS2Q1NXBjUVhSWEpQWUhoc1VFLXZ4R3NiaUJqdU1uTldRcXNsLXlrdlVRV3V6UUV2VXU4MWpKcVMzakdSQ29JT01rcmJ2dV9Fa2Jxag?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Hospital Puerta de Hierro servicio mayores en residencias",
     "source": "Boadilladigital",
     "date": "2026-12-09T16:59:01.000Z",
@@ -792,13 +799,6 @@
     "source": "PozueloIN",
     "date": "2026-12-06T10:06:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQm1pSjViVHBualVUd0lBS0lVOTFWbHVfdkduZGtoYXFjWWZjZUdyUWFyc2dKN0hMWVl4Nk5ncWZsV3FPd0ltSkwzOFFLSmtKMVFkeWkwYWNCTkNINEdrRDQtVnZOUGJtQUluX1oxUjhfQnV0TUZhZDQtRVFtb2xaTnRLd1hHYXJZb1p0aGpPOEs0UlVuNUtOSnMyekZSakJRUE00MEVtblN5ZmFIZ281dEZGdmg2bmhza3ZKS3RNa0JGcmx6THNKN1RVTHV1MElqWnRBLW5TVFItRzlXczJ3aQ?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Propensity score matching analysis of belumosudil and historical best available treatment in steroid-refractory chronic graft-versus-host disease.",
-    "source": "Br J Haematol",
-    "date": "2026-12-06",
-    "url": "https://doi.org/10.1111/bjh.70976"
    }
   ],
   "princesa": [
@@ -3389,6 +3389,13 @@
   ],
   "sanidad": [
    {
+    "kind": "noticia",
+    "title": "Prensa y comunicación - Noticias",
+    "source": "Ministerio de Sanidad",
+    "date": "2026-12-09T19:36:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tUmhENXBQdFdrTTczbG5JTWttUzNVblJqTmVmYnNRNXk5WHQ5Q3hNa1NPb0VQTUdLTzFTVXBGazlYYS1Ga1FiOERMek9pcnFWTFBsUFM1MzRqWlJSNUZJS1RjWHZCTVQzcXc?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "RedETS armoniza las revisiones y el impacto presupuestario en tecnologías sanitarias",
     "source": "Diariofarma",
@@ -3422,6 +3429,13 @@
     "source": "Vietnam.vn",
     "date": "2026-12-08T00:59:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT21Ld3U4TmRMeHcxb25hbWswNnA5MHNLZWlNRktHNURZWF9OemtubjJaTXItajZaQ1h4bmNDaFhLUVUyRVdrRUdOZU9Oekgzb1RrZ0QtU0RPczdoYUZ5c05EcDJvWkVwbkVPRjZPQjhPSG8xSjl6b2VrMW1CcEZtWFJnMFkwcGdIMUhZUXR6aUstOEJ4aUVhVE9kVTZNdFI0THJxZQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La primera terapia para el angioedema hereditario ya está disponible en España",
+    "source": "IM Médico",
+    "date": "2026-12-07T16:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFRNSy12cUNpWVFOSnFEQXRkT1lodTdZdkI3WGVYcl9XbU40dzF0eGdtQ2xTOGdCc2RpSGwtZHdfcWs4RTd3SzZtamZSWTIxaHRVUkNSRFlWUFhEeUZwMHhOelQyMTFBNXkxaVdRcTZxR2VrUzR4RUlTQ1NtSzBUZ21TY1NJY3BKUTFyQWJhcE1IUDJKaDhWMkRoSFdUcmp2dWpGZWR1YkJVSGFCcUhYQUN6dVdLV1lqVnJFbE52annSAbsBQVVfeXFMTkE5SnllWEtCX0Z1d0kyYlI3UFR6Y09QZGNZQ3RBTWhaQkFwakNUVXR5akdzdDNSMzFPOWd2M2JXT2RncXhzWV9IMXZlT1FWTW1VMDJhZGZ3UFZhanNBOFZVSFdHdHZ3dFBvYWhkMUNJSUNBdnBlQ0lWZ1JqSE5aNTlWSC1xc0gtMzdiOVRPdUNzWFZaQWQ5VkUwVzlxYnBhVnNza2hsNS0xdmYzMWpxN280NXlrTkpNb2FIdw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3485,20 +3499,6 @@
     "source": "Animal’s Health",
     "date": "2026-12-02T17:03:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzJoVmZWNEdibW5IanJkTmtHblBwajZ1aElVeGRRaVo3cnlISzFBS3ZZYngyQzhsanVLT0NTdWZZaU5HVUlrc0ZlR3FyR1h4V1hmc3hESUJ4U3FYOGdJZklKTEVRTnhjNGNTQmZ2OWFiMWZpeFFSVzRBS0hxVkJqZmZJY1Zld2wwUjJXUmk0UV9SdjZYTjNYTUoxS1RmWGFUTno3c2I5cHNTWU1RSloxUVR30gG3AUFVX3lxTE5qNWsycWMzazQ1Q3l5c192cmpXTF9kLXVNZTlqR3hOcVl5dVkxMVdwQlFXcjlTNXlGdzhQV2lTcHFzaTlyUmNiRC1zRDdmeWE0Z3Vjekt5OHR5bUFuMkZqaDhFdzU4Y29pWFJhWkwwcTdiX3RQU051OTgyc1R6WHVzNkpjblBkTG4tQXNwVXhZVTRzS0VGd2NvQVFGN2dhZG5fRVNRTE5PZDlEd3kxc1I4aUVtWmU0OA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Ministerio de Sanidad acuerda la financiación de 'Vyjuvek' para el tratamiento de pacientes con piel de mariposa",
-    "source": "El Economista",
-    "date": "2026-12-02T15:32:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPU3AyVzJfU0M5aXR6NktfbkN3Mk9pQ2JhdU5Cem9RNHJESWZKeTZUdXZfUUc4ZWx5Y0RuVmtkTWVjVmYxN01BdTZvNVU2anhNdlhBdFFYTmM1UnA0NDdEUXNkUEVIbkNjcTB2NlRyWVNJeGVZMnpleHJQTFIzLVRHTm9nNXQ3QzVrUGNJSWxFeW5jYjlOOHZnSkx0UERQLTFJVEVRbkFUUVViaVcxYmplWlp6WXBJNW5sV2NBUXlRTXVWc0NyUFlNZ1NKMER2R0dhUlVtMURnUmdSRUVXUU9odVNYcGVta25oRDJ4RnlpU0I3ZjFoS1BHRGxoN3U4RkpCQjBrLTJWRTZxa19BWEE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Sanidad aprueba la financiación de Mounjaro para un nuevo grupo de pacientes",
-    "source": "La Razón",
-    "date": "2026-12-02T12:44:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUHQyMkMzM3pIcTBQTjBWQ3o0NFRHU3JuS3BZeThlZkRwQzJ0RENrVFQ4N0VhSi1icmM5aHdUaFF5MXRXSFJmRDNxbWVQbHM3RXdIZ3NPS01WcTJDODhkbEdPYW5NeHpUUGxGUzYzMm45Y3pZckIwVW90SWQwUXpzRUtYd2RPRGVPZ3pER0doM2QzRlZ2eTlqUmxZUVp1dFdJWTdYSEZjd0NlYmVwT2tUU1ptY0lBTXk1MTNRTVZmazJWVXFk0gHYAUFVX3lxTE5uV2FuTXZOaDROTGZCb0R4ZWl1Vl9WZjY1ZTNxdG40anZ5aURBQmhuZEwtVFFWbS1GVXAzSDVHZ3lNM3NoalM4MzFTdjFJakVvcHZLZnE2N1FIZ3h5N2FfalNlMmQzcWNLcENPVE83VlhhVE1EUGQwd1F1THBaR1BfZ1NIeTE2U3NSV2hyZ1pNMHpjUWVpZGlxRUlwOVg3TnA4cGMwMDVCMWhLZHlnQTJUbTAwbDZSNEtKdFNXUW9TWEFsTERwZXl3MnZUaEJ0SWRSNUhBQUVOVg?oc=5"
    }
   ],
   "ciencia": [
@@ -3667,6 +3667,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
+    "source": "Madridiario",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3674,10 +3681,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3702,17 +3709,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
-    "source": "Gaceta Médica",
-    "date": "2026-02-11T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
-    "source": "Gaceta Médica",
-    "date": "2024-02-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
+    "title": "La IA irrumpe en la prevención de la sanidad madrileña: \"La mejor cama, la que no se usa\"",
+    "source": "Vozpopuli",
+    "date": "2026-06-24T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWExZEFzY2gyaHpYeldOS1hzbXNORF9GbGtVaFc3WEQ5SnJ1TF8wcXJZbWlOcDlLblJNZU5jSjdxZnpwQzJ1OGxGdm1wbWNMZ2QzZ3JSLTBuSUs2RkxLSEpVcV9EellSc3BPRFBJd3VEa1VBRnJFVFM0S0VvRmhFSlJPLW5RYjR4bXNoOWtSWW0weVFBay03S3FZNVd0RTlRMm04Z1RMNFBXVXFZRDVneWpJVTVKQ1BRR1VGQTdoam9KUm9fX203WmN30gHPAUFVX3lxTE9iTFhvbnF6Z2ppWG5wUEpjTkdhTXhjSC1fdHJCeTBQOG5YTGVOR19rRWs1S1lYbmRrNzRIeDkzYnh3TEVnY0RxMEdtUWZUblVFLTRlQkZFVGFpV2xxRkJyYUstd0hnWHRHWU5LTm40NlhMNW5PN3RTN3NpTzdIdTRBVV9Ic0JsQkM3cGJETGI2WGdMZ3I1NWZyWGJ5a1AyaXNWQ3V6V2NTSmQzM2M4TXBiSXYybnk0UlRBcDdaOEd6ZW9iRFhyN3VtTnZjUGhPVQ?oc=5"
    }
   ],
   "aemps": [
@@ -4402,10 +4402,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Inauguración del Centro Deportivo Seve Ballesteros de la Universidad Carlos III de Madrid – RFEG",
-    "source": "Real Federación Española de Golf",
-    "date": "2026-10-01T03:55:25.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmZpanhnQ2M0c2dvMFNaNzRwUTVaQ1lXdUpDYUp6NTFaV2czRGswQVR5OWFwTDRCTE1oRWpTTWM1MG5oT0ctMU1lX1c4a2ZfMzduNXNfRHhJRTE1RnNuaks5d0U4VHEzSW92Zk1vSEpUa25vUWtQNjVEZXBVNEFKUnZVbTdsMV85MkNZZWRLQ0dmd3FsTWJ6NXhUYy1YeHpJaHBLZU51SWszeXEyLXluVnVDTF9IRXM?oc=5"
+    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
+    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
+    "date": "2026-10-09T13:49:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5336,6 +5336,14 @@
   },
   {
    "kind": "noticia",
+   "title": "MIR 2027: consulta aquí la lista definitiva de admitidos",
+   "source": "Gaceta Médica",
+   "date": "2026-12-09T19:05:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdW1mZ3JLblVFa0xXY1Ixa0FlbmRzM29GMmJ2OGZzNTlIcjQ2OW1tRmt4RHI0TjVha0RQV0lnUnJGT2JCRHVvTEwwaUdTYmVFRzdKZlE4cXJFRm16U0x2b2VKb0hqcTROLUh6M3kyeHc0X3piYnhjY2FhT0JiY2M5R01rTkE3UEE?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Noticias breves. 9 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-09T18:18:47.000Z",
@@ -5357,14 +5365,6 @@
    "date": "2026-12-09T17:56:53.000Z",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQY2wwT0FfZkNLLWhIejV6ME9CQW1NalVfd3pUTG95M3R1ZkgwT1VHNXEyTzJuMmhRNHpZSEVwbXFFTUZ1cktBRXdsNU1zcG01emdyeTYtYnB2NVpyekZtMm5wd2VZVzhyelhLU3pJTTR1V1g2bHVGb3ZESmU2V1FHbS1HUnMzc0xyTVNxTVd5dkc0bU5INXZrMHE1MGxxRFFTeXlEOGhZR1RoZmZXMG5nOEVHNDdmSV9VME5wVnowVlUzWDhNeGZzYWRpMGU2ZHRPQ2pCNEptQ2VUcHlrWmo0MHk4MG1EdnloMmVnVTZFN0M1VXh3UXhneVpoeWd6Qm5sU1RfN1pCVTfSAY4CQVVfeXFMT0VSSEkwWUdQajBZT3J2M0tqZnotNFZQakptdmJmLXd3bEZkdlhaVTJyMWVJRHczZklpU2RUNFlWUXZmX3lqSjlYN1l5eVFOSGZlLUtmZThxbFI3MENyY1h1Vzl0QkpaTEw4b0Z1NlByM2d3VDc1RTZOZGdaN0pwWS01NkhOanpIM0tLRF8zNy1zZ0M0UjZKQjl2b2pOaFdtb3RqS1l1b21fZFYxZS1tNkZPbURnNUFhcks1T3A5dTFtQWVJenFHQWZkSkozcG5pbnhYTEU1NDlEWmpUWjVUMjVfb0JwNklFQlhVbnIxMUZuTVVrQk92SG9JNURJMi13VDdOMFZuczA4S3dxSUJR?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Castilla-La Mancha amplía la formación sanitaria y la participación ciudadana frente a las bacterias resistentes con el PRAN-CLM",
-   "source": "Gaceta Médica",
-   "date": "2026-12-09T17:18:29.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1U0alJCejRUMGJ6RENYb1BmVVBNc3ExenBEMHlKcWE4VHBZMHd5Z213dVF6T0pOOU9LSjNLajQxUHBCemxuMFRmRUs1VUJhbnlfZXBraV9Qb0ltak9xOTFTSFIzWWlyVDdLa0xfTU13eU9YaDZXdzg2clBVTGRnOUdUMXBvcnJ2TkYzd0Y2cTZlZDNoUHdPb0kxY2JPWTV0b3JxZnFXVFV5ZTRoUlAyVVRIcDVoOHVXQTlpZWN1Yw?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -5480,19 +5480,19 @@
   },
   {
    "kind": "noticia",
-   "title": "Sycai archivos",
-   "source": "iSanidad",
-   "date": "2026-12-09T07:07:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CUnBjQ1U5QmNXSUpCVDFoY2Qxb3VXbnVzZHlYZS1qMU5zVW5WMHhwenRzbXo0MUNvOTRLc095MzRpUk1XNnFNSE9sakxNdw?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "Redacción Médica, aún más líder sumando la audiencia en redes sociales: casi dos millones de visitantes en octubre",
    "source": "Redacción Médica",
    "date": "2026-12-09T04:05:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYW1FXzctX1BPbmZiajdYUnd0elJpRXpyYjE0bkczMUJUYnBWU09pTUI1S2tsUFFrODduN1JBSC1WZDAwX2VoaVdaQ3k4TlZrY2Nscmp2YjZBZzkyZEhZSmZwXy1BdDV5alVQQ0dxU3NROG55N2d6Z3VNYWM5LVkyWnpMZEFTY29HR3Q4VXJXemNyRVNBQmZCV0gxZ25mTFRUTkJwNVZmUVcxaS0tTXNBUFhiRnUtZlUzSXpVVWx4SHBGNWdONGJSZm1xMU5wdlJSZXg4WXFNb2cwVThIaEtZal9nb1FUZGNWTUprenU3V0h4Z0VJUF80UTVVSWxkVmZ4SWZTeW5n0gGLAkFVX3lxTFBOWG1pM3g3YUpsYnpIWE96TFRRQVJNM3luRjVRY0dfUzhPRGdiUmJzRjY2TEctaVlRcUZvaWE3T2Y5MHFjN2hyU1hiYWJLTG8xSDdFTnNTT005S2FrZTRZWVdrM0hEYmRDRjluQ2N3RnpmUmVfUXlJR294Wm9QYU9iNVdTUHNDUlZKb2lla1c2X0JNRGlXQ3pXdFRPYmY5V2NFcGZ6ZV9zTUp0cXlYX003ODNZUmJUUDc4ZV8xZE5scHpvclhhWmtzODh5NUJWODZFeW9SN2NESGpBbnNndVJmRmRZTzhIM0ZOREZ5X0syX2ZkN1AxdmE3QUtHcW1idjlhSThUUkdsQU90aw?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Los cuidados paliativos en oncología evolucionan hacia un modelo basado en las necesidades del paciente y no en su pronóstico",
+   "source": "iSanidad",
+   "date": "2026-12-08T11:03:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOE9ZWmhKN0JZSURLRUZpTDh4QjBjUS1UcHRxTW94TDRfcmV2U05qZFpxVERiemtLNWxMODBLajdNZGEyaGgwQnhHbjJ2TnFKQkdyOWZWRzNSd1NYNXc5dUI3YVhudVlZX0lLQUFwZF9rQjFlVUgtcXNTQ0NIVmw2THNpalROU3lBZ21Ec0JsMGhBT1lTcDBUa2ZxTFo1QUNZdWxkSzNaMEpEWE95Z1pEeGpHd2JEMl85MWNlajRhZlpnOFVqT2hrRlVySUcycWxSUC1haXFSalBBNW1xTERleGRYaDlVekstc2c?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
