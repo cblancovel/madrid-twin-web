@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:31:16.767Z",
+ "generated": "2026-12-09T09:20:23.226Z",
  "since": "2026-12-02",
  "until": "2026-12-09",
  "sedes": {
@@ -30,7 +30,7 @@
     "title": "Un muerto y dos heridos graves, uno con las piernas amputadas, al chocar un coche contra un árbol en Colmenar Viejo",
     "source": "El Mundo",
     "date": "2026-12-07T13:47:28.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIRGRiQkhsdDh3YS0yWXZTRU0zbzlTVF9kTms5YWlWa1k3dTdCWS1seW9zbjZWMVZqMlB5cXpuVkhpeHJzS1c2YlhQZHg4b084RkJxSUNxeGVkdS1QY2NFQmlNTXhuUmt5OVBONzdWel9XVUsxUkFac0Jn0gF6QVVfeXFMUFNpaHUxSGFMUWFtUnRQM3hMcmlwS0JNNnFYa3g0MWRaUmNGMGs0dGFLY1FQY1BYZkRpQ3BJcU9HZkE1bndfeXVVOGZaX0hnZ3VCZThJUDNkU25IT1N6Y2JvSFpKN01vTElOeGUxbU04M3Y2UDd6MklzT0E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTaWh1MUhhTFFhbVJ0UDN4THJpcEtCTTZxWGt4NDFkWlJjRjBrNHRhS2NRUGNQWGZEaUNwSXFPR2ZBNW53X3l1VThmWl9IZ2d1QmU4SVAzZFNuSE9TemNib0haSjdNb0xJTnhlMW1NODN2NlA3ejJJc09B0gF6QVVfeXFMUFNpaHUxSGFMUWFtUnRQM3hMcmlwS0JNNnFYa3g0MWRaUmNGMGs0dGFLY1FQY1BYZkRpQ3BJcU9HZkE1bndfeXVVOGZaX0hnZ3VCZThJUDNkU25IT1N6Y2JvSFpKN01vTElOeGUxbU04M3Y2UDd6MklzT0E?oc=5"
    },
    {
     "kind": "publicacion",
@@ -966,18 +966,18 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UaGVQUVpZdGFoZTJYNVZtNzNrZ21xQXE0UDQ1NWpmU01VSzAtcVZlZkhwNTVJY01EckFuS1JKbEFKMWlSNnZlWTctU2VMTHZUZ2RaVmZJSk5DZ3VJcGszVmE3TmQ0aTVyaFJ6bnlCSWdwaUZreDRPTVhMVQ?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
-    "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
-    "date": "2026-12-02",
-    "url": "https://clinicaltrials.gov/study/NCT05947955"
-   },
-   {
     "kind": "publicacion",
     "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
     "source": "Travel Med Infect Dis",
     "date": "2026-12-02",
     "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
+    "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
+    "date": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT05947955"
    }
   ],
   "pasturias": [
@@ -1666,6 +1666,13 @@
   "vithas": [
    {
     "kind": "noticia",
+    "title": "Vithas Madrid La Milagrosa: la transformación de un hospital histórico en Chamberí",
+    "source": "chamberi30dias.es",
+    "date": "2026-12-09T09:07:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaVktVWM3bWFBemt1VVNkOFpNRWJuZ3o0R19fdElNbmQzVHI3Xy0yeWdZS1oxZTllRzhrUDZ2NktPaVh1QXBVWTd2b2hMTXMxNzVzcVpZOVZ4YUs4QVpfUU9ueTJVeFd4Zl8wejVvLTI2TWZFM1NxbnJXWGV0N2RzZDhzSWIzalpkMVd3N2RKYXdDcFJxWlc2TQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La microbiota gana terreno en los hospitales con nuevas unidades y pruebas: el 43% de diez adultos presentan trastornos del eje intestino-cerebro",
     "source": "El Periódico",
     "date": "2026-12-09T05:01:05.000Z",
@@ -1768,13 +1775,6 @@
     "source": "Vithas",
     "date": "2026-12-02T13:52:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWWt4WWhNRGJURnhfdWhTWXUwbzFwNFdQZE5GdzBPWUN2MTc2TU1VbTZHaFBDcWIyZlJzZFZVS3RGNUtiRFI0M0RKcTVIMzF3VDA3dzJ4S0daNi1KZHQtZDFZS3dlU1lIT0VpVHpiSkJDSjBKN2oySHhsWl9aQjVieEZxNjZfYXJuMkNVaXZheURvTjBjNi0xc21CVWRHZkk0YlA3TDktSUlpUEhONGpVV3Ata2oyc05yNUI4QmJqWUVfV3lUVFdRemRXdkYwS0VtQXk4WkJVdk9Jc09sdzdsanRpYnpIeWVBbWd6TVRBMU5lS3lUbEh3NWFNX0xWZXBnSXNPaWdHYm91Qko2aTk0?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Los hospitales Vithas Alicante abren una nueva unidad de Traumatología referente en terapias biológicas y cirugía osteoarticular",
-    "source": "Vithas",
-    "date": "2026-12-02T11:06:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSXBfelNqUmZhNTl0czZTLVMyUEZWLWhqVHZlRGVGYzBsY25HRHNWdWVuY2J5WWdESGhXVEd4RkRTRWpFbWtzSllqOG9Jd0lRUzhwNTdGcU5OaThqZXNNZGN2c3UySkpZUEVZUXpqc3MxS0JXVFoxTDBzS0d2NFZNb0Q1WElKUmw1U1RVVUY0Tk9BNU1pN29wUFVzcDN1UUJmRUN2WjhjWjNIdG9zZHZtVVk4d19EVGhVc3NSNFcycnFNRmQyRWR3dTJuamt3T2VpYnAxYU5mSXJXVlJQQlpZZ0YtYjJISXFxTnFtd0N2VTNNc1VjQUtNbmhIMFhMcG8z?oc=5"
    }
   ],
   "pfizer": [
@@ -1977,6 +1977,13 @@
     "source": "El Confidencial",
     "date": "2026-12-04T04:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUxmcmNkNmNrQVBqSk5RSnR3Q2hQQVU3aHVnb3JDSkRaODJqWS1HU2xWUXVPTHpHLS1heU94M1BORUl4eGZ0aXdpUU9zbDNLOVNpX1B4QjdqR3BLRUktR1hWTmtuRVpITzY1SFRWU09WMnZMVDhNNnJwQ0h2emJrbXR4WlFKRWp3eWhkcWdsWV9JRFJDcjVjZEw3UjBrck11ZEtaNUlodkhwc1NrcU5GUUZ3?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Luis Noval toma el relevo de Ángel Puente en la presidencia del Círculo de la Sanidad",
+    "source": "PMFarma",
+    "date": "2026-12-03T18:03:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdE5YZ1hqQnVPNGo2cEhhY3FMRnczRTdTM1YzcG40eXNXT2c4b1puX2RLRDZwWGF6alVROEx3aGhRVUpxYzBFOFZLbXFQcVFUM0xKTHVYU3ZNdXdEM3cxWWZ5WlVQRUNrQXl3ZDNoWDFqU0FwdnE4VjFCdWJVSUVETmM4eWtBa2thSVBmNWxSOXp0MmFBVHRONWdjbFZ1SFU1dF9pWTdjUFdSRWZMRmxZRzI4ZkZhV2tUYWQyOTM0N2VqMXN2d1NtdA?oc=5"
    },
    {
     "kind": "innovacion",
@@ -2703,7 +2710,15 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXh3YzJiZkVTMzBnSlczbE5uZEVrSXVJd3JzN2JBYjZWaHBYVkJMRERvNVlHTE9GeXZnVTlHcjdLbkVvbl91MXM2M1NHNjRLWG5RWHpDbTNKWV9Xa2tSRm0xdnoyeUtFT0J3bTBrR29rdlltdTZHWU1sZjZBWlloYlpGdXlBMFBLODJ5anFKUVlJYUdHdFNPbGEzMEs?oc=5"
    }
   ],
-  "philips": [],
+  "philips": [
+   {
+    "kind": "noticia",
+    "title": "Análisis Philips Evnia 34M2C5601QA: 34 pulgadas para jugar a lo grande y trabajar con espacio de verdad",
+    "source": "Fanáticos del Hardware",
+    "date": "2026-12-09T09:08:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRmtyLW5TUDFkTUFFT2pXb2xkd0pTcFI2LWpTMWJlelpfb0VkX2RqeGZodmpKdHVrUmJCSl9BaHk5ZXhIT3dZNmFQQ2NwR042WGNnVXlncXBYTHRnQ0N5MHRLWkF3ZE03dlh6WEZ1TFRYUEltVTVmOEFLY0tPNTVKajNpUXF2ZHFnQXE4aGgyV0xidlMzUWtweVpkZklCRmh6WFJkUFRTYjMxMGhyTHRUVUQ5b3AzYUdDV3Zacnk0aWNOSTBMU2NjM3FJSUlaVUVGWlE?oc=5"
+   }
+  ],
   "gehc": [],
   "abbott": [],
   "isciii": [
@@ -3086,13 +3101,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "La AEMPS autoriza el ensayo clínico del fármaco contra la ELA del CSIC: comenzará en abril",
-    "source": "Madridinforma",
-    "date": "2026-09-09T15:11:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHk3Yk1PTElfLWQ4MnBWTjFGMzZxTFUxdkRXdjdnOVE2RVlhV3doVW1qZHpZWDNmbjE1V3ZuLVlGdWd1ZXo0OExyTnhVSjloSFNqNVdIdWVMRjR1YW9Da0c2NHd1VTlraWNSeGpMajZ5NEhrOEE2M0gxVG9oeUVUeDZ1emtPeTVLQm50dDNBMEVPWGlsSkdmSy1JRWZhMllfdGpQRGU5eHQyU1VIRGFETFVBRWJCdw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "ISGlobal y el CSIC firman un acuerdo para impulsar la investigación en salud global",
     "source": "Instituto de Salud Global de Barcelona",
     "date": "2026-04-09T07:00:00.000Z",
@@ -3104,6 +3112,13 @@
     "source": "El Independiente",
     "date": "2026-03-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLURNSkE1UEpCYnI0dlJkZ0RTa3BnTEI1ZzdFVjBmYnRUV0ZCMUNraGRHMVA0Q0c3MU8zMlpvLVhYLUIyR3pubFBNaDkzZ3ZsLVo0c2hXYzEtdXN5Qy1zbDNiWkhGU1IxR2JhMG9SRldaYWhXZ0MzOS1FVXJDQXpiSThXNExkYVVaOVBRVTMzaldtb2pydU5iMjhPUldHREZYT3B6TVpNOFlVNmkzbTNiMXRZOHk1M1lfd3BOSFF2ajZmb1FxLXN0dnNqZjFqUXZ5eDVyejctcVpOQkxKeHc?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Aemps autoriza el ensayo clínico de un potencial fármaco contra la ELA descubierto en el CSIC",
+    "source": "iSanidad",
+    "date": "2026-03-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdndlhHRWVpREF2OHUwRmo4R29yajZRN2ZPbDBLTWpPVFpNT205RjhscTRGbVBsblZzT2xndV9WS3ByekotLXQtalY4WkRWTXJoTmFmRFpFX0pXdlJLYkF0NkJCaEVSOFNHX0pkdVc5VFJHV0d2bXpsODZObkZ6UHJGaEZzdG9mZ01SV2VNUEZwR3RZNnhNWFZQWXNIZk1hRkVMUFRGcy11NGhMTUNVR0VRZnVUY2xscmFfajhWbGpHWWM?oc=5"
    }
   ],
   "sanidad": [
@@ -3401,6 +3416,13 @@
   ],
   "aemps": [
    {
+    "kind": "noticia",
+    "title": "La AEMPS publica un nuevo IPT: consulta aquí el último informe",
+    "source": "El Globalfarma",
+    "date": "2026-12-09T09:08:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tTHZiTWlnM3p4eU1URVNZbWpPZTNBOWJORWhHWXFTWC0tLWdvaVJZdUdYUG9BTFZlT193cndaRFFiNzRXY3lTdnh6ME50aVRwTmxrQUZ4MlNldjgtSG9zUUlHMUJsWThoanpadg?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Función Pública deja en el aire 22 de los 99 puestos previstos para reforzar la Agencia Española de Medicamentos",
     "source": "El Español",
@@ -3492,6 +3514,13 @@
     "source": "Redacción Médica",
     "date": "2026-12-09T04:03:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNTEZHdkhtYVVaQVhtY0RDZUp5THdjNFlHU0VZN3NreEJkTmV5NGxiVVZ2VnJrdUd2LUJiTnBMQXgzRjVRb3N0THRvdjFXQzBZa3FZLUhoVndUVnJBaEI5MnFGZGtYLUNPQjlIUi0yRGd3dWx2UE1EbGJ4S1FlbHFmZFJHWUloN2RhU0VtMVNfTlJNNGtTekk2MmhEZ1MtRmd1R0loSUdPMUJOQ3NSUUlpeFFoR212d3NGM1JibzhfdlhJaDRCUFBHcjNCeWNmN0xNUkdRdTV1eGRjenpFVE0tMjQ3QWJmS2hrWU1TOVBNN3c3ZVRfM0tSSHFyb29KT2d3a1BrVVo1TFNkQ2NZaTdVLXpKQWwza0U1MnVRS001djczWXV00gGqAkFVX3lxTE5abFJQX0dTZVpLMm83YmMxN1VwVXVLNWhGUzBDSWs4ZjBxaTdka0hQRDZBWUFZRGxnbkhrZFNZV3dsZ2JXYXBoVFE0WEFIYWltOUxwX1lISHQ2a21vN2dNYjBDUk5GZVZMdUgxdkpMSHNXb05hdVBNQUNFdjRsSTJzYnZjalBLVmowVnhjQ1N3Z08wOGx0MWNRaWxvc2w1NFVuV21pdHU1ckxHX3ZmRGJ2bFZlYmpDRjFuZlVMT3R2OXRrbjZjVkxPNzZRWXFiTkFSUnVESFJSRHlSTzFhOWw1R3d6bHgtTHNVTmV0T2ExSEZIMk9YNG1xZWRCdDY4Z2JFMmRobmdEZnZ5cXdvMGJLMlEzWk1sRld5TERKazZuVE1NaTZNWmQwcEE?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Juan Yermo: Farmaindustria busca consolidar a España como polo internacional de innovación",
+    "source": "www.diariodelpuerto.com",
+    "date": "2026-12-07T11:23:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcHphR1NQVHQ2LW0zZmtxNm9uVHFuNTVjLWRKbTVneDhDdEprazdIXzk3LXZ5bzlFVEIwZ2JYOVp2UUpTYnJHTWlCMFl0YzJLajhCVC1XMVIxZ1VldnBZSjRKLW13bFp3QTY0Y2NSWjE4YUpJNWtNNXRyU3p3aDQ1enlSMHpvNFFPZ285WkxUTGdaeTBvNWVIYVFoaVRNTy16WkdyTEgydC1VaWdobGNWUll5Ylp0dWJwMnptbjhZLTk5Yk02eGYzOGJodE8xeXFwbFZoTVQyUnJKUQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3859,6 +3888,13 @@
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQUxyTmJMcVJwQWI3UmY1N3h5RXJLLUZ6SndSeFJjemdSTW5xWjdNQW1VTFBCWWpzUVhDT2xiMWxRcTVMMTJHRkNsekxGdE1BcmE3QzBUR1UzRXlyVGZLZ195VXhqeVFSMS0yM1RWamlrS3UwdXZRbW41aUJhYTJKdmVLekwxTHpuNVIzNHZZZmJaUTN2MV81dWxDVTRPbF9xT2pjcEQ2WC1HQmVoUnRnQ2lQaWhQdE9sYmtZRnBseW5UYWN6TXZHU0NPMFBlTnVYZ3RPLUJtekZXekFSeUZF0gHkAUFVX3lxTE03Z1pBRGhxdHpGVVRPR1d6NGllRUFxUVd6ZDF2cDRYTWs2Wkk1Tjg5a0R6UGZBR2JqelV5V0lTcWZnLTBjVjNVa1F3RGg0a0stXzlNUjNEaHg5X3BfYmNQV0w4cEVURDI5MWU4RlVlYkxaQkJ1Z0d6N0VaWngzYTN3ckNSYjhCV2V1ckxfSVhmSUhDNUh2UVRyQ1dVd2xWcG1LQWhaT20xd3lyMEQwbVB4OC13NUtkdHJfeDV0VXZnVTdtdjgtMHJ5STlPSno0LXJtOEdzX0JkNkVpdnhXWjRNLWRXVQ?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "laboratorio de investigación e innovación urbana",
+    "source": "Espacio Diario",
+    "date": "2026-12-07T21:41:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUW9DcW9rdXRabWJGWWlxUmJKT3VhZFhHaEd5Zk5xODFVdDluTmtiSFNJdGtkYzVZTWFxSFQ4S2VTaW0xLW1XWjNPRVlmQll4TURkaml4MVZiZC1UcjRUYlZNRHpsSk4xV3EwZklQQkFkU2l3dTZRekZsVmFqQ0gtNk9UQk9WUQ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La Universidad Politécnica de Madrid celebra sus 50 años de Campus Sur con una carrera contra la ELA",
     "source": "MARCA",
@@ -3948,13 +3984,6 @@
     "source": "El Diario de Madrid",
     "date": "2026-12-02T09:41:44.000Z",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHhkM2ZyUk5fcHd2cTllYTVwSm5CZmpXbmNVVDh6UkVndU04MW43WS1aSFc1cWNmWGlrTEc4NjdOWjhvVkFwdkZYMDQtajA2RmNSYW5mSktnWWlBYUpLNVJzMmFnWVM5S08yRVh6NFFkT2k3UVVvdENXMm4xX3liU1Q5bm1xdXQ1Sm5ld2JoYUZ0c2pLc1hoemFTaUI0ZlczeVZka21LcGE0bEI2a01wSGp5RkFSb2vSAbwBQVVfeXFMTkIxVmFDbTBSRk9UUmQ4ODB4NWU2UXVfMEdxUXl0ME9rRC1UZmJlQjFjT2lzLWs3YWdCbzllNk9KTUc0NUNGQktpZjlGNFUwOXA5d2lJeGR1endjQmdONnp4QUttN29ibW5GanRmV0dlWEo5Xy1hMjY4bjkwN3I1TDRKcldmNEdoVzl6T18zRlMwWUZoaEtzbFhkWlhsd0FQQmV0eFlRYWg2M085VEpuMlRJVURkNUZFRmtJQy0?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Ferrol acerca el puerto a los alumnos de la Universidad Politécnica de Madrid y refuerza su compromiso con la formación",
-    "source": "Naucher",
-    "date": "2026-11-26T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTEVaT2FaQ0REcWRBWmRPbDFnekdERFJBRHk5NmpaLURUckZUeUJMT0VWR0I3YVh6VnpPY0R0SUxTdEJsNFJsei1rSDlQUnhYSmpNdzBhYmtlTnhSc1pnR1hVQks1dmthRFlFQW96S05kYS1NaV9qS3p4RVBXSVgxdDJGQjJjeFFrVjlITEc0Z0tGS2xPOVFzczB4MUI2eU9mVy1XdGJ6MUxzT3BvTlh5TFU0QjhMZkN5clpOb2tac2hxVmpHczhmNGR6ejlLVzFqYUhNdnZkNlZuZVZM?oc=5"
    }
   ],
   "uc3m": [
@@ -4509,6 +4538,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Indemnizan con 820.000 euros a un paciente que quedó incapacitado tras no activarse el código ictus",
+    "source": "ABC",
+    "date": "2026-12-09T09:18:57.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTGVFb3RxNTVpOEVQVUdRTVRiTzZYR0xpZmEyb2ZxYmNjOGY1N2N3S2ozNEpKSE1SM2dxcXpGNnUyYkdZcEVOT3Rjal85dlE3bTcybDJZRV9sSFNqTlhOU2ppTEZubXBDZjdOalVfbTdSejZvd0ZuS1VWUGh4c1dRVjN3Rllrdmt3U0RHcXdRZHVDUVkzZnBZY3MzNk5nUEw3YkRqbjdFMFQ2N1k2Wjdhdkh5VkdDWVpiWDV2R1FfMTJmTE0x0gHKAUFVX3lxTE9MdDR1YWt5b2tSVzY3ekhOellWVHRFcVVhQjRSblhHN1Yyc0oxb1N5QnhJZjJCcHpWdGdkNVEtUlRTQ0pZRHlzX2lMRHdqcmh6a0ZQNHY4Mmk0amFKTVhOMlY0VTdFTmFMQWNCMVRMT0hkSGhIdG1DQ05rLV9vc3RqOVRPTHU1RHU3N2RiTVJ2MllFTW4zTGRfT1lqY1JQb0VyckRxOHlodlJFdF9ZMUJ5dUhzaGIxaXUzTkdwaXpkMi1TeE50dGtDVFE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Prisión para Miñanco por un delito «de extrema gravedad» contra la salud pública",
     "source": "ABC",
     "date": "2026-12-08T17:36:47.000Z",
@@ -4611,13 +4647,6 @@
     "source": "ABC",
     "date": "2026-12-07T00:13:58.000Z",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYkhfNkJvUUJYcUIzZkJwdnVqUlM4dGttTlhtU0FqYmJLd3d1TzVZbXcwMi1PNFVia2p4aUZiSy1zWkJHZl9OQ2Q4RDZieVR1Yi1sd2VvVE9uY2NuQi10aHBYRnZUUEVUUTNsNmM3d29KcHBfa0RqMkFhVjdjRXpUVmlucjFPVnRNaGRMMjhKWGp4U01IVktj0gGcAUFVX3lxTE1yUUJ1ZFltYklmUFJvN2kyZjRWT192OGc4NnM1YjlnNzZvbEhmWXZuaERhVXRjQ0FjLWF6OFRVYW16dDFmZGtTUUVQanlMUmU1a3pDbVZ2X3hQN0Joakl0S3laTVROYk04UTBreUE1UGJvR0ZUdkRjSnhzS3JGYkZZSGloZGRHVnJia2pLWGtnVmF0bWd6MWFiMEhTbQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "En imágenes, la iglesia del Hospital de la Caridad inicia la cuenta atrás para su reapertura con una eucaristía presidida por el arzobispo de Sevilla",
-    "source": "ABC",
-    "date": "2026-12-06T12:53:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOczFQUERzN1JKcWY1eTMxNktUSjc3UVM3UDdoY3BIVndPV3h3LXNscVY3a3VtUkR1TEl5RGZMejZ1T1Y4Z2RvTUdER08tMV9reHdXYjd4TU5IazVfaVM1aU1MTXNJSW5BdlZWUi1CR2I5bHdnaVpUQjczTmhKZHJZMm9ZRDh6dGRfWXgySEtqX0JUa09tblktU245Qy1pbnU5SzRQRl9jUHRVN19reXM4OdIBtgFBVV95cUxQb09wUllBQnRZUDR0T01ZN2ZFOFV3RER2bWdmUkk5QmpFZ1AzSmgtRnFxWkwxdjlnejVVTXhOQkthRjFUUHYxd1gzUENxaGRDNmZ3dWlwcmc0U0NXa2h0LW9KS0xicEROTFpwVkhmbzZLY3poU2lCUXNvWTdtRG9EVE5GYU1OR0xndWpianVhMFBhcTVEV2duMmZfZk1UQnZsbndXWng5VzZ4dklLT21ISE9rVDVjUQ?oc=5"
    }
   ],
   "rtve": [
@@ -4707,6 +4736,13 @@
    }
   ],
   "efe": [
+   {
+    "kind": "noticia",
+    "title": "Intoxicación por monóxido de carbono: ojo a braseros o chimeneas",
+    "source": "EFE Salud",
+    "date": "2026-12-09T07:16:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVXlxX1ZsOUFfYlVWbV9YVVBYWk5veU5LNXI0MjM5WVg4NHlTUzVTSHUtekxORXJMTmkyRkdId05ka2tabGJzZFFTZkUwMkd6REU1REJBNWlYam5Zb1FYT3dlS1Fxb1p5Z1lubUQ3YXRwYWo0a2VqRjgtTmZoWWxCcGJrVQ?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La información sobre salud está en todas partes",
@@ -4868,18 +4904,42 @@
  "prensa": [
   {
    "kind": "innovacion",
-   "title": "La vacunación contra la gripe estacional puede ayudar a preparar al sistema inmunitario frente al virus aviar H5N1",
+   "title": "Un nuevo modelo de IA mejora hasta un 49% la delimitación de tumores de mama y pólipos al centrarse en las diferencias visuales",
+   "source": "ConSalud",
+   "date": "2026-12-09T09:27:16.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNU2I2cjVnbGk0WV84bGZGQUFYejB3S3BJd0hpeHdnaHdZREVLaE01QzQtZVl0b1R2cC1SdFhDLUtpQnVpbkZOTnlpbUNLYnpKYllZNGdic0ROXzRqdnpqVjZQOXdCektkV2lVUHplRWE5dGNWZkhrQWdmc0poWFM3VVlhd25scWVDZzMwNnBPUlhtWVRlaWZadjVHU0ZJWV93V20zRnBuOXVESzJMcXBpaFVfNkhLOU0yQ012ZUEwQXZyYXEwZDQ0aThKVFJ2SllPeTNNYW5MR3hocDVFVDRVblZINjEzSkRiSWFzR2JsOG0yV19YbHRYVHdRN3BWZw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Quirónsalud volverá a velar por la salud de los corredores del Medio Maratón de Sevilla 2026",
+   "source": "ConSalud",
+   "date": "2026-12-09T09:24:45.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmtBd3JJc3c1VURnVUpiR013VVBiWXJGU0NKOWNUWlN6ZkxsVXpHQVEtRl9xRVFNeFFHaktGbF9MWmw1ZXhiSEdfdXlsNHN3WFNDZXQ2SkxyZEVYOGZiS2pOMl96Y1QybG0zeTduUmRlMHRQaU9xbmRwMk1Lem04S1pjcFM5aDNJakdPTUhHWnhDb293ZzlDbFFjcmdtYTZITmlCSllrZlhOaktqQ2RzMl9VSHU2R0ZwTjI3akFMOFRibGxPQnhrbUFJdk1wdHFIa3c?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Las indicaciones del Consejo de Estado que ha incorporado Sanidad al plan de preparación y respuesta frente a emergencias sanitarias",
    "source": "Gaceta Médica",
-   "date": "2026-12-09T08:08:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZnl2T2d6eVd1Q3Y2MXoyUmFFNUd0WENkaFhnaG1yRGJWZ2h0czBqOFZ0ZFBnWXY2QlhLSlJvTkE4YkFzd2JaN0E0b29FakhfVERMa1h5dEx1eFlQa2dVQk9BTjFwQlhMcTA3RjlvM01rMDlhdUlJQ3FIRHZpX21wQWhiY2U3QWhZS1lxelJJdjA0SFBkV1ZNSFNPT0VoYmk2ZU5mNEV1OUhycnZEYlBzQS1YcTl6bVNIWW43VQ?oc=5",
+   "date": "2026-12-09T08:46:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWE5mb1Y2MThiamxKSDNJNVk0RVFvSHduMnU5dWpTeDhoTnBDN21TTXNHNllQRW9faEswNEIyRzhTd1VBaVoyaVJEc1Z3WDMxemRacXJLdG1ueVBPQXlzS2N0TW94eTBHNU1ETm1ILUVYNlNPZExxRFFNaVl1M2VTQjIxTDNqdEUxc0N0bDJYNkZqbHVq?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
-   "title": "El laberinto de Infecciosas: cuatro años, tres prórrogas y «una oportunidad perdida»",
+   "title": "Política",
    "source": "Gaceta Médica",
-   "date": "2026-12-09T08:07:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX3M4Y0xEdkxEcnpZZ3REZUJUd2VoazBKa2xvUC1GcjAzYnFVU3I3ZmJfNm4xaER1b1I4aEJ2NzZVVTlLSjdDN2xTYmRGVEU4UHhycEVyOTU3ZHpwQnRjMzNQcEsxbE8tSGNHNVkzZnJUalkxQUlTemdZSlphanNuZ2VMTnoxd1lmdHNfai1NUGQwd1BaTWRoRXB3?oc=5",
+   "date": "2026-12-09T08:46:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpbVpNd3c2WFBJUVd4aGFXM0pYT3pmWVVLaVRKdVBpNndqSkpNSk1CSFU0UFpJRC1VSzQ3WkgtMTJFNnFhX05NQVhOUWhnVU41UUsxUGlHN3VKMzZYZC10VA?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La vacunación contra la gripe estacional puede ayudar a preparar al sistema inmunitario frente al virus aviar H5N1",
+   "source": "Gaceta Médica",
+   "date": "2026-12-09T08:08:21.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZnl2T2d6eVd1Q3Y2MXoyUmFFNUd0WENkaFhnaG1yRGJWZ2h0czBqOFZ0ZFBnWXY2QlhLSlJvTkE4YkFzd2JaN0E0b29FakhfVERMa1h5dEx1eFlQa2dVQk9BTjFwQlhMcTA3RjlvM01rMDlhdUlJQ3FIRHZpX21wQWhiY2U3QWhZS1lxelJJdjA0SFBkV1ZNSFNPT0VoYmk2ZU5mNEV1OUhycnZEYlBzQS1YcTl6bVNIWW43VQ?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -4889,6 +4949,14 @@
    "date": "2026-12-09T08:06:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMEpmWE80dFRzQnJYT040YmFSc183OFBUcnpJcDNmcHliSXM2akFzSVl0NVhuM3d0VE9DQV9QQXVjSDlNLW05T3dYT1FMV1c4TXB3ZnRmNGt2c09iQjlqWU9sLVpNbEtlNjl0VGhaU0NHNTMzek00SEg3eUUyT21Kc1paSEUzOUR6N0FuSUFUUlM?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Sycai archivos",
+   "source": "iSanidad",
+   "date": "2026-12-09T07:07:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CUnBjQ1U5QmNXSUpCVDFoY2Qxb3VXbnVzZHlYZS1qMU5zVW5WMHhwenRzbXo0MUNvOTRLc095MzRpUk1XNnFNSE9sakxNdw?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -4929,14 +4997,6 @@
    "date": "2026-12-08T16:06:46.000Z",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMHd4RXkzZ1N4Q2pZOEhHZmxrTFdleEMzZWRVd3pzUXpNUmd6Vy1XUHFsQ3o2M21vcTYzMmZFbVFYVE9vRmZGbHk5RGEyVWZmVHdzMElqRXpEWUdwUDNMQnkzSzJnNXZUcDIzMTdNU0lzUDBWUnBQbmFMdU40RDdFNEQ2WlV5bUpGSXRrVDRVNXV2QUVnSktuV0VBRWNsd0hsdWE5Z1FiSlR1Q2NnWTNWMlNuZ1VfeTFOcTFqV1JHSTRFQ1V6NTdONWxNVDV5d2hMTEUwT2lUOHF3TDJlQTVGcGp6LXZGRTc5UXQwZURTblh3SmxFa3BZY3pWRTg0Z2vSAYQCQVVfeXFMTm9kdW4xUklVYjdyR0RDeVJjSWNxdDZNWlRtMFlKbTF1YlNWLWRXY2wxWE13ZzBnNURTTlhHNnp2VUE3RHBOQXEwT2o5eEZxbUV1cGpScGR0bjl3MFBQT0gzUzdwNy1XTmpBUUV1OHhicU9FVnlYN29QMnY4YlY0QVJud0RfbjdQSXpQS3R5V3B6Y09ZeV8wbm5UQmxhNW1VSFRoeGYtblY4SHFWRTVaSVFyUUpCS0pmSjhHM2x6YkVXZkV3WXM3LXFiS1ljTkphdlJuQ3p2YjlTdE5UMS1KM1ZqdFYwTlVFVWJWdW9rN0h4V1BXRUZVQ2xsZzlvTmFkREZvQXg?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los traumatismos oculares provocados por el pickleball pueden aumentar el riesgo de glaucoma",
-   "source": "ConSalud",
-   "date": "2026-12-08T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmZHN3R1UWt6MVlxV3MxNHY3MktsWVRMN0lLLWU3cUxYZ1UxY0FjVkNIaTI1RmhpV2NZdzQ3WWRrUER4Z25OZXRzcHVqa25qOXB1bUlEd2UwejVNVHVEdlBRUFczd20zQUJGRV9UcERNNTFFb0tfQVFRWE9Hc3JzY0NjY1hNakFFZTRqbFZGSzVVZFlSclg0eHBkOUVtakRBQWY0aEZ3RHNfQlpXclptNHFQWExRZW1sVF9IUUdpWnlfU1lqa0llLXRkYw?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5028,6 +5088,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Desarrollan un hilo dental que permite detectar indicadores metabólicos y cambios asociados a la periodontitis",
+   "source": "iSanidad",
+   "date": "2026-12-08T08:20:06.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjBHbFN4akd2RU5iLVpHNGdsYnllR2RJX2pOYW5BRzQzWk9kRGlmNGI4dW10dFBBUGhSb2R0VEo2TkJlU1BCemlhREpkOV9hR1JKdTEtNElEV1ZjYzdXcDlZQUlWbVhrbVVaZ1JEUUxBYzRzUmpWNGtsQkNLcHpWNUJOMkxmTzJZeksyN25VWTREcGZ0Xy1KVkxrNlVDWk55dUUwY2dQU1VSQnhqZ1FRQkZnRWVZVHkzbmNVbWZKTi1HZ0E?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Sandra Ibarra: \"Es hora de que se escuche a la otra mitad en todos los ámbitos, también en la salud\"",
    "source": "iSanidad",
    "date": "2026-12-08T07:36:14.000Z",
@@ -5060,14 +5128,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La radiación cósmica altera el sistema inmunitario de forma distinta según el sexo biológico",
-   "source": "ConSalud",
-   "date": "2026-12-07T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdUVGVk9RNEJoR3JBaDJvSlk5RW1yX3djelVoWUktaDlVbXJ4bExzdUlOUDlmU1JWaDk3d2FGLWhmN1pObkxIY2Y1aWNOUkgydkg5RHFIbC1SODl6bXRZdGFfMTg4UVBSS3M5dUE0U1JzbDdqSXVOdGlyMEJtb0pPUlUzdWd4RUNUMjRVNS01LVVZTkRmeUJkVmdtZzVjem9HbGFGTlo4bHlTTGdoaHNvbVBuTi1qZGVtNTJUQkhYRnpGYnFLLXd0RkRWeW9nd0Js?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Miguel del Campo, genetista formado en EE.UU: “En 1999 pensaba que la especialidad saldría inmediatamente”",
    "source": "ConSalud",
    "date": "2026-12-07T10:00:01.000Z",
@@ -5080,30 +5140,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-07T09:36:59.000Z",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtTzBLVUpYUm5NU2xNdzRWVGY2eUhMSjVzV2llXzRrZ3BOckxaZXo1ZGZUeHJBWXdMZGNlVUNObnlaMUluaURkdDNSdFhvTlVBd180QkpucGNLeVNaM2ZIcTZ3?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La SEIMC urge a reforzar las plantillas de Microbiología Clínica los 365 días del año para acelerar los diagnósticos críticos",
-   "source": "Gaceta Médica",
-   "date": "2026-12-07T09:36:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXFGc0F1NnVEYjRLNDJ1STdhQlZIdlJkWEpwQld0X1J3VlNLOWwyTmY0WUNNM0pMNnlCUEpOMVpXaTV3QlBGWnVDc19WNHd4aVFLVUFTVGNaMnYyZGI4ZnhiMGVUb1c5NkdDNnY2Nm9zMmNMbjkzc19aelBoNHlOMlpDRnlHVGtkUEJUR2MzaE82Z1FTcTNPZU95ZWZLbXVTRDV6UThQeVAyeDQ4ZW9uSVdDWHRGeWo2Q2J0MlRlNGcxN3lDYXc?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "RICAPPS Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-07T09:36:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13MFlWb2w1cFpMSUszb2ZKVE03YnFQbnQyVXJDUHN5RG5TU3lObGVMN3VRUnZLZ295eXRMcjhDRHUxenNjeFVodndRTVVHZw?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Las claves de la hoja de ruta acordada por las 17 comunidades para fomentar la investigación en Atención Primaria",
-   "source": "Gaceta Médica",
-   "date": "2026-12-07T09:36:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmVfOHlpd256Z2pRcXRkbjRxQlhDMWRrOWRFdllQOTZhVV9HSE9CYXdDcTZMQy1ES0lkTmtaUzdHZ191QmhrN1NENnNRYnJGTV9jQV9OLVRxSVljelU3cEhNYWdZZ0RlVjNreGNoOVh3cU5aUGFVWXBGbENSV01PN1ZPcWN1X0xzVVlvY0ZWSEU5cUk4YXlMOE5QRnVzcHQ5WVQtNUF6elhGbUk?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
