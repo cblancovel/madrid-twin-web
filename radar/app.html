@@ -119,6 +119,11 @@
   .rc.soon { cursor:default; opacity:.55; padding:11px 18px; }
   .rc.soon h3 { font-size:14.5px; margin:2px 0 0; }
   .rc.soon.hl { opacity:.8; }
+  .src { font:700 10px "JetBrains Mono",monospace; letter-spacing:.08em; padding:3px 6px; border-radius:5px; background:rgba(255,201,77,.12); color:#ffc94d; }
+  .src.BOE { background:rgba(63,220,255,.1); color:#3fdcff; }
+  .ev.bol .d { -webkit-line-clamp:3; }
+  .ev.bol a.ics { text-decoration:none; }
+  mark { background:rgba(255,92,207,.28); color:#fff; border-radius:3px; padding:0 2px; }
   @media (max-width:900px) { .hub-wrap { grid-template-columns:1fr; } .hub-head h1 { font-size:30px; } }
   @media (max-width:900px) { .ev { grid-template-columns:46px 1fr; } .ev .ics { display:none; } .agq { width:100%; margin-left:0; } .c { grid-template-columns:28px 1fr 60px; } .c > :nth-child(n+4):not(.det):not(.sc) { display:none; } .search { margin-left:0; width:100%; } .search input { flex:1; } }
 </style>
@@ -133,6 +138,7 @@
     <button data-v="alertas" data-r="ensayos">ALERTAS<span class="n" id="nAlta"></span></button>
     <button data-v="resumen" data-r="ensayos">RESUMEN SEMANAL</button>
     <button data-v="agenda" data-r="agenda">AGENDA</button>
+    <button data-v="boletines" data-r="boletines">BOLETINES</button>
     <button class="out" id="salir" title="Cerrar sesión">SALIR</button>
   </nav>
 </header>
@@ -300,12 +306,55 @@ function agenda() {
     a.href = URL.createObjectURL(new Blob([icsFor(e)], { type: "text/calendar" })); a.download = `radar-${e.fecha}.ics`; a.click();
   }));
 }
+/* ---------- Radar 03 · Boletines oficiales (BOE + BOCM) ---------- */
+const BOL = DATA.boletines?.items || [];
+const BT = {
+  contratos: ["Contratos y licitaciones", "#ffc94d"], personal: ["Nombramientos y ceses", "#ff5ccf"], empleo: ["Empleo y plazas", "#5eead4"],
+  ayudas: ["Subvenciones y convenios", "#3fdcff"], normas: ["Normas", "#b18cff"], otros: ["Otros", "#8d97b5"],
+};
+let bTipo = "todo", bFuente = "todas", bHosp = "", bQ = "", bMadrid = false;
+const foldTxt = (t) => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const COMP = (client?.competidores || []).filter(Boolean);
+const marca = (t) => COMP.reduce((s, c) => s.replace(new RegExp(`(${c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})`, "gi"), "<mark>$1</mark>"), esc(t));
+function boletines() {
+  const q = foldTxt(bQ);
+  const base = BOL.filter((x) => (bFuente === "todas" || x.fuente === bFuente) && (!bMadrid || x.madrid) && (!bHosp || x.hospital === bHosp) &&
+    (!q || foldTxt([x.titulo, x.resumen, x.org, x.hospital].join(" ")).includes(q)));
+  const list = base.filter((x) => bTipo === "todo" || x.tipo === bTipo);
+  const n = (t) => base.filter((x) => t === "todo" || x.tipo === t).length;
+  const hosp = [...new Set(BOL.map((x) => x.hospital).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es"));
+  const conComp = COMP.length ? BOL.filter((x) => COMP.some((c) => foldTxt(x.titulo).includes(foldTxt(c)))).length : 0;
+  let html = "", last = "";
+  for (const x of list.slice(0, 400)) {
+    if (x.fecha !== last) { html += `<div class="ag-day">${dayLabel(x.fecha)}</div>`; last = x.fecha; }
+    const [lab, col] = BT[x.tipo] || BT.otros;
+    html += `<div class="ev bol"><span class="h"><span class="src ${x.fuente}">${x.fuente}</span></span>
+      <div><div class="t"><span class="bd" style="color:${col}">${lab}</span>${x.resumen ? esc(x.resumen) : esc(x.titulo.slice(0, 110)) + (x.titulo.length > 110 ? "…" : "")}</div>
+      <div class="m"><b>${esc(x.hospital || x.org)}</b>${x.hospital && x.org && x.hospital !== x.org ? ` · ${esc(x.org)}` : ""}</div>
+      <div class="d">${marca(x.titulo)}</div></div>
+      <a class="ics" href="${esc(x.url)}" target="_blank" rel="noopener">VER ${x.fuente} ↗</a></div>`;
+  }
+  view.innerHTML = `<div class="row">
+      ${["todas", "BOCM", "BOE"].map((f) => `<button class="chip ${bFuente === f ? "on" : ""}" data-f="${f}">${f === "todas" ? "BOE + BOCM" : f === "BOCM" ? "BOCM · Comunidad de Madrid" : "BOE · Estado"}</button>`).join("")}
+      <label class="chip ${bMadrid ? "on" : ""}" style="display:inline-flex;gap:6px;align-items:center"><input type="checkbox" id="bm" ${bMadrid ? "checked" : ""} style="margin:0"> Solo Madrid</label>
+      <select class="agq" id="bh" style="width:230px;margin-left:auto"><option value="">Todos los hospitales y organismos</option>${hosp.map((h) => `<option ${h === bHosp ? "selected" : ""}>${esc(h)}</option>`).join("")}</select>
+      <input class="agq" id="bq" placeholder="Buscar empresa, cargo, contrato…" value="${esc(bQ)}" style="margin-left:0"></div>
+    <div class="row" style="margin-top:10px">${["todo", ...Object.keys(BT)].filter((t) => t === "todo" || n(t)).map((t) => `<button class="chip ${t === bTipo ? "on" : ""}" data-t="${t}">${t === "todo" ? "Todo" : BT[t][0]} (${n(t)})</button>`).join("")}</div>
+    <div class="meta">Todo lo sanitario publicado en el Boletín Oficial del Estado y en el de la Comunidad de Madrid en las dos últimas semanas: quién entra y quién sale, qué compra cada hospital, plazas, convenios y normas. Se actualiza cada mañana${DATA.boletines?.generated ? ` · última: ${new Date(DATA.boletines.generated).toLocaleString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}` : ""}.${COMP.length ? ` Tus competidores aparecen <mark>resaltados</mark>${conComp ? ` (${conComp} publicaciones los mencionan)` : " (ninguna mención estas dos semanas)"}.` : ""}</div>
+    ${html || `<div class="empty">No hay publicaciones con este filtro.</div>`}`;
+  view.querySelectorAll("[data-t]").forEach((b) => (b.onclick = () => { bTipo = b.dataset.t; boletines(); }));
+  view.querySelectorAll("[data-f]").forEach((b) => (b.onclick = () => { bFuente = b.dataset.f; boletines(); }));
+  document.getElementById("bm").onchange = (e) => { bMadrid = e.target.checked; boletines(); };
+  document.getElementById("bh").onchange = (e) => { bHosp = e.target.value; boletines(); };
+  const qi = document.getElementById("bq");
+  qi.oninput = () => { bQ = qi.value; const p = qi.selectionStart; boletines(); const n2 = document.getElementById("bq"); n2.focus(); n2.setSelectionRange(p, p); };
+}
 function resumen() {
   if (!DATA.digest) { view.innerHTML = `<div class="empty">El primer resumen llega el próximo lunes.</div>`; return; }
   const url = URL.createObjectURL(new Blob([DATA.digest], { type: "text/html" }));
   view.innerHTML = `<div class="meta">El resumen de cada lunes. <a href="${url}" target="_blank">Abrir aparte ↗</a></div><iframe sandbox="allow-popups allow-popups-to-escape-sandbox" src="${url}"></iframe>`;
 }
-const V = { centros, alertas, agenda, resumen };
+const V = { centros, alertas, agenda, boletines, resumen };
 const view = document.getElementById("view");
 /* ---------- CÓRTEX: cada lóbulo del cerebro es un radar ---------- */
 const hoyYMD = madridYMD(0);
@@ -316,9 +365,11 @@ const RADARES = [
   { id: "agenda", lobe: "temporal", color: "#b18cff", tab: "agenda", k: "Radar 02 · lóbulo temporal", name: "Agenda del sector",
     sub: "Quién va a estar dónde: consejeros/as, directores/as generales, Ministerio, industria, hospitales y medios.",
     stat: () => { const n = AG.filter((e) => e.fecha >= hoyYMD).length; return `${n} acto${n === 1 ? "" : "s"} próximo${n === 1 ? "" : "s"} · ${AG.length} en total`; } },
-  { id: "financiacion", lobe: "parietal", soon: true, k: "Radar 03 · lóbulo parietal", name: "Financiación y licitaciones" },
-  { id: "ciencia", lobe: "occipital", soon: true, k: "Radar 04 · lóbulo occipital", name: "Ciencia y publicaciones" },
-  { id: "talento", lobe: "cerebelo", soon: true, k: "Radar 05 · cerebelo", name: "Talento e investigadores" },
+  { id: "boletines", lobe: "parietal", color: "#ffc94d", tab: "boletines", k: "Radar 03 · lóbulo parietal", name: "Boletines oficiales",
+    sub: "Lo sanitario del BOE y del BOCM: nombramientos y ceses, contratos y licitaciones de cada hospital, plazas, convenios y normas.",
+    stat: () => { const h = madridYMD(-1), n = BOL.filter((x) => x.fecha >= h).length; return `${BOL.length} publicaciones en 2 semanas${n ? ` · ${n} desde ayer` : ""}`; } },
+  { id: "investigacion", lobe: "occipital", soon: true, k: "Radar 04 · lóbulo occipital", name: "Investigación y publicaciones" },
+  { id: "hospitales", lobe: "cerebelo", soon: true, k: "Radar 05 · cerebelo", name: "Hospitales: actividad y listas de espera" },
 ];
 const LOBES = {
   frontal: { d: "M118,276 C78,240 64,160 120,108 C162,72 228,56 292,56 C300,100 300,140 296,182 L258,238 C214,256 168,276 118,276 Z", x: 188, y: 168,
