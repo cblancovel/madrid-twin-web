@@ -109,6 +109,19 @@
   .syn { fill:#fff; opacity:0; animation:syn 4s linear infinite; }
   @keyframes pulse { 50% { fill-opacity:.3; } }
   @keyframes syn { 0% { opacity:0; } 10% { opacity:.9; } 40% { opacity:0; } }
+  .brain-box { position:relative; width:100%; aspect-ratio:1.3; }
+  .brain-box .brain { position:absolute; inset:0; width:100%; height:100%; }
+  .brain-box canvas { position:absolute; inset:0; display:block; cursor:grab; }
+  .brain-box.is3d .brain { display:none; }
+  .brain-box::before { content:""; position:absolute; inset:12% 14%; border-radius:50%; background:radial-gradient(closest-side, rgba(63,220,255,.16), rgba(177,140,255,.08) 55%, transparent 75%); filter:blur(18px); pointer-events:none; }
+  .bl { position:absolute; left:0; top:0; pointer-events:none; text-align:center; font-family:"JetBrains Mono",monospace; transition:opacity .25s; white-space:nowrap; background:rgba(8,11,20,.78); border:1px solid rgba(150,175,255,.22); border-radius:8px; padding:5px 10px; backdrop-filter:blur(4px); }
+  .bl.on { border-color:currentColor; box-shadow:0 4px 18px rgba(0,0,0,.45); }
+  .bl b { display:block; font-size:12.5px; letter-spacing:.14em; }
+  .bl small { display:block; font-size:9px; letter-spacing:.16em; color:#aab3cf; }
+  .bl:not(.on) { padding:3px 8px; }
+  .bl:not(.on) small { color:#7d87a8; }
+  .bhint { position:absolute; bottom:2px; left:0; right:0; text-align:center; font:600 10px "JetBrains Mono",monospace; letter-spacing:.14em; color:var(--mut); opacity:0; transition:opacity .4s; text-transform:uppercase; }
+  .brain-box.is3d .bhint { opacity:.7; }
   .rcards { display:flex; flex-direction:column; gap:10px; }
   .rc { display:block; text-align:left; width:100%; border:1px solid var(--line); background:var(--panel); border-radius:14px; padding:16px 18px; color:var(--txt); font:inherit; cursor:pointer; transition:border-color .2s, transform .2s, box-shadow .2s; }
   .rc .k { font:600 10.5px "JetBrains Mono",monospace; letter-spacing:.16em; text-transform:uppercase; }
@@ -271,7 +284,7 @@ function icsFor(e) {
     `DESCRIPTION:${clean([e.org, e.quien, e.url].filter(Boolean).join(" · "))}`, "END:VEVENT", "END:VCALENDAR"].filter(Boolean).join("\r\n");
 }
 function agenda() {
-  const hoy = madridYMD(0), semana = madridYMD(-7);
+  const hoy = madridYMD(0), semana = madridYMD(-45);
   const q = agQ.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const base = AG.filter((e) => (agPasado ? e.fecha < hoy && e.fecha >= semana : e.fecha >= hoy));
   const list = base.filter((e) => (agTipo === "todo" || e.tipo === agTipo) &&
@@ -285,18 +298,18 @@ function agenda() {
     if (e.fecha !== last) { html += `<div class="ag-day">${dayLabel(e.fecha)}</div>`; last = e.fecha; }
     const [lab, col] = AGT[e.tipo] || ["Otros", "#8d97b5"];
     const meta = [e.org && `<b>${esc(e.org)}</b>`, e.quien && `Asisten: ${esc(e.quien)}`, e.externos && `Con: ${esc(e.externos)}`, e.lugar && `📍 ${esc(e.lugar)}`].filter(Boolean).join(" · ");
-    html += `<div class="ev"><span class="h ${e.hora ? "" : "no"}">${e.hora || "—"}</span>
+    html += `<div class="ev"><span class="h ${e.hora ? "" : "no"}" ${e.aprox ? 'title="Fecha de la noticia"' : ""}>${e.hora || (e.aprox ? "≈" : "—")}</span>
       <div><div class="t"><span class="bd" style="color:${col}">${lab}</span>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titulo)}</a>` : esc(e.titulo)}</div>
       ${meta ? `<div class="m">${meta}</div>` : ""}${e.detalle && e.detalle !== e.titulo ? `<div class="d">${esc(e.detalle)}</div>` : ""}
       <div class="m" style="font-size:11.5px">Fuente: ${esc(e.fuente)}</div></div>
       ${agPasado ? "<span></span>" : `<button class="ics" data-i="${i}" title="Añadir a mi calendario">+ CALENDARIO</button>`}</div>`;
   });
   view.innerHTML = `<div class="row">
-      <button class="chip ${agPasado ? "" : "on"}" data-p="0">Próximos</button><button class="chip ${agPasado ? "on" : ""}" data-p="1">Últimos 7 días</button>
+      <button class="chip ${agPasado ? "" : "on"}" data-p="0">Próximos</button><button class="chip ${agPasado ? "on" : ""}" data-p="1">Recientes (45 días)</button>
       <input class="agq" id="agq" placeholder="Buscar persona, hospital, empresa…" value="${esc(agQ)}"></div>
     <div class="row" style="margin-top:10px">${chips}</div>
     <div class="meta">Consejeros/as y directores/as generales de la Comunidad de Madrid, Ministerio de Sanidad, Farmaindustria y actos anunciados en la prensa sanitaria y en las noticias de las 63 sedes del gemelo. Se actualiza dos veces al día${DATA.agenda?.generated ? ` · última: ${new Date(DATA.agenda.generated).toLocaleString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}` : ""}.</div>
-    ${html || `<div class="empty">${agPasado ? "Sin actos registrados en los últimos 7 días con este filtro." : "No hay actos anunciados con este filtro. Las agendas oficiales suelen publicarse uno o dos días antes."}</div>`}`;
+    ${html || `<div class="empty">${agPasado ? "Sin actos registrados en los últimos 45 días con este filtro." : "No hay actos anunciados con este filtro. Las agendas oficiales suelen publicarse uno o dos días antes."}</div>`}`;
   view.querySelectorAll("[data-t]").forEach((b) => (b.onclick = () => { agTipo = b.dataset.t; agenda(); }));
   view.querySelectorAll("[data-p]").forEach((b) => (b.onclick = () => { agPasado = b.dataset.p === "1"; agenda(); }));
   const qi = document.getElementById("agq");
@@ -400,24 +413,247 @@ function hub() {
   const syn = Array.from({ length: 26 }, (_, i) => `<circle class="syn" r="1.8" cx="${110 + ((i * 97) % 420)}" cy="${80 + ((i * 53) % 230)}" style="animation-delay:${(i * 0.37) % 4}s"/>`).join("");
   view.innerHTML = `<div class="hub-wrap">
     <div class="hub-head"><h1>CÓRTEX</h1><p>Los radares de inteligencia biomédica de EpistemAI sobre Madrid. Elige una parte del cerebro.</p></div>
-    <svg class="brain" viewBox="40 30 540 400" aria-label="Cerebro: cada lóbulo es un radar">
+    <div class="brain-box" id="bbox"><svg class="brain" viewBox="40 30 540 400" aria-label="Cerebro: cada lóbulo es un radar">
       <path class="stem" d="M360,298 C368,330 372,370 380,410 L410,410 C406,372 404,336 404,306 Z"/>
       <defs><clipPath id="bclip">${Object.values(LOBES).map((l) => `<path d="${l.d}"/>`).join("")}</clipPath></defs>
       ${lobes}<g clip-path="url(#bclip)" style="pointer-events:none">${syn}</g>
-    </svg>
+    </svg><div class="bhint">Arrastra para girar · pulsa un lóbulo</div></div>
     <div class="rcards">${RADARES.map((r) => r.soon
       ? `<div class="rc soon" data-id="${r.id}"><div class="k" style="color:var(--mut)">${r.k}</div><h3>${r.name} · próximamente</h3></div>`
       : `<button class="rc on" data-id="${r.id}" style="--c:${r.color}"><div class="k" style="color:${r.color}">${r.k}</div><h3>${r.name}</h3><p>${r.sub}</p><div class="st">${r.stat()} →</div></button>`).join("")}
     </div></div>`;
-  const hl = (id, on) => view.querySelectorAll(`[data-id="${id}"]`).forEach((el) => el.classList.toggle("hl", on));
+  const hl = (id, on) => id && view.querySelectorAll(`[data-id="${id}"]`).forEach((el) => el.classList.toggle("hl", on));
+  const bbox = document.getElementById("bbox");
+  brain3D(bbox, { onHover: hl, onPick: (id) => { location.hash = id; } });
   view.querySelectorAll("[data-id]").forEach((el) => {
-    el.onmouseenter = () => hl(el.dataset.id, true);
-    el.onmouseleave = () => hl(el.dataset.id, false);
+    el.onmouseenter = () => { hl(el.dataset.id, true); bbox.__hover?.(el.dataset.id, true); };
+    el.onmouseleave = () => { hl(el.dataset.id, false); bbox.__hover?.(el.dataset.id, false); };
     const r = RADARES.find((x) => x.id === el.dataset.id);
     if (r.soon) return;
     el.onclick = () => { location.hash = r.id; };
     el.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); location.hash = r.id; } };
   });
+}
+/* ---------- Cerebro 3D (Three.js). Si no hay WebGL, se queda el SVG de arriba ---------- */
+async function brain3D(box, { onHover, onPick }) {
+  let THREE;
+  try {
+    THREE = await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js");
+    const t = document.createElement("canvas"); if (!(t.getContext("webgl2") || t.getContext("webgl"))) return;
+  } catch { return; }
+  if (!box.isConnected) return;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const LOBE_IDS = ["frontal", "parietal", "occipital", "temporal", "cerebelo"];
+  const radarOf = (lobe) => RADARES.find((r) => r.lobe === lobe);
+
+  /* ruido para las circunvoluciones */
+  const hash = (x, y, z) => { const h = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return h - Math.floor(h); };
+  const sm = (t) => t * t * (3 - 2 * t), lerp = (a, b, t) => a + (b - a) * t;
+  function vnoise(x, y, z) {
+    const xi = Math.floor(x), yi = Math.floor(y), zi = Math.floor(z), u = sm(x - xi), v = sm(y - yi), w = sm(z - zi);
+    const c = (a, b, d) => hash(xi + a, yi + b, zi + d);
+    return lerp(lerp(lerp(c(0, 0, 0), c(1, 0, 0), u), lerp(c(0, 1, 0), c(1, 1, 0), u), v), lerp(lerp(c(0, 0, 1), c(1, 0, 1), u), lerp(c(0, 1, 1), c(1, 1, 1), u), v), w);
+  }
+  // pliegues "de gusano": crestas de ruido con el dominio deformado
+  function gyri(x, y, z) {
+    const wx = x + 0.55 * vnoise(x * 2.1 + 7, y * 2.1, z * 2.1), wy = y + 0.55 * vnoise(x * 2.1, y * 2.1 + 3, z * 2.1), wz = z + 0.55 * vnoise(x * 2.1, y * 2.1, z * 2.1 + 5);
+    const a = 1 - Math.abs(vnoise(wx * 5.2, wy * 5.2, wz * 5.2) * 2 - 1);
+    const b = 1 - Math.abs(vnoise(wx * 10.5 + 9, wy * 10.5, wz * 10.5) * 2 - 1);
+    return Math.pow(a, 1.6) * 0.75 + Math.pow(b, 2) * 0.25;
+  }
+  // forma de un hemisferio (x: delante -, detrás +; y: arriba; z: lateral +, cara medial -)
+  function shape(ux, uy, uz) {
+    let X = ux * 1.0, Y = uy * 0.8, Z = uz < 0 ? uz * 0.1 : uz * 0.6;
+    Z *= 1 - 0.16 * Math.max(0, -ux);                           // frente algo más estrecha
+    if (uy < -0.25) Y = -0.2 + (uy + 0.25) * 0.8 * 0.55;           // base más plana
+    Y -= 0.2 * Math.exp(-((ux + 0.05) ** 2) / 0.12 - ((uy + 0.62) ** 2) / 0.09) * Math.max(0, uz); // lóbulo temporal colgando
+    Y += 0.08 * Math.max(0, -ux) * Math.max(0, uy);               // frente alta
+    return [X, Y, Z];
+  }
+  const central = (ux, uy) => ux - (-0.1 + 0.32 * uy + 0.05 * Math.sin(uy * 9) + 0.03 * Math.sin(uy * 17 + 1)); // cisura de Rolando
+  const sylvio = (ux, uy) => uy - (-0.16 + 0.18 * ux + 0.04 * Math.sin(ux * 8 + 0.5));               // cisura de Silvio
+  function lobeOf(ux, uy, uz) {
+    if (sylvio(ux, uy) < 0 && ux > -0.7 && ux < 0.6 && uz > 0.05) return 3;   // temporal
+    if (ux > 0.62 - 0.12 * uy + 0.04 * Math.sin(uy * 10)) return 2;                                      // occipital
+    if (central(ux, uy) < 0) return 0;                                        // frontal
+    return 1;                                                                 // parietal
+  }
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(30, 1.3, 0.1, 50);
+  camera.position.set(0, 0.22, 4.55);
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.15;
+  box.appendChild(renderer.domElement);
+
+  scene.add(new THREE.HemisphereLight(0xcfe9ff, 0x140c26, 0.85));
+  const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(-2.5, 3, 4); scene.add(key);
+  const rim1 = new THREE.DirectionalLight(0x3fdcff, 1.4); rim1.position.set(3, 1, -3); scene.add(rim1);
+  const rim2 = new THREE.DirectionalLight(0xb18cff, 1.2); rim2.position.set(-3, -1.5, -2.5); scene.add(rim2);
+
+  const group = new THREE.Group(); scene.add(group);
+  const mat = new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.42, metalness: 0.0, clearcoat: 0.35, clearcoatRoughness: 0.5, sheen: 0.6, sheenRoughness: 0.5, sheenColor: new THREE.Color(0x9fd8ff) });
+  const meshes = [];
+  const COL = LOBE_IDS.map((l) => { const r = radarOf(l); return new THREE.Color(r && !r.soon ? r.color : "#3a4466"); });
+
+  function hemisphere(side) {
+    const g = new THREE.SphereGeometry(1, 180, 130), p = g.attributes.position, n = p.count;
+    const lobe = new Uint8Array(n), shade = new Float32Array(n);
+    for (let i = 0; i < n; i++) {
+      const ux = p.getX(i), uy = p.getY(i), uz = p.getZ(i);
+      let [X, Y, Z] = shape(ux, uy, uz);
+      const r = gyri(ux * 1.3, uy * 1.3, uz * 1.3 + (side > 0 ? 0 : 11)); // cada hemisferio con sus propios pliegues
+      let d = (r - 0.55) * 0.075;
+      if (uz > -0.1) {
+        d -= 0.07 * Math.exp(-((central(ux, uy) / 0.035) ** 2)) * (uy > -0.1 ? 1 : 0);
+        d -= 0.09 * Math.exp(-((sylvio(ux, uy) / 0.04) ** 2)) * (ux > -0.7 && ux < 0.6 ? 1 : 0);
+      }
+      const len = Math.hypot(X, Y, Z) || 1;
+      X += (X / len) * d; Y += (Y / len) * d; Z += (Z / len) * d;
+      p.setXYZ(i, X, Y, side * (Z + 0.035));
+      lobe[i] = lobeOf(ux, uy, uz);
+      shade[i] = 0.32 + 0.85 * r;
+    }
+    if (side < 0) g.index.array.reverse(); // al reflejar, se invierte el sentido de las caras
+    g.computeVertexNormals();
+    g.setAttribute("color", new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+    const m = new THREE.Mesh(g, mat); m.userData = { lobe, shade }; group.add(m); meshes.push(m);
+  }
+  hemisphere(1); hemisphere(-1);
+
+  // cerebelo con sus láminas horizontales
+  {
+    const g = new THREE.SphereGeometry(1, 140, 90), p = g.attributes.position, n = p.count;
+    const lobe = new Uint8Array(n).fill(4), shade = new Float32Array(n);
+    for (let i = 0; i < n; i++) {
+      const ux = p.getX(i), uy = p.getY(i), uz = p.getZ(i);
+      const f = 0.5 + 0.5 * Math.sin(uy * 34 + 1.5 * vnoise(ux * 3, uy * 3, uz * 3)), mid = Math.exp(-((uz / 0.12) ** 2));
+      const d = (f - 0.5) * 0.035 - 0.05 * mid;
+      p.setXYZ(i, 0.66 + ux * (0.4 + d), -0.6 + uy * (0.24 + d), uz * (0.74 + d));
+      shade[i] = 0.35 + 0.7 * f;
+    }
+    g.computeVertexNormals();
+    g.setAttribute("color", new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+    const m = new THREE.Mesh(g, mat); m.userData = { lobe, shade }; group.add(m); meshes.push(m);
+  }
+  // tronco
+  const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.1, 0.8, 40), new THREE.MeshStandardMaterial({ color: 0x2a3150, roughness: 0.7 }));
+  stem.position.set(0.32, -0.78, 0); stem.rotation.z = 0.35; group.add(stem);
+
+  // sinapsis: puntos que flotan alrededor
+  {
+    const N = 420, pos = new Float32Array(N * 3);
+    for (let i = 0; i < N; i++) {
+      const u = Math.random() * 2 - 1, t = Math.random() * Math.PI * 2, r = 1.15 + Math.random() * 0.55, s = Math.sqrt(1 - u * u);
+      pos.set([r * s * Math.cos(t) * 1.1, r * u * 0.85, r * s * Math.sin(t) * 0.95], i * 3);
+    }
+    const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+    const pts = new THREE.Points(g, new THREE.PointsMaterial({ color: 0x9feaff, size: 0.018, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false }));
+    group.add(pts); group.userData.pts = pts;
+  }
+
+  let hover = -1;
+  function paint() {
+    const white = new THREE.Color(1, 1, 1), tmp = new THREE.Color();
+    for (const m of meshes) {
+      const { lobe, shade } = m.userData, c = m.geometry.attributes.color;
+      for (let i = 0; i < lobe.length; i++) {
+        const L = lobe[i], on = radarOf(LOBE_IDS[L]) && !radarOf(LOBE_IDS[L]).soon;
+        tmp.copy(COL[L]);
+        if (L === hover) tmp.lerp(white, on ? 0.38 : 0.18);
+        else if (hover >= 0) tmp.multiplyScalar(0.55);
+        const k = Math.pow(shade[i], 1.25) * (on ? 0.92 : 0.8);
+        c.setXYZ(i, tmp.r * k, tmp.g * k, tmp.b * k);
+      }
+      c.needsUpdate = true;
+    }
+  }
+  paint();
+
+  // etiquetas HTML pegadas a cada lóbulo
+  const ANCH = { frontal: [-0.6, 0.38, 0.72], parietal: [0.22, 0.72, 0.62], occipital: [0.86, 0.12, 0.45], temporal: [-0.08, -0.5, 0.86] };
+  const labels = LOBE_IDS.map((l) => {
+    const r = radarOf(l), el = document.createElement("div");
+    el.className = "bl" + (r && !r.soon ? " on" : ""); if (r && !r.soon) el.style.color = r.color;
+    el.innerHTML = r && !r.soon ? `<b style="color:${r.color}">${r.name.split(" ")[0].toUpperCase()}</b><small>RADAR ${String(RADARES.indexOf(r) + 1).padStart(2, "0")}</small>` : `<small>PRÓXIMAMENTE</small>`;
+    box.appendChild(el);
+    let v;
+    if (l === "cerebelo") v = new THREE.Vector3(0.75, -0.62, 0.8);
+    else { const [x, y, z] = shape(...ANCH[l]); v = new THREE.Vector3(x, y, z + 0.06); }
+    return { el, v, l };
+  });
+
+  box.classList.add("is3d");
+  const ray = new THREE.Raycaster(), mouse = new THREE.Vector2();
+  let rotY = 0, rotX = 0, drag = null, moved = false;
+  function pick(e) {
+    const r = renderer.domElement.getBoundingClientRect();
+    mouse.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(mouse, camera);
+    const hit = ray.intersectObjects(meshes, false)[0];
+    return hit ? hit.object.userData.lobe[hit.face.a] : -1;
+  }
+  function setHover(L, fromCard) {
+    if (L === hover) return;
+    if (hover >= 0) onHover(radarOf(LOBE_IDS[hover])?.id, false);
+    hover = L; paint();
+    if (L >= 0 && !fromCard) onHover(radarOf(LOBE_IDS[L])?.id, true);
+    const r = L >= 0 ? radarOf(LOBE_IDS[L]) : null;
+    renderer.domElement.style.cursor = drag ? "grabbing" : r && !r.soon ? "pointer" : "grab";
+  }
+  box.__hover = (id, on) => { const L = LOBE_IDS.indexOf(RADARES.find((r) => r.id === id)?.lobe); setHover(on ? L : -1, true); };
+  const cv = renderer.domElement;
+  cv.style.touchAction = "pan-y";
+  cv.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY, ry: rotY, rx: rotX }; moved = false; });
+  addEventListener("pointerup", () => { drag = null; });
+  cv.addEventListener("pointermove", (e) => {
+    if (drag) {
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+      rotY = drag.ry + dx * 0.008; rotX = Math.max(-0.5, Math.min(0.5, drag.rx + dy * 0.004));
+    }
+    setHover(pick(e));
+  });
+  cv.addEventListener("pointerleave", () => setHover(-1));
+  cv.addEventListener("click", (e) => {
+    if (moved) return;
+    const L = pick(e), r = L >= 0 ? radarOf(LOBE_IDS[L]) : null;
+    if (r && !r.soon) onPick(r.id);
+  });
+
+  function resize() {
+    const w = box.clientWidth, h = box.clientHeight;
+    renderer.setSize(w, h, false); cv.style.width = w + "px"; cv.style.height = h + "px";
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+  }
+  new ResizeObserver(resize).observe(box); resize();
+
+  const v = new THREE.Vector3(), nrm = new THREE.Vector3(), cam = new THREE.Vector3();
+  const t0 = performance.now();
+  (function loop() {
+    if (!box.isConnected) { renderer.dispose(); return; }
+    const t = (performance.now() - t0) / 1000;
+    const sway = reduce ? 0 : Math.sin(t * 0.32) * 0.42;
+    group.rotation.y = -0.18 + sway + rotY;
+    group.rotation.x = 0.12 + rotX;
+    if (!reduce) { group.userData.pts.rotation.y = t * 0.05; group.position.y = Math.sin(t * 0.8) * 0.025; }
+    renderer.render(scene, camera);
+    // etiquetas: proyectadas y ocultas cuando miran hacia atrás
+    const W = box.clientWidth, H = box.clientHeight;
+    group.updateMatrixWorld();
+    for (const L of labels) {
+      v.copy(L.v).applyMatrix4(group.matrixWorld);
+      nrm.copy(L.v).setY(0).normalize().transformDirection(group.matrixWorld);
+      cam.copy(camera.position).sub(v).normalize();
+      const vis = nrm.dot(cam) > 0.05;
+      v.project(camera);
+      L.el.style.transform = `translate(${(v.x * 0.5 + 0.5) * W}px, ${(-v.y * 0.5 + 0.5) * H}px) translate(-50%,-50%)`;
+      L.el.style.opacity = vis ? (hover >= 0 && LOBE_IDS[hover] !== L.l ? 0.45 : 1) : 0;
+    }
+    requestAnimationFrame(loop);
+  })();
 }
 function openRadar(r, tab) {
   document.body.classList.remove("hub");
