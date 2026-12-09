@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:36:07.385Z",
+ "generated": "2026-12-09T10:58:06.583Z",
  "since": "2026-12-02",
  "until": "2026-12-09",
  "sedes": {
@@ -966,18 +966,18 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UaGVQUVpZdGFoZTJYNVZtNzNrZ21xQXE0UDQ1NWpmU01VSzAtcVZlZkhwNTVJY01EckFuS1JKbEFKMWlSNnZlWTctU2VMTHZUZ2RaVmZJSk5DZ3VJcGszVmE3TmQ0aTVyaFJ6bnlCSWdwaUZreDRPTVhMVQ?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
-    "source": "Travel Med Infect Dis",
-    "date": "2026-12-02",
-    "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
-   },
-   {
     "kind": "ensayo",
     "title": "Rhu-pGSN for Acute Respiratory Distress Syndrome (ARDS)",
     "source": "ClinicalTrials.gov · NCT05947955 · recruiting",
     "date": "2026-12-02",
     "url": "https://clinicaltrials.gov/study/NCT05947955"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Methodology and Rationale of the Spanish Guidelines for Malaria Prevention in Travelers (2018-2025).",
+    "source": "Travel Med Infect Dis",
+    "date": "2026-12-02",
+    "url": "https://doi.org/10.1016/j.tmaid.2026.103040"
    }
   ],
   "pasturias": [
@@ -3129,17 +3129,17 @@
    },
    {
     "kind": "innovacion",
+    "title": "La AEMPS autoriza el ensayo clínico del fármaco contra la ELA del CSIC: comenzará en abril",
+    "source": "Madridinforma",
+    "date": "2026-09-09T15:11:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHk3Yk1PTElfLWQ4MnBWTjFGMzZxTFUxdkRXdjdnOVE2RVlhV3doVW1qZHpZWDNmbjE1V3ZuLVlGdWd1ZXo0OExyTnhVSjloSFNqNVdIdWVMRjR1YW9Da0c2NHd1VTlraWNSeGpMajZ5NEhrOEE2M0gxVG9oeUVUeDZ1emtPeTVLQm50dDNBMEVPWGlsSkdmSy1JRWZhMllfdGpQRGU5eHQyU1VIRGFETFVBRWJCdw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "ISGlobal y el CSIC firman un acuerdo para impulsar la investigación en salud global",
     "source": "Instituto de Salud Global de Barcelona",
     "date": "2026-04-09T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalFsU2kxSUhjZXd5S1NPYWxtSEp2ZjdZMWxxSjBwWUxCMlVuY3RzVlkycW0xdVdZdlNudXhZWmVNdG1mQzhxLUFHSjNLbUVuX3E0ZGFWeldWcFpEV2JuamI2QS1UbDJ3WEhqQTRCMjI1U1lOZ2FuY0VZVXFKLW1XMw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un nuevo fármaco descubierto por el CSIC podría frenar la progresión de la ELA",
-    "source": "Servimedia",
-    "date": "2026-03-30T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzFCdEN0d1VSWG5TQ3lQcHdrR29lTEhpalhYSFo2RjVTZFU5MzdhU3g5YjFlc0phQ1kwV3RTM21ldS1SOU5pX1pnLUg2YkZMcVF5R1hoemxheEY5ZWo5b3FfeDkwa0E2RUJtQlBpajVxV2NKYk5ZSFJtRDk3a09QUWRiYVlGN3V2VWtDSEVDXzFLQ0REZWxuZGtBcllkczBpOHVyT3hueVk?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3398,6 +3398,62 @@
     "source": "El Diario de Madrid",
     "date": "2026-12-02T07:55:29.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
+    "source": "Madridiario",
+    "date": "2026-11-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Sanidad madrileña se digitaliza: IA para detectar dolencias y trámites médicos en menos de un minuto",
+    "source": "Telemadrid",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
+    "source": "MiraCorredor",
+    "date": "2026-09-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
+    "source": "Gaceta Médica",
+    "date": "2026-02-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
+    "source": "Gaceta Médica",
+    "date": "2024-02-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
    }
   ],
   "aemps": [
@@ -3507,6 +3563,13 @@
     "source": "Diariofarma",
     "date": "2026-12-09T10:25:23.000Z",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLU9ka3c4UDdmWUVJUHpPdThJd3pfRHBhNEdibUx5RXhZLUtrVFZkMllJZHdDNHhmc1VVa0hmejYzREUxQ0FtaURnMkNfd3ZvWWN2M19iR3JJbUpmMWZqeDhraUY4NEZpMm9xdEdEdUV1UXN1ckpsRzlNT0xoQnpSbjgwcjhRUTVXUUFDM1FzNHdBWmhlcEc1dU42LTVmdGFkS2k5UWs3TWxUMTRZZ3NmMFBST3hxRm8xRUs2STBn?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "25 años de autorregulación farmacéutica: ‘influencers’ e IA, los nuevos retos - Revista Haz",
+    "source": "Revista Haz",
+    "date": "2026-12-09T10:03:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUpwTURxd1NmU29BRm9MRkIwNTljYnlvYUNUSFMtZ29ZeFBqeWNoc2tYR3JZWFlUeHFPa1JXQlBuR2JvbzdsZG12Um1ROW5PUVg3Zmd2dG1FeDNwNW1Ic0ZBNzl1dzJyZ0VoRUdxbHJqUWpNSlgxQS1ZOG9ZMGQ2RDBUTlNEaHJDVVNkYWhRLVZ0bUdWajFfSDkzQUlpaTNtYThKb3h3aG9HeFJjNS1jdUVleUM0SjlaVXE2NNIBvAFBVV95cUxOTUpwTURxd1NmU29BRm9MRkIwNTljYnlvYUNUSFMtZ29ZeFBqeWNoc2tYR3JZWFlUeHFPa1JXQlBuR2JvbzdsZG12Um1ROW5PUVg3Zmd2dG1FeDNwNW1Ic0ZBNzl1dzJyZ0VoRUdxbHJqUWpNSlgxQS1ZOG9ZMGQ2RDBUTlNEaHJDVVNkYWhRLVZ0bUdWajFfSDkzQUlpaTNtYThKb3h3aG9HeFJjNS1jdUVleUM0SjlaVXE2NA?oc=5"
    },
    {
     "kind": "noticia",
@@ -4918,51 +4981,19 @@
  "prensa": [
   {
    "kind": "innovacion",
-   "title": "Villanueva (Fundación IDIS): «En 2027 queremos avanzar hacia un nuevo modelo de acceso a la innovación",
-   "source": "Gaceta Médica",
-   "date": "2026-12-09T10:31:50.000Z",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajVUNk1ZeDZUQWFReXJlcmp5dDZzcTlLZFJLNGpSXzZ2NGNrek8zbTF5RHZnR2R1Y1ZEQy02dnNaY2xvLWtScFlfNVVySENFSE5lXzJoZnoyc1ZrTUIwZFNHel9iSUw1bEhaUXpvSWg0ZTFIc0QybDdwTXFyTlV0QWU0VUNrTVBuT19VQkZaMm5CS2lZTUdKSVFMa0hJTUpnVmUzNEtSd2Z0Ull2NnFtOGREWTI?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Crean una nueva herramienta para medir la gravedad real de la obesidad más allá del peso",
+   "title": "La sanidad pública andaluza y la Universidad de Granada desarrollan un alimento médico para mejorar la recuperación tras una cirugía de cáncer colorrectal",
    "source": "ConSalud",
-   "date": "2026-12-09T10:16:35.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUNPSFRlREw5VlNVLVhlbTZCdDdtWEt6WGFfTG9OaHZ5VkhIQUo4NXFIV0UxOC05Q0dRQktQdVBhQndOeVNEdHIwcFFBdElSblZneU9nN2M4ajN4QTZLTVdad3N5eEZtcUFmNzF2bW9Mek9qUzI2MDdKR2ZQZGV4dE1QM2liLUw4ZlFmU1hUaDNHbVZsZnF3TlBpdEdITmtvVUctYjNKSnk1VUd2WVYyRzVsRUVpZUVPOURnYUJjYlBnekpiSkE?oc=5",
+   "date": "2026-12-09T10:59:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPY2NsV2t0cUF2TXdXMzNVYlVITTdraXlzU0JYNmdDZk9CV3BFNVI4WHcxWHVHaHltc3pxZzNrNUVwVlNpRUw0aF8zYzBJQjYwYmdtRGJ5UEctVktJdkRudUhVSHpQX3ZLRWRGdmJBeVJlN1JXUENvWEotajdSUjNxelVPd3VZdWphYTVFV29tYUMyT1RzdnN4RmpGT1NaUUdfcXpfY1k3N3RTZVc5RkFKSjcxTExVSDl6LXZ3QUk1Y2Y0VXA0UzAxa2xTUnJDQWVBV19HQXNaOEM2SUJDaWdPdjE0emxCYU5NQWhhZEVaQWJlVDdwbE5xTU9iNDhRNXBrcFdOVDRucmN3QWR2NEJ2SW5tWmM5QmRKcDdtT3RWQXNmUTVlZTZxbzkwZUw?oc=5",
    "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
-   "title": "Caamaño destaca los resultados del nuevo modelo de agendas para Atención Primaria en Galicia",
+   "title": "Una nueva central de esterilización llega al Hospital Universitario Basurto",
    "source": "ConSalud",
-   "date": "2026-12-09T10:08:19.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdGVxTjA2V1p1RTNOS25iUzNaYmNUVDZra0VZb2dScGFlSDVCUDlVbURyT29rMEROWnp1ZDMwUl9paXEzOU1jby1CZDVjNDZRM2ZpX0xJb2tmbmtTTndzVEVsdHVrRmRxX0hnUzFkRTRvSXRzeDRKMTR2Ql8wMGoxcWN5YkRKa282YkVVb3FDQVF1NFpYTWlCV0VfUlhEaS1LQmdQMWhIemEwTi1uNER1T2tnZ3Z6cjViQUNDelIxZ2RuRVc1U19KcG94amtCRnB6WFNMVg?oc=5",
+   "date": "2026-12-09T10:57:56.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2dTS1h5Y2pnMmRDbzZvYnAwOTlXZzB6dmJoemxQN2NjaTFrT0F4ZDJ2V0QxbUdXVV92SGFsOEtmME03SFEzQVo0eUxPcEc5ZDU0czV3QzZjMzVMSlRFeXJ0TERBclpjRTB0TVhRNTRWZlM3WnNXZVRWRWI5RGhzZnI1RkhyV0Uzb0ZpTGpqeTRud1J3akRZdUNIVndwRGtuV25yUXI4ZEdpdW9GeXM1SnJLQVliLUlvRlhncHdJNTY1UERL?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "¿Cómo se despierta el cerebro tras una siesta? Según un estudio, en etapas prolongadas",
-   "source": "ConSalud",
-   "date": "2026-12-09T10:03:33.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTc1eWhTU3JPdWtMREpIT3RoZENVTHMyc0ZzbnlLbzd4UDdiUms3Q1VFWnBETXRpOG41aDZFS0hncFZraE9HWWF1VEhibjd6Vk8yZGlLZDgtSFpPVTdOVjE2LXdRZzJiMHMtSFhpZFVoTEFqNzB4NXNiVDF5RktLS191eXRyNlB6QzNKQm84RVYxaEo1WnJtZmVjMEwtcWN1aFlMWjktc3dBY3RQa3NXS2wtTlY0dzBhR3pYTHhYUQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La nueva radiografía de las adicciones en Europa: más vapeo y consumo persistente de alcohol y drogas",
-   "source": "ConSalud",
-   "date": "2026-12-09T10:03:09.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY2dlMzE4VGRGbXBjZEZGR0FFakgyX19nVnJoeXZKYU5VUjhiRzk5eFVtRVdyUzEwWFFub0JkUUdrQVo1M29iNFRFY1RYb1NYenpRdHBiRTZEMFJta2JnLXd3bHdtenRMaG5YcVUzQlR2bEhMWHpQUjZNazRXSlVpSExkUFFTdXdkS2N1TGFIMjlFM3JGT0daTmtaZVVFNTZ1bUoySU5vc0ptd05VYjY5TTBtMjdZVk9MMTB2RmdCUUIwYU50QmxKRlJYNWwzZlZwYnRYWl82bmpid2xUSjgtdU0tNHdLZy1fMkZYRg?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El rastro sanitario en el traspaso de poderes: El PP reclama al Gobierno las previsiones de gasto hasta 2030",
-   "source": "Gaceta Médica",
-   "date": "2026-12-09T09:46:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzZ5bUNiQjk3M0s3WTQ3eFFmY3V5b2JpMDl4b1hta3BKTUVGZ3Jhb3ZmZGhwaU5xVGpuZ19CZnNobkFyMFlEOGhVYk13S2QtMjU5YUVBak44OEtmXzE2clNFVzdBVlR5MEdWUFJLLXRvYjZCS0I4cnBRS3VraVl5Z28tVGw3dw?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -4997,19 +5028,11 @@
    "outlet": "Gaceta Médica"
   },
   {
-   "kind": "innovacion",
-   "title": "Un nuevo modelo de IA mejora hasta un 49% la delimitación de tumores de mama y pólipos al centrarse en las diferencias visuales",
-   "source": "ConSalud",
-   "date": "2026-12-09T09:27:16.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNU2I2cjVnbGk0WV84bGZGQUFYejB3S3BJd0hpeHdnaHdZREVLaE01QzQtZVl0b1R2cC1SdFhDLUtpQnVpbkZOTnlpbUNLYnpKYllZNGdic0ROXzRqdnpqVjZQOXdCektkV2lVUHplRWE5dGNWZkhrQWdmc0poWFM3VVlhd25scWVDZzMwNnBPUlhtWVRlaWZadjVHU0ZJWV93V20zRnBuOXVESzJMcXBpaFVfNkhLOU0yQ012ZUEwQXZyYXEwZDQ0aThKVFJ2SllPeTNNYW5MR3hocDVFVDRVblZINjEzSkRiSWFzR2JsOG0yV19YbHRYVHdRN3BWZw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "noticia",
-   "title": "Pescado, aves y carne roja: qué dice realmente la ciencia sobre el plato y la salud mental",
+   "title": "Quirónsalud volverá a velar por la salud de los corredores del Medio Maratón de Sevilla 2026",
    "source": "ConSalud",
-   "date": "2026-12-09T09:23:33.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFFXbjlIbUwwUHA0Wm5MQUkwR3p3LWNFTG9heE50MnFQazhTUWE5dlNzUHNMUjVDQjBMVFNIUjJPSjEzVFNMeWVkYXVIT05PZ0dCVHpXR0gtWVVKdndTaXp5ckJCZmlxaVhiYU1VWExyNmg2UUdjWkE1djRHRlVtMjY5Z0Z0WXRrMHdIUk5GSTFoT1lzS2lJU2RvdGM0QlZmRkZKV0d3eDJaSXpDVWVWa1hPYUlTZnRHVWtqOEo3U3BCeUhGdFE?oc=5",
+   "date": "2026-12-09T09:24:45.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmtBd3JJc3c1VURnVUpiR013VVBiWXJGU0NKOWNUWlN6ZkxsVXpHQVEtRl9xRVFNeFFHaktGbF9MWmw1ZXhiSEdfdXlsNHN3WFNDZXQ2SkxyZEVYOGZiS2pOMl96Y1QybG0zeTduUmRlMHRQaU9xbmRwMk1Lem04S1pjcFM5aDNJakdPTUhHWnhDb293ZzlDbFFjcmdtYTZITmlCSllrZlhOaktqQ2RzMl9VSHU2R0ZwTjI3akFMOFRibGxPQnhrbUFJdk1wdHFIa3c?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5070,6 +5093,22 @@
   },
   {
    "kind": "noticia",
+   "title": "¿Nos estamos pasando con los retoques estéticos? Los riesgos de transformar nuestro rostro",
+   "source": "ConSalud",
+   "date": "2026-12-09T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUi1QOEwxbjZyajM5TGNyT3NGbGJnZDFSUGU5dzRXY3VOTDRrbG1NZkdvSmJlSS1UQ1l1VzZOMjN1TzRLQjJEbTJPWFZfSW1nb19KYlhBUmhzcUg5MklrZGVkNWVfMFprU3JHTmkxeGNRZi0zN0tiTnl4XzVXbnNENTl2MERlWkFKZDNHQkVDQnN4VEdtM19yNTdKSXgzeFRfODhrdWRSUWR3NlpLdlpQWjdGWUw3N1dHRnN4ZW80YldROUpYUnlfeFdlekNEU0VnaGdSV2hqdTFmNk5KanFwZGJOSnI?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Medicina de precisión en Atención Primaria: el reto de trasladar la innovación al primer nivel asistencial",
+   "source": "ConSalud",
+   "date": "2026-12-09T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOTRObnczQzh5V3ZOVVYyNWwtVXNFb2VHOVp6a3AxS0ZtM3FGQkUzYWhRMkNQV2FWSFdFOWdfRXFCUXEteGZnVzV2cFZSSU1TTTBTbExPOVRWWVJ4dmlTdVFGdm9mNHpYRVlpWkRIQjNKTllEX0lRSU9EUmdSVWFGc3pCcU5ENUwtUEd2OGhzVWZQWEN1R1ZkNTdxbF84dWJGa09sVVRJQ3ZMV1R0WU9xMlN3VFY1UEtOcUxfZXZwUkJmOUxjMEcyQW5VcGtPZEM3NC1lcklSQVhyenJEZ3NxLXJLRUhTdHVGWG5WRDJ3TQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "La manzana podrida detrás de las reivindicaciones médicas",
    "source": "Redacción Médica",
    "date": "2026-12-09T04:04:00.000Z",
@@ -5107,14 +5146,6 @@
    "date": "2026-12-08T16:06:46.000Z",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMHd4RXkzZ1N4Q2pZOEhHZmxrTFdleEMzZWRVd3pzUXpNUmd6Vy1XUHFsQ3o2M21vcTYzMmZFbVFYVE9vRmZGbHk5RGEyVWZmVHdzMElqRXpEWUdwUDNMQnkzSzJnNXZUcDIzMTdNU0lzUDBWUnBQbmFMdU40RDdFNEQ2WlV5bUpGSXRrVDRVNXV2QUVnSktuV0VBRWNsd0hsdWE5Z1FiSlR1Q2NnWTNWMlNuZ1VfeTFOcTFqV1JHSTRFQ1V6NTdONWxNVDV5d2hMTEUwT2lUOHF3TDJlQTVGcGp6LXZGRTc5UXQwZURTblh3SmxFa3BZY3pWRTg0Z2vSAYQCQVVfeXFMTm9kdW4xUklVYjdyR0RDeVJjSWNxdDZNWlRtMFlKbTF1YlNWLWRXY2wxWE13ZzBnNURTTlhHNnp2VUE3RHBOQXEwT2o5eEZxbUV1cGpScGR0bjl3MFBQT0gzUzdwNy1XTmpBUUV1OHhicU9FVnlYN29QMnY4YlY0QVJud0RfbjdQSXpQS3R5V3B6Y09ZeV8wbm5UQmxhNW1VSFRoeGYtblY4SHFWRTVaSVFyUUpCS0pmSjhHM2x6YkVXZkV3WXM3LXFiS1ljTkphdlJuQ3p2YjlTdE5UMS1KM1ZqdFYwTlVFVWJWdW9rN0h4V1BXRUZVQ2xsZzlvTmFkREZvQXg?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los traumatismos oculares provocados por el pickleball pueden aumentar el riesgo de glaucoma",
-   "source": "ConSalud",
-   "date": "2026-12-08T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmZHN3R1UWt6MVlxV3MxNHY3MktsWVRMN0lLLWU3cUxYZ1UxY0FjVkNIaTI1RmhpV2NZdzQ3WWRrUER4Z25OZXRzcHVqa25qOXB1bUlEd2UwejVNVHVEdlBRUFczd20zQUJGRV9UcERNNTFFb0tfQVFRWE9Hc3JzY0NjY1hNakFFZTRqbFZGSzVVZFlSclg0eHBkOUVtakRBQWY0aEZ3RHNfQlpXclptNHFQWExRZW1sVF9IUUdpWnlfU1lqa0llLXRkYw?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5157,6 +5188,14 @@
    "outlet": "iSanidad"
   },
   {
+   "kind": "noticia",
+   "title": "¿Qué perfil busca Feijóo para Sanidad? Los cuatro consejeros que marcaron su etapa en Galicia",
+   "source": "ConSalud",
+   "date": "2026-12-08T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3JfSjZDcExyTVFxOGFIUWY3czJQTThxSE1KTUI5Qnp1eUtsYjExMms5c0F4eVd0UER5WGVwWFMwUlNsR2x3Wnhud2NIMERwZ1RDZFFrRlB6b0NoV0Zjc0kybU9aQkE3UUNRMU5fX3djTTd5NEVwc2hZbC0wUmdaZ0pYVnhjcFVTQmx2WDZlV2JuU2pXUDVCMkpnMXhqOVRhRU1DaExPTnFqYnBEUkU0cmZqN25hX09HelBORWt4SEh4Q29YVGVIWmlrNA?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "innovacion",
    "title": "“El modelo de acto único de las unidades de terapia intravítrea se asocia a mejor adherencia y mejores resultados visuales”",
    "source": "iSanidad",
@@ -5178,14 +5217,6 @@
    "source": "iSanidad",
    "date": "2026-12-08T08:20:06.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjBHbFN4akd2RU5iLVpHNGdsYnllR2RJX2pOYW5BRzQzWk9kRGlmNGI4dW10dFBBUGhSb2R0VEo2TkJlU1BCemlhREpkOV9hR1JKdTEtNElEV1ZjYzdXcDlZQUlWbVhrbVVaZ1JEUUxBYzRzUmpWNGtsQkNLcHpWNUJOMkxmTzJZeksyN25VWTREcGZ0Xy1KVkxrNlVDWk55dUUwY2dQU1VSQnhqZ1FRQkZnRWVZVHkzbmNVbWZKTi1HZ0E?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sandra Ibarra: \"Es hora de que se escuche a la otra mitad en todos los ámbitos, también en la salud\"",
-   "source": "iSanidad",
-   "date": "2026-12-08T07:36:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLTc3R0w2eU4tQ1dvRGVFNk94OUljY1p5Y29PY3l4OW1zai0zNnNLVTVoOC02WW1veWM5N0FoSG4zVmlKekJKclF3UTloSDZTZTNub1NLdThPYWwwbl9LemFFemMwclI1c01yeHQ4SHZPTmRrOGxsdWxzTDMxdjVxRWx1ZGhvOHdQdndPNENvMlZCT2VYek95U1k5UVo2U0JyZ19lYWFmalVxUEctT04xb0FBMVZtcEFRd0dTZHllNjdPQlU?oc=5",
    "outlet": "iSanidad"
   }
  ]
