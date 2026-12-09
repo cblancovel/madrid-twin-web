@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:36:50.092Z",
+ "generated": "2026-12-09T22:25:14.563Z",
  "since": "2026-12-02",
  "until": "2026-12-09",
  "sedes": {
@@ -461,6 +461,13 @@
   ],
   "clinico": [
    {
+    "kind": "noticia",
+    "title": "Del cáncer de ovario al de páncreas: el Clínico San Carlos busca atacar un punto débil presente en el 30% de los tumores",
+    "source": "El Periódico de España",
+    "date": "2026-12-09T22:00:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEU2c25WWmthbFRZSWxFNDJBSlBjTDZmd3hBYk1GOXdxNmxXMTNtRndXUHZjaHBRWkhVV1NfY3BTaW1BVmJfaWNNZnlMNlFYd1RGZzl6bm1xVGxHX3AwaUc3MjRsN2dMWTJDUmp1MnYwWEhOSUREZDRzSFJJeml3ekZxN2s3enI5NFVrLU5pWDd6cHZFMjJ4NXVFN2x4bFVsUW1ndnlCTVFfV3U2OVNmT1ktbjFkdTBhVHZmdnpTZFhCWmIxcGhhZExYWdIBywFBVV95cUxPcjNFUFNxa2owQTdFYTNwTmVJWFVPQjRtMG9MaFo4LTZBbTN3ZDdlOWlaTmtOOHp0M0VHY0lYYXlOYlRoVFNPZnAxUGxjYjRNaUp6enBFTmtPeWtuT0tXbWRCanU5NlJMSFdZb1FjR0htd2RsT0ZKQ18yZ1c0UlhFYmpybXNpQ3o2Z25tYzZXMjJ2cDB2anFsalFpdUJMNVFCZ0tKSGtSQzEtX285SE1EN25zUThEdmJ5b1k5Q3BNc1pJQWtiVHVLdjlfbw?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of Ramucirumab (LY3009806) or Merestinib (LY2801653) in Advanced or Metastatic Biliary Tract Cancer",
     "source": "ClinicalTrials.gov · NCT02711553 · active not recruiting",
@@ -564,13 +571,6 @@
     "source": "Lancet Digit Health",
     "date": "2026-12-04",
     "url": "https://doi.org/10.1016/j.landig.2026.101127"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Intermittent Androgen Deprivation Therapy in the Era of AR Pathway Inhibitors",
-    "source": "ClinicalTrials.gov · NCT05974774 · recruiting",
-    "date": "2026-12-04",
-    "url": "https://clinicaltrials.gov/study/NCT05974774"
    }
   ],
   "fjd": [
@@ -3511,6 +3511,20 @@
    },
    {
     "kind": "innovacion",
+    "title": "Las Rozas renueva su reconocimiento como Ciudad de la Ciencia y la Innovación",
+    "source": "El Resurgir de Madrid",
+    "date": "2026-12-09T18:14:24.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0FoWUsyRjZQOU5LUmo3dUtwamhQM0JKRjE3dlJTX3RUN0NDWTR5cWVpd3AyRlU2RzF0dFlfbGIxUENoZWgzR1pjSUtkYnA2M0Y0TVRxa19wdjJtUjk2eEhVdy1xUGZ3MWswMjY1UWFGcVY3RndiZ0dWQ2tETXVHc2JNck8?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Ministerio renueva a Las Rozas la distinción 'Ciudad de la Ciencia y la Innovación'",
+    "source": "Madrid Actual",
+    "date": "2026-12-09T16:32:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUgyLTJ3bjlkdVp1TnZkS0JhcUtnRmJUai1YWXFZNHprUzUtTDdlVzRIMEdKYmVhbE9VamIwc2poaEtJUEw3VzliOFE5MmpoVFEzWkZkRHRjZ2pnLXNWZnNqMkZVSmdmcmhNMl9UOFVWYVF4dG0tVEl5NU96ZVo4U2VSMkJxSWQ4SWtySkp3bmd4azJPZ3lLMnBmUTVaYTI2b2Vua3lXbU1CbXhoRm5IVWFFYWZRT0ZjeUJhVzBaam5zYVoydkptNHp1TQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Las Rozas renueva el título de “Ciudad de la Ciencia e Innovación”",
     "source": "Espacio Diario",
     "date": "2026-12-09T16:26:11.000Z",
@@ -3599,20 +3613,6 @@
     "source": "ULL",
     "date": "2026-12-04T12:58:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWxCUy1feTJKak5YRUpLc0Rvb3l4NUxvdUtEMERTc1hSX1ByNVpQY0Ffd01yMVhzWDdOM0lpUG4wNkVPclozakhDR3FLaUVETGpJYmd5X1lRMmk2TDdyM1FPR2tjUjFUUzVka2hOLWpOaHRZX1dLWmdzRzVXQUFYV1VUZVFFM3dzNkhWMy1VVm9NcGZrUmZBQXh5eWZwSFBEMk43UVlRUE5qZUVGRGhYY2JPdGRneGRvN1RUMkY0RGg?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Dibuja la Ciencia",
-    "source": "UPV",
-    "date": "2026-12-04T11:55:42.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3NONGJlTHphc3RZeDhTWTd1dVFrSk1hc0pqYmtLYTRGUjM2NHFWUXhRVTdSdmJoaVJGRE1BcDhhV3NfbE1sd0JQS0tmdUdtZm9rX1pkLTNiOTdxZVdvTElvaUFnYjYxVVRCYlZsS2VCZll6dk1SYVg3UkFPM01FeEhlYzEyamMyTUswaTIxNXJIQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Universidad de Oviedo gana peso en las cuentas de Ciencia para el próximo ejercicio",
-    "source": "La Voz de Asturias",
-    "date": "2026-12-04T09:12:47.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNHNhZjVZVFExRjkyb3JrYUxNM0dMT0NQMVJrdi1NcVRJOUJORE41RjMwN3h3YjZxME1UbVlVaWhiTVlfVGFaRnJPSlJ3WExnQy05b3oxSEFySnRNTFpuOXY4M3g1M3phTm1YNVg2dHFxQmZrUnJpSnUyM2tnMzcxeUQ4eEtyTUluSW5CZnZNTGI3YXYxZDQ4X0RnOHM1YTdXNXY1ZFdSdExST3UzNHVJblhLSjdTYnRqc1RFRnU1THRVZDlSd1B2cklVNGoyNEI3Y0FocFFkVGhHblVCd0h0U2ZaNNIB_wFBVV95cUxNdy1yY3JoRUZkWkJORU1DclJuOXh6Q2NoRTY0UmxiekRNUGNMSGtJWE9Fb1MyMy1wTkdfQk9LZFhHQWF0Tng5Q1JqTXYzNTVXaGtZRDM4eTBXRTB4Z2RqZkRITmlPWEQteWJTSlFHT05vZ1NOXzE3aE8wQ1IyTGlZdWF1ekJZeGhhQmhtcktSY0Y3ZmZlVW9xUTMzSmNEbm1GM1FxNXhuZ2pud3lkTEt6VjR1LW5MczB1UzREYWtmQVJOZU43VHZrWjFuYmRJcTdJeVhfTUFraDlVYUpfbFZ3RzhMNkNJSEVrZHZPTDBrOHd1R21nazE3SWNfeUZQZlE?oc=5"
    }
   ],
   "consejeria": [
@@ -3667,13 +3667,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3681,10 +3674,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3709,6 +3702,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
+    "source": "Gaceta Médica",
+    "date": "2026-02-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
     "source": "Gaceta Médica",
     "date": "2024-02-01T08:00:00.000Z",
@@ -3716,6 +3716,13 @@
    }
   ],
   "aemps": [
+   {
+    "kind": "innovacion",
+    "title": "lnfarma Barcelona 2027 abre inscripciones para una nueva edición bajo el lema \"saber, innovar, cuidar\"",
+    "source": "Colegio Oficial de Farmacéuticos de Madrid",
+    "date": "2026-12-09T20:43:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3hkYzFCdzk4OUFBYUlKYXQteDk3QUVIS0dMTmlFdk9WWWtvamxaWmVFNDVVMlRUS1dOb0tQUGtJRkZMWW9oVkFSRVNIcWFObW1HZTUtcDRmVVpRUWlSeDRNbjhnYWRXZTRSS0tsMlA5clhLelY1YnRId0I1Wl9OTUZsWmNMa0QteTI2b0FBRjd5OXhqdGk4cnBOT01nT1lWd1pKSUFDQ2ZwY3J3V0o2NWEyckIxOWZnR3BobWFqb0dSUEt2V2xpS25EWQ?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "La Aemps amplía las indicaciones de 11 fármacos: del VIH al cáncer",
@@ -3736,13 +3743,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-09T09:08:38.000Z",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tTHZiTWlnM3p4eU1URVNZbWpPZTNBOWJORWhHWXFTWC0tLWdvaVJZdUdYUG9BTFZlT193cndaRFFiNzRXY3lTdnh6ME50aVRwTmxrQUZ4MlNldjgtSG9zUUlHMUJsWThoanpadg?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "lnfarma Barcelona 2027 abre inscripciones para una nueva edición bajo el lema \"saber, innovar, cuidar\"",
-    "source": "Colegio Oficial de Farmacéuticos de Madrid",
-    "date": "2026-12-09T08:43:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3hkYzFCdzk4OUFBYUlKYXQteDk3QUVIS0dMTmlFdk9WWWtvamxaWmVFNDVVMlRUS1dOb0tQUGtJRkZMWW9oVkFSRVNIcWFObW1HZTUtcDRmVVpRUWlSeDRNbjhnYWRXZTRSS0tsMlA5clhLelY1YnRId0I1Wl9OTUZsWmNMa0QteTI2b0FBRjd5OXhqdGk4cnBOT01nT1lWd1pKSUFDQ2ZwY3J3V0o2NWEyckIxOWZnR3BobWFqb0dSUEt2V2xpS25EWQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4402,6 +4402,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Inauguración del Centro Deportivo Seve Ballesteros de la Universidad Carlos III de Madrid – RFEG",
+    "source": "Real Federación Española de Golf",
+    "date": "2026-10-01T03:55:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmZpanhnQ2M0c2dvMFNaNzRwUTVaQ1lXdUpDYUp6NTFaV2czRGswQVR5OWFwTDRCTE1oRWpTTWM1MG5oT0ctMU1lX1c4a2ZfMzduNXNfRHhJRTE1RnNuaks5d0U4VHEzSW92Zk1vSEpUa25vUWtQNjVEZXBVNEFKUnZVbTdsMV85MkNZZWRLQ0dmd3FsTWJ6NXhUYy1YeHpJaHBLZU51SWszeXEyLXluVnVDTF9IRXM?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La princesa Leonor empieza Ciencias Políticas en la Universidad Carlos III de Madrid este lunes",
     "source": "El Diario de Madrid",
     "date": "2026-09-06T07:00:00.000Z",
@@ -4420,13 +4427,6 @@
     "source": "Indra Group",
     "date": "2026-06-26T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Universidad Carlos III de Madrid (UC3M)",
-    "source": "El Español",
-    "date": "2026-05-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSG41RE16SlpzY0hudUo4RVo2ZEltclVIZ3VROHQyQktaSEk1MTRTLUdoTjY3TFJneWJueFNnN3hkVjBkc3JROVdYQVBTMnl6U2J1WUlVRi04b1hwQVh6TDA1MWQwT093VGxFWEpKQUp0ZTlRcVBva2IxN19qYW5KWTdad2RjaFlBMEd3QnZBT25QeW9iX3cwTDByYm5RMzVrLTJ6enZEV1BzakR3c25uYm9iZmZzcTlGMjM0ZkF2T2VCMDk0Q2xMR1pWb9IB0AFBVV95cUxPTUxFdDRLSUp2TnJMb1ZiOTJxWUV3aWRFVzIwSk1EUWJwSk5aRnl1a2NmTWVHeVNERnpEdEtoLVYwWlJhaXpQTnFXREY4NGxfYlQ4MXFTekJSRVZyaXJMOF9USUVZaVdUMnAwWWZSajVFZ2MybGdBWEluV0xOb3hSaWFvbUNtZFMwY0FxVG1scmVVbzdJLXpETm92RF94a0xrWG9FZ0ZONlBkS3ZodXNmZkUzY0M2TVJOOHhlLU9PYWdEdEdMNll5MFI3M2dtVmVn?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5328,6 +5328,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Cuatro aspirantes por plaza en el examen FIR 2027: 1.512 admitidos definitivos para 377 vacantes",
+   "source": "Redacción Médica",
+   "date": "2026-12-09T19:26:31.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVVFtaFZKQnJmRWl5aUZfQ3BvNDgxbWdyQUtDdmM1LVhNRUZyWXowVEQ2dzdRWFdwR29hTHRmSXcwNk9MY2EzWUdZaTczR3FDMFh1NlNzZUYtVUtUUHlQR3FFTEtkcDRXcDJKbkhpRUhkRnpCUjBUbVllbjN3b2tfMTZfVFNnY1hmeGQzd25vZGNDdHlmYTBybmMwWVZuaUhxQkdxNzBwT1padEZ5d0ZTYnNYc1JfZEVNV1VUNEhmSXVVNnkyU09OZEF6TEdlcDdqdXR1eHZ4NGpfT1Rjd25fYTc2b9IB6AFBVV95cUxON245NUVMRV92dmNnalNBV05TMkY5Q0twTlZlNF9JaW80OFBSWXJudkFCYW5YQWJ0SGNUMGhxSlNNamNNSUl6dlFRVGxuZHdoN3M5VWZUX3lvazQ0RVB6QjZUUkcwcWwwOVZoWWNQZ0RwOV9udmtsRW9hdk1wUl82R056bGZBMmp5U1c5SWhNLTNjT0V2VExaWGYybzItTVRCb3VpMURIR2ZRLVpjUnE1ZHhVRnYyNVRERDI2LVJZbml4MXBwQk9Yb2RybThpVDZ5djlwSkpZb3NTYlZ5Q055S2dKTllFWG5t?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Noticias breves. 9 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-09T18:18:47.000Z",
@@ -5380,14 +5388,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-09T16:25:12.000Z",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNkFDdFhJLTJoVDVrRlZVd0NaRzc0SVlBUjdVWkhqZl9mMThJbHU2cGI1Wmc1dEZKUElscDBlYTBfUnhLOUR6RGRSeF9BdmFZbWVzeEJBaF9SbkI3N0tzT1FSSkNuZVBhV0s2SGJrVkJ2bVdaS3hXT0Y2MDhoV2VlclRWYjRDU2FYZ3BPSERKSzZUZzBXMElER1RRbzg3aDhfQW9CTjAwNkVQNjVjV2VmTzk2SjI5RGhHdWZBYlhueEZCcWgwMHhncTlhbF96SlFqNVhuMXRXMGtUVXpJbzFqUG5ZbzNqdTdOUDY4UU82VWpqaWJrdTY2REUzTzdwY2hLbWtF0gGIAkFVX3lxTFBUWnBMeEVETlVHMm5aRGVWWXAyRjhRVGRlUEFHYmlFN3c5MmF4WThMUF9QcWpoVjl2SHQxSVBrcDNlOVhGRHhYbENXNmpQUXZTNV82YVg3WVcwTldRSnFtanVSQzN3OGZFRmRDeklhdjNBTENaS3o3QWhNV1ZxU2ZhTnNGRE92Q2pHUENYeFltUC13OTBVc0ZaeklkUjdUMW1ZTEF1clNvbC1vRmdCUkNadUxXWlJmVzdjUkhDcVUyS3JqSGlqN1Vtb1AtQ2RLb1RReU1HcGNkSndzVG1rbF94bHpESGFCbVQtakxyMTNWMVNyMXdNTm5NeUFYVDQ1WUV2RjlRVy1mMQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Extremadura destina 12,6 millones al control de patologías animales con foco en tuberculosis y brucelosis",
-   "source": "Redacción Médica",
-   "date": "2026-12-09T15:57:04.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQkQ3Y3RFd19oQnpRQ3BqWGExTElEclV0QmhjNEMydmphYVRLOVlKdnRudzdWOV8zZHJTWHVNUHhfSXZOTWI2NWVuOWFBNkJxek1CbjA5OXJuelhiNmVEMEhiZVZFLURhTXdUQlJHbmhoTmlHb0ozR3VFX2JIWHh5RVlWVU4tXzY4TW9xUGdUcnBneng4TjEtZUhyMEtnZEVvT0FRSTJGU3RkMVcxWEFBdFRzLUJJRk9JNkxDMDdzdkNQeE8zZ3JuVTlfbko1dkpWRnF5ZVpiY2g5S08wOEc4UTZSdkw1cHV0M1VROXFtNXgzOGZtNWVj0gH8AUFVX3lxTE1tUEZPUmVGd3BGaDlIZjAwOEtpcDNFQ21La0gtVE9tdDg3QjlMUHNnWUl0S2lNZUN4QXBvZ1Q3ZDZkYUZtd3FCaFFTS3MxTmctNUVTZnNQWFVhMTBUdGRlVklPX1NSMFZKd2M0RVBPalFmc1lRVnNNUnZETzUxcHBsUjNtdGlTTHo4OXF1T25EcVhWMDR0RHctRHk2QUJXTlNWX2xtWmRtYWUwd2FXSXBuQ1A1TlNfWEhnZVBQcVdKQmtKTVZiYjQ4UkVzNi1xSHczMEJFV3lkQmFlaXc1N2Q4U1ZGN2dERm9WSWZxSUY1OFBIbnJKQUJ4Mzk1eQ?oc=5",
    "outlet": "Redacción Médica"
   },
   {
