@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:51:44.807Z",
+ "generated": "2026-12-10T01:40:46.799Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
@@ -240,6 +240,13 @@
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORkJOTUhxellPaVR2OGl3NU5PUjJVTjFMckQ4eHo3QVRWUVE0RHJhSkQzU2FjamEzT2JsNTJPSWxjby1PNXQ5YXVTai10N3lRNGRhRzBLUzZwSUtDVFV6bDRGUXdxTGJYOUhKa0JnVGRtZE02RUpsNlFqbmhmTm9RUHVhU2dSSm1LOURTalotTFBpR0xTa1lkMUQ4cFNwVzNBWHVFRlc0U0dKbkJiblJlNXZBRlNWTTk3VjVXLWVSclhfdThEZkcxOTBWU0hOR3J4SXNucVhIUzZRcllHR21TNnJHb1F0T2JTSmNXZ2o3M3JwQmt1bmRPdFBB0gH_AUFVX3lxTE5PSTEyWHdfbFg1bFR0UGhsb1daOF9hN2pqeWNnSi0zNEJHV0Vqai1KTllnVDFraHdlLVRfaE1RM25YUGM0VGE3Z0Vtb1hMcEZyUkh3RkgxYUllTE5GTWRfZ2U1RFVoQ3pnWVFLTkVRZXVJNDk2bW9yTkhGQmdNd3lPV3pSZkNUc1NkZGhVOGh1eXNfZXJhcjMxWExNTXZyQmo4amJhclk2MERmNFkzckUyOVV6ZW51OF9oejFkZ19nRTE0SFpoS3ZEY0NIdDJhcDBEbFM5RXo1LVBpamdrQmRJTlpBS0gyUFJ5akVSTHItcW53OXdxcFl2TDEydWplOA?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Online artificial intelligence applications in oncology practice: Exploration of performance, limitations, and safe use considerations.",
+    "source": "JNCI Cancer Spectr",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/jncics/pkag140"
+   },
+   {
     "kind": "ensayo",
     "title": "Establishing a Reference Framework for Outcomes After Machine-Preserved Liver Transplantation in Europe",
     "source": "ClinicalTrials.gov · NCT07585890 · recruiting",
@@ -336,13 +343,6 @@
     "source": "El Periódico de España",
     "date": "2026-12-04T16:08:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkgwYTl3Z0NhTFc0Q0paejBiZmFibGVGRDd0ckdmSEhBa09iSE1KZjQ4TFFqRHFwakNmVTZtZWtGRl9tanROTENseFNEUlo4TjdncE5Nc1Nnd1MtN0ZqWW13NFc2Y1JrYmdSRG9EV0NLOUZ1Z2VnakNydnNLTmZLT0JjY1BncTVQQlhF0gGLAUFVX3lxTFBIZDNnbV9lUHh2MHdGVzRDNDN2dDNaYzRtVERfcTUyLTNKd2trZTZaeXlETFk0RkZtOGUwcWZrQVRvaWhHal9nYTVLRmpoUTkyMXB6dDQ1dzRad3lQS1FxWTRqUy00ZDVtVWpYNXo1NUVmQ3paY2tTNWdGelNpbTRhRy1YZHpPV05KS0U?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Examining the Associations of Negative Symptoms with Shared and Disorder-Differentiating Genetic and Exposomic Liability: Findings from the EU-GEI Study.",
-    "source": "Eur Psychiatry",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1192/j.eurpsy.2026.12284"
    }
   ],
   "rycajal": [
@@ -352,6 +352,13 @@
     "source": "Economía Digital",
     "date": "2026-12-09T03:55:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSE84S3ZfMGMwT0RELW1ZMlU1dlVGRmlNUjRtaUpDby1DU2JhU1ZfeVFJQ2hHclAtZ0RiUTZlQ29mSWZwS18za3BORy1zc1RYWVV4eVNJTmI5eXQ1ODFnaVFhbkdiVE8zajhCdjhlLVN0M2cwblNzOG5QczBfUm9YVk54WTRhRGxHN2JzY2tXektSdFFYRERfZ1hOV1VXLWJMWF9Z0gGoAUFVX3lxTE1JWGpkOFRFZWs2bTEtTHJKRzBJWmY4NmNWVUJxVmxUVWlZZDF0S2ZKckFwdWpraDREclEzYWdITWVPUktDNWI5SzhiYzlPX1FydWVrZEdYcm5nQTVqWFc4UzctbTB6aVdTVklWX3paU3hKcDhOUlpweHJLcm50alN1X2hIZjF6MUFaZGowd0xrVTNjbXE2cUVLR3ZGdXVCbUpHQ0cwR0pXTQ?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial.",
+    "source": "J Clin Oncol",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1200/jco-26-01863"
    },
    {
     "kind": "ensayo",
@@ -450,13 +457,6 @@
     "source": "ClinicalTrials.gov · NCT04700072 · completed",
     "date": "2026-12-07",
     "url": "https://clinicaltrials.gov/study/NCT04700072"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue",
-    "source": "ClinicalTrials.gov · NCT06989437 · recruiting",
-    "date": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT06989437"
    }
   ],
   "clinico": [
@@ -711,6 +711,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Proteus-Like Profiles in Newly Diagnosed Prostate Cancer and Overlap With EAU and NCCN Risk Groups.",
+    "source": "Prostate",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1002/pros.70286"
+   },
+   {
+    "kind": "publicacion",
     "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
     "source": "Pulmonology",
     "date": "2026-12-09",
@@ -792,13 +799,6 @@
     "source": "ClinicalTrials.gov · NCT07365241 · recruiting",
     "date": "2026-12-07",
     "url": "https://clinicaltrials.gov/study/NCT07365241"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Puerta de Hierro de Majadahonda, premiado por detectar enfermedades raras mediante inteligencia artificial",
-    "source": "PozueloIN",
-    "date": "2026-12-06T10:06:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQm1pSjViVHBualVUd0lBS0lVOTFWbHVfdkduZGtoYXFjWWZjZUdyUWFyc2dKN0hMWVl4Nk5ncWZsV3FPd0ltSkwzOFFLSmtKMVFkeWkwYWNCTkNINEdrRDQtVnZOUGJtQUluX1oxUjhfQnV0TUZhZDQtRVFtb2xaTnRLd1hHYXJZb1p0aGpPOEs0UlVuNUtOSnMyekZSakJRUE00MEVtblN5ZmFIZ281dEZGdmg2bmhza3ZKS3RNa0JGcmx6THNKN1RVTHV1MElqWnRBLW5TVFItRzlXczJ3aQ?oc=5"
    }
   ],
   "princesa": [
@@ -2195,6 +2195,13 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdS0xbEN1RGcxU3pJTkRCaEtzcDNDcDVVQjFGeUdMczhSTHFFRDNNWjNzcWhBRkUyUkdOcjBKUTY4bDRSY1FqdUdxMXBNeU9VUVJjeldkbExvQ05fV1dic1JiVkJDUlhpYTRSbmt3MzNCeWFrOTZJVlBBWnZ3SUhFWGt2bkhCV05sWHVFTDQ1TVFJTWNhcVAwWW51cw?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report.",
+    "source": "Eur Heart J",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/eurheartj/ehag916"
+   },
+   {
     "kind": "ensayo",
     "title": "An Open-Label Study Comparing Glofitamab and Polatuzumab Vedotin + Rituximab, Cyclophosphamide, Doxorubicin, and Prednisone Versus Pola-R-CHP in Previously Untreated Patients With Large B-Cell Lymphoma",
     "source": "ClinicalTrials.gov · NCT06047080 · active not recruiting",
@@ -2658,6 +2665,13 @@
   ],
   "normon": [],
   "medtronic": [
+   {
+    "kind": "publicacion",
+    "title": "Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report.",
+    "source": "Eur Heart J",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/eurheartj/ehag916"
+   },
    {
     "kind": "publicacion",
     "title": "Outcomes of hysterectomy for benign gynecologic conditions using the Hugo robotic-assisted surgery system: a multicenter post-market study.",
@@ -3374,13 +3388,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3413,6 +3420,13 @@
     "source": "Telemadrid",
     "date": "2026-07-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
+    "source": "Gaceta Médica",
+    "date": "2026-02-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4088,10 +4102,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Inauguración del Centro Deportivo Seve Ballesteros de la Universidad Carlos III de Madrid – RFEG",
-    "source": "Real Federación Española de Golf",
-    "date": "2026-10-01T03:55:25.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmZpanhnQ2M0c2dvMFNaNzRwUTVaQ1lXdUpDYUp6NTFaV2czRGswQVR5OWFwTDRCTE1oRWpTTWM1MG5oT0ctMU1lX1c4a2ZfMzduNXNfRHhJRTE1RnNuaks5d0U4VHEzSW92Zk1vSEpUa25vUWtQNjVEZXBVNEFKUnZVbTdsMV85MkNZZWRLQ0dmd3FsTWJ6NXhUYy1YeHpJaHBLZU51SWszeXEyLXluVnVDTF9IRXM?oc=5"
+    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
+    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
+    "date": "2026-10-09T13:49:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5047,19 +5061,19 @@
    "outlet": "Redacción Médica"
   },
   {
+   "kind": "noticia",
+   "title": "Laura Caño, coordinadora general de la Secretaría de Humanización, Planificación y Calidad de Andalucía",
+   "source": "Redacción Médica",
+   "date": "2026-12-09T16:50:40.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaHRjYVYyaDY4R2tVRW5WbGJ0UWlHcTk5NWhxZ3BYQzZ0N0tpVXZhZmFNbkZ4Y3FaNXdlRUg3a1RsRkNYbGxiajZpOFpkUk9OZ2Yxa0RYX2JtdVZLMW1BS2V0SjZpQk15WUVEOURkMEEySGlHX2pvR2E2YWExdnoxbGhIdF9sTUVsM0ZobDVqdW5LN3k4cERoeWxJMENxbVA0SmdjWlpkSl9lNjItNjE5ZTVhMmZXWEIwMnhIVDFDcTY3MEpEVHpwek91VFJQUzJ6SW1TNktNZkUwZlZZeWtacTNqVXBFMXpuLUhiVmxxeUxxRTJHdm5zZjNmVlYwZ9IBgwJBVV95cUxNem5vUFhPSkJzd2hmTEVrWE81VUFfeEFYWGR5dTItVTFhdm1VckxubmZFNVdfR05ucUsxNUhORnFQa1FFQUpHUjdZY2pPNTJkWE5iaEktMnFiakZMckRXNGVjVWZKcEpNQzhqRkNLSTg4Q1dybXJUTlhWbWhhRDNqX09CdDI5Z2RoRUNPbXlkRE9aZW1LZlBZbHAwVGRLLTdfdWVxU3g2TzhYLVA3aEVVTWNwSlF1YjBDUllfREd2RUNhU3E2OFY1MVhPdXBrakI4U3hsWVFXWEtERWd1Ym9ZMFdBcEhSRUtqQjhyMm96bGFiZmpTbkRQMHBKSGM2VzAwblJV?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "La Junta aprueba el Plan Andaluz de Investigación e Innovación en Salud Pública",
    "source": "Redacción Médica",
    "date": "2026-12-09T16:42:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSEhoT2FpRjNmZUIxTmZoMFJfYTV4b0lSdUZZemk0cUt3UFpSMnJpM1JvWGVfRi1tREhPTGtLNGRqXzlPWUp0bUFuNGpTbXRUQnVfeGx6dkN3dlU5RWJ1VnM4NTQ0Z2dUbTZqZGZsZ0IyU19HODlzQzVvZFVRaFhLamt0NGpaTG4wWXNrWFdFWURmbUl4ODlOLUdrLVpyMXRnSkgwbGtlMlpSMmVZVURGRWlVb0YtSHIzOExjY1BSZUhtSmxYbFRKMlRoOVNFZnBDeG9sNzl2eEJqcnZIS094UkplTWNscFdz0gHuAUFVX3lxTFBCRW9ETDhIWmExUzBBbnNOSzlQRTBoYmU5eEJ1ekZHcnNkMTJNUzN2cFZiODI1eVdtV1VGYW9STlNMQUt1UGJjX0c3cW5sTnYtY2JMSUVuOVhEcFRXaTU2TmxfUy16RzNQUmhYMUM5NERZaXFwSDhRVzN4NVhnTVAzN2hhMWRpbUFzT2RYZ2JLcXQ3ZmoxVzRxdmpSaXoybURWWDRTRk5tdERzZFg1dHgwR3NybmQ5ZXpRWTRrbVVscnM3TEdXQklDVUpaWEN2b2xJN2RSODVCaFg3ZEJIM2swYmlRZW5ZVmlxLUZEaUE?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El Clínic utiliza la respuesta tumoral para reducir la quimioterapia en un tipo de cáncer de mama",
-   "source": "Redacción Médica",
-   "date": "2026-12-09T16:40:57.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcUZ4QTNzc0VhVjhTTmtmdGFpSnliZXM1bjZtRFJLNkV4WUxBR2hndWZ1aTJkUDhpRVZSMElncFdINDZjMHlSY3FZM0U4a3pEMUtqMFVlbEs0Q2lRZEVEZEUtdFhsckNwa09JaERGaE12bnlqbjZWMy1ja0hndFo1eGgzZ1IzejhnVkFxaEJTRzJtamN2VGlnOHdyMXJNUHFiRGJjNXh3Wm1hRDlCZGxpWm1LNVRlTXR6ckYxMkl4TElJVzBscnh4eXVPVDZ2Q2tlUHkxbXJBcmNRbmhWYUU3YjZGeVE5ZXpvVnFOOUpMR2JXaGNDdUtHSnVWMNIBgAJBVV95cUxQMm5fLXJZbmZuRVdvbGJRQ0V4NTRzSE85STR0eXk5QXFwZHdCU2RqTGhLQm9RcWVwWjVhZm5YaV9zRkRnLTltcF9wVXVXUjEwT2NpMlppNGNoc1IwZ1BHUHZ2eVJqR2kwVWxCZDVhdUlycjVaeDZzenhMandhdWNMa1FEeVJObHZuRlhuU1ZFMTEwMVZzaGMxb0hPY0JYaXVPb0lWM0FXQUZSenpwLThYZ0FPUG9ZM0VfZHdKSXo2Mjd0V01IbWxzYnNOcUVTTExLQ0QzQkg3bzhuU1p6ZExndmlpUUxwMmh5dzdoNUZSc05ZZmFEWFdtUS1FOWtBZFli?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5084,6 +5098,14 @@
    "source": "ConSalud",
    "date": "2026-12-09T14:39:53.000Z",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTlxQTJ1SUxUemFwT3o1OWVFd1kwNU9NMUZYS0dTZTJGWjZKNWxYazUtY0lUVWh2bVRJcnlGa0xNUXRyLTFzY0FjRURVbGNzYlRVSk9TTk5jbXZKNm5tX0pQNGplNElacWF0amxteWRqMWh6dWpBbjVpUnNoM1d2bF9TUFhIZWVKQkJ3bjFGUGZZM1JfQm5IdkN6c0lKdGNndHY4NWVyM2RXVjBVenhCQWpYTG9CbnZGbmlfQlRR?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Feijóo busca \"experiencia gestora\" para su Gobierno mientras mantiene abierta la incógnita de Sanidad",
+   "source": "ConSalud",
+   "date": "2026-12-09T13:30:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdlllRlNBWWZ2Z1pURHp6MklDUi1EUGtFYWRPNW9hSjhrM2VGRkZNRmFBUi03UFFXZ2RCZThaZkxsZEkxb1ZhWTcteHhwWk93WGlzZmVYZWJrV3pNc2ppV25uQ0YtZHZiUUJ5V2dfV1FYYXB5Um5Nd1U2MFdfNmVfNnRmVmVCYTZoS0JTVW9RZGU5WGp3NWJvRUJERWhLQ2QtYXp4eXJLb1VvYjMwQ1JrYlZOY2dMc3pCSUFLalFuZVFKN2pkN3RPZ19pWXVVZXVhTUFBaTJicklBQXNkQk83U0VYU3RKRlVJUEV5cVRCSkNrdms?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5133,14 +5155,6 @@
    "date": "2026-12-09T10:31:50.000Z",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajVUNk1ZeDZUQWFReXJlcmp5dDZzcTlLZFJLNGpSXzZ2NGNrek8zbTF5RHZnR2R1Y1ZEQy02dnNaY2xvLWtScFlfNVVySENFSE5lXzJoZnoyc1ZrTUIwZFNHel9iSUw1bEhaUXpvSWg0ZTFIc0QybDdwTXFyTlV0QWU0VUNrTVBuT19VQkZaMm5CS2lZTUdKSVFMa0hJTUpnVmUzNEtSd2Z0Ull2NnFtOGREWTI?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Hospital San Agustín reformará las habitaciones y baños de la Unidad de Hospitalización de Salud Mental",
-   "source": "ConSalud",
-   "date": "2026-12-09T10:13:34.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSGNaekVUaHJsMk43YzRCU1VReDA4MXVzRkJ4MmJ4ZHFPVHM2Ml80YTdnbW0wSXdLcElmZTZBVE5QSWlNaV9wdDVMOFVTc1VJaEZCWEstUVJmNlk3ck1YeDhlaGFRMHVZZ0U3OE1mU0JQYzRfY0x2dy1pUW1kcnZoUjRsTklISkRxWHNCYzNOdFgwSk9VaEg0UnBxc0RqbERJWHFTVnBNNmVEb2g4Tmxma1g0QXh3eWtneUJLVWM2aU1pR21xemtsMnRJbV91WEwwcXhyM2pQNkQ2U1ZQdFZ1SUhEYURrOFRtRGhR?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
