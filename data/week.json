@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:23:11.409Z",
+ "generated": "2026-12-10T08:11:46.560Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
@@ -119,13 +119,6 @@
   ],
   "doce": [
    {
-    "kind": "publicacion",
-    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR&lt;sup&gt;+&lt;/sup&gt;/HER2&lt;sup&gt;-&lt;/sup&gt; early breast cancer: the phase 2 RIBOLARIS trial.",
-    "source": "Nat Med",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1038/s41591-026-04804-w"
-   },
-   {
     "kind": "ensayo",
     "title": "A Clinical Trial to Test if an Investigational Combination Therapy With BNT326 and BNT327 is Safe and Potentially Beneficial for People With Advanced Non-small Cell Lung Cancer (NSCLC)",
     "source": "ClinicalTrials.gov · NCT07111520 · recruiting",
@@ -138,6 +131,13 @@
     "source": "ClinicalTrials.gov · NCT06935370 · recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06935370"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR&lt;sup&gt;+&lt;/sup&gt;/HER2&lt;sup&gt;-&lt;/sup&gt; early breast cancer: the phase 2 RIBOLARIS trial.",
+    "source": "Nat Med",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1038/s41591-026-04804-w"
    },
    {
     "kind": "publicacion",
@@ -240,13 +240,6 @@
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORkJOTUhxellPaVR2OGl3NU5PUjJVTjFMckQ4eHo3QVRWUVE0RHJhSkQzU2FjamEzT2JsNTJPSWxjby1PNXQ5YXVTai10N3lRNGRhRzBLUzZwSUtDVFV6bDRGUXdxTGJYOUhKa0JnVGRtZE02RUpsNlFqbmhmTm9RUHVhU2dSSm1LOURTalotTFBpR0xTa1lkMUQ4cFNwVzNBWHVFRlc0U0dKbkJiblJlNXZBRlNWTTk3VjVXLWVSclhfdThEZkcxOTBWU0hOR3J4SXNucVhIUzZRcllHR21TNnJHb1F0T2JTSmNXZ2o3M3JwQmt1bmRPdFBB0gH_AUFVX3lxTE5PSTEyWHdfbFg1bFR0UGhsb1daOF9hN2pqeWNnSi0zNEJHV0Vqai1KTllnVDFraHdlLVRfaE1RM25YUGM0VGE3Z0Vtb1hMcEZyUkh3RkgxYUllTE5GTWRfZ2U1RFVoQ3pnWVFLTkVRZXVJNDk2bW9yTkhGQmdNd3lPV3pSZkNUc1NkZGhVOGh1eXNfZXJhcjMxWExNTXZyQmo4amJhclk2MERmNFkzckUyOVV6ZW51OF9oejFkZ19nRTE0SFpoS3ZEY0NIdDJhcDBEbFM5RXo1LVBpamdrQmRJTlpBS0gyUFJ5akVSTHItcW53OXdxcFl2TDEydWplOA?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Online artificial intelligence applications in oncology practice: Exploration of performance, limitations, and safe use considerations.",
-    "source": "JNCI Cancer Spectr",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1093/jncics/pkag140"
-   },
-   {
     "kind": "ensayo",
     "title": "Establishing a Reference Framework for Outcomes After Machine-Preserved Liver Transplantation in Europe",
     "source": "ClinicalTrials.gov · NCT07585890 · recruiting",
@@ -259,6 +252,13 @@
     "source": "ClinicalTrials.gov · NCT06424288 · recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06424288"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Online artificial intelligence applications in oncology practice: Exploration of performance, limitations, and safe use considerations.",
+    "source": "JNCI Cancer Spectr",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/jncics/pkag140"
    },
    {
     "kind": "publicacion",
@@ -1687,6 +1687,13 @@
   "vithas": [
    {
     "kind": "noticia",
+    "title": "Unidad de Pie y Tobillo en Valencia: formación internacional",
+    "source": "Vithas",
+    "date": "2026-12-09T21:31:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWNvLXJHdWxyX0lSMXBVb1Y0VXZBaEU1eDdPNkcybjR0d0pCemNUQTRVNmVvb1RwNHc0cV9xT3FId1pNcTZNV0VnSHUzcllmUXFwbnA2c2o4NmlWMGVySFlMUTFxdWluOTY2RkJNUm1jb0QtNWRlcVZyeGNBQUM3TVowb0NDQnV5aXFBVFV1Vjl6TlR0ZDRFQ01B?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa: la transformación de un hospital histórico en Chamberí",
     "source": "chamberi30dias.es",
     "date": "2026-12-09T09:41:53.000Z",
@@ -1789,13 +1796,6 @@
     "source": "Vithas",
     "date": "2026-12-03T10:05:12.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHZvbGluanhzNVZycFlUOTZGWGVSV0gtZURka2tIWTlzZDBPekhJczNnTm9VWG02OGR1UmNKeWtRS1lRX0YtY3FKaV9MS3F4Wk1HV2hpdnhqR09zUS1aWms1N3F3aHhxbjdVcmZOTUhXVzlYNXNUYkxnVGphWTZCbjJsd3BiNDYyTEc0?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Hospital Vithas Valencia 9 de Octubre potencia una nueva técnica para estudiar el corazón durante el ejercicio",
-    "source": "Vithas",
-    "date": "2026-12-03T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYXZCQnlWaVB5UnRWZXdTLVRYS2kyVmJnTWhYcTB1VF9xWkdJZDZGVXZob1pJaFNfTEY1M1d1OHlEWW55VXd3cVRPLURGNGptXy03VnppaFViQWUyQXJZRVJ0b3FMQlRYTHR2eEJjMWJxVFNMZmdKckN3SjV2RzlzQUVVeHhVdl9Sc25vRzV0aFIwMlh2djN4TWYzMXJVMW41Q1Uyc3lHQ2k5YkZmN0dpaV9tTExFNkVtTHZidnRWMHJSblg5LVc4cGlqZ3doSmdmQ1pmcXA4bDhObUdlN3NTRzh6Q01ieU5vbW5qdjhZTE1Gb0ZF?oc=5"
    }
   ],
   "pfizer": [
@@ -3152,7 +3152,7 @@
    {
     "kind": "innovacion",
     "title": "La AEMPS autoriza el ensayo clínico del fármaco contra la ELA del CSIC: comenzará en abril",
-    "source": "madridinforma.es",
+    "source": "Madridinforma",
     "date": "2026-09-09T15:11:44.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHk3Yk1PTElfLWQ4MnBWTjFGMzZxTFUxdkRXdjdnOVE2RVlhV3doVW1qZHpZWDNmbjE1V3ZuLVlGdWd1ZXo0OExyTnhVSjloSFNqNVdIdWVMRjR1YW9Da0c2NHd1VTlraWNSeGpMajZ5NEhrOEE2M0gxVG9oeUVUeDZ1emtPeTVLQm50dDNBMEVPWGlsSkdmSy1JRWZhMllfdGpQRGU5eHQyU1VIRGFETFVBRWJCdw?oc=5"
    },
@@ -3444,10 +3444,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4536,6 +4536,13 @@
   ],
   "elmundo": [
    {
+    "kind": "noticia",
+    "title": "El virus nipah deja al menos cinco muertos en India, donde 500 personas han sido puestas en cuarentena",
+    "source": "El Mundo",
+    "date": "2026-12-10T07:02:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1adlU3WWFFZnY4VGVETWR5Wk9zX0plbi1OMlFvM2t3ODFuejgyejFMbXlNTGpfNHJZZlJsdnVmRkFMNmg0N0o3YXNVMVBFTXUwcjJaN1RaOUlfeVpBcUtoQkFrSjFQYXRKd3BvdW1lNlFfN0c4Z1h4ctIBeEFVX3lxTFA4M3NlLU5MMEpsSVNWVlRWY25xMU9sdzE5VHA2YndJU3JLQ1lBUFVqRXdWYllEVkNwNld6RkVHMGhaeTY1bFRPY3pXR0x1ZndCMGNrZkREanhMVTVBRXpIRUhBM1BtLThWMkVHeHctWG5pTHRxSDBUUQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Durek Verrett, ingresado de nuevo en el hospital: \"Descubrieron que mis intestinos no estaban donde deberían estar\"",
     "source": "El Mundo",
@@ -4639,13 +4646,6 @@
     "source": "El Mundo",
     "date": "2026-12-06T21:21:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mNVFCQWNMVE1CZUNzU2tRWUZsYmFxLTV6UjNJTWMteHVYeVRDT3YzSlBzV21BWmNOdU9SQW9qRk5JbG1VdXl3ZEpCYk1GcEFkSlVrSUhySnpLc05UYV8zdWJSNjJ5V2kzOGc1Z0VIcWVpeUtwdi01dNIBeEFVX3lxTFB6NmdXOVNaSG1JTVFCYnJTSkRqdXRDUGhmYjBQNXRhd2dXN1ZyYk85Y2QzM252ZnlYUm15VDRaUDgyZnQ1bTRkbG9WbElzaXBDQ3VnSEFVRWFXU25rVTJ2OU01dlRqOTJZYnZXMXB2V1Nwam5SV2dpRQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La denuncia del médico Ander Bernaola: \"Para millones de personas la pastilla se ha convertido en la única respuesta disponible\"",
-    "source": "El Mundo",
-    "date": "2026-12-06T21:21:11.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zd1Y4ZUtPbXp4NmZPT2VoTlFqU2xQNWxJaFRGcm1XMTliNlBSTXVscXFweUl0aHFtdmlLRExvV2E1N1o4RzJ5azBxOUxOdDRHbXAyV25wd1pOU3h5X09wbDhHZnRLN1ZIU3lUb0pFd0ROekMxUVpFWtIBeEFVX3lxTFA3aW9wT2JjaGZlVVN4N1VqbHdobUlsbU5GdDUwSTBvY1Q4ZTNKcDQtR1dIdEdtM0Q5SG43ZTFYWEQ4T01VUTNZcHc3ellCd04tRy1JMFQxbE85bGxNY0c1aHhkb3czclpTQURMTEdXUTFiM1pzSm9FWQ?oc=5"
    }
   ],
   "abc": [
@@ -5038,6 +5038,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Feijóo busca \"experiencia gestora\" para su Gobierno: ¿La sanidad, entre los perfiles técnicos de Feijóo?",
+   "source": "ConSalud",
+   "date": "2026-12-10T08:24:16.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVUwSExpUTJMRk4yb3VyLTFSTW0zMDJ1ckZYVEM4dlpab3FQbXA5NWJsT19iNTBOYjJFdC1sb01jbjlfOERaTjJBMmF2dF9rVDhyZVpDc2Q2MGcyYm1ieTVRaUNBamN6eDJqS1VhS1ZKcWFHZTQxblJEbUNLVVZwVnBNQlVFLVhtVzBsS0FjTEc3SS1xTV8tcTFkRUdQbG9oS25TS1VzZC1rN2VyQVhTcmhVQ0VOLWJ2SjdtS1lrV2dJYmVHN3ZvWHJpZXdkMlA5aUY3Mk1HSQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "La cronicidad pone a prueba la seguridad sanitaria: la OCDE advierte de los riesgos de una atención fragmentada",
    "source": "ConSalud",
    "date": "2026-12-10T06:00:02.000Z",
@@ -5118,6 +5126,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Noticias breves. 9 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-09T19:00:53.000Z",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GLTFCMzd3VnQtb0Rqa1hvX3YwcGMyVC1hNi1ham1FLWZYVGxMZmZGSFVEQTBPYzZSYjhqdGQydG5JdDBZckJDS2YxWE5QNlBNN05jTF9XbmlBMVM5cTMycjNPUFB4MW43c1BEYU4wRUhKVVpEVnc?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "El Clínico de Valencia inaugura su nuevo edificio: 96 millones, 230 camas y una nueva unidad de UCI",
    "source": "Redacción Médica",
    "date": "2026-12-09T17:57:01.000Z",
@@ -5173,14 +5189,6 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "noticia",
-   "title": "El Gobierno refuerza el Comité de Cuidados en Salud con una nueva estructura y mayores competencias",
-   "source": "ConSalud",
-   "date": "2026-12-09T14:45:42.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ0dKdEhkV2tvNjhENWJVSE84MjZOSXgwTXhESFZqNEhaMHQyWXBUTll6SWhqTEU1OUlQWFBFcGwyZzBUTDU2ZGtEZzUwN3I1emI2WUwweWt4eE1MX2FxQXpJU3p0MHZSOHRla2RJby14X3dVeTN0UkJ2Q3VWOW03cy1OSlVBWDhHM0Z1bmlMTlQ2MVptU3JPOUo2amVVTG9aMUV1cy0tYTZHd0lhUUtLMl9fV25MdWtpRTBUU1pUTWJ3WG9EbE83WW5LSnNBNC1mQUE2WWNtQmJpTDZYOHJvYVZvM3V3ZnBDNy1Lbw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "innovacion",
    "title": "El azúcar, adyuvante para vacunas contra el cáncer más eficientes",
    "source": "ConSalud",
@@ -5203,6 +5211,14 @@
    "date": "2026-12-09T12:56:21.000Z",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcEpMWmQxQmIycGlpTTlhc3hpa01qSnNTekhuZ2dtbURQalFZVGtVMU4wZW5VVWQwczFhS2lTQjYyd2VzLWdHMGZiRENqZWlqMmJocFFraU5oalpMU3lPZ3gyY0Z1YTNWT21MeVFMTDg3anp0YlpNU1NFM1IybG4ySm4yOA?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "El Hospital Ascires administra por primera vez en la Comunidad Valenciana el nuevo tratamiento para ralentizar el alzhéimer",
+   "source": "ConSalud",
+   "date": "2026-12-09T12:13:58.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYWw5aGdPVmpSdmhGUkhkUGNQVWpOQnQwZnZoRFBYNFQ2OXA3MDZ2T3JhNXZraWc2LTdRNV91Z05FVmFKQW9ZdUR0MTBoX0R2MzlGb2tVcmtfeGt3SEE4bzUxVFFHYzdNa0NGbE9YNjdONjVyU0RnVGM1TmtGbVV1TC1VdWdOY1Z4bDNiZFJOVmplSHpDdG92ckFLSlRrMUEzS1hvV2twVGMtNEpaa0lzMjZtZnRxZEZDTjVoQVJHbDZqUHpNbUhwSDRORENxRldvd2hFWnRYd25MekppLWwtWjFCdGxUdjdRMTdsUHJYZ3NON0IwakxxVFlEQ0hhOWZoOGVmMnRSOA?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5238,6 +5254,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Sycai archivos",
+   "source": "iSanidad",
+   "date": "2026-12-09T07:07:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CUnBjQ1U5QmNXSUpCVDFoY2Qxb3VXbnVzZHlYZS1qMU5zVW5WMHhwenRzbXo0MUNvOTRLc095MzRpUk1XNnFNSE9sakxNdw?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Redacción Médica, aún más líder sumando la audiencia en redes sociales: casi dos millones de visitantes en octubre",
    "source": "Redacción Médica",
    "date": "2026-12-09T04:05:00.000Z",
@@ -5251,30 +5275,6 @@
    "date": "2026-12-09T04:04:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEpNUi1rM3VMWGliZ2pHMUppQ2NIRy0yV2p6UXNacDM0aWpPeFdmR1AwYmxNX3BsaGhWclZGdmsyQk0xMWgyY3kzbFdLRHkxelpidkhjT25PcFBEd3F4VjNVSEZneFk4VVJnSkRXN3gxYUhqaDJnemlhYUp1RVFkcHRlb0pwZmh3emFOR3RPekNQRGZWampZRzBvQk01X2NnMzhCUUM4aVpVQl92SlZaLWNCdGNkekJIbW1VQjZn0gHDAUFVX3lxTFBUSmtSUmVtblVrTWJQTlFnSkNBX2stUmIxaGppNElFa05GVXQ2d3Q3T3A0ckk3Q2U4YzFDNWV0Q2JIYjRtWThEeVVuTEhPcWV1S0dPTDg0Q1NFZldySnJSU2l1VnpiUUtCTXMtWjRYNk9Vcm5lVXlNYnpvU2tDbmZqSXBKUWluN1JyTEpjZUxheTJwNU9aNlN6LWtjMjFKNjhLclZ2bjc2LVFqdVhRUnNYOTI1WWEzalR0MkVHOVJUTGdrSQ?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El 70% de los niños oncológicos arrastra secuelas: \"Cuesta que las compañías amplíen los ensayos a menores de 12 años\"",
-   "source": "iSanidad",
-   "date": "2026-12-08T11:02:50.000Z",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3BjdUw1c1RodnN2SUpnbXhvTy1hU2lyUkl2X1lOWTZyWnBXRzY1RlVXY3pLVERfRVBSdURQYl9ZeElmaDA0M3ZUbzVVMHB4ZmJfUjVzVXpQYk5Edl91UE1LUFgzaDlvTmF0TjhQOGdodTBYV243VndMZXRkd0hpUkdkMzdrYVVaSXFwZFIzYy1kYkFwM3FuaVVudUo0WkRLQkJ3OXd5V3NSd0w0cE1GNEo3STg2WlE?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La atención a las personas con ELA no puede depender del código postal",
-   "source": "iSanidad",
-   "date": "2026-12-08T11:02:50.000Z",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDNBQUsxLXN1LXl2VFd5N2lwdmZ4Z3RpX3V5RnNDT3lBM1YxOVRObE9BQ0VadnoyWXd6bjJtdEI3SWNHVkFfNTZ4a21kXzNycDhqYmU5RWdFa0VydXMzTko5b3J2VXhoRFMzT1hqV21OSHdnR0p6ckNJNUprLWZKaEc2RkV6S01ObzM4S01RdHg4d21WLVBoYnJCSmpVcUJo?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "¿Qué perfil busca Feijóo para Sanidad? Los cuatro consejeros que marcaron su etapa en Galicia",
-   "source": "ConSalud",
-   "date": "2026-12-08T10:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3JfSjZDcExyTVFxOGFIUWY3czJQTThxSE1KTUI5Qnp1eUtsYjExMms5c0F4eVd0UER5WGVwWFMwUlNsR2x3Wnhud2NIMERwZ1RDZFFrRlB6b0NoV0Zjc0kybU9aQkE3UUNRMU5fX3djTTd5NEVwc2hZbC0wUmdaZ0pYVnhjcFVTQmx2WDZlV2JuU2pXUDVCMkpnMXhqOVRhRU1DaExPTnFqYnBEUkU0cmZqN25hX09HelBORWt4SEh4Q29YVGVIWmlrNA?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
