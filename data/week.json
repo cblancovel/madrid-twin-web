@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T06:34:12.174Z",
+ "generated": "2026-12-10T07:23:11.409Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
@@ -710,20 +710,6 @@
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRDZVb2swVldqdzJYajJ2eDdvWTdOcFMzNnIxQTRIbEVFZ2ZEVl9TVDQ1VXZzVU54bzBBMlAybGxmZ3dtWng5R2FpcnlaXzVrVUpXWFoyVDBZN2lMdkhfS1FSaEVrYzJjZzd1QVF6cW5KNE1pcEl2ZGVWUGZfMDQ1R2pfWHBHemNGb0drelFNNDhINHdnOWZzN05NREZhZW82ZkdOc1BHZ3NnY2xMTGowZGluWXo0M1lJTURkaGxjcG1vUzBpY1dZZ1F0WjRIeE9neUhOdnBtelRKUDI4b2QtUDl4cGY?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Research Study on Whether Semaglutide Works in People With Non-alcoholic Steatohepatitis (NASH)",
-    "source": "ClinicalTrials.gov · NCT04822181 · active not recruiting",
-    "date": "2026-12-09",
-    "url": "https://clinicaltrials.gov/study/NCT04822181"
-   },
-   {
-    "kind": "ensayo",
-    "title": "LIVERAGE™ - Cirrhosis: A Study to Test Whether Survodutide Helps People With a Liver Disease Called NASH/MASH Who Have Cirrhosis",
-    "source": "ClinicalTrials.gov · NCT06632457 · recruiting",
-    "date": "2026-12-09",
-    "url": "https://clinicaltrials.gov/study/NCT06632457"
-   },
-   {
     "kind": "publicacion",
     "title": "Proteus-Like Profiles in Newly Diagnosed Prostate Cancer and Overlap With EAU and NCCN Risk Groups.",
     "source": "Prostate",
@@ -736,6 +722,20 @@
     "source": "Pulmonology",
     "date": "2026-12-09",
     "url": "https://doi.org/10.1080/25310429.2026.2764403"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Research Study on Whether Semaglutide Works in People With Non-alcoholic Steatohepatitis (NASH)",
+    "source": "ClinicalTrials.gov · NCT04822181 · active not recruiting",
+    "date": "2026-12-09",
+    "url": "https://clinicaltrials.gov/study/NCT04822181"
+   },
+   {
+    "kind": "ensayo",
+    "title": "LIVERAGE™ - Cirrhosis: A Study to Test Whether Survodutide Helps People With a Liver Disease Called NASH/MASH Who Have Cirrhosis",
+    "source": "ClinicalTrials.gov · NCT06632457 · recruiting",
+    "date": "2026-12-09",
+    "url": "https://clinicaltrials.gov/study/NCT06632457"
    },
    {
     "kind": "innovacion",
@@ -1031,18 +1031,18 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUh6U0otd2hSQks0RmRwakV5NEN2ZEkzUmpWTUF0R3NBcGI0Z0Y4UVkwMDZ6YkUtTFl3QlJRR255b3VvWkc1WTlDS1JlVVNjMnE5MkhWSnZ4d0pjdlkwYnhCTlR4d284czZsYkVPd0hxaFdiVFBqVGszNjh5QUVYWGQzMGlTQmtDVVZYblV2VzlxYlI5RHpQZnUybnRFcDdwbF9nVW5PNjgxRFV0SUVBTF83ckFNMU1hdFc3ZDNR?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "ALND vs ART in Positive Sentinel Node After Neoadjuvant Therapy in Breast Cancer",
-    "source": "ClinicalTrials.gov · NCT04889924 · recruiting",
-    "date": "2026-12-04",
-    "url": "https://clinicaltrials.gov/study/NCT04889924"
-   },
-   {
     "kind": "publicacion",
     "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
     "source": "Rev Endocr Metab Disord",
     "date": "2026-12-04",
     "url": "https://doi.org/10.1007/s11154-026-10108-8"
+   },
+   {
+    "kind": "ensayo",
+    "title": "ALND vs ART in Positive Sentinel Node After Neoadjuvant Therapy in Breast Cancer",
+    "source": "ClinicalTrials.gov · NCT04889924 · recruiting",
+    "date": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT04889924"
    },
    {
     "kind": "ensayo",
@@ -1133,6 +1133,13 @@
   ],
   "ileonor": [
    {
+    "kind": "publicacion",
+    "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
+    "source": "Pulmonology",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1080/25310429.2026.2764403"
+   },
+   {
     "kind": "ensayo",
     "title": "EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease",
     "source": "ClinicalTrials.gov · NCT07064473 · recruiting",
@@ -1145,13 +1152,6 @@
     "source": "ClinicalTrials.gov · NCT06238622 · active not recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06238622"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
-    "source": "Pulmonology",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1080/25310429.2026.2764403"
    },
    {
     "kind": "ensayo",
@@ -1282,18 +1282,18 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnM5NEhxY05pc1luODZUaW9VdHlzOUVwWXlDVkxIUU1hYlAxaEhSelZwUUprakV0dUlGR3VZcEVxTmR4bW1JTzBhbzQ5RTlKTW52bTdJaENIVFAxR2RlSS1XLVVmQnJRWW02QmlEUDJja2lTeWZYZzNMTVVLVnNkSnp5Ulo5U1hzVVZra0ZkUVQ2U2M3eGotRkxITGFDQmVYWGNacHd0VS1rSjZwcVQ0a003VDJJSG5RWXhZN050Q0tBM3Rv0gHKAUFVX3lxTE82WjRlbm1KcW5nOUVLRUlBWXBpd3RSVXdWZElTaVp2bjdmdGh2SG1pWlRQRmRoYVhrV3ktQi1RdHpBTXJVeTM5Rkh4UWxJWEhneXRRSllIVzR0bWN1VkVnbjVKOHExTXdWUjk0TG1KbDBrMzh5SkFvMWFEV0FabWRoV1NHb0Qzem4zTnJsUWlZdTdrMUwxWEQ2dnpGUEs2UmpPOEhLem5BMTdROERYcTZNalhrSkdZX1NFYzVtVThMS1BWQlI1X2Jaamc?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Efficacy, Safety, and Pharmacokinetics of Tirzepatide (LY3298176) Once Weekly Versus Placebo in Pediatric Participants 6 to Less Than 12 Years of Age Who Have Obesity (ADVANCE-SURMOUNT-KIDS)",
-    "source": "ClinicalTrials.gov · NCT07817875 · recruiting",
-    "date": "2026-12-04",
-    "url": "https://clinicaltrials.gov/study/NCT07817875"
-   },
-   {
     "kind": "publicacion",
     "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
     "source": "Neuro Oncol",
     "date": "2026-12-04",
     "url": "https://doi.org/10.1093/neuonc/noag293"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Efficacy, Safety, and Pharmacokinetics of Tirzepatide (LY3298176) Once Weekly Versus Placebo in Pediatric Participants 6 to Less Than 12 Years of Age Who Have Obesity (ADVANCE-SURMOUNT-KIDS)",
+    "source": "ClinicalTrials.gov · NCT07817875 · recruiting",
+    "date": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT07817875"
    },
    {
     "kind": "ensayo",
@@ -3151,6 +3151,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "La AEMPS autoriza el ensayo clínico del fármaco contra la ELA del CSIC: comenzará en abril",
+    "source": "madridinforma.es",
+    "date": "2026-09-09T15:11:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHk3Yk1PTElfLWQ4MnBWTjFGMzZxTFUxdkRXdjdnOVE2RVlhV3doVW1qZHpZWDNmbjE1V3ZuLVlGdWd1ZXo0OExyTnhVSjloSFNqNVdIdWVMRjR1YW9Da0c2NHd1VTlraWNSeGpMajZ5NEhrOEE2M0gxVG9oeUVUeDZ1emtPeTVLQm50dDNBMEVPWGlsSkdmSy1JRWZhMllfdGpQRGU5eHQyU1VIRGFETFVBRWJCdw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "ISGlobal y el CSIC firman un acuerdo para impulsar la investigación en salud global",
     "source": "Instituto de Salud Global de Barcelona",
     "date": "2026-04-09T07:00:00.000Z",
@@ -3162,13 +3169,6 @@
     "source": "Servimedia",
     "date": "2026-03-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzFCdEN0d1VSWG5TQ3lQcHdrR29lTEhpalhYSFo2RjVTZFU5MzdhU3g5YjFlc0phQ1kwV3RTM21ldS1SOU5pX1pnLUg2YkZMcVF5R1hoemxheEY5ZWo5b3FfeDkwa0E2RUJtQlBpajVxV2NKYk5ZSFJtRDk3a09QUWRiYVlGN3V2VWtDSEVDXzFLQ0REZWxuZGtBcllkczBpOHVyT3hueVk?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Aemps autoriza el ensayo clínico de un potencial fármaco contra la ELA descubierto en el CSIC",
-    "source": "iSanidad",
-    "date": "2026-03-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdndlhHRWVpREF2OHUwRmo4R29yajZRN2ZPbDBLTWpPVFpNT205RjhscTRGbVBsblZzT2xndV9WS3ByekotLXQtalY4WkRWTXJoTmFmRFpFX0pXdlJLYkF0NkJCaEVSOFNHX0pkdVc5VFJHV0d2bXpsODZObkZ6UHJGaEZzdG9mZ01SV2VNUEZwR3RZNnhNWFZQWXNIZk1hRkVMUFRGcy11NGhMTUNVR0VRZnVUY2xscmFfajhWbGpHWWM?oc=5"
    }
   ],
   "sanidad": [
@@ -3437,13 +3437,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3476,6 +3469,13 @@
     "source": "Telemadrid",
     "date": "2026-07-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
+    "source": "Gaceta Médica",
+    "date": "2026-02-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4308,6 +4308,13 @@
   ],
   "uah": [
    {
+    "kind": "noticia",
+    "title": "Un proyecto científico rescata el legado intelectual de la Universidad de Alcalá que cambió el mundo hace 500 años",
+    "source": "elDiario.es",
+    "date": "2026-12-10T07:23:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcmo1R0Y1Z3hJMlZsV2VpSWlRcU11SlBNU29YSWVUVlUxRHhsY1JnRE5CNDdXTUhWUW1yTG1LYlVKMG9ZaTZlcDZTVFoxTDJwcWNGN2JSR2ZOVURCMHN1amhwNWJ5Yl82Q3FTQTlpOHlLTWlCeEpqQWFhVjB5VHFuSXVjRFExbTFXZVhrenNDejV2eVZtTklGLVRiNGtBVkl4VG1vYXN4eVFaUFdqUEQxQUR6dVZuMHV0WENEVk1NWDlmYnFaX2VsX0dJTjdwZTZqQW5HUlhWZlhqSkhjXzR1enV2X1c1V29UMW03c19tQzDSAfYBQVVfeXFMTmZ4RGQyNFNIREdfOF9lUXkzb3k4ekVMZnZjRE9LMTdrRUl4Vm14MkZXNmV2WHdHcFlTMjNOSXRpRERtb2dRLXNOdWNRZ084V181V3d4TkdIckxYenFOMWE0TXFvR1NpRzdNc2ZwdVZnS2JxN09tYUJmaDlfYjZfUUdNYTVzX3BXTE9MMXVsLURXcHF6b3FuNWE3V0VLYzU1SHBDbkcxYXNibGtnVUpQWElONkNFeDlSQ2ptVHZiRmxtaUt5bHJSQWloblVqY2cxVS1RbkZsanhSTTRWSDhla01jb2dhX2xId2E5d2RCV3RrUnJ0YXlB?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Machine learning methods for classifying tridactyl dinosaur tracks: integrating image and morphometric data.",
     "source": "R Soc Open Sci",
@@ -4365,13 +4372,6 @@
    },
    {
     "kind": "noticia",
-    "title": "La Universidad de Alcalá y la Universidad de Castilla-La Mancha inauguran en Sigüenza el VI Congreso R",
-    "source": "Portal de Comunicación UAH",
-    "date": "2026-11-20T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1FGZ2dIU3FIdmJYTDhmeUJYcHE4Q19fX2hTa3FGTEFxRGlKMWdKdGFHSzlSM05mSGI0WUl5d3NqcXFFWFdsenZDaW42RUpzRE1ZRWtZRjU5ckp0bGM2QTNfUEQ4RUJ3N1Q1VXJYSXU4U29xOThzT1Iyd1FyT3MzUlJsdUhqRVg3MVl2WkNWZXJPdWFiM3I4ZkhtMVF3TDgxT3BwM0hPUjlWZWhTYWNzbFl6R1c5NVBvUlZmQ3lvaWVjQWdKN1N5R0VmZXEzQUFkenBiNk9WdFptaFZTdC1YX21iM0l4WDdlQ2lUV1EwREdxNnRfcWpz?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "La Universidad de Alcalá presenta una nueva edición de la Semana de la Ciencia",
     "source": "Cadena SER",
     "date": "2026-11-16T08:00:00.000Z",
@@ -4425,7 +4425,7 @@
     "kind": "innovacion",
     "title": "El Senado aprueba la reforma a los seguros de gastos médicos con concesiones para las aseguradoras",
     "source": "EL PAÍS",
-    "date": "2026-12-10T04:22:29.000Z",
+    "date": "2026-12-10T00:00:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkJEazFPdDVyZ1FxQmt3TGIwUWJ1SjU1SHcyaEpGSElQUmN5cWlhRDZBUXNKZEJ3TmJmNFd3Wk5lb2Via2hDV00yY0VsLUVNVkVLTVZTUnRUajJqSXJJdXVnd3pxaFBmNkVpLXlvRG44eGhJSkRld3N2MTQ3em82WkcxOHlaWTI3X3pKV0w0dlZhMDhJazJZWHNLbGRnaHFHQXpqOU5fMVRvdHVlNXZId3Q4U1dlTGxWYnB5ZnN6aldhSFXSAdcBQVVfeXFMTWlMZnRoQ19KeTZ4VEVNSWNLdkktdnJoOS1JTjBEelAySXNUX2dOUW8zbTJZNXN2bHNWQXlfYkh1dG5OVXBoakhuMFJOZHVlSEI2V0h3X1FsOWNYelB5X21WV3NCS0lTc3ZDaGQ5a2lzVExDdFBOdklZTGh1alppbmpFY1BLOWVZaUw0cW00OEJsWkg3ZDNMXzNnM2RwVnpidlBVLTgzT2hmNC04QV9VLTZiLUowRzdzUktJdDZkc0xQeTNPcVhLU2VjcGNQV3Zfc0VfZFFCOGs?oc=5"
    },
    {
@@ -4879,6 +4879,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "Estiramientos, el error que cometen muchos corredores",
+    "source": "EFE Salud",
+    "date": "2026-12-10T07:17:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tNVNKaG5YV0ZIT2JjWFdoSC10WldvY2RXLWhGZ3QxSUY3dTNOOHBIYW43Y254akN1ck5YTnF1VkRyYWlkZE1wX0J4NkxIOXVCR2tGWlB0a3JfT21Qb2E3c0MtOFRuU1Nob2x2dmRGczdRckN1UVFR?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Vivir sin luz natural: cómo afecta la iluminación del hogar a nuestra salud mental",
     "source": "EFE Salud",
     "date": "2026-12-10T06:17:47.000Z",
@@ -4981,13 +4988,6 @@
     "source": "EFE - Agencia de noticias",
     "date": "2026-12-04T13:04:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXZYamVmLUZSNkIwdF9Ua1pyWEsxXzBiZVNpU19IclFROFY4WGRfMlBUM0Rnd19lY19xeVpxa281eHpDOThOcGdfaUg2WmZCVXM5eWIwU05JZ2tETFBlc1RtNzhrWEZ3U2JTVHhKTGZyMUJ6NWlBakRjWXZCZ0YtejBkVExhSUlK?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Audiencia avala encargar la investigación del caso Andic a la unidad de mossos pero pone coto a sus deducciones",
-    "source": "EFE - Agencia de noticias",
-    "date": "2026-12-04T12:49:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVlQ4b1RVTVNhY3dJYXhtN3o2QnVhcm92UHlPbkg2V0tpR2xYOUJ3X2k2Ym50YnhQUTVxSE5HV1Bva2FuR2Z0QXMxbzFuVUNNT2I2eHBKZ0k0dlFGS0FXbTlWYW1fcWJ4SExZZnA1MlhyWERFTW13R01qTEFjd0F6V1RIMHlpeDRsWGVtQ1hHaGVDVkJZdjZCTnY3RmFPbFE?oc=5"
    }
   ],
   "diariomedico": [
@@ -5206,14 +5206,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La Federación ASEM publica un Libro Blanco para mejorar la atención a las personas con enfermedades neuromusculares",
-   "source": "ConSalud",
-   "date": "2026-12-09T12:52:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaDJpLVJMMEFXREJTQzAtVV85cFlURC1hSHJMY3VVbkMyc2M4bWdVeGZ3TGgwa1g3Mjc2VWJNdUg4RkZHX01TbThVb0duNXF0dE5tUE1jZmpneWE0OExGUXVwWjYzQWhXb1paMlI3SmkxZmVjVWZtLTR6cVVLcFRjMk9lMXB3VlR5VFR6ckNGOFZ3c2RuWHVFbEdteEY1ampJZW9QNE9LNU5fT1JiSlIwb3h5cU5yUFJCM05rTC1DRGRWN0ZMLWVxSmxRZ241N0ZtUE1RcTRVdHkyUUJSaXdIUWR5WkhXZw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Investigan el papel del envejecimiento prematuro en el cáncer colorrectal antes de los 50 años",
    "source": "Gaceta Médica",
    "date": "2026-12-09T11:15:52.000Z",
@@ -5275,6 +5267,14 @@
    "date": "2026-12-08T11:02:50.000Z",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDNBQUsxLXN1LXl2VFd5N2lwdmZ4Z3RpX3V5RnNDT3lBM1YxOVRObE9BQ0VadnoyWXd6bjJtdEI3SWNHVkFfNTZ4a21kXzNycDhqYmU5RWdFa0VydXMzTko5b3J2VXhoRFMzT1hqV21OSHdnR0p6ckNJNUprLWZKaEc2RkV6S01ObzM4S01RdHg4d21WLVBoYnJCSmpVcUJo?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "¿Qué perfil busca Feijóo para Sanidad? Los cuatro consejeros que marcaron su etapa en Galicia",
+   "source": "ConSalud",
+   "date": "2026-12-08T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3JfSjZDcExyTVFxOGFIUWY3czJQTThxSE1KTUI5Qnp1eUtsYjExMms5c0F4eVd0UER5WGVwWFMwUlNsR2x3Wnhud2NIMERwZ1RDZFFrRlB6b0NoV0Zjc0kybU9aQkE3UUNRMU5fX3djTTd5NEVwc2hZbC0wUmdaZ0pYVnhjcFVTQmx2WDZlV2JuU2pXUDVCMkpnMXhqOVRhRU1DaExPTnFqYnBEUkU0cmZqN25hX09HelBORWt4SEh4Q29YVGVIWmlrNA?oc=5",
+   "outlet": "ConSalud"
   }
  ]
 }
