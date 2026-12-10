@@ -1,9 +1,23 @@
 {
- "generated": "2026-12-10T11:27:32.811Z",
+ "generated": "2026-12-10T12:16:26.035Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "publicacion",
+    "title": "Clinical, psychosocial, existential, and relational patient-reported outcomes in advanced cancer: results from 1,198 patients in the prospective NEOetic-SEOM study.",
+    "source": "Clin Transl Oncol",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1007/s12094-026-04602-3"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical and molecular characterization of 17 patients with acrodysostosis and genotype-phenotype correlations.",
+    "source": "Hum Genet",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1007/s00439-026-02891-w"
+   },
    {
     "kind": "ensayo",
     "title": "A Study to Test Whether Vicadrostat (BI 690517) in Combination With Empagliflozin Helps People With Heart Failure and a Weak Pumping Function of the Left Side of the Heart",
@@ -101,23 +115,23 @@
     "source": "Intern Emerg Med",
     "date": "2026-12-05",
     "url": "https://doi.org/10.1007/s11739-026-04615-4"
-   },
-   {
-    "kind": "noticia",
-    "title": "El hospital público de Móstoles, segundo mejor de España en atención a la fractura de cadera",
-    "source": "Móstoles Diario",
-    "date": "2026-12-04T17:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGdLaHBCXzA4OW5jbEVWMW1ReDdmVXUwRkpRS0ctcGUwLXprck1NZnpjX082WEVobVpLMmJUekNMdjdKMHhidmRsRFNBcjU5a0tHcmtPemMxWlZGUl9oamViRWdIWW5icGMtcTFiRU0ybmZYU1VKVkp3ckVqUUdkTkZxNEhVckdLVGZBTl9YNG1ncERvTTU0NkFiRElSWGJmXzJjQkVyWmpKWlZfa2ZQN2VUVmxrVWFIalh3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital público La Paz pone en marcha una red de profesionales para impulsar la salud planetaria",
-    "source": "CGCOM",
-    "date": "2026-12-04T12:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTERsQTVVZzc1VzliakpyRVBZNDFmd2p1SzAzZkJVVU44THVrckZqUkhISFhJTnJVY2VvSW1EdERndk9wSl9Vb3pXbWctRzNSMF9qWVg2RnhPQnFkMFB5MWFPNHdvVEUxRnBtNnFSR0FvRndodzVkZWhVWUU3SjFKejVXZ0RWdXY2ckJPMzQtTy01SV83dFpham9lRW9kV0NMbFNkcXluQjYyRkpWZ0tIejdCQ3ZlRGdIeW1v?oc=5"
    }
   ],
   "doce": [
+   {
+    "kind": "publicacion",
+    "title": "Refining risk in multiple myeloma: Integration of the consensus genomic system and conventional risk models.",
+    "source": "Leukemia",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1038/s41375-026-03201-z"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Risk Factors for Infective Endocarditis Following Transcatheter Pulmonary Valve Implantation: Insights From the ENDOCPULM International Registry.",
+    "source": "Circ Cardiovasc Interv",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1161/circinterventions.125.016297"
+   },
    {
     "kind": "publicacion",
     "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR&lt;sup&gt;+&lt;/sup&gt;/HER2&lt;sup&gt;-&lt;/sup&gt; early breast cancer: the phase 2 RIBOLARIS trial.",
@@ -152,6 +166,13 @@
     "source": "Cuadernos de Seguridad",
     "date": "2026-12-08T06:17:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oOFhtWDhaRVVPTVJmOVhpcFhXN2xWNXYwVnEwT3JKMnZlbmFBVlUzT0FhTV9VZ285aldCWE1fczVfNV93QThFM0tUVlYtNU56aXM1b00xUGtOd3JWejhQUjJGbW10TkhidlFrb1o2VQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello",
+    "source": "Farmacosalud",
+    "date": "2026-12-08T04:57:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5"
    },
    {
     "kind": "publicacion",
@@ -208,27 +229,6 @@
     "source": "ClinicalTrials.gov · NCT04728893 · recruiting",
     "date": "2026-12-07",
     "url": "https://clinicaltrials.gov/study/NCT04728893"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Evaluate Adverse Events and Change in Disease Activity of Intravenous ABBV-706 Versus Standard of Care in Adult Participants With Relapsed/Refractory Small Cell Lung Cancer",
-    "source": "ClinicalTrials.gov · NCT07365241 · recruiting",
-    "date": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT07365241"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Further delineation of snRNA neurodevelopmental disorders: novel genetic contributors and refined phenotypic characterization.",
-    "source": "Eur J Hum Genet",
-    "date": "2026-12-05",
-    "url": "https://doi.org/10.1038/s41431-026-02272-x"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Interaction between gestational age and type of painful procedure in the assessment of neonatal pain: A multicenter study.",
-    "source": "An Pediatr (Engl Ed)",
-    "date": "2026-12-05",
-    "url": "https://doi.org/10.1016/j.anpede.2026.504421"
    }
   ],
   "gmaranon": [
@@ -355,6 +355,20 @@
    },
    {
     "kind": "publicacion",
+    "title": "Beyond Formulas: Optical Determinants of Intraocular Lens Power Calculation in Refractive Lens Surgery.",
+    "source": "Arch Soc Esp Oftalmol (Engl Ed)",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1016/j.oftale.2026.502631"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Risk Factors for Infective Endocarditis Following Transcatheter Pulmonary Valve Implantation: Insights From the ENDOCPULM International Registry.",
+    "source": "Circ Cardiovasc Interv",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1161/circinterventions.125.016297"
+   },
+   {
+    "kind": "publicacion",
     "title": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial.",
     "source": "J Clin Oncol",
     "date": "2026-12-09",
@@ -443,20 +457,6 @@
     "source": "J Affect Disord",
     "date": "2026-12-07",
     "url": "https://doi.org/10.1016/j.jad.2026.122832"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Olaparib plus bevacizumab first-line maintenance in advanced ovarian cancer: subgroup analysis of updated progression-free survival and final overall survival in PAOLA-1.",
-    "source": "ESMO Open",
-    "date": "2026-12-07",
-    "url": "https://doi.org/10.1016/j.esmoop.2026.108666"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Substudy 02D: Safety and Efficacy of Pembrolizumab in Combination With Investigational Agents or Pembrolizumab Alone in Participants With Melanoma Brain Metastasis (MK-3475-02D/KEYMAKER-U02)",
-    "source": "ClinicalTrials.gov · NCT04700072 · completed",
-    "date": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT04700072"
    }
   ],
   "clinico": [
@@ -603,6 +603,13 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQckJLdExXOXIwNjAweUJjVlI4aUltRW1ISzJFZWdNTjFITmN2VmNrRllGZkZVOEswWmx3a2VWX3dSWWFKOHh3dEdtY1JtMF85elRjRm1sVHZZSGc3blg3dldfbzgxUFRlbE1PZHZtS3QyVk1IUjJwVWhVMzgzZWwtbGN6NTdSNzQ4dU05ZklvanBaemZ4c1lPbDZjc1hSbUEzMDVEbGM5bw?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Efficacy of phosphate-free preservative-free hypertonic saline solution (5%) for corneal edema following phacoemulsification.",
+    "source": "Arch Soc Esp Oftalmol (Engl Ed)",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1016/j.oftale.2026.502695"
+   },
+   {
     "kind": "ensayo",
     "title": "Beamion LUNG-3: Adjuvant Zongertinib vs Standard Treatment in People With Completely Resected Stage II-IIIB NSCLC Harboring Activating HER2 TKD Mutations",
     "source": "ClinicalTrials.gov · NCT07195695 · recruiting",
@@ -678,13 +685,6 @@
     "source": "Br J Cancer",
     "date": "2026-12-06",
     "url": "https://doi.org/10.1038/s41416-026-03674-w"
-   },
-   {
-    "kind": "noticia",
-    "title": "Doce hospitales de Madrid se suman a la Semana de la Ciencia",
-    "source": "Madrid Actual",
-    "date": "2026-12-05T10:18:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTTFkbHVnTFBvLWNFZmNQZERMbjYyX0M4UVlGSmtVakthallXdmxkYnpJd1lCRWkwZ3VtdXQtdGRrZ1pQckREVDZ0cUp4a1BIeHNXMVlZeU9TU1ViVEVwY21fbWxSZkM1NXhheUE1TFR5UE1mM3pvWnU4RkZja0ZyeGpZUEFiSlIxSkhoNHNscEoxV21lUnM4YXQyVlpneVVka0MwNDJYOUNUbGhteHRIWjB0MWZkQm1QNVZqNjZqMmZ1RFl0UXllUTdoRHVmX3A5bVJyR1VkSUVRQQ?oc=5"
    }
   ],
   "phierro": [
@@ -803,6 +803,13 @@
   ],
   "princesa": [
    {
+    "kind": "publicacion",
+    "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
+    "source": "Am J Respir Crit Care Med",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/ajrccm/aamag664"
+   },
+   {
     "kind": "ensayo",
     "title": "EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease",
     "source": "ClinicalTrials.gov · NCT07064473 · recruiting",
@@ -906,16 +913,16 @@
     "source": "Aliment Pharmacol Ther",
     "date": "2026-12-04",
     "url": "https://doi.org/10.1111/apt.71128"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Pharmacokinetics and Safety of Rupatadine in Participants With Renal Impairment Compared to Control Participants",
-    "source": "ClinicalTrials.gov · NCT06708520 · completed",
-    "date": "2026-12-04",
-    "url": "https://clinicaltrials.gov/study/NCT06708520"
    }
   ],
   "getafe": [
+   {
+    "kind": "publicacion",
+    "title": "Vascularized Denervated Muscle Targets for Bionic Reconstruction After Pan-Brachial Plexus Injury: A Cadaveric Technical Feasibility Study.",
+    "source": "Clin Anat",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1002/ca.70261"
+   },
    {
     "kind": "noticia",
     "title": "El Hospital de Getafe licita equipos de ablación por 544.500 €",
@@ -1082,6 +1089,13 @@
     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUHpmSlVXckR6UHpCQkkxczVfazZXRTlxVU5CWlVwX2JJU2ZnNkE5S2RlYkl5bW1LUERYRTBJYXNWd1hqZVl1cEw5bmgtR3B0NE1FQkx5X1hLN093U2J6cDVJeVRVNXRQUGs2OEdhVjY1dmZMRHd6OWFxdnQyX3dySmFxT0FQT0J1RlRwMmY4WUcxeWxaRTY4Z2h2djV3Tk5KQ3EwbFJEczBJdUpSekljYmlzNDdweTd3Vk9ORERwTmZIbUg1OHdqamltVGViei1nUm1rdHk1LVptd1RIUUI2bjhnajNDdW9SWmxxUWtuZFA1TWJrTFFCMGRITlZhTFHSAYQCQVVfeXFMT3lBY0tNSnVCRUlOS0lxNUlhd3BkZjdKdncxLUdtM2VLWUVNR1AxcXVQNTB3SVBKZVloMExkZDBKQkk4Q1NEdVdCUzAwZUNoRmNYbjloU29IMmROaHUtdmRPV2FpRFlvdzJuaXNiakJaUzVGcmJPNHVOaXhFWGZsN1R5RGFZaUMzb2lsYXhiMWRmTkE5UlJ3RjM3WUZiREZIQWt3el8xOWVIS3h5Sk1aVEVGY1B3LU8xclpYVGJxWlQyYTI1OGx0Mk5oanNiam1HRVlwODIyVHdmMk1pZGN2RWU2UGQwbjlmX3lwRTk2RXF4R25zdnN1a0Noazc0RGpRQWM0YVA?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Dos acróbatas heridos en Fuenlabrada tras caer desde cuatro metros durante una función de Miscelánea",
+    "source": "Fuenlabrada Noticias",
+    "date": "2026-12-07T20:38:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTnJ0NDBPZ2ZjM3JObUN5ZkZiX1BHZG5ISVFQRFhpb3Rrd3ZSQXBGMmlYUDVPRkQ3VHhxWHZZZ09IQzNFcy1TNnFFMGFjZGQyeG05V3FTamdPd0QyczloMlR4N0xIbEZMdUM2Z0NXb0NnbkxDc2NSY05UNlp3djctMjltRUlIUGg2MnllSEhyMDRhbHBqY3FxSlNpdko5ZXZzc2ZiLVROYWRtVFJsUFM4elIzSm9IQXlSUnJJSy1RSDRva2llVTNYR0RWWXo3bnEyNzZRX205dTFSbGFwMUHSAeMBQVVfeXFMT3F4U3RZUFlDNWE0SlBUQkFqZDZlYmQ1ZFBBUUtsa1RTWFJZTGc4LXhtSzlQVWZvak9HZTlIY2JYNlloSTRONDVsdUtPbHF2ZWUyZC1Gb05YYUI0RmEtUUlyT28zSXNobUN5TktCbUhJdFllaVY3blVBMFlvZnVCN1o0NXhKNlEzNk9zM1ZWb2lwR1RnWG5rY0ZIa2tMaWtEWld6amlrR0xKZ3h3TFBjRmU2SDhQYjE5MGVZLUowOEdkWXdvMmIxS2dDaC1adXlSbmhhYW1UOXdyQ1BVZ2RsUEFXUmc?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Assess Change in Functioning and Health Related Quality of Life in Adult Participants With Chronic Lymphocytic Leukemia (CLL) Receiving Oral Treatments in Routine Clinical Practice in Spain",
     "source": "ClinicalTrials.gov · NCT06125795 · completed",
@@ -1146,6 +1160,13 @@
    }
   ],
   "ileonor": [
+   {
+    "kind": "publicacion",
+    "title": "Clinical, psychosocial, existential, and relational patient-reported outcomes in advanced cancer: results from 1,198 patients in the prospective NEOetic-SEOM study.",
+    "source": "Clin Transl Oncol",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1007/s12094-026-04602-3"
+   },
    {
     "kind": "publicacion",
     "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
@@ -1318,6 +1339,13 @@
    }
   ],
   "alcorcon": [
+   {
+    "kind": "publicacion",
+    "title": "Real-World Effectiveness, Safety, and Medication Simplification with Continuous Subcutaneous Foslevodopa/Foscarbidopa in Parkinson's Disease: A Multicenter Study of 427 Patients.",
+    "source": "Neurol Ther",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1007/s40120-026-01104-w"
+   },
    {
     "kind": "noticia",
     "title": "El Hospital de Alcorcón alcanza un nuevo hito: 25.000 cateterismos en 23 años de trayectoria",
@@ -1504,6 +1532,13 @@
    }
   ],
   "severo": [
+   {
+    "kind": "publicacion",
+    "title": "Real-World Effectiveness, Safety, and Medication Simplification with Continuous Subcutaneous Foslevodopa/Foscarbidopa in Parkinson's Disease: A Multicenter Study of 427 Patients.",
+    "source": "Neurol Ther",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1007/s40120-026-01104-w"
+   },
    {
     "kind": "publicacion",
     "title": "Real-world use of finerenone in heart failure: the FINE registry.",
@@ -2467,6 +2502,13 @@
   ],
   "bms": [
    {
+    "kind": "publicacion",
+    "title": "Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.",
+    "source": "Lancet Oncol",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1016/s1470-2045(26)00516-4"
+   },
+   {
     "kind": "ensayo",
     "title": "Long-term Extension Study to Evaluate Safety and Tolerability of Admilparant in Participants With Pulmonary Fibrosis",
     "source": "ClinicalTrials.gov · NCT07441408 · recruiting",
@@ -2802,6 +2844,27 @@
    },
    {
     "kind": "publicacion",
+    "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
+    "source": "Am J Respir Crit Care Med",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/ajrccm/aamag664"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Detection of Zoonotic Leptospira spp. in Small Mammals From the Iberian Peninsula.",
+    "source": "Zoonoses Public Health",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1111/zph.70111"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Emotion dysregulation, cognitive performance, and psychosocial functioning in euthymic bipolar disorder: The role of residual depressive symptoms.",
+    "source": "J Affect Disord",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1016/j.jad.2026.122862"
+   },
+   {
+    "kind": "publicacion",
     "title": "Real-world use of finerenone in heart failure: the FINE registry.",
     "source": "Intern Emerg Med",
     "date": "2026-12-08",
@@ -2848,27 +2911,6 @@
     "source": "Microbiol Spectr",
     "date": "2026-12-08",
     "url": "https://doi.org/10.1128/spectrum.01407-26"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Lipoprotein(a), achieved LDL-cholesterol, and long-term cardiovascular risk in familial hypercholesterolemia.",
-    "source": "Eur J Prev Cardiol",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.1093/eurjpc/zwag611"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Increased risk of wheezing episodes in the first year after RSV associated hospitalization in children ≤ 2 years.",
-    "source": "Eur J Pediatr",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.1007/s00431-026-07105-z"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Una investigadora del Campus de Ponferrada recibe un premio nacional por su trabajo para reducir el uso innecesario de antibióticos",
-    "source": "elDiario.es",
-    "date": "2026-12-07T17:41:13.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWw5d1dQZ180NGRCbU9wWVllbjJXTFNMMVVBblFCNkkwcEh1QnNsUG44ekt6WXZmNkItSHV0ZzNtZEtmNlYzdGl1eVlZYnJEWkRHUGJRck9mT1FBTnlzSXJEdWpId2cyMld0cFlFdDdLUndKVkxCb09Zd2RSdWFjd1c2RlBZeGNiN2FKdExtYVA0ZG5UaUVZOGcwZFBlWG1mNmF4aEVYaHAyWFBuLVpFV3VSZmtEWnZGZVhGeG92Y0gzeHVMcFNJYlJhN2p3cVNTOFFSbE1SXzZmNW84cFNlcHpqMGxEQdIB6wFBVV95cUxNU0ZpcHQ1N1dsVDVOZENXdXRsT2N3aFdMT2VONHpDN2QyM1dDdWhHQTV3aDNXcVlhVmx6MHN1ZzVhYXA1SEVRU3dvRG1BOHk2UXRMelpyM18wOG9BMGZ4NnRzX2dWalR4eDJJQnV1RXFfOXR0a3gtRDhjNzJIUlFOck13OHdrMEs3emlvV092bWx5R0Y1eFpkY1lfUEJTSjNiNzRoNnRCaTF2T0lrOWxhTDdYenNkSUVaMzQ5XzZLMHVUeUYxLWFmdXNFODMxNzh4V1o3ZzdnX19rR2JYNENnNVJPNnNVUDBLZG9v?oc=5"
    }
   ],
   "cnio": [
@@ -3102,6 +3144,13 @@
   "csic": [
    {
     "kind": "publicacion",
+    "title": "Protease-driven remodeling of stabilization networks during adenovirus assembly.",
+    "source": "Proc Natl Acad Sci U S A",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1073/pnas.2625588123"
+   },
+   {
+    "kind": "publicacion",
     "title": "Aztreonam-avibactam for infections caused by metallo-beta-lactamase-producing Enterobacterales.",
     "source": "Microbiol Spectr",
     "date": "2026-12-08",
@@ -3179,6 +3228,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "La AEMPS autoriza el ensayo clínico del fármaco contra la ELA del CSIC: comenzará en abril",
+    "source": "Madridinforma",
+    "date": "2026-09-09T15:11:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHk3Yk1PTElfLWQ4MnBWTjFGMzZxTFUxdkRXdjdnOVE2RVlhV3doVW1qZHpZWDNmbjE1V3ZuLVlGdWd1ZXo0OExyTnhVSjloSFNqNVdIdWVMRjR1YW9Da0c2NHd1VTlraWNSeGpMajZ5NEhrOEE2M0gxVG9oeUVUeDZ1emtPeTVLQm50dDNBMEVPWGlsSkdmSy1JRWZhMllfdGpQRGU5eHQyU1VIRGFETFVBRWJCdw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "ISGlobal y el CSIC firman un acuerdo para impulsar la investigación en salud global",
     "source": "Instituto de Salud Global de Barcelona",
     "date": "2026-04-09T07:00:00.000Z",
@@ -3190,13 +3246,6 @@
     "source": "Servimedia",
     "date": "2026-03-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzFCdEN0d1VSWG5TQ3lQcHdrR29lTEhpalhYSFo2RjVTZFU5MzdhU3g5YjFlc0phQ1kwV3RTM21ldS1SOU5pX1pnLUg2YkZMcVF5R1hoemxheEY5ZWo5b3FfeDkwa0E2RUJtQlBpajVxV2NKYk5ZSFJtRDk3a09QUWRiYVlGN3V2VWtDSEVDXzFLQ0REZWxuZGtBcllkczBpOHVyT3hueVk?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un fármaco del CSIC que podría cambiar el curso de la ELA inicia su ensayo en humanos",
-    "source": "El Independiente",
-    "date": "2026-03-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLURNSkE1UEpCYnI0dlJkZ0RTa3BnTEI1ZzdFVjBmYnRUV0ZCMUNraGRHMVA0Q0c3MU8zMlpvLVhYLUIyR3pubFBNaDkzZ3ZsLVo0c2hXYzEtdXN5Qy1zbDNiWkhGU1IxR2JhMG9SRldaYWhXZ0MzOS1FVXJDQXpiSThXNExkYVVaOVBRVTMzaldtb2pydU5iMjhPUldHREZYT3B6TVpNOFlVNmkzbTNiMXRZOHk1M1lfd3BOSFF2ajZmb1FxLXN0dnNqZjFqUXZ5eDVyejctcVpOQkxKeHc?oc=5"
    }
   ],
   "sanidad": [
@@ -3343,6 +3392,13 @@
     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNN29BU1YwTU8zbFRzZHhuU2JLRTd4TklfSVNkRWlObEFZUWlwcHhHMzN0N1AwSDVnWmlPUU1iNzVnU0pfQU9UVEc4cF9CZkxnanlQcHNJSFVFS09fdVVhdUUxdURyS2Y1SlRjYmVkU1RKSkVkQ2xFZjk0YTAtTTA2NVpDZ3NBN0hlbmRxOG91SUdhMC1GQnBWSl9YT2ZmaEpmYXNzbEx4cmNtQkN2M3pvOUhQUExsTktzUlV5S1h2Zy1ITEVRT0xwUWp0OGFZV2tKazZiT2poSG5rOEdCUldvUVpabFFUU2dLNzJibC1hQmhmNTN5MHU0emdnVVQ2M0QzY2hueHRXOVZSdmkyRnBYVnNDaHBUSnF1QTJEMA?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "¿Chocan la ciencia y la religión? El 42% de los científicos españoles cree en Dios o en una fuerza superior",
+    "source": "Tribuna de Salamanca.",
+    "date": "2026-12-09T22:20:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWlExcUUwU3NMOUQwRFd0YzBVeE9sTGM4andtWW9PN0RyWlowWHNSMUZvdFVkYXRFMlUxR21nLWdDeENzUnJySTV2TDZVdzlKa2hSbWJCdS16MkNWV2c4bXJOYVo5Y05tbUEwRHdQWHU1bnZuTDZUU21FdGE0YU1VeGcyYlBFajRlcVRJRW50cWNTbkx3ak5PWUtJd3ZZeFR3aTIxeUtpTDRkckZoTlVKRzlZQXpqVzRIZTducUdBRXpteXJ4Tk5qSkZMbFJaNFFDRHlaQm1BVndlemNaaU5JczJFempyb1kt?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Las Rozas renueva el título de 'Ciudad de la Ciencia y la Innovación' por sus 90 proyectos ejecutados",
     "source": "Servimedia",
@@ -3418,13 +3474,6 @@
     "source": "IPac Acuicultura",
     "date": "2026-12-07T08:52:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wMHhyd2JQeTF2RE1JNjN4YUM1RXdQa0xFeTc5YWQ5N1RDTXVsX3ZSNzFrOTBfNlUzb19MdjdycFlxYUJJall1dE1mVXlBQ1hXSTJCMzlHR0JSZ01UZ2xXSjZJc1JvWF9taTB1U3FfRDV2NEVoc2ZV?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Presentadas nuevas iniciativas para aprovechar los residuos agrarios y reforzar la innovación en el sector agroalimentario",
-    "source": "Ministerio de Agricultura, Pesca y Alimentación",
-    "date": "2026-12-05T22:13:42.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNdVdSYTlyUS1kWFlRRzh1LW85d19CUmJSb2VwenV2QTk4Nkd2aTJLdkYyUFluODlISlVnR0R5dVVhaGZ5LXhsc2dEV2VnVnp1c1JKSWZ6QWJHUjRZWFJSTGg0RkJLTDE4bEhfU24yR2RXVWZBc3ZsMTdITnIzWktGVF9vTkFRUHo1LVlmY1pBdFpMQW9KQ0hzblFnRXZqNlhsU1U0YlZzY29EX08tVE1fVjQ2dkxzcEgxcTVGdnlfRXU1QnhXU2g0cWtTQ1EzLW1pR1BELU0wNy0yNDRPdm0ya2kySGtEVEwtaHBmNVdMMHNsWVYwM1BmTHhGeHJ4M015TkF3YkRDZlIweWNRbWFUazQwdlNxRUN5NGk0enNWdm0tVl9YWE1qZG9KMThRNGphMGlLZU9sMmR4S29HMFVTUGJ1S25RVTdNVTlsYw?oc=5"
    }
   ],
   "consejeria": [
@@ -3465,10 +3514,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Biblioteca Virtual de la Consejería de Sanidad",
-    "source": "Comunidad de Madrid |",
+    "title": "El diagnóstico precoz del cribado neonatal, una prioridad para la sanidad madrileña",
+    "source": "El Diario de Madrid",
     "date": "2026-11-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbVJOXzIzU3VfTGFacDJsLW4tMUZvS3VzeHg0aUNkbFQ2RjFOOE1FMUw2OWdGNGRIbThlMVJobWZNc001SFV6LWotX2JZVWQ2TlYwZEw5VkszaTBZZzkyUGdjN0NGSW5UQ0ZraGJKQldOVTRheDc0LWRuOG5TYVpkRTdhVXR3dnJ5QmZqZHlTUDZFeFpsQzIwZDRKcW0xR2VCWE5teFhpVlZzeWphZDFtRDVPUTZwY0Uy0gG-AUFVX3lxTE1QVW1uUEJ4TThEaEd6bk9SR2c4cTBxcnRDZGVjdWxRQURqeVluRFlIeGxZLXRmOTRuSmd3V2c4QnhTVWhBY0VNNVVkZEVoQ2hjZVUzbVJfTVFNRUhTUC1yU2R1V0U1bnNrTll5TWo5aUR5bm5CUjU3dFl1eWppVk9HcU9qU0IycG52c1ZpUEpMVVB1X2M0MVA4d3ZKMHRqSXRKVDV1UmhScVh1aXVhV25CS1pPVXJfaVEzeHpZVlE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3507,10 +3556,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
-    "source": "Gaceta Médica",
-    "date": "2026-02-11T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
+    "title": "Hito de la sanidad madrileña contra la ELA: el Zendal incorpora el primer exoesqueleto robótico",
+    "source": "La Razón",
+    "date": "2026-03-31T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmlQa1JOTndBeVl3eHVfVHhHWUp1Z053cFNjODQzM2pHbmtJbUgzLXlkckM3SDFFbldmQjRlcXFtZGozY2RqQ3lDQktEMlFqZ3NsYW8tSHFpWjJzWG1fVFRQczktbGswekxON3g2OWVHMEduOWVNaHNjS01Nanpwbk5xaFptR1gwa2dUQjhNX1UxMEQzbG9hblVXbENkY1JrZFFFM3NJN2tKeHBtUmE3anRhYzA2SlB3TUhqMDcyMFkwbmdxZnRCeXJxVlFUWWhZak9VLTF3c9IB6wFBVV95cUxOaDZGZlVfcjh4Nl9OWjN4dUpuU1dGV2lJU3hMcVFUUTlpcml1V180QnJPMzkxYVJmS3llNGFhS21jQnp4bzVvSjBuMFVORno4blFoNEZudjBIdzBGdlV3cU14dFFZemgzSGU4NVRuYm9ScUZkcHJ3cnU2OU5LQ0FFT3J2MGJYeWwwY2FzSlJzWGhMT1pGV3lIOE41VWwtNzNiYkg4RWVVdTlOVldRVmd2OTZXNGtnWlZCSVltZEtnN0FNMzBvMXBfZzlyb0VSMEdwNTNkSVMzcmxuNFZZdGFtUnJaZ2RnMDdWM3FR?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3750,6 +3799,13 @@
   ],
   "ranm": [
    {
+    "kind": "innovacion",
+    "title": "El profesor Juan Luis Tamargo será el nuevo académico de número de Farmacología Clínica de la RANME",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-10T11:19:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdk03eTd1d21pbFN6RkpScDVwMlRub09IUGNzX204c1FBRjl3blRRdXhEMVFUYXpVX0ZhaWRYS092SjJUTEtwTThQSmtnSW5uM2Q3aVBXa0JIdjF2bF9YbDFXQkRDYlBwRFFCa2RDbnRScWdESTdNdFZUbmhDTFRHZkpreWdkUGgwMHBQVVJNZXVDNWJqZUo3QWh3ZDR0M3JuRjN5QVV1d2xhSWxBZXpRREhqWVN2R0xOT3Vuengwb0FHSmFKRmkxWm82Y1JQb0xXMFlTcTIzTmFlOU1o?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "De brebajes y serpientes: entre la triaca magna y una emerge",
     "source": "www.madridcitytourism.com",
@@ -3769,6 +3825,13 @@
     "source": "La Razón",
     "date": "2026-12-04T13:57:19.000Z",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTUR5aVoxZ2ZNQVZaVUlmYUlzdXNBb0EwM1pUX1Q2eWJiWkhIVkFTbWhrMnNpNUtidGNMWC1DU0VFN2VUZnNGMGlWLXh3NkZZUTdfZzFzUGdtSUlQOXlEWThoczVfa2JDNWtyMzdTMHJERUJkVF9xaGlUeldBLWZLWld1Zzhjb0RQMmh2QV80WXg0UjM3OHg1RFRlMnMtQXMzRXFfMV90ajZ4d2NsYVZJV2tWODJzeGIxWWE0YkFCUnRKMlpmdElTQk9iaFljVmlEejloSHB3N2hTZ2ZGSFlDdW5xTlgwaDBqZWtheV8yRXl1VDVtYlHSAYoCQVVfeXFMUHlsU053V1NVc3h2OTlLY3dhVlRNbURKUGIwR1hSbUJqQUQyOFk2X1QwMkx1eDJIOEt0TGt0VERmQmN3RDFyTEU4ak1lMmdOZGVtel81bmVuX2s4b2xDZXNOS0tnN0dvc3BSTVBPWGNlQkJNdTY1cERNUDJmVlN1dWM3VFBqcUQxUkdFSE0tREVySkNlVDhjeExndFBvVFU5ZHYxdGdqcHV2Z09ZTUJiQTIxT2hyYUdfbGtrLXlIclBubTY0TzdWV3c1bHpfazNQc1lXWXpqTjNhT2Q1bTB5Vzh1cDNrbjFGSzhUWTVreXRjS09kZ3RnQzY1WkdoTUxUZDhyZmprUTNxRVE?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Los médicos y profesionales de la salud de Ceuta, reconocidos con el premio de cooperación solidaria de la Real Academia Nacional de Medicina de España – Real Academia Nacional de Medicina de España",
+    "source": "Real Academia de Medicina de España",
+    "date": "2026-12-04T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSG1CMlRyazRUeGs0ZHk1T3A1ODlqLTNIemdtSVE1TlVjek5KeGpUMEI2cjJEQjJBTTdBU29BR1p1SFpCdUlWZWpsWWVOVlcyd3dDNFA3OGVYYk04ekVYb2ZMRUt3LTlqZ2xiT3BaM09TWjFjby1tMVBLTmVzUGd1VTRSTnRBdkZubTBjaUdSZktzdjV0U19obG85UU8zQm05ejlxVHlqNTYwdFo1dVpMc0tIX202aEVVdFpFZ2tNLWtMNm11dmViTXRiSnh6SlhyUGNyRmI1eXcteXhZaEk1UTlfR0Uydm9KWVpVdE5Veks3cVNPYmhzTW5sVGtYS0FSZ215RGV3?oc=5"
    },
    {
     "kind": "noticia",
@@ -3806,6 +3869,13 @@
     "source": "https://www.infocop.es/",
     "date": "2026-12-09T06:20:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU0VfMUExN05pT2VhdHQxWUQxS0ZiV1dGb2lsNGZFNWI4ZTJyY1FFSlE2RmFoakxDTmp2bGhHeVViVnVBSngwWGI0U0lzOVRTdjdLQ0N1RS1lTkNIak5hemdnRTZIWW15UFpVVTFIdDdqNV9CajRrWmE4dVJUOUt5VXc4TTBNS3hORDBmYmtveTZrNlFPNjljdzkyWGdpTkhBVWNZeEFwNEVneEtSeUp6bTdIMElic28yTG4yZE0wU3FxMzE3VTZxeDR4ZUo0VHBwM0N0WnptdkltT1lHVkZZV0hSQQ?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Refining risk in multiple myeloma: Integration of the consensus genomic system and conventional risk models.",
+    "source": "Leukemia",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1038/s41375-026-03201-z"
    },
    {
     "kind": "noticia",
@@ -3904,16 +3974,23 @@
     "source": "Gaceta Médica",
     "date": "2026-12-03T11:35:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXh0VnA1N0lmM2xfSjlQZExnVk1RRDVKM2hWMV9CWUxnLTRqakExQ0djMU5zM2RDNXRIQmVPY3VzT1JOY0NNX2d6UHYwTkJRblJmYVMxUVZYYUR0VndTUVlNZmNDNzlUdVp4WGRiME9WcDBVbWw5WlhpRzVybjAxNEdkcTd2VU9aMDRIRnQzVm03VHNiX09wUFIwR3BtbXJnUHFsUF9R?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Investigadores madrileños hallan mutaciones del virus de la covid-19 que podrían ser resistentes a fármacos",
-    "source": "Telemadrid",
-    "date": "2026-12-03T10:52:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVlU0Nk5jMmctYWVmSmhUVzM0U20zOHF3dG00enM3UTF2TmdIbXVpLXVIUFhZMnVQbXdFV0p6VGYxcGpDbVlBSmRic3FWc1gzYjJPOEhiell0S1duUzlrMXo3R2FnR2JBcXU5c2wyalo1VVlhUkpVbGJycEp0NUN0NU90eDh6bUxWUFRudXltRnF2NGFXZXpLeXByQUkxLTZwcVMyMDY0Y3NnZ9IBrwFBVV95cUxQdXRZYjBkVVN4b1FCUVprWlozdVI3YWVWcVNzUFQ0dnZXOTY1cXFuVTJ6Ulc4ejhRb3llMVVHMFJsV3pEa2twdnUxMFc3c1VaVWFqRVFFcjRtQzRqeEpzVG5MSnZuSGFHaktHM1FicUE1VGt2SExyeWNVQkN1eHNEV1FGc3VwU09VeUpSZF9lY0VIM1NVSzdFUFBQRG9JbzRTeUFvR203THlPaGtHWU1R?oc=5"
    }
   ],
   "uam": [
+   {
+    "kind": "publicacion",
+    "title": "Detection of Zoonotic Leptospira spp. in Small Mammals From the Iberian Peninsula.",
+    "source": "Zoonoses Public Health",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1111/zph.70111"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Protease-driven remodeling of stabilization networks during adenovirus assembly.",
+    "source": "Proc Natl Acad Sci U S A",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1073/pnas.2625588123"
+   },
    {
     "kind": "publicacion",
     "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
@@ -4011,23 +4088,16 @@
     "source": "Eur J Hum Genet",
     "date": "2026-12-05",
     "url": "https://doi.org/10.1038/s41431-026-02272-x"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Brain-wide neuronal gene transduction following focal blood-brain barrier opening and systemic AAV vector delivery in nonhuman primates.",
-    "source": "J Control Release",
-    "date": "2026-12-05",
-    "url": "https://doi.org/10.1016/j.jconrel.2026.115609"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Comunidad de Madrid reconoce con sus Premios de Investigación el estudio del coronavirus, el medievo y la gravedad cuántica",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-04T17:30:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNENJbjBkRDlmenk3NnpsWHBWV3hkVFRMOHlaOTFacFloY25jbVBBdHJyX1otZXAyNW9yYS1rb3JDR2lRYlB3TmdHelQ5T2xUVFZaZVBHVlZpNV9xSWdCMGRlMzBIaVBKMWlDZng3N1BWNkgyZGhWRUNsMXBub09NQmszbVlMaDhmdXJRRVBUenhvazF2dTE4UGkwMGVQZGNfUXhHdlo3akhOT1hjbmM5OUFKQWtiM2NtOGxaOG02WmU5WVlVTVFCbWpZbjBsQ2RVbGVwY1FzanFXZw?oc=5"
    }
   ],
   "upm": [
+   {
+    "kind": "publicacion",
+    "title": "Differential photoperiodic control of morning and evening expressed transcripts in tomato.",
+    "source": "Plant Cell Physiol",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/pcp/pcag169"
+   },
    {
     "kind": "publicacion",
     "title": "Lessons from FLOWERING LOCUS C: a model locus for transcriptional and epigenetic regulation.",
@@ -4132,16 +4202,16 @@
     "source": "eseficiencia",
     "date": "2026-12-03T03:03:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0J2SlpyV1VLc0pxd0RuNFBOMHBiZ3BiVVI2RlJ1N0MwWlcwUmVfX3RDR0c1LVdmVWxzeWFnMEpEX255U0hkd2pWSEZFT0o0dk83VG1uLW5STU5rTWp6ODVoUFJ1MkxxcGprZU5yUDkwOGxDYjhiTzlWWExDU3Vsc0hGd2xkOTNNSFc3eEFPYUhneTJLS2xrZkZzazF6cDJKZlRZenFkOElxak1YcW5ma1Rwdw?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Computational parametric simulation of mitral valve closure and leaflet strain under edge-to-edge repair: a finite element approach.",
-    "source": "Comput Methods Biomech Biomed Engin",
-    "date": "2026-12-03",
-    "url": "https://doi.org/10.1080/10255842.2026.2771895"
    }
   ],
   "uc3m": [
+   {
+    "kind": "publicacion",
+    "title": "Additive behavior during low temperature steam co-gasification of wood and plastics in a bubbling fluidized bed.",
+    "source": "Waste Manag",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1016/j.wasman.2026.116037"
+   },
    {
     "kind": "innovacion",
     "title": "Identifican el uso de palabras codificadas en vídeos antivacunas para esquivar el filtro de TikTok",
@@ -4251,6 +4321,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Brainstem Neuropeptide Y Neurons Detect Glucose Deficiency to Drive Feeding Behavior.",
+    "source": "Mol Metab",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1016/j.molmet.2026.102488"
+   },
+   {
+    "kind": "publicacion",
     "title": "IEF-19 Iodobismuthate-Perovskite-Inspired Material: High-Performance H2S Sensing.",
     "source": "Inorg Chem",
     "date": "2026-12-09",
@@ -4332,13 +4409,6 @@
     "source": "Cinco Días",
     "date": "2026-12-03T04:45:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUVNGQWMwVVZhQkltV3FScWhnSFBwanJKc2ZXeXJ0elpxYjE5OEFDenN2VFNacXRGTk1yby1ZSTVqdkFFXzM3b2tkZTR4aV9ycENXOUEtZDFTX3FnX3JSc2pfYU9MSlRhM1A1RGMwekx1YzBKXzlSYWNwY2ZBbF84RkMwLU10ZlQ0YmZHWXFFNlNMNU02X1hQMWZfeHlMSndFWnRXRmhUSTJVTG5WbmVUaVJCSUNyX0NBdFpHM3JEbU1RNDJWTDFwOHQ0WVZiYUM00gHkAUFVX3lxTE5NbHBMNGpoUEtSVDFSRDVZX0NDaUtQV1dGaFcybkZ4am1WMnBPd2RQM0haU2RhQ1NyRW9DZTlxYkk3LVFkd0J0WEQxZ190alo3NzlFdi0xOWJ6cGVQT3VYRFhUWFBqWmNGMGdlQ0RyRmpVajUyLXROUS1rVmFqSFdaU2FvSWl5SlNPQklqM0dYVjZGb285YXBpTmV0b1RQaVVHbk5jWndCdE9iTVNQT3lYbm9RUjVqUXhubjFXeXJoUmljLXFQQlp1M3VxcUNVR1NnejI1M05xbWNKQXAyRzJRTFRMYQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Comillas y la Universidad Rey Juan Carlos investigan el uso de las redes sociales y el bienestar de los adolescentes en colegios de la Compañía de Jesús",
-    "source": "Universidad Pontificia Comillas",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
    }
   ],
   "uah": [
@@ -4686,6 +4756,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Los médicos mantendrán sus movilizaciones si la Comunidad de Madrid se niega a negociar",
+    "source": "ABC",
+    "date": "2026-12-10T11:42:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFNwaWdJX3J3ZmhnejNFU2VNR0piTHNfU0doM293OGlWZl9HSEFHWW0zVlFiUEZDVVhpQ241aDJyaHItQ1N5cnBGM3hqXzlMX0FxV3Mybzh3cVk5SExYeTJCejR3REhoRWVCNDFSUHRJNFZ4Sm1RZUlmX0NjU2h3bDl5VnFOa1o1UDVZTUNzQXd5YVVvUENXaTFEYzZ1empqODdFQ25zQjFmRzJza2trUE1EYkvSAboBQVVfeXFMTmZ3UThlNFV1dDNmOTl0WEdjelZtcFFhZ1BzdGhUc0ZGaHZDcFJyUVZreGw4ZEt4S25KMUwxWEZhRGpxYy1qdDY3SGRmalFKTEJfY2ppR1NDemFhZFFBYnVGQTl6TWNLRnZTcDhzN3JPNkEtVUVEZkxfSDFLa3lvNWQtU1hjcFpHZ0FrUmxIQUpKOXR0OWQ3bDQ4LUZmUmdmZ25XU2RtcmlMV2V0bjl2c0NIV3pGV3QtUzVR?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Marcelo Chorny, el entrenador de rugby que tuvo cáncer de laringe: «Pensé que no volvería a hablar y he recuperado hasta el acento argentino»",
     "source": "ABC",
     "date": "2026-12-10T00:05:28.000Z",
@@ -4703,7 +4780,7 @@
     "title": "Córdoba impulsa Intradis, un centro pionero en España para unir investigación y discapacidad",
     "source": "ABC",
     "date": "2026-12-09T12:53:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZUlyYTMyWDloNTBkX0RyMEdvVndpNmtHSU5TNmVZSjFaNVpEZlZ4c2NNZXdlbVFCa1FVcmVLMi1oN283RXN5SVQyNE9yOUN1a1VXd0lJa1dnUDlpbkdFVmxXclp3ZUdTWk9CM1czOHk2SW1IUU5wd3hHM2U2OUV6NEhJeWJnOWNTeGlFNkxmNjJqT0pBeXNTcURaaHZMY0JzS3Q3SWpZNUl5X3dyMkJ0c1FLU25jb0tIZUZz0gHAAUFVX3lxTFBoNzZpQlhick9FaXVGWTFsNU1QeF9jQ2lacVJrUERSUHRZZjNwX3NkczdjTFA1bU5UU0Q2OEp2RGtQSGZuaE0xXzlsZXFXNXZqcHIyaW9DaURKUVppc1FCYW9XTnNTcXQ1VWJ6ZkFCVGhrTk1XM1FVeVNPVnBjZGlQUzhRcDRWczJzUlEzX011QTFnLWZxSlR5NXpTQXdwZ0JGMXZNT1ZnSnNhaVhHOGRnV2JaQ2YxU0Naam9LSkhFQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZUlyYTMyWDloNTBkX0RyMEdvVndpNmtHSU5TNmVZSjFaNVpEZlZ4c2NNZXdlbVFCa1FVcmVLMi1oN283RXN5SVQyNE9yOUN1a1VXd0lJa1dnUDlpbkdFVmxXclp3ZUdTWk9CM1czOHk2SW1IUU5wd3hHM2U2OUV6NEhJeWJnOWNTeGlFNkxmNjJqT0pBeXNTcURaaHZMY0JzS3Q3SWpZNUl5X3dyMkJ0c1FLU25jb0tIZUZz?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4788,16 +4865,16 @@
     "source": "ABC",
     "date": "2026-12-07T12:23:37.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbXFCMzdQR0pjWmJxTWdSMkhBbUJZRXVUdDBHejBDWVV0Q3NBSnpOUnJoZm93eDR6d3FqRkMtSk5XUGVPaEt1ejZfMzZsc3JmNGhwZEo2RTgtbDY1ZDdGWnlsNGNJOEk5QnMxMVUwMDRxZTE4WExqdnRibjBiZ0w1TTdlN2NVeFJ1ejBLUDY4ek0zR3BMS0VCd29oWDZONi0zdFNnQ1A3WmwtNl9pTVhfZE11Zi1DRnEzbm1aVHd5NUZKZGPSAcgBQVVfeXFMTVo2YTZ0anlWWWNwVWF4TFd1azBmdjc0bUwzT05Bb2pLdEg2WlhNRmNkTnM5UkVXckJnVEk5RXN4VGFrRFpVd1N6clVILVhzbFN3V2xZak1DZ0daZHVPc0tVS0pxdnJESVotMlBfSUJZYVJ1amN5eVM1VVAteXpLRXY2VnZIQzl3SkJKSmpqaUw2SE04dTV2Y3h6ZFZNekhFcVBSbVNiMHl5MVpKT1FzWjV2T2ZVZ2U0X3Y1NlNmRTBBVTdIWGFteXY?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Page cuestiona la comisión de investigación del sistema electoral que promoverán PP y Vox",
-    "source": "ABC",
-    "date": "2026-12-07T12:04:22.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRlFWZ2Y0WmgxdG45dUVwRVhpMTBxcmNjSjNwWHRRYlp6VS11MTZVZUgtRjQ2dmpfTWpwWDI0RWFtQXFHRC1vdXVQa2pLYUlYcDZDZVEyem4yTE1QamQ3YWVPYlh3bXBBY0JFZUdoemRpdGRiel85NEtYaUFycXdKN3FkQ2dzcXVKNFB5RjZRaVZOdHFRU3FzalNPR0RlcWpJbVp5NDdULWJ1VGlTdGpjeTk0czc5UdIBuwFBVV95cUxPY3FnQk40Z1JiZ0ItTmVNeUlXQ0hSdVI0Qk9tM3J5cGllTFNJZEJOeFp2STJqMl9kbVhjTEQ2bjJid3YwZE1oSlZtZUY5NWI5LUtmak5sVVdpNGxTOWI1cWZOY1dQWHVES2RGMUpYWE14R09EeVR1N1F2ZW41M1E3TUg3ZmRhbnkzOFk2RHVPZFcyUDROVmNTWlFpRjE4ZUJxV29WbU5vNllvbVc3TkNBMFRZS0pIU0d4cWdF?oc=5"
    }
   ],
   "rtve": [
+   {
+    "kind": "noticia",
+    "title": "🔵 La nueva gerente del Hospital Universitario de Salamanca: prima de Feijóo y exconcejala del PP.",
+    "source": "RTVE Stories",
+    "date": "2026-12-10T11:36:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zVF9LajFZd09wYXpqOG1zTDlrMklHZTE3OVJfaEtxSF9sbDVBcG1zck5kOUJPeHJuNFFCdFE0NVBRQlpYWDNCRmxtUDh1cDd1WmNlTzA0RmdUM0dCbnpNVmtKTmxNMTU0ZGIzdnc4MDhPZWFtcGxHMUk2UXBmRkU?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "25 años cribando cáncer de pulmón en la Clínica Universidad de Navarra",
@@ -4902,13 +4979,6 @@
     "source": "RTVE.es",
     "date": "2026-12-06T23:01:18.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalFnREMzaUZ2S1NxeWZpZG8tRDhIcnNWUnh5eWhBUlBMTjZuWEVNajBsZE9uZkV6dkhFUW9lSTNzSGZLMWJJVTh2X0pnaGR1WXhtV1ZtU3dqR1BCUFhWNHNxbzRBVWZ2T2w4cXA0b1ZYazRneUJJa1NyX2hTc0l5TVd5MjJvdV9hcC1MRlJOS2dxdjVsNE42anA3b2tyd3dPYjRBNXNFU2NSTlFoX3FJUG53?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Una jueza española en la CPI, un fármaco para la \"piel de mariposa\", un mapa galáctico y otras buenas noticias",
-    "source": "RTVE.es",
-    "date": "2026-12-06T08:29:28.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdjB6RmRRRE1ZWURZMG9tM2ZFcUM3NUZxa0FyZTFfSENEYjJOWks3NHB1a1RZaFlMSFJOOE05eHd3QUtDMUZnbnJmTlpGSVpid0RSSXhESV80V0V2TzBkQVhSY1JqUFFfcVJNbVU4WUFFS20zTHQxcElrd2lpenhOLUwwalI5Vm81WW5wYlhfWEs3aWRJLV85YkhEVmVlZm1iR3NzRzdPb05IWWNuZS1YNVlJbnVwaDBTS2NzdUl2Wm5vQQ?oc=5"
    }
   ],
   "efe": [
@@ -5073,11 +5143,51 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "¿Cuándo decidimos que ser paciente era un trabajo a tiempo completo?",
+   "source": "consalud.es",
+   "date": "2026-12-10T12:21:09.000Z",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWTBRZ2I1cTNydXJiZTRxdm93RzdQZ3ZnMWgtT1otT3JPbXRTNU1vYmNETWRvbDNsSmRvejRsWUNGUVh3WmNia0NMbmliU1JQeTladU03NzRsaHUzNjczNzliVm9ZclVXSXBtTDNpUU9ka3RJaWJaT0s4TExJa3VoaHVkM19sTmJyUDVpM21YektUSnlBTGVBUG5jb1RBalRNSTRHdHdB?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "La gripe acelera su expansión y duplica su incidencia estimada en una semana",
+   "source": "Gaceta Médica",
+   "date": "2026-12-10T12:05:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmRWVkstUkp6bnNGeW9XMWRmVVBQajZUSUs5ZERGNTRkYkZPZEFBQ0NGaDlCOVhrRTBKN2djdlNSLUVsczJncFN1ODVsb0pET1pVdnVDQ1FacVBvMEZMbURNS3VJVGZmVnlLcF9RMFg4ZlYtMnZMSHBISmN4SzNOZGxkRWNMbzFGTDhVSi1nN2pNTUFKT3I3dUlNYTJQS3pxU2R3S3puTHBvZ1I4a0tQV2NR?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Canarias refuerza las Urgencias hospitalarias con más camas y profesionales",
+   "source": "ConSalud",
+   "date": "2026-12-10T11:49:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXFXa3hCYUhhV081U3YyQjFTbFdha21jdW9jUkFyci14bmJBcEFtYXk4SlFFX2lxSTZ0Z2Jja1RFZ01ISExQNGVsMWNIVzRaTkl2aUFCVUhmUHc4SDdkeUs2UHBTajg3YVY5X1NocmpCQWpUeUM2NlVZUElhTkpVTlhVa0Q2ZkJlSnprTmowMDlVSGpRVldlbU1DLVpKYnlYYzh2N0NTUDMycEpEMUhTT1htRjZ5T0hIQjdtUDRkb1pEQQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "El ISCIII y GSK exploran un nuevo enfoque de control biológico para reducir la infección por Leishmania en los insectos transmisores",
+   "source": "Gaceta Médica",
+   "date": "2026-12-10T11:33:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelhaUEZuNVdidEcxUnF2WDNUOWl0YnZseklHa3lJaWdPYmNQeHJaWndzYnc5R1NXZmdHWUlZNld1LWFfS2JZNFFoVUQ0QTJvOHZyM3JoSGlORDBsaXJEU3RTWnZUR2lCZmN2QWVMaGUzS3J0RVZGOHhvT2VwamkzUDhpX3dqY00tQldsNnhIWlJoNlpSbnBCLXEzeHZqNmpseEJ3eFRJa29xLUxCYUI5akhwZHRrN2tkNHdN?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "El gasto sanitario público supera la barrera de los 100.000 millones y crece un 6%",
    "source": "iSanidad",
    "date": "2026-12-10T11:32:44.000Z",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObV9NTmFLSHpSNHg4Ym9oX2JtVmEzb1NaeFU0UWdSbTk4TlpvOHZMeU13MGRFS2xsbGZ6RWprZFlBZkl4S3F0SjZIWWI0NDBwb205U2p3ZzdYVElLR2lVWjVUZlpZbGpnVjQ3NzJDOUpUaE9FeEh1eEtUcDRqU1FUX1BwN0V0X0NpMG1IYlhTS3U3dWhTT2YtcXA4VS1UM0FocE8xdEpESkg5R2lXNTAw?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Pascual se defiende de las críticas por los cribados de mama: \"No ha habido ninguna incidencia asistencial\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-10T11:29:45.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYURLTVRnbEhMb3RzOVZKMTdwS0N5QlQ1VnV3Vzk5U2pnS0tfQS1hVmdzZmw4ZEFwUW9naU4tbDJwRnJtak5GTG5qWEl6Wm0xZ3RYZ0o0MzBLc0pOaXdCUWo3Q3RrZzJkbERjODhKMUROM0lhQm5HMDV5Q0lJYzNpa2NTUUFpRV9RbE5Dd1g0dG9CaXNQX3Y4NlZ5UGRfV3ByNUF5QzYyZVd3QjFibWItVU85MGwwQzB0cjk3WGpPSHllVUh4N0N3c3J1OW51d2ptQmNBVUNSWkhmMkpSTWtuRHF4QWltLXB0YWpyQUY0UDhfZG9ZRTRJZVgyWdIBgAJBVV95cUxNcGJHeVBXUUpIUUNETHE2YTBubHRESmcwSU9veFhZWE9QNEh0NHRkXzMzSUprbks5LUtqYlBNWS1xZGpaQVh3T2lLUHAySzJWbURhZVJ5QWw4MXZ4elJwZDJoa2tYbTBRNE9pVEdfaTBCOHQ2MlcxYV9pLXBLN3E0R1ZpdFUxR2piMEhPQzRNVDZnMk5wMUJSUFlOR3FHaXBsdU1LQVpvMlNQaVNkeFk0TmtRVWg2dDJUQlY3NGRyX2czUnd5aUcyRzFNbjY4NHlvN3YwZ3kxLURBUjFHWDRTZ0t6elpBdldLaFhOZTJZb1BsckNBMVJxcmp3QUtIZTVB?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5110,14 +5220,6 @@
    "date": "2026-12-10T04:05:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTjRNelBhU1pJZ2RPRnpoT09ycTdvYjBieUFWSHAxQXlKNUhTYWh5d1UtOGJ5X1BuQ0hyWEN5ZHpLSDBCdC1FWlFfcGwxZU52bmw4S3JxYXhON20tdFdCVHYtV1g1S2NiZm1FQm5kRzAyVVppNzVqTG5OdEdUYzBEeURIb0s3eTJYUGZfSE9Hc0NOMU9BN1lYZVBVVmdldm0zQzJKQ2Q4M3ZIRDQ5RmlzdlA5RXRiQzlQWHY0OFhwRndkam42ZkRvUFRKQ3hzQmlYYTdzNE42eWZPQkxUZTN6OV9Cd3d2amFFejJVa1NmVHRqWGpNX3pXcXJxUDdQQlNsT2Z1VUxZNS1VaDhl0gGSAkFVX3lxTE9PTk9ENmRsMmtkb1dJNE9uV3VUaUYwMmw5NUdlMTNRbEtGQUFTMGozQzJrV1FKckpJWDhyOFRRMWRWVlNaYkxBN3d0WWxDaXVLWEVmb3lrTWlJQkplanBObGlwT25JZ3V4YnRVOXAyMXJaLUJoUmhTMW9Tdmx2Nk9pcFNDUVk4OUY4MWUxSWdoVUxUdmZOM1BkTFp3VXNkT1VvR1Q2aUVqSllhbmRUU3ZtTWp4QTFPTjlHM014aXg0b3dJa3NoTm9mSGdINHJfNUJhZHZ3UW5ScUZZQ3FLMXF3Z0tRNFJwR1Zobzh3Ny1hZEF5Z0JDRzdpUkRURmJKNU84Yi11RWNjMFdydjNqaXhXZUE?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Colombia triplica sus aspirantes al MIR: “Aún quedan muchas personas esperando la homologación”",
-   "source": "ConSalud",
-   "date": "2026-12-09T21:30:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcDMxUEVnNWFMNk15YTNBaTAzWGNYUWNPX0taSjI5RzYwek51RzcyTUNyM0MxZGpZSnhobnJzcGRqRS1Ob00yblhNRFF5bUNfX0hCS3BrX0RVUVdxMDlGbkhibVNNM1NhMXJvSHg1Mm5HazFSNWcxTG5RUUxNTEJnRGRaN0FtcGh6eWhaUDZGdUFIWFZsa0Y0VTdsS0lDV3FxaTRHeERWNWVWUGtOQVd5MGtqTGZNdFdDWTlHbUxSYU93dW9oX2tFSGtCNWJ2cEJPOF94S3drT2xzWUhxNXZHT1RFTTF4U2ZVVndYRFFxTk9zMFE?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5200,30 +5302,6 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "noticia",
-   "title": "Salarios, agotamiento y bienestar psicológico: por qué el 25% de los veterinarios valora cambiar de trabajo",
-   "source": "Redacción Médica",
-   "date": "2026-12-09T17:56:53.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQY2wwT0FfZkNLLWhIejV6ME9CQW1NalVfd3pUTG95M3R1ZkgwT1VHNXEyTzJuMmhRNHpZSEVwbXFFTUZ1cktBRXdsNU1zcG01emdyeTYtYnB2NVpyekZtMm5wd2VZVzhyelhLU3pJTTR1V1g2bHVGb3ZESmU2V1FHbS1HUnMzc0xyTVNxTVd5dkc0bU5INXZrMHE1MGxxRFFTeXlEOGhZR1RoZmZXMG5nOEVHNDdmSV9VME5wVnowVlUzWDhNeGZzYWRpMGU2ZHRPQ2pCNEptQ2VUcHlrWmo0MHk4MG1EdnloMmVnVTZFN0M1VXh3UXhneVpoeWd6Qm5sU1RfN1pCVTfSAY4CQVVfeXFMT0VSSEkwWUdQajBZT3J2M0tqZnotNFZQakptdmJmLXd3bEZkdlhaVTJyMWVJRHczZklpU2RUNFlWUXZmX3lqSjlYN1l5eVFOSGZlLUtmZThxbFI3MENyY1h1Vzl0QkpaTEw4b0Z1NlByM2d3VDc1RTZOZGdaN0pwWS01NkhOanpIM0tLRF8zNy1zZ0M0UjZKQjl2b2pOaFdtb3RqS1l1b21fZFYxZS1tNkZPbURnNUFhcks1T3A5dTFtQWVJenFHQWZkSkozcG5pbnhYTEU1NDlEWmpUWjVUMjVfb0JwNklFQlhVbnIxMUZuTVVrQk92SG9JNURJMi13VDdOMFZuczA4S3dxSUJR?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Andalucía aprueba su Plan de Investigación e Innovación en Salud Pública",
-   "source": "Gaceta Médica",
-   "date": "2026-12-09T15:45:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXg2SU1EWjdEcF9PUEh5UFE1VlpsT29TbWlmdlpILTJTZVBJQWJaaW1tMWpEdmZUUUdvelpHZTJMaVZmQ2JMNk0tbGZDc0V0a24wNXlQbXBFX2QzcU1xZ2hLbDhnbU1xYk43aGV5V3ItT1RyRlFBUkhydEV2TjI1WlZHa3NmTUdVTzI2Z3c2S2E0Zw?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La Comunidad Valenciana impulsa el ensayo sobre la vacunación frente al VRS BronquiVal, que alcanza los 50.000 participantes",
-   "source": "Gaceta Médica",
-   "date": "2026-12-09T14:58:19.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLW9sWHhqeS1DVDJwaXFjbkVvS3UxNnVTNlMzV2F3aWhaVm1RM2JxMUNnc1daeDFNeEZ3dW5kRkdXNzlJSUhMNVBUS3FOaExRZmt5a1E0VkUzYUVFczFfczZLbng4V3VGVGx3QkNURWRCTGgtSHVvWEthYUhyZW4tWl9lcmpjcnpVbkNwWkluYnZxUQ?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "Las adicciones en España cambian de cara: menos alcohol, tabaco y cannabis, pero más psicofármacos",
    "source": "ConSalud",
@@ -5262,14 +5340,6 @@
    "date": "2026-12-09T12:23:12.000Z",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYeTNjUUVfNEw5MUFXQ3d0V3ZXZWZUMmxZNTcxSENsSkZyeGgyWnYzQzNvN0xtdGN2MVRxRTYzdHZzMzh5bGFTYWJzSW9KLVpnQnRlOWV1SlVwMXFETzFEOWFKOA?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El Hospital Ascires administra por primera vez en la Comunidad Valenciana el nuevo tratamiento para ralentizar el alzhéimer",
-   "source": "ConSalud",
-   "date": "2026-12-09T12:13:58.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYWw5aGdPVmpSdmhGUkhkUGNQVWpOQnQwZnZoRFBYNFQ2OXA3MDZ2T3JhNXZraWc2LTdRNV91Z05FVmFKQW9ZdUR0MTBoX0R2MzlGb2tVcmtfeGt3SEE4bzUxVFFHYzdNa0NGbE9YNjdONjVyU0RnVGM1TmtGbVV1TC1VdWdOY1Z4bDNiZFJOVmplSHpDdG92ckFLSlRrMUEzS1hvV2twVGMtNEpaa0lzMjZtZnRxZEZDTjVoQVJHbDZqUHpNbUhwSDRORENxRldvd2hFWnRYd25MekppLWwtWjFCdGxUdjdRMTdsUHJYZ3NON0IwakxxVFlEQ0hhOWZoOGVmMnRSOA?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
