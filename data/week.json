@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:07:27.538Z",
+ "generated": "2026-12-10T04:56:17.398Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
@@ -240,13 +240,6 @@
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORkJOTUhxellPaVR2OGl3NU5PUjJVTjFMckQ4eHo3QVRWUVE0RHJhSkQzU2FjamEzT2JsNTJPSWxjby1PNXQ5YXVTai10N3lRNGRhRzBLUzZwSUtDVFV6bDRGUXdxTGJYOUhKa0JnVGRtZE02RUpsNlFqbmhmTm9RUHVhU2dSSm1LOURTalotTFBpR0xTa1lkMUQ4cFNwVzNBWHVFRlc0U0dKbkJiblJlNXZBRlNWTTk3VjVXLWVSclhfdThEZkcxOTBWU0hOR3J4SXNucVhIUzZRcllHR21TNnJHb1F0T2JTSmNXZ2o3M3JwQmt1bmRPdFBB0gH_AUFVX3lxTE5PSTEyWHdfbFg1bFR0UGhsb1daOF9hN2pqeWNnSi0zNEJHV0Vqai1KTllnVDFraHdlLVRfaE1RM25YUGM0VGE3Z0Vtb1hMcEZyUkh3RkgxYUllTE5GTWRfZ2U1RFVoQ3pnWVFLTkVRZXVJNDk2bW9yTkhGQmdNd3lPV3pSZkNUc1NkZGhVOGh1eXNfZXJhcjMxWExNTXZyQmo4amJhclk2MERmNFkzckUyOVV6ZW51OF9oejFkZ19nRTE0SFpoS3ZEY0NIdDJhcDBEbFM5RXo1LVBpamdrQmRJTlpBS0gyUFJ5akVSTHItcW53OXdxcFl2TDEydWplOA?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Online artificial intelligence applications in oncology practice: Exploration of performance, limitations, and safe use considerations.",
-    "source": "JNCI Cancer Spectr",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1093/jncics/pkag140"
-   },
-   {
     "kind": "ensayo",
     "title": "Establishing a Reference Framework for Outcomes After Machine-Preserved Liver Transplantation in Europe",
     "source": "ClinicalTrials.gov · NCT07585890 · recruiting",
@@ -259,6 +252,13 @@
     "source": "ClinicalTrials.gov · NCT06424288 · recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06424288"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Online artificial intelligence applications in oncology practice: Exploration of performance, limitations, and safe use considerations.",
+    "source": "JNCI Cancer Spectr",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/jncics/pkag140"
    },
    {
     "kind": "publicacion",
@@ -2852,6 +2852,13 @@
   ],
   "cnio": [
    {
+    "kind": "innovacion",
+    "title": "Dos factores genéticos se alían para mejorar el pronóstico del cáncer de páncreas: \"Esta interacción no se había descrito antes\"",
+    "source": "Redacción Médica",
+    "date": "2026-12-10T04:08:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPd0EwYTVIa0dFaDRRYUVxdU1CLWlFeHdlX2tZd2k1cFg4RDl1TTNnMG12MEdmbk41UE9YVkp6TVZ0a2R1MmV4eGZiNllWOVlzMlp3blhFMGNkX1RWR2IyZHY2RnZJT2EyTGpXdFhHNnNzZFlnTWVjVVg5bHVvcHJaNDFXV0taRjc2cEdtdlE2bDJLaktxbnJNSkF1VGtRbXlubXl4OGZXWGhhUDJhRDE3MUxTdU1xTXRROG41ZDQxTTRlcHZnQ0dUSmYxSTF5X1h6SmNrcjlPcVg0ei02dnhfXzdnNnlSVWJCam5nNTViQnZoRkFCUXJHdldlX2l4WTB0TnNtTlpUcnBRX3ZaamF0SXF3N3RZdmNTODlYQzlwMjBXQdIBpwJBVV95cUxORjNWZlJfcXRoN2ptNEdYcHpHaXVwZVVvNUFBOVk4UERRZVlmeHAwY0c0cWQ1YjFiUmp3VXlHd2g5MDNrcmFRcHNSZEQ0NkpCVmdpUTJic1gtX0ZxLUpFMlRJOVpfNkRfYmdYVHlfYUs5VG5SQW1abkN1cTQ3dXMwbDRLVGxSZ3lyNElkZjdOVTlIbTZqSFdVQmhHRFVRR2hueGlzT2tPZ29PS2NRUlZIT1ZtRC1aYUVfRS1qdkd3elhyV3lLVEpjR0JISDd0cHN0T2t0Zllacy02VkRodGFQNHYySXVsR0V1cFZ0em5RYnYycnFyMncxREVlQnRLbDRockRYUnlMekJpcmZBSjZDWEVjX0oxWmo4Z3JPX24taGs5cnFsMG8w?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El talento científico más joven del CNIO, ¡de premio!",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
@@ -3416,10 +3423,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4387,6 +4394,13 @@
   ],
   "elpais": [
    {
+    "kind": "innovacion",
+    "title": "El Senado aprueba la reforma a los seguros de gastos médicos con concesiones para las aseguradoras",
+    "source": "EL PAÍS",
+    "date": "2026-12-10T04:22:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkJEazFPdDVyZ1FxQmt3TGIwUWJ1SjU1SHcyaEpGSElQUmN5cWlhRDZBUXNKZEJ3TmJmNFd3Wk5lb2Via2hDV00yY0VsLUVNVkVLTVZTUnRUajJqSXJJdXVnd3pxaFBmNkVpLXlvRG44eGhJSkRld3N2MTQ3em82WkcxOHlaWTI3X3pKV0w0dlZhMDhJazJZWHNLbGRnaHFHQXpqOU5fMVRvdHVlNXZId3Q4U1dlTGxWYnB5ZnN6aldhSFXSAdcBQVVfeXFMTWlMZnRoQ19KeTZ4VEVNSWNLdkktdnJoOS1JTjBEelAySXNUX2dOUW8zbTJZNXN2bHNWQXlfYkh1dG5OVXBoakhuMFJOZHVlSEI2V0h3X1FsOWNYelB5X21WV3NCS0lTc3ZDaGQ5a2lzVExDdFBOdklZTGh1alppbmpFY1BLOWVZaUw0cW00OEJsWkg3ZDNMXzNnM2RwVnpidlBVLTgzT2hmNC04QV9VLTZiLUowRzdzUktJdDZkc0xQeTNPcVhLU2VjcGNQV3Zfc0VfZFFCOGs?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El Ministerio de Salud de Chile restringe la llegada de viajeros desde el Congo por el brote de ébola",
     "source": "EL PAÍS",
@@ -4490,13 +4504,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-07T20:00:05.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcU9yaHRzeFZRVmtpb0NJWVBNaThHNXRYb1BTSGlfaUpfb0IzU3dsSkVxZ2VWYnV1VFN2SkdiX0VNWkZUMW9hWXJ6Ul9DVHZhbmZYNmRtTGl2dVFWbWVvR1Y2SC1HSHVrQk1YWXRaTEF1OTdqODBlRXNkTzR4ZkIyc3pwbzRaMVkwaGtac2x5ZjJzeHotZ3hCQ3pzeFllV3NDSGF2N05SazUzUjU4Uk1yM1kxZVlsRzZBTnpTT3BXekktV1hQdlYzcGJFVFFhMVFXZlJYODJRV0J0QTh5dFVKY9IB9AFBVV95cUxOMENlbjc3RVFhRGctQzNNOEtheVh6OTFnOUZDWjljQXlzeE9hQW9KbmppY0tSSXJJc3lJVUZMX3FYOUp2YUdSc0RwaDFaakE4Umxaem5XT0hESHNzaTNsX1NVN05hSUd4WHFvOGlXdC1LR0swQWhZWHk0YW1ub19fdVhITUhJNnpLYnNlSV90ZVVldWU0eUpNbGFNeEVXUGU3dU16aGdDTFI4TzdhTDZYSDY1YXMyN2JjTlk2c3RYUkwtdWwxR25FQTZGNzMyX3U0RWJJb1BBdkU3WTlxVEQ1OHBOUzlvYklBbml2MGpnTFZ2elBz?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La policía cierra la investigación por la presunta agresión sexual de Katy Perry a Ruby Rose",
-    "source": "EL PAÍS",
-    "date": "2026-12-07T10:24:57.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR0hONk9OOEVPcXByQlZxN0JJbEtrLUktbnYtQmphME04NmhNcHhTMG1Nd2VMbG10M25BcFRlY2tBbWk4Tjhnb1B0OUtLRm5SaUFjSzJQYTh3Z0hpZnpLeTl2Sl9henZYNloxYWN5cWVUZnB6R1dPcTdXR2duLUwxZ0YtUTA1czZsOHJfR3VhMzJ3bTAtNzJ3X0RrTUZtRnIzVTVLYmRxZl9WQ3lYaVdMMjZjajBmZmxVMThDc3Q1NFctV21jSnB3WTRnRnhkZ9IB4gFBVV95cUxOX0EzRWtsTG5zUmE0bzViUVVZSGJuSEhOR3FxMnpUbXljMlE2eE5PdUZVUWQ5WUN2Vmp3RFBJd2N3bXh5cENWdWo2NlltbFJDX3dxdkRJQUxZb0RWMVhwYjRPemQwdUlUOHFwd3FsUGdOZmxOMG00cUdoVFA1MFJVTWdyU2xjdU1JSWN4Ml9tX1M3aGdPZlYwS0U3bFJJeXVlaS11NjhwZ1BuQXI5TUxRZDR6clRlOGpZWmFVd3dBUUhydGR1b2JaNjN0UjRpVDJFa2l1NndZNHFBcm1EempCWWxn?oc=5"
    }
   ],
   "elmundo": [
@@ -5203,14 +5210,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Los cuidados paliativos en oncología evolucionan hacia un modelo basado en las necesidades del paciente y no en su pronóstico",
-   "source": "iSanidad",
-   "date": "2026-12-08T11:03:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOE9ZWmhKN0JZSURLRUZpTDh4QjBjUS1UcHRxTW94TDRfcmV2U05qZFpxVERiemtLNWxMODBLajdNZGEyaGgwQnhHbjJ2TnFKQkdyOWZWRzNSd1NYNXc5dUI3YVhudVlZX0lLQUFwZF9rQjFlVUgtcXNTQ0NIVmw2THNpalROU3lBZ21Ec0JsMGhBT1lTcDBUa2ZxTFo1QUNZdWxkSzNaMEpEWE95Z1pEeGpHd2JEMl85MWNlajRhZlpnOFVqT2hrRlVySUcycWxSUC1haXFSalBBNW1xTERleGRYaDlVekstc2c?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "El 70% de los niños oncológicos arrastra secuelas: \"Cuesta que las compañías amplíen los ensayos a menores de 12 años\"",
    "source": "iSanidad",
    "date": "2026-12-08T11:02:50.000Z",
@@ -5232,6 +5231,14 @@
    "date": "2026-12-08T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3JfSjZDcExyTVFxOGFIUWY3czJQTThxSE1KTUI5Qnp1eUtsYjExMms5c0F4eVd0UER5WGVwWFMwUlNsR2x3Wnhud2NIMERwZ1RDZFFrRlB6b0NoV0Zjc0kybU9aQkE3UUNRMU5fX3djTTd5NEVwc2hZbC0wUmdaZ0pYVnhjcFVTQmx2WDZlV2JuU2pXUDVCMkpnMXhqOVRhRU1DaExPTnFqYnBEUkU0cmZqN25hX09HelBORWt4SEh4Q29YVGVIWmlrNA?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "“El modelo de acto único de las unidades de terapia intravítrea se asocia a mejor adherencia y mejores resultados visuales”",
+   "source": "iSanidad",
+   "date": "2026-12-08T08:26:25.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdWhCU29HMXYySHhEbGFUS1V4NEhKVDJQcmtsREw1anRzNGMyaS1SVWhmR3dDS1V3MHBfM3lZdmVRd2U3aS1ERDhWVXVQWTl5VGdUUnBwdzVCN2ZKMEFXTnV5RjBfbG5TVC1fRTN0WWJkYVREQ0Y5SGdHWU1qWWRncklOQlRJSUU0MTA1dmJfOE9uT2hYNDRCOG84VVRtS1FqcFhnUm85aUlFZGRjRFB4SVZsU0I4Z0lYZC02QkVKMEVhSnl6WUlPVHFCdGdwU3l5dE9IdlVLaDRhdVVUWVBoZDhSVng?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
