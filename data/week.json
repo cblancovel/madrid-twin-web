@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:56:17.398Z",
+ "generated": "2026-12-10T05:45:10.935Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
@@ -240,6 +240,13 @@
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORkJOTUhxellPaVR2OGl3NU5PUjJVTjFMckQ4eHo3QVRWUVE0RHJhSkQzU2FjamEzT2JsNTJPSWxjby1PNXQ5YXVTai10N3lRNGRhRzBLUzZwSUtDVFV6bDRGUXdxTGJYOUhKa0JnVGRtZE02RUpsNlFqbmhmTm9RUHVhU2dSSm1LOURTalotTFBpR0xTa1lkMUQ4cFNwVzNBWHVFRlc0U0dKbkJiblJlNXZBRlNWTTk3VjVXLWVSclhfdThEZkcxOTBWU0hOR3J4SXNucVhIUzZRcllHR21TNnJHb1F0T2JTSmNXZ2o3M3JwQmt1bmRPdFBB0gH_AUFVX3lxTE5PSTEyWHdfbFg1bFR0UGhsb1daOF9hN2pqeWNnSi0zNEJHV0Vqai1KTllnVDFraHdlLVRfaE1RM25YUGM0VGE3Z0Vtb1hMcEZyUkh3RkgxYUllTE5GTWRfZ2U1RFVoQ3pnWVFLTkVRZXVJNDk2bW9yTkhGQmdNd3lPV3pSZkNUc1NkZGhVOGh1eXNfZXJhcjMxWExNTXZyQmo4amJhclk2MERmNFkzckUyOVV6ZW51OF9oejFkZ19nRTE0SFpoS3ZEY0NIdDJhcDBEbFM5RXo1LVBpamdrQmRJTlpBS0gyUFJ5akVSTHItcW53OXdxcFl2TDEydWplOA?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Online artificial intelligence applications in oncology practice: Exploration of performance, limitations, and safe use considerations.",
+    "source": "JNCI Cancer Spectr",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/jncics/pkag140"
+   },
+   {
     "kind": "ensayo",
     "title": "Establishing a Reference Framework for Outcomes After Machine-Preserved Liver Transplantation in Europe",
     "source": "ClinicalTrials.gov · NCT07585890 · recruiting",
@@ -252,13 +259,6 @@
     "source": "ClinicalTrials.gov · NCT06424288 · recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06424288"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Online artificial intelligence applications in oncology practice: Exploration of performance, limitations, and safe use considerations.",
-    "source": "JNCI Cancer Spectr",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1093/jncics/pkag140"
    },
    {
     "kind": "publicacion",
@@ -500,7 +500,7 @@
     "title": "Ni el Marañón ni La Paz: este es el hospital madrileño que lidera España en plazas MIR 2027 de Oftalmología",
     "source": "Redacción Médica",
     "date": "2026-12-08T04:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUDUtbmJDRjVwZXR0OTVhWTkzM2djdGNRMnA0V1dtdHpmZkFLTDNrNnAyZkdUZ3VaOWNjYWhUVkFuRWcwbUhNYlZuSFdwWm11eWRaanYteVNvYk00SDVBd25ZWHhsRHRaYndrMFFZeXJ3RTFCTkhaUEVFWC0xbU9MZ25EWjQtQTV3QlhlNTM1cWtoVlhhdi13U1ZZUFNYc2dGbm84VzU2MUhQcnpGWmRUOFp3TTBnYzZvYWZyQjByM3dHWVdpSHpTQnVPSlFNd01CM3hocTFBVDByYXZrVXFmNDBNU2c5SXV3Qm1UZXNsNU9Ib0h0TnBvVkNfQdIBgAJBVV95cUxOR01zN3JBS29aaGtxWUZIY0xDZ19FTFZ5NnVzVmF5OHU5d1VCU2xuVm5zNzkzNHZqN2tEN2ZUQWxhWTRqT3JYNVVJU2tOOG5sX1I2QnRpOHpsWWU1OHIyWnRoQ25UUDZSMkJYeWJsRXhCYm5yMkxxd0k2dWhBYWY0emhORjRSVUtpS2dPa0ZUSlRuQXF3b0lfWktvLWFYeEo1TGhMODZKcGpnSUVaNk5NRVUyQVk1c3FrM0NKT09GQVZsTG1ETGJwMmc2eUZrWlVFTUViU1lJRDNIUDJyWnhSSHhxZV9sWkZISE9nNkdLU1R5WHlaSlAxeFhOSU1uaGNC?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOR01zN3JBS29aaGtxWUZIY0xDZ19FTFZ5NnVzVmF5OHU5d1VCU2xuVm5zNzkzNHZqN2tEN2ZUQWxhWTRqT3JYNVVJU2tOOG5sX1I2QnRpOHpsWWU1OHIyWnRoQ25UUDZSMkJYeWJsRXhCYm5yMkxxd0k2dWhBYWY0emhORjRSVUtpS2dPa0ZUSlRuQXF3b0lfWktvLWFYeEo1TGhMODZKcGpnSUVaNk5NRVUyQVk1c3FrM0NKT09GQVZsTG1ETGJwMmc2eUZrWlVFTUViU1lJRDNIUDJyWnhSSHhxZV9sWkZISE9nNkdLU1R5WHlaSlAxeFhOSU1uaGNC0gGAAkFVX3lxTE5HTXM3ckFLb1poa3FZRkhjTENnX0VMVnk2dXNWYXk4dTl3VUJTbG5WbnM3OTM0dmo3a0Q3ZlRBbGFZNGpPclg1VUlTa044bmxfUjZCdGk4emxZZTU4cjJadGhDblRQNlIyQlh5YmxFeEJibnIyTHF3STZ1aEFhZjR6aE5GNFJVS2lLZ09rRlRKVG5BcXdvSV9aS28tYVh4SjVMaEw4NkpwamdJRVo2Tk1FVTJBWTVzcWszQ0pPT0ZBVmxMbURMYnAyZzZ5RmtaVUVNRWJTWUlEM0hQMnJaeFJIeHFlX2xaRkhIT2c2R0tTVHlYeVpKUDF4WE5JTW5oY0I?oc=5"
    },
    {
     "kind": "publicacion",
@@ -1539,7 +1539,7 @@
     "title": "El Hospital de Medina del Campo incorporará un sistema de cirugía robótica para ampliar su capacidad quirúrgica",
     "source": "El Español",
     "date": "2026-12-07T15:36:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMUtYSTIxVTdJOERBYnNRSTRvOVVsY2pJY29PWXZ2SEtkMGRtSkk2ZGQ0MXl2SlRPWDZ0WVpIWkFyUnBkMXp1cXh1OTVsY1lQTkpUQjlMMmFSa0MyeXpzY2Z2a1NXR2gxc0Z5ZVppWjZxbjktVFNUTmdrTUM1YVdTSlJFNC1za0xGcW1hZ1BHdWVtNy1relE5TmkyLTRPWW1PY3o4MUZHNF90LVU0SmR5LXE2TWVCTGZUNUFKNVR6NnQ0V2hoODNUNU9vSm9SRnBSTXdGaGc1cE5JRnR1NXpNZWZlaDFNZkc3cllXUzh3YWhYYk5RNWRReEpFTFc4bjB5VnBadm1RRkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMUtYSTIxVTdJOERBYnNRSTRvOVVsY2pJY29PWXZ2SEtkMGRtSkk2ZGQ0MXl2SlRPWDZ0WVpIWkFyUnBkMXp1cXh1OTVsY1lQTkpUQjlMMmFSa0MyeXpzY2Z2a1NXR2gxc0Z5ZVppWjZxbjktVFNUTmdrTUM1YVdTSlJFNC1za0xGcW1hZ1BHdWVtNy1relE5TmkyLTRPWW1PY3o4MUZHNF90LVU0SmR5LXE2TWVCTGZUNUFKNVR6NnQ0V2hoODNUNU9vSm9SRnBSTXdGaGc1cE5JRnR1NXpNZWZlaDFNZkc3cllXUzh3YWhYYk5RNWRReEpFTFc4bjB5VnBadm1RRkHSAY4CQVVfeXFMTkRJOGZ3TUpUVHF5LUl6Ynl6RGJacHpQOXpqS2duSXJ5bnN5VG5Bazk2NnZLVkg3andBMzFzMU9hUFVfN2tiNHVSMnZyckZhd2NsN2t2RTBpcEZvRzVNUE1JRWVoRjFva2xQLTVqX0paR2Nxb1VZR2tpR3RxbnVLdTEybjRKeW9heF9TYm1ram5qQm9SelpEUW55MmhUVllFb0EzVzdQcjdEekRFZFdXYXY0UXExdzlIQW5FMXkwSXptc2pFVklpalQ3TDlDaHl5TXU2cUpaemEyMFo0MnNXN2FjTjFXUC1YMDktTkhKdnpPTkhhMkVOeVplQzYxUk52TEdsUTlXZ1pHbkxxamF3?oc=5"
    },
    {
     "kind": "noticia",
@@ -2952,6 +2952,20 @@
   ],
   "cnic": [
    {
+    "kind": "noticia",
+    "title": "La salud del corazón",
+    "source": "Fundación Juan March",
+    "date": "2026-12-09T13:36:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrbnlJVEI3SGpfSzc2UlJTSFlQcHBIY180V3dtR2FlbDZBT2NweFVQUU9RQ0RRV1NjcVFhdDVfS0dVTTdRdkhlLU9UMUpJLVdqT3ZhRzUtcExkYmZMNVRLOEc4Y2cxM0U?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Científicos descubren cómo podría regenerarse el corazón después de un infarto",
+    "source": "xeu.mx",
+    "date": "2026-12-08T21:24:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkRWYU5TeXM3enlaa2s0Zk00WS1XWG9TWlFDT0pBSTNseHgtOUdlTVFlbHdJUWVmejVUeFIxRkZTMlUzQjA2V1E1OU9pa1Z0Z09LYkFaZ1dmS2JmVVdFOG9yZ1BCMFRzYmdTSG43QjZIbjZfQUdNbWhxMVdGeDUzMGcyNmRCdUZyVWt1cjNVOTJWY3dDVnhmaXAtZWZQcVhLSTI3YzE5WExGYWhfVkdMSGc2aXE?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Toll-like receptor 4 links cerebral injury to gut barrier dysfunction, bacterial translocation and immune remodelling after stroke.",
     "source": "Br J Pharmacol",
@@ -2992,69 +3006,6 @@
     "source": "Eur Heart J",
     "date": "2026-12-03",
     "url": "https://doi.org/10.1093/eurheartj/ehag953"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CNIC celebra la Semana de la Ciencia y la Innovación 2026 con actividades para todas las edades",
-    "source": "https://www.cnic.es/",
-    "date": "2026-12-01T12:24:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDE5OEt3ZmxrakluTDJMWGlZWXVObURQZGZlZGpLT0pqMTFxR0Jjb0pVMUstd2Y3Um1za3FrVWFaQ0R1Qy0tWEdFQWxnVG5pWnpjMFV2VUFaZmc5dTM4SXBHamhXV1AwY2RrME95Q1REU2g4bmt5N2xnRDl6aEtlRFFGOWxnMy1yNnlJUFhhWGZnbEhvVkZrbUtoV0RDRkdjejZ2R3VUMzk0dDE2dkE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CNIC y la Fundación Occident celebran un encuentro en el marco del Programa de Investigadores Visitantes con Stephane Heymans",
-    "source": "https://www.cnic.es/",
-    "date": "2026-11-12T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWUVtYWZLaWtYTldYWlNRYW9BSnlac1hDY2poUEdaWnA3bEFaQjRhREpqaF8tRVBmUkNVN01USmI1Zng4V0ltOVUyTl9XWG9sQ19BT1JSUUpKNGNWNThNanB1WkYxcFFwUFF1Q3FVck9DVVpiUnhOdDEybXRGMUZqUXo5X2c5U1J1bVRrQ2FGTTBJbWF2S0tkalYtM1FwQ0w3ZTYxdXFMdzROTjJueHdaNmVYdy0wV0VxcTM2UGo4Yw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CNIC participa en CHAIN para acelerar el uso de una inteligencia artificial fiable en la atención cardiovascular",
-    "source": "https://www.cnic.es/",
-    "date": "2026-10-13T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWE4QlpRYlZyMEJxYzJKN2owYlFhc2tjTk9YcnJSLXh0OHBBV1RiOExrbG40aE1tczJXMFBQYVEwQ1JNMVM3ZjMxZVZPQzdCX0FCUzRfdDBRR1dPTW9XSG8wMXU5SHVNbVdEZkpnbVhzTXNqNER2ZlpsRExSVmhVeTJIblFURXU5RU5Oc1c4TVZGZzNnRmtLYXV4dkRtNFZsZXdRazZoN196QXEyU2tV?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CNIC obtiene por cuarta vez la acreditación Centro de excelencia Severo Ochoa, del Ministerio de Ciencia, Innovación y Universidades",
-    "source": "https://www.cnic.es/",
-    "date": "2026-07-13T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El CNIC y la Fundación AstraZeneca reúnen en Madrid a jóvenes científicos y líderes europeos para impulsar la estrategia cardiovascular “SAFE HEARTS PLAN”",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-11T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHdUN2ItT3RTZTAxNGtjN1o2QldwbUpPTWM3YWpOTnU1TkxqaTh3YzlNQ1hjdzdXSk1iV2RYb1VVbE9iZ2Q5dEUzOVE2T0ZnQVZlWGFhTFNOQy1IVDVpaHVFXzdZVDdiN2g4Z0hveUt2MTl5RFQ0UW1YQld0eXROM1h5NkNvem1RaUtjbWNrNmFEQzhvU2FhNmVBbjFXNjBkTzM1NUN2RWNxZFFRRk5NNEg1MDJVOWZSWXVkRDRvVWk?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Dr. Borja Ibáñez, director científico del CNIC, recibe el Premio Rei Jaume I de Investigación Clínica y Salud Pública 2026",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-03T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "REBOOT: el ensayo que cambia la cardiología y consolida al CNIC como motor de la nueva práctica clínica",
-    "source": "cnic.es",
-    "date": "2026-05-25T15:04:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOblB2d3hsUG5NZlo3Q3hMUXhGUW1zeW1sWjF6QVZPcDdUSlJXRTNnSHQ2Rjd4YW9WVXRlTlE4MThpZ3dYYkxCZmNVcTFXT1ZfSjhGX1R3SHdUc01FSGp1LW1Lc1pzUXFBa1hxVzJpazhLNVZwUXVfUjk2Nlp0bm01SmV5U3ZHUFpNVWRxQ2ZzTXU1TFRLQlFR?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "CNIC en el Congreso Europeo de Cardiología",
-    "source": "www.cnic.es",
-    "date": "2026-05-25T13:31:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJLcGtRMXNOUDNhbHdPS0FKOXBvc1FfOE5ILXc5NzVET01BOV9LMjVpNDJ6d1BIbGJIb1VhdGlONHp5QURxNXhHRUhTNklYOU8zWjg1MlZmVUoxZVppeUl6WnhGaWVsSWRVMG90UXB4QW9pWDNPb1VkMk5aclBYS3hIeVRRTVNEbUdVXy1YbldPVWpSU19r?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "CNIC celebra un encuentro en el marco del Programa de Investigadores Visitantes impulsado por la Fundación Occident",
-    "source": "https://www.cnic.es/",
-    "date": "2026-04-10T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWUzVV9EajB2MjlIa2pSOC1pdF9wLXBEQzNqczRsNGY4WmtTSHJHTnlycTcwaTZwbDd5eXZGQ0stRVM0OHQ0V3lzY1o4dkRPWEhzX2RJOXRxaGhFSHZDNU1iMFlCaHVpUHNQS1BVenRhXzlOZ2JrclRkc0U4cnRYOTk2V0wxc3MyZ05PWFNxV2szRWQxRlBDRUNFSEFyOVBxREZSLU8wcldYdmxiTnJLY1NwWVVqRVV6QkdDMzkzaw?oc=5"
    }
   ],
   "csic": [
@@ -3693,6 +3644,13 @@
    }
   ],
   "ranm": [
+   {
+    "kind": "noticia",
+    "title": "De brebajes y serpientes: entre la triaca magna y una emerge",
+    "source": "www.madridcitytourism.com",
+    "date": "2026-12-09T14:55:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzMwSFROWFE2VWg0cFVMNi13SUdsdThmcnVFWjJINjdiRmRCa1R1M3NrbzN6U0w5RXEyU1I1a3BMRVRHSmw3X2pmUEUyeWk3anBJRVFYTnd4eVJvMUp3aVEtRzdwSkRvTEFPQUJQMk5vTGdQZFVCU093WUc0a1pkZnhxTVg0TG5RWnNmYldTZFNvMkRrVWxydWpTamNTQk5FOHBvS1lfZ3B1dUxpN2tiQVlLZlBTNmpiTkFkQQ?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La Real Academia Nacional de Medicina premia la labor solidaria de los sanitarios de Ceuta",
@@ -5010,6 +4968,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "La cronicidad pone a prueba la seguridad sanitaria: la OCDE advierte de los riesgos de una atención fragmentada",
+   "source": "ConSalud",
+   "date": "2026-12-10T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVBwWnFWbzRxeVhJVV9YWXJOY1hmNDNQcVZDZGJEcE5uRGlHUmN1a1NJY2NVakpjdVRKUjRHbmVFazlvSkFDanVYV1N1LTl0Ty00Zlo0V0JsNlI2ZHY3bHFPa1pwSTlfaWo4R2MwbWRlYXlBY0tRTmhTcG01eWFQZl9ISFJuX1FXbWVNOE8yNEZCZkxZeWF1QXNSSk12M1RJNVB5Yi13ZDh1OEctel9tMHByLVRjdWllT2NCVVc2b3paWTNrNGhvRHQ3bU1WbnZuV0FHNWQzdHdkTVhkZWotT0tjbw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Colombia triplica sus aspirantes al MIR: “Aún quedan muchas personas esperando la homologación”",
    "source": "ConSalud",
    "date": "2026-12-09T21:30:01.000Z",
@@ -5026,6 +4992,14 @@
   },
   {
    "kind": "noticia",
+   "title": "NTT Data archivos",
+   "source": "iSanidad",
+   "date": "2026-12-09T19:45:25.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fT2ZWSlBleFV6YWRIRkxqMjhMMy1pM1RnUGtkd2tEZ0tLR2RPZ3VqLVc0Z1Z2d3ppYVlxV0dnYUdzRGhlOHBrYVdMVGcyc0JPQmc?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Sanidad publica la lista definitiva del examen PIR 2027: 4.038 admitidos y 96 excluidos para 293 plazas",
    "source": "Redacción Médica",
    "date": "2026-12-09T19:28:10.000Z",
@@ -5039,6 +5013,14 @@
    "date": "2026-12-09T19:26:31.000Z",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVVFtaFZKQnJmRWl5aUZfQ3BvNDgxbWdyQUtDdmM1LVhNRUZyWXowVEQ2dzdRWFdwR29hTHRmSXcwNk9MY2EzWUdZaTczR3FDMFh1NlNzZUYtVUtUUHlQR3FFTEtkcDRXcDJKbkhpRUhkRnpCUjBUbVllbjN3b2tfMTZfVFNnY1hmeGQzd25vZGNDdHlmYTBybmMwWVZuaUhxQkdxNzBwT1padEZ5d0ZTYnNYc1JfZEVNV1VUNEhmSXVVNnkyU09OZEF6TEdlcDdqdXR1eHZ4NGpfT1Rjd25fYTc2b9IB6AFBVV95cUxON245NUVMRV92dmNnalNBV05TMkY5Q0twTlZlNF9JaW80OFBSWXJudkFCYW5YQWJ0SGNUMGhxSlNNamNNSUl6dlFRVGxuZHdoN3M5VWZUX3lvazQ0RVB6QjZUUkcwcWwwOVZoWWNQZ0RwOV9udmtsRW9hdk1wUl82R056bGZBMmp5U1c5SWhNLTNjT0V2VExaWGYybzItTVRCb3VpMURIR2ZRLVpjUnE1ZHhVRnYyNVRERDI2LVJZbml4MXBwQk9Yb2RybThpVDZ5djlwSkpZb3NTYlZ5Q055S2dKTllFWG5t?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Urointec archivos",
+   "source": "iSanidad",
+   "date": "2026-12-09T19:15:04.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBteUJTN1dUd1FONzhOaVJoQjduQUF5TTNIWTlCZ3VnbmJYa2xZWWRNRzNWdHY1THFlNFRGQ3gxN094N29kU3EyYm9CVjhEZmlqYUE?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5222,30 +5204,6 @@
    "source": "iSanidad",
    "date": "2026-12-08T11:02:50.000Z",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDNBQUsxLXN1LXl2VFd5N2lwdmZ4Z3RpX3V5RnNDT3lBM1YxOVRObE9BQ0VadnoyWXd6bjJtdEI3SWNHVkFfNTZ4a21kXzNycDhqYmU5RWdFa0VydXMzTko5b3J2VXhoRFMzT1hqV21OSHdnR0p6ckNJNUprLWZKaEc2RkV6S01ObzM4S01RdHg4d21WLVBoYnJCSmpVcUJo?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "¿Qué perfil busca Feijóo para Sanidad? Los cuatro consejeros que marcaron su etapa en Galicia",
-   "source": "ConSalud",
-   "date": "2026-12-08T10:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3JfSjZDcExyTVFxOGFIUWY3czJQTThxSE1KTUI5Qnp1eUtsYjExMms5c0F4eVd0UER5WGVwWFMwUlNsR2x3Wnhud2NIMERwZ1RDZFFrRlB6b0NoV0Zjc0kybU9aQkE3UUNRMU5fX3djTTd5NEVwc2hZbC0wUmdaZ0pYVnhjcFVTQmx2WDZlV2JuU2pXUDVCMkpnMXhqOVRhRU1DaExPTnFqYnBEUkU0cmZqN25hX09HelBORWt4SEh4Q29YVGVIWmlrNA?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "“El modelo de acto único de las unidades de terapia intravítrea se asocia a mejor adherencia y mejores resultados visuales”",
-   "source": "iSanidad",
-   "date": "2026-12-08T08:26:25.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdWhCU29HMXYySHhEbGFUS1V4NEhKVDJQcmtsREw1anRzNGMyaS1SVWhmR3dDS1V3MHBfM3lZdmVRd2U3aS1ERDhWVXVQWTl5VGdUUnBwdzVCN2ZKMEFXTnV5RjBfbG5TVC1fRTN0WWJkYVREQ0Y5SGdHWU1qWWRncklOQlRJSUU0MTA1dmJfOE9uT2hYNDRCOG84VVRtS1FqcFhnUm85aUlFZGRjRFB4SVZsU0I4Z0lYZC02QkVKMEVhSnl6WUlPVHFCdGdwU3l5dE9IdlVLaDRhdVVUWVBoZDhSVng?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Noticias breves. 8 de diciembre de 2026",
-   "source": "iSanidad",
-   "date": "2026-12-08T08:21:28.000Z",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iTWdjZllVTnpWQ2x5OG8xS0QtQ1NlN2pmYkJVal9MT0IzZzZjUTF4cHJjTXA1bDR2YjNJcGtGOHJwOV96V1Fka3hHOTJEVlZ1MkdtdDI3dHdmUUJDZjlaMVVTQUJSN2dwcUd6d1hlX3Noc0F4ZWc?oc=5",
    "outlet": "iSanidad"
   }
  ]
