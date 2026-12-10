@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T05:45:10.935Z",
+ "generated": "2026-12-10T06:34:12.174Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
@@ -710,20 +710,6 @@
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRDZVb2swVldqdzJYajJ2eDdvWTdOcFMzNnIxQTRIbEVFZ2ZEVl9TVDQ1VXZzVU54bzBBMlAybGxmZ3dtWng5R2FpcnlaXzVrVUpXWFoyVDBZN2lMdkhfS1FSaEVrYzJjZzd1QVF6cW5KNE1pcEl2ZGVWUGZfMDQ1R2pfWHBHemNGb0drelFNNDhINHdnOWZzN05NREZhZW82ZkdOc1BHZ3NnY2xMTGowZGluWXo0M1lJTURkaGxjcG1vUzBpY1dZZ1F0WjRIeE9neUhOdnBtelRKUDI4b2QtUDl4cGY?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Proteus-Like Profiles in Newly Diagnosed Prostate Cancer and Overlap With EAU and NCCN Risk Groups.",
-    "source": "Prostate",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1002/pros.70286"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
-    "source": "Pulmonology",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1080/25310429.2026.2764403"
-   },
-   {
     "kind": "ensayo",
     "title": "Research Study on Whether Semaglutide Works in People With Non-alcoholic Steatohepatitis (NASH)",
     "source": "ClinicalTrials.gov · NCT04822181 · active not recruiting",
@@ -736,6 +722,20 @@
     "source": "ClinicalTrials.gov · NCT06632457 · recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06632457"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Proteus-Like Profiles in Newly Diagnosed Prostate Cancer and Overlap With EAU and NCCN Risk Groups.",
+    "source": "Prostate",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1002/pros.70286"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
+    "source": "Pulmonology",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1080/25310429.2026.2764403"
    },
    {
     "kind": "innovacion",
@@ -1031,18 +1031,18 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUh6U0otd2hSQks0RmRwakV5NEN2ZEkzUmpWTUF0R3NBcGI0Z0Y4UVkwMDZ6YkUtTFl3QlJRR255b3VvWkc1WTlDS1JlVVNjMnE5MkhWSnZ4d0pjdlkwYnhCTlR4d284czZsYkVPd0hxaFdiVFBqVGszNjh5QUVYWGQzMGlTQmtDVVZYblV2VzlxYlI5RHpQZnUybnRFcDdwbF9nVW5PNjgxRFV0SUVBTF83ckFNMU1hdFc3ZDNR?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
-    "source": "Rev Endocr Metab Disord",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1007/s11154-026-10108-8"
-   },
-   {
     "kind": "ensayo",
     "title": "ALND vs ART in Positive Sentinel Node After Neoadjuvant Therapy in Breast Cancer",
     "source": "ClinicalTrials.gov · NCT04889924 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT04889924"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
+    "source": "Rev Endocr Metab Disord",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1007/s11154-026-10108-8"
    },
    {
     "kind": "ensayo",
@@ -1133,13 +1133,6 @@
   ],
   "ileonor": [
    {
-    "kind": "publicacion",
-    "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
-    "source": "Pulmonology",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1080/25310429.2026.2764403"
-   },
-   {
     "kind": "ensayo",
     "title": "EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease",
     "source": "ClinicalTrials.gov · NCT07064473 · recruiting",
@@ -1152,6 +1145,13 @@
     "source": "ClinicalTrials.gov · NCT06238622 · active not recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06238622"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
+    "source": "Pulmonology",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1080/25310429.2026.2764403"
    },
    {
     "kind": "ensayo",
@@ -1282,18 +1282,18 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnM5NEhxY05pc1luODZUaW9VdHlzOUVwWXlDVkxIUU1hYlAxaEhSelZwUUprakV0dUlGR3VZcEVxTmR4bW1JTzBhbzQ5RTlKTW52bTdJaENIVFAxR2RlSS1XLVVmQnJRWW02QmlEUDJja2lTeWZYZzNMTVVLVnNkSnp5Ulo5U1hzVVZra0ZkUVQ2U2M3eGotRkxITGFDQmVYWGNacHd0VS1rSjZwcVQ0a003VDJJSG5RWXhZN050Q0tBM3Rv0gHKAUFVX3lxTE82WjRlbm1KcW5nOUVLRUlBWXBpd3RSVXdWZElTaVp2bjdmdGh2SG1pWlRQRmRoYVhrV3ktQi1RdHpBTXJVeTM5Rkh4UWxJWEhneXRRSllIVzR0bWN1VkVnbjVKOHExTXdWUjk0TG1KbDBrMzh5SkFvMWFEV0FabWRoV1NHb0Qzem4zTnJsUWlZdTdrMUwxWEQ2dnpGUEs2UmpPOEhLem5BMTdROERYcTZNalhrSkdZX1NFYzVtVThMS1BWQlI1X2Jaamc?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
-    "source": "Neuro Oncol",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1093/neuonc/noag293"
-   },
-   {
     "kind": "ensayo",
     "title": "Efficacy, Safety, and Pharmacokinetics of Tirzepatide (LY3298176) Once Weekly Versus Placebo in Pediatric Participants 6 to Less Than 12 Years of Age Who Have Obesity (ADVANCE-SURMOUNT-KIDS)",
     "source": "ClinicalTrials.gov · NCT07817875 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT07817875"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
+    "source": "Neuro Oncol",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1093/neuonc/noag293"
    },
    {
     "kind": "ensayo",
@@ -3013,6 +3013,62 @@
     "source": "Eur Heart J",
     "date": "2026-12-03",
     "url": "https://doi.org/10.1093/eurheartj/ehag953"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC celebra la Semana de la Ciencia y la Innovación 2026 con actividades para todas las edades",
+    "source": "https://www.cnic.es/",
+    "date": "2026-12-01T12:24:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDE5OEt3ZmxrakluTDJMWGlZWXVObURQZGZlZGpLT0pqMTFxR0Jjb0pVMUstd2Y3Um1za3FrVWFaQ0R1Qy0tWEdFQWxnVG5pWnpjMFV2VUFaZmc5dTM4SXBHamhXV1AwY2RrME95Q1REU2g4bmt5N2xnRDl6aEtlRFFGOWxnMy1yNnlJUFhhWGZnbEhvVkZrbUtoV0RDRkdjejZ2R3VUMzk0dDE2dkE?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC y la Fundación Occident celebran un encuentro en el marco del Programa de Investigadores Visitantes con Stephane Heymans",
+    "source": "https://www.cnic.es/",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWUVtYWZLaWtYTldYWlNRYW9BSnlac1hDY2poUEdaWnA3bEFaQjRhREpqaF8tRVBmUkNVN01USmI1Zng4V0ltOVUyTl9XWG9sQ19BT1JSUUpKNGNWNThNanB1WkYxcFFwUFF1Q3FVck9DVVpiUnhOdDEybXRGMUZqUXo5X2c5U1J1bVRrQ2FGTTBJbWF2S0tkalYtM1FwQ0w3ZTYxdXFMdzROTjJueHdaNmVYdy0wV0VxcTM2UGo4Yw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC participa en CHAIN para acelerar el uso de una inteligencia artificial fiable en la atención cardiovascular",
+    "source": "https://www.cnic.es/",
+    "date": "2026-10-13T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWE4QlpRYlZyMEJxYzJKN2owYlFhc2tjTk9YcnJSLXh0OHBBV1RiOExrbG40aE1tczJXMFBQYVEwQ1JNMVM3ZjMxZVZPQzdCX0FCUzRfdDBRR1dPTW9XSG8wMXU5SHVNbVdEZkpnbVhzTXNqNER2ZlpsRExSVmhVeTJIblFURXU5RU5Oc1c4TVZGZzNnRmtLYXV4dkRtNFZsZXdRazZoN196QXEyU2tV?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC obtiene por cuarta vez la acreditación Centro de excelencia Severo Ochoa, del Ministerio de Ciencia, Innovación y Universidades",
+    "source": "https://www.cnic.es/",
+    "date": "2026-07-13T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El CNIC y la Fundación AstraZeneca reúnen en Madrid a jóvenes científicos y líderes europeos para impulsar la estrategia cardiovascular “SAFE HEARTS PLAN”",
+    "source": "https://www.cnic.es/",
+    "date": "2026-06-11T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHdUN2ItT3RTZTAxNGtjN1o2QldwbUpPTWM3YWpOTnU1TkxqaTh3YzlNQ1hjdzdXSk1iV2RYb1VVbE9iZ2Q5dEUzOVE2T0ZnQVZlWGFhTFNOQy1IVDVpaHVFXzdZVDdiN2g4Z0hveUt2MTl5RFQ0UW1YQld0eXROM1h5NkNvem1RaUtjbWNrNmFEQzhvU2FhNmVBbjFXNjBkTzM1NUN2RWNxZFFRRk5NNEg1MDJVOWZSWXVkRDRvVWk?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Dr. Borja Ibáñez, director científico del CNIC, recibe el Premio Rei Jaume I de Investigación Clínica y Salud Pública 2026",
+    "source": "https://www.cnic.es/",
+    "date": "2026-06-03T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "REBOOT: el ensayo que cambia la cardiología y consolida al CNIC como motor de la nueva práctica clínica",
+    "source": "cnic.es",
+    "date": "2026-05-25T15:04:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOblB2d3hsUG5NZlo3Q3hMUXhGUW1zeW1sWjF6QVZPcDdUSlJXRTNnSHQ2Rjd4YW9WVXRlTlE4MThpZ3dYYkxCZmNVcTFXT1ZfSjhGX1R3SHdUc01FSGp1LW1Lc1pzUXFBa1hxVzJpazhLNVZwUXVfUjk2Nlp0bm01SmV5U3ZHUFpNVWRxQ2ZzTXU1TFRLQlFR?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "CNIC en el Congreso Europeo de Cardiología",
+    "source": "www.cnic.es",
+    "date": "2026-05-25T13:31:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJLcGtRMXNOUDNhbHdPS0FKOXBvc1FfOE5ILXc5NzVET01BOV9LMjVpNDJ6d1BIbGJIb1VhdGlONHp5QURxNXhHRUhTNklYOU8zWjg1MlZmVUoxZVppeUl6WnhGaWVsSWRVMG90UXB4QW9pWDNPb1VkMk5aclBYS3hIeVRRTVNEbUdVXy1YbldPVWpSU19r?oc=5"
    }
   ],
   "csic": [
@@ -3364,6 +3420,69 @@
     "source": "Gaceta Médica",
     "date": "2026-12-03T11:58:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04YTd5dkVSWmZZOHZ2VnhDRFZ5cFZNS0JPQ2RyaDNrUlhONUJtWVFfeHdiVmFiYnZSWlVqZ3BlenlGcUZBVElNNGpScEVUSFJXS2JBWUhCV1VBa0ZkRHNkWG9pSkl0QkZsb0ZvTnhjQTVFM2F0bEo0RkdHanM?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La sanidad madrileña obtiene el reconocimiento al mejor proyecto autonómico de transformación digital",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-02T07:55:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
+    "source": "Madridiario",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
+    "source": "Madridiario",
+    "date": "2026-11-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Sanidad madrileña se digitaliza: IA para detectar dolencias y trámites médicos en menos de un minuto",
+    "source": "Telemadrid",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
+    "source": "MiraCorredor",
+    "date": "2026-09-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
+    "source": "Gaceta Médica",
+    "date": "2024-02-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
    }
   ],
   "aemps": [
@@ -4760,6 +4879,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "Vivir sin luz natural: cómo afecta la iluminación del hogar a nuestra salud mental",
+    "source": "EFE Salud",
+    "date": "2026-12-10T06:17:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jbkliMVJiU0p6eHVOVFd0QkpNM1ZDZUhwS1JSS1NPaW5zMVJMYnNKaFhXOHZJa0JzamhRbW5KZG9rMzJ0RDBub3VvbzV2bWFjWlAtMVF1MGNpSWF3RS1TZGE0X2FjNEU?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Cómo afecta la luz natural del hogar en nuestra salud mental",
     "source": "EFE Salud",
     "date": "2026-12-10T06:17:47.000Z",
@@ -4862,13 +4988,6 @@
     "source": "EFE - Agencia de noticias",
     "date": "2026-12-04T12:49:06.000Z",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVlQ4b1RVTVNhY3dJYXhtN3o2QnVhcm92UHlPbkg2V0tpR2xYOUJ3X2k2Ym50YnhQUTVxSE5HV1Bva2FuR2Z0QXMxbzFuVUNNT2I2eHBKZ0k0dlFGS0FXbTlWYW1fcWJ4SExZZnA1MlhyWERFTW13R01qTEFjd0F6V1RIMHlpeDRsWGVtQ1hHaGVDVkJZdjZCTnY3RmFPbFE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "¿Por qué reaccionamos casi de inmediato ante un grito? La respuesta está en un «atajo neuronal»",
-    "source": "EFESalud",
-    "date": "2026-12-04T06:23:23.000Z",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45OXBVQW5yR0ttMmJNak40LVd4cHNlVmRRUVlhQkxaLWZrVDRNVllEUldzZGVrNjdRUGFLaU1raHZjR29MYmVBSmF4c3hzVGlCNEVpaFBIX1BzZlByMWxUZWh3TUxKOUJneHVtSlVXWVM1QQ?oc=5"
    }
   ],
   "diariomedico": [
