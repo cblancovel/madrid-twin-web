@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:02:41.168Z",
+ "generated": "2026-12-10T00:51:44.807Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
@@ -120,7 +120,7 @@
   "doce": [
    {
     "kind": "publicacion",
-    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.",
+    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR&lt;sup&gt;+&lt;/sup&gt;/HER2&lt;sup&gt;-&lt;/sup&gt; early breast cancer: the phase 2 RIBOLARIS trial.",
     "source": "Nat Med",
     "date": "2026-12-09",
     "url": "https://doi.org/10.1038/s41591-026-04804-w"
@@ -138,6 +138,13 @@
     "source": "ClinicalTrials.gov · NCT06935370 · recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06935370"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.",
+    "source": "Nat Med",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1038/s41591-026-04804-w"
    },
    {
     "kind": "noticia",
@@ -222,13 +229,6 @@
     "source": "An Pediatr (Engl Ed)",
     "date": "2026-12-05",
     "url": "https://doi.org/10.1016/j.anpede.2026.504421"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial.",
-    "source": "J Thorac Oncol",
-    "date": "2026-12-05",
-    "url": "https://doi.org/10.1016/j.jtho.2026.106248"
    }
   ],
   "gmaranon": [
@@ -1937,6 +1937,13 @@
   ],
   "gsk": [
    {
+    "kind": "noticia",
+    "title": "Sesderma nombra a Ana Pons Talens directora financiera y de sistemas (CFIO)",
+    "source": "PMFarma",
+    "date": "2026-12-09T23:06:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1FMczhtRTc1bE91dnZrSnlCR09WSUxXQTJCTVNJSGhlVlJJUC1SLTZGTm1jYmZTSW15Y000TzJ4Tzgxd1J3UktQakI1RnhqMGowRTJCMWI4cVhYM3N5LXRaeGRkdHRSWnFQWHpvLXJYOGJ1czBWNDVMNjE3bTNPLVJZVVFRZ3VEN3NxNE9PRjhnbXM1VGxFbzhUcGNQN3hTYTF5Z2pjWFdHb3EyWlhpcU5oR2RJQk0?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Gate2Health Euskadi 2026 impulsa la innovación sanitaria y la colaboración",
     "source": "Dircom",
@@ -2040,13 +2047,6 @@
     "source": "PMFarma",
     "date": "2026-12-03T18:03:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdE5YZ1hqQnVPNGo2cEhhY3FMRnczRTdTM1YzcG40eXNXT2c4b1puX2RLRDZwWGF6alVROEx3aGhRVUpxYzBFOFZLbXFQcVFUM0xKTHVYU3ZNdXdEM3cxWWZ5WlVQRUNrQXl3ZDNoWDFqU0FwdnE4VjFCdWJVSUVETmM4eWtBa2thSVBmNWxSOXp0MmFBVHRONWdjbFZ1SFU1dF9pWTdjUFdSRWZMRmxZRzI4ZkZhV2tUYWQyOTM0N2VqMXN2d1NtdA?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Gate2Health aterriza en Euskadi: GSK y Basque Health Cluster unen fuerzas para impulsar la innovación sanitaria",
-    "source": "El Globalfarma",
-    "date": "2026-12-03T17:28:35.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFoyeWl4cThSYklSMzI1ZWI3Q1pxUGp1MWdsTVB6QWFudWVRYmp3RUt3dTJRZGFTSU1GMjAtLXhpaVNDczd1M25zcFdUeGNINGxiNFhRRGZWdG1GZjhJbmhHbXJpU280bkJvazVoT1RmTUtTa3o3MTdCaS03VFRpcnFqLTBPZC1MRGtFRnQwU2NwbU55REdndDQ4Z0tRUnNxWnB3Q0J3?oc=5"
    }
   ],
   "az": [
@@ -2149,6 +2149,41 @@
     "source": "ClinicalTrials.gov · NCT04811560 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT04811560"
+   },
+   {
+    "kind": "noticia",
+    "title": "Johnson & Johnson presenta ‘Diario de Vida’, un documental que acerca a la realidad de las personas con cáncer de pulmón",
+    "source": "El Globalfarma",
+    "date": "2026-11-17T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWpidWsyZ1dQdklPeDZraDkxQm9Kb0FFT0lOcXpfQW4xNlVlZVR3NmlTNHFPa2dUTEtQcnFBT29Vay1pLXdLUVBBdEI5S0h6X1JSOHZ1N0lYT1A4VnhoQWRzM1Awd3ItcHgtMEl5ai1UMERxNGx3UVpnU1Z5WXAwNFh0aXVGbHotQkxhaVcwMWNEZ2dhSm9TWmlfVkg2R3M?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Imaavy (Johnson & Johnson), disponible en España para adultos y adolescentes a partir de 12 años con miastenia gravis generalizada",
+    "source": "El Globalfarma",
+    "date": "2026-11-05T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbk5PbV9VWEdzcnlyd19xWlJKdERSSkh4M3c2SEJrMEJlcEFlN3YwWjFpVHY1QTRvT3NVcW9LR3NsY19rbEhsWXl0MThXVzZsZ2l1U2x6RFp5VE0yR1JoeldWdlRlYUNJNDFBVGVOc1lwa2Z0Q0oxa0hBbWlKVGppRV8yQ1NyZTNYSGxDTkEyT2hMRHNmeC1JV1hFeVRCdDZmUjBSTmpYWEJ0cmU5LWdfZ3FkRHIyOWFD?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Johnson & Johnson actualiza su Modelo Afectivo-Efectivo: «La innovación alcanza su verdadero valor cuando ofrece una atención más humana",
+    "source": "Gaceta Médica",
+    "date": "2026-10-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2VtSW56UnJXNzBiM1dBNktrNVRjVXVQRVNMbmxDMEJDMmRmaVJ1MHpJMlhiYVBmR2Y3VXhKRWo5cGZxUERyRVA5MU5GWGdMS21WSmRZeDlOR0ktVWRJN3BPQ0QyZ1R0N29sWXNjemgyazZaTG53ZVAwcE9mejZ2SmlnaGg3aTdjRXhnQmowZUVwaWJzc0hScW5kZjQxNDlZM3dXcE5MVDB6djgxUlc0UkRfYw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "David Beas (Johnson & Johnson): \"La innovación biomédica debe evaluarse más por su alto valor social\"",
+    "source": "El Español",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPeXBPTy1nUW5EUmhiU1ZjZUJIRkRtRUR0STVsY3VjQXd3MnN4Ti1sRHYzSVZBcDd1YzVQekVXSmpxRzd5SDYtUkhsN0tDdzBsU0lINW5ES1J6S3ZtbVRvQldMWUhGNFd5RER6QVFYTTRlY3Vpbmt0UlhvaGFaTDVWUGJselZhYTBjNGx1cXVDTE15WmdWUGQwYmRZWG1zcU9xWVBNcmhpcFAxUVZMNUJudmFwaGttN1MwN2FDZVU5MTdQRFhZRmZ4VHRIM2h5QUJ4bFpPSmp1R1dUd3l4TU5ka1NVX0Q0aGZiUjdZajV0U0c3S3JrSFpERkVvMEEzeVN6eHFwbEZ5MUZDWVJfOVI2cUpNai1IU0xp0gGeAkFVX3lxTFBrZEk5ZVpfTXM1ME5vdzhHSlZ0OEFyR3NkT0xlbHZneV82ZXE5RmpiSjJPUzBkMmR5ZEliZ3oyMzBTSDVYaDI0Mzc5Q2RvSUtWZkJvZm5leEFSamhzTnAxZFFDSFd4aG9OZHlTZFlpN09Cd01vVVpCN1N1WmoxckkzTnZBZmZac3VMNnRxT0UtbWx6SGpZcjM5STJVbVlHLW5TQ3BkaENNRGtPbzd5Z0lhNGZQNFUyaVdCQkRrT0VRaU05RHFkVFNaRFFtX0RBNVhuSzFvdEdFMW1OWVJfNGx0Q0kyUFYzQXFOSjNtRGwzV1BGaGFrZmVMZk05N0FDbndsbkdLQTZ3Q3RxSE14MW5RMmxyU1c4X3gtNndHNXc?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Empresas.- Llega a España 'Tremfya' de Johnson & Johnson para pacientes con enfermedad de Crohn y colitis ulcerosa",
+    "source": "Infosalus",
+    "date": "2026-05-11T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2RJOElEeXdKOWJ3VGNGUWlmUUZpZEFqZGFYb1Z2empmbnZKY1dENXJ5Tl90SEVqMkFrQWlPMngtTElSVTJiUV9tSmNWS2N1TERzSEFJS0ctRzJPQ2hjbFlmdTRNbHUzdDV6LTBfWmN1a0xxaVlic2hJSVlmNUVDWVVBNFRHLXdhUHhObVdyNEhpZjM1RlJJNW5oMU9OdnhQZDFsbUpVS1pIYXlwTW5MZ1A5aFhJMHBxa0ZUU0YtQVdBeUNVdDZjeG8zdXlCcUVUTXM5U001ekpuVjlFdmI5cVBCUmYwUms?oc=5"
    }
   ],
   "roche": [
@@ -2656,7 +2691,15 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRmtyLW5TUDFkTUFFT2pXb2xkd0pTcFI2LWpTMWJlelpfb0VkX2RqeGZodmpKdHVrUmJCSl9BaHk5ZXhIT3dZNmFQQ2NwR042WGNnVXlncXBYTHRnQ0N5MHRLWkF3ZE03dlh6WEZ1TFRYUEltVTVmOEFLY0tPNTVKajNpUXF2ZHFnQXE4aGgyV0xidlMzUWtweVpkZklCRmh6WFJkUFRTYjMxMGhyTHRUVUQ5b3AzYUdDV3Zacnk0aWNOSTBMU2NjM3FJSUlaVUVGWlE?oc=5"
    }
   ],
-  "gehc": [],
+  "gehc": [
+   {
+    "kind": "publicacion",
+    "title": "Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report.",
+    "source": "Eur Heart J",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/eurheartj/ehag916"
+   }
+  ],
   "abbott": [],
   "isciii": [
    {
@@ -2677,8 +2720,8 @@
     "kind": "noticia",
     "title": "Aprobado el real decreto que regula el Comité de Cuidados en Salud",
     "source": "Ministerio de Sanidad",
-    "date": "2026-12-09T12:39:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZ0I4Uy1PeUV3OHR0d2F4SkVvVlVtQUs1R3c0UW1fR004X2hkZWtVV09tdF9yM1pxQkEzTWtwVTNYbjU5bjFpOFRHSkptWkNJdlJ6NzFrVzNIaHZ1UHh0ZVFGWENlT09RSTUyZ3l3?oc=5"
+    "date": "2026-12-09T12:40:07.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05UUFFODNsZ3RDS0J5Ynpsc0NMdUtObDdwZlIyWXJ0TVhKX3Iyb0ZXVHpaRkpqbDBXbFRVdjdfY3RYWm53NlhBb2MzSWdtNkNuTDRsXzdJSFpKQXcyVDN4NEo0a3RQX0FyLUNmdHRR?oc=5"
    },
    {
     "kind": "noticia",
@@ -3088,18 +3131,18 @@
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVkNSdVJ5OVVCdlNaTTVveDRPSG9UR3ZjUDZsUnpRQ2I5ajNSUkUtU3pvclpOSXoyaklWbXFtYm5oS19Cc2ExcTNNc3RLR0Y4Sks4ODd3OVNTV2xDZ0Vxb1JDbDNRTjdkQkJRRUZDbEhDV0NJYUFNRUxDNG9BY1phRVlJdHlIYWlZT3BXZmxORzgxNnNzeUh4dFdwM3M1QXViNXFLdmQ3b1hmeEpDMElmV1hDcElnMGVZeHRB?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Aprobado el real decreto que regula el Comité de Cuidados en Salud",
+    "source": "Ministerio de Sanidad",
+    "date": "2026-12-09T13:21:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50d3pucmZRcTkta25BWkZvOFpldnJJZ0ZWT2ZCVGVoWXR6eVBtVUNSak81cVpDZlUwVlBBNGFrZlFaVF9GQTBkc2lhRDhxRk5NNWV3ZEtEbVBQZk9QTFduVUdrTmdHSHRXemc?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El Consejo de Ministros aprueba el real decreto que regula el Comité de Cuidados en Salud",
     "source": "Gaceta Médica",
     "date": "2026-12-09T13:03:41.000Z",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT01RdFJLQm5pQ3VoQ2haRDVmVDQwWkl4LUNiaHR6NU1SRlIwV0RwZ3ZPXzFQUkNKRFM5dm9sWWRTVy1MM0RZczVBUDBRaDhlWkFqUDRMUV95d1FtT2gydFU0UzFNU3FJVzNySFg3Ymdtdm9UT0picExnR2gxS3dzcXo3WGI?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Aprobado el real decreto que regula el Comité de Cuidados en Salud",
-    "source": "Ministerio de Sanidad",
-    "date": "2026-12-09T12:39:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZ0I4Uy1PeUV3OHR0d2F4SkVvVlVtQUs1R3c0UW1fR004X2hkZWtVV09tdF9yM1pxQkEzTWtwVTNYbjU5bjFpOFRHSkptWkNJdlJ6NzFrVzNIaHZ1UHh0ZVFGWENlT09RSTUyZ3l3?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3196,6 +3239,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Las Rozas renueva su sello Ciudad de la Ciencia y la Innovación",
+    "source": "Madrid Actual",
+    "date": "2026-12-09T16:32:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUgyLTJ3bjlkdVp1TnZkS0JhcUtnRmJUai1YWXFZNHprUzUtTDdlVzRIMEdKYmVhbE9VamIwc2poaEtJUEw3VzliOFE5MmpoVFEzWkZkRHRjZ2pnLXNWZnNqMkZVSmdmcmhNMl9UOFVWYVF4dG0tVEl5NU96ZVo4U2VSMkJxSWQ4SWtySkp3bmd4azJPZ3lLMnBmUTVaYTI2b2Vua3lXbU1CbXhoRm5IVWFFYWZRT0ZjeUJhVzBaam5zYVoydkptNHp1TQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El Ministerio renueva a Las Rozas la distinción 'Ciudad de la Ciencia y la Innovación'",
     "source": "Madrid Actual",
     "date": "2026-12-09T16:32:56.000Z",
@@ -3284,13 +3334,6 @@
     "source": "LasNoticiasRM",
     "date": "2026-12-04T13:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUbEFaSWkxQVBfODRKem5vLVNRcFkwRzRXUDJkVVozZzhsa0U0b3VCSmxvTkV4bFJXQjAxUW1reWVwVmhfVjhuYktVR2k0MFNYdmxINmx0WHdEM3NrcEVhbmNLNDhjby1CaF9RVTF3LVp6dFltU0o2UDBycw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Analizan la discriminación hacia mujeres en entornos universitarios",
-    "source": "ULL",
-    "date": "2026-12-04T12:58:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWxCUy1feTJKak5YRUpLc0Rvb3l4NUxvdUtEMERTc1hSX1ByNVpQY0Ffd01yMVhzWDdOM0lpUG4wNkVPclozakhDR3FLaUVETGpJYmd5X1lRMmk2TDdyM1FPR2tjUjFUUzVka2hOLWpOaHRZX1dLWmdzRzVXQUFYV1VUZVFFM3dzNkhWMy1VVm9NcGZrUmZBQXh5eWZwSFBEMk43UVlRUE5qZUVGRGhYY2JPdGRneGRvN1RUMkY0RGg?oc=5"
    }
   ],
   "consejeria": [
@@ -3881,6 +3924,13 @@
   ],
   "upm": [
    {
+    "kind": "publicacion",
+    "title": "Lessons from FLOWERING LOCUS C: a model locus for transcriptional and epigenetic regulation.",
+    "source": "J Exp Bot",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1093/jxb/erag619"
+   },
+   {
     "kind": "innovacion",
     "title": "Nuevo doctorado en Música y Tecnología con la UPM y el RCSMM",
     "source": "boletinbien.com",
@@ -3984,13 +4034,6 @@
     "source": "Front Pediatr",
     "date": "2026-12-03",
     "url": "https://europepmc.org/article/PMC/PMC13825995"
-   },
-   {
-    "kind": "noticia",
-    "title": "Ferrol acerca el puerto a los alumnos de la Universidad Politécnica de Madrid y refuerza su compromiso con la formación",
-    "source": "Naucher",
-    "date": "2026-11-26T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTEVaT2FaQ0REcWRBWmRPbDFnekdERFJBRHk5NmpaLURUckZUeUJMT0VWR0I3YVh6VnpPY0R0SUxTdEJsNFJsei1rSDlQUnhYSmpNdzBhYmtlTnhSc1pnR1hVQks1dmthRFlFQW96S05kYS1NaV9qS3p4RVBXSVgxdDJGQjJjeFFrVjlITEc0Z0tGS2xPOVFzczB4MUI2eU9mVy1XdGJ6MUxzT3BvTlh5TFU0QjhMZkN5clpOb2tac2hxVmpHczhmNGR6ejlLVzFqYUhNdnZkNlZuZVZM?oc=5"
    }
   ],
   "uc3m": [
@@ -4045,10 +4088,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
-    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
-    "date": "2026-10-09T13:49:11.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
+    "title": "Inauguración del Centro Deportivo Seve Ballesteros de la Universidad Carlos III de Madrid – RFEG",
+    "source": "Real Federación Española de Golf",
+    "date": "2026-10-01T03:55:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmZpanhnQ2M0c2dvMFNaNzRwUTVaQ1lXdUpDYUp6NTFaV2czRGswQVR5OWFwTDRCTE1oRWpTTWM1MG5oT0ctMU1lX1c4a2ZfMzduNXNfRHhJRTE1RnNuaks5d0U4VHEzSW92Zk1vSEpUa25vUWtQNjVEZXBVNEFKUnZVbTdsMV85MkNZZWRLQ0dmd3FsTWJ6NXhUYy1YeHpJaHBLZU51SWszeXEyLXluVnVDTF9IRXM?oc=5"
    },
    {
     "kind": "noticia",
@@ -4194,6 +4237,13 @@
    }
   ],
   "uah": [
+   {
+    "kind": "publicacion",
+    "title": "Machine learning methods for classifying tridactyl dinosaur tracks: integrating image and morphometric data.",
+    "source": "R Soc Open Sci",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1098/rsos.260627"
+   },
    {
     "kind": "publicacion",
     "title": "Prognostic significance of magnesium levels in older patients with decompensated heart failure.",
@@ -4531,6 +4581,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Marcelo Chorny, el entrenador de rugby que tuvo cáncer de laringe: «Pensé que no volvería a hablar y he recuperado hasta el acento argentino»",
+    "source": "ABC",
+    "date": "2026-12-10T00:05:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2JWTlJOLVFIdzB3MVVyQ2RSalFvMV81YktITnN1NFBaU1lKWm8wT2hmREl0dW9TUW9YcDN2X1FJMlM1TVVqb0NaVHJmcTJBOWJ0NjJ0Y2dOa3lTUVhJQWhhTm9QVG5mTmZSUXByeEkwREwxM25RZWVIUDZ2N3pFRWtCU0oxVmZIcHZwRlE2TzdWUVZyV2Q1VDlfdnJFcXkwZ2M4T2pCRFlqVUpWVWRuR0ZEONIBuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Bargas estrena uno de los mayores centros de salud de la región, preparado para atender a 50.000 usuarios",
     "source": "ABC",
     "date": "2026-12-09T13:45:52.000Z",
@@ -4633,13 +4690,6 @@
     "source": "ABC",
     "date": "2026-12-07T12:04:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRlFWZ2Y0WmgxdG45dUVwRVhpMTBxcmNjSjNwWHRRYlp6VS11MTZVZUgtRjQ2dmpfTWpwWDI0RWFtQXFHRC1vdXVQa2pLYUlYcDZDZVEyem4yTE1QamQ3YWVPYlh3bXBBY0JFZUdoemRpdGRiel85NEtYaUFycXdKN3FkQ2dzcXVKNFB5RjZRaVZOdHFRU3FzalNPR0RlcWpJbVp5NDdULWJ1VGlTdGpjeTk0czc5UdIBuwFBVV95cUxPY3FnQk40Z1JiZ0ItTmVNeUlXQ0hSdVI0Qk9tM3J5cGllTFNJZEJOeFp2STJqMl9kbVhjTEQ2bjJid3YwZE1oSlZtZUY5NWI5LUtmak5sVVdpNGxTOWI1cWZOY1dQWHVES2RGMUpYWE14R09EeVR1N1F2ZW41M1E3TUg3ZmRhbnkzOFk2RHVPZFcyUDROVmNTWlFpRjE4ZUJxV29WbU5vNllvbVc3TkNBMFRZS0pIU0d4cWdF?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Page defiende las garantías del sistema electoral ante la comisión de investigación",
-    "source": "ABC",
-    "date": "2026-12-07T11:57:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmFPZEc5Q1l4WkppakFXS1R2TDlINkZzT3Q1MzJuYkJLeDZ1enV3bXc0UFQ4QkpRa0xGQzV2X0V5VE02c0JsbUFCcDl6c3M0VFJ2TUNlaTJtWWNxZFF4bXlrSEJudk93NjIzRDB4ejRaQ2xkNTV6M2VWU1c3RkZPalJWZEc0NDZYeDdpbENVbG5ZM09qLWI4ZWpLNGFTcWpKaDFRN3Ric9IBrAFBVV95cUxNR2sxX2ZGd0NER053UDlQcWpaMGF2MHd3bmxsVEprSC1BTEZ2MjJrRlJkSW1vNFZLWDdpM3hUQmF1WmNvVFdmVVpIaGlJaGpNSV9HaWlhMkF6UHltMVhRUHZqd01fN2pnRk9VZ1ZJaW5Cd2dRQVBiRUM3S21oLUlHZndrVnBsWURfXy04aW53RlR2enpSVWtxQzZnWm93WVFNNDZ6aE5GLXY4N3Jk?oc=5"
    }
   ],
   "rtve": [
@@ -4965,11 +5015,19 @@
    "outlet": "Gaceta Médica"
   },
   {
-   "kind": "noticia",
-   "title": "Noticias breves. 9 de diciembre de 2026",
+   "kind": "innovacion",
+   "title": "Tratamientos oncológicos innovadores: más del 76% de las terapias sigue sin acceso pleno en España",
    "source": "iSanidad",
-   "date": "2026-12-09T18:18:47.000Z",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GLTFCMzd3VnQtb0Rqa1hvX3YwcGMyVC1hNi1ham1FLWZYVGxMZmZGSFVEQTBPYzZSYjhqdGQydG5JdDBZckJDS2YxWE5QNlBNN05jTF9XbmlBMVM5cTMycjNPUFB4MW43c1BEYU4wRUhKVVpEVnc?oc=5",
+   "date": "2026-12-09T19:01:22.000Z",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzAyZ3dxOUZhOUs1SjlodjVzaGw4UGtaMFlQQ1NST0ptcWIydFdrNTJuVWxKbFRRaTlaanNEX1ZHOEtBdjBlVHpSOWRkNldEV2hwa2h2WnpmcnNqT0VqTzFNeWZ5OW1KaWdMWjFRWk1KYnItSmJJZTRsb1FpWVhlWHdPR0lUVFdaUFdwY1VSbWtFaUt0N0Nrb0d5R1kwT1hCUUg5ZDVOYy1HT3Q1ZW9ocw?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Inteligencia artificial en el entorno asistencial: IDIS y NTT DATA analizan cómo optimizar su uso en cada organización",
+   "source": "iSanidad",
+   "date": "2026-12-09T19:00:53.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVNUdUhtNm92ZnpYUlVBWkE1eGVzRDlGbmxvZDBJLS13MkRGb1BoWmZkYWtJczVna1hydkxieTZRWlUwcnd0VEc3Q2R0bTI3SmdkTHZnSUNLWmJZclRjU2VYY0E2OW5zRHRjV2pUd0NnXy1EazlSNU92QlZMUnE0ZUlya1RfTmVLZlRILWthTU9TZ3phYVJBUVVaUTdnbG5ROVhqeU5BTmxYZVlIcGFvTk5tQll0NzUzeGhGX3dpN0Z4NlJCdkE?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5002,14 +5060,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-09T16:40:57.000Z",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcUZ4QTNzc0VhVjhTTmtmdGFpSnliZXM1bjZtRFJLNkV4WUxBR2hndWZ1aTJkUDhpRVZSMElncFdINDZjMHlSY3FZM0U4a3pEMUtqMFVlbEs0Q2lRZEVEZEUtdFhsckNwa09JaERGaE12bnlqbjZWMy1ja0hndFo1eGgzZ1IzejhnVkFxaEJTRzJtamN2VGlnOHdyMXJNUHFiRGJjNXh3Wm1hRDlCZGxpWm1LNVRlTXR6ckYxMkl4TElJVzBscnh4eXVPVDZ2Q2tlUHkxbXJBcmNRbmhWYUU3YjZGeVE5ZXpvVnFOOUpMR2JXaGNDdUtHSnVWMNIBgAJBVV95cUxQMm5fLXJZbmZuRVdvbGJRQ0V4NTRzSE85STR0eXk5QXFwZHdCU2RqTGhLQm9RcWVwWjVhZm5YaV9zRkRnLTltcF9wVXVXUjEwT2NpMlppNGNoc1IwZ1BHUHZ2eVJqR2kwVWxCZDVhdUlycjVaeDZzenhMandhdWNMa1FEeVJObHZuRlhuU1ZFMTEwMVZzaGMxb0hPY0JYaXVPb0lWM0FXQUZSenpwLThYZ0FPUG9ZM0VfZHdKSXo2Mjd0V01IbWxzYnNOcUVTTExLQ0QzQkg3bzhuU1p6ZExndmlpUUxwMmh5dzdoNUZSc05ZZmFEWFdtUS1FOWtBZFli?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Europa anuncia un plan para eliminar las jaulas y el sacrificio sistemático de pollitos en granjas avícolas",
-   "source": "Redacción Médica",
-   "date": "2026-12-09T16:25:12.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNkFDdFhJLTJoVDVrRlZVd0NaRzc0SVlBUjdVWkhqZl9mMThJbHU2cGI1Wmc1dEZKUElscDBlYTBfUnhLOUR6RGRSeF9BdmFZbWVzeEJBaF9SbkI3N0tzT1FSSkNuZVBhV0s2SGJrVkJ2bVdaS3hXT0Y2MDhoV2VlclRWYjRDU2FYZ3BPSERKSzZUZzBXMElER1RRbzg3aDhfQW9CTjAwNkVQNjVjV2VmTzk2SjI5RGhHdWZBYlhueEZCcWgwMHhncTlhbF96SlFqNVhuMXRXMGtUVXpJbzFqUG5ZbzNqdTdOUDY4UU82VWpqaWJrdTY2REUzTzdwY2hLbWtF0gGIAkFVX3lxTFBUWnBMeEVETlVHMm5aRGVWWXAyRjhRVGRlUEFHYmlFN3c5MmF4WThMUF9QcWpoVjl2SHQxSVBrcDNlOVhGRHhYbENXNmpQUXZTNV82YVg3WVcwTldRSnFtanVSQzN3OGZFRmRDeklhdjNBTENaS3o3QWhNV1ZxU2ZhTnNGRE92Q2pHUENYeFltUC13OTBVc0ZaeklkUjdUMW1ZTEF1clNvbC1vRmdCUkNadUxXWlJmVzdjUkhDcVUyS3JqSGlqN1Vtb1AtQ2RLb1RReU1HcGNkSndzVG1rbF94bHpESGFCbVQtakxyMTNWMVNyMXdNTm5NeUFYVDQ1WUV2RjlRVy1mMQ?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5102,18 +5152,18 @@
   },
   {
    "kind": "noticia",
-   "title": "Sycai archivos",
-   "source": "iSanidad",
-   "date": "2026-12-09T07:07:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CUnBjQ1U5QmNXSUpCVDFoY2Qxb3VXbnVzZHlYZS1qMU5zVW5WMHhwenRzbXo0MUNvOTRLc095MzRpUk1XNnFNSE9sakxNdw?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "Redacción Médica, aún más líder sumando la audiencia en redes sociales: casi dos millones de visitantes en octubre",
    "source": "Redacción Médica",
    "date": "2026-12-09T04:05:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYW1FXzctX1BPbmZiajdYUnd0elJpRXpyYjE0bkczMUJUYnBWU09pTUI1S2tsUFFrODduN1JBSC1WZDAwX2VoaVdaQ3k4TlZrY2Nscmp2YjZBZzkyZEhZSmZwXy1BdDV5alVQQ0dxU3NROG55N2d6Z3VNYWM5LVkyWnpMZEFTY29HR3Q4VXJXemNyRVNBQmZCV0gxZ25mTFRUTkJwNVZmUVcxaS0tTXNBUFhiRnUtZlUzSXpVVWx4SHBGNWdONGJSZm1xMU5wdlJSZXg4WXFNb2cwVThIaEtZal9nb1FUZGNWTUprenU3V0h4Z0VJUF80UTVVSWxkVmZ4SWZTeW5n0gGLAkFVX3lxTFBOWG1pM3g3YUpsYnpIWE96TFRRQVJNM3luRjVRY0dfUzhPRGdiUmJzRjY2TEctaVlRcUZvaWE3T2Y5MHFjN2hyU1hiYWJLTG8xSDdFTnNTT005S2FrZTRZWVdrM0hEYmRDRjluQ2N3RnpmUmVfUXlJR294Wm9QYU9iNVdTUHNDUlZKb2lla1c2X0JNRGlXQ3pXdFRPYmY5V2NFcGZ6ZV9zTUp0cXlYX003ODNZUmJUUDc4ZV8xZE5scHpvclhhWmtzODh5NUJWODZFeW9SN2NESGpBbnNndVJmRmRZTzhIM0ZOREZ5X0syX2ZkN1AxdmE3QUtHcW1idjlhSThUUkdsQU90aw?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "La manzana podrida detrás de las reivindicaciones médicas",
+   "source": "Redacción Médica",
+   "date": "2026-12-09T04:04:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEpNUi1rM3VMWGliZ2pHMUppQ2NIRy0yV2p6UXNacDM0aWpPeFdmR1AwYmxNX3BsaGhWclZGdmsyQk0xMWgyY3kzbFdLRHkxelpidkhjT25PcFBEd3F4VjNVSEZneFk4VVJnSkRXN3gxYUhqaDJnemlhYUp1RVFkcHRlb0pwZmh3emFOR3RPekNQRGZWampZRzBvQk01X2NnMzhCUUM4aVpVQl92SlZaLWNCdGNkekJIbW1VQjZn0gHDAUFVX3lxTFBUSmtSUmVtblVrTWJQTlFnSkNBX2stUmIxaGppNElFa05GVXQ2d3Q3T3A0ckk3Q2U4YzFDNWV0Q2JIYjRtWThEeVVuTEhPcWV1S0dPTDg0Q1NFZldySnJSU2l1VnpiUUtCTXMtWjRYNk9Vcm5lVXlNYnpvU2tDbmZqSXBKUWluN1JyTEpjZUxheTJwNU9aNlN6LWtjMjFKNjhLclZ2bjc2LVFqdVhRUnNYOTI1WWEzalR0MkVHOVJUTGdrSQ?oc=5",
    "outlet": "Redacción Médica"
   },
   {
