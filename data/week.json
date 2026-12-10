@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:26:17.541Z",
+ "generated": "2026-12-10T21:13:16.391Z",
  "since": "2026-12-03",
  "until": "2026-12-10",
  "sedes": {
@@ -2234,6 +2234,13 @@
   "az": [
    {
     "kind": "innovacion",
+    "title": "AstraZeneca presenta en ASH 2026 nuevos datos de su investigación en neoplasias hematológicas y terapias celulares",
+    "source": "IM Médico",
+    "date": "2026-12-10T17:41:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWs0b21RcWJRM0FfTTREeW9mUWZEMEJNdVEwWFU2R2EycENJbEN1VTVfcTdUeGlvSU50VlVpVUM0OG5sZTgtV3hwUUJWaE14RFNueDZzQjNySHIyNlA0elhDbGd4TEJNVjVwZ1owQjRhYzkyWTBoX0xwNkdxR1JsbGNNdUtVRUU1TXAzQmNzbUFoaU9hMklpcTRGSTFIcXhYNm02aklVS1J6UnRFVXdLLWtyRGhUZWNNMVRBbnIycDbSAbsBQVVfeXFMT0tTVEJFZXZqNjJiUVFYZWJQdXg1YW5Fd3kyZ2ItUUpjQm1uaVFUZVNWUFUtVFc0Y1FhLVJ1T0EtekVOeHdnVENLTU84S3BTeFEyVDVnUHhSYlZiaDZHanhYaEVBWEhWR01KZDRMQ0gtZ09DaEtwbEJJbWhtV2ZiekpNN2JGWTZmeUtUcmFXQXBGM19pRHNBS1luOVlPdkV4WVI4MTNwZ2xvTmpRdU5ZVXg5YkktREdjLVg5SQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "AstraZeneca revela su apuesta por la investigación en oncohematología y terapia celular en la reunión anual de ASH",
     "source": "Redacción Médica",
     "date": "2026-12-10T16:33:25.000Z",
@@ -2336,13 +2343,6 @@
     "source": "ClinicalTrials.gov · NCT06549595 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT06549595"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Metastases Free Survival With Saruparib vs Placebo Added to a Standard RT/ADT in Men With High-risk Prostate Cancer With a BRCA Mutation",
-    "source": "ClinicalTrials.gov · NCT06952803 · active not recruiting",
-    "date": "2026-12-04",
-    "url": "https://clinicaltrials.gov/study/NCT06952803"
    }
   ],
   "janssen": [
@@ -3460,6 +3460,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "De utilizarse durante el posparto a poder reducir el riesgo de cáncer de mama: el nuevo descubrimiento del CSIC",
+    "source": "Salamanca24horas",
+    "date": "2026-10-16T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGx1UTBEUDlYa21CZlEySXFVS2hXUThkMnlDeVNzQmpfVWQ3OTBSNUpGVkRVZUN1dlhtZDgxMVJud0NTQWFVSVNwcThyNHpOZWpEN3Jaenh4MFhXWm9qZGdMdmZXb3RwN04yOVlJV1U3RWRfTHpKVmRZTnpYNl9TQWQ5Uk5yRWFhZjRRRUdkSHBRWjQxNTlKNEUzYno0allBaHZ4anlTMkdmZw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El CSIC impulsa cuatro empresas para innovar en salud, alimentación, sostenibilidad y agricultura",
     "source": "El Diario de Madrid",
     "date": "2026-10-09T07:00:00.000Z",
@@ -3467,17 +3474,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "ISGlobal y el CSIC firman un acuerdo para impulsar la investigación en salud global",
-    "source": "Instituto de Salud Global de Barcelona",
-    "date": "2026-04-09T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalFsU2kxSUhjZXd5S1NPYWxtSEp2ZjdZMWxxSjBwWUxCMlVuY3RzVlkycW0xdVdZdlNudXhZWmVNdG1mQzhxLUFHSjNLbUVuX3E0ZGFWeldWcFpEV2JuamI2QS1UbDJ3WEhqQTRCMjI1U1lOZ2FuY0VZVXFKLW1XMw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un nuevo fármaco descubierto por el CSIC podría frenar la progresión de la ELA",
-    "source": "Servimedia",
-    "date": "2026-03-30T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzFCdEN0d1VSWG5TQ3lQcHdrR29lTEhpalhYSFo2RjVTZFU5MzdhU3g5YjFlc0phQ1kwV3RTM21ldS1SOU5pX1pnLUg2YkZMcVF5R1hoemxheEY5ZWo5b3FfeDkwa0E2RUJtQlBpajVxV2NKYk5ZSFJtRDk3a09QUWRiYVlGN3V2VWtDSEVDXzFLQ0REZWxuZGtBcllkczBpOHVyT3hueVk?oc=5"
+    "title": "La investigación española avanza en el estudio del dengue: el CSIC descubre cómo se debilita temporalmente la barrera vascular",
+    "source": "El Economista",
+    "date": "2026-09-16T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZ3JqUDJVbFVmaGFSaGR3cml6bU80WHAtRWRUcUZ1bVJMTkZqR21tS2t0TjRqQnRvWWVOV2dJelY4WXN4cDBSUmV6WWJfVm9uQ2p6UjBleVU5anJWMXRNeTFSSTNCdUJQX1VmTFkxcEtiOHRiU3dYa01PcFlTNjFKbzBKRHdLX0VBTWJiQ1ZYRTRnNEpBV2JmX0o3cWRmaEJ4N0dLM1pBT3IxcW1TZVVRTXhjWjBjeTJub0tpcU00Z2RwWkh5dHNFUFNEUTg0TENMVHhkTWFIbW1ETkNuNS1aOWpuUFJaQ2pHNnRiRHFYS1plUWhwMTY0X1ZQM196ZTFHQTBuUTlKTUtMcG5CZDZmRDBHYk5iV29ORGVvTmg3MGxvanFBUDVMOFZ0bXc2YWMxMGQtN2FqQ3dMOHM?oc=5"
    }
   ],
   "sanidad": [
@@ -3767,10 +3767,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4134,8 +4134,8 @@
     "kind": "noticia",
     "title": "FEN U. de Chile fortalece su internacionalización con el programa Modelos de Negocios y Emprendimiento Sustentable junto a la Universidad Complutense de Madrid",
     "source": "Universidad de Chile",
-    "date": "2026-12-10T15:29:23.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPY2N0SjRDanBMQjhvdmFNem9KQXVzR3FBVDUxOWdXRWtjdlAwdTZrY2l0T3NUczJodXRrbjcxd0ZKY1N3TGpTcEI4WTBsQTBGdVNUajFLakd6cmRZdTc4TTJnZ2xVZE5VSjJOekN6TmE1WU04WFI4VzI4UTNlcUJYam1RdGszYXVyNGpldUxYcGZYbkh5QkV1dWZfbnZ6SjlzaXRsZjgzejBSaTBBUVZPOTJnTXVhNXFDaFRrczN1LWpVSVdKRDRJelVEZXRLTzd5cWpzZUhHLUNDbUNhNXY4TGlaVjZRWGt5Q3N2N1NuRkZfLUJVMW9WNTZreWNhZUFodjU2Z0JGbGNYUG5wMlE?oc=5"
+    "date": "2026-12-10T16:01:53.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemg4bTR1UGVwbVM4WE5YMEtFMkNid25KM25qWVVGR1oycVlLSDBaRG1ZSGZvTlBYaGNFbjNoajNrcDhfaHM3Z01UX01YcWNtdWUwdmFqbmQxXzhnYURMUnQ3UTRLYnZQTm92c0FIMUJwaW0wb2NvRnRmZzI2U2lsTWJEMzFsTGhZclBDRHBSel9zRWxLX3ZZUkhEQmZFZw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4551,6 +4551,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Indra Group y la Universidad Carlos III de Madrid formarán a los futuros ingenieros en Tecnologías Cuánticas de España",
+    "source": "Atalayar",
+    "date": "2026-06-26T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Indra Group y la Universidad Carlos III de Madrid crean una cátedra de investigación en tecnologías cuánticas, espaciales, radiofrecuencia y electromagnetismo",
     "source": "Indra Group",
     "date": "2026-02-18T08:00:00.000Z",
@@ -4737,10 +4744,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-26T15:09:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
+    "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
+    "source": "elDiario.es",
+    "date": "2026-11-27T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
    },
    {
     "kind": "noticia",
@@ -4786,6 +4793,20 @@
    }
   ],
   "elpais": [
+   {
+    "kind": "innovacion",
+    "title": "México aprueba una reforma a los seguros de gastos médicos descafeinada",
+    "source": "EL PAÍS",
+    "date": "2026-12-10T20:48:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTEc4ZUZUS1R4VUVKQmhXOG5iem1DV01Ed3BqVjdFYkx6ejZPWV9QRjZHdENyRHBXMnQxSXB0TEVRNWNjd01zN1ZiUk5YN1c1akF3b2JNY1dwSV9wVDI3ZmRxSkljTkxOc3ZwQmJLaS0yZDFDTFptd09ybGUxeUtsT0VkUGU0eWQySVpOOGJOUEE0MG50ekI2emlBdEJRQ3pPb3dteFI3Sl91X2VIdFJ6RUZZeEhLZk9nTF91eVBDWlRtaEZRdlA4OGlMRWNkM0N5RUVkQndrOFkyZUN3dHRCaDJrek_SAfgBQVVfeXFMT1ZrdGkxenJUbnlwTV84UDlRdk1uU0wtVGNZSmpzQi1IcldpMHRNcUk3eXBkcVhNRGxsQ21GRTV1cm13YWZKR0hMb1BoTW9JcDBzdkpTUFY2QjI4MWk2b2FVT2U0M3h6NE1xMHNreVNoX3prbi01T1ZjX0lzaTRZZmVkci0tNUdCazBPb2Vqd2NpeFVVTU15MlBfcUVjS2QtMHBIWkJrb25CU1JNZ3Ftb2dYUVVSRWxjVXF6LUVyMzRYS2tNUHU1VXV6NWszU2dJV3c0T1NzekgyYjd1MFlPeDlZa2tXWEVFbm5vZXlDamhFSEtDbi1PM00?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Salvador Illa estrecha vínculos científicos y de investigación con la Universidad de Harvard",
+    "source": "EL PAÍS",
+    "date": "2026-12-10T20:46:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcG4yb0tvTGdKLTNrOWxkVTBISU9SdVk2TDdENEpqYjNGdVZ0WXBQSkxxd29PNmpHU01ldFZXNEJkeTkySm8tcWNYRkpVeEJDaWp5WVg3MldqTFVzOEZMcU1DbGROc1FVbkNEM2hBT21VTUtySVFKZzlnQ3JLbWNOc3l4WHI2end1aF9wSElZamx6ZFp0VlljUmM2cF9oVENiZDBaRUZzR05wMS1xcTZLa3NxWmItMVp3Ujk2c3NYVFlwM2ZkTHFpbmJiVTBITVVlMlJ3NENSTThENV9O0gHwAUFVX3lxTE4yYmJadVdCV3hyYjYtNHNLVnh3VEo2NzJCd2JLTVRBRTJobGdjcGw3RWtUNkI5YWlJaDJCRHhnRl92U3BkZDR2ZXE4bEpCRVRqSkpYajhIWUdkZVMwYjd2TzVXaU0tM3ZtRkNXaHJ3Ynk4VzNKSFQyZlliMTVWTVF2MHRMN2swRVZLUU4tQTdINVFvZGJyZGZ3ck5uVFFmUTJSU2lKQ3owZnp3U1dNU1ppeWNtUGVjNFdFU1pyb0RKZ1FqN2hsNkM5eDBVYko4TmFuQm9aQnl1eGtndk9LVG1rWWNrZjFiLV96QzhXSl94LQ?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "El Senado aprueba la reforma a los seguros de gastos médicos con concesiones para las aseguradoras",
@@ -4883,20 +4904,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-08T00:22:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeTIwdE9nejRMakM2OWdMZ2kzVWhfNDl0eFp6YzQ5U2dqVi1GSlpLOS1zNUNNc1RQeTZXdlBJbGxCZlRodzc2YlNlQ2h0R0QtRC1lSFBPR0V5REhCSGZmUVdyUjB2WE9xcFNmRVE4b1hEM2ZRVjNZdHplVEFybkY1Q0VQNWVyZjRaQmU0TXJEQUpqUDlnelA3VDJ1VWlGMTBoUTB3X2RGRGR1WEZLbHdnOVBMWFRFOVRsZzRrdGJLV29GbDBnMUdNUjFNcGdNbWdnOWVrd2R3T0s1WHJpcVFIcmJTcnppZ9IB-gFBVV95cUxPRllNbU1DRnJKdUl0d3dDUTAxUU5QNFc1eWw1WExhR3EwNHppb0VzZHl3b09uZ1RqbWFWOWNta0RBNzFPNVI5OUozb3F3eTMzblBaazJGbTJCaFpGMDJsa3ZRSXdEelYtNm5wZTQtMDVlQ2xqYWo3aE5sMHNyYkVwdHMtTzhEWXZNQ0JRZUV1aXl4UENsMkx4dndZWlBOSG9FMk5BZFZXcm9jY2gtakpzaV9ZQ3pDWUJTcVhxcWtSbHAxaFFiTjZYRmwwV2E0Z1hYVlBmdGVaYi1mMVRod3BGLTR1TXBaM09fX1RGS3d2NEtFc1ZnQkJTaEZ3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Ecuador desarticula una red que introducía droga en exportaciones de plátano, incluidos cargamentos de empresas de la familia Noboa",
-    "source": "EL PAÍS",
-    "date": "2026-12-07T23:23:33.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZzRFRGVrT1JSNHZxaE9laXE2NVkzUll5a0VNSWVEOXNYNHdZa3JCNnpaRWpibi1wNUhfNlVTU3FVZk1Sd0FSd2MzSTI4d1pkcm1jSExGVWhmMGlxd3RBSktjdWc0TTB1ZVlody1OeWJQdGJMbG5ka3ZicUJGREhxckNhVnh4MzE0R1ZKNGtxVmkybXdvUzQtVTlsaGEzRjcxTTE2djFXblJBUHBJUjhWVTZCaXJqcTlDVzIwX2VaQ1F5N05XZVluejZxcS1HWWM2NmxrTFpPbW9idTlmemVyWkNsZjBSZThJZk5UMEdWWEExWTN1U18tQVpxUmV3VkJtVG4w0gGXAkFVX3lxTE1NMXBJMjdqQndUTzRoalBJNEhkY0FYdnlHUkFuUFlnY1E3NmJMYmVVWHhtaC01MHhrWTNwVS1YNEN3YW80LVBaWWZ0U2Jjek9EUTlTTHpwRmpydG5lRDlheEZKMzIyRlZkR0I0Qy00RzZnb29hbkFVeDZibzRNbFJFSDF5dWU2S0w0dHlzd1IwSUNBMGNNMUdNV1NXVEdqN1EzUjg4UEdibU9SN2ZJbFFVNnpTRDBmMm9tWFN6eWxlQTJ2OXZ3eFhLQ1NGZHZiRGZkVG80R2twdzVmdmVrS29Pajh0LThyNnVZOW9xbjNwQXNqZjE4d1pLSDVqa1VEV1VEY3FRX0YzbllIY0tXM1pHVDRtTHhUMA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El problema no lo tienen solo los adolescentes: el móvil resta felicidad a las personas mayores",
-    "source": "EL PAÍS",
-    "date": "2026-12-07T20:00:05.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcU9yaHRzeFZRVmtpb0NJWVBNaThHNXRYb1BTSGlfaUpfb0IzU3dsSkVxZ2VWYnV1VFN2SkdiX0VNWkZUMW9hWXJ6Ul9DVHZhbmZYNmRtTGl2dVFWbWVvR1Y2SC1HSHVrQk1YWXRaTEF1OTdqODBlRXNkTzR4ZkIyc3pwbzRaMVkwaGtac2x5ZjJzeHotZ3hCQ3pzeFllV3NDSGF2N05SazUzUjU4Uk1yM1kxZVlsRzZBTnpTT3BXekktV1hQdlYzcGJFVFFhMVFXZlJYODJRV0J0QTh5dFVKY9IB9AFBVV95cUxOMENlbjc3RVFhRGctQzNNOEtheVh6OTFnOUZDWjljQXlzeE9hQW9KbmppY0tSSXJJc3lJVUZMX3FYOUp2YUdSc0RwaDFaakE4Umxaem5XT0hESHNzaTNsX1NVN05hSUd4WHFvOGlXdC1LR0swQWhZWHk0YW1ub19fdVhITUhJNnpLYnNlSV90ZVVldWU0eUpNbGFNeEVXUGU3dU16aGdDTFI4TzdhTDZYSDY1YXMyN2JjTlk2c3RYUkwtdWwxR25FQTZGNzMyX3U0RWJJb1BBdkU3WTlxVEQ1OHBOUzlvYklBbml2MGpnTFZ2elBz?oc=5"
    }
   ],
   "elmundo": [
@@ -5409,6 +5416,14 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "Actualidad para la innovación farmacéutica",
+   "source": "iSanidad",
+   "date": "2026-12-10T19:04:35.000Z",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MZjZZWGt0ZVpObXpPYmxzbGRZUXZjSUZiaWd3Sk9YSm1WTGJLQnRBLVRWQTBVVFpfYV80RG1NMlpNRXFjMXdseVdCSDVfZ1VodnFPS1VqNXloZ210M2Y4YXpCaWF0Z2s0Zy1SRWxVMDJlV3NJXzRLME5fTk5Fblk?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "Noticias breves. 10 de diciembre de 2026",
    "source": "iSanidad",
@@ -5423,6 +5438,14 @@
    "date": "2026-12-10T16:46:13.000Z",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2J3bC04UTFuS2pEOTNqdFpITlZBbGE4cW5NSW5TNk54NEp0bi1Yc3VWVG0yV1M3Y29NYzFlUkQtemZZOERrM0txTmVLSVRQYnNKU0lIRmp5bmVxbUtUbmpQUVVrTzFSbFhPaUtFZkZ3STZjdEJ6THZOeEE1enVneXBfTmNzZmgxLWk5ekRWUFlSWjBYTm55N3hSX0U3Q0k?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "\"Todos los que estudien alguno de los grados de Salud en Cataluña deben salir con el nivel C1 de catalán\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-10T16:35:47.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaXFpVVNVcnF4TWY4ZGdrVEdIN1BhLUVHOU44b1hHTklqUE9WX0wzUVZJRmVLeldNMHc2bE9tcnRzZlk4THBOVzJoU1ZJc29fOXJibnBWLUJ1MENjM016M1JQN2hYYkxnYWFkODJQTlhSd0haTEpzSFVOQVI5QkRoakptbzUxQ3BQSHlUYkdMQlA5X1ZpQW9XMWhiRUNlMm1XVHR4NGlYbjVZWW9GSm42Rmktek5obFFGTGdRWjJuTE91cm16VHZuWW9WV0FmTXI1d3RLbW1HdGIwZU5xeFVxVkc5bjVvdVI4OEV2S1IzOGZTdmwtMUZWNUdDUWpMZ9IBgwJBVV95cUxNeGluNC1xSksxcHI5NUhLcEM3cWswVm51aXVlQktiUllxZWFYd0NUU3pPdnJkVVFCNFBKcGo3em02Z0ZkUzF1TjltMzNLcXl5dzRsZmtMcEZtWXhhdWltaWZYaWJiNlFCWDVadTBHYnV1bkFMWmJHOEhfNjVqdklVTHYxLTUyVUlKOHhYOGNtWlNlQ1JudWFJYlIyYk5OMU1Vb1YyZFhfUEpIRmpDeGJwdExsWEdNMjNlVF80WGRvM1RUMmZ4VE4tdTJoaDNnd2tkRFBjMzBiZ2tQWTU0NnBQMDdIZ1VnWWtKVWpNS1hlNTBQLWRRNmpvRm05ZDU0ekloeHVJ?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5478,14 +5501,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-10T13:21:54.000Z",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONDVqX1JyRjBWdjdvMV8xMDBWUFBkcy1yX0FQVk1fZGsyUGpPNm1fVDR4dnJPckhDRTh0NGt4cnVyUWZ6VnpfN1RDV2RtUDJ0TV9PbFVTcXhDRnZVNU5iVzhvdV9aa0dWOHlpNHdiS3EycVdqSkJzRzZuR0VFR1JfNVBPc3ppaXNlMWtUSTVFYW45Sk9VWFBVT284ZU5NeHlmc21OMzliSVc1UEw5TlpJeXdQZXNKRWN2RmFodldrY1lYRlhaWHdOV3RiVmJVWkVBTHZXQW4tcFRWTEpXNmZhMUZPNFRBdkFhLW5CQ2lCdXpZQlJqMjlqblZ6MnlnSmZUcWtvWFFzYjQtMGk5SXBaSdIBlgJBVV95cUxQOEEwQ0xiZWtia3hhTkZQZ3Iyc045Q3lCTWp6SzRjLW5kYk1VZHpvN0QwTWlQQkRQT094YmJzSnVGVk4yeDVNRGwxaWZZOEotdzI1aDRwOUpVVWxJM2FIRmFuV24tczVqX21tOWlHMllUa3VJNXZRaTVuU05PaC1JOUxHLVU3eTV0bV9Ld2x3WXVsX200QUgyN2MwR0dJbUI2VVFPdDJJSjZIQVdkc2gxUktGeEVWQWl4bC1XWFBwMlpBVnZLOWJSNFBIWGlFTjZxdFlwTFh4eTFpSS1fdGxmQmszT3BMbWJpN1BkM3BSR2p3bWFWSnZTdHhONXQ4WVpsSWhQVzhTczhYaS1hVjZ3LTdkTTNDZw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El gasto público en fármacos 'tipo Ozempic' supera los 655 millones de euros tras crecer casi un 16% en un año",
-   "source": "Redacción Médica",
-   "date": "2026-12-10T12:57:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZlRPY0dDSVI5dERxVm0zWEpKbUllcE9Oak82a2NLQjZkdk13bF9tOGx4M3hVdENYUTZKSXFRWThJTzlnMUVnUk9KWGx1WGgzU08yVDAtQ2w3UVUzYzdIdExwYW1uVjZZVkZRS1I3cVRCNzk0QjVTcXRMZFhCbHZnMGZPZm9nV0RzVXNBdWRzWnE0T3JRbjA2bXljN0xLWUJxLVBRQUtmbC02bmVHU252ZzZiRlJYVXBBMmZDekpxQ2FISEp2S1UzcldPU3E3RFVCNFF0Zml0blpqQXBJay1wVHFzN242bHNiMDlzTXZVVUN3ZWdCb0hxeTBDZ0VjZUdGY2cxTnFSNVNFb09SSEHSAZMCQVVfeXFMUFlleHNVSEhaLWlOQTFfbjJXRUp2TVp3Qk9VN09NREVYNzI3a0o0alRHVVZkQ0JzLWQtcDVkSGFzMDE1aHptTjBBMDg1VGxMcWRlOTdkN0lxM21iaUZ4QUYxaG9yMFBOSVlVQ0ZuR2NTOWNfNEdMbVl3NGhSOUJuUkJQM1BDelNTbU1oUk5tQy1TVHFuZnlaZlFkd2toaElSbi1MVnFUZmoxMGhzaG1IaHlHQVFNb1ZsQkxJMVVUYTEyT3ZNeGE5VUZVRnpzNHQ5OTl3bnV3RHd0ZDVsOERiSEJ5MHB5TVNfNjh1WUVzMEQycjhTMWczbUsxemtlRW9ZUU5rMHZCLUh2OFdPQ1dxQTNZU28?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5554,14 +5569,6 @@
   },
   {
    "kind": "noticia",
-   "title": "NTT Data archivos",
-   "source": "iSanidad",
-   "date": "2026-12-09T19:45:25.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fT2ZWSlBleFV6YWRIRkxqMjhMMy1pM1RnUGtkd2tEZ0tLR2RPZ3VqLVc0Z1Z2d3ppYVlxV0dnYUdzRGhlOHBrYVdMVGcyc0JPQmc?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "Urointec archivos",
    "source": "iSanidad",
    "date": "2026-12-09T19:15:04.000Z",
@@ -5585,19 +5592,19 @@
    "outlet": "iSanidad"
   },
   {
+   "kind": "noticia",
+   "title": "El acompañamiento, llave para impulsar la inserción laboral en personas en situación de vulnerabilidad",
+   "source": "iSanidad",
+   "date": "2026-12-09T19:01:22.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOazNWT3VlcFJkZDlwb0FnMHJlN29FSVBxUlBJeldVNGJGY0Y4OGU2bmJDT2lydVpjUDc1Uy13QVo3SEFFOHBUeXY0T0d3SHZKRXRVZHB2U1p5YkpLXzltblcza2NzOFZDbExrc29VZ3QtVTFtR005WjZaRDBnTGp3dlk1VzZiXzBoNkNQeGwxTzhRcEY1dGRpek9ya09OZTNSeE9RQmRWVjZ6aXY4OVBhbDhQSHFwVWV5OEJkN3lBR3hoV3RyQldPbENn?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "innovacion",
    "title": "Inteligencia artificial en el entorno asistencial: IDIS y NTT DATA analizan cómo optimizar su uso en cada organización",
    "source": "iSanidad",
    "date": "2026-12-09T19:00:53.000Z",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVNUdUhtNm92ZnpYUlVBWkE1eGVzRDlGbmxvZDBJLS13MkRGb1BoWmZkYWtJczVna1hydkxieTZRWlUwcnd0VEc3Q2R0bTI3SmdkTHZnSUNLWmJZclRjU2VYY0E2OW5zRHRjV2pUd0NnXy1EazlSNU92QlZMUnE0ZUlya1RfTmVLZlRILWthTU9TZ3phYVJBUVVaUTdnbG5ROVhqeU5BTmxYZVlIcGFvTk5tQll0NzUzeGhGX3dpN0Z4NlJCdkE?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Noticias breves. 9 de diciembre de 2026",
-   "source": "iSanidad",
-   "date": "2026-12-09T19:00:53.000Z",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GLTFCMzd3VnQtb0Rqa1hvX3YwcGMyVC1hNi1ham1FLWZYVGxMZmZGSFVEQTBPYzZSYjhqdGQydG5JdDBZckJDS2YxWE5QNlBNN05jTF9XbmlBMVM5cTMycjNPUFB4MW43c1BEYU4wRUhKVVpEVnc?oc=5",
    "outlet": "iSanidad"
   },
   {
