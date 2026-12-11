@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T17:37:18.592Z",
+ "generated": "2026-12-11T18:26:23.915Z",
  "since": "2026-12-04",
  "until": "2026-12-11",
  "sedes": {
@@ -462,6 +462,13 @@
   "clinico": [
    {
     "kind": "noticia",
+    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria | Hospital Clínico San Carlos",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-11T17:16:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQld1eXo2UFFNczZEMW1LVEFlelExWnFnTDBfSjJieUhBV1NYVHhFNW10X1NSUVFVNEFHUUxReDNoaU0tSW8tZEIzdGFKVEpPTG45ZmpHZm1IVEZ0b3BrbEczRndMTzRzQTFoajlrLXVmWkNvQ0F5UjlFclA5RTNQUkVCWUJKLXNHTkFmOF9aSXhjcUNwMzNqRnduN1FzeS0xaDFyUXZaeFJBUmZHYkxLRXNCUExnRVNmRC12N0RYV0lBcnFRV3FkOVlGOE9Ud085aWNiUzRwSEFxLVo4SkgyNTEtZnNtTGE1?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T12:42:33.000Z",
@@ -564,13 +571,6 @@
     "source": "ClinicalTrials.gov · NCT03148418 · active not recruiting",
     "date": "2026-12-08",
     "url": "https://clinicaltrials.gov/study/NCT03148418"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Beamion PANTUMOR-1: A Study to Test Whether Zongertinib Helps People With Advanced Cancers With HER2 Alterations",
-    "source": "ClinicalTrials.gov · NCT06581432 · recruiting",
-    "date": "2026-12-08",
-    "url": "https://clinicaltrials.gov/study/NCT06581432"
    }
   ],
   "fjd": [
@@ -2286,7 +2286,7 @@
     "title": "SEPAR pone en marcha rotaciones clínicas sobre el tapón de moco en el asma grave",
     "source": "Demócrata",
     "date": "2026-12-10T13:18:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVms3YUJDYWdmNlZDb0tTOS1tN1lLRzJ2dFlTcEpBS1o4WEZfb0J3UWlvYUJaenBTejhkQ2RFS2ZRRFkxNEhuT1ROeHlfYjkxaENtNFZ3QWlKRGJmSnRxTnI1dHFIOVh1YzdZSEI4YV9tUVJnbk5VQlJqV2haMVVwaEd1VzNReEZwSDc4Uk1QcUhPLW1yYTB4UzlJTmFpdUpWbGFtYl9ZR1lmbXo1LW1fN0lnc0ZVNUFSWFHSAboBQVVfeXFMT1ZrN2FCQ2FnZjZWQ29LUzktbTdZS0cydnRZU3BKQUtaOFhGX29Cd1Fpb2FCWnpwU3o4ZENkRUtmUURZMTRIbk9UTnh5X2I5MWhDbTRWd0FpSkRiZkp0cU5yNXRxSDlYdWM3WUhCOGFfbVFSZ25OVUJSaldoWjFVcGhHdVczUXhGcEg3OFJNUHFITy1tcmEweFM5SU5haXVKVmxhbWJfWUdZZm16NS1tXzdJZ3NGVTVBUlhR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkR2X3p5V25TalQzUDRYSmRUWkFQUHJlNEpZNEdiUVUxYkNBbFAxYXVJUkdzSHVWN0QwTHpRYjhMU0VOMjZXU1FMWENsQUtPLWgxNFFrRHhXN00temdaYWo2NnBMOWRQQU5rZGduNEdkSGMtT1RJbm1RX1VfQy1sTzk1SmJ2SU9HWkJmdm9iTG1kQW1HOUdIa1d4Y2wwMU1nLWxOYm1ZLWwxX3ljNUR2NFZSNXHSAboBQVVfeXFMT1ZrN2FCQ2FnZjZWQ29LUzktbTdZS0cydnRZU3BKQUtaOFhGX29Cd1Fpb2FCWnpwU3o4ZENkRUtmUURZMTRIbk9UTnh5X2I5MWhDbTRWd0FpSkRiZkp0cU5yNXRxSDlYdWM3WUhCOGFfbVFSZ25OVUJSaldoWjFVcGhHdVczUXhGcEg3OFJNUHFITy1tcmEweFM5SU5haXVKVmxhbWJfWUdZZm16NS1tXzdJZ3NGVTVBUlhR?oc=5"
    },
    {
     "kind": "noticia",
@@ -2805,6 +2805,13 @@
    },
    {
     "kind": "noticia",
+    "title": "GLOB: Expert-supervised AI agents shift delivery from labor hours to accountable outcomes",
+    "source": "TradingView",
+    "date": "2026-12-10T00:57:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdm5hYTRnVS1tMXRkZkM3djBiaXRwZUd0MjlNLVhtUXpZVmttdGNzbVItN3FaT1hoSG9DMHlDcXM5bEZqVW1NU3o2em5HZ1oxT0s3cHpPZ09HZEZaTlpyVTVrRHR3c0ZYeVhPVjg5bzRqblJYVFREWEdXVEw2bWhtYmlJRE9HQ3VGeWZkWkdZOThrVnlhcWdjTmtmTzlsTFRzSFNlcENray1iYzRlcXd6MklDUEt2YlpCNHZRUldiVVVlcW9UcjFVU1FkUUc5bFhKeWg2Y0tKc1ZZUFBzc0lVcXNWT3I4WVJlbGRNWVpYUXkyOENLTU1VWjdOME5YYndOT3FPTA?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "PharmaMar: análisis fundamental, dependencia de Zepzelca y valoración tras LAGOON",
     "source": "Rankia",
     "date": "2026-12-06T16:32:43.000Z",
@@ -3172,6 +3179,13 @@
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
     "date": "2026-12-09T10:01:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSFZyZWI0T3dwWWZ4eW9ZMzFPVWNkamtJVVdnNWFIcGFENmhNRHZRVE9lc2dHWXpHZzlkaElaaXJONXIxdDA5cFk0QW5KeHBjZWlLWHQwLWxUUkNzblVNVTRISHRBS3MydDZuR2lySjFaZEsxbTRhY20wMW11OWw1WVRUdjJCTmhKbGFKUURnWDMtRE9VQndhb3FPNThrSDhBNjdKRU92YVIyZkpwNEtlbWJiOUdhaGdX?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Asocian nuevos rasgos genéticos al riesgo y la supervivencia en cáncer de páncreas",
+    "source": "Salud a Diario",
+    "date": "2026-12-07T09:29:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhWeWljRHQ4eGJCWVl5eG5mdEVISHVBTS00ZHNvdG9fV09JTGNKdEdQUl9hd0E3NGRqZ1hGV0xGeXZLQy1Xa25na1lVR0o0U0hyeU0xdnpmTklWS2x3SmRTYkpVamgzUlFtNDl1WldMVDJfZkN2LWh4UjFSQnY5QkFLLVFaZDJzc0MwYmJySDZzNGttMnJlcWNucU9WZi1wY01RSDNOTGNjV2E5RjZ2eXZSQVNlZ0FnX2t3MkI5UGtWczg?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3703,13 +3717,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3717,10 +3724,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3735,6 +3742,13 @@
     "source": "MiraCorredor",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3792,7 +3806,7 @@
     "title": "La AEMPS presenta los resultados de CHESSMEN para abordar la falta de medicamentos en Europa",
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkVBWjZwcFBKZkNWR05yMHFrT2xPR0xsRjRYdENCQVpIR0UxcVBRMmZUMGloWlRtbGhueF93UWY3MWN4dU1jV25HVlVKZngySU42WXhZeUMzLU5hSUJ4OGVCaXhPMWM1eTdDQmg5aUExZ0o4RGRaMzBNWVROMEU4TThlczBKZ2JhelpaNThFdjFVMHp4YTNGY3VsMWxLU3VBRkVlaFZTclVScjM0Smc2WVBqdEVJT0FmOUdaSGlOSVFfVThpT0ZKV2ZB0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
    },
    {
     "kind": "noticia",
@@ -4465,18 +4479,11 @@
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid formarán a los futuros ingenieros en Tecnologías Cuánticas de España",
-    "source": "Atalayar",
-    "date": "2026-06-26T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
-   },
-   {
     "kind": "noticia",
-    "title": "Universidad Carlos III de Madrid (UC3M)",
-    "source": "El Español",
-    "date": "2026-05-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSG41RE16SlpzY0hudUo4RVo2ZEltclVIZ3VROHQyQktaSEk1MTRTLUdoTjY3TFJneWJueFNnN3hkVjBkc3JROVdYQVBTMnl6U2J1WUlVRi04b1hwQVh6TDA1MWQwT093VGxFWEpKQUp0ZTlRcVBva2IxN19qYW5KWTdad2RjaFlBMEd3QnZBT25QeW9iX3cwTDByYm5RMzVrLTJ6enZEV1BzakR3c25uYm9iZmZzcTlGMjM0ZkF2T2VCMDk0Q2xMR1pWb9IB0AFBVV95cUxPTUxFdDRLSUp2TnJMb1ZiOTJxWUV3aWRFVzIwSk1EUWJwSk5aRnl1a2NmTWVHeVNERnpEdEtoLVYwWlJhaXpQTnFXREY4NGxfYlQ4MXFTekJSRVZyaXJMOF9USUVZaVdUMnAwWWZSajVFZ2MybGdBWEluV0xOb3hSaWFvbUNtZFMwY0FxVG1scmVVbzdJLXpETm92RF94a0xrWG9FZ0ZONlBkS3ZodXNmZkUzY0M2TVJOOHhlLU9PYWdEdEdMNll5MFI3M2dtVmVn?oc=5"
+    "title": "El plan de estudios de Ciencias Políticas que cursará la princesa Leonor en la Universidad Carlos III de Madrid: cuáles son sus asignaturas",
+    "source": "El HuffPost",
+    "date": "2026-04-27T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4737,6 +4744,13 @@
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOEVkYWc0b0xfWGpza0lGMHhOVG51Qy0xT2UxZ3BvQ3QxTkJnY1FqR2s1ei1PLXZQY3JzSldjM2Via0M2Z3lnbk5XMV9GZjV5X3hMZjRBTzJVeVR1eElURmo2M1lTUkE1VEtDYTljMThYOHdTSWJ3OVF3QWVPbmQ2SXIzdnkxY1ZrSmlHSnZGTjdsSXlBTE83NzI2amFOSUQ4cmM5Z3FXeE04d0VXa09KSzk3eGdMT1FvcFNnZ1JETXZuNjlDZlI5YmxZWTZWQTQ5UlB3OG1yNm5KSnlTbENZeFB1VFhlQVBLcUHSAf4BQVVfeXFMUGJvcGFWTHJycDdqd2R0RFNfR2FDbW5Tck5Oa1Y5NXprOHVubkM4RFhvaHROeWVvQXZlUUlJTWVPaVUyS1Q0SFlaQkpJeDRlZlVYTDRhd1VXNk9NcDdfaHdrNldGU190dC03NnhHM2Q5RThjSUpIc0lTZ1FDYjVSdkFrdks1MEtiUk9iU3FvWnJCbkoxREJRMmtvSHlHZC13U01PeW1sUHZVaXdEZm5YTzBCeGdia2JEZkhsZ0FyUFRMS0VycGl0UXFyNlktbnhfYURoVlgxMjFHd2lfczNMdDljZ3pDS2xJT0tjYmplR1RWa2ZhdHNHZ0k4T2JxeFE?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Julieta recibió los pulmones más pequeños del mundo, de apenas ocho centímetros",
+    "source": "EL PAÍS",
+    "date": "2026-12-10T23:05:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkRjREVUVTV1VFQ0Z2puSHZwUENMZXdtUThZM0ZmQzhVVkNienRmSFVzY2hVdGlkQmd4WjhlSlJpbkFPcDBZSGowRlBYYnBSRnloWXFnbVF1dTdNWmJwTmxpVTdteXZGRFpPeWVBbDU0WjJ6dzhlNU02bnVXVVNDSDRxdnN1YVhtX0VNMmV5T01vTl9pVDF0elF3TTcwQ3A2Qy04VXN5TUU4UzdCaG9DSmhheTAwdE5yd2xuamthaW1QY2RSVlHSAdoBQVVfeXFMUHZGaHN3enhBYkNGWkNEbEtzdnk4bXozSWhQdmhtRkdTOFk4VVNMNlZ3Yk5LcERrd2Fnb05ORklMUmxFN0tKUG1nZFozTzBNQ0p4bG8zMVF4VjNsT2dJNUwtaW5vWmVLSzlCY2Z4VzVyb241S09jekNqT3o4RG9IeHltWkJ2ekFRZjZzT2JlWE8xSGZXVnUtaFo4aVlEMGpMNmNCeUxWeGFqTWtXSkhlSDY1RTdlTjRXZ3JsVnQ4UGlSZHNKMlRqbEt4c0FsNHAwcE5IcTdJeUwzT1E?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "México aprueba una reforma a los seguros de gastos médicos descafeinada",
     "source": "EL PAÍS",
@@ -4809,13 +4823,6 @@
    {
     "kind": "innovacion",
     "title": "El Consejo del Poder Judicial abre una investigación al juez que pedía “firmas” contra el ministro Marlaska",
-    "source": "EL PAÍS",
-    "date": "2026-12-09T13:15:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeXNWUjBXX01CcnlyYXRpUFk4VWRxXzJ2TjA4bngwdm91VS1LR0tvUFNncDlJZFVDeVRTR19iRU9oX2ZmN1VoblN0Tks2TUduQW9UcVl2bm9jZUpwR1drZ3BfM01leFgzalg5VFY2UUlBRWpyV0dpVGQtQy1iUlNWeDlaaXBTXzh3a0VtR2xoZm9TMkpSOUw5TEdFVkl3ZGdPbU43dUdTNkE1aDI4ZjlHbm1wOGMtWjJ3cV9oSG02bUJIQUtQZC00bVotektmd9IB4gFBVV95cUxPMnFpRDNRMDg1MkZieGNCUFd2UEhJOXhWUFd2cFhlVW1pc0lKU1U4WmRMWTlzdks0WTBGSl80eUhYWFV2SmctRzVnTWt3c1Q3eFowUWoxUXpHVEFibkFLVkMzTGZrLUN0alFjN1Q4WldNSThYcC1WZnFKQjZkdllnMGtaTVRkdDdfZVpSSWFhT01QVXA3X1Q0Tmxna2Q2aF9NQldYb0hram0xZ0JyVmMzOWF6aXA3d2FWMTdaWXQ5NVZlNm9JeVFVTUdUMjQ1V1o5a0hYTFYyYWxDcHBvV3l6WXp3?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Poder Judicial abre una investigación al juez en activo que pedía “firmas” contra Marlaska",
     "source": "EL PAÍS",
     "date": "2026-12-09T13:15:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeXNWUjBXX01CcnlyYXRpUFk4VWRxXzJ2TjA4bngwdm91VS1LR0tvUFNncDlJZFVDeVRTR19iRU9oX2ZmN1VoblN0Tks2TUduQW9UcVl2bm9jZUpwR1drZ3BfM01leFgzalg5VFY2UUlBRWpyV0dpVGQtQy1iUlNWeDlaaXBTXzh3a0VtR2xoZm9TMkpSOUw5TEdFVkl3ZGdPbU43dUdTNkE1aDI4ZjlHbm1wOGMtWjJ3cV9oSG02bUJIQUtQZC00bVotektmd9IB4gFBVV95cUxPMnFpRDNRMDg1MkZieGNCUFd2UEhJOXhWUFd2cFhlVW1pc0lKU1U4WmRMWTlzdks0WTBGSl80eUhYWFV2SmctRzVnTWt3c1Q3eFowUWoxUXpHVEFibkFLVkMzTGZrLUN0alFjN1Q4WldNSThYcC1WZnFKQjZkdllnMGtaTVRkdDdfZVpSSWFhT01QVXA3X1Q0Tmxna2Q2aF9NQldYb0hram0xZ0JyVmMzOWF6aXA3d2FWMTdaWXQ5NVZlNm9JeVFVTUdUMjQ1V1o5a0hYTFYyYWxDcHBvV3l6WXp3?oc=5"
@@ -5332,6 +5339,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Noticias breves. 11 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-11T17:58:54.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WcXVNM0FMb0VHcmpBeFF5Vnl5bmlVOGpFaXF3Z1lyZ054TWZKNjRpelJWMElTVnFEaGtHMk5VUmFvaUFfRkVHQjNsNUNIWWpuVnJMazVfZ21UNFNIQ2haQUFCc0I2TFZ5MlRyZGJPWk8yNGRZallV?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "El Supremo avala condenas contra la salud pública por vender \"gas de la risa\" y alerta de sus graves efectos",
    "source": "Redacción Médica",
    "date": "2026-12-11T14:54:39.000Z",
@@ -5345,6 +5360,14 @@
    "date": "2026-12-11T13:56:22.000Z",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlVEckh4dkdRdHNYSFM2VFowZkZGU2wtMDhScFZWcnZKSU9CMXVZZldMZkFUTWxoNGhCUkN2VEtWN0w3MHNZV1p5Q2NRaDJFUlU3WG55Y1VFUUlCSTN1SVB0djlON1o5RHIwZk1hUUkxc1pBUFJzNkRDcjliQzVwMnFPeU91Z05sNlg0LUpiSW9GU0dFMk1wNHdNTFhpQW15cHM5MnBEcjJJV09NVS14RGhLQjd4Q2x1YkdYNVZmcGFGeGh5SWRRRjRQdFVIcUphVFREeXUzMEd0M3hxYnlrdmpMNmxvdW1hZGdGRjM3aU1hb1FJME8tbDI0QjV0aEp20gGGAkFVX3lxTE1sbFJCWS1FdElhdDhNajF4YTJ2Tm9GZURyNnRKbFRXOFpHRDctVzFjWVBpOVJaVHN1WllpVW9MWVExdUI3OGtfb3RabXA1cklvUFRQQTZPZ09LTDhERnVHX0Z1RnhraWNxdHRGb0tfVy1XTHk5S2NrM2RGZTltdnAzTG5USm5iSXVDdVo0X2lJWS1FdjVsby1CMjhPUnJqcXZIWmFSdzE4dDhNRlN3RG9QN0dZdkRVb0gtcE52OWZRUXQzejlWUGF2Qk5zTmVyZTVpYkZuSVpRZlMzUFNKbmNIYnRudGZoSU5Ia3Q1dnFiekNHa1NpdW5VNWNjUWZncGhnVFRaTUE?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Profesión",
+   "source": "Gaceta Médica",
+   "date": "2026-12-11T13:29:41.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8weElJb3pSVnlaWUtOSXdJREJpODNnYnBKTzZjcVRYRFdUTEx0bmRRazBBU1duY3Rtck5HdXdJS3ZlSC1BWXM4ZVVJLXFnb2NWb2lGWVZtamJzWGVBeEZSU3d3?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -5377,14 +5400,6 @@
    "date": "2026-12-11T12:43:44.000Z",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPLXJGTXk3MTFHQ3RCZzNXRE1WaVFqamgxTmswb2QtYnFLMTJfZHVaZEtmZGppbmJlRXc3YXM0dm5vSUp6OVlJU2VMOXl0dGl6YlBKNGxGTjdlT2dTZEJuVC1mbzFSRk1UWHJQektxQ0xQZG93aXp1aERVMVk5djVaRUZPbVJNR0FoQklsWTN1alRBVmVEclpPWGVtTjNtbTBzRVRqalFBNFVsbjVaenp1SW55X2RXNXU3bVR1U3BmRFVGRld4SXJ1dHd1dThIYV9FZUdoRUQyUWx3aDNCbGQzajlFejluNGlLM00zTEhoSTNlM0lrT2Eyc2NQY3d0TXE0UWgwY05WS3l1d3Nx0gGSAkFVX3lxTE14c3VRQXNEaThzTnJrX2dNMHZKZDVXbzEwd2VHNFgyaEZ3YkNldm9NWndVWnFiQUJlQW02b3ZiZ21zODZKVTg1Q0Vtd2tFMG1lY1JYdmEzb2xubUdMaDNuM1VUZ3ZWanRURENiM2E2UThJQ0lEeWloY095OWlXS3hQNWt3c2F0RWdmSHM2STNtbVpGcTV3NXZKdUVreHEtOV8tendrRUdYLS1IMU9jdWVXa1Uxd3ljNTktR1BPVlo1bmhqNXhqUy1zUTdlamo4R0FhTC1tWk9tQ2swejYwS0NjYUdoQ2tHczRURWNYS180Y2xjajlEU0Y2V3FWWVd1OXNFV3VBTjFOczFLWnk1RDk1TFE?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Una sola salud frente a la gripe aviar",
-   "source": "Gaceta Médica",
-   "date": "2026-12-11T12:14:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTV9MY19kVkMwX3JfQ3dEZlo1RTZfak84V2I5aFhyWW9hZUZRNk1QZzJnUjQ3OFMwX2UtLTE1aEJraUVHQ3NtNUNUalE3WXNySHRyc1NtREk1SFhjRVExR25aRVByVnA4NXFmcVVCaDB5ekpqMlFHWVptQjg3YnF3a3lUNlV0dw?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -5560,14 +5575,6 @@
    "source": "iSanidad",
    "date": "2026-12-09T19:01:22.000Z",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOazNWT3VlcFJkZDlwb0FnMHJlN29FSVBxUlBJeldVNGJGY0Y4OGU2bmJDT2lydVpjUDc1Uy13QVo3SEFFOHBUeXY0T0d3SHZKRXRVZHB2U1p5YkpLXzltblcza2NzOFZDbExrc29VZ3QtVTFtR005WjZaRDBnTGp3dlk1VzZiXzBoNkNQeGwxTzhRcEY1dGRpek9ya09OZTNSeE9RQmRWVjZ6aXY4OVBhbDhQSHFwVWV5OEJkN3lBR3hoV3RyQldPbENn?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Consejo de la UE respalda la simplificación de las normativas para dispositivos médicos",
-   "source": "iSanidad",
-   "date": "2026-12-09T19:00:53.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1o4QWYtNUVEd0dmOFJCTzdodG5mN2RCdzdPenJGd3JxZF9hWVhockZlRnd5bENzak9zYVFQdFVtNWFHZW9TQkpvc1JEV1RBY3Q3TjdQaXg0NWJ4MVg3eFo3cXRVNEVMbzRhMG12djRuLUlyYXB6bkUtM1N2UF9SaHNGaW91alotR19rRnlSUXlrTGpsdHZQeHJ5cjYzUFNEemZHdWxNUmF0a1AzV3F3aHptWF91T1hOZ0hR?oc=5",
    "outlet": "iSanidad"
   }
  ]
