@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:48:24.074Z",
+ "generated": "2026-12-11T17:37:18.592Z",
  "since": "2026-12-04",
  "until": "2026-12-11",
  "sedes": {
@@ -689,6 +689,13 @@
   ],
   "phierro": [
    {
+    "kind": "noticia",
+    "title": "Un enfermero mallorquín, premiado en unas jornadas del Hospital Puerta de Hierro en Madrid",
+    "source": "Ultima Hora",
+    "date": "2026-12-11T16:49:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQankyMlpxaVczZ09JenNEUTFyZkZTQ1I5bWl5eHJNRFBQakhUcmVqUUttc20yWXhSVDlDdXR3MXlVNmxjVFhJbFVOMlJnZlduSlNad21zc0NYY19BREZySXVRXzRPWDZDMWlORW1HT3NNUERicFdzektQTnNnbC0wZHQtR0RvX29ESWFLaU81MnhXd3h3TWc2aXA1U3dtSjJSdXdaUlV6a2pwMDh1YlJKd25iRVpOSExpUVpPSjJCaXhkeDNvNWZ5d3JqUG9hczNBYW92b21URXUzQdIB2gFBVV95cUxQemUtUG5pR24xMFJyaS1MTzQ3RDJwTWJQTVdhME0yQ0xadTlybHA5ckt4WEh2SkJIajJJcEQ2T2VzMzBiT1I3M2ZGaldCXzd4SU54aTlzRDV0cEstaHp6Q2s3a1JOck9JdUpVZDJJS0QxQk04YmhTWU4yWVVFTXg2eDFuaVpZWDI3RTNFS3lJYTBnLXJ5ZVBiTDBqNHRUUkdOUEdKR3ZvN3k5b2lCMTdJdzR1QVFzTXhtd1JlU1FlS1dHdWRNczRja05yNmhhNTBFamFQemJXU1NBUQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El sexto Congreso de Cuidados del Hospital público Puerta de Hierro premia las iniciativas enfermeras innovadoras que mejoran la calidad y eficiencia de la atención sanitaria",
     "source": "Comunidad de Madrid |",
@@ -792,13 +799,6 @@
     "source": "Prostate",
     "date": "2026-12-09",
     "url": "https://doi.org/10.1002/pros.70286"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Development of a multilingual predictive models for COPD readmission or death using machine learning and electronic health records: The BigCOPData study.",
-    "source": "Pulmonology",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1080/25310429.2026.2764403"
    }
   ],
   "princesa": [
@@ -1029,6 +1029,13 @@
     "source": "Hoy Día Córdoba",
     "date": "2026-12-07T19:42:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2hEX3EyN1BjVEhycDVJSzl4c2p0S3RlUS1iT1hoVTZSd2M2dU9QUVdxQmtfSnB0M2VVYUJhQ2hoT1ktRjVxUWNpS205bTVwd253UDRGVjkzbFRNWUI0Ulg3M3ZrN2M5TGVydmMxVzU2dWw3RHhzT0VfbURDeFVsVi1Sa1JRZTBpQUJIQ1lHOEhncjdTejdPUnRNT3RFWEpmYmNaWEQ5UlkzQdIBrwFBVV95cUxQc21jdVd5NW1UTk4xWWUtZXhvWDVQZ29nUXJ3WjZ5d1Fia2FseHNXak52T0lGb1dZZmVGSVVtbjYyQTdMTjFPYm5yRnVvTlFUbzI0NGNseWtGeG1OYmt3X3JQY0hRaEVPZHFmOXFBX09iN3BuaFNfZy0wU1pHcUEyVDJjVmFnT1lBdWktYjlPNHdZTTNjMHFwaVJRS3pmeE1zUG1fYzlSZFFaZ2thczUw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "En un año creció más del 10% la atención odontológica municipal y un 37% de los pacientes tiene cobertura privada",
+    "source": "Municipalidad de Córdoba.",
+    "date": "2026-12-07T11:30:33.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYX3pPWTdJamIweUwtRld4NmRxQmVhc2VmRXhibENqVF96a0NzeHZIQkpsaExRbTE1R2tLdndwbVVJSWVpYWpzai1KVFM3ZkY3aEJXMkxpd1ZubV81ZU5xQ00wX3lTaXJH?oc=5"
    },
    {
     "kind": "publicacion",
@@ -1309,6 +1316,13 @@
    }
   ],
   "ninojesus": [
+   {
+    "kind": "noticia",
+    "title": "TAXILUZ celebra su décima edición con una caravana solidaria de 200 taxis por las calles de Madrid",
+    "source": "LA REVISTA DEL TAXI",
+    "date": "2026-12-11T08:00:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWng5eEhfNUtVSTNpQ1NlMWdxcm5HVW1Fa2xwdERCMWFkNlo4Y09iTlgxV2xEYW1IbDZWNlpCTDlYQkZMVVcyQkZPZW93QTdsZ2FkQ0dyaFQzU0EyeXNLaFBKcy1QU2JjSVViM3FjdnVUbjNyUnYxZy1sNnRrRW5ENnJiRWoxN1I2OFB2eFBTTm14M3h2M20xNUpQMDNxRTNrdkNLWGg0cGNxaEFhdFVaUmlfRXJRamRZc0R1RzNB?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "Absuelven a unos padres que cambiaron la quimioterapia por homeopatía para tratar a su hija con leucemia",
@@ -3535,8 +3549,8 @@
     "kind": "innovacion",
     "title": "Más de 2.500 científicos y universitarios reclaman un Ministerio de Ciencia, Innovación y Universidades con entidad propia",
     "source": "La Voz de Galicia",
-    "date": "2026-12-11T13:34:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORWkzcGdxeUpXS3VNYzNfRDdOWmRtbEFzY0dXT3pwQWJZZl9OXzc0c2dnWVFRODRRR2ZvR0M2WlFZR0Vld3NxZ3dudG5mTGZLdWFHVkFnWVBsaDdXRjZKWFFoR016djlWYzUwYmx4U3hhbmVydDhDLU1qZ3FOcFJhN3B3d0o2VVRSUk9ZMDlXTzhna0ZBM09fR0tkXy1EYUFxRF9qUjlXQ2luMExmM0NaUGcwS2xNM0ZSd3Y3OG1wbXRUb3BrX09WSlgxZk9pN1lkam9JX3BxRUtzcHdUTGNZNk9wRERfdTZOYVNGaEd1SVE4eWpsN29xRWYyZFpONWtRa0dsaTd5cV9NRk1KcnJnbThYdVgwQ3dxTm1qUF9idzVTYUhKOEpDckVoVUNHd9IBrgJBVV95cUxORWkzcGdxeUpXS3VNYzNfRDdOWmRtbEFzY0dXT3pwQWJZZl9OXzc0c2dnWVFRODRRR2ZvR0M2WlFZR0Vld3NxZ3dudG5mTGZLdWFHVkFnWVBsaDdXRjZKWFFoR016djlWYzUwYmx4U3hhbmVydDhDLU1qZ3FOcFJhN3B3d0o2VVRSUk9ZMDlXTzhna0ZBM09fR0tkXy1EYUFxRF9qUjlXQ2luMExmM0NaUGcwS2xNM0ZSd3Y3OG1wbXRUb3BrX09WSlgxZk9pN1lkam9JX3BxRUtzcHdUTGNZNk9wRERfdTZOYVNGaEd1SVE4eWpsN29xRWYyZFpONWtRa0dsaTd5cV9NRk1KcnJnbThYdVgwQ3dxTm1qUF9idzVTYUhKOEpDckVoVUNHdw?oc=5"
+    "date": "2026-12-11T13:35:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcC1uOFdtcDNiSTA4UG85eW5QMTNkVVpFNGpBbmNzNEVLelFwbmdHN0hiclZjSzQ4TmtaeU51VVg0bzlUa1hCck9ybVo5eTlGM2NKcEw2azJqNy1rYmE4QVBEVi1weTl4UldyXzhOX2k3WGZ4Z3dWaU9CbmZLeFcyeGdCTmtsNUpqQ2JzWno5aGwzTkVLaExPOUJkTHNCZFRrdmdEVE1XSG41MlUtMjcxRDRwX1FaTl84SktQYkpSSkhJZUtNT25JdjJyNHNzbGxVcFM4LTc3Y2JMUFRxUHdLUGt0c3lwQUVpRThPcGU5bU9rRWxWX3A4RksxeElXc0lSMEwyR0tFRFI3OHJVNWtLNVpn0gGuAkFVX3lxTE5FaTNwZ3F5SldLdU1jM19EN05aZG1sQXNjR1dPenBBYllmX05fNzRzZ2dZUVE4NFFHZm9HQzZaUVlHRWV3c3Fnd250bmZMZkt1YUdWQWdZUGxoN1dGNkpYUWhHTXp2OVZjNTBibHhTeGFuZXJ0OEMtTWpncU5wUmE3cHd3SjZVVFJST1kwOVdPOGdrRkEzT19HS2RfLURhQXFEX2pSOVdDaW4wTGYzQ1pQZzBLbE0zRlJ3djc4bXBtdFRvcGtfT1ZKWDFmT2k3WWRqb0lfcHFFS3Nwd1RMY1k2T3BERF91Nk5hU0ZoR3VJUTh5amw3b3FFZjJkWk41a1FrR2xpN3lxX01GTUpycmdtOFh1WDBDd3FObWpQX2J3NVNhSEo4SkNyRWhVQ0d3?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3740,6 +3754,13 @@
   "aemps": [
    {
     "kind": "innovacion",
+    "title": "La Aemps da luz verde a 93 nuevos medicamentos, el 90% de ellos genéricos",
+    "source": "Redacción Médica",
+    "date": "2026-12-11T17:09:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUVVsZ2ZLc1ROWVk0eDZnYTV2QzhQWGJIN25ZOUZnUW10eHI1d0ZfdlM5eTFwOTRob1dZbmREVWRtc0FmYlFUSTVwM1A2RmF4V20tUFdJUU5uSmdNVTlKdTVzQmxpTVlWU0k5ZXJmcTlzR1Z1Vk00eW5VUm5UcUk2OW9wUTUyWXRwWXQ2dzY4VXk0WFU2akdQQ0VjNVFNQ29wNjlqek5ZbXFSX28zRVVVUHBPTWVrY1N4SVVDUGJXS0FSai11cGFNOEt3dmhPZUxSLVNrRHUxbDJ1WjYtLUJCNHdoenPSAeoBQVVfeXFMT0NMQWRwZHd3LXFvN1JMQjlBZTVDQ05MYWdzXzNwcUZlekU1czNBeVhzRkFtTUpmZkZxY2I5LW1NNTRxSTNwRXhxZDZTTmdsTVZqamgzbGxlX0dXWG9wdHZMUTdpTTRYU2NEaV9iaUMyb0N0d0o3bV81SnBPSEN4b0FyUlZlcEhnY1hIa0IzRlV2Z194WVQySXNJSnJVMmEwNjRQOHoyaDY5aGJoLVRDVDVETHRCQ0FSVUNYS3QzQnlFMXNZMWlDamZiZHU3cVdoV0Vwb01JZmpJQ2dUNWVKRjlRNVNJTjJaR3R3?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La Aemps destina 2,6 millones a modernizar su base de datos de medicamentos y facilitar la investigación",
     "source": "Redacción Médica",
     "date": "2026-12-11T12:43:44.000Z",
@@ -3842,13 +3863,6 @@
     "source": "Demócrata",
     "date": "2026-12-04T10:01:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTlIwdXEwdE14b2pSQlZmRGNwRW8zc2JaU19kMEZ4d2EwRVF5emNoSUh4TWxtdHhVRzQ1V0xSa0xfcmZWNUpDQld5Q3l6TlZUalpSNUlPRlMyYmdiN0UxMzdmSHhlQmxrU3RmUHdEb3dYaTNEY0dWNFdzQ1dvWXRpV2JsYlg4eUJGUmJFVzR3RkF4U0hNLTlQTnozR2hUX2NYaHFPMGtZNXRid24yS0JuNGRCMzk3RmNvOEFQM2FmbjhocTFYNUxEdTBJcGtMTHBDOUthUdIB2gFBVV95cUxQUm8wNzhKWGlzNmJHT1o1SFVtc01UVkJDNUxMdGVCUlZyelluWUtXM2dYMlQwaXlBYndRbm1nQ0JWa3o1V0VYeE4yMFlmUU9BQ3U4QVdBSEpVRmI5dkVxdkprRG5UblUySmx5X0RwVnNQTk1VeGdHN25rTWY3LVBwTUlWOWZ2TnEyQTNwc19ydmtOU0t6d19NVVhWV3puc2lZX1JuQXcwSzhoMEV2bS03aC1uOWFYQmFsSWVhd2F1R3k5c2EwNndoQ1RJNWdrWHN2RGN0aXZNS3JTQQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La AEMPS destaca que la nueva legislación farmacéutica de la UE modernizará el marco regulador de los medicamentos",
-    "source": "Infosalus",
-    "date": "2026-12-04T09:58:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEdnWVhJYXhnQV9UUWFMc2VnMGxUVWpVQmJWdWlpOWlfU3Z3M0Jwd3hhc0JzRHFpZG51Nm5YTWZySHZvRmtyaVlnTnp0RUJyaVBUX1VoSzZIWXBZenhvZlpyclpWaGJySUNpcGMwMWVUV2x5U1RfYjBDQjJzRElKUDFiZ3VNNlM0RmZFTUNYd2xoSjBPOGRKaUtOajJibDFtT1pjUDNMd3l0V3kzMHFEbEJnTEkyREVsSkRJZjZxX0JPUWcwaHZPYnIzYjVTQ2J3QU03WDJPejF0dGUzbmJPTFVaLXdEb1lO?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4438,13 +4452,6 @@
    },
    {
     "kind": "noticia",
-    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
-    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
-    "date": "2026-10-09T13:49:11.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "La princesa Leonor empieza Ciencias Políticas en la Universidad Carlos III de Madrid este lunes",
     "source": "El Diario de Madrid",
     "date": "2026-09-06T07:00:00.000Z",
@@ -4463,6 +4470,13 @@
     "source": "Atalayar",
     "date": "2026-06-26T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Universidad Carlos III de Madrid (UC3M)",
+    "source": "El Español",
+    "date": "2026-05-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSG41RE16SlpzY0hudUo4RVo2ZEltclVIZ3VROHQyQktaSEk1MTRTLUdoTjY3TFJneWJueFNnN3hkVjBkc3JROVdYQVBTMnl6U2J1WUlVRi04b1hwQVh6TDA1MWQwT093VGxFWEpKQUp0ZTlRcVBva2IxN19qYW5KWTdad2RjaFlBMEd3QnZBT25QeW9iX3cwTDByYm5RMzVrLTJ6enZEV1BzakR3c25uYm9iZmZzcTlGMjM0ZkF2T2VCMDk0Q2xMR1pWb9IB0AFBVV95cUxPTUxFdDRLSUp2TnJMb1ZiOTJxWUV3aWRFVzIwSk1EUWJwSk5aRnl1a2NmTWVHeVNERnpEdEtoLVYwWlJhaXpQTnFXREY4NGxfYlQ4MXFTekJSRVZyaXJMOF9USUVZaVdUMnAwWWZSajVFZ2MybGdBWEluV0xOb3hSaWFvbUNtZFMwY0FxVG1scmVVbzdJLXpETm92RF94a0xrWG9FZ0ZONlBkS3ZodXNmZkUzY0M2TVJOOHhlLU9PYWdEdEdMNll5MFI3M2dtVmVn?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5154,7 +5168,7 @@
     "kind": "noticia",
     "title": "Gas de la risa: una droga de moda entre los jóvenes",
     "source": "EFE Salud",
-    "date": "2026-12-11T11:29:55.000Z",
+    "date": "2026-12-11T11:34:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JM3RQaXVoY3ZuSVNCMk9ObGZxV2tVVFVxU3JiOUtKRUZ5aTEwMXFSWnM4T0FVcy1VaHpQSmRiaEljTUhNVUhJOXduVFNUd2FKaG0xeHFudmJhQWJid3NJeG9B?oc=5"
    },
    {
@@ -5382,14 +5396,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Galicia prepara una ley pionera para regular la sanidad digital: del internet de los cuerpos a los neurodatos",
-   "source": "Redacción Médica",
-   "date": "2026-12-11T11:57:57.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOOFZSWmRBcFNUMzVhMjVjZFp2MWotc0l3SkVmYTdDeWtUdl9nYTVEZjhTLS1tM1VIemJrN2R0TVhFaXBUeWVrUHkzX2FIeU9IZjFhbXNibVpVQnhYRXlhSm9EZXJadk9RbXQ3TzNwbmF1WTA4SjJ2QTRzeXVma0FnVHdKV190SDlPYUtZYTduTjRZV09CS0VtUnV3Y0NBbVlscnJaWUNwYzUzaGVnTWR0bko5UU1BdzB4X0ZPSjU4czJDRFdJUG04dVlOeTJGSUw3eng3b1ZVd2dkbGFVa0haTkk1N2tQTWl0aEFxTEtOZmZKaDNIWEI5OF9CRThnbGNqZmxZZVpKa9IBjAJBVV95cUxPZVY3a3B3dWZ4YXFXdnBzR2VQM0s5SHVZSEpaeXl2MjNKdjlFUU14UlFnVVpfUzRsUUhYaldTd0IwdkROYVYtbElDdTVYSW5sMEhCT08wWlRJZ2JyYkN5cDJBMlJGMUJrNmpfTUR2OVpmd0wzOENuT09DUURHSGR0ZjhQc0JGZHFlMU4zN0Mxc09qNzhTWWhmamVfMXZGcUI4dHU0YWJJVjFwcXZMdzlQeXVkbHlUWG9wcGp3dE9pZGJUTklaTzFWcGwtMkpoZFFDbEwwbE1kcG9BM0pzZjcyclpDM1hKQnpiV21pMUNWbFBaXzVfdnlVc3M5dFVjNEhKaVRYel8tRHptQjZQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Matute espera tener aprobada definitivamente la Ley de Farmacia \"para Reyes\"",
    "source": "ConSalud",
    "date": "2026-12-11T11:00:47.000Z",
@@ -5411,14 +5417,6 @@
    "date": "2026-12-10T21:57:07.000Z",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NalpSWWZ1V3NWSU16by1hU1RxaHpmVTJvYldsaFc1eFdrOF80VFVfZXNzTkRidHVHc0E3aFhiTFA1TGhvRzJfUWRISE5PZGM?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Actualidad para la innovación farmacéutica",
-   "source": "iSanidad",
-   "date": "2026-12-10T19:04:35.000Z",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MZjZZWGt0ZVpObXpPYmxzbGRZUXZjSUZiaWd3Sk9YSm1WTGJLQnRBLVRWQTBVVFpfYV80RG1NMlpNRXFjMXdseVdCSDVfZ1VodnFPS1VqNXloZ210M2Y4YXpCaWF0Z2s0Zy1SRWxVMDJlV3NJXzRLME5fTk5Fblk?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5501,6 +5499,14 @@
    "outlet": "Gaceta Médica"
   },
   {
+   "kind": "innovacion",
+   "title": "Diálisis, respiradores y fármacos en frío: Salut blinda a los pacientes que dependen de la luz",
+   "source": "Redacción Médica",
+   "date": "2026-12-10T11:11:19.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZmlwMHM2cmRFb2h4MzlUb0tnNDVqS2VFeW1Yemptdlp4clRZZ1VVeDRrcGNDWHJjNjRXT3ZvX2xNVGhZZXJGcDhzVGJfUkJNRDQwZU5nQnNIOUVkdlZucklTUnlZQ3BQanNZTU16MHVaSWJqWThsWnFIUGpGSEppR0FicUhneGN2VFZvcml2TjdTeFkxU1M1TS0zY2JmQjlKaVdUaENoM3YxMnMzWjZTeUQzM0k4QmdyVGpnbEdBTWhwc1U4YTd1Rm9xdGMtcEJUcTdMN0luMTJYUkFXMzhtanNWTHl2RTdNVHl0RzJCRi12MDJLbU1r0gH8AUFVX3lxTE15ZXVxcDh1TDhWX0FMV1A4ZWFFSnYwTC1IN2FoUkRPcHIydHBmMmtra3B4N2xvaDFKaXRxUjZuZXEtelc4TXdWNGc3NjNYU0EwWXh2bjdLV1BDSVlfdDJJbEoyUUZpWWFRNGRVX1E1U0luR2FFcjlaV0Iyd1VEN1hJUUlPb1JDXzBxcGNfNFZ0VkQwMVZtVVdvQmFZcTdsME9pRE5KMGZTZWRIQTZxb1huR0JHdkcxRnRSaGptMUY0SWVUVFBHblN5eThIOEhYd3MxWGtzLUJnaEN1bG1jMkpRcE94cFAxRFdhWndJWE53d1VaOEdrYWk3M3MwUg?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "noticia",
    "title": "Más de 23.000 aspirantes admitidos al MIR para optar a las 9.676 plazas de Medicina",
    "source": "iSanidad",
@@ -5554,6 +5560,14 @@
    "source": "iSanidad",
    "date": "2026-12-09T19:01:22.000Z",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOazNWT3VlcFJkZDlwb0FnMHJlN29FSVBxUlBJeldVNGJGY0Y4OGU2bmJDT2lydVpjUDc1Uy13QVo3SEFFOHBUeXY0T0d3SHZKRXRVZHB2U1p5YkpLXzltblcza2NzOFZDbExrc29VZ3QtVTFtR005WjZaRDBnTGp3dlk1VzZiXzBoNkNQeGwxTzhRcEY1dGRpek9ya09OZTNSeE9RQmRWVjZ6aXY4OVBhbDhQSHFwVWV5OEJkN3lBR3hoV3RyQldPbENn?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "El Consejo de la UE respalda la simplificación de las normativas para dispositivos médicos",
+   "source": "iSanidad",
+   "date": "2026-12-09T19:00:53.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1o4QWYtNUVEd0dmOFJCTzdodG5mN2RCdzdPenJGd3JxZF9hWVhockZlRnd5bENzak9zYVFQdFVtNWFHZW9TQkpvc1JEV1RBY3Q3TjdQaXg0NWJ4MVg3eFo3cXRVNEVMbzRhMG12djRuLUlyYXB6bkUtM1N2UF9SaHNGaW91alotR19rRnlSUXlrTGpsdHZQeHJ5cjYzUFNEemZHdWxNUmF0a1AzV3F3aHptWF91T1hOZ0hR?oc=5",
    "outlet": "iSanidad"
   }
  ]
