@@ -1,16 +1,9 @@
 {
- "generated": "2026-12-11T15:59:18.365Z",
+ "generated": "2026-12-11T16:48:24.074Z",
  "since": "2026-12-04",
  "until": "2026-12-11",
  "sedes": {
   "lapaz": [
-   {
-    "kind": "noticia",
-    "title": "El hospital La Paz de Madrid trasplanta con éxito dos pulmones a una bebé, la receptora más joven del mundo",
-    "source": "RTVE.es",
-    "date": "2026-12-11T14:44:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVdRWDVtV18xX3BqRWx0S1VubTFxYU9wYlI5VFFwcWF5Y1FNekI4c1Y4VlctLU5aY3ZTWV93TXUzZXloLV9RXy1RNVZjanZhT0dCY2gxSnQ0Y184cW9BNDZHUzdLaER1V1lPZFhRLTdXZzd1TGluOVNWLXZrc3VpQlNYQ2FlZnVEdW1yeE14VWxraWJmRldYQ2UzYjlaZzhjbXJ6UVBPZXJ1Y0stVkNUZjFBRFBRM2c2cWUwWHRxcHViU1doU2c?oc=5"
-   },
    {
     "kind": "innovacion",
     "title": "La Paz salva a una bebé con un trasplante bipulmonar pionero",
@@ -24,6 +17,13 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T09:46:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaWxVU1pRMVBOdGJPNktwZ09JMFNUeVZZaXE2RXNCTWQ4czA1Wmxtd0NQZ0VWclViVW84RldZQ25Hd01TRm9jQm8zaUlzRUk2NGJUY2RwNHI2WmVxTjdEQmU1TkhVQkdKc25MeXpJMlllT1FGR3ZiVC1zbkhnUTI1UmxqYm1iNzFVVWxhXzlteGM3OV84djBqcVZzSmM0b25saU85cXoxVXJ2a1VZT1JQVEpPOWNZREVzZk1vZ0x3NUxNTV9oVFFvTmhYTWJfMzFNbGN3RzExUDhSM1hSMENR?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El hospital La Paz de Madrid trasplanta con éxito dos pulmones a una bebé, la receptora más joven del mundo",
+    "source": "RTVE.es",
+    "date": "2026-12-11T09:45:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVdRWDVtV18xX3BqRWx0S1VubTFxYU9wYlI5VFFwcWF5Y1FNekI4c1Y4VlctLU5aY3ZTWV93TXUzZXloLV9RXy1RNVZjanZhT0dCY2gxSnQ0Y184cW9BNDZHUzdLaER1V1lPZFhRLTdXZzd1TGluOVNWLXZrc3VpQlNYQ2FlZnVEdW1yeE14VWxraWJmRldYQ2UzYjlaZzhjbXJ6UVBPZXJ1Y0stVkNUZjFBRFBRM2c2cWUwWHRxcHViU1doU2c?oc=5"
    },
    {
     "kind": "noticia",
@@ -3405,6 +3405,13 @@
   "sanidad": [
    {
     "kind": "innovacion",
+    "title": "Los medicamentos como Ozempic disparan el gasto farmacéutico de la sanidad pública: 496 millones en un año",
+    "source": "El Periódico",
+    "date": "2026-12-11T16:37:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGdzNDF1bHd3QzJBX01GYXp1VDNOaVhrVGdnZWpNQmtlYlhMMG5oWHloZ05tNTBvYkZ2eUFyRW9vSnEtbmppb3ZvMFo2SFdNMWdPQktTcml0QXpEcHJRZ2x5NXFsV3FfZ04xY2tIajNpUGdnYi1xcW9kZTRYMUNQeU5zSnViQXdRaVFXZXJJSnhPN1NYTEkwaXlYbnpZVEk2VGRwWFNrVndMM0tGdEFUMndKdnhYdkJQdmx2NnZPUG92Uk1mTzYxeDFoZjFwc2PSAc8BQVVfeXFMTW53aXotd0xtekxHSzlOLVVSejVKT0JXRWhBd3dlRTNDSkhIXy1zVjdyRThvN3IxV095LWlPemN6dVNlNkk0VWZJdU9pNXBwU0JlWENHMHNkRTNXOVdCcXAxWXpvTHRLQ3k3TzNvNFc4S1g1MVpYbUh1VVlWazB2QjNRRkFMTDFZMFk3ZS1mV3BDcE1IaVZQa0lOMUVxMUlDVGZOMTZsUC1kN1BpTGhLSHVLUUtNZmVVVHZjSk9YVnB5bm92ZXlFV2FvR2Y0WjI4?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El Ozempic se afianza por quinto año como el fármaco más costoso para el Sistema Nacional de Salud",
     "source": "RTVE.es",
     "date": "2026-12-11T09:01:27.000Z",
@@ -3507,13 +3514,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-04T11:22:11.000Z",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWGxhZGQ5QWlzYzZWSTdzd2R0VlRMWnlfNUVRMmtKVWFqdXNodFpCSTYzdWgxT1FwM3VtMUZOSUZ0NE1MaEZHZ25BMkJ6Wi13U2RxaFFGMFJFSWtZcXd3LV94UXpDOVJ3MGtkZDR3VkQ4R0R4Z3BDZ0YteldYdmMyYlR5d3cwbnlWRGVDUGsyOWZ3RENT?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Sanidad presenta el primer Atlas asistencial centrado en la atención al trauma grave",
-    "source": "Ministerio de Sanidad",
-    "date": "2026-12-04T11:19:36.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10UVVDZUVFekl0em8teUNZZ3FOeVJEd2NtSk9KanA4U2lHZnREeV9OajBmMzNmOVlpMkEzbDI2S195MTFlc0ZpUU1rY3dRT29tTUJyVW5vUWlzWUFmNnFkTlVzVUtqcTRnelE?oc=5"
    }
   ],
   "ciencia": [
@@ -3535,8 +3535,8 @@
     "kind": "innovacion",
     "title": "Más de 2.500 científicos y universitarios reclaman un Ministerio de Ciencia, Innovación y Universidades con entidad propia",
     "source": "La Voz de Galicia",
-    "date": "2026-12-11T13:35:42.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcC1uOFdtcDNiSTA4UG85eW5QMTNkVVpFNGpBbmNzNEVLelFwbmdHN0hiclZjSzQ4TmtaeU51VVg0bzlUa1hCck9ybVo5eTlGM2NKcEw2azJqNy1rYmE4QVBEVi1weTl4UldyXzhOX2k3WGZ4Z3dWaU9CbmZLeFcyeGdCTmtsNUpqQ2JzWno5aGwzTkVLaExPOUJkTHNCZFRrdmdEVE1XSG41MlUtMjcxRDRwX1FaTl84SktQYkpSSkhJZUtNT25JdjJyNHNzbGxVcFM4LTc3Y2JMUFRxUHdLUGt0c3lwQUVpRThPcGU5bU9rRWxWX3A4RksxeElXc0lSMEwyR0tFRFI3OHJVNWtLNVpn0gGuAkFVX3lxTE5FaTNwZ3F5SldLdU1jM19EN05aZG1sQXNjR1dPenBBYllmX05fNzRzZ2dZUVE4NFFHZm9HQzZaUVlHRWV3c3Fnd250bmZMZkt1YUdWQWdZUGxoN1dGNkpYUWhHTXp2OVZjNTBibHhTeGFuZXJ0OEMtTWpncU5wUmE3cHd3SjZVVFJST1kwOVdPOGdrRkEzT19HS2RfLURhQXFEX2pSOVdDaW4wTGYzQ1pQZzBLbE0zRlJ3djc4bXBtdFRvcGtfT1ZKWDFmT2k3WWRqb0lfcHFFS3Nwd1RMY1k2T3BERF91Nk5hU0ZoR3VJUTh5amw3b3FFZjJkWk41a1FrR2xpN3lxX01GTUpycmdtOFh1WDBDd3FObWpQX2J3NVNhSEo4SkNyRWhVQ0d3?oc=5"
+    "date": "2026-12-11T13:34:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORWkzcGdxeUpXS3VNYzNfRDdOWmRtbEFzY0dXT3pwQWJZZl9OXzc0c2dnWVFRODRRR2ZvR0M2WlFZR0Vld3NxZ3dudG5mTGZLdWFHVkFnWVBsaDdXRjZKWFFoR016djlWYzUwYmx4U3hhbmVydDhDLU1qZ3FOcFJhN3B3d0o2VVRSUk9ZMDlXTzhna0ZBM09fR0tkXy1EYUFxRF9qUjlXQ2luMExmM0NaUGcwS2xNM0ZSd3Y3OG1wbXRUb3BrX09WSlgxZk9pN1lkam9JX3BxRUtzcHdUTGNZNk9wRERfdTZOYVNGaEd1SVE4eWpsN29xRWYyZFpONWtRa0dsaTd5cV9NRk1KcnJnbThYdVgwQ3dxTm1qUF9idzVTYUhKOEpDckVoVUNHd9IBrgJBVV95cUxORWkzcGdxeUpXS3VNYzNfRDdOWmRtbEFzY0dXT3pwQWJZZl9OXzc0c2dnWVFRODRRR2ZvR0M2WlFZR0Vld3NxZ3dudG5mTGZLdWFHVkFnWVBsaDdXRjZKWFFoR016djlWYzUwYmx4U3hhbmVydDhDLU1qZ3FOcFJhN3B3d0o2VVRSUk9ZMDlXTzhna0ZBM09fR0tkXy1EYUFxRF9qUjlXQ2luMExmM0NaUGcwS2xNM0ZSd3Y3OG1wbXRUb3BrX09WSlgxZk9pN1lkam9JX3BxRUtzcHdUTGNZNk9wRERfdTZOYVNGaEd1SVE4eWpsN29xRWYyZFpONWtRa0dsaTd5cV9NRk1KcnJnbThYdVgwQ3dxTm1qUF9idzVTYUhKOEpDckVoVUNHdw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4579,11 +4579,11 @@
     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQYTFGSWw2eUF2OEE3MDdrNUlKSTZWYkdqdUJOdG4tM09tUjl0ZEFsOGFYQS1pRk5ibU1ET3RVa0dMX3V4NkEzamtwSDFrWUQ5ZzhLLWk2UE44YzJZVjVWNjJpdXh0eGh6bm44VXQxTXpYbXVGSDlQaEZsNVdwLVdZQWgwd0hrZ29iblhaaG5CV05GaS13QlBIbEkxalRzQ2ZzSlNWTUp6VnpyUkhOWEUtM295RkRpbTNrbUZsb2VPX1djT1lpSVdiMGtRcmlJV3ZCWEk3TWVGMFVySzBHVFpPQUNIMzJlX21WUEljZEFUUzBHWFFXbXdqVDJwT0R3TmM4ci03MFphckNkSXdna3Fuc3JnUjN2blFzY213ZlJCWEJLcDMycVFwLXRqOXFpaVU?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El Hospital Universitario Rey Juan Carlos, en el “Top 3” de los mejores hospitales de complejidad media de España en el Ranking de Hospitales Best in Class 2026",
-    "source": "Quirónsalud",
-    "date": "2026-09-08T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMk9WWEd3dDF4bE43WThWMnNEUGY3dFRkcmg3bWJyeUs5bkdWQVR5aHoxWGl2TXE1Ul9UQWZESWFEOTJpOWE3cm03T3k4bmJtVHVnUjNOMzFWUjBqdWJOYlFROVl3UW8xT2p5dTZTX0VZNlhfX0NJWjRvZjBQMmFQODcxaVg2X3E2VG5ySEdJamNUX0VTNXZ0NWZWbmZBckVPcmJiSDdOUWZVS2FNLThuYmdSRmg?oc=5"
+    "kind": "innovacion",
+    "title": "'La Marea' se une al Máster de Periodismo de Investigación de la Universidad Rey Juan Carlos",
+    "source": "lamarea.com",
+    "date": "2026-07-29T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oVTRmZkNMdkRIUnlzdmJlWE9FcDhmb2wxem1DY3FkVEswbzBrYVlwZV9OWFNrVF8tZlE4aTRJbjh6VkJ4Mk93NEt2Z3BRbkFub3FsSF8xNDVJcVdRVTk2QWRJdmRZNWNrb0NZS2RodzVkbFJBdFBOQld1Yl9zdw?oc=5"
    }
   ],
   "uah": [
@@ -4696,6 +4696,13 @@
   "elpais": [
    {
     "kind": "noticia",
+    "title": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
+    "source": "EL PAÍS",
+    "date": "2026-12-11T16:56:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMUpHaVMxUzFWRTRTcmNxVEIwWHctSDVBOHI2aFJFMU1CZEE2U25kTF8xZ1czb1RXR2JiaUp1eXp0MDU2UVh4ZGZUS0k3WjI2c0h0TVFwSE0ta0YxYU1ieldmc0tGSEtjOU1uQjVlRFhmOGJOVmJUOTRiMTQ2dm8yQ3J3WVg1VUpHNkdCcGNEVndPWWxjUERtbVFXMGluOEZVTGcwVmhSWmpYbzJtOXFoWmE3ODI3Z05zMjE5RUlzRHFfS0FtN2hXcDBuMm1QMGpodVF0Q0k4R2JuVXE4TF9SWktfV1phdnlBSmlaWVYxcnV2cS1EcDN0QmhCeGMzc21iUS1DNUJCdW96MHZqSGfSAaICQVVfeXFMUGlnX0RyTWJSai1ldW1jVHh5T193RUhnTC1yanBtQk8tSElDWWhKMFdnd2hpR3JCQ2MzN0RsOFd3M2ZIb3FLUGZvOWF4WV90RkRDR2tkbDBMbkZPNlk2cS1BemZkYVQ1WkU2d3Q0ZVk2LUpneEZxSmFyVEJVeGs4YWlqeGpFaWlSUUJ2OWsxWWlLTUMxeVpLV3VaSTlBUTNoU2FaOHFlaHZCWHJoRTlhaEM5NTVVUUk0QmFldndRT1k4dkVCS29MdG15SUVweDhRMG5tWWN5R2Z1TExaSW14MGJpbXk3Mk5NNVlKU0VVT0pCVGFXM0NmeDlZUVlDTkxWV0ptVm45em5iREpvWFFMbWFvSlgyMjRuTE5XVnFlN0VqX3c?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Un acuerdo para combatir el cáncer cervicouterino en América Latina",
     "source": "EL PAÍS",
     "date": "2026-12-11T09:30:00.000Z",
@@ -4798,13 +4805,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-09T13:15:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeXNWUjBXX01CcnlyYXRpUFk4VWRxXzJ2TjA4bngwdm91VS1LR0tvUFNncDlJZFVDeVRTR19iRU9oX2ZmN1VoblN0Tks2TUduQW9UcVl2bm9jZUpwR1drZ3BfM01leFgzalg5VFY2UUlBRWpyV0dpVGQtQy1iUlNWeDlaaXBTXzh3a0VtR2xoZm9TMkpSOUw5TEdFVkl3ZGdPbU43dUdTNkE1aDI4ZjlHbm1wOGMtWjJ3cV9oSG02bUJIQUtQZC00bVotektmd9IB4gFBVV95cUxPMnFpRDNRMDg1MkZieGNCUFd2UEhJOXhWUFd2cFhlVW1pc0lKU1U4WmRMWTlzdks0WTBGSl80eUhYWFV2SmctRzVnTWt3c1Q3eFowUWoxUXpHVEFibkFLVkMzTGZrLUN0alFjN1Q4WldNSThYcC1WZnFKQjZkdllnMGtaTVRkdDdfZVpSSWFhT01QVXA3X1Q0Tmxna2Q2aF9NQldYb0hram0xZ0JyVmMzOWF6aXA3d2FWMTdaWXQ5NVZlNm9JeVFVTUdUMjQ1V1o5a0hYTFYyYWxDcHBvV3l6WXp3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Por salud, por vanidad o por cumplir con lo que mandan los tiempos: ¿por qué nos obsesiona estar fuertes en el siglo XXI?",
-    "source": "EL PAÍS",
-    "date": "2026-12-09T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkhVV1ZQNXk2Ui1Dd2NaNm9FbFJ3TTl4Qk5SZUlvNVdxYmJOQi1MWE5nQ3pKRmxVVWZZVnp5d3hqNGJsTXFfaGhTQ1I4MDJmZ0NGSFFhOURTM2NOTWdvVG1vMzFQUXllRFpvczE5MWZCbTkzWWRfdVY5Ujl6X3l5NXBKSm44YXhFejhESVBKUzU5Y2s2WFhqNFotRnQ1eThsUkh3dWtXTGdmV0pEMXR4ekF5S3hCMWZ3QUlVX2k3R3pGd294eTRqZm0xcUltVWQ0Rnd2Vjh1d010cHV6ZUFFekM4LUM0N0NEREhrRjB30gGCAkFVX3lxTE8yYzNnZGFfM1ozeXRzZlBJU2RQNDdZZGRneEpnVXlwVDQyU2RnSUFwbG8tbXplbHJwbU9BdUp2QkpfVDNLeTV5akVEeU9ienl3UUIyRTBQRDkyNFZ2bEphOTl4aFdIdGlEQWt2RnM0SzFaYWYtSHZFQlhWeDdlWWRHZDgzWVZ6bVJXWThUVUZwejd5UEM3U2gxaGV5bEpUbzFXRThLcTFQeHlrRG5QakxYd0QxTUtQUVhRaWV3WGNOTEN3WjBMVE05bElZMWZHbE94bDRRdTNPTzAtNFhUWHB5VkxSbmgxcG4xTGV2WFY1enc0QndNdGQxZlBpRkNiTTR2UQ?oc=5"
    }
   ],
   "elmundo": [
@@ -5038,10 +5038,10 @@
   "rtve": [
    {
     "kind": "noticia",
-    "title": "El hospital La Paz de Madrid trasplanta con éxito dos pulmones a una bebé, la receptora más joven del mundo",
-    "source": "RTVE.es",
-    "date": "2026-12-11T14:44:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVdRWDVtV18xX3BqRWx0S1VubTFxYU9wYlI5VFFwcWF5Y1FNekI4c1Y4VlctLU5aY3ZTWV93TXUzZXloLV9RXy1RNVZjanZhT0dCY2gxSnQ0Y184cW9BNDZHUzdLaER1V1lPZFhRLTdXZzd1TGluOVNWLXZrc3VpQlNYQ2FlZnVEdW1yeE14VWxraWJmRldYQ2UzYjlaZzhjbXJ6UVBPZXJ1Y0stVkNUZjFBRFBRM2c2cWUwWHRxcHViU1doU2c?oc=5"
+    "title": "Rescatado del Guadalquivir, Francisco López desaparece tras abandonar el hospital",
+    "source": "RTVE Stories",
+    "date": "2026-12-11T16:16:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDBQY01ueWpVT0dQcE0weDRDWnRWTEFCTlhlV3NRZzlwckZIZU1xZnpMYnZHRnBUSDBSRG5vWFp0bEVLQVh3Z0xFeWpVd0pSWUxLNzJ6UHNvTE5KMXFqMktjZ3F3UE5iZE10dGktSVlveUNDZ2Mwdzk5NGFiVFEzWlNUQUxxZmNK?oc=5"
    },
    {
     "kind": "noticia",
@@ -5063,6 +5063,13 @@
     "source": "RTVE.es",
     "date": "2026-12-11T09:47:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWTJVdGxOakJrbkQ4ckdqSjJHRWxhMXB0TnVBcWRfNGVJRTF5WlMyU0ZiVmlvV0tpYUdEdmkwVmxJUXJCY3VxTWtXUkJ3cHdtakxfNy02c3VKSTNpVGZyUDNnbkNGSHQ2ei1KU3lKQ20tY0FqZVZvMVhJU3dOenQ3ejYwSDdsM19aTXBxcm1KSHVDT09fWEZVWlVuaVZEV0JpWVJfWkFOajZ1ZUxrclhSV3Z5TlhhRGI4elp6enBDVVlTMERFR0JQdThNZVJNWnRudTBISFl3?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El hospital La Paz de Madrid trasplanta con éxito dos pulmones a una bebé, la receptora más joven del mundo",
+    "source": "RTVE.es",
+    "date": "2026-12-11T09:45:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVdRWDVtV18xX3BqRWx0S1VubTFxYU9wYlI5VFFwcWF5Y1FNekI4c1Y4VlctLU5aY3ZTWV93TXUzZXloLV9RXy1RNVZjanZhT0dCY2gxSnQ0Y184cW9BNDZHUzdLaER1V1lPZFhRLTdXZzd1TGluOVNWLXZrc3VpQlNYQ2FlZnVEdW1yeE14VWxraWJmRldYQ2UzYjlaZzhjbXJ6UVBPZXJ1Y0stVkNUZjFBRFBRM2c2cWUwWHRxcHViU1doU2c?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5140,13 +5147,6 @@
     "source": "RTVE.es",
     "date": "2026-12-09T16:02:27.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaDJMSU9tQUZhWjF5alZSbnlCT05TNjBEZV9zbUNER3Y3WTBOUlF0TXRLMU0waHllY3U3OG5pdHN1dklWS0VWeHE1RGxabTJudHRudzZQOGtTa05fWlJfakFOWmlQV0k2ekNsRWhkZm5ia2Z3WUdteThHek5tQjNoVUR0STVQYXVfMHdTZnlGbVoyeDBpUkFIU1dWLUM2Vkx5SFliYWpabWV2YlhMby01NE5OaHppZ0ZjQ3MxUWhZeUhMNmFOcGk3ZERXaVpRZHpiX2U5bERqQnY1cHMxRU5VMUxR?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Cuartas Jornadas de Salud Mental: infancia y juventud, redes sociales y crisis de la vivienda",
-    "source": "RTVE.es",
-    "date": "2026-12-09T16:02:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaDJMSU9tQUZhWjF5alZSbnlCT05TNjBEZV9zbUNER3Y3WTBOUlF0TXRLMU0waHllY3U3OG5pdHN1dklWS0VWeHE1RGxabTJudHRudzZQOGtTa05fWlJfakFOWmlQV0k2ekNsRWhkZm5ia2Z3WUdteThHek5tQjNoVUR0STVQYXVfMHdTZnlGbVoyeDBpUkFIU1dWLUM2Vkx5SFliYWpabWV2YlhMby01NE5OaHppZ0ZjQ3MxUWhZeUhMNmFOcGk3ZERXaVpRZHpiX2U5bERqQnY1cHMxRU5VMUxR?oc=5"
    }
   ],
   "efe": [
@@ -5156,6 +5156,13 @@
     "source": "EFE Salud",
     "date": "2026-12-11T11:29:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JM3RQaXVoY3ZuSVNCMk9ObGZxV2tVVFVxU3JiOUtKRUZ5aTEwMXFSWnM4T0FVcy1VaHpQSmRiaEljTUhNVUhJOXduVFNUd2FKaG0xeHFudmJhQWJid3NJeG9B?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La Paz trasplanta con éxito dos pulmones a una bebé",
+    "source": "EFE Salud",
+    "date": "2026-12-11T10:29:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBENFpDZWVLTEVNMW5SZmVHVmxndmRXVEF2WUlRTDFRYWNHdUNFSGtPaWZIZTZqdEpsc1RkVVRQRXNLOTFSUWNPWFVLb3hodW1iT2MtZ21uMW1JQS1EaWVHZHRVWXFaRVJhODNJ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5254,13 +5261,6 @@
     "source": "EFE Salud",
     "date": "2026-12-09T07:16:15.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVXlxX1ZsOUFfYlVWbV9YVVBYWk5veU5LNXI0MjM5WVg4NHlTUzVTSHUtekxORXJMTmkyRkdId05ka2tabGJzZFFTZkUwMkd6REU1REJBNWlYam5Zb1FYT3dlS1Fxb1p5Z1lubUQ3YXRwYWo0a2VqRjgtTmZoWWxCcGJrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La información sobre salud está en todas partes",
-    "source": "EFE Comunica",
-    "date": "2026-12-08T18:37:03.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPM0JXcTBrdm12UUNyMzFtRTJGSE9jaFN4R21Kc0JmeTJUVU42b2RZcTZUM01MMjRuTzZIYTF3ZklWSEFPWmxyN3NxLW56VlZNUDZ3djlncmdjY2FKR2hCOHgxM0tZdmQ0NzdsUHZtbFlVM3MzWl9TSm9pc1U0d1BNMEdGSXVGd1hDU01GbU1obTVZc09DRDF2d3ZlZi1RaUEtenlmNW16Q2dkazBTbXNqb0o0TmxaX2dtLVVvT3JXUTdmeXVrVVR2b1hDSEZScTExYm9vV2ZtSnZZdm5QWTVZbnlQdDk5VG15OUlHbmZZV1BRZFBCWXdPMVowRWEtQjBIMUNWQ1VCUQ?oc=5"
    }
   ],
   "diariomedico": [
@@ -5317,19 +5317,19 @@
  },
  "prensa": [
   {
-   "kind": "innovacion",
-   "title": "Tecnología, aislamiento y supervisión visual: las claves de la nueva UCI del Clínic",
-   "source": "Redacción Médica",
-   "date": "2026-12-11T14:59:37.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcTA5MU81NXcyRXF5bE9STG53NVRDTk1KdjVtVWIxZVdXMTZKVG4zdDBCRW4xX19pZXkxTjcySURDRWY5aHhwZGZ2YmRnSjVCLWFNY1hSV1ZHcXlGZ1RlSVl5VWkwczhyNzNjQXhPMUZGVFVOY1JQTXpfMS1XWU1EY1p5dkpkdzhZSGJfZkh0allhUGNtX0d1YW1xMTNORmpCOEdnSjBfSmp4elNsV2R0cnhrWWE1VFZpMVpxbzVES0dxZGZNeEd0UlZ3LXk3eFVfQlNPZTZmWHlGTVpNTjJkOTJlV0c0X0FqM2Fn0gHwAUFVX3lxTFAyU29QZW9HRXgxYVJQZHZnaTRqUmdNN25iU3Rra2tnTlI1SkF2enBUbjdDZFhiMWtMVV9EOExoU01iSHo2QllYNk5JaFBDcWkxdkFDUzZKdEt3VmZMTmVvWmtkUHItLW5iSjVFQ2wwLWZnMXpyYmRDM3RVNEVRd0pLbXFlU3hHdkxRQzVUanhQd2RsWHM0WTk3aGJxREMyT2luT2lxamJrTC1JV2daaTVaalM1OUdqcVdQN0ViMmJ3VXBFOGtFM1ZxUVJvTXBwT3RveFdYVGZtU0ZFVEFtLWFDYkVKLTRXTmNYaDdzbDVoMA?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
    "kind": "noticia",
    "title": "El Supremo avala condenas contra la salud pública por vender \"gas de la risa\" y alerta de sus graves efectos",
    "source": "Redacción Médica",
    "date": "2026-12-11T14:54:39.000Z",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOelBQVHY3dHZhOTM1MW9hd3JRczVZc0M2UndneGlvTUFuYkxzRlNNaG5Ob29KS0RpUllKaHh2TWlMdGw2OGxhYWNNaV9GbTFUZXlHMjZ5QU1TUWtUb2sxaWstQnFaa2pETXhSQmVfSEZIYk40WldUR0szSm9ZalJWSzRKSTVjRlBpaFhaVUNJYTMzaDhpbWFlSmtxNlowT3RLbzh2aVBQX29PZkNOdjJTbUV5RHVxdmJiTmNjc2lqc2lsdVd2aDl1QnlLamRZWnFhdzVQbmNjWkdmRU5iVC1MRzR5M0xHdzktTmRmcVBIVXc3enRKRmtIX3hiUHNMdHlrNlRvcmNkc0xQYnQ0dmpNRER3WdIBmAJBVV95cUxPSXBKSWx1R0ZoaVNxZXh1amNBQlc4VlYyVXJBaWFBQXBrNGRwTXpLX0lvUkMxZXRwVTZrSGI5SWkzZ0VQcWlSQkphVTdyTXBYcTdVTkJDRmd2NFRRbHgxd3RBNTc3bW5NSmxjWnpHdW41SzVmbE8za2NCQkFMWHFCQWRrOTRuNVlDMWwwRktCZk1fUXZLdTQxLS05eDBGTnMtWnRXbFZ5d2kzQmwycHpGVEsyWTRBTEVwUHhBbVJ0LWZHSm01eHVCcUdfc3lrX0JhWEw1NnphaHJHdmZUczBpTU1XS3BKcnBGZnhHMmlBN0FwVHQwWjBmTExGNnNyM1NiTkhua2h6ZmZWb0lFdzVpYkpMS2h4R3ln?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Un ciberataque vulnera los sistemas informáticos de la Organización Nacional de Trasplantes",
+   "source": "Redacción Médica",
+   "date": "2026-12-11T13:56:22.000Z",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlVEckh4dkdRdHNYSFM2VFowZkZGU2wtMDhScFZWcnZKSU9CMXVZZldMZkFUTWxoNGhCUkN2VEtWN0w3MHNZV1p5Q2NRaDJFUlU3WG55Y1VFUUlCSTN1SVB0djlON1o5RHIwZk1hUUkxc1pBUFJzNkRDcjliQzVwMnFPeU91Z05sNlg0LUpiSW9GU0dFMk1wNHdNTFhpQW15cHM5MnBEcjJJV09NVS14RGhLQjd4Q2x1YkdYNVZmcGFGeGh5SWRRRjRQdFVIcUphVFREeXUzMEd0M3hxYnlrdmpMNmxvdW1hZGdGRjM3aU1hb1FJME8tbDI0QjV0aEp20gGGAkFVX3lxTE1sbFJCWS1FdElhdDhNajF4YTJ2Tm9GZURyNnRKbFRXOFpHRDctVzFjWVBpOVJaVHN1WllpVW9MWVExdUI3OGtfb3RabXA1cklvUFRQQTZPZ09LTDhERnVHX0Z1RnhraWNxdHRGb0tfVy1XTHk5S2NrM2RGZTltdnAzTG5USm5iSXVDdVo0X2lJWS1FdjVsby1CMjhPUnJqcXZIWmFSdzE4dDhNRlN3RG9QN0dZdkRVb0gtcE52OWZRUXQzejlWUGF2Qk5zTmVyZTVpYkZuSVpRZlMzUFNKbmNIYnRudGZoSU5Ia3Q1dnFiekNHa1NpdW5VNWNjUWZncGhnVFRaTUE?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5350,10 +5350,18 @@
   },
   {
    "kind": "noticia",
-   "title": "Enfermería aboga por una práctica avanzada que no padezca los problemas de las especialidades",
+   "title": "Los colegios de médicos catalanes piden planificar con una \"única política de profesionales\"",
    "source": "Redacción Médica",
-   "date": "2026-12-11T13:14:20.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR1FCcXNEc1E5a0VselFtY1ZiOHoyeHRrNWVJRGtvRDA2dlhlNkhwSnZJUDA3TWZtOXhITnhUYW9tT2NrYkZFb0lPZ3gwaXpJZXUyYzdsbElRZEl4RkoxU3VTQldLTTNXOXpIRk1CWVhleC0wRzZ6dXZfdTdTck1lVUxfOEUtVzJyai1TWFFva1RfVFc1U21tR3A3bTZEUWJJb3V0MllhX1FlSEpUdzB1azl6Vzl1Y1d6a3QwbXQwZXJqSGFMY1Z2dlQ5eXdUU25pMTRzcnhhaGFPcThHbVZZX2ExckpXclRoT3plUl8ydmlIT3A1Sml6dUE4UlVkWG45YVN30gGIAkFVX3lxTE5ZVVJUb2wwN1hZUWhNVDFIcXdQTnpTbERDVV9JaF9qUGFtYkN3NG9sNE5yWTZ4RWpIYUk4eUpRU1k0RzdWcHhfSThMbXhsUm5BQ2NCeGJMX0hnMVdDMHFoNGtBOFl3T1dPRlNOVEdwOFg1aTBkX2JmLTZlNWtQOXBxMlZsajVuODltU1V6UjlWMnlabXBranZuaGF2QlBMdlNjRjU5eUZpM0dDYXlScnc5ZExYTlNtTm1NSDhpWVJ3MzlpMkppcURQREQtUmFaVWUzY2tPWXdYcW1YcUZaWUhHZUtIQnhFOWhNejRMd3RRcmxya3hHODk2UnF1MUhfeTE3SU81VTloOA?oc=5",
+   "date": "2026-12-11T13:09:47.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOR0k4Q3Nxb0Q3RmQ4Nms1ZTM0bEJuRFlFMWlEc0xDMmYzYmVENE1iUlRyLXdmVnRSZFRYZ1FIazJWS2pnZzJJVnFRWFlabTBVR1ZnUEd4TFI2NlhPVEVXeHB4ajNlLThRMElpMzcwbkVoZ1JZYzRQOXo2RTQyVjhaanN5Zm1heGl3dTZ1NlhHSUxxMFUtdVFhODlGTlR4aFVFbnFQXy1vQzFIWGt3ZEpjRnRmQXFfY3ZhVDM1RkdhOHJCdUJQWFljRjNfa2dyOF8wbUllQjVGZVZfc2R0azloRVBoRnJ1a1dTeWtPT2ZkUkhMNEJzaUHSAfsBQVVfeXFMTWRaQVJtMEc4NHZ2bUVqSzB4WnZTSV83aGZpS21jRWZFaHNncXJ6cDR1ZW80ajhWcmVSOF9MQ0gwUnFKaDhNLXV2dlprSl9tdm1RTWJJYW5UWTVORHMxSEVqcGI3R0NYV3M5RU9rZzhZRjZYWG9yeUEza1Bwb3VTTGZ6U2w0THFNRTRpdks2Z01lMkpsdmJWOG9jTlV2WEk4cHZhMm91Y21SNWJ1eUFtLWtTSVlUQVRWUDUwbUtoeUExYUN0emktQU9IcWZHV0YtRmwtSjNzOV9zV3JtdDVrcF96c2ZLcUtKNDlJXzMwcDRKNjN6NUNJV09zUWc?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La Aemps destina 2,6 millones a modernizar su base de datos de medicamentos y facilitar la investigación",
+   "source": "Redacción Médica",
+   "date": "2026-12-11T12:43:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPLXJGTXk3MTFHQ3RCZzNXRE1WaVFqamgxTmswb2QtYnFLMTJfZHVaZEtmZGppbmJlRXc3YXM0dm5vSUp6OVlJU2VMOXl0dGl6YlBKNGxGTjdlT2dTZEJuVC1mbzFSRk1UWHJQektxQ0xQZG93aXp1aERVMVk5djVaRUZPbVJNR0FoQklsWTN1alRBVmVEclpPWGVtTjNtbTBzRVRqalFBNFVsbjVaenp1SW55X2RXNXU3bVR1U3BmRFVGRld4SXJ1dHd1dThIYV9FZUdoRUQyUWx3aDNCbGQzajlFejluNGlLM00zTEhoSTNlM0lrT2Eyc2NQY3d0TXE0UWgwY05WS3l1d3Nx0gGSAkFVX3lxTE14c3VRQXNEaThzTnJrX2dNMHZKZDVXbzEwd2VHNFgyaEZ3YkNldm9NWndVWnFiQUJlQW02b3ZiZ21zODZKVTg1Q0Vtd2tFMG1lY1JYdmEzb2xubUdMaDNuM1VUZ3ZWanRURENiM2E2UThJQ0lEeWloY095OWlXS3hQNWt3c2F0RWdmSHM2STNtbVpGcTV3NXZKdUVreHEtOV8tendrRUdYLS1IMU9jdWVXa1Uxd3ljNTktR1BPVlo1bmhqNXhqUy1zUTdlamo4R0FhTC1tWk9tQ2swejYwS0NjYUdoQ2tHczRURWNYS180Y2xjajlEU0Y2V3FWWVd1OXNFV3VBTjFOczFLWnk1RDk1TFE?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5366,27 +5374,27 @@
   },
   {
    "kind": "noticia",
+   "title": "Las enfermedades profesionales en sanidad repuntan un 16% hasta noviembre y suman 889 casos",
+   "source": "Redacción Médica",
+   "date": "2026-12-11T12:05:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUm0tMmoyUVY5X3V2T0hnMjNsaG53Zi1ib2FVUEdjRl9VeG9NZFpRSmtRWHd1c1ZBREdXa1JJQy1uRHY0VWhtVWQzOHE2YkpPU0pWLW9HQzFsWWxRVmE0MG1QdlB3QlhGQmFSRURORlh4SmcybEtvT2taSGZnSnhDbUptWVBaMjJGRi01TDU5WUg2WVd2QmViRmp0WUFMUndlc05ycEJaRk8zSUduMTRDQVFXU3pMd3ZjUzFzUDBlbmx0cDNuWDgtZi1SUXQ5OVBfRE95SWpJM1BxNm1jOUVER0dZT1RrSEnSAewBQVVfeXFMT1cxUE9Ybl80ZTZPMmthSkY2WlNBN3FuUFRySDZPSlRaSTBGU0VLQzhDMDBfM2QwTnlodjlJV2JvWmwwWW54UU1tdTFPM2dWaDRkMmUxaTNyMDdQRFFjSmlUM0g2eEpIODRORHhXVEdIX3RoeWJzSk9RYWN4YTlaOVR3LVBwenEzRHBDTC1TLTJDQzJ1RkNBaS1mSlNTVXh6QnFzVGpGZUJMcnNaU3VZRUJ1ck9fWnZlTmZfdGJ1bXItMm85dVo0Zm55QURlM013bGNMc0YwaTZ2b0J6SkNZMEZUb0J2Wjl5TDdfQ20?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Galicia prepara una ley pionera para regular la sanidad digital: del internet de los cuerpos a los neurodatos",
+   "source": "Redacción Médica",
+   "date": "2026-12-11T11:57:57.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOOFZSWmRBcFNUMzVhMjVjZFp2MWotc0l3SkVmYTdDeWtUdl9nYTVEZjhTLS1tM1VIemJrN2R0TVhFaXBUeWVrUHkzX2FIeU9IZjFhbXNibVpVQnhYRXlhSm9EZXJadk9RbXQ3TzNwbmF1WTA4SjJ2QTRzeXVma0FnVHdKV190SDlPYUtZYTduTjRZV09CS0VtUnV3Y0NBbVlscnJaWUNwYzUzaGVnTWR0bko5UU1BdzB4X0ZPSjU4czJDRFdJUG04dVlOeTJGSUw3eng3b1ZVd2dkbGFVa0haTkk1N2tQTWl0aEFxTEtOZmZKaDNIWEI5OF9CRThnbGNqZmxZZVpKa9IBjAJBVV95cUxPZVY3a3B3dWZ4YXFXdnBzR2VQM0s5SHVZSEpaeXl2MjNKdjlFUU14UlFnVVpfUzRsUUhYaldTd0IwdkROYVYtbElDdTVYSW5sMEhCT08wWlRJZ2JyYkN5cDJBMlJGMUJrNmpfTUR2OVpmd0wzOENuT09DUURHSGR0ZjhQc0JGZHFlMU4zN0Mxc09qNzhTWWhmamVfMXZGcUI4dHU0YWJJVjFwcXZMdzlQeXVkbHlUWG9wcGp3dE9pZGJUTklaTzFWcGwtMkpoZFFDbEwwbE1kcG9BM0pzZjcyclpDM1hKQnpiV21pMUNWbFBaXzVfdnlVc3M5dFVjNEhKaVRYel8tRHptQjZQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Matute espera tener aprobada definitivamente la Ley de Farmacia \"para Reyes\"",
    "source": "ConSalud",
    "date": "2026-12-11T11:00:47.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYU8zNzluNkNadkhzWXR0TVJZTWE2U3FIRXBHODZoWWVaR3BLejl1bmw2TUh5dDJmVXBEVnBCMjFNa1pzcWVpYnBndmgzeUVxSjR2TWZPVnVId1NwbTJweXE3dEF2cjdQdWJDLVQ0OE5EbXB4bG9RaGRjay05Q3FvWGt5TEN5WWdrNklXVTFaRG5jbk5Qb0E3V2NMY0tjb3UzZWlaRi05TTJnVlRKY0YydnROLWVrZDBBNUxhNERBUEg?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Hito en La Paz: trasplantan los dos pulmones de un recién nacido a una bebé de menos de seis meses",
-   "source": "Redacción Médica",
-   "date": "2026-12-11T10:34:52.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPT01vYkdtOEZxOGFWb2xyQmgtR2lUdnhnVklnQWZCUWZGalhZOUhDeS1UVTNIQkFrdm5VOEpveFZDVGlWbmdvUEZMOGM2TF8tOFlZQ2Ywb0ppYTRMc2M1UEJTNVFPczloWDZ5SGk1dXk2Q3FfREFHeF9Zcm03RHA4cDFJcV9pNlZYT1Q5OENib0pMb0ZlN25yYVNBZUpxNWQzLVVPclNpQjBJaHRlSjh0SC1ZMnJNRy1PSHF3MHk2WUctQ1c4b3VLV0ZuMnF4bzNGVTdpSFc1LVRQNEpqSXAzaVpWUFI4U3FTZjlyVF9ESTEwZVRx0gH6AUFVX3lxTFBXR0ZMSW5NZVNvRFRjMVFHX2dwTWJWb1JCa3BDUGZNRGthNWlMQUJFb3prbTgtdkNZX1ZCZW5ROTdlaW5Cc1Rsb1JlbnVtMHljUmhSRmtsQVctYnBhaFVvbThRS0JFbmZwdEtBUVYzU0FxcUVvUHZMOWtsaHhncDM0N3FFZTN1RDZuTXdoeGs2Z0Zld1BwX1I4OE00TnJsVHFiWElIRTRIRmcxcmtHUVp1c0VSRkVzdWtZZWNESnJjUzkyNWhzalg2WlNkc0NEQ0wtMjBmQUprdVBWWmJ6eTBncGlPLVRTcF9JTWozWmFjbjhwX3VGeHozN3c?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Bellvitge estrena en España la supermicrocirugía robótica con un injerto de nervio en un dedo",
-   "source": "Redacción Médica",
-   "date": "2026-12-11T10:10:31.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYVFZQ1p3cEszR1ZWS2ZPb3RkdGF5amJkcUhBVG9EcW4wVXJCMG95S2o2T3RhcDFiNTEyanIycmFBUEJxeEw1d2dMaENJOFVUWTFzMlFDbHpZXy10NUsyMUo2aGdZWXF3Rm1vRk82aFpLN052TGFmUDJ5WEFxVkJVY2hBSlZ3YVBNTjNmbWkzdVdoU0tYRkpHbHh3ak5ZTHdVY1kxTXlHS2lCZzBBUHlETnAwclN5YUF6LTd0YUh2Z0hJQWJhMy1BUTEwdlBEeVFyNC1yWGxUVGdaZXlsUV9XdFdCYU9QRlE2Ykg2MGR2NmxDVEN6Q2fSAfsBQVVfeXFMTm1UdjBUQTRwSTNEUEdmcmtNWHBoTUprdUJrLTg5MnB6dG5iWGFLX1JXYzhQMTBkTUxjVmVfRHhocndFMWlMenVqTTFiYWNvZjJVTE5pWUp6VWlZTS1CMHNXQ0gyQ0Jjb083OXB0ZXVmV1FSWGF5blFwUEo1ZDJYZDYzWXQ1ZVktZVRjbTFIQmR5X3ZhS2g4UmRHbTFBbWRmb2lwcFRVMlh3OHRkeU9pN0Y0UDhaelQ1Z3V1Mm5Tbk9wUlB6ZHB3Uk56TXhOOFFvQ1NWY1MxR0R1ZTBlWUlmTzVWT2dqcFUyTEx6U3NfOXdKdlU4M3dLUkkyT2c?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5491,14 +5499,6 @@
    "date": "2026-12-10T11:33:18.000Z",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelhaUEZuNVdidEcxUnF2WDNUOWl0YnZseklHa3lJaWdPYmNQeHJaWndzYnc5R1NXZmdHWUlZNld1LWFfS2JZNFFoVUQ0QTJvOHZyM3JoSGlORDBsaXJEU3RTWnZUR2lCZmN2QWVMaGUzS3J0RVZGOHhvT2VwamkzUDhpX3dqY00tQldsNnhIWlJoNlpSbnBCLXEzeHZqNmpseEJ3eFRJa29xLUxCYUI5akhwZHRrN2tkNHdN?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Diálisis, respiradores y fármacos en frío: Salut blinda a los pacientes que dependen de la luz",
-   "source": "Redacción Médica",
-   "date": "2026-12-10T11:11:19.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZmlwMHM2cmRFb2h4MzlUb0tnNDVqS2VFeW1Yemptdlp4clRZZ1VVeDRrcGNDWHJjNjRXT3ZvX2xNVGhZZXJGcDhzVGJfUkJNRDQwZU5nQnNIOUVkdlZucklTUnlZQ3BQanNZTU16MHVaSWJqWThsWnFIUGpGSEppR0FicUhneGN2VFZvcml2TjdTeFkxU1M1TS0zY2JmQjlKaVdUaENoM3YxMnMzWjZTeUQzM0k4QmdyVGpnbEdBTWhwc1U4YTd1Rm9xdGMtcEJUcTdMN0luMTJYUkFXMzhtanNWTHl2RTdNVHl0RzJCRi12MDJLbU1r0gH8AUFVX3lxTE15ZXVxcDh1TDhWX0FMV1A4ZWFFSnYwTC1IN2FoUkRPcHIydHBmMmtra3B4N2xvaDFKaXRxUjZuZXEtelc4TXdWNGc3NjNYU0EwWXh2bjdLV1BDSVlfdDJJbEoyUUZpWWFRNGRVX1E1U0luR2FFcjlaV0Iyd1VEN1hJUUlPb1JDXzBxcGNfNFZ0VkQwMVZtVVdvQmFZcTdsME9pRE5KMGZTZWRIQTZxb1huR0JHdkcxRnRSaGptMUY0SWVUVFBHblN5eThIOEhYd3MxWGtzLUJnaEN1bG1jMkpRcE94cFAxRFdhWndJWE53d1VaOEdrYWk3M3MwUg?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
