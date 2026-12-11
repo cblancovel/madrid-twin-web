@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:12:04.234Z",
+ "generated": "2026-12-11T07:00:58.409Z",
  "since": "2026-12-04",
  "until": "2026-12-11",
  "sedes": {
@@ -234,6 +234,13 @@
   "gmaranon": [
    {
     "kind": "noticia",
+    "title": "Adolescentes y adicción digital: estudio del Gregorio Marañón",
+    "source": "Noticias para Municipios",
+    "date": "2026-12-11T06:13:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUthSlFQSEhvVm9XbzFfMG5uQzE0T05PTzJGbjVkR1hVUXp6bHdVMGY0M0JWY1o2Zl9YXzhQMHZnRzZyalNSRWZOTi1hSVVjcU9yVFp2UWdnemUxR1BQSklRTEdMZWhVUmpiZUxLYWJXRTF0MHhOcHJDSjFQaHZWVE1QWTJUaW9ReV9GckRyZFZNMnhrenp2bGI3bHRheDVWMnpseVNB?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Adicción digital en adolescentes: estudio del Gregorio Marañón",
     "source": "La Voz de Madrid",
     "date": "2026-12-10T11:30:55.000Z",
@@ -336,13 +343,6 @@
     "source": "ClinicalTrials.gov · NCT06943755 · recruiting",
     "date": "2026-12-07",
     "url": "https://clinicaltrials.gov/study/NCT06943755"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Propensity score matching analysis of belumosudil and historical best available treatment in steroid-refractory chronic graft-versus-host disease.",
-    "source": "Br J Haematol",
-    "date": "2026-12-06",
-    "url": "https://doi.org/10.1111/bjh.70976"
    }
   ],
   "rycajal": [
@@ -1600,6 +1600,13 @@
   ],
   "hmsanchinarro": [
    {
+    "kind": "innovacion",
+    "title": "Los avances en cáncer de próstata: diagnósticos más precisos y terapias dirigidas",
+    "source": "Diario de León",
+    "date": "2026-12-11T03:55:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcC1BWDQzaElwdm5GWVgyOExCYzI0QVdQOTJiZWxPUHM4dThCOUx4V1R3eWhnV0RvQ2wzLWhhRWYtai1jeG1jNG9leEJRa1BqT0JLblVGc2hxTklTcy1lUVB0TFBxOU85Tzg3bzlnUW5mMlRKSEdjZWdWM1Z5VWlod3Y1REZOdV9vMlg3ZEFPbVBfTERxcmZCeHYzbUtMbUEyUHh4bGl1Z0Z1bFRZUTZZZm5kWkh3TDBZSW1tTFRZWVFHT1VoR2fSAcsBQVVfeXFMTWhfZ2plN0ZjSUNWTXcyeTc0amRnMmVPRDg4c2dtd29pQ2lwQ2pKN0dQWkcwTEUwM1I3NGFKejVxaXlEZkFoZlo3Rk5lUjdoeFZGZXJ3MmdQYzRTOUtGQXVUeDdmVFBtRWlJcGthMm43Z2RQUzVhTVlubkNsWUV2eWNLUGcwYXB4bHhnSTJGTlI3eWZTOXlvd2txeGtocHhTNG5FMjlYcDRNd0VtZDlPM2lib2VQUmtRdGdHdUNVQmZOMnRCQXdvMUtmV1E?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Study of Daraxonrasib (RMC-6236) in Patients With RAS Mutated NSCLC (RASolve 301)",
     "source": "ClinicalTrials.gov · NCT06881784 · active not recruiting",
@@ -2830,6 +2837,13 @@
   "isciii": [
    {
     "kind": "innovacion",
+    "title": "La colaboración con Israel en la investigación médica: el fin nunca justifica los medios.",
+    "source": "El Salto",
+    "date": "2026-12-11T06:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkxaOXlmUTNzd3V3cEt0bUVHRjlIaGtwZnU4SmYyemlmSGM4NXV2OTVuckFSZy1tTmEtcTZuZ05iR0stU01vaXl6azVjSUs0YVE1ZmJ3UGRHZl9QU2s1anpwWThuOHQ0WVJHSnZnZUZuTnhzRGZ6al9NN2NCTXo4dk1OMFFrU3dna1NJUUYwQkhUQkV2S0tyV0FxWUdzTjNiSXd2c2NpSXRQRXhxLVM5dHdYbzM1T1VUVjdUbDVZSQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Gijón acogerá en 2027 el XXXI Encuentro Internacional de Investigación en Cuidados",
     "source": "El Comercio",
     "date": "2026-12-10T19:06:08.000Z",
@@ -2932,13 +2946,6 @@
     "source": "Cir Esp (Engl Ed)",
     "date": "2026-12-08",
     "url": "https://doi.org/10.1016/j.cireng.2026.800435"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Relationship of 24-hour movement behaviours on energy availability in free-living athletes.",
-    "source": "Int J Sports Med",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.1055/a-3025-4767"
    }
   ],
   "cnio": [
@@ -4376,18 +4383,18 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "La Catedral de Santiago y la Universidad Rey Juan Carlos lanzan el proyecto Ornamenta Ecclesiae",
+    "source": "Diario de Santiago",
+    "date": "2026-10-13T12:34:54.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTjBWVjhQdGlXZTNPX2xsdFhmZEtnajV1cjdmVWxpSF9NS1BkWWJic0xJSEoxakpKZU5ZTWIzdjBHYXVvSzZudzlqd3NoNHRKTnNQLUVCTmdibWpRamljcmd5ZWlJZVhyUy1lYmVZb0R1dmtCZVhJM0ZJb3BZOGctQ1ZfUFpINmJOUzgtR05uejF0ak42THY3eXFLUnI0MzU0LWRnTnpnNTZVNnZ3NVNFRm9XN3hnTDlVeG43R2kxeWcxWDAzekt3T3VIaG1WYnJjZFVR?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "EL AYUNTAMIENTO DE ARANJUEZ, LA UNIVERSIDAD REY JUAN CARLOS, INDRA GROUP Y SALESIANOS LOYOLA SUSCRIBEN UN PROTOCOLO PARA IMPULSAR LA COLABORACIÓN EDUCATIVA, TECNOLÓGICA Y DE INNOVACIÓN",
     "source": "Ayuntamiento del Real Sitio y Villa de Aranjuez",
     "date": "2026-09-23T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQYTFGSWw2eUF2OEE3MDdrNUlKSTZWYkdqdUJOdG4tM09tUjl0ZEFsOGFYQS1pRk5ibU1ET3RVa0dMX3V4NkEzamtwSDFrWUQ5ZzhLLWk2UE44YzJZVjVWNjJpdXh0eGh6bm44VXQxTXpYbXVGSDlQaEZsNVdwLVdZQWgwd0hrZ29iblhaaG5CV05GaS13QlBIbEkxalRzQ2ZzSlNWTUp6VnpyUkhOWEUtM295RkRpbTNrbUZsb2VPX1djT1lpSVdiMGtRcmlJV3ZCWEk3TWVGMFVySzBHVFpPQUNIMzJlX21WUEljZEFUUzBHWFFXbXdqVDJwT0R3TmM4ci03MFphckNkSXdna3Fuc3JnUjN2blFzY213ZlJCWEJLcDMycVFwLXRqOXFpaVU?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "'La Marea' se une al Máster de Periodismo de Investigación de la Universidad Rey Juan Carlos",
-    "source": "lamarea.com",
-    "date": "2026-07-29T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oVTRmZkNMdkRIUnlzdmJlWE9FcDhmb2wxem1DY3FkVEswbzBrYVlwZV9OWFNrVF8tZlE4aTRJbjh6VkJ4Mk93NEt2Z3BRbkFub3FsSF8xNDVJcVdRVTk2QWRJdmRZNWNrb0NZS2RodzVkbFJBdFBOQld1Yl9zdw?oc=5"
    }
   ],
   "uah": [
@@ -4442,13 +4449,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
-    "source": "elDiario.es",
-    "date": "2026-11-27T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
     "source": "Comunidad de Madrid |",
     "date": "2026-11-26T15:09:06.000Z",
@@ -4456,10 +4456,10 @@
    },
    {
     "kind": "noticia",
-    "title": "La Universidad de Alcalá y la Universidad de Castilla-La Mancha inauguran en Sigüenza el VI Congreso R",
-    "source": "Portal de Comunicación UAH",
-    "date": "2026-11-20T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1FGZ2dIU3FIdmJYTDhmeUJYcHE4Q19fX2hTa3FGTEFxRGlKMWdKdGFHSzlSM05mSGI0WUl5d3NqcXFFWFdsenZDaW42RUpzRE1ZRWtZRjU5ckp0bGM2QTNfUEQ4RUJ3N1Q1VXJYSXU4U29xOThzT1Iyd1FyT3MzUlJsdUhqRVg3MVl2WkNWZXJPdWFiM3I4ZkhtMVF3TDgxT3BwM0hPUjlWZWhTYWNzbFl6R1c5NVBvUlZmQ3lvaWVjQWdKN1N5R0VmZXEzQUFkenBiNk9WdFptaFZTdC1YX21iM0l4WDdlQ2lUV1EwREdxNnRfcWpz?oc=5"
+    "title": "La Universidad de Alcalá presenta una nueva edición de la Semana de la Ciencia",
+    "source": "Cadena SER",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONWh3Z1ZmSmc1d2NvNEo3eUF1cWNOZldyWm1UMVh5X1RLbFg4bG4yNnZoUFZXaUN5X0RnSXBXZVpMUHB1UlZiLW5rc0drZXpRbnVBeUQ5a3JxTmhFTXpPWm5FQ1pjMU9Kb2NtWnB0OEVxS0pTWEtyMjVUR0Nzd3JoSXgyNWkwRnJ4eDhic2tYWmpfV2xaSEo4dmVIZTJUQ0ttNDkwdlZNUWgxLXRhdTd3VGVVa3V3SXV5VFNKRkRrTUJSTW50VERIWnJHakzSAeABQVVfeXFMUDBGUmtXM08tTkc1bnV6SXBJLUNpczBtVkFfbVZpMENlWFQzeXE2eUFKd2ozOWd4WThWTXhROWYtZ0NnY3QwMS1SY21ZRHlIaXdZa0huN3NQQVA0b0VyTHYwRWRYb0RiUUVZanBtVDMyUVhyUF9EUE90eGVhVTdrQldTRHhxek1jR0lNeEtHakZscmtMV3NNVnZnLURuR0ZfZ09FVXZWc3BKdEZyck5uMm5QU2RxNG14SEUwaGI2N0NLN0tLNWdjcTdsVTY0dkNFdXBvUmp6QUw2TzNQVDJxZFo?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4488,9 +4488,23 @@
     "source": "Portal de Comunicación UAH",
     "date": "2026-09-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWQ4eGVWZ1Z0Uk9xUDJqSHllRGNJc1ppNEZjNVgzdzUxOFFMZDJHWlhMdUxNZExQUXlQbDhFTEFLZDU1VzhMd0NTZWhqcGZyVjlfMlU1TXVZemRFSVZsWUl0a3JfT1ZBN0xYbmFMcnI0NkRydVNZN2dhMlZMdDU4MTc2b0JRdjc5V19FUkRkeWhvUVBydVk4ZFlNdzJkcnR2X0ZUNlBqNTgtVFowWUJNeWZyQWxrUy1iVGw3VGJhMy1wczI3V0FCWGp0MldleVhpZzNvc2RkZ3pTREVfM0g4cURxY1FiTEVkQUJr?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Universidad de Alcalá impulsa un nuevo Grupo de Investigación dedicado al estudio de su historia",
+    "source": "Portal de Comunicación UAH",
+    "date": "2026-07-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQ016VzlkZzZHR0E5OXQ1VkY3a2Voamo0M2hJeGc1c3FTbEdBaWtfTE5OZE1RSS1vMHNKZVh2QlJFUW8tZEQyTzZrSTRhbkRrZTlZYURReEpvLWFtU21admdMc0htMzBNaDNMN0FENGsxMjlwR2ZLVkUzZzBVd3ZDUlRrLUhFY2RZSzNYb1VSclg0QTZNbUhacGpKdDl1YlFwVURDT3RYazBtTi1TRWlUVXVMcS1XNGpYenpMY0JuaWRTNThxdkZjV0tnZVRJRDBzVlZnNnplbW9JMzJTWFBqdk9SUkMyWm0tZUFvV25WVXF6Zw?oc=5"
    }
   ],
   "elpais": [
+   {
+    "kind": "noticia",
+    "title": "El Supremo establece que la venta de ‘gas de la risa’ con fines recreativos es un delito contra la salud pública",
+    "source": "EL PAÍS",
+    "date": "2026-12-11T06:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOEVkYWc0b0xfWGpza0lGMHhOVG51Qy0xT2UxZ3BvQ3QxTkJnY1FqR2s1ei1PLXZQY3JzSldjM2Via0M2Z3lnbk5XMV9GZjV5X3hMZjRBTzJVeVR1eElURmo2M1lTUkE1VEtDYTljMThYOHdTSWJ3OVF3QWVPbmQ2SXIzdnkxY1ZrSmlHSnZGTjdsSXlBTE83NzI2amFOSUQ4cmM5Z3FXeE04d0VXa09KSzk3eGdMT1FvcFNnZ1JETXZuNjlDZlI5YmxZWTZWQTQ5UlB3OG1yNm5KSnlTbENZeFB1VFhlQVBLcUHSAf4BQVVfeXFMUGJvcGFWTHJycDdqd2R0RFNfR2FDbW5Tck5Oa1Y5NXprOHVubkM4RFhvaHROeWVvQXZlUUlJTWVPaVUyS1Q0SFlaQkpJeDRlZlVYTDRhd1VXNk9NcDdfaHdrNldGU190dC03NnhHM2Q5RThjSUpIc0lTZ1FDYjVSdkFrdks1MEtiUk9iU3FvWnJCbkoxREJRMmtvSHlHZC13U01PeW1sUHZVaXdEZm5YTzBCeGdia2JEZkhsZ0FyUFRMS0VycGl0UXFyNlktbnhfYURoVlgxMjFHd2lfczNMdDljZ3pDS2xJT0tjYmplR1RWa2ZhdHNHZ0k4T2JxeFE?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "México aprueba una reforma a los seguros de gastos médicos descafeinada",
@@ -4595,13 +4609,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-08T09:30:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUtvUE00V2QwNWlVcHp4VUJpOVEwT3JJZ3VBUFBUVnlReENhNkszQ2FmcTdWWHRmb1pYTUtQbEJMaFVZVG41NzdmSzBQdjVnZ1F4VGFMMjBLTGp6VmJVSEU4Q3I5V1hVemdTNHFReFdBb28zaFI5aG51alFmQnJ3Z2ZmelJzRC1SenV3R3hsU3hKMVN6QUlhdUtvVkxnMWhjRzNMYmU3bXhyb0g5QmhmNUNYONIBxwFBVV95cUxQWnBKbF90bkdXUC1OUWlDQUtpNTJCSkZqazJ2V2I1M3lmR2l0ZzBNSmVBMlRjZlJfMDZlbjYwdjdUd2xhLVptaFBCckNYUVJMWW5JSDc2M2k3ckw2U2NrbGFWeFhQdlhRYl8xZlp3RUlmenRjaEFEUF90Z24xTUZoMmdOd290LWhtbUVCOGRwTWoxaVhSenhHc2RCMW1yeHVvSlRSaXkwX2RyaVh3NUFvVjE4bmZGRElycFJ6akJwaUpudmItUWV3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El dolor lumbar afecta a 635 millones de personas y se ensaña con las mujeres",
-    "source": "EL PAÍS",
-    "date": "2026-12-08T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORkdJaHZJS1RhVHd5WFBvc0hKWEMyZEdBRmR1N1ZmMWRWNG9DZ01xajhFemJlaWQ3Vm8xbmpXNHQwLVdsYUFUazJ3aTNLODExNC1HQWZKZEE5ampUQXB4QWVOQkJ3VEZkWnJGRmpuZkFBcFBCQUU5MndJQ0pMU05ubkVwWE1JdEZzT3NTSkZoYUpyX3RhUEgxLUxiWFVCd3RTaVZwZmRfMVBwNlZRb29ZdG03V3BNM2hqWngwTlhHM0RDOF9YZ0Q0ZUtR0gHeAUFVX3lxTE1OSFlyX2Y5VFg0QU9wdE9IenFzaTB3eUVfVU5vQjlIbm50NXl3V3lBVUR5NmYzai14S2JxcEVienlYdnZGTWx3MTQwMVJZS2JZQ2pJRUJjZXB5V00tRmQ5NHVKc0o3SUt0SWJTWnEtN2lyZTFHQXFPal85LUYycW11TEdZY01hbnVrOXpZSWQtM1NPdzVIZ3NBMkZ1MUV0S0RXaEE2WUZ0UDdGSTdxYkRwY1BpRDhLRDJYb3RGTkxvRS1UclpGdjUxT2xzLTNsNmlfclE5TXJrTlNPcWMxdw?oc=5"
    }
   ],
   "elmundo": [
@@ -4948,6 +4955,13 @@
   ],
   "efe": [
    {
+    "kind": "innovacion",
+    "title": "Qué hacer después de la cirugía bariátrica contra la obesidad",
+    "source": "EFE Salud",
+    "date": "2026-12-11T06:14:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBscHoyRUpBdFpqNFBzVmhLS1JJQ3F5T1JCQnZHbzNXQ0hqOGhGTmp1dy1GREQ3aVVFelhZcFRvRmVzZVZfczY2WTZHN0EwYjI0YXhPYjBQNF8zNkI3dTF5cjExekhnRFR5SFVnR3N5aG5PbjFRZWc?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La gripe empieza a despuntar y deja más del doble de contagios en solo una semana",
     "source": "EFE - Agencia de noticias",
@@ -5051,13 +5065,6 @@
     "source": "EFE Comunica",
     "date": "2026-12-06T12:57:28.000Z",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlNjLWFFX3h0NXV6aEE1ZWdraklUcFJ6LTYyN0RWMml5UFoxcVZDWUxfWG5QN1IwQmVIV3c1OUxyLW1MY2I0NU1fdU43R1pGVG15c0Z4N0k2MHI2Qnl2ajVEMWdyV0RmellMRm9IT2lyTUxRS28tcFJRT3dDR3BIdjFWaWpOTzZpZk5vRnFUWVdoNGt6UmdvMWRTeDgwZ1paSEd3QnVVT2xSdmtPV2R2elpGUnNWUjNsWlNuRDJ3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Los ultraprocesados empeoran los músculos de los muslos y acaban limitando la movilidad",
-    "source": "EFE Salud",
-    "date": "2026-12-06T08:35:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lVXNTRk8yOEN6a1V2S3E0UTROcVU1Rlp6enlQVXZkdGl3cjV3Q0paNHl1ZElraktNcXItRmFJeEdTckR0ZHQ0UUdtakhZaFAxWUluUVAwQ3pHcUotcWlja1A5MVBHSzZvSVJvbjJZVGNBWm4yMzJjc0pOcDdXdw?oc=5"
    }
   ],
   "diariomedico": [
