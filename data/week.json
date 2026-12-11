@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:56:37.118Z",
+ "generated": "2026-12-11T03:45:17.327Z",
  "since": "2026-12-04",
  "until": "2026-12-11",
  "sedes": {
@@ -247,13 +247,6 @@
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQR2MzZ0ZhREJPQWVFWmQzOERJaHpyV1VlNzJmUERmSkUwRUVNdnF1WktXTU5NYU9PSW1ZVmpWczlHenFWSEtjbkJkbXl2M080akxUeV83aFpvbmhMQ3lpMDJoaU54Ymc4UVliX0FqMXg2RXd6dGhXREh3a29ENndKMDhLQlc3dGpNcjdqeXR0X21OQ01KVEQwMEdPRWhPWUhXekF1bGVTa2xyRVlRSmhFOXczcmY5cHE1dXdsdy1TRHZ6aEw0cU9VX1JGNVZaT0Ewb0FjeVJDSnVtOExzN25VQV9GVkx2M040VG9GczdyNDlvSTZtZFdBWWZmeWhyOTU5NmtzQ09aT2g5QQ?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "New therapies for systemic lupus erythematosus.",
-    "source": "Expert Opin Pharmacother",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1080/14656566.2026.2775510"
-   },
-   {
     "kind": "ensayo",
     "title": "Stratification and Treatment in Early Psychosis Study -ASSIST",
     "source": "ClinicalTrials.gov · NCT07326124 · not yet recruiting",
@@ -266,6 +259,13 @@
     "source": "ClinicalTrials.gov · NCT07549698 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT07549698"
+   },
+   {
+    "kind": "publicacion",
+    "title": "New therapies for systemic lupus erythematosus.",
+    "source": "Expert Opin Pharmacother",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1080/14656566.2026.2775510"
    },
    {
     "kind": "noticia",
@@ -689,13 +689,6 @@
   ],
   "phierro": [
    {
-    "kind": "publicacion",
-    "title": "The use of corticosteroids in the treatment of inflammatory bowel disease in older adults: balancing efficacy and toxicity.",
-    "source": "Curr Med Res Opin",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1080/03007995.2026.2773796"
-   },
-   {
     "kind": "ensayo",
     "title": "A Phase 2 Study of ACR-368 in Endometrial Adenocarcinoma",
     "source": "ClinicalTrials.gov · NCT05548296 · recruiting",
@@ -708,6 +701,13 @@
     "source": "ClinicalTrials.gov · NCT04597125 · completed",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT04597125"
+   },
+   {
+    "kind": "publicacion",
+    "title": "The use of corticosteroids in the treatment of inflammatory bowel disease in older adults: balancing efficacy and toxicity.",
+    "source": "Curr Med Res Opin",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1080/03007995.2026.2773796"
    },
    {
     "kind": "noticia",
@@ -1059,18 +1059,18 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUh6U0otd2hSQks0RmRwakV5NEN2ZEkzUmpWTUF0R3NBcGI0Z0Y4UVkwMDZ6YkUtTFl3QlJRR255b3VvWkc1WTlDS1JlVVNjMnE5MkhWSnZ4d0pjdlkwYnhCTlR4d284czZsYkVPd0hxaFdiVFBqVGszNjh5QUVYWGQzMGlTQmtDVVZYblV2VzlxYlI5RHpQZnUybnRFcDdwbF9nVW5PNjgxRFV0SUVBTF83ckFNMU1hdFc3ZDNR?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
-    "source": "Rev Endocr Metab Disord",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1007/s11154-026-10108-8"
-   },
-   {
     "kind": "ensayo",
     "title": "ALND vs ART in Positive Sentinel Node After Neoadjuvant Therapy in Breast Cancer",
     "source": "ClinicalTrials.gov · NCT04889924 · recruiting",
     "date": "2026-12-04",
     "url": "https://clinicaltrials.gov/study/NCT04889924"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis.",
+    "source": "Rev Endocr Metab Disord",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1007/s11154-026-10108-8"
    }
   ],
   "fuenla": [
@@ -2975,7 +2975,7 @@
     "title": "Identifican rasgos genéticos que reducen el riesgo de cáncer de páncreas y mejoran su pronóstico",
     "source": "LaSexta",
     "date": "2026-12-09T12:08:47.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbGNWd25yNUl6OWhEZ0ZoajBZMXoyc0FxSlZ4UXZIZnQ0N2EyM0lkeS00THBwMlZ4QXpnUldWdkdld3d4cTlfdDRLc2ltUG95T1RvTXRRMjdxUFRmdXlWMWRiYkpiMUd1WlJYQmtMcENBci04WkhnNG9HOXNQR3hhaDB4cVRsRWctTGRUWVNWQUlqNERscEJGRklLMFhZVElLVG9EQkI2Y04zcDRzbVFLSkd1R0hYTF82TTc3TldLSDZDd1prVEVNUlJvZldOcFFaTkhkU0xHZWhkS194WG4wZExjLXhGanUxMVZzVzJ0U0JkeEVwQlRGZlhzMjFSSjlESHfSAYICQVVfeXFMT2xjVnducjVJejloRGdGaGowWTF6MnNBcUpWeFF2SGZ0NDdhMjNJZHktNExwcDJWeEF6Z1JXVnZHZXd3eHE5X3Q0S3NpbVBveU9Ub010UTI3cVBUZnV5VjFkYmJKYjFHdVpSWEJrTHBDQXItOFpIZzRvRzlzUEd4YWgweHFUbEVnLUxkVFlTVkFJajREbHBCRkZJSzBYWVRJS1RvREJCNmNOM3A0c21RS0pHdUdIWExfNk03N05XS0g2Q3daa1RFTVJSb2ZXTnBRWk5IZFNMR2VoZEtfeFhuMGRMYy14Rmp1MTFWc1cydFNCZHhFcEJURmZYczIxUko5REh3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeWNjWVFsVnYtbXB5aFJENjBLS2RubTRaWFhlT3dDR0hJdjdWWXJvckx6dGlwUmRfZ3hoeHVnc0haMl9CQk1wSDMxOGZOQ2tRQVYtYm1HSEtIOUMtREVHelkxTTlRWndXSkFfN29aaW52dTk1bWdMWnozemVwT3RVMnBtaEVUcW9Sd0JTMXVKRmFBemd0T1pvYldrOVRNWjBtMzBVSGF2N0tqMUN1UjVQT0d0T1ZoYndOQ000SjdkQng0LWJlTkxDa0tORlBVM3FoWkZEbnpVVU5zcl9JbUl4NmxIY0RnMnRMVkZSWG1iUEYxSlFweWJBZTU5UURjdHBhRmfSAYICQVVfeXFMT2xjVnducjVJejloRGdGaGowWTF6MnNBcUpWeFF2SGZ0NDdhMjNJZHktNExwcDJWeEF6Z1JXVnZHZXd3eHE5X3Q0S3NpbVBveU9Ub010UTI3cVBUZnV5VjFkYmJKYjFHdVpSWEJrTHBDQXItOFpIZzRvRzlzUEd4YWgweHFUbEVnLUxkVFlTVkFJajREbHBCRkZJSzBYWVRJS1RvREJCNmNOM3A0c21RS0pHdUdIWExfNk03N05XS0g2Q3daa1RFTVJSb2ZXTnBRWk5IZFNMR2VoZEtfeFhuMGRMYy14Rmp1MTFWc1cydFNCZHhFcEJURmZYczIxUko5REh3?oc=5"
    },
    {
     "kind": "noticia",
@@ -3337,6 +3337,13 @@
   "ciencia": [
    {
     "kind": "noticia",
+    "title": "De comparar al PP con Hitler a pedir «cuatro bofetadas» a Feijóo: las salidas de tono de Morant al frente de Ciencia",
+    "source": "El Debate",
+    "date": "2026-12-11T03:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM0Vzc0wtLWVrNy1tYVVDLVNjU1JXYmNpM2RUYTJGMXR3YjFLTFA2MWUtb0V5Q0taSm9iRjE3SEdoSjRrbEdSVWJDSldBSXp0LXdIUDl3WDI2U3JvSDU1UUVVUEVUR0c5cnZTX05reXJjMlY1UURKS0xud1hBRXlraGRWbU0xUGk2RGxodGJ2TzNIWjVXcXpKc1ZIaFU4MDdUMm9maF9vS1hsUWU1OXNGV3hJR09MN1Qwc0pOUVFfOGF0ZnpNZ1JLTlZmZ2lnNDVJOUo40gHYAUFVX3lxTE53QmJ3ZTFHdjlrZGFFN1lydnN4eExZSjJTUzBtQTZ5Tm8tZE5ySTI4cGU0bTBnWk9LRkI4NnBNdFBfTzlkWmtCajZNTUZNOGl4Q0drNm9IZHdQTWo5cWlGejRGSGZmVFBIY0dZMVRKMWgtQ3FRb3ZoaUVHQTZHbmlkbG1UVnA4TGhpekFRQjNOMm1lcnczSk9Kd2xxYldFeE81THNqaXNFY3VoYlhBekVwZVhNZHgxSC1tOVM4RUpUaFpSNkR6Y3JwLThDV1AxTXVjRE13Vm9Reg?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Ministerio de Ciencia reconoce a Cicytex como Oficina de Transferencia de Conocimiento",
     "source": "Hoy",
     "date": "2026-12-10T15:56:46.000Z",
@@ -3439,13 +3446,6 @@
     "source": "La Voz de Madrid",
     "date": "2026-12-09T12:18:06.000Z",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWcxRDBlREM5OEpZMHk0aGRtTTk3Ykpfc0JESlhwaVRuSGxlUXU4N1BWandfZDdjRGNTNzhac2FqSm4xQUZNcGhDeEN2SHFVRlBCc2I5OWRoRThsVk9UZjdPRmd5WkVZX0NGWVV3NGRJSWl4UmVYNWVfTWUzQzdEV1ZJcEM1ZlFIVkxOM3V0OURsLXh0RUVlZHJ0NTNUdG50azBuVGp6UlNRQm03c1FWLVhFTUVtNlJvc3BCQmxhUQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Las Rozas renueva el título de “Ciudad de la Ciencia e Innovación” con más de 90 proyectos innovadores ejecutados",
-    "source": "Ayuntamiento de Las Rozas",
-    "date": "2026-12-09T11:27:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4telVHQW45bkxYNDJvTEI3cnpOVldVZE8zVy11bjByOGNza3dZUDFBN2E4Z0FvN2hlMnRLdFNrOHBSN0RUcXRsWGR3?oc=5"
    }
   ],
   "consejeria": [
@@ -3483,6 +3483,69 @@
     "source": "Amyts",
     "date": "2026-12-05T09:29:41.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQd0N6RF8yUHd3SlR3X3A4R3hhWlRKcmVnc2kwVVlKclp5czRVSmZScFVxSndPME5DMEVRLXdTM2t2dUhWQ3ZiOGdkWHpwSlloa0p0UHU3MlRXZ2ZlbzVFVFJMYkZHdnFqTGZDZkRIVUFoT3Y0VkpXMVlSenIwckowQTVQQ1VlZ29yalVYaUhxdlJuTldOT1M0NEk3UzUwUl9rZks3ZFVEOEtzdXJDVU9TZjJGWDF0d3RkcDNiWTZXMDYwZnFuanhOVi1temU0QUtZVUNzNjhacVQwZ1BjUzZoWnA0RmhCMnZpS3BidHBsS2xkSllGeXNsdFZydDZDakNMY0hpMmdHOE5DLXlCYnRfMXhNN1FneXExb1pBVVlzdGloTWxtS05LelpTdW1YZDhaMzNsS1NPMGJuTzIzeDkycm42b0RQWG8?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La sanidad madrileña obtiene el reconocimiento al mejor proyecto autonómico de transformación digital",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-02T07:55:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
+    "source": "Madridiario",
+    "date": "2026-11-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Sanidad madrileña se digitaliza: IA para detectar dolencias y trámites médicos en menos de un minuto",
+    "source": "Telemadrid",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
+    "source": "MiraCorredor",
+    "date": "2026-09-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Radiografía de la IA sanitaria en Madrid: 77 proyectos ya transforman el día a día la sanidad madrileña",
+    "source": "Gaceta Médica",
+    "date": "2026-02-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0tfUVMwZGtVSDBqY05nczg2N1hrTnhRU3VCN0hkY3Z6bXR1YnJOVU90dk52allXekxVcnhQeE03OFptRkpqQUZDV0I4SGpqbVlXOTlYbXEzN0s2WllhZkxubzlXd1RmRmNEeTNjUHpZYU8yYlRxaEQyVHlja3BpU0R6cVVmZzhqY1h0aWs2Yw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
+    "source": "Gaceta Médica",
+    "date": "2024-02-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
    }
   ],
   "aemps": [
@@ -4164,6 +4227,13 @@
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "Indra Group y la Universidad Carlos III de Madrid formarán a los futuros ingenieros en Tecnologías Cuánticas de España",
+    "source": "Atalayar",
+    "date": "2026-06-26T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Universidad Carlos III de Madrid (UC3M)",
     "source": "El Español",
@@ -4623,17 +4693,17 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Li Ping, experta en medicina tradicional china: «Desayunar pan con jamón y una siesta española son una rutina buenísima de salud»",
+    "source": "ABC",
+    "date": "2026-12-11T02:48:53.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHB0OXlCT0JabjFxVWhpajVPcS1fU0NIYWZSc2RLZXp0OExhQXZlOU1LQTJZRlU4cktjV3NnT1NFWldZYkV2Rkw4LUU0Wk5FRndaSENyTVo4Y29lMDRWNTZ3ZkNGRFNpNzJQbjVLQ0ZKemt6T0lfME1sQjBiTHBsT1lWRTVkS0lMSVhUUl85Y1g3QWlKc3hmRWYxT3RuSWh2UzU5MzBiMEJSNkIyeUlXNVNHbmR2N01DRmfSAb8BQVVfeXFMT0tkZkg2WThjdWpIX25xTGRHYUZJakFSTnhSQWJZSjZxYmtRdDlrdm9uTmNYRkR1cVE4SDMxdTdmVWlOcllTS0xWczRwMm5uOXRjNFlwRHlmSEhlNzBvVWM0VUg1Qm5hLVBrMS1SYzllUkI0WkpiQXowa3RnNFM2dTlmSm9DQ0k4QTFBa19FQnlmM3E1QzQwX3l4LWM5Zi16ZWkySkhDdVNuV1VpOTJnREZJS2xha3kxU1Y3bjdONEk?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Las cofradías del Arenal recuperan sus cultos en el Hospital de la Caridad tras las obras",
     "source": "ABC",
     "date": "2026-12-10T23:27:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzNCVjktUzJ5UE05VThBMFBYdW01UEVQaGpfbDVLeWVTU1hSMk5tZzA3WHpTU3ZNZWlrU2oxM0RJVTY5U0pTekZ4MnFheldwYjRZQ0QzNS03NnIyb3VKQ1hJQkFHcTBJb3kwUXc1eFl4RjExSm03QnEyc0NyMWhiSUl0eldBbGpMVnkyZE9TNE1KSnZjSGw4ckVXQ2ZBZ3hvVnI3VlVJdGEzX3l3UHd3T2wtMEM3ZzNvLTlINVg5YndNd1FUYkpReERLTGUxSkVSM0hZOG1rY3lhNVVsMUZvS3V1TWd0TFXSAewBQVVfeXFMUDNXR3VrYkNHa2lvVHZTak9zZVpOS0g0aVRfNGxERzU0azZyVFBjV09VdWh5TFZNMFh5WnlpMEhra3ZDdlZNMFFmbnBERXRsOU5mWkJlQWFpVHVSazhiM0lTV0RENDRWbHdqWnFlS19OcGk3SUR1bjV5U0VzTUtwSlM1bkdSRHZqTDA0OHBmOGFCa1JmblRxSmZxa3lJZUZidUEwOERvQkRwU0d6VXVpRklfcjlHaU43WFdHLW9mejI1Z3Y4RVFuci12am1Ea3ljS245d0Y2LWxRNk8wdlRwSEotRUxUTWt1VEFwYXA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Li Ping, experta en medicina tradicional china: «Desayunar pan con jamón y una siesta española son una rutina buenísima de salud»",
-    "source": "ABC",
-    "date": "2026-12-10T20:46:42.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHB0OXlCT0JabjFxVWhpajVPcS1fU0NIYWZSc2RLZXp0OExhQXZlOU1LQTJZRlU4cktjV3NnT1NFWldZYkV2Rkw4LUU0Wk5FRndaSENyTVo4Y29lMDRWNTZ3ZkNGRFNpNzJQbjVLQ0ZKemt6T0lfME1sQjBiTHBsT1lWRTVkS0lMSVhUUl85Y1g3QWlKc3hmRWYxT3RuSWh2UzU5MzBiMEJSNkIyeUlXNVNHbmR2N01DRmfSAb8BQVVfeXFMT0tkZkg2WThjdWpIX25xTGRHYUZJakFSTnhSQWJZSjZxYmtRdDlrdm9uTmNYRkR1cVE4SDMxdTdmVWlOcllTS0xWczRwMm5uOXRjNFlwRHlmSEhlNzBvVWM0VUg1Qm5hLVBrMS1SYzllUkI0WkpiQXowa3RnNFM2dTlmSm9DQ0k4QTFBa19FQnlmM3E1QzQwX3l4LWM5Zi16ZWkySkhDdVNuV1VpOTJnREZJS2xha3kxU1Y3bjdONEk?oc=5"
    },
    {
     "kind": "noticia",
@@ -5098,6 +5168,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Una bacteria abre una nueva vía para combatir la leishmaniosis visceral a través de sus insectos transmisores",
+   "source": "ConSalud",
+   "date": "2026-12-10T12:32:30.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeVdyelo5aUI5ZmI5SXhlaGcteThhUXpSUjlWR2hkRTIwc1RURXlUTkl5eUg2blpRWW9jMzFZdkUwVFhFaVZIdnh3WlpsSGswZVhISTFzRklkNktkbzdDTVpxeEJFclR1ckl6blNLX2x5SU03VTFJN1dCWXRCMUo0UUNfdmN6MF9ZQU9ybXMtR2VjZ0xxOU92aXl5MlpXYjhtbW5xVC1PS1BnUVE5NkdlV3prcnRrd1luQXEtTnhfc0RaRWxxSEMzZ2pNb1N1SDJtOHIzeEdXVzMteEFEdzFkNmVMUWYxcmwtXzlvbUF3?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "¿Cuándo decidimos que ser paciente era un trabajo a tiempo completo?",
    "source": "consalud.es",
    "date": "2026-12-10T12:21:09.000Z",
@@ -5239,14 +5317,6 @@
    "date": "2026-12-09T13:42:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONmYwZGFlblZjWi1zbzViSTgyNko4bWtFMElCUVRkZTBNc3Z6Z0U2bUhDOEl0aTZhMjZuM1d4eUp1cnNLU1pWbW9NdGV0RWNNTWJ3YUVPN3RaM3NiZUd4T1hxeXJGR3luNlFIb2ZfTlZDcjlvdkJhOUZjMzYyRGxHVXNzWFNzQjFfaDlYT1VIbXhIaEFQa3JLX29UM05HUUp5NGxvMkNBQ3RtWWVNM01KNnl2bU9rMTNZNlk1WDQyNjRRd0pKX2s4emd2RzJsNmFlOFhRclpjRkhmM3UtcGRwS0owbTdvTFJ4OER1SFdtX2hZZENXcXc?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Desciende el consumo de alcohol, tabaco, cannabis y cocaína en España",
-   "source": "Gaceta Médica",
-   "date": "2026-12-09T12:56:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcEpMWmQxQmIycGlpTTlhc3hpa01qSnNTekhuZ2dtbURQalFZVGtVMU4wZW5VVWQwczFhS2lTQjYyd2VzLWdHMGZiRENqZWlqMmJocFFraU5oalpMU3lPZ3gyY0Z1YTNWT21MeVFMTDg3anp0YlpNU1NFM1IybG4ySm4yOA?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
