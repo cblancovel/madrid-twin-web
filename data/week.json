@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-12T00:56:34.562Z",
+ "generated": "2026-12-12T01:45:18.898Z",
  "since": "2026-12-05",
  "until": "2026-12-12",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "innovacion",
+    "title": "Julieta respira sola tras un trasplante bipulmonar pionero en el mundo",
+    "source": "ABC",
+    "date": "2026-12-11T18:42:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU2JFbG9XX1ExMXRRcnNRZ2daUXdZb1ZOQjdfaXo5NTVZRHA3WWprSzZJVnFKbEVPTE9Ic05Bc09aMGZrbVVoRERDV3NBQllTY0xaM0dDOHRxZ0JWZFp2WFlfSHNLZnNWaFpZRzBjZjJZSjZOb0JZUG5OMWFuRmRxQl9HblVWZHlleXFiVVpBWEpLcnp1NGd3ZnhLYjhxY2l4eUJPT25n0gGrAUFVX3lxTE8zODlIdVZrVmlWRWR0QkJnLUt6LVYydENxS1BXcmhycG5jSllyNDBrOUR3ajc5TXp6aTR1dHB5LVl2YlVWS1VIWWZWSnpnU2tNUGllbmVvLVRnVHNhbXpmcVExNXdHZG5xdE85V2F6U2FnX0NicE12UUFCcGQwaDV2UDdxWGFMMlh2UWR4cE9wbW9jNFJqeWlPUVVHdTBpYUNDV3VEcnU2Zms4SQ?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "La Paz salva a una bebé con un trasplante bipulmonar pionero",
@@ -108,13 +115,6 @@
     "source": "Cytotherapy",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1016/j.jcyt.2026.103015"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Gammagard Liquid (Immune Globulin Infusion, 10%) to Prevent Infections in Adults With Multiple Myeloma",
-    "source": "ClinicalTrials.gov · NCT06980480 · recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT06980480"
    }
   ],
   "doce": [
@@ -462,16 +462,16 @@
   "clinico": [
    {
     "kind": "noticia",
-    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria | Hospital Clínico San Carlos",
+    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T17:16:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQld1eXo2UFFNczZEMW1LVEFlelExWnFnTDBfSjJieUhBV1NYVHhFNW10X1NSUVFVNEFHUUxReDNoaU0tSW8tZEIzdGFKVEpPTG45ZmpHZm1IVEZ0b3BrbEczRndMTzRzQTFoajlrLXVmWkNvQ0F5UjlFclA5RTNQUkVCWUJKLXNHTkFmOF9aSXhjcUNwMzNqRnduN1FzeS0xaDFyUXZaeFJBUmZHYkxLRXNCUExnRVNmRC12N0RYV0lBcnFRV3FkOVlGOE9Ud085aWNiUzRwSEFxLVo4SkgyNTEtZnNtTGE1?oc=5"
    },
    {
     "kind": "noticia",
-    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
+    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria | Hospital Clínico San Carlos",
     "source": "Comunidad de Madrid |",
-    "date": "2026-12-11T12:42:33.000Z",
+    "date": "2026-12-11T17:16:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQld1eXo2UFFNczZEMW1LVEFlelExWnFnTDBfSjJieUhBV1NYVHhFNW10X1NSUVFVNEFHUUxReDNoaU0tSW8tZEIzdGFKVEpPTG45ZmpHZm1IVEZ0b3BrbEczRndMTzRzQTFoajlrLXVmWkNvQ0F5UjlFclA5RTNQUkVCWUJKLXNHTkFmOF9aSXhjcUNwMzNqRnduN1FzeS0xaDFyUXZaeFJBUmZHYkxLRXNCUExnRVNmRC12N0RYV0lBcnFRV3FkOVlGOE9Ud085aWNiUzRwSEFxLVo4SkgyNTEtZnNtTGE1?oc=5"
    },
    {
@@ -2020,7 +2020,7 @@
     "title": "SEPAR pone en marcha rotaciones clínicas sobre el tapón de moco en el asma grave",
     "source": "Demócrata",
     "date": "2026-12-10T13:18:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVms3YUJDYWdmNlZDb0tTOS1tN1lLRzJ2dFlTcEpBS1o4WEZfb0J3UWlvYUJaenBTejhkQ2RFS2ZRRFkxNEhuT1ROeHlfYjkxaENtNFZ3QWlKRGJmSnRxTnI1dHFIOVh1YzdZSEI4YV9tUVJnbk5VQlJqV2haMVVwaEd1VzNReEZwSDc4Uk1QcUhPLW1yYTB4UzlJTmFpdUpWbGFtYl9ZR1lmbXo1LW1fN0lnc0ZVNUFSWFHSAboBQVVfeXFMT1ZrN2FCQ2FnZjZWQ29LUzktbTdZS0cydnRZU3BKQUtaOFhGX29Cd1Fpb2FCWnpwU3o4ZENkRUtmUURZMTRIbk9UTnh5X2I5MWhDbTRWd0FpSkRiZkp0cU5yNXRxSDlYdWM3WUhCOGFfbVFSZ25OVUJSaldoWjFVcGhHdVczUXhGcEg3OFJNUHFITy1tcmEweFM5SU5haXVKVmxhbWJfWUdZZm16NS1tXzdJZ3NGVTVBUlhR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkR2X3p5V25TalQzUDRYSmRUWkFQUHJlNEpZNEdiUVUxYkNBbFAxYXVJUkdzSHVWN0QwTHpRYjhMU0VOMjZXU1FMWENsQUtPLWgxNFFrRHhXN00temdaYWo2NnBMOWRQQU5rZGduNEdkSGMtT1RJbm1RX1VfQy1sTzk1SmJ2SU9HWkJmdm9iTG1kQW1HOUdIa1d4Y2wwMU1nLWxOYm1ZLWwxX3ljNUR2NFZSNXHSAboBQVVfeXFMT1ZrN2FCQ2FnZjZWQ29LUzktbTdZS0cydnRZU3BKQUtaOFhGX29Cd1Fpb2FCWnpwU3o4ZENkRUtmUURZMTRIbk9UTnh5X2I5MWhDbTRWd0FpSkRiZkp0cU5yNXRxSDlYdWM3WUhCOGFfbVFSZ25OVUJSaldoWjFVcGhHdVczUXhGcEg3OFJNUHFITy1tcmEweFM5SU5haXVKVmxhbWJfWUdZZm16NS1tXzdJZ3NGVTVBUlhR?oc=5"
    },
    {
     "kind": "noticia",
@@ -3346,10 +3346,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
-    "source": "Telemadrid",
-    "date": "2026-07-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+    "title": "La IA irrumpe en la prevención de la sanidad madrileña: \"La mejor cama, la que no se usa\"",
+    "source": "Vozpopuli",
+    "date": "2026-06-24T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWExZEFzY2gyaHpYeldOS1hzbXNORF9GbGtVaFc3WEQ5SnJ1TF8wcXJZbWlOcDlLblJNZU5jSjdxZnpwQzJ1OGxGdm1wbWNMZ2QzZ3JSLTBuSUs2RkxLSEpVcV9EellSc3BPRFBJd3VEa1VBRnJFVFM0S0VvRmhFSlJPLW5RYjR4bXNoOWtSWW0weVFBay03S3FZNVd0RTlRMm04Z1RMNFBXVXFZRDVneWpJVTVKQ1BRR1VGQTdoam9KUm9fX203WmN30gHPAUFVX3lxTE9iTFhvbnF6Z2ppWG5wUEpjTkdhTXhjSC1fdHJCeTBQOG5YTGVOR19rRWs1S1lYbmRrNzRIeDkzYnh3TEVnY0RxMEdtUWZUblVFLTRlQkZFVGFpV2xxRkJyYUstd0hnWHRHWU5LTm40NlhMNW5PN3RTN3NpTzdIdTRBVV9Ic0JsQkM3cGJETGI2WGdMZ3I1NWZyWGJ5a1AyaXNWQ3V6V2NTSmQzM2M4TXBiSXYybnk0UlRBcDdaOEd6ZW9iRFhyN3VtTnZjUGhPVQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4269,6 +4269,13 @@
   "elpais": [
    {
     "kind": "noticia",
+    "title": "Glya, la healthtech que vigila la salud de los pacientes crónicos sin que salgan de casa",
+    "source": "EL PAÍS",
+    "date": "2026-12-12T01:10:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHdhSkJERk0tdmlGazQwd096WlZ5VE5nUzZGSjExbzEtMVowLVFZUVpka2Z0UlZ4bUlNR0s3UE1mcEg5bmdlWUJOQmlSNVFTbngzT3VraVFyaVQzVVhFcG80VENwM2JxMGhzWlZhMWJkMjAxWnlydnJfWnNUZFFnVWRmNFFpUnlnck1PQWdnOFN0SHdmMWFUaE5GcVo0X0gtdWUtaXhUU01hem5PZE9Wbi1hME1KRDZlNm0wZThSR3pJb0RhcGNHU05BN1VjcWtGTFFnQnVlaEUtdzc0WTRnV2VPQUlTb2JidV96Z28zUHYyNVpUdzBoVTNPalVrdTZL0gGUAkFVX3lxTE9LeU03eC1BX04yRjd1NER4TTBRNGlTSVhJSVltSnVQSGhvbGNNSkg3Tm9rQmtqMlNCb21QU0J4djhtd0MxQUw1T09qbnpfV1ZSalRtajdvMG5IMTB1T0RvemMyY2xSdTFVQVdYUUdrajRpcnB0aF9tTFNDZ09xbllIblJwWGljeWdkSmFEVXlQclVvcXFpVUNqdk15WjAxTFZ4eDNFMUlGTlN2Slc1LUN4RXd5NDZRQUNmQnRXOVdJXzNJcTg0dDJacjNKUlJOeWdHaFZWdXZubWxsWm44b01jNWFnSjF4cXJVX0V2WXVBT3VlOG04SEgtLW1maEhuS29hQ2V1VEViU1BfMFV1QUFxNDVoTw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
     "source": "EL PAÍS",
     "date": "2026-12-11T16:56:34.000Z",
@@ -4371,13 +4378,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-09T13:45:15.000Z",
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbkhsWlVVRmlWbnRfc2ExR2NNREhiMy0tdF8yWW5YZ0hGTnNBZmliS2ItTjhQOFZkTjVodHFNcURNWmtCWEd0X19ndUR6b0FPT2tsQnIzOUdVdVJZNlZQM1VITnRhbFJWRGoyT1hUVmp6R21kR0lPYjAwTFhYQ3F3NVppX0FITFhrT0EtZnhfM0lKTVNwM0VwQjdxY0hpT1ZOdWNCUWY3bE9odC1KVndpV1dSMlNHRHJUdDd5MFU1dzRvRnpJOXJHVlA3NjIzVkdCWENqZ0Q3UDRlNy0xNkxURUlVc0xPX3drRUdjdUI2Njloa2Nt0gGIAkFVX3lxTE1PTkJ6Q285QklpNEY1VGRRVWNEVGM2ZG44bFFVSTJJZkJsR05rb0JFVDZkbms4c0lJWnkzZ1hTYnUyXzVwbVhjeWdmcHBZZDREUWp4RU9taU4tRldqbWNRdGk4dlhQOHZYMWpMNmFiN2h0aDVVN2F2RU5aaWsyMXV2MDl1UDZ4dmRqWEFWZkNsbVd4c3F6c3FpWDJCRHJKcEtXUjhjc0J5U3JQUl9oNEd4OHdxZkgzb3hLcHA3UXNpSFVmMFEtbTUza2Z1eEg0QWtOOGhEVFBwamFyYkl4aURqMFlRT094TmQ4dEFqZll3bmpOSkY2WG5pcl9jSkRidnJNYnlhdzlTQQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Consejo del Poder Judicial abre una investigación al juez que pedía “firmas” contra el ministro Marlaska",
-    "source": "EL PAÍS",
-    "date": "2026-12-09T13:15:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeXNWUjBXX01CcnlyYXRpUFk4VWRxXzJ2TjA4bngwdm91VS1LR0tvUFNncDlJZFVDeVRTR19iRU9oX2ZmN1VoblN0Tks2TUduQW9UcVl2bm9jZUpwR1drZ3BfM01leFgzalg5VFY2UUlBRWpyV0dpVGQtQy1iUlNWeDlaaXBTXzh3a0VtR2xoZm9TMkpSOUw5TEdFVkl3ZGdPbU43dUdTNkE1aDI4ZjlHbm1wOGMtWjJ3cV9oSG02bUJIQUtQZC00bVotektmd9IB4gFBVV95cUxPMnFpRDNRMDg1MkZieGNCUFd2UEhJOXhWUFd2cFhlVW1pc0lKU1U4WmRMWTlzdks0WTBGSl80eUhYWFV2SmctRzVnTWt3c1Q3eFowUWoxUXpHVEFibkFLVkMzTGZrLUN0alFjN1Q4WldNSThYcC1WZnFKQjZkdllnMGtaTVRkdDdfZVpSSWFhT01QVXA3X1Q0Tmxna2Q2aF9NQldYb0hram0xZ0JyVmMzOWF6aXA3d2FWMTdaWXQ5NVZlNm9JeVFVTUdUMjQ1V1o5a0hYTFYyYWxDcHBvV3l6WXp3?oc=5"
    }
   ],
   "elmundo": [
@@ -4725,6 +4725,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "El presidente de Nicaragua, Daniel Ortega, está grave de salud, según la prensa de Nicaragua",
+    "source": "EFE - Agencia de noticias",
+    "date": "2026-12-12T01:24:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjlVdG02d0JYMmp4cmI4MGJTNUotVVVreEJnUU9WRHpSbk5uOTN0MmdxRGRmTWc4eEZlNE9CWEY0aC1idW8xOW0wRHQzdm1kU3NZdW45Ym5uUFFBLUhfbkF4UWt2aU1mMHhNN09WLWlrM3lKVE4zSVo0eUoxdEtKcnYydkk0bUk?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Gas de la risa: una droga de moda entre los jóvenes",
     "source": "EFE Salud",
     "date": "2026-12-11T11:34:50.000Z",
@@ -4827,13 +4834,6 @@
     "source": "EFE Salud",
     "date": "2026-12-09T12:52:06.000Z",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PU2VCaHptLUk5YklvZ2NnbGt1bGFraW5zaXhUNWhTNE9FZVZVYWluX25OZ2FlSTVUbG82c3lLNFZOZm95N1M5Wm5GVUlRSEVHNzhJQzg4TUFSbTQ1MUF5MVQ2NW90cklNR3BtaVlJUEI?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Intoxicación por monóxido de carbono: ojo a braseros o chimeneas",
-    "source": "EFE Salud",
-    "date": "2026-12-09T07:16:15.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVXlxX1ZsOUFfYlVWbV9YVVBYWk5veU5LNXI0MjM5WVg4NHlTUzVTSHUtekxORXJMTmkyRkdId05ka2tabGJzZFFTZkUwMkd6REU1REJBNWlYam5Zb1FYT3dlS1Fxb1p5Z1lubUQ3YXRwYWo0a2VqRjgtTmZoWWxCcGJrVQ?oc=5"
    }
   ],
   "diariomedico": [
