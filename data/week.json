@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:52:26.999Z",
+ "generated": "2026-12-12T08:14:25.735Z",
  "since": "2026-12-05",
  "until": "2026-12-12",
  "sedes": {
@@ -482,20 +482,6 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXBWWDJ2RElSTmQ1c0NDOWZXcHlkd3lSVHhzU2U5V0g2c295bDJ0dlpSV1lMNTRWZ1QyeDNQb043R1BkNW10Slh5amhBOFBZbG5laEVFU3pDd1RsNnVLNkVxVW0xVkJ4WjJwX0g1VnNrZHBRRm1mV24wNWlURzBaSVpNLV9ka3BDN2Y3TWpSYkdfVHpmaVBuTXdPdmVtVXla?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Multicenter Clinical Trial Comparing Treatment With Allogeneic Mesenchymal Cells Versus Autologous Mesenchymal Cells and Versus Active Control With Hyaluronic Acid in Patients With Knee Osteoarthritis.",
-    "source": "ClinicalTrials.gov · NCT05086939 · completed",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT05086939"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Test Whether BI 764524 Helps People With an Eye Condition Called Diabetic Retinopathy",
-    "source": "ClinicalTrials.gov · NCT06321302 · active not recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT06321302"
-   },
-   {
     "kind": "publicacion",
     "title": "The Impact of childhood loneliness on disability in first-episode psychosis: A retrospective study.",
     "source": "Child Abuse Negl",
@@ -508,6 +494,20 @@
     "source": "Cytotherapy",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1016/j.jcyt.2026.103015"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Multicenter Clinical Trial Comparing Treatment With Allogeneic Mesenchymal Cells Versus Autologous Mesenchymal Cells and Versus Active Control With Hyaluronic Acid in Patients With Knee Osteoarthritis.",
+    "source": "ClinicalTrials.gov · NCT05086939 · completed",
+    "date": "2026-12-10",
+    "url": "https://clinicaltrials.gov/study/NCT05086939"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Test Whether BI 764524 Helps People With an Eye Condition Called Diabetic Retinopathy",
+    "source": "ClinicalTrials.gov · NCT06321302 · active not recruiting",
+    "date": "2026-12-10",
+    "url": "https://clinicaltrials.gov/study/NCT06321302"
    },
    {
     "kind": "ensayo",
@@ -3346,10 +3346,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3876,6 +3876,13 @@
   "upm": [
    {
     "kind": "innovacion",
+    "title": "Madrid Excelente premia a Barajas por su apuesta por la innovación y la calidad del servicio",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-11T18:05:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcFdCdUd4SmM4UGRUc09JYlUxeTU4aWR1WkFIcXBPSHJkUV9acHF6dHNrV3NhRGlEWW1GRV9MR1puSk80Uld4WnJKT0prOTRhRGRSMFhwbmZ1SU43cWNrSG5jb1A5WUVtVmcyTUh3SmNJX2x6dW8xNVNfek1EeERaYkpsVG5hOGtqaGIzejBFUFZVcGh0SWFUcmw1ZUpmS2VHTGRqUnVVT0V1RF9PRHNLT1l5VlRFbzlXZHdWTEY0ekrSAcYBQVVfeXFMUHpVRWxQSTNzTWhrLUlXb1AzamVuQ1ZaZEN0RUJiRUYxdUMwNVdLTnY5WmttUEd0dWVoUlQ0dDFJSVRhNzRfLXRLOWd3RDNFcVdHZmdUNTVvOW5pQ3AzczhFYzMybGxIS3BSVGd4b3loTmx4enF4bGRTLVRwc2dIUVJIbnpYTm5UcnlJNzB0WXpTV0EtMXR3WDZMRzdtbE9GeXptMTBiUVA3TVhoSUdjejZXWDNCNm1Ubmd6b291Sms5dEpkSXhR?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La innovación tiene que ser aplicable",
     "source": "AGUASRESIDUALES.INFO",
     "date": "2026-12-11T08:28:11.000Z",
@@ -3978,13 +3985,6 @@
     "source": "Getafe CF | Web Oficial",
     "date": "2026-12-05T12:18:15.000Z",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRFMwSjMxVHIwbXIyYzl3NnhYVU9yb3ZWY3VkQ2N5dnFxMGNVMXdxMmpTNDVkS3NWR0JnWU53cFgtdS1iWDFJVjdfQ29wdTE1WElibjdzM0luRTNwSkl3bFdqQUlTZFVETzRfX3pTYm8tdHFlWkEyc0tPemltQXFwUGFWWmJmWlVPOU0ySmR4ZWZDOVlLSHpZRklkTURaUVl2U3c?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un identificador único para cada bulto, el proyecto que comparte el premio a la innovación logística de CITET",
-    "source": "Información Logística",
-    "date": "2026-12-05T06:45:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRjBoLTZfWHhBbmo5eXd3cGdzOEx0SGhjcGwwZkdQVG9lWEJqTUpxUDU1N2tRdGF0WTY0NTFhdkZMSzVUNXpXVDhEaTV5WHdwdzhmaV9SbFBaQ2VWNnNWbXlyRnZuUWNSbG9ORDU1Z0pmS2t6eDBKaDVCVVhmSzRGMGJuZ2NiYWF5LW1LWm9FdG9fME0yMk4wRXVlZ3pmcUcxX0IyUkdtR0MtaGJLcG9iUjRQWEdSaXd6QjZvZHJMU1MyRjVMWTl0MVZ4OGthdERyN2lFVmptd09DQQ?oc=5"
    }
   ],
   "uc3m": [
