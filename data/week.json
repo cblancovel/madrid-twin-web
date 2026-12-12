@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:59:55.265Z",
+ "generated": "2026-12-12T05:48:34.532Z",
  "since": "2026-12-05",
  "until": "2026-12-12",
  "sedes": {
@@ -482,20 +482,6 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXBWWDJ2RElSTmQ1c0NDOWZXcHlkd3lSVHhzU2U5V0g2c295bDJ0dlpSV1lMNTRWZ1QyeDNQb043R1BkNW10Slh5amhBOFBZbG5laEVFU3pDd1RsNnVLNkVxVW0xVkJ4WjJwX0g1VnNrZHBRRm1mV24wNWlURzBaSVpNLV9ka3BDN2Y3TWpSYkdfVHpmaVBuTXdPdmVtVXla?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Multicenter Clinical Trial Comparing Treatment With Allogeneic Mesenchymal Cells Versus Autologous Mesenchymal Cells and Versus Active Control With Hyaluronic Acid in Patients With Knee Osteoarthritis.",
-    "source": "ClinicalTrials.gov · NCT05086939 · completed",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT05086939"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Test Whether BI 764524 Helps People With an Eye Condition Called Diabetic Retinopathy",
-    "source": "ClinicalTrials.gov · NCT06321302 · active not recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT06321302"
-   },
-   {
     "kind": "publicacion",
     "title": "The Impact of childhood loneliness on disability in first-episode psychosis: A retrospective study.",
     "source": "Child Abuse Negl",
@@ -508,6 +494,20 @@
     "source": "Cytotherapy",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1016/j.jcyt.2026.103015"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Multicenter Clinical Trial Comparing Treatment With Allogeneic Mesenchymal Cells Versus Autologous Mesenchymal Cells and Versus Active Control With Hyaluronic Acid in Patients With Knee Osteoarthritis.",
+    "source": "ClinicalTrials.gov · NCT05086939 · completed",
+    "date": "2026-12-10",
+    "url": "https://clinicaltrials.gov/study/NCT05086939"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Test Whether BI 764524 Helps People With an Eye Condition Called Diabetic Retinopathy",
+    "source": "ClinicalTrials.gov · NCT06321302 · active not recruiting",
+    "date": "2026-12-10",
+    "url": "https://clinicaltrials.gov/study/NCT06321302"
    },
    {
     "kind": "ensayo",
@@ -1243,7 +1243,7 @@
     "kind": "noticia",
     "title": "TAXILUZ celebra su décima edición con una caravana solidaria de 200 taxis por las calles de Madrid",
     "source": "LA REVISTA DEL TAXI",
-    "date": "2026-12-11T14:00:05.000Z",
+    "date": "2026-12-11T18:07:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWng5eEhfNUtVSTNpQ1NlMWdxcm5HVW1Fa2xwdERCMWFkNlo4Y09iTlgxV2xEYW1IbDZWNlpCTDlYQkZMVVcyQkZPZW93QTdsZ2FkQ0dyaFQzU0EyeXNLaFBKcy1QU2JjSVViM3FjdnVUbjNyUnYxZy1sNnRrRW5ENnJiRWoxN1I2OFB2eFBTTm14M3h2M20xNUpQMDNxRTNrdkNLWGg0cGNxaEFhdFVaUmlfRXJRamRZc0R1RzNB?oc=5"
    },
    {
@@ -1940,8 +1940,8 @@
     "kind": "innovacion",
     "title": "Gate2Health aterriza en Euskadi: GSK y Basque Health Cluster unen fuerzas para impulsar la innovación sanitaria",
     "source": "PMFarma",
-    "date": "2026-12-09T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZGRhMGVyX0VxZjRVT3hfT2JoZi1CRDNfWW1aZDdzcFFWM0VSMDZvdzdxbmhWSEJ1bmVSTmV1U3hzU2RTSnlsZzBEMHlrWGdnT0lKc0U5RmpRLVYyS19LZjVfaDl2eDZiaGZBd3Atanl6OWZLLU1mZ25nRmNVRF9YUDdTR2VtUUtSSy1lNFhaak9BN2ZtblJFTGt5RklBWFNuUGtzUktpMEM1c1VQMG1hemEtRVlUNzloRzZHRDltUGVpaTBkMkwweHpLbG5fYjBpX0VHb2xGWGdvRGFBSkxFU3dackV1dDZGREE?oc=5"
+    "date": "2026-12-09T03:30:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbF95WjQ2VUpDc3dtYm12aDAxSkJyRXdDMjhrRmh6a0lCQ0lBT1UwRWhKWkNEWnhZbFpxUEJwRzU2Um9xTEZ5UllhVVRQRmFLMUFiTmN4TDBKeGpjRFdvXzJDdU5NcEVxR2lLT2o1d3lxRWRuSHpEdWx2aXQzcHZfcmJ1MFBFNDJPdjBNdHFUdzlmRlRBWmFucmZ5SkUyNVVqTlliakhZaDJMamxiXzJUamxqLUZwaDlSQTYyYl82MWRldXA3OWJtalpkV0lWVENUcFRBMDJraDV6NmpZakJIWEl5cjZ3bXFtMlJ3?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2638,18 +2638,18 @@
   ],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -4912,14 +4912,6 @@
  "prensa": [
   {
    "kind": "noticia",
-   "title": "La Paz realiza con éxito un trasplante bipulmonar con el donante en asistolia y receptor más jóvenes del mundo",
-   "source": "iSanidad",
-   "date": "2026-12-11T19:13:24.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUE5RYlUxWkJQWlg5T1lNRnNfZzlldHpUd0o0Znl5VnY0MF9RV19HX0Q3M1ZDVWVYaW1vckJRTm1tWE81RzhkZHhnaFhIbk9xMFViMXVRYTdSSlFhQ21uZWppalZjSEZZeXNPSnhJX0MwZUU5REpKMlV5YmN6R2dSZ3JYaENXTmR5R0Q2VnA4YllJU2QxTWRyX3pwaXhHRWJtcVg3NG41ZENyX1Rtb1V4dHl2LUNaR1B1Zk5fVFNQZVoyd2ZxcEcwdm1PY2FGU3RlUlkwYzVn?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "Noticias breves. 11 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-11T17:58:54.000Z",
@@ -5052,6 +5044,14 @@
    "source": "iSanidad",
    "date": "2026-12-10T19:04:35.000Z",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MZjZZWGt0ZVpObXpPYmxzbGRZUXZjSUZiaWd3Sk9YSm1WTGJLQnRBLVRWQTBVVFpfYV80RG1NMlpNRXFjMXdseVdCSDVfZ1VodnFPS1VqNXloZ210M2Y4YXpCaWF0Z2s0Zy1SRWxVMDJlV3NJXzRLME5fTk5Fblk?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "La digitalización redefine la experiencia del paciente antes, durante y después de su paso por el hospital",
+   "source": "iSanidad",
+   "date": "2026-12-10T19:04:35.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3o3TXBrNlFvanl3cUpDUEJOSmFsZTVPV09KX2I5U1hxOG9CNXlFX0xsbldOUjBTZWRvYUJocE90YThUd1AzT09pVXVTREdXTmNTd2t0OFdLMWRDOS05ZEJkaDJwSnU1TWhuUURDUHI1SUY2eEVvQXJkSUhZQ1U0UXR5QjhxR1RBR2hEcVdFQXJwaWthYi1TeEJhMFF0bG1yeWU0U1VmYmk5VEZzbFE?oc=5",
    "outlet": "iSanidad"
   },
   {
