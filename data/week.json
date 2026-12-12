@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:46:59.313Z",
+ "generated": "2026-12-12T19:35:45.003Z",
  "since": "2026-12-05",
  "until": "2026-12-12",
  "sedes": {
@@ -347,6 +347,13 @@
   ],
   "rycajal": [
    {
+    "kind": "noticia",
+    "title": "¿Usas auriculares con cancelación de ruido a diario? Un otorrino explica sus ventajas y las precauciones que debes tomar",
+    "source": "Infosalus",
+    "date": "2026-12-12T06:59:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWVNveldtTDI1OWhBcVotcklCYjNWTmNad1J1SDZ6N2JOd2N1T1drSENXaFhRaG9VdG1DYV9MbGd1SmFXYVNUOVNVcnl2R2tfNlpDR3ZGTlk3bU90WEczTGxoWEM2b3FDZlFzdFlOUTJJczlXMmdMRDZDei0zdUVZNzdrcFRiVnBFM2thWFJpZlE0NllicEpkNGpxcDhUemdWSU9TX1ZUZEFSUHNmckZPSzFkdGlkSXQ4RktPWlNvVGtLNDhUc0ttMGJFSkJ5aC0tNDNvbU4yMWtRTnpkeGd1dmNoOElNUlNwZjVIbHBiWVdQWTFITTdIY1Fn?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Learn About the Study Medicine Called Berobenatide (PF-08653944) in People With Overweight or Obesity",
     "source": "ClinicalTrials.gov · NCT07595549 · active not recruiting",
@@ -450,13 +457,6 @@
     "source": "Intern Emerg Med",
     "date": "2026-12-08",
     "url": "https://doi.org/10.1007/s11739-026-04616-3"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Prognostic significance of magnesium levels in older patients with decompensated heart failure.",
-    "source": "Med Clin (Barc)",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.1016/j.medcli.2026.107712"
    }
   ],
   "clinico": [
@@ -2186,6 +2186,13 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2VtSW56UnJXNzBiM1dBNktrNVRjVXVQRVNMbmxDMEJDMmRmaVJ1MHpJMlhiYVBmR2Y3VXhKRWo5cGZxUERyRVA5MU5GWGdMS21WSmRZeDlOR0ktVWRJN3BPQ0QyZ1R0N29sWXNjemgyazZaTG53ZVAwcE9mejZ2SmlnaGg3aTdjRXhnQmowZUVwaWJzc0hScW5kZjQxNDlZM3dXcE5MVDB6djgxUlc0UkRfYw?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "David Beas (Johnson & Johnson): \"La innovación biomédica debe evaluarse más por su alto valor social\"",
+    "source": "El Español",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPeXBPTy1nUW5EUmhiU1ZjZUJIRkRtRUR0STVsY3VjQXd3MnN4Ti1sRHYzSVZBcDd1YzVQekVXSmpxRzd5SDYtUkhsN0tDdzBsU0lINW5ES1J6S3ZtbVRvQldMWUhGNFd5RER6QVFYTTRlY3Vpbmt0UlhvaGFaTDVWUGJselZhYTBjNGx1cXVDTE15WmdWUGQwYmRZWG1zcU9xWVBNcmhpcFAxUVZMNUJudmFwaGttN1MwN2FDZVU5MTdQRFhZRmZ4VHRIM2h5QUJ4bFpPSmp1R1dUd3l4TU5ka1NVX0Q0aGZiUjdZajV0U0c3S3JrSFpERkVvMEEzeVN6eHFwbEZ5MUZDWVJfOVI2cUpNai1IU0xp0gGeAkFVX3lxTFBrZEk5ZVpfTXM1ME5vdzhHSlZ0OEFyR3NkT0xlbHZneV82ZXE5RmpiSjJPUzBkMmR5ZEliZ3oyMzBTSDVYaDI0Mzc5Q2RvSUtWZkJvZm5leEFSamhzTnAxZFFDSFd4aG9OZHlTZFlpN09Cd01vVVpCN1N1WmoxckkzTnZBZmZac3VMNnRxT0UtbWx6SGpZcjM5STJVbVlHLW5TQ3BkaENNRGtPbzd5Z0lhNGZQNFUyaVdCQkRrT0VRaU05RHFkVFNaRFFtX0RBNVhuSzFvdEdFMW1OWVJfNGx0Q0kyUFYzQXFOSjNtRGwzV1BGaGFrZmVMZk05N0FDbndsbkdLQTZ3Q3RxSE14MW5RMmxyU1c4X3gtNndHNXc?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Empresas.- Llega a España 'Tremfya' de Johnson & Johnson para pacientes con enfermedad de Crohn y colitis ulcerosa",
     "source": "Infosalus",
@@ -2202,6 +2209,13 @@
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcF85TUpoVVRyLVRZZXhPeTNvWG1BWEdNSkpyRGh1ejdWVkxfMUt4eHBPX0FhQ2tTTEltWWtxd1RwYi10Q0R1UjM4WF8ySGY3Z1NFZy1Bb3hjcjZzNG5xRjZ5cWpwVzZHclpjUmZBUUxzXzNfa0tIbDlOR3Yzb3VqUzVhcDZCdnBkM0J0cXZvUk9sSWd1T0NoX3NNZ1BoVEV3YzBUblYzTWRrZGZZc3ZpeGRobkI2bHlWYkxkbzRkc0loczg3Y3NJ?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "ROCHE (LP) – Desenfoque: otra forma de mirar la salud visual",
+    "source": "Las Provincias",
+    "date": "2026-12-11T00:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWTVZam5PR3FBa2t3REI0emFOQnEtT2pwOFBqbjFaek41T2RmSkd5UGw5T0pQbWw4azJtS3lTRHVyZ3VsT1FqdEFST3Jaem9qR2dKU2dtQktaQk4taWtXZjhNS1NuZUFyRUpEV3Fuc0xnSEFFeEIzUkNyZl84cFItalJYTDVZb0V5WllqcXNRNDVOd0dtd21fN2g5bEk2aC1LclkzTzNLbkUwZEpnNThiSlFXTXp4UXVWS29tMUQ4VU5WYjE3THJZWGg4X2xlV0tfUU9TbkhpYWlYY08xZ05xS3c4WVRpaEJuZXAxZ0U1ZlpkZy1pY0JKTFhZTVJDLXlyajduSUxUWDM3NXB6UG9fdg?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Brainshuttle AD: A Multiple Ascending Dose Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7126209 Following Intravenous Infusion in Participants With Prodromal or Mild to Moderate Alzheimer's Disease",
     "source": "ClinicalTrials.gov · NCT04639050 · active not recruiting",
@@ -2214,13 +2228,6 @@
     "source": "ClinicalTrials.gov · NCT04246086 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT04246086"
-   },
-   {
-    "kind": "noticia",
-    "title": "ROCHE (LP) – Desenfoque: otra forma de mirar la salud visual",
-    "source": "Las Provincias",
-    "date": "2026-12-11T00:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWTVZam5PR3FBa2t3REI0emFOQnEtT2pwOFBqbjFaek41T2RmSkd5UGw5T0pQbWw4azJtS3lTRHVyZ3VsT1FqdEFST3Jaem9qR2dKU2dtQktaQk4taWtXZjhNS1NuZUFyRUpEV3Fuc0xnSEFFeEIzUkNyZl84cFItalJYTDVZb0V5WllqcXNRNDVOd0dtd21fN2g5bEk2aC1LclkzTzNLbkUwZEpnNThiSlFXTXp4UXVWS29tMUQ4VU5WYjE3THJZWGg4X2xlV0tfUU9TbkhpYWlYY08xZ05xS3c4WVRpaEJuZXAxZ0U1ZlpkZy1pY0JKTFhZTVJDLXlyajduSUxUWDM3NXB6UG9fdg?oc=5"
    },
    {
     "kind": "ensayo",
@@ -3108,11 +3115,11 @@
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcFlnLURfLTNhb2pxX0RjOHJGSGpTT0hTS01CakZHT1o2enB5NDJRRVgtVDFnT2MxRm5WVTdPUEttMExxMXk0ejZ2MDd0a1Bfa1NTT2ozT2NtZTRqZkFnYVFEUlBnbHJOWkxQUUdmRmNwZ2NTOXBxSE5CUGhXZlpfREh3bjYtTEdxblVpODB4azExbTBxei1BR1dXNHFqZTdVanpHTW9xNlhHeDVnN1ROcjZmTjViVE1HRjQzQl85STU1YVlUaC13dXp3V053RlZOV0JVUHFjVjY5WndEZUE3MVp5c21TS2V3NHI40gHwAUFVX3lxTFBmek9CQUd4MEFrX1E5dzdINHVwblA4S3pPSUx4Z3h5dXBfMGNleFhpRld0NUFuTEdWdkZzSm5vcG43VXlwcXptcWxEVUlVclp0QkxxcVlPQ25sZzVrVENkbjhfdWFfalFWM3U0NXhSWWo4TnUyZEFrbWFOdGVLaHBWTUdVbTlSb0pfUl9OWVdUX3hFX205bk5Gbjl2VzJBSHFNSEt3N0xzbERxSXEyVHA5MHotZ0hDVTlRc01Kc1E0eTRHZGFtdjItVUFtbUNjR0VZWDhEQ2NtS3ZEbWRaa3JrTzVJRXZQV2JnUkJsVzNyYQ?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
-    "source": "Infobae",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT05YZlVaa2oxY2VPVTQtUi0wTWhibkdrYkFiYU5feXZub3FTbnJaUWVlSTJqQnBVcjR1Ym5sWmt3c3JWN1NNQTJKd2lLdWNIY2NacjRxSTg2WlFQVklTQWRxeFBDdjEwanAyQ3VLX3lSX2NQZzc3aThmbUJvZ3Rjd0R5aTlJdGgtc09FLVZaNnlOMHRrb1JJQkx3bkRCZS1kOU5IT29ySFlYUEdsTmQzMm9lbDhGSTJkQUs0enNSdjlEb3EwSHQydG04NWxwamR3LWxnU3NxRUE2T2s4Snc4OHJhaW1wc0x0cUZoMnNYUUxKX0xQcFHSAZACQVVfeXFMUGIxTVo0NWwwZjNUT0pBRFhFUDdvOFlqYWVlNUtaM1BGdHB1TFFsZ01RM2tLVmVNcmtOMHR0b2h5WHFFZ3BPX2tiQm5Ddk5GdTRqSHE4WmFRZ1ZSTDItN2RPSEJhazdDZjRHc1dwYlo3dkhLNmtmVEJ3ODlrTTkwd2UzbE1uLUJfRTA4N1dESnljU2l3RzdwOWgzSHh5UUJBb0F1OHQybTRXXzY0U25TZFhZX00zZHhzUkFUcDNyY2FqN3gtME1mZHZnUS1IRzJSQnhidFdsVFV4SkRXWnBlZThHNFF6QWdHRlhwbkYxUkJZS0FwRWo1cXduYkowcEFDV2dVSUZmWHpGRHFaY0F1TWc?oc=5"
+    "kind": "noticia",
+    "title": "El CSIC financia dos proyectos contra el cáncer con 400.000 euros gracias al legado de una ciudadana",
+    "source": "Demócrata",
+    "date": "2026-12-01T15:39:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUDliTnBXd0VHMUJsbTZhRVRXc2tWWEpWRThRSzZIdlhUWjdtVW5mQ3RGQ0JUR3VjMlItaEs2QXRVMlMybHlNeU1sczg5VHp2VU5LUVVLbTBoMmd0SDA5d25QaDdzU3dKLWZUSXh4U3ZzMDNfZWYtOVI3SElDcFpBMFhsYjJ4TkZITEJwWFhsd21SNjZ4eU9ZanNfUG0wWV9udXA1RUxIUzRDN2xsSzEyVzB3R2wzeEo3Y3NjVnVPRTlPVDUwWWRCUFJ5bTNPSVXSAdQBQVVfeXFMUGh4RFJXbDg0V1FrMkZtM1Y2bFNBMlBvcHhPb0V0bVVadmhadVRTQnlxZW1wREtOZDdzamFiZXNici1WQ0hDdkJVcm1MUS10WjcwX2JOWHJUbkl2V2JMRnJ1YWxyMUNtYWNsdVkzSTVYNWdYb3NOLTJ3amluWVpObnpWSnNDZld2c01CUUpXSHNSdXhTQzRRaUg3OWRMSjd6QlpaZHpubEMwNWlLZWZBaGg5T0tnTG1kbnpndVk4enhiUkZuQkF2YUthcDY4dUNlbEhNUDg?oc=5"
    }
   ],
   "sanidad": [
@@ -3491,7 +3498,7 @@
     "title": "La AEMPS presenta los resultados de CHESSMEN para abordar la falta de medicamentos en Europa",
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkVBWjZwcFBKZkNWR05yMHFrT2xPR0xsRjRYdENCQVpIR0UxcVBRMmZUMGloWlRtbGhueF93UWY3MWN4dU1jV25HVlVKZngySU42WXhZeUMzLU5hSUJ4OGVCaXhPMWM1eTdDQmg5aUExZ0o4RGRaMzBNWVROMEU4TThlczBKZ2JhelpaNThFdjFVMHp4YTNGY3VsMWxLU3VBRkVlaFZTclVScjM0Smc2WVBqdEVJT0FmOUdaSGlOSVFfVThpT0ZKV2ZB0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4782,7 +4789,7 @@
     "title": "El Ozempic se afianza por quinto año como el fármaco más costoso para el Sistema Nacional de Salud",
     "source": "RTVE.es",
     "date": "2026-12-11T09:01:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnViai1rNndwWk44b0xXS2ljZVpWNTd6NG5KaDhjSWMtSENYbGV2b0M3bHhqWVByc00zSE02RHk2RjMzMU9WVWxveW1pM1RMTVJDWWtwRm4tVkV5S3JQSUthaVk3M0VUNXBMVTF6WEwxUGdRN09iemJ2Vm12N2ZoUnJoUXlvWmxmU0hPdl9vRnhxMFhULWpGdXAtVkptQUVrUjRvRFlrbTVoY1YxdmtWdjE4RTcySzREZXJNeHRDVjUxNjR3aGp5d0dVXzdhMUdielRETVRR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYl9lRU9id3dzY3MxZkpLN193X0tfXzF3bHV6YXc3SEV4MzBlYkFqanktUW5TMmZIRDlhS0k2WHZXejF4eUE3V1pzZl9OTkhIbDQ3SXVXVkpxT0hodEFOTkJrRkZ6cnpLVGNHTFJGOWdxZ2gxQjZwOURHUWsySHFTdV9PTTBZVkNIQUJ2eUNzX3p2RmNVNmJGem10YnRfWDk1Qjc5TWx5WXo0UWRrbFhpUGZRMVFOczV4bVhac2lZTUQzeUhCeHBaYWZaSWJReEpiTWNpMW53?oc=5"
    },
    {
     "kind": "noticia",
@@ -5240,22 +5247,6 @@
    "date": "2026-12-10T21:57:07.000Z",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NalpSWWZ1V3NWSU16by1hU1RxaHpmVTJvYldsaFc1eFdrOF80VFVfZXNzTkRidHVHc0E3aFhiTFA1TGhvRzJfUWRISE5PZGM?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La vida después de un cáncer hematológico: \"La atención a los supervivientes no se está haciendo bien\"",
-   "source": "iSanidad",
-   "date": "2026-12-10T19:04:36.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1dCUTFXSURLWXpkeXJSNkdGRWVEbEpRMnRObHVIRUZHdGMwWl9Gajd2UjgxUFl1TkN4S1BrbVRtV3RZNVZpc1BMQ3ZYOWZBTlpncE1FR3ZicUNqVW8yUERZZEtYX1UwVVZ4a2UtT1dKaFVEUDRMRzRraGpja29UNkxqb0hzNjlxa254QlJzb29tdktuOHdRMEhlT19WLWZkMW5JZ0VQQW1veVFLeWsyYmJVVFFVVjFtZjdXV1RsTGpWc3BtT1pn?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Actualidad para la innovación farmacéutica",
-   "source": "iSanidad",
-   "date": "2026-12-10T19:04:35.000Z",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MZjZZWGt0ZVpObXpPYmxzbGRZUXZjSUZiaWd3Sk9YSm1WTGJLQnRBLVRWQTBVVFpfYV80RG1NMlpNRXFjMXdseVdCSDVfZ1VodnFPS1VqNXloZ210M2Y4YXpCaWF0Z2s0Zy1SRWxVMDJlV3NJXzRLME5fTk5Fblk?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
