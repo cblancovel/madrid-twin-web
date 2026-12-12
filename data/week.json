@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:01:39.249Z",
+ "generated": "2026-12-12T22:50:05.469Z",
  "since": "2026-12-05",
  "until": "2026-12-12",
  "sedes": {
@@ -2216,13 +2216,6 @@
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcF85TUpoVVRyLVRZZXhPeTNvWG1BWEdNSkpyRGh1ejdWVkxfMUt4eHBPX0FhQ2tTTEltWWtxd1RwYi10Q0R1UjM4WF8ySGY3Z1NFZy1Bb3hjcjZzNG5xRjZ5cWpwVzZHclpjUmZBUUxzXzNfa0tIbDlOR3Yzb3VqUzVhcDZCdnBkM0J0cXZvUk9sSWd1T0NoX3NNZ1BoVEV3YzBUblYzTWRrZGZZc3ZpeGRobkI2bHlWYkxkbzRkc0loczg3Y3NJ?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "ROCHE (LP) – Desenfoque: otra forma de mirar la salud visual",
-    "source": "Las Provincias",
-    "date": "2026-12-11T00:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWTVZam5PR3FBa2t3REI0emFOQnEtT2pwOFBqbjFaek41T2RmSkd5UGw5T0pQbWw4azJtS3lTRHVyZ3VsT1FqdEFST3Jaem9qR2dKU2dtQktaQk4taWtXZjhNS1NuZUFyRUpEV3Fuc0xnSEFFeEIzUkNyZl84cFItalJYTDVZb0V5WllqcXNRNDVOd0dtd21fN2g5bEk2aC1LclkzTzNLbkUwZEpnNThiSlFXTXp4UXVWS29tMUQ4VU5WYjE3THJZWGg4X2xlV0tfUU9TbkhpYWlYY08xZ05xS3c4WVRpaEJuZXAxZ0U1ZlpkZy1pY0JKTFhZTVJDLXlyajduSUxUWDM3NXB6UG9fdg?oc=5"
-   },
-   {
     "kind": "ensayo",
     "title": "Brainshuttle AD: A Multiple Ascending Dose Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7126209 Following Intravenous Infusion in Participants With Prodromal or Mild to Moderate Alzheimer's Disease",
     "source": "ClinicalTrials.gov · NCT04639050 · active not recruiting",
@@ -2235,6 +2228,13 @@
     "source": "ClinicalTrials.gov · NCT04246086 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT04246086"
+   },
+   {
+    "kind": "noticia",
+    "title": "ROCHE (LP) – Desenfoque: otra forma de mirar la salud visual",
+    "source": "Las Provincias",
+    "date": "2026-12-11T00:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWTVZam5PR3FBa2t3REI0emFOQnEtT2pwOFBqbjFaek41T2RmSkd5UGw5T0pQbWw4azJtS3lTRHVyZ3VsT1FqdEFST3Jaem9qR2dKU2dtQktaQk4taWtXZjhNS1NuZUFyRUpEV3Fuc0xnSEFFeEIzUkNyZl84cFItalJYTDVZb0V5WllqcXNRNDVOd0dtd21fN2g5bEk2aC1LclkzTzNLbkUwZEpnNThiSlFXTXp4UXVWS29tMUQ4VU5WYjE3THJZWGg4X2xlV0tfUU9TbkhpYWlYY08xZ05xS3c4WVRpaEJuZXAxZ0U1ZlpkZy1pY0JKTFhZTVJDLXlyajduSUxUWDM3NXB6UG9fdg?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2263,6 +2263,13 @@
     "source": "Roche España",
     "date": "2026-12-09T12:52:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdS0xbEN1RGcxU3pJTkRCaEtzcDNDcDVVQjFGeUdMczhSTHFFRDNNWjNzcWhBRkUyUkdOcjBKUTY4bDRSY1FqdUdxMXBNeU9VUVJjeldkbExvQ05fV1dic1JiVkJDUlhpYTRSbmt3MzNCeWFrOTZJVlBBWnZ3SUhFWGt2bkhCV05sWHVFTDQ1TVFJTWNhcVAwWW51cw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Roche impulsa una campaña para visibilizar el impacto del lupus en la vida cotidiana",
+    "source": "IM Médico",
+    "date": "2026-12-09T10:44:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEQ2cUd0dGdqTzdoTFFVVVdiUGlUZTVMOGtsU3pDRF9acm81SnM2ZXExSlQ1LVpZcms0eGZncENmY0huTVpQS1A4bHVoTWtGR1RnMGg0UWRYcWNkZ3RJX2lpMHg4NGpQa0ZRWDFXWHNnbldlZHpYcUNqbmN5R3kzLWpTWENCbDlFMksxeUZqOFVpMEJQM1otSm93UnlOZFdhbDk4TmVoZ1UzQnQ2TEdGZHY0cmlOWXBuaGkzcDRvT0VNQdIBvAFBVV95cUxNZUFEbUpzVzJkUkxIVUpCZ3dHemRPcVdnd0xfbllEb3g4OGowRThpaEtlUHd1VmwxdG5qTG01YkNfbEp6N0t0ODk5M2x5c0t4dHJUbGU4a2RUTVNkQlVYOE1JUjdDVWN0cnJwVjhwd1p2aWwyQjViT0dnUThiU1pQdGhOTGgxbGpqRmh0RGROY2pLd0NzUmxhcmc5a3BiYUVUSmRBTDM4dVF1d1drakh5OHdDRlk1LUFaRnlXYg?oc=5"
    },
    {
     "kind": "noticia",
@@ -2312,13 +2319,6 @@
     "source": "IM Médico",
     "date": "2026-12-07T15:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTE1WbnVQQ1VUNzZiSmxsX0ZKWEItNnFVbGVnV2RPM0hIaUp3SWpOSWZlQmYxNHpCT2s0MUdRODlFbjlnamt4ZUpmbE5zeHFLUk5yU3ZIczBTTl85N0Rhd1U2aXBzdkRNcm5henJuRENlVENpUkVTSEtMNzBsazlSS2huWG9Ia0V1c0lKQ3FPZ19zWF9GVHcyWm9sQWl4Q0FHSjdrNXd1M3NBTlJoT1VkSGkzSjk2YXpaLXpB0gG7AUFVX3lxTE5MTVZudVBDVVQ3NmJKbGxfRkpYQi02cVVsZWdXZE8zSEhpSndJak5JZmVCZjE0ekJPazQxR1E4OUVuOWdqa3hlSmZsTnN4cUtSTnJTdkhzMFNOXzk3RGF3VTZpcHN2RE1ybmF6cm5EQ2VUQ2lSRVNIS0w3MGxrOVJLaG5Yb0hrRXVzSUpDcU9nX3NYX0ZUdzJab2xBaXhDQUdKN2s1d3Uzc0FOUmhPVWRIaTNKOTZhelotekE?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Trontinemab in Cognitively Unimpaired Individuals at Risk for Progression to Symptomatic Alzheimer's Disease",
-    "source": "ClinicalTrials.gov · NCT07717411 · recruiting",
-    "date": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT07717411"
    }
   ],
   "lilly": [
@@ -4165,6 +4165,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
+    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
+    "date": "2026-10-09T13:49:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La princesa Leonor empieza Ciencias Políticas en la Universidad Carlos III de Madrid este lunes",
     "source": "El Diario de Madrid",
     "date": "2026-09-06T07:00:00.000Z",
@@ -4176,13 +4183,6 @@
     "source": "Indra Group",
     "date": "2026-06-26T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid formarán a los futuros ingenieros en Tecnologías Cuánticas de España",
-    "source": "Atalayar",
-    "date": "2026-06-26T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
    }
   ],
   "urjc": [
@@ -4620,11 +4620,11 @@
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xN3BaOG5BWGRPekdlWjZzMjRPaXI4M1pDbnJZMU1Qazk2QzJfX0s3Y0FGSFpmUTBlNFZpc3YwVEFzOVd4LUVDZTl3aGU5QV9mS1lubm1PVklRRHFETHpuVWxVLWUwcHNXTUhCRlVsRFRzWWNveEh5ddIBeEFVX3lxTFBoNzJJX0RpYUd1SjZGbVBSbWpjY1o0T2VHQ1dBaW9yREFlWVNfUFdfNFZsRUcxVHptaWh6M0h5SkFrUWJBV1VSUGJpZ2lNak92dExLamdwYTBUS3M0dGdOdnE5OE5nWFBlWE5haVZyR2EwTzV1c0tKcg?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "Gripe, nueva variante de la covid y otras infecciones respiratorias: vacunas, síntomas y tratamientos. Qué hay que saber",
+    "kind": "noticia",
+    "title": "Mario Conde, tras haber estado ingresado en la UCI en coma inducido: \"Ya tengo 78 años, no 58\"",
     "source": "El Mundo",
-    "date": "2026-12-10T07:11:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPbHRPN0dGSzAxS1pFY0hKT1c5Yk55YUlsZEpUOXFabDBrMU5Ia05TZ2pfbFhZNVd2ZHFub0Q3R3VneVJnQldZblRfNU5PcDRpNHhkMGdJUVphV3NTZ2xocWZrb19Xb2F4Y0d3X2RrZFRPT3RJdmpYQ9IBeEFVX3lxTE1UNmNXY0ZPQWlmd3AyWjgtVkxBTTR6cjNpd29GTkJZRm85Sy1wa1ZNSzc5Sk45R19mTWJlMVlDYS1xSHltRlVKdkVtSTNKWjBpVUFSQmhrMVlxLWV2eEVkM2lpWk8xNFduRUloSjlNanpacEVMRU9PaA?oc=5"
+    "date": "2026-12-10T10:20:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xcV9ISXcxZ2h3ZGFNWlUtTmNuRHFDMVlmTlZLUUdfSzFYd3hsMEVzajdXbTV3ZlpzVEVTNGtrUWQ5QmJvVzNPMVU4N1pBamI4c01sYVM5UVZRQmZEczRYcUgxZmVsbVM4WHFzVEJZVmtTRjdhb2fSAXZBVV95cUxNWE5tczlocUhabUxGYlFxTUtOcEVuYUM1TTIzbmZuLTRuaDZvblo5MDY0LXdQQlZJWkVmM0dxMkxWckNKYUdoNktVNjZHRmtJU3RhbWY4WjZLQkNjVHdPZUdyeG5IQV9yQnZ0ZkRzTWd6VklQMHJ3?oc=5"
    }
   ],
   "abc": [
@@ -5097,18 +5097,18 @@
   },
   {
    "kind": "noticia",
+   "title": "\"El objetivo debe ser aprovechar todos los recursos disponibles para dar una respuesta accesible, eficiente y centrada en la persona\"",
+   "source": "iSanidad",
+   "date": "2026-12-11T19:12:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaWZwMnBNbDgyUkRSVkJfWFNnWWRZZ2FFZFlid1lJRmpVOGtGd01yWXctdXBfb0RjbkdWRWFYb3cxbklIX1R1VlNtNTBkRFJIbklUSE5UTTJXN0ZrTG9pWTFlVkgwcURSTV9EeXQ1QlRZNWdsZmQxQ25FdjFWTU1TRnNRWXVwOTZ2dmtDTTcwaEdIdnRKd3ZJQ21SZ0QzMHNfSVJrbi1waGNLVS1iVTRiTElmaW5Fc1J5U3JSWHNSRVl1WDdfM2Vhb1ljRUt3MFYtUjQzYjZCOFQyLXdNSXl0bXROOFk3QzNRSHR4c0FXaU0?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Acercar los servicios para transformar vidas",
    "source": "iSanidad",
    "date": "2026-12-11T19:12:46.000Z",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82d29WRGNaV0ZhRTRpYURGQUUtV1MzR3ZGNUdEazU4THl0eGkzaTNrODNYMVpNdktyZGJpa3Y2ZjNXdDk1T2hMTWcxZE1PeGI5aVMzYWtQeHhfaUx0cjVFQnY1bGJHYVlSMzduTkNXWklMa3RRdkR4RWtRYmtCUQ?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "MSD presentará nuevos datos de investigación en hematología en el Congreso de la ASH 2026",
-   "source": "iSanidad",
-   "date": "2026-12-11T18:29:54.000Z",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XVjhaZFF0Qk5FSmQxai1OUWZSVDZicUhscXRZcnB6RnJBbEF4Vkd3Vm5obi13by1uQklBLUdUVHA0bDAwZTlsOUxOR3laaTJxZkE5TDRPdjY4Z2FSU3NpZC1pOS02THdYQW1Wb1p2eXk2ekdnalE?oc=5",
    "outlet": "iSanidad"
   },
   {
