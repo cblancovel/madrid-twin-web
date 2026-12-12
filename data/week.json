@@ -2196,10 +2196,10 @@
   "roche": [
    {
     "kind": "noticia",
-    "title": "ROCHE (LP) – Desenfoque: otra forma de mirar la salud visual",
-    "source": "Las Provincias",
-    "date": "2026-12-11T00:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWTVZam5PR3FBa2t3REI0emFOQnEtT2pwOFBqbjFaek41T2RmSkd5UGw5T0pQbWw4azJtS3lTRHVyZ3VsT1FqdEFST3Jaem9qR2dKU2dtQktaQk4taWtXZjhNS1NuZUFyRUpEV3Fuc0xnSEFFeEIzUkNyZl84cFItalJYTDVZb0V5WllqcXNRNDVOd0dtd21fN2g5bEk2aC1LclkzTzNLbkUwZEpnNThiSlFXTXp4UXVWS29tMUQ4VU5WYjE3THJZWGg4X2xlV0tfUU9TbkhpYWlYY08xZ05xS3c4WVRpaEJuZXAxZ0U1ZlpkZy1pY0JKTFhZTVJDLXlyajduSUxUWDM3NXB6UG9fdg?oc=5"
+    "title": "Arranca la campaña ‘Mirar con Lupus’ para visibilizar el impacto silencioso de la enfermedad en el día a día",
+    "source": "Servimedia",
+    "date": "2026-12-12T16:12:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcF85TUpoVVRyLVRZZXhPeTNvWG1BWEdNSkpyRGh1ejdWVkxfMUt4eHBPX0FhQ2tTTEltWWtxd1RwYi10Q0R1UjM4WF8ySGY3Z1NFZy1Bb3hjcjZzNG5xRjZ5cWpwVzZHclpjUmZBUUxzXzNfa0tIbDlOR3Yzb3VqUzVhcDZCdnBkM0J0cXZvUk9sSWd1T0NoX3NNZ1BoVEV3YzBUblYzTWRrZGZZc3ZpeGRobkI2bHlWYkxkbzRkc0loczg3Y3NJ?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2214,6 +2214,13 @@
     "source": "ClinicalTrials.gov · NCT04246086 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT04246086"
+   },
+   {
+    "kind": "noticia",
+    "title": "ROCHE (LP) – Desenfoque: otra forma de mirar la salud visual",
+    "source": "Las Provincias",
+    "date": "2026-12-11T00:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWTVZam5PR3FBa2t3REI0emFOQnEtT2pwOFBqbjFaek41T2RmSkd5UGw5T0pQbWw4azJtS3lTRHVyZ3VsT1FqdEFST3Jaem9qR2dKU2dtQktaQk4taWtXZjhNS1NuZUFyRUpEV3Fuc0xnSEFFeEIzUkNyZl84cFItalJYTDVZb0V5WllqcXNRNDVOd0dtd21fN2g5bEk2aC1LclkzTzNLbkUwZEpnNThiSlFXTXp4UXVWS29tMUQ4VU5WYjE3THJZWGg4X2xlV0tfUU9TbkhpYWlYY08xZ05xS3c4WVRpaEJuZXAxZ0U1ZlpkZy1pY0JKTFhZTVJDLXlyajduSUxUWDM3NXB6UG9fdg?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2298,13 +2305,6 @@
     "source": "ClinicalTrials.gov · NCT07717411 · recruiting",
     "date": "2026-12-07",
     "url": "https://clinicaltrials.gov/study/NCT07717411"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study Evaluating the Safety, Activity, and Pharmacokinetics of Divarasib as a Single Agent or in Combination With Other Anti-Cancer Therapies in Participants With Previously Untreated Advanced or Metastatic Non-Small Cell Lung Cancer With a KRAS G12C Mutation",
-    "source": "ClinicalTrials.gov · NCT05789082 · recruiting",
-    "date": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT05789082"
    }
   ],
   "lilly": [
@@ -4330,13 +4330,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
-    "source": "elDiario.es",
-    "date": "2026-11-27T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
     "source": "Comunidad de Madrid |",
     "date": "2026-11-26T15:09:06.000Z",
@@ -4344,10 +4337,10 @@
    },
    {
     "kind": "noticia",
-    "title": "La Universidad de Alcalá y la Universidad de Castilla-La Mancha inauguran en Sigüenza el VI Congreso R",
+    "title": "La Universidad de Alcalá celebra la Semana de la Ciencia",
     "source": "Portal de Comunicación UAH",
-    "date": "2026-11-20T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1FGZ2dIU3FIdmJYTDhmeUJYcHE4Q19fX2hTa3FGTEFxRGlKMWdKdGFHSzlSM05mSGI0WUl5d3NqcXFFWFdsenZDaW42RUpzRE1ZRWtZRjU5ckp0bGM2QTNfUEQ4RUJ3N1Q1VXJYSXU4U29xOThzT1Iyd1FyT3MzUlJsdUhqRVg3MVl2WkNWZXJPdWFiM3I4ZkhtMVF3TDgxT3BwM0hPUjlWZWhTYWNzbFl6R1c5NVBvUlZmQ3lvaWVjQWdKN1N5R0VmZXEzQUFkenBiNk9WdFptaFZTdC1YX21iM0l4WDdlQ2lUV1EwREdxNnRfcWpz?oc=5"
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlhUzNqU2ZLWnZPMXQ4MDhVdjlFakVnQjEwdVM3U2QzUzEzRVJhck5FMWF1elQ3NElwbzFRb3ZHYkF1akVKWTJVa0VjYUdUcWdpRFA5YVAxQmN4eUFtQzF3aEZnY3dwd1IxV0ItS1VtaHpBRmExNWhzbXI0VUFuN2NVTjhZektIZHNmTy1MNlNORnZqdnNPOWFaenhHZ0ppbXZRcXYzYkFIdEhJQUhPc1lEdDNyQ0E5?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4355,6 +4348,13 @@
     "source": "Portal de Comunicación UAH",
     "date": "2026-10-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR3FrQm1odUFHQTgweVZIc3BMOXB4UGFvVjJwVHN6aHZIVjdxQ1gyLXhTV25VSDI0Z3d2c05oZ0RUVFpBeElXZEVyWEZwLTBwZEUzbnRQX1lqNlNyZnoxRkt0UXJlX3V2Q1FEalU0ZVd0dkd4T0JNMjB3Qi1nVVRORTVBOThVVHN3S1VDbG1RWE82MEpzZXVEX1VOR0RyZmV1X1JDUTFuN2dDSHpHU3FpSzZ3RlRlb293T1g2bWk3NTFxM1laNFdQWFhNTWNUNXl6ZWV5Mnp0eWNIRE1xcUF5dWpzcGt5QVZP?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Hospital Príncipe de Asturias y la Universidad de Alcalá participan en el desarrollo de un sistema de IA para detectar una de las infecciones sexuales más frecuentes",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-10-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONUxiU1kxcEg2MmJ5Mkl1M2ZHSWN6RTBobENjSTM1b0ZQakREcGNXXzJiUk41aE1weWdnQU95OFJ4ZUtJWG5WUW9kcTdYSHhLRzR6NU10dURhSEVROUZkLUZEZnE3VjhTSzh6eVFRcDNYbm5fVVlVSXlJcThlWVpEM3AyV2FSV0NIWnhxUnpkQ2haRV9QZ3R3SzR4MTZHSVJoMHk1Um9Xc0NqN2FiWEd3eS1DcDEtSVh5aU04eHpmdXBxN0lNT1hDVHFhc3RiM1BFZjQ0bzkzVW8yN2h0NlUxUnRCQXJnbURjdmNULVVzUWgwTENt?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5079,6 +5079,22 @@
    "source": "iSanidad",
    "date": "2026-12-11T19:13:23.000Z",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOODBvOTMwX002WnVaSHlnb3hwZFotekhXb0UzZ0l6b3R4Q1QzT2FIZmhpQXljeE1HZW9Zd3EzdzkyalhsRnFxeUdpUEdZdEFjZzhNMjZMN1pJQWp1WXJsZE9heEVoaWxSNHBZODNCZjh0LVktU1RWSmh0NVh2MW5jZzhkVEk1RDY1em5iaWFSZ0dlYkNRWXY5S0hpUEtPTlJNdXJvd3EwYWlsNHZFM2tmQzlCV1E5OGtIa0VXaldiRGV3T2RFV2xVbkZzSV96OGNzVnV3S0hObGdEZUU?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Acercar los servicios para transformar vidas",
+   "source": "iSanidad",
+   "date": "2026-12-11T19:12:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82d29WRGNaV0ZhRTRpYURGQUUtV1MzR3ZGNUdEazU4THl0eGkzaTNrODNYMVpNdktyZGJpa3Y2ZjNXdDk1T2hMTWcxZE1PeGI5aVMzYWtQeHhfaUx0cjVFQnY1bGJHYVlSMzduTkNXWklMa3RRdkR4RWtRYmtCUQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "MSD presentará nuevos datos de investigación en hematología en el Congreso de la ASH 2026",
+   "source": "iSanidad",
+   "date": "2026-12-11T18:29:54.000Z",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XVjhaZFF0Qk5FSmQxai1OUWZSVDZicUhscXRZcnB6RnJBbEF4Vkd3Vm5obi13by1uQklBLUdUVHA0bDAwZTlsOUxOR3laaTJxZkE5TDRPdjY4Z2FSU3NpZC1pOS02THdYQW1Wb1p2eXk2ekdnalE?oc=5",
    "outlet": "iSanidad"
   },
   {
