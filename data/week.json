@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T00:07:54.784Z",
+ "generated": "2026-12-12T00:56:34.562Z",
  "since": "2026-12-05",
  "until": "2026-12-12",
  "sedes": {
@@ -922,6 +922,13 @@
     "source": "boletinbien.com",
     "date": "2026-12-11T12:06:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdGVRZENPRVJsRy1HdlNYNTh5Ykt6Nkw4SWk3UTNacDhvalpVZzYyYkY0VG4yTHM2RFhhTEtsRnVFeGlxR0M0V3pQbWhpX3FwQ1h1eFZJSHJVLV9naHpVVGtub3NWMzhyanV2eVdjTHdMVlFUZU9idkFncjFIa3hwaHc1RnU2aVNFSmlIRXY0MzF3MzlfYmZCRmFUOXY?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "RETRACTED: Yanes-Díaz et al. Antitumor Activity of Nanoparticles Loaded with PHT-427, a Novel AKT/PDK1 Inhibitor, for the Treatment of Head and Neck Squamous Cell Carcinoma. &lt;i&gt;Pharmaceutics&lt;/i&gt; 2021, &lt;i&gt;13&lt;/i&gt;, 1242.",
+    "source": "Pharmaceutics",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.3390/pharmaceutics18121632"
    },
    {
     "kind": "innovacion",
@@ -2640,6 +2647,13 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkxaOXlmUTNzd3V3cEt0bUVHRjlIaGtwZnU4SmYyemlmSGM4NXV2OTVuckFSZy1tTmEtcTZuZ05iR0stU01vaXl6azVjSUs0YVE1ZmJ3UGRHZl9QU2s1anpwWThuOHQ0WVJHSnZnZUZuTnhzRGZ6al9NN2NCTXo4dk1OMFFrU3dna1NJUUYwQkhUQkV2S0tyV0FxWUdzTjNiSXd2c2NpSXRQRXhxLVM5dHdYbzM1T1VUVjdUbDVZSQ?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Systems-level biocatalyst development: from enzyme discovery to process implementation.",
+    "source": "Chem Soc Rev",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1039/d6cs00937a"
+   },
+   {
     "kind": "innovacion",
     "title": "Gijón acogerá en 2027 el XXXI Encuentro Internacional de Investigación en Cuidados",
     "source": "El Comercio",
@@ -2718,24 +2732,17 @@
    },
    {
     "kind": "publicacion",
+    "title": "Clinical Utility of Aortic Valve Calcium Score in Bicuspid Aortic Valve Stenosis: An International Multicenter Study.",
+    "source": "JACC Cardiovasc Imaging",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1016/j.jcmg.2026.09.022"
+   },
+   {
+    "kind": "publicacion",
     "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
     "source": "Am J Respir Crit Care Med",
     "date": "2026-12-09",
     "url": "https://doi.org/10.1093/ajrccm/aamag664"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Detection of Zoonotic Leptospira spp. in Small Mammals From the Iberian Peninsula.",
-    "source": "Zoonoses Public Health",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1111/zph.70111"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Emotion dysregulation, cognitive performance, and psychosocial functioning in euthymic bipolar disorder: The role of residual depressive symptoms.",
-    "source": "J Affect Disord",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1016/j.jad.2026.122862"
    }
   ],
   "cnio": [
@@ -2912,6 +2919,13 @@
   ],
   "csic": [
    {
+    "kind": "publicacion",
+    "title": "Systems-level biocatalyst development: from enzyme discovery to process implementation.",
+    "source": "Chem Soc Rev",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1039/d6cs00937a"
+   },
+   {
     "kind": "noticia",
     "title": "CSIC entrega los Diplomas Santiago Ramón y Cajal 2025",
     "source": "Canarias en Pleno",
@@ -3015,13 +3029,6 @@
     "source": "Diario en Positivo",
     "date": "2026-12-01T15:46:36.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcFlnLURfLTNhb2pxX0RjOHJGSGpTT0hTS01CakZHT1o2enB5NDJRRVgtVDFnT2MxRm5WVTdPUEttMExxMXk0ejZ2MDd0a1Bfa1NTT2ozT2NtZTRqZkFnYVFEUlBnbHJOWkxQUUdmRmNwZ2NTOXBxSE5CUGhXZlpfREh3bjYtTEdxblVpODB4azExbTBxei1BR1dXNHFqZTdVanpHTW9xNlhHeDVnN1ROcjZmTjViVE1HRjQzQl85STU1YVlUaC13dXp3V053RlZOV0JVUHFjVjY5WndEZUE3MVp5c21TS2V3NHI40gHwAUFVX3lxTFBmek9CQUd4MEFrX1E5dzdINHVwblA4S3pPSUx4Z3h5dXBfMGNleFhpRld0NUFuTEdWdkZzSm5vcG43VXlwcXptcWxEVUlVclp0QkxxcVlPQ25sZzVrVENkbjhfdWFfalFWM3U0NXhSWWo4TnUyZEFrbWFOdGVLaHBWTUdVbTlSb0pfUl9OWVdUX3hFX205bk5Gbjl2VzJBSHFNSEt3N0xzbERxSXEyVHA5MHotZ0hDVTlRc01Kc1E0eTRHZGFtdjItVUFtbUNjR0VZWDhEQ2NtS3ZEbWRaa3JrTzVJRXZQV2JnUkJsVzNyYQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Mariano Carrión, investigador del CSIC: \"Un fármaco en estudio impediría que un recuerdo con su carga emocional se fije en la memoria de manera permanente, previniendo traumas y estrés postraumático\"",
-    "source": "COPE",
-    "date": "2026-11-24T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSWF1dE1mOFBIdW4wQ2stRnlyZXV6M1JBaWRpZVJHT0huTXJ5NFB4a3pzYlJCQjdwMm12eHdkOUdaSGtmd2U5Z1dHdEwxWjBCbEN6WGZhSEczQ3I1U3UycGZrZXBWS3gtZ0RhR1dmZjRuczVOTnpqUmV3TnNuSlU4VUpCMzBlUGl5MmRvRzQzR3BGZU1xc0VzQi1iSk5ZR1NRRHYycGpjYktMYlRob0VNeUdHZTFFM2UwVkFkSl9yWE82U3piclZTV0hGTW8yY2R4YkI0cVljQ3FEQ1hscndpX1JkalNQMGQ0cmZ4RnBnRjh1Wll3QjJRZk43cEFTSVFEMGdHNGl5LWphYzFKcFFjMnVHMkhNZFFsMk9QTVFCUGtQVkJaOEZPQkNiSFVmWmo4cmRCNVQyUlozaEc3Wk1wSWYyTl96ZWVxZy05T0N6cWJ6Q3dwVTBUbFdlR2psY29WQWRLNlhEWXU0c1FUai1IVFRqOWFxQdIB-wJBVV95cUxQak5Od2IySWZtampvY2d2dVJNWFR4anpDUmx2Qnk3bzBwYkxRdEJGWE5vT2NBWXBVak9iRi16TFlpWTI5eEdoYUV0bzljSDQ0RkFSSGVpQ2N1UmVwdkFHVEs4aUZfT05CMmpTb1ZSbGxuZ3JHclZxckFGa282TTZqTk9MUmdORnFwWUUtTnFSaXU5TWV3T3NzUDNsM1FmWm5TdFVwM2pRYmF4R1pLeUhybElVOXFmQjZBN01OVHRhZmF5Y1NBdXVoUGJud0hiTWpLbXdRanFDcUJyS19GN1ppZWlPcVBNREcyNGE4cHUtMVUzcVA1UzF1ODMzWWxUV0ctNWNuMWJXcWRjdzgyTkotbS10V0JYTzlZN3pKeUJGRlhaT1hqOE9mQmlncUwwVlhRMTM1OG55Q3ZFMXZLMWlPQ29zTzdZSktkRjdmR3VLZUc5d1NnZXZPNXhmcnItQXB3elM0WEtOeDE0QVNyRWItekJ2STMzdFJQUjhV?oc=5"
    }
   ],
   "sanidad": [
@@ -3339,10 +3346,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "La IA irrumpe en la prevención de la sanidad madrileña: \"La mejor cama, la que no se usa\"",
-    "source": "Vozpopuli",
-    "date": "2026-06-24T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWExZEFzY2gyaHpYeldOS1hzbXNORF9GbGtVaFc3WEQ5SnJ1TF8wcXJZbWlOcDlLblJNZU5jSjdxZnpwQzJ1OGxGdm1wbWNMZ2QzZ3JSLTBuSUs2RkxLSEpVcV9EellSc3BPRFBJd3VEa1VBRnJFVFM0S0VvRmhFSlJPLW5RYjR4bXNoOWtSWW0weVFBay03S3FZNVd0RTlRMm04Z1RMNFBXVXFZRDVneWpJVTVKQ1BRR1VGQTdoam9KUm9fX203WmN30gHPAUFVX3lxTE9iTFhvbnF6Z2ppWG5wUEpjTkdhTXhjSC1fdHJCeTBQOG5YTGVOR19rRWs1S1lYbmRrNzRIeDkzYnh3TEVnY0RxMEdtUWZUblVFLTRlQkZFVGFpV2xxRkJyYUstd0hnWHRHWU5LTm40NlhMNW5PN3RTN3NpTzdIdTRBVV9Ic0JsQkM3cGJETGI2WGdMZ3I1NWZyWGJ5a1AyaXNWQ3V6V2NTSmQzM2M4TXBiSXYybnk0UlRBcDdaOEd6ZW9iRFhyN3VtTnZjUGhPVQ?oc=5"
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3393,7 +3400,7 @@
     "title": "La AEMPS presenta los resultados de CHESSMEN para abordar la falta de medicamentos en Europa",
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkVBWjZwcFBKZkNWR05yMHFrT2xPR0xsRjRYdENCQVpIR0UxcVBRMmZUMGloWlRtbGhueF93UWY3MWN4dU1jV25HVlVKZngySU42WXhZeUMzLU5hSUJ4OGVCaXhPMWM1eTdDQmg5aUExZ0o4RGRaMzBNWVROMEU4TThlczBKZ2JhelpaNThFdjFVMHp4YTNGY3VsMWxLU3VBRkVlaFZTclVScjM0Smc2WVBqdEVJT0FmOUdaSGlOSVFfVThpT0ZKV2ZB0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
    },
    {
     "kind": "noticia",
@@ -4011,13 +4018,6 @@
    },
    {
     "kind": "noticia",
-    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
-    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
-    "date": "2026-10-09T13:49:11.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "La princesa Leonor empieza Ciencias Políticas en la Universidad Carlos III de Madrid este lunes",
     "source": "El Diario de Madrid",
     "date": "2026-09-06T07:00:00.000Z",
@@ -4036,6 +4036,13 @@
     "source": "Atalayar",
     "date": "2026-06-26T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Universidad Carlos III de Madrid (UC3M)",
+    "source": "El Español",
+    "date": "2026-05-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSG41RE16SlpzY0hudUo4RVo2ZEltclVIZ3VROHQyQktaSEk1MTRTLUdoTjY3TFJneWJueFNnN3hkVjBkc3JROVdYQVBTMnl6U2J1WUlVRi04b1hwQVh6TDA1MWQwT093VGxFWEpKQUp0ZTlRcVBva2IxN19qYW5KWTdad2RjaFlBMEd3QnZBT25QeW9iX3cwTDByYm5RMzVrLTJ6enZEV1BzakR3c25uYm9iZmZzcTlGMjM0ZkF2T2VCMDk0Q2xMR1pWb9IB0AFBVV95cUxPTUxFdDRLSUp2TnJMb1ZiOTJxWUV3aWRFVzIwSk1EUWJwSk5aRnl1a2NmTWVHeVNERnpEdEtoLVYwWlJhaXpQTnFXREY4NGxfYlQ4MXFTekJSRVZyaXJMOF9USUVZaVdUMnAwWWZSajVFZ2MybGdBWEluV0xOb3hSaWFvbUNtZFMwY0FxVG1scmVVbzdJLXpETm92RF94a0xrWG9FZ0ZONlBkS3ZodXNmZkUzY0M2TVJOOHhlLU9PYWdEdEdMNll5MFI3M2dtVmVn?oc=5"
    },
    {
     "kind": "innovacion",
