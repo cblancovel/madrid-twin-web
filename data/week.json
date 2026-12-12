@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:54:56.368Z",
+ "generated": "2026-12-12T14:43:42.165Z",
  "since": "2026-12-05",
  "until": "2026-12-12",
  "sedes": {
@@ -126,20 +126,6 @@
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOanBjZlgyQjNSUlBDLW15X3lYMDFnQmEwNVNOQWx3N3UwWGNROHpLM20zVXkwTHBLdmxldmNJU0d3enotRE5heTc0YTBZOEVPeXJMV293RTZsZHlPWW5rNEV5R0RmR09KMkJIbnE2V3RSTEFfYjRDUlZldEVQbEJhVkVybWFyb3FCZGdRV0lVdjlVcDIzd0xRTUp2RVJsQUZvS1V5OVNOaEx4UnpwNzVlMXp3ODRVZU8wZjNzSzBlWWUyUUxLU1Mwa0Zvbkt6UVV0eklSRQ?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.",
-    "source": "J Thorac Oncol",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.1016/j.jtho.2026.106256"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Use of Guideline-Directed Medical Therapy Among Patients With Heart Failure in Peru: A Nationwide Study, 2019-2025.",
-    "source": "Curr Probl Cardiol",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.1016/j.cpcardiol.2026.103530"
-   },
-   {
     "kind": "ensayo",
     "title": "Symbiotic-Lung-10: A Study to Learn About PF-08634404 Alone or in Combination in Early-stage or Locally Advanced NSCLC",
     "source": "ClinicalTrials.gov · NCT07489066 · recruiting",
@@ -152,6 +138,20 @@
     "source": "ClinicalTrials.gov · NCT05464030 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT05464030"
+   },
+   {
+    "kind": "publicacion",
+    "title": "First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.",
+    "source": "J Thorac Oncol",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1016/j.jtho.2026.106256"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Use of Guideline-Directed Medical Therapy Among Patients With Heart Failure in Peru: A Nationwide Study, 2019-2025.",
+    "source": "Curr Probl Cardiol",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1016/j.cpcardiol.2026.103530"
    },
    {
     "kind": "noticia",
@@ -1412,13 +1412,6 @@
   ],
   "isofia": [
    {
-    "kind": "publicacion",
-    "title": "Calcium channel blocker-induced chyloperitoneum in kidney transplantation: An exceptional cause outside the context of peritoneal dialysis.",
-    "source": "Nefrologia (Engl Ed)",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.1016/j.nefroe.2026.501638"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study of Mavorixafor in Participants With Congenital and Acquired Primary Autoimmune and Idiopathic Chronic Neutropenic Disorders Who Are Experiencing Recurrent and/or Serious Infections",
     "source": "ClinicalTrials.gov · NCT06056297 · recruiting",
@@ -1431,6 +1424,13 @@
     "source": "ClinicalTrials.gov · NCT05968430 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT05968430"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Calcium channel blocker-induced chyloperitoneum in kidney transplantation: An exceptional cause outside the context of peritoneal dialysis.",
+    "source": "Nefrologia (Engl Ed)",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1016/j.nefroe.2026.501638"
    },
    {
     "kind": "innovacion",
@@ -2163,6 +2163,13 @@
     "source": "Gaceta Médica",
     "date": "2026-10-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2VtSW56UnJXNzBiM1dBNktrNVRjVXVQRVNMbmxDMEJDMmRmaVJ1MHpJMlhiYVBmR2Y3VXhKRWo5cGZxUERyRVA5MU5GWGdMS21WSmRZeDlOR0ktVWRJN3BPQ0QyZ1R0N29sWXNjemgyazZaTG53ZVAwcE9mejZ2SmlnaGg3aTdjRXhnQmowZUVwaWJzc0hScW5kZjQxNDlZM3dXcE5MVDB6djgxUlc0UkRfYw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "David Beas (Johnson & Johnson): \"La innovación biomédica debe evaluarse más por su alto valor social\"",
+    "source": "El Español",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPeXBPTy1nUW5EUmhiU1ZjZUJIRkRtRUR0STVsY3VjQXd3MnN4Ti1sRHYzSVZBcDd1YzVQekVXSmpxRzd5SDYtUkhsN0tDdzBsU0lINW5ES1J6S3ZtbVRvQldMWUhGNFd5RER6QVFYTTRlY3Vpbmt0UlhvaGFaTDVWUGJselZhYTBjNGx1cXVDTE15WmdWUGQwYmRZWG1zcU9xWVBNcmhpcFAxUVZMNUJudmFwaGttN1MwN2FDZVU5MTdQRFhZRmZ4VHRIM2h5QUJ4bFpPSmp1R1dUd3l4TU5ka1NVX0Q0aGZiUjdZajV0U0c3S3JrSFpERkVvMEEzeVN6eHFwbEZ5MUZDWVJfOVI2cUpNai1IU0xp0gGeAkFVX3lxTFBrZEk5ZVpfTXM1ME5vdzhHSlZ0OEFyR3NkT0xlbHZneV82ZXE5RmpiSjJPUzBkMmR5ZEliZ3oyMzBTSDVYaDI0Mzc5Q2RvSUtWZkJvZm5leEFSamhzTnAxZFFDSFd4aG9OZHlTZFlpN09Cd01vVVpCN1N1WmoxckkzTnZBZmZac3VMNnRxT0UtbWx6SGpZcjM5STJVbVlHLW5TQ3BkaENNRGtPbzd5Z0lhNGZQNFUyaVdCQkRrT0VRaU05RHFkVFNaRFFtX0RBNVhuSzFvdEdFMW1OWVJfNGx0Q0kyUFYzQXFOSjNtRGwzV1BGaGFrZmVMZk05N0FDbndsbkdLQTZ3Q3RxSE14MW5RMmxyU1c4X3gtNndHNXc?oc=5"
    },
    {
     "kind": "noticia",
@@ -3416,10 +3423,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
-    "source": "Telemadrid",
-    "date": "2026-07-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+    "title": "La IA irrumpe en la prevención de la sanidad madrileña: \"La mejor cama, la que no se usa\"",
+    "source": "Vozpopuli",
+    "date": "2026-06-24T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWExZEFzY2gyaHpYeldOS1hzbXNORF9GbGtVaFc3WEQ5SnJ1TF8wcXJZbWlOcDlLblJNZU5jSjdxZnpwQzJ1OGxGdm1wbWNMZ2QzZ3JSLTBuSUs2RkxLSEpVcV9EellSc3BPRFBJd3VEa1VBRnJFVFM0S0VvRmhFSlJPLW5RYjR4bXNoOWtSWW0weVFBay03S3FZNVd0RTlRMm04Z1RMNFBXVXFZRDVneWpJVTVKQ1BRR1VGQTdoam9KUm9fX203WmN30gHPAUFVX3lxTE9iTFhvbnF6Z2ppWG5wUEpjTkdhTXhjSC1fdHJCeTBQOG5YTGVOR19rRWs1S1lYbmRrNzRIeDkzYnh3TEVnY0RxMEdtUWZUblVFLTRlQkZFVGFpV2xxRkJyYUstd0hnWHRHWU5LTm40NlhMNW5PN3RTN3NpTzdIdTRBVV9Ic0JsQkM3cGJETGI2WGdMZ3I1NWZyWGJ5a1AyaXNWQ3V6V2NTSmQzM2M4TXBiSXYybnk0UlRBcDdaOEd6ZW9iRFhyN3VtTnZjUGhPVQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4488,6 +4495,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El dictador Daniel Ortega, hospitalizado en estado grave, según medios independientes",
+    "source": "El Mundo",
+    "date": "2026-12-12T10:24:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSExfVkZwWnp4OGlsdUQ3c3VUbm9MZkV4UzZrQWJ2OW1vQzNOellUMXhQRmY4VlZoSVg3aXlSbmJsdUE3WVZUQThiMTZ4QXJFQ3p4UFFUVjh1WDZ4SE80aklHbVZFaUZUaEw4bEJ0SmZNY0d6Q2R6SzdZT3Q3azIzOVdPY9IBgwFBVV95cUxPSjNkLUlPV2p4R3hua29lLU1oU01zNEY2RDhjSXZJX1NYVW01U1d6blNEaWR4WGRXQ2N2cXV1ZUhGX0d6MWxFb2NzYnFVaDh0d3lwcFplekFCLWx2WFdzNmdORy0weGlndERpZUJZaTBIWjhpVHRHelJFS2VSa09VUno0WQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "'Hackeados' los sistemas de la ONT, sin que hayan resultado afectados los procedimientos de donación y trasplante",
     "source": "El Mundo",
     "date": "2026-12-11T14:37:48.000Z",
@@ -4583,13 +4597,6 @@
     "source": "El Mundo",
     "date": "2026-12-09T20:33:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQnlNS1NWb3U4VUhMNEtaSF9JRThUX1REVFB5TWgyLWFqSUdzWHBkd1QySGtCN1hmUUI2SHZaYjl6ZElvRUowRUoxWGRZdFAzN1VrZ19TVzNlUG40eGV5Q3pkdE1PSDJZVmZ1R0lub0NTS1VCZkFCZmJQQTJwSFJmNGxzNNIBgwFBVV95cUxNUnNCUUdHcFN4bW1rYmM3Q3d6LXRyalFIOU5veGpPaHktc2ZMdUJHa2FUYkZPaVFvMGtqRjNJVFZpbF9JUDllenBPbWxYeG8xVF9IU1VFZDZUSXJBeXBzbWNrbmV6Q3hKMmE3R2FLQllJbDUtOUcwRjc4enZ2QTlHZGhVaw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Alemania introduce la donación de órganos general salvo para quien lo rechace expresamente",
-    "source": "El Mundo",
-    "date": "2026-12-09T20:01:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UaTVNSG9PVC1GYm1iYmdmNGFGVFgyTW5HanFOcHoyeDFqRG96bTk0VXZBUEV3eWRxYjl4M0hUSlR5bkhfMnJGdUdJaGRUUlJGdzFaeVpRTzNuQUVuSV9BTWI2MHMxa1ZYckpzLXJTWnJQai1TSlJXX9IBeEFVX3lxTFA3LTZsVVN2U09LNEhGcGNvTGNDZDBPU3cyN0RORElfT3hEN250RkxuX3Y4ME9nNGJKb1JsUHFEMEQwdlFfdElGYkp6WS1DWmlOdmc2dXdXNFFNUnIybFJZS0JZejE4M1IyM0xGU0lwUzgzXzVPTXZySg?oc=5"
    }
   ],
   "abc": [
@@ -4990,11 +4997,11 @@
   },
   {
    "kind": "noticia",
-   "title": "evaluación clínica Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-12T01:00:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oZXIxVGwwWXptcGpXdngyM1p0RlozcUZFVm5wNDBoV2hvTjB0b0h3VkladEVpckNIWjBTYm5pN205ZF9zZElvNnItb0RTYzIwN1RBQkxOb1QwRnIt?oc=5",
-   "outlet": "Gaceta Médica"
+   "title": "Ultraprocesados y salud infantil: “Hay que ampliar la visión de la alimentación en la prevención de Pediatría a Primaria”",
+   "source": "consalud.es",
+   "date": "2026-12-11T21:30:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3EzM2pKbzBSVGs0NVVGN1cxR3RxY3VhMmtQSXdJZVpUWGdseUhKbUxXMWs1QzF3V2tUa2piTVliM21mbFhfQW54WUFWNjNMNGw0WmhDWk1RYU1aSGVHdWUtOGZXZzZYVzZlc25YYTRhNkNsZE9UZi1qTW1yclBYTHNhbFZxS2JfcGVqS2V3czJzbUc1RWFjakQ2MXpBeVFnaUVxSUdnZF82MHdQS1Y2SEZDTTZyY3dqNG40SG5CdkZ0Sm41ZEFqSVRicjlrWmJkSnRZMEQ1UWh5aU5DVU5EZHl2ZkV4VHhHcl9ScU9n?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5091,6 +5098,14 @@
    "date": "2026-12-11T13:27:20.000Z",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUVFnaDR6c3pYaGdKek1yOWp3VTg1ZVdBM3dNVGppQm5DemphSDdnV2owVVN6MmdZd3pLSFhzeDI4YzZnTHlQZEhTOTVUcTZiR1RXN3FfWmxRM29hYS1XQzZzMzhHTGJpX0Y0M2lpRmtUWWxBVlhnd2dvZWtDbldGcm0tWjZsUHFienZXY291YVpFcGE5YjVoYndfUVVtTGpSbXREbFgzMThHQ0FaNEFfUUlIRUg1U2JwaGxYRW0taHpJUXg4ZTNNT1NPcHBuc05BOUNvUTFieUViMWk0Q25IMFE2a3Z5QnF3YVN1VU1HMkI?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "especialistas extracomunitarios Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-11T13:06:57.000Z",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yS2N3RlVSVDdzZTdzQUFQUVFCbU1GbWV0QWQ0cjBvektvXzZrbUlfTjlVRFMwallSMURieDRJdm9oZURuZ2g4SEJrVTRnTmNMVFFwN1JlREtQU2Z0cVZRQjdaOENtZ0ZPejBNRTh3?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -5210,14 +5225,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-10T15:38:58.000Z",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVdhLXhuYkRwM3Q0UUo2ZTRiemtfVnJFanFHYzZKeFJlYmt0aVlib1RYRDBvY0JhakhRVEduRGVWY2dCTnQ1bFE5bERxTkVrTWdmM1VPVWFrQzhIQ1pTOW82RzJleHczVzRkYldIRlZXaXNRM2tWN213Uk5ZM08xRkcydlI1RDdiM2Y2czE1eFYxQVNLU1N3Sm1GMVVKM3ZaNmt5aEhBemhuNU03Rlo2Tl9GRHpldUJHd0hMeHhPT1piQ0VJZU5NaXEtaVNRS3QyclE?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Cinco biomarcadores podrían ayudar a identificar el riesgo de desarrollar varias enfermedades crónicas",
-   "source": "Gaceta Médica",
-   "date": "2026-12-10T15:15:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDBYTFExNEs0M3JCNWwwMXQtd1Bjb2NTcjlfc2N0eV9GTXlXb2h5VFVjTmRGakczYUhmakVMcFpnZ1JKOURhQ1hhVmFfVzd6TUE4ZlZZbF9iNXlnSzNtQklaenBWdTIyeWxoajJnUDVDM1VOc2FsY1c5OEVmRFFqc0ZBekZWNlkyek5Dc19mS3JVTy1lS0xmUktjTnFlcXVvVXFEZUZ2azJKREZtWWNrNmZR?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
