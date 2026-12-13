@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:48:34.134Z",
+ "generated": "2026-12-13T12:37:17.076Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -120,6 +120,13 @@
   "doce": [
    {
     "kind": "noticia",
+    "title": "Los hospitales 12 de Octubre, Fuenfría, Puerta de Hierro y Santa Cristina competirán por el X premio Estrella Princesa de la Comunidad de Madrid",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-13T12:02:07.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbkQ4d0V3dldBZ1VtM3NzY2p0T2ZWUFdkRjlYZFdKNE9CSzQ2QzZDUURXMnVBcUc2X2thczBiT3ZlLWVibE1NQ2Z2UzRydFU4NFgtakRYblVWNjdXWkxESlh3eWdxZzk3bDlwTklqUDVPeTZnMHdoT0V6Z29feExNMGtGNVRHTWtxNzhJS29vdXpWV00tZlV3QkxCUUlJLU5FOThlRWRRN2tub2dKSmtfZEpnYUJJak5nVXB3RFJqZlE5T2tULW9oQXItZmV0SFlScjdHOU14YWVaZ2Y3VzNrSG42R2gyQ3NDc204ODlR?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Alba Poblete Serna recibe un accésit al Mejor Póster en el Congreso de Enfermería de Endoscopia Digestiva",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T08:35:15.000Z",
@@ -222,13 +229,6 @@
     "source": "ClinicalTrials.gov · NCT06935370 · recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06935370"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.",
-    "source": "Nat Med",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1038/s41591-026-04804-w"
    }
   ],
   "gmaranon": [
@@ -929,6 +929,13 @@
     "source": "Pharmaceutics",
     "date": "2026-12-11",
     "url": "https://doi.org/10.3390/pharmaceutics18121632"
+   },
+   {
+    "kind": "noticia",
+    "title": "El CGE fija los deberes para el nuevo Gobierno: prescripción enfermera, calificación profesional y paliar el déficit de personal",
+    "source": "Gaceta Médica",
+    "date": "2026-12-10T16:19:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdHdQei0zdTkxdlRta0RvSGp6cHhfcGYzTGhWMW5EUHdOa1FZX05YVmVYMl9KeHB3QkJKTjJLTjlPT2ZVcTZXbWJ3VkxjWUtMczRjX1EwWDZOSzllZGZIS1hRNTdJM1lEWVBJVHVKY2hoOWJLZVlIbUFqV3Y3cnZjTjViVU5IUDM1d01RMy1aemRra2w2TkQ4LVpEeGVNN1QwaWhCVWVrTkZ1dUxlaE5HU0xiWXdCa3NhN1I1SQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -2510,7 +2517,7 @@
     "title": "Un reconocimiento a la voluntad de servicio y al esfuerzo continuado",
     "source": "Diario de Sevilla",
     "date": "2026-12-13T10:29:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3hrUXYtUTVYRlpCcm5kUXBvV0NwYjlkTVNfRXlwQ3FWbVdEaS1YSGNWMGpMRnJPZ0tnLUt6SmpCM2x0a1MzV2dNdGNwa1FJcHpVMWlzQjM5SlI3Q2NMWFpVN1B4YnVtN1FaXzhPLUhQUnVYZWRtOE1NTThfU01ncjRIWWhkOGJpcUdraVI1SkR3QV9haEZWX293ZTFkQUV4WXo5eWg1aXdOMThVMzB5SjRwdEdqTHFjc1HSAb8BQVVfeXFMT0FwcEdyRkhQMUtYc2xVd3BTdkR4X3Uzc2JSZEhmaUZYeWQyQ21hSlRsYW1BckpOYldmRHlKRE5wZklGLWhkQXhUUTBvTkN3Z0hqSWZFM05TUzlQYjZVMVo1dVdPcWFrUk05dlJFdFJrS3F5MWsxbmtvc3gyeVRucUdIT1hrOVFleVhCdE9menIwZjNHYUtISkowUXFrcmpoMzNPTmw4Z2s4MzZmZEljLU16UFFyeXJZZzhKVlNRMlU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXBwR3JGSFAxS1hzbFV3cFN2RHhfdTNzYlJkSGZpRlh5ZDJDbWFKVGxhbUFySk5iV2ZEeUpETnBmSUYtaGRBeFRRMG9OQ3dnSGpJZkUzTlNTOVBiNlUxWjV1V09xYWtSTTl2UkV0UmtLcXkxazFua29zeDJ5VG5xR0hPWGs5UWV5WEJ0T2Z6cjBmM0dhS0hKSjBRcWtyamgzM09ObDhnazgzNmZkSWMtTXpQUXJ5cllnOEpWU1EyVdIBvwFBVV95cUxPQXBwR3JGSFAxS1hzbFV3cFN2RHhfdTNzYlJkSGZpRlh5ZDJDbWFKVGxhbUFySk5iV2ZEeUpETnBmSUYtaGRBeFRRMG9OQ3dnSGpJZkUzTlNTOVBiNlUxWjV1V09xYWtSTTl2UkV0UmtLcXkxazFua29zeDJ5VG5xR0hPWGs5UWV5WEJ0T2Z6cjBmM0dhS0hKSjBRcWtyamgzM09ObDhnazgzNmZkSWMtTXpQUXJ5cllnOEpWU1EyVQ?oc=5"
    },
    {
     "kind": "ensayo",
@@ -3401,6 +3408,13 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3413,13 +3427,6 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "noticia",
@@ -3451,10 +3458,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
-    "source": "Madrid Actual",
-    "date": "2026-05-22T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
+    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
+    "source": "Gaceta Médica",
+    "date": "2024-02-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
    }
   ],
   "aemps": [
@@ -4789,7 +4796,7 @@
     "title": "Julieta respira sola tras un trasplante pulmonar exitoso en el Hospital La Paz",
     "source": "RTVE Stories",
     "date": "2026-12-11T10:20:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DdFh1NVdOblRmTzNfU1NZcEg4a1lDcDAyRjBqMnJtd0hLWWxWVnJZcDZYN0U3Wkx0M25zLU8yUzFHNUFmOVY3RFZ1dGQ3RFJFNXc5a1NHMFpmdXlqUzJvcUhZS1hmZ3VVTzV6WTI4MUs?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTWlhZUlzbzJnWmVwb3gyelpuYkNhcC0wNVJDZnlZSDVNclM1UzNyMUJDaFdlT3NfYzRfV0RmdjIzUFd4Q0NhNU44VWdoVnoyVVVBV29DMllCU3FJcHdkNi1tSGVqOUJMeVh0UUUxTnd3LVBsazBrN0YwXzduZUlnRjVXMUVBdXpOdkkwR19va3lZOFdjX213RUZSNEkySlc4SVBnQ2RzbnlueWREcEt1Vk43THF2bFlKS3BSMWNtRm5RRUdHdTZHckJCR2djaGliVm1vNTBRWE9lSWQtbkVZVGIyYWk4b0gweWJOUG5n?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5023,20 +5030,20 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "El grado de Veterinaria que viene: más prácticas tuteladas y acercamiento al mundo rural con miras a 2030",
+   "source": "Redacción Médica",
+   "date": "2026-12-13T10:10:41.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUUVGclVoeEdQR3Q5c1RZZ2ltcFNHY3VNYU5DSXY4LTdSSHo0MWVTdGhLUXRaWjhvaVc0TWdZZGFPSFRCY1lQZzJlQkJvdUhWQjZWbDhkZmgtVzZFWXJJa0E0UWZIMW5tYjBhTnZRaUtJTWlhUXg5RFhGRF9RcURZdnRfV3dsSXliYldtUmJ3eUhmWmR1bTUwY2JkYm00aEVsYlc0dnYxYW4xNnhaSzVCYTZTRUZmbDF2dDQzUEhNUzAtS09xYUpiT19fYndUMmIwbGR1UElRamM3NFJqd3ZYdWdVd3pNN210LUxxTGppZ2lSVFVDaEE?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "La IA abre nuevas vías contra el cáncer: “Buscamos actuar sobre proteínas hasta ahora inaccesibles”",
    "source": "ConSalud",
    "date": "2026-12-13T10:00:03.000Z",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeU92dlh3S0Y1aktnSEpDRWdib2JxMjdhRUNOMjN5NlNUQmxkVTI4YV94VlhwY0hwcjBPc21zUl9RbEFsUWNmcGtyeEJFWkJSQkpSekVrMHd6anEtQm8tcEVwZ3d5TEFhOU9XZGVkRzlpWXhQRFlrMTNYcGFTandGc2g4Z2VRazJ2czNWTld4aU9vWm9kaGpiSkZ0eHM4RmQ4d0xfT2pvTUV5RzlMd0JqZ2hpZEVsLVpJNmRYc2pmVVl3ZUt4Zy1QN01GX1BaMHlKM0t6QmxR?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Incapacidad temporal asociada a la menopausia: Semergen reclama criterios clínicos homogéneos para evitar desigualdades",
-   "source": "iSanidad",
-   "date": "2026-12-13T09:15:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkNsT0FUUW1HcmFzeDN3R0V4VnhGOGpmcUp0WVdyd1N1ZzZ1ek1MOHJ1TmtvWjdoUTg2REF4Qk9SejdraEdIRkZEWlFEai13OG1VbTVFckVBRU9UQ0pLc2tqbjYzUDFTa1B0R0h4Wm1WekJ2SUFIdkcxRlVzb1VoRm9EMDNuZHg2OExPR0tPSGtwWnhnZ0p1R045OFlkd0MzS1pBYjRpNTI4UnZ1VWlhVHNxLXllTHJVUFIyZVhTX3VpZnZ1aW1CdDMyQlNBQzlQZEdKVGhSZXFkeVpuLUNEeg?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5061,6 +5068,22 @@
    "date": "2026-12-13T07:07:51.000Z",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1FuTjItVXQwTEQzMm5UMEVlX24xVy1qRE1CYVo3ZHpCZzdSTGdENkZhd2xBU3I3SldXaE5zZGI2NFpsU2xBejlYeFZIZm8xNm0tdGJMZ0NrazNVVnR1VVJKWU9yNkowbm5KSWVRR3dpUE9PTm93U2xqRkpWbkdYQWYwOWhKNXVpQVlyd3MxVXRXOE9PemI4UFBPRkZVbFE?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Cirugía robótica de columna: inteligencia artificial y navegación intraoperatoria para mejorar la precisión quirúrgica",
+   "source": "iSanidad",
+   "date": "2026-12-13T07:02:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQelJjNmswOW02VmVMSWlPcEpGRWR5TENjSFZmMUtWaUhBMlZ1dnBCOElPVTI5YVdMLXBEZkFFZFVLU3BGVlZpbXhFT2lfazl6RExUc1VRY2ttTU5XdDBfRm1CeHV1U0tWVWlaZHR0blRjRTNWa2NmMm94UXptR1lEb2ZQckd1ekxkX1RtX1pkVkluUkNCekpGWmM5Y1dZNjJPRXpOSWtuT1kwN1BzSzM2MjhMZ1BXeTEwemVkem9fbVc4UDg1Qk5MWlZkakstZUxsc0ZqMURzS1otU0ZlYUtV?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Encontrar el amor dentro del hospital: así es el Tinder exclusivo para sanitarios que mide la afinidad",
+   "source": "Redacción Médica",
+   "date": "2026-12-13T04:04:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR2t2MU9GTnVibEpuSzRKaC1KbkFDX08xd3ZZcVQ0b3JVb2xXZ2FDaS1ZVVhKUkhBbmo2RVJvaGtzSzMzQlZMNVZwTVlndWkzWDJQMmpXX1J0MURzdXlMWVFWeWcxTkRMZHBBOFFocmFTNG9vb1VfbDFiSEU0d1JCMWU1SVVTRm83dkJ1dDlac2VpUWNzMm9mczJIU3cyaWthYlk0TGJHNWppT3hUdU43WVN6WEFCQ0pwNmNGeXdDT1lPVEZYdHl3ZXUtRHEwRWNTajU1YUYtR2lWQlp6MWMzQkJzTVNDRlotdU5fU003SEg3dU1qS0laMENJQdIBgAJBVV95cUxPNHI0eDFyWHJWNGZJVDVYcE41WTV5b293c0RqaFpYekpwcDNVVXdvMUlCeS1GUi1XeVBrZHlmVjZVM21GNVVMYlF5Mno4YmVOanpvTXFKNXZDSG15VExwOVlLYkJuSnpnSE83VDBBZW90dlE2eEswX056VXh4NTVaVFZTRDQteUFEWm5HeGJzdkIwbWsxSDJlVDhneV9Vd0tqeUNYR2RaZXJWMlBkY3FmZDQtby1fRkVIbENvdXR0TWpYbkRaWTdwLTBOMFdJM0FoN1FFdDY1aHFjMkJzS25CRjVkLVBMZGc2OVBZT0ppZXFXYWNKYXlUbjJzVnQ0dmFU?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5092,22 +5115,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-12T13:51:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPQ1l1enl5bEZnMkVqY0NndVE0N0NBdjQxUGhtaklKSWQtekxiUFZLeVlROFE3Z21DYlJiODQ5MVNEQkxsdjNvVFg4TGFwX2FHTm9IcVFRM0ktMnRtcHNLMjJzTkFvTjVEQ1BUUXExSnBoT1B5bkc2RHhXMURvNlplZmRXZWIzWnNoTERGUEl2WjN5U05FVU5OZm0ybWE0b2E3WHFfbzVFY1NZVU5KM0Q2U0E3aG5QYWpETVh1YUhLYmFtMFJDYnhreF9paDFycjFFZW0zUGZiZEE4OWllMUU0RGV0MFpzU1gtdC1ZTDJKWVlXOTd1Y2dDMUFialdFcG01ZmloSWdBNFJhUTdVTXJJbG9US2dzODUzdzJ1SVlvaHBNdTljSGwtQUR4MNIBsAJBVV95cUxOejFORmVKRmFVXzZ2YWVZM01OdDBxSGlyOS1fUG56cy0zUHFpM3Q0dTVJVXVkeDRCMWNvT2xTSFVmX21UQ2J2c0hNUGVVd01JNnFXZGNBWmkwYi04X1RXaVBwUGdvN1VkLUozNHYyd1M3bUk2a0Z5dGtFeEtlcmlFejRzQXk5V3ZhMUw3RU00clhYc2p2SlNFN0VOY1cydEpWeDJpX3daclV4SWo1VmNKRUlnVjloSjVJMHE3alJsc0lpMzlnZDEzVlZIYm55UTdHb1dGRk9wVXI0Q0ItdkRSN1cwNDYycFVvUWozUUN5ZFFvMGtpeWVOQjNkQlRjbnVTSmpZakV5YVpPT2MwaWw4RkpqRlk3SVgxSGZpUWNFUE5ISUgwdVV0N0l4TnFKUThM?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Ayuno intermitente, cenar tarde o dietas de ADN: la Ciencia pone a prueba los grandes mitos de la nutrición",
-   "source": "Redacción Médica",
-   "date": "2026-12-12T13:01:33.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcEtXczNfcnFLTmpCNEJEWGlLUV85Wm9QR0NVZ3ZTNTNyYWlsUFIzZHlYcXBzVlhpN1RNNjhzOTJTSVFScURXVHo4aFphQVpGTlNuSUx5bEFqMEFiVjVVWjVGcENIZ1B0ZXh3M0pZTHRpN0hYQjFHZl9vR1ZRY1ZGaW9fTmVTaEFaMjNPVEs4SGttc0VOaGd6Rms5VWZqbVE5OTlYb3daZzBaT0M2SUVOb1F0U2RzYXBRNW5mRTEwWm9iWjYzOXh4Q1g1aU1XMzRCOEtBLW9xaUEzYnBvQ2pPM2MzSU9EcnpGZzRyNTBQM1Vxd9IB9wFBVV95cUxORUFNUTNSR0pQU19ISUZIc1Z2Wmt6dGE3R05lR3JuWGctd2t6b0VTa08yYnVBdWZDYkRsb1ZoN0FFbDN5M0syZkZGTEFBOUEzMDQ4b1d4RGhHTUlDN2p4ZUVzTkl4TmRsLVlnME82QnF4VTNUN3pscEg1bnNkdkM2QVdDSzNCc2ZJcTRteDY3M3c4cUpUeU40QmZkWjlpUGgtcGY0STU3cTBTb3ktcXQwak9SbnlYMXg5UElDTmNROWMxUEtnY2NtZmxfRWlrd0E4VmJBY3V4M2tWcUliTkVvdU10aEVoSURETkR3eG5mTmNDcFhxSlYw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El CSIC y el Idibaps crean una nueva Unidad mixta en Barcelona para impulsar la investigación biomédica",
-   "source": "Redacción Médica",
-   "date": "2026-12-12T12:33:34.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQb01tQ1JVWm13eEpQZTJXTzZ5cGRxMzQ0N3kyQzNmT09tcjg3VmtDbVFWcUdZN1dfdGZ5YjBvYWxRR3RBdTdMYVo0bEcxc3ZDWDJiRXBLRmZkdE4yWXk0MF9BbFdzZFE4QzVBaVNFZ1BIY0cxbGtqRlVYclVQNE5TTmlIc2RMcHJFbTJKamxraURvOVdYejJYQ2tZdGhfWHFWclo4Rmk3WnpuZ1J0ZHplc2NZV1NpZGE5U1BYbGFidWh4bENyU3NLNlh1LUdWdzV4MXRXYVlXS1FnRkRPcUF2bGw5cU9VdGtscU1KVGctMmZWSmtJaUtBR3BUVHV1Rnp5NlNBRVo2R3hRZlMtMkdqTlFR0gGXAkFVX3lxTE5lZFdpLXZkaGdzamVCaVJWOWFrcjkzRXNXS3ZLbk41S25xWVhSOEt2ZVhSd1BTcU1Ici1WT1FUaEVzZFZzN1QxY2xUeTJoRElSY2lWX2lXR1VaNHV1NF9Zc284RWhBSlVEWEE4QmVGZ25YSUl4cmVpVTlSOExHdVc1dHVaaGxlQjRxTVNKRFI4UE1qcjhaTW9OYTZZQ29OSkpmb1I3NGRDdmtkODhKaGdCd2VkU2IydWN4UFdDSDU1N3NqUGJRTWJiMXFvSm1oclFQZnhpb0taN0h6RzQ1ZDNhQUs3MHpVR2QwVjJCdmxqeThlWk1UQUJpM2k2ZzQwXzhKczdRTjBKZERFYndwZHZJeHFnazhBNA?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5236,14 +5243,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-11T13:06:57.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUzUwQW95UEc1THNxU2lzblpZUFIwYmFvLUlaMTdORlBRTU1vRWNSZy1VOUEtNk1jbG10STBka25pc2hCLXNpQnlfek5zdWVIbkx5bkdfSVdJLVhSbUtOb0VyY1pWbW9IU3JxNTRsQVhHV3RSTENJdXFTamhMQ21KcXFEaF9wSGJ6bHU3LUVyWjM3U0M4S3o1UjNnMFlHZ0RDNFg3N0hLSWFYZVphdGs0ZkZzeE5id25EcHZDWHRtSXg?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Una sola salud frente a la gripe aviar",
-   "source": "Gaceta Médica",
-   "date": "2026-12-11T12:14:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTV9MY19kVkMwX3JfQ3dEZlo1RTZfak84V2I5aFhyWW9hZUZRNk1QZzJnUjQ3OFMwX2UtLTE1aEJraUVHQ3NtNUNUalE3WXNySHRyc1NtREk1SFhjRVExR25aRVByVnA4NXFmcVVCaDB5ekpqMlFHWVptQjg3YnF3a3lUNlV0dw?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
