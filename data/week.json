@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T06:08:14.362Z",
+ "generated": "2026-12-13T06:56:45.893Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -255,6 +255,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Development and optimization of a porcine endotoxemia model for pediatric extracorporeal blood purification research.",
+    "source": "Animal Model Exp Med",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1002/ame2.70335"
+   },
+   {
+    "kind": "publicacion",
     "title": "Conclusions from the update in Paediatric Intensive Care series: Doing things differently for patients who are different.",
     "source": "Med Intensiva (Engl Ed)",
     "date": "2026-12-11",
@@ -336,13 +343,6 @@
     "source": "JNCI Cancer Spectr",
     "date": "2026-12-09",
     "url": "https://doi.org/10.1093/jncics/pkag140"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Establishing a Reference Framework for Outcomes After Machine-Preserved Liver Transplantation in Europe",
-    "source": "ClinicalTrials.gov · NCT07585890 · recruiting",
-    "date": "2026-12-09",
-    "url": "https://clinicaltrials.gov/study/NCT07585890"
    }
   ],
   "rycajal": [
@@ -461,6 +461,13 @@
   ],
   "clinico": [
    {
+    "kind": "publicacion",
+    "title": "Generation of Synthetic Surgical Cohorts From Published Aggregate Data Using a Large Language Model: A Preliminary Study.",
+    "source": "Surg Innov",
+    "date": "2026-12-12",
+    "url": "https://doi.org/10.1177/15533506261517474"
+   },
+   {
     "kind": "noticia",
     "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
     "source": "Comunidad de Madrid |",
@@ -564,13 +571,6 @@
     "source": "todoalicante.es",
     "date": "2026-12-08T13:12:36.000Z",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTY4b2Z5MGFLMElUd1J6ZG1ZZDQ5TGotcEIyOUtNekx4Y1VJZUZMTXhLOXpfRFJ3c2lPOXdLcVV0bDlock03bmV4Q0E2cTNGSVdfeVMwcTVVN2xKN2lDcVVuVk41M1FWS0NzaGp4N2hhWUVycEFwMGktcEVUMXR6NGZ1aXh2SWxfRTVzTU5nc9IBjwFBVV95cUxPaTY4b2Z5MGFLMElUd1J6ZG1ZZDQ5TGotcEIyOUtNekx4Y1VJZUZMTXhLOXpfRFJ3c2lPOXdLcVV0bDlock03bmV4Q0E2cTNGSVdfeVMwcTVVN2xKN2lDcVVuVk41M1FWS0NzaGp4N2hhWUVycEFwMGktcEVUMXR6NGZ1aXh2SWxfRTVzTU5ncw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Un hombre agrede a una mujer y a su hijo de 9 años con un arma blanca en una vivienda de Leganés",
-    "source": "El Correo",
-    "date": "2026-12-08T13:10:17.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUWE0TE9xUlVkdVVyRUtoajRfYjF5dXZrdnIzbjBqWlBOaDNNTXF2d3F6SmFPQm1vNWozR0JUWEs5elppelZlaE9JeEJkOVhmalVobUVfV2xTTjBDb250Q0NwZk9IbEkzVHlXQm9Hdl93aVdHUVdJbnpqTWg0MHVhNDZUc0ExTWowcjhfclFJbzZQWU5XRi14SklsZ3J1Y2dhbUwwN1JUc9IBpwFBVV95cUxNUWE0TE9xUlVkdVVyRUtoajRfYjF5dXZrdnIzbjBqWlBOaDNNTXF2d3F6SmFPQm1vNWozR0JUWEs5elppelZlaE9JeEJkOVhmalVobUVfV2xTTjBDb250Q0NwZk9IbEkzVHlXQm9Hdl93aVdHUVdJbnpqTWg0MHVhNDZUc0ExTWowcjhfclFJbzZQWU5XRi14SklsZ3J1Y2dhbUwwN1JUcw?oc=5"
    }
   ],
   "fjd": [
@@ -2563,6 +2563,13 @@
   ],
   "sanofi": [
    {
+    "kind": "publicacion",
+    "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration.",
+    "source": "Nucleic Acids Res",
+    "date": "2026-12-12",
+    "url": "https://doi.org/10.1093/nar/gkag1161"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Evaluate the Efficacy and Safety of Frexalimab, Brivekimig, or Rilzabrutinib in Participants Aged 16 to 75 Years With Primary Focal Segmental Glomerulosclerosis or Minimal Change Disease",
     "source": "ClinicalTrials.gov · NCT06500702 · recruiting",
@@ -3059,13 +3066,6 @@
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcFlnLURfLTNhb2pxX0RjOHJGSGpTT0hTS01CakZHT1o2enB5NDJRRVgtVDFnT2MxRm5WVTdPUEttMExxMXk0ejZ2MDd0a1Bfa1NTT2ozT2NtZTRqZkFnYVFEUlBnbHJOWkxQUUdmRmNwZ2NTOXBxSE5CUGhXZlpfREh3bjYtTEdxblVpODB4azExbTBxei1BR1dXNHFqZTdVanpHTW9xNlhHeDVnN1ROcjZmTjViVE1HRjQzQl85STU1YVlUaC13dXp3V053RlZOV0JVUHFjVjY5WndEZUE3MVp5c21TS2V3NHI40gHwAUFVX3lxTFBmek9CQUd4MEFrX1E5dzdINHVwblA4S3pPSUx4Z3h5dXBfMGNleFhpRld0NUFuTEdWdkZzSm5vcG43VXlwcXptcWxEVUlVclp0QkxxcVlPQ25sZzVrVENkbjhfdWFfalFWM3U0NXhSWWo4TnUyZEFrbWFOdGVLaHBWTUdVbTlSb0pfUl9OWVdUX3hFX205bk5Gbjl2VzJBSHFNSEt3N0xzbERxSXEyVHA5MHotZ0hDVTlRc01Kc1E0eTRHZGFtdjItVUFtbUNjR0VZWDhEQ2NtS3ZEbWRaa3JrTzVJRXZQV2JnUkJsVzNyYQ?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El CSIC financia dos proyectos contra el cáncer con 400.000 euros gracias al legado de una ciudadana",
-    "source": "Demócrata",
-    "date": "2026-12-01T15:39:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUDliTnBXd0VHMUJsbTZhRVRXc2tWWEpWRThRSzZIdlhUWjdtVW5mQ3RGQ0JUR3VjMlItaEs2QXRVMlMybHlNeU1sczg5VHp2VU5LUVVLbTBoMmd0SDA5d25QaDdzU3dKLWZUSXh4U3ZzMDNfZWYtOVI3SElDcFpBMFhsYjJ4TkZITEJwWFhsd21SNjZ4eU9ZanNfUG0wWV9udXA1RUxIUzRDN2xsSzEyVzB3R2wzeEo3Y3NjVnVPRTlPVDUwWWRCUFJ5bTNPSVXSAdQBQVVfeXFMUGh4RFJXbDg0V1FrMkZtM1Y2bFNBMlBvcHhPb0V0bVVadmhadVRTQnlxZW1wREtOZDdzamFiZXNici1WQ0hDdkJVcm1MUS10WjcwX2JOWHJUbkl2V2JMRnJ1YWxyMUNtYWNsdVkzSTVYNWdYb3NOLTJ3amluWVpObnpWSnNDZld2c01CUUpXSHNSdXhTQzRRaUg3OWRMSjd6QlpaZHpubEMwNWlLZWZBaGg5T0tnTG1kbnpndVk4enhiUkZuQkF2YUthcDY4dUNlbEhNUDg?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
     "source": "Infobae",
@@ -3078,6 +3078,13 @@
     "source": "COPE",
     "date": "2026-11-24T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSWF1dE1mOFBIdW4wQ2stRnlyZXV6M1JBaWRpZVJHT0huTXJ5NFB4a3pzYlJCQjdwMm12eHdkOUdaSGtmd2U5Z1dHdEwxWjBCbEN6WGZhSEczQ3I1U3UycGZrZXBWS3gtZ0RhR1dmZjRuczVOTnpqUmV3TnNuSlU4VUpCMzBlUGl5MmRvRzQzR3BGZU1xc0VzQi1iSk5ZR1NRRHYycGpjYktMYlRob0VNeUdHZTFFM2UwVkFkSl9yWE82U3piclZTV0hGTW8yY2R4YkI0cVljQ3FEQ1hscndpX1JkalNQMGQ0cmZ4RnBnRjh1Wll3QjJRZk43cEFTSVFEMGdHNGl5LWphYzFKcFFjMnVHMkhNZFFsMk9QTVFCUGtQVkJaOEZPQkNiSFVmWmo4cmRCNVQyUlozaEc3Wk1wSWYyTl96ZWVxZy05T0N6cWJ6Q3dwVTBUbFdlR2psY29WQWRLNlhEWXU0c1FUai1IVFRqOWFxQdIB-wJBVV95cUxQak5Od2IySWZtampvY2d2dVJNWFR4anpDUmx2Qnk3bzBwYkxRdEJGWE5vT2NBWXBVak9iRi16TFlpWTI5eEdoYUV0bzljSDQ0RkFSSGVpQ2N1UmVwdkFHVEs4aUZfT05CMmpTb1ZSbGxuZ3JHclZxckFGa282TTZqTk9MUmdORnFwWUUtTnFSaXU5TWV3T3NzUDNsM1FmWm5TdFVwM2pRYmF4R1pLeUhybElVOXFmQjZBN01OVHRhZmF5Y1NBdXVoUGJud0hiTWpLbXdRanFDcUJyS19GN1ppZWlPcVBNREcyNGE4cHUtMVUzcVA1UzF1ODMzWWxUV0ctNWNuMWJXcWRjdzgyTkotbS10V0JYTzlZN3pKeUJGRlhaT1hqOE9mQmlncUwwVlhRMTM1OG55Q3ZFMXZLMWlPQ29zTzdZSktkRjdmR3VLZUc5d1NnZXZPNXhmcnItQXB3elM0WEtOeDE0QVNyRWItekJ2STMzdFJQUjhV?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Esperanza Medina (ICMAB-CSIC): “Hay tantos tipos de cáncer como personas”",
+    "source": "Innovaspain",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjFOb0VDVXdyR1ZVSnJiQ0Y2V2Qtck9YSmk0UHhrRWl0aVhtQ1FmWkhwM3dMZWs5WGV0UjNNN0RDXy1RamZUUllTcmVNSFZtWjVfSklWenZEbENYQWNNM1MxZzk3YXJCNHRBczRRZDJCejA3NlhrcEFfeFFYQTFXQk1XUHVaX0lVV1lnWGlGSHRQX2JXbnozSHJLT3MwMlFIOTJoWA?oc=5"
    }
   ],
   "sanidad": [
@@ -3367,6 +3374,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
+    "source": "Madridiario",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3374,10 +3388,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+    "title": "Hacia una sanidad madrileña más digital y moderna",
+    "source": "Madrid es Noticia",
+    "date": "2026-10-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3399,13 +3413,6 @@
     "source": "Telemadrid",
     "date": "2026-07-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
-    "source": "Madrid Actual",
-    "date": "2026-05-22T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3683,6 +3690,20 @@
   "ucm": [
    {
     "kind": "publicacion",
+    "title": "Generation of Synthetic Surgical Cohorts From Published Aggregate Data Using a Large Language Model: A Preliminary Study.",
+    "source": "Surg Innov",
+    "date": "2026-12-12",
+    "url": "https://doi.org/10.1177/15533506261517474"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Electromechanical dynamics and myogenic responses in cerebral smooth muscle cells and capillary pericytes.",
+    "source": "J Physiol",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1113/jp291687"
+   },
+   {
+    "kind": "publicacion",
     "title": "Efficient generation of human oligodendrocyte grafts that restore myelin in adult human brain tissue.",
     "source": "NPJ Regen Med",
     "date": "2026-12-11",
@@ -3778,20 +3799,6 @@
     "source": "Universidad de Chile",
     "date": "2026-12-09T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVRfV3ZDVkdjWGhNNkVhb2tJMkY5czJMYUFKbEFIRWRXQU5GQTk4NTFrY0xmMFRLLTVxQUNpWExrSWVZSUNUaDhUOEtQTzYyYzFhczA5QmhhMW9OU1J5eGJCUkNkS3pHbjd2bWM4emo0X1J5TUlTYWtnanRCNU0wcnVvb0Y?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Este viernes se celebra la XIII Jornada de Excelencia e Innovación en Psicología, centrada en la pobreza y la exclusión social",
-    "source": "https://www.infocop.es/",
-    "date": "2026-12-09T06:20:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU0VfMUExN05pT2VhdHQxWUQxS0ZiV1dGb2lsNGZFNWI4ZTJyY1FFSlE2RmFoakxDTmp2bGhHeVViVnVBSngwWGI0U0lzOVRTdjdLQ0N1RS1lTkNIak5hemdnRTZIWW15UFpVVTFIdDdqNV9CajRrWmE4dVJUOUt5VXc4TTBNS3hORDBmYmtveTZrNlFPNjljdzkyWGdpTkhBVWNZeEFwNEVneEtSeUp6bTdIMElic28yTG4yZE0wU3FxMzE3VTZxeDR4ZUo0VHBwM0N0WnptdkltT1lHVkZZV0hSQQ?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Refining risk in multiple myeloma: Integration of the consensus genomic system and conventional risk models.",
-    "source": "Leukemia",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1038/s41375-026-03201-z"
    }
   ],
   "uam": [
@@ -4336,18 +4343,18 @@
     "url": "https://doi.org/10.1371/journal.pone.0364153"
    },
    {
-    "kind": "noticia",
-    "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
-    "source": "La Crónica de Guadalajara",
-    "date": "2026-12-04T06:17:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHNER05zRkttdW9qcmF4QTJiTTY4bkFkZzZOeEJZVEd2YVEydVktYmI3WV9CLUJ2V2N1UFM4UVowWkU3eXZ1T0NjYXZtWThOcDZ5RFA3N1R1dmVfU0ozVjhDY1pVNmZ1QnhwMlRQbXpCeWt1cjNyMGk4b1dVQzNYZUFuS0NOODU4dG9MUktYRTU1bmdkRUxB?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
     "source": "elDiario.es",
     "date": "2026-11-27T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-26T15:09:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
    }
   ],
   "elpais": [
@@ -5145,14 +5152,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La UE registra un aumento de las principales zoonosis en los últimos cinco años y más muertes por brotes alimentarios en 2025",
-   "source": "Gaceta Médica",
-   "date": "2026-12-11T10:37:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGxYVS1mRElsSml2d2VxVHhXWmtjblhRVjhKRTJFMzhHbmN2NWVSQ01QMzJaRGhZZy1GZmN6ckQ4QjJ0R3BMektTdmdJdUQzZVZ1WEpua19SX3lnblRVOWs0VHczRWkzTERjQ3lsdTc2Rmk4Tl80VjFXd282eFQwNTZRV09uV1N1TmwzSFBod3ZCbU1VX2FlcTFlenNoMVJOLWk1SF9vX2lXQWRrOW5JemJsakh1N0F2QXZSVjFn?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Un hombre estéril desde niño consigue producir espermatozoides gracias al primer trasplante autólogo de tejido testicular",
    "source": "ConSalud",
    "date": "2026-12-11T10:34:20.000Z",
@@ -5197,6 +5196,14 @@
    "source": "Gaceta Médica",
    "date": "2026-12-11T09:26:20.000Z",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXhuWXl5WjIzeUtjNm9pc2V3ZnVNUnlZbDRHU2lramR2VThqUnltb1RySC1OVDAtRjA1YlJIYkxHa0NDMXRvMXBjWmVXVURteVdtbENQYjFILW5SYjBRTVBIc2E0cGl4VVI4N3ZveU5RSjBtN1NGUzQ3dTdyaGduUEJjSmQwWE1vYkRob2ZGM05CRENRVDdvdGRqc0VFMWFVU3NmX2Z2bG5KM2VPam9JSHA1bw?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Primer consenso internacional para sentar las bases del abordaje del carcinoma ampular",
+   "source": "Gaceta Médica",
+   "date": "2026-12-11T07:55:58.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYS1tY0p6NWRRMmhmTkE1TGVsZGZXdXNJSWluVTIyc1c1WjFFWkh3bV9Hd0RxVFBXaWhYSi0xQTc1NVJteVVIQlFVN0ZpdG15TkoxVVdPdmttOV90NWJMeG8xdWtlVWpUWDNZOGFRS0t3ekNuR1ZmZE5UUVY0T09STjlJTXk5ckt0bVZsNDNvUW00Y0JJZ3BTN01sS0gtaEV1b0k1WnVhNU5weDROb0E?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
