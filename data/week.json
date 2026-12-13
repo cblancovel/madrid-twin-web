@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:55:04.929Z",
+ "generated": "2026-12-13T20:19:56.451Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -82,6 +82,13 @@
     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdXh1NjVkZWJWcS1mQmltSmtmQzBsOG1yQXBlNHlabXdwZ1Uyc3A3ZEdjTVFBM0pEQ3NWY1NGT1NLWEdtYk4zbGt5RUNRVzRDV09sdjZ6WGwzSWItVFR1ZG5Kc3RBWlN3MTRqaHlJWnBXMk1PRjJGNUZRR25wQ2RPalZGRnpjdDZKMUNIR3NNQjIzTE0wZVg4WVpwaHBEVF9DbjFZVnB0clpZR2VremhQQWgtbVFjbEpvUDFYZkFWLUxVYnVPZjJlWVdqTXE4WTk2NUE5dW4wVUNXWWRPc3VTalBHSVllaFd0UmhoWFBmZlZLbDVTLXcyZHJWU1RHcG9Ja3VRM1VicFJFd1dZeFVpMdIBkAJBVV95cUxNNTNpMTZhSVFPeVBNbzFmaktjOEFnR2x6ZmhJWXhhN2ZDT2RXQ1pxQk9JVUhvVmszVUVDV2dLUUFMbGpRbDEzSkh6Y3N0cVNKWFY1ZDViNWZ3WjJ6aHF5X21CM2NiQjlUVHdCeGQzVUVTanYxWEJKQnlpY0NPOHdGYjcxSFVkUXZ0am9EVmVCVHZ1RkZJLUV3MjdWMjE3LTF3SkczQ2xaYjNaNldRVm5WZk9pUGlyeEFMLVdBSDFjaGwxcEpwTUZ0MG1jVHljaThVNDlSUEdmMURMQ1Jodzg1cU5PNFhLRDhNejVIZ2Q1T1pQQkR3SmlJN2ZiX3c0UjNXaDY4TEN2WmNlMl9iSU1ZTw?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Observatory II on the management of dyslipidemia in Spain: methodological design and action proposals.",
+    "source": "Clin Investig Arterioscler",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1016/j.arteri.2026.500988"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of Disitamab Vedotin in Adults With HER2 Expressing Advanced Breast Cancer",
     "source": "ClinicalTrials.gov · NCT06966453 · active not recruiting",
@@ -94,13 +101,6 @@
     "source": "ClinicalTrials.gov · NCT06073821 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT06073821"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Observatory II on the management of dyslipidemia in Spain: methodological design and action proposals.",
-    "source": "Clin Investig Arterioscler",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.1016/j.arteri.2026.500988"
    },
    {
     "kind": "noticia",
@@ -140,20 +140,6 @@
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOanBjZlgyQjNSUlBDLW15X3lYMDFnQmEwNVNOQWx3N3UwWGNROHpLM20zVXkwTHBLdmxldmNJU0d3enotRE5heTc0YTBZOEVPeXJMV293RTZsZHlPWW5rNEV5R0RmR09KMkJIbnE2V3RSTEFfYjRDUlZldEVQbEJhVkVybWFyb3FCZGdRV0lVdjlVcDIzd0xRTUp2RVJsQUZvS1V5OVNOaEx4UnpwNzVlMXp3ODRVZU8wZjNzSzBlWWUyUUxLU1Mwa0Zvbkt6UVV0eklSRQ?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Symbiotic-Lung-10: A Study to Learn About PF-08634404 Alone or in Combination in Early-stage or Locally Advanced NSCLC",
-    "source": "ClinicalTrials.gov · NCT07489066 · recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT07489066"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Anti-CEACAM5 ADC M9140 in Advanced Solid Tumors (PROCEADE-CRC-01)",
-    "source": "ClinicalTrials.gov · NCT05464030 · active not recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT05464030"
-   },
-   {
     "kind": "publicacion",
     "title": "First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.",
     "source": "J Thorac Oncol",
@@ -166,6 +152,20 @@
     "source": "Curr Probl Cardiol",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1016/j.cpcardiol.2026.103530"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Symbiotic-Lung-10: A Study to Learn About PF-08634404 Alone or in Combination in Early-stage or Locally Advanced NSCLC",
+    "source": "ClinicalTrials.gov · NCT07489066 · recruiting",
+    "date": "2026-12-11",
+    "url": "https://clinicaltrials.gov/study/NCT07489066"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Anti-CEACAM5 ADC M9140 in Advanced Solid Tumors (PROCEADE-CRC-01)",
+    "source": "ClinicalTrials.gov · NCT05464030 · active not recruiting",
+    "date": "2026-12-11",
+    "url": "https://clinicaltrials.gov/study/NCT05464030"
    },
    {
     "kind": "noticia",
@@ -3443,6 +3443,13 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3455,13 +3462,6 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3901,6 +3901,13 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT0ZwR05ReW5VaDF0cWdSXzlkNk9Xdnd1NFJqMG1Vdk5BNExTbU9sazlheXhabDNxczlmemdmbU5hSlVfR3ViaWxSSGdkejVXM1ZGMjBIcDVUdFhVejFPMXk2TFVFRVJndEg5YmRHX1ZabXBYOVRycTA0WWN1S3ZYMEJ0YUY0MDJyUS1rbkx1RzQ3enQyWU5icGFuNVI3bVBLQk5iVkcyMEVWZVJ1RzIxU2RhdUhnNGxBekwyWUdDNlhlbGptMWpPQkdrbWZINTJlUUhGbXltQ2lXY2NURG5Xa3hKaTlmTElmbG5RVW8zQjJ1UQ?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "Paula Delgado De Santos, la investigadora de Telefónica que enseña al móvil a reconocerte por cómo te mueves",
+    "source": "Blogthinkbig.com",
+    "date": "2026-12-11T08:44:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDRyVEFsM05Dc2o3SXZ4dzRFSnBYUGtsOXRPTjEtY0hWWjI5NEJlaGJuZnVQTTl6WXBlZC13ZDU1NW54TnA4bWpLS09EVWlFZ3FKNVM0d0lmMHZQUlV3d3pIZnZnLXh4ZXROcjlIUWlSamVsdHU4NnkteGFpbGFNcHptS3hHSlMxLXYxVnJZSTUwaS0tRFVBRS1mREYzWUFra3BFQTdCQlNPVUZ2U2JYbjBocWNvLTdKTHp5Q3pFQ0lZMGd2Qld0U2MxNFQ?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Conclusions from the update in Paediatric Intensive Care series: Doing things differently for patients who are different.",
     "source": "Med Intensiva (Engl Ed)",
@@ -3920,13 +3927,6 @@
     "source": "Pontificia Universidad Católica de Chile",
     "date": "2026-12-10T21:13:41.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkhWMTdXZnlMYVdzUmhoZ0dOanZodGN1aDRqMVNCZU5pcVBVTzgtZkVYVm42bW0tZEV2VnhzQzZFNkFFUTlkN2VKNGZoa1laOEpXcUNyd2h6YlQyRHJDSm1tUkp5V055dmJVTW5INlRQZ3JaWDFkWnZDQ0RjTnVrRW80Yw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Paula Delgado De Santos, la investigadora de Telefónica que enseña al móvil a reconocerte por cómo te mueves",
-    "source": "Blogthinkbig.com",
-    "date": "2026-12-10T18:50:36.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDRyVEFsM05Dc2o3SXZ4dzRFSnBYUGtsOXRPTjEtY0hWWjI5NEJlaGJuZnVQTTl6WXBlZC13ZDU1NW54TnA4bWpLS09EVWlFZ3FKNVM0d0lmMHZQUlV3d3pIZnZnLXh4ZXROcjlIUWlSamVsdHU4NnkteGFpbGFNcHptS3hHSlMxLXYxVnJZSTUwaS0tRFVBRS1mREYzWUFra3BFQTdCQlNPVUZ2U2JYbjBocWNvLTdKTHp5Q3pFQ0lZMGd2Qld0U2MxNFQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5152,18 +5152,18 @@
   },
   {
    "kind": "noticia",
-   "title": "Noticias breves. 13 de diciembre de 2026",
+   "title": "Una técnica de trasplante capilar permite implantar pelo largo a mujeres sin rasurar la zona receptora",
    "source": "iSanidad",
-   "date": "2026-12-13T08:24:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HemZiZWExWV9zSElqVWNBWE9lN0M2dDFOLTY1azhia3MtTG96MGhLQTg5ZmxjeTI3am00aFlUUlo2N2x5ZmZvTFN0MXNiRFRaME93QTRqb3BFVGdxTGU1ZmRmZVIwZzhxWnR4YlRDcUhsTXV3bzgw?oc=5",
+   "date": "2026-12-13T08:28:07.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHM2dVUyUURIMnJma21SbFN1Qll3N2gwUVZwd1RHb3J6Qi1rY1NUWFZCLTZ0clJrUFYzcUhxb2NIRlhYb3JrSnRkd3didWNRc2NBb0xHdHdOTUlKZFJZbjZPVzgwQVdJRnFlaTJTOE8xSGpCcDBZZ0ZSVTRUT3Z0N1JYa1k2aVlCUWFPQ2hheGI2TzZ1MGcwTFE0bHhza212bG5DY2NiOGZyRDNmNThNNzlGWlBUWkJhc0dB?oc=5",
    "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
-   "title": "El 39% de los pacientes de diabetes tipo 2 prefieren una única administración semanal de insulina basal",
+   "title": "Noticias breves. 13 de diciembre de 2026",
    "source": "iSanidad",
-   "date": "2026-12-13T08:23:05.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdlhNQ2MzY0lyYnlKR0s3dWYyNVNXRGl4Vm5YQ1Q5UDZ6enA0cWhXMndxTmtNV2pkSndHUEJtUk1zdjZLdXkyMjRudGJCRTlyNWpIWDlfanV4aVBWdl9ZUHhkRF9tM3dibktLOGYwYU5CWGhWMnRyRFgwRFBfcHd4dHVyNVZ0WklXSUVTOHZOWi05elRZcEdHVmJKUHVLaHo1V0dCUEdIZF9Dc1hCV2lkemozcmY0S0NqQlpOT3RRWF9sbS1yMjVpbEVzbw?oc=5",
+   "date": "2026-12-13T08:24:06.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HemZiZWExWV9zSElqVWNBWE9lN0M2dDFOLTY1azhia3MtTG96MGhLQTg5ZmxjeTI3am00aFlUUlo2N2x5ZmZvTFN0MXNiRFRaME93QTRqb3BFVGdxTGU1ZmRmZVIwZzhxWnR4YlRDcUhsTXV3bzgw?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5188,14 +5188,6 @@
    "source": "iSanidad",
    "date": "2026-12-13T07:02:48.000Z",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQelJjNmswOW02VmVMSWlPcEpGRWR5TENjSFZmMUtWaUhBMlZ1dnBCOElPVTI5YVdMLXBEZkFFZFVLU3BGVlZpbXhFT2lfazl6RExUc1VRY2ttTU5XdDBfRm1CeHV1U0tWVWlaZHR0blRjRTNWa2NmMm94UXptR1lEb2ZQckd1ekxkX1RtX1pkVkluUkNCekpGWmM5Y1dZNjJPRXpOSWtuT1kwN1BzSzM2MjhMZ1BXeTEwemVkem9fbVc4UDg1Qk5MWlZkakstZUxsc0ZqMURzS1otU0ZlYUtV?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Las periferias de los derechos: cuando la salud y los apoyos no llegan a todos",
-   "source": "iSanidad",
-   "date": "2026-12-13T06:52:50.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnVyZjRtdk8wdWZFTFk5blV1T3A3amlRdEdZOGt1eDNqc3hTS1Q4RHFRM0Y3bGNPalQ1MEJ1Szl4c1R4RUNwMnV2c2Rsejd2X0lwcE5sZTl5bWFWYjdIUGl5bWNHNDlNUWlBQ19wOEFoTnJfaVl3WXZqeWthcXZiRld3SjFsczNzM2w1YnhzblMwbkttVEhtM0tJdVp2WGMteGY4aEpoRHhZUQ?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5269,6 +5261,14 @@
    "date": "2026-12-11T21:30:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3EzM2pKbzBSVGs0NVVGN1cxR3RxY3VhMmtQSXdJZVpUWGdseUhKbUxXMWs1QzF3V2tUa2piTVliM21mbFhfQW54WUFWNjNMNGw0WmhDWk1RYU1aSGVHdWUtOGZXZzZYVzZlc25YYTRhNkNsZE9UZi1qTW1yclBYTHNhbFZxS2JfcGVqS2V3czJzbUc1RWFjakQ2MXpBeVFnaUVxSUdnZF82MHdQS1Y2SEZDTTZyY3dqNG40SG5CdkZ0Sm41ZEFqSVRicjlrWmJkSnRZMEQ1UWh5aU5DVU5EZHl2ZkV4VHhHcl9ScU9n?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "ASP archivos - Página 209 de 4156",
+   "source": "iSanidad",
+   "date": "2018-01-10T23:37:43.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41OW1xV3VDTVE4SHRodm5NRTZxUG1Pa2Q2N0NtSTVMbGVIc0cxN09xVi1xS2dMNlZYSExlbTVoVGpLc0xHSU5QUGI3X1RLVnEtZjFSaFE5cWc?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
