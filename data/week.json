@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:03:20.995Z",
+ "generated": "2026-12-13T15:51:50.666Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -804,13 +804,6 @@
   "princesa": [
    {
     "kind": "noticia",
-    "title": "Los hospitales 12 de Octubre, Fuenfría, Puerta de Hierro y Santa Cristina competirán por el X premio Estrella Princesa de la Comunidad de Madrid",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-13T12:02:07.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbkQ4d0V3dldBZ1VtM3NzY2p0T2ZWUFdkRjlYZFdKNE9CSzQ2QzZDUURXMnVBcUc2X2thczBiT3ZlLWVibE1NQ2Z2UzRydFU4NFgtakRYblVWNjdXWkxESlh3eWdxZzk3bDlwTklqUDVPeTZnMHdoT0V6Z29feExNMGtGNVRHTWtxNzhJS29vdXpWV00tZlV3QkxCUUlJLU5FOThlRWRRN2tub2dKSmtfZEpnYUJJak5nVXB3RFJqZlE5T2tULW9oQXItZmV0SFlScjdHOU14YWVaZ2Y3VzNrSG42R2gyQ3NDc204ODlR?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Cuatro hospitales compiten por el premio Estrella Princesa",
     "source": "Madrid Actual",
     "date": "2026-12-13T11:30:02.000Z",
@@ -829,6 +822,13 @@
     "source": "La Razón",
     "date": "2026-12-13T09:56:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOejdZYW1zbHRCc1NnUlpRcFo5eDNBYUh0SV9vX1cwb2h1bk00Mi1aSzJKdzNUaklycE54OEROanlxR2ZjdHBlYWhGY3ZPczlpMTU2NmJSZk04Q19DSWlFUk1lMEdWbjRDRUUyMUlVTkdaUUU5cjVJUlFLV0VSLVNKbzVacEpTLVNNSGFNMEpIX2h3M05PeU0wdGIxNDVxLUFCTzlhQm1NTy1EYThUY2NEXzJyd2FOcFZzWlJEWE0xV3NKWVRzeDE5aG1zLVhUUk03Z3Myc015Qk0yUXRBb09POEFnaW9PTXozdU1mc2UybFNTM280NzM1SDc2TWZHTjhCZFHSAZYCQVVfeXFMUFNPZTYyRnNJMjhqZXRsbVo5TXhhZ3JNdGtRUmJEd1k5dUJhQS1qRlE1UEk4LWpVbGIzTkVNU3ZCcy1Va2Q3X3hxckRKVFg3QklpdFpMbk5LY1Y2ZU9fRmNoOU1Jak1mSmd3RnpMaW45YnF1a3FOZ2Jrb3Ewa1BZYVJnanprNlRpRmlHYnVoamVIYTJ1UHF5MkQ2bnVidk5xZk80WF90TGpCSDJMa2I3LTNPcHRiT2pyTEo4MENoZjhEd0FiVWNheVhxTFZESlMyenVWem1hX2FQcnVobVJDTDdFZF81THh1aVpyd3VUcjNzWDZIUUF2clBMcDczTmVFZVNZMDZpS3BKSkFhb1pUOFdXTE5vQUE?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Los hospitales 12 de Octubre, Fuenfría, Puerta de Hierro y Santa Cristina competirán por el X premio Estrella Princesa de la Comunidad de Madrid",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-13T09:38:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWjI4dllDa0tLREd5ald5ZEt2TGE2QnBfUldfZnk0SXIyOXV6ZTRjRGNuUGdSYkxVanFzWm5HcVY3LUhlbEF4UWdGXzJGTzhvYVVwc3RSSnVqTGhraFZ6Y0VJLUxLeDV0WUZZVkVEdVBUV1U0OThVQjJmMGdsbEhuR3ZmdUpERV85TTY4RTl6Ty1DNDRwajQtTHFYX2dqRTVfWm5UWllfQUhucWFSQnF5eG96UUZSQUdfX0Z6V3Fybm1WSmUtbGVaa1V4ZzBQOTRiNWxHMUpZVEIzbi1DVXZlVXVmOUk5YkpwWmdGOHE1LXM3YUxlYVE?oc=5"
    },
    {
     "kind": "ensayo",
@@ -3436,6 +3436,13 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3448,13 +3455,6 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "noticia",
@@ -3486,10 +3486,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
-    "source": "Madrid Actual",
-    "date": "2026-05-22T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
+    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
+    "source": "Gaceta Médica",
+    "date": "2024-02-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
    }
   ],
   "aemps": [
