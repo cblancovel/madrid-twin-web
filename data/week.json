@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T04:30:52.882Z",
+ "generated": "2026-12-13T05:19:30.558Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -3346,13 +3346,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3360,10 +3353,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3385,6 +3378,13 @@
     "source": "Telemadrid",
     "date": "2026-07-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
+    "source": "Madrid Actual",
+    "date": "2026-05-22T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3442,7 +3442,7 @@
     "title": "La AEMPS presenta los resultados de CHESSMEN para abordar la falta de medicamentos en Europa",
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkVBWjZwcFBKZkNWR05yMHFrT2xPR0xsRjRYdENCQVpIR0UxcVBRMmZUMGloWlRtbGhueF93UWY3MWN4dU1jV25HVlVKZngySU42WXhZeUMzLU5hSUJ4OGVCaXhPMWM1eTdDQmg5aUExZ0o4RGRaMzBNWVROMEU4TThlczBKZ2JhelpaNThFdjFVMHp4YTNGY3VsMWxLU3VBRkVlaFZTclVScjM0Smc2WVBqdEVJT0FmOUdaSGlOSVFfVThpT0ZKV2ZB0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4996,14 +4996,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Ultraprocesados y salud infantil: “Hay que ampliar la visión de la alimentación en la prevención de Pediatría a Primaria”",
-   "source": "consalud.es",
-   "date": "2026-12-11T21:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3EzM2pKbzBSVGs0NVVGN1cxR3RxY3VhMmtQSXdJZVpUWGdseUhKbUxXMWs1QzF3V2tUa2piTVliM21mbFhfQW54WUFWNjNMNGw0WmhDWk1RYU1aSGVHdWUtOGZXZzZYVzZlc25YYTRhNkNsZE9UZi1qTW1yclBYTHNhbFZxS2JfcGVqS2V3czJzbUc1RWFjakQ2MXpBeVFnaUVxSUdnZF82MHdQS1Y2SEZDTTZyY3dqNG40SG5CdkZ0Sm41ZEFqSVRicjlrWmJkSnRZMEQ1UWh5aU5DVU5EZHl2ZkV4VHhHcl9ScU9n?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "La Paz realiza con éxito un trasplante bipulmonar con el donante en asistolia y receptor más jóvenes del mundo",
    "source": "iSanidad",
    "date": "2026-12-11T19:13:24.000Z",
@@ -5076,14 +5068,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Una bebé de menos de seis meses y sin evidencia en literatura científica: así ha sido el histórico trasplante bipulmonar de La Paz",
-   "source": "ConSalud",
-   "date": "2026-12-11T13:19:22.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc0drc016THpRRHRpMkJVbU5yNjZ6SG15aFByUkxGWmpJMEFRNzZTNWJTNXp5dV9WRFpvMGczYmhBa1N3M0VvcGtrN2JJSTlISWZHN0p6SE16TEhSTUt6bmxoZUhHR2lGV3pzYlZ0TXVJZm1udF84NVZaY1RwZjVva0tZTUJncFRGd2VMWUtxSXNOU1JzeGE4NUFfbFc4dFBhVTg5c0g3N1FDbzhJYURORVRHTmN4anpYVGY4MEtlZ2tkQTBQRXNBNXJFcW5CcWwwalJjQTZOUmUxSjlGSGFCd3NNcURkVlA5NWhlUEhZaGo0aDY2RjBpWXVrRWY?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "especialistas extracomunitarios Archives",
    "source": "Gaceta Médica",
    "date": "2026-12-11T13:06:57.000Z",
@@ -5105,6 +5089,22 @@
    "date": "2026-12-11T12:14:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTV9MY19kVkMwX3JfQ3dEZlo1RTZfak84V2I5aFhyWW9hZUZRNk1QZzJnUjQ3OFMwX2UtLTE1aEJraUVHQ3NtNUNUalE3WXNySHRyc1NtREk1SFhjRVExR25aRVByVnA4NXFmcVVCaDB5ekpqMlFHWVptQjg3YnF3a3lUNlV0dw?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Kiniksa firma un acuerdo de hasta 750 millones de euros con AC Immune por su cartera de inhibidores NLRP3",
+   "source": "ConSalud",
+   "date": "2026-12-11T11:26:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZFlPb0hUTmVVdUc0TXo4WDROOEFQOWxTQXJCU0R5V1N1aVlxZGoyWDE0ZFhTcDRxVE5UVW9VeWdzdld0bFFKblJ1RTUyYmRVVTlKbTh6U1AwbDJaanV4WWJ3VTZBaTVvdjAtYnV5T2VBU1lOSGJvTk5NVUc1YW9qeV9uYlFkZXk1SXlXOW96VjZrRVVELU5nN0VuVUQ4NnotbmxyVG9FWkpwNGlQcHMybklPVUVrcGFYeWFEOGYtRThaelFDcFFOOHFFVS1WcTZab1UzbEhTdnlOeGNtZ0dPMGNRbUVDOEdtSjVZVw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Novo invertirá 240 millones en cinco años para ampliar sus ensayos clínicos en Reino Unido",
+   "source": "ConSalud",
+   "date": "2026-12-11T11:24:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdnJndWZabDhmaHNkZzJkSGtGVlVjYmtYcE9BT1NqN3RUMWxoQzZnUS13OVFDbG1qZTFrNlRPNGp2a3Q5MXFxUkdyeUdMUDEzdjhRR0lBNENYQmtjcjdyaEZhZmtUbURLV1YxLWFEQVNNdnZzejljZzJ0enNFWkM2ci1fRDIxTHkyQTNYNkpCaVVvQzFmMHlLdmpiUFY2QXg0WE41aGR5QVNBTXM2Ynk0ODJHZW9aeURXTUs0TFhOWG41WTV4N0NYSzhKdTVaR1pObGpGLUp2dVc?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "innovacion",
