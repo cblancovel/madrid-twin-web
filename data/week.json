@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:59:55.931Z",
+ "generated": "2026-12-13T11:48:34.134Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -804,6 +804,13 @@
   "princesa": [
    {
     "kind": "noticia",
+    "title": "Cuatro hospitales compiten por el premio Estrella Princesa",
+    "source": "Madrid Actual",
+    "date": "2026-12-13T11:30:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2MzakdNSkktR2F5NUNaN3laTjExV3BFdnFqZXl4RG4tQ01nYkQ0SFBPSHV3NFhJTlVWSjNRTUNKaWpCX1N5bm1JRVBtRUpNY2Z6UTY0RTRiMnpqYk1QWF8yeGl5UWhaX3h3OHBvS2dmTHFVZEJobzlCRnVseWdSZE1KZjg2b0VJRWk4OGtYVE54UnRKRS1xZkRoMHdYTjYxekx4dEFSanhmaDhRNkY1UTlLOEp5WldpQXlOM1dtWDE2MlRHbjdSNDhqczlDWDhTMThVRDZKbW1tRmJnNlAwQWZ3?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Cuatro hospitales de la Comunidad de Madrid compiten por la Estrella Princesa",
     "source": "La Voz de Madrid",
     "date": "2026-12-13T10:17:06.000Z",
@@ -906,13 +913,6 @@
     "source": "ClinicalTrials.gov · NCT07064473 · recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT07064473"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Follow-up Study to Test Long-term Treatment With Nerandomilast in People With Pulmonary Fibrosis Who Took Part in a Previous Study With Nerandomilast",
-    "source": "ClinicalTrials.gov · NCT06238622 · active not recruiting",
-    "date": "2026-12-09",
-    "url": "https://clinicaltrials.gov/study/NCT06238622"
    }
   ],
   "getafe": [
@@ -1505,18 +1505,18 @@
     "url": "https://doi.org/10.1007/s40120-026-01104-w"
    },
    {
-    "kind": "ensayo",
-    "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
-    "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
-    "date": "2026-12-08",
-    "url": "https://clinicaltrials.gov/study/NCT06345729"
-   },
-   {
     "kind": "publicacion",
     "title": "Real-world use of finerenone in heart failure: the FINE registry.",
     "source": "Intern Emerg Med",
     "date": "2026-12-08",
     "url": "https://doi.org/10.1007/s11739-026-04616-3"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
+    "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
+    "date": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT06345729"
    },
    {
     "kind": "publicacion",
@@ -2866,18 +2866,18 @@
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3dOR01lRTl2Yy1LOU1jUEx2Y3IyTUFiekN2N01XTk02bFhyREVNSUh4ekVadXRjd05ScDVmWml1bXA1QXRxbGFYekdsS0luS2stXzhSU1Z0WDBSeDN0ZTJja0F2SmdGUW9jXzlhVi1KMmtTYlNoaDdNdE9XVGlDWVFkVXBGcVk2bHV6a21kMmd0dk1JblBoUGhWcU5nblZoQ0JoNExYeUx2djRIaU93eHZwWmEwbkE4MWdKdm9abkxHUEHSAcMBQVVfeXFMTTN3TkdNZUU5dmMtSzlNY1BMdmNyMk1BYnpDdjdNV05NNmxYckRFTUlIeHpFWnV0Y3dOUnA1ZlppdW1wNUF0cWxhWHpHbEtJbktrLV84UlNWdFgwUngzdGUyY2tBdkpnRlFvY185YVYtSjJrU2JTaGg3TXRPV1RpQ1lRZFVwRnFZNmx1emttZDJndHZNSW5QaFBoVnFOZ25WaENCaDRMWHlMdnY0SGlPd3h2cFphMG5BODFnSnZvWm5MR1BB?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
-    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-10T12:23:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
     "date": "2026-12-10T12:23:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-10T12:23:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3401,13 +3401,6 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Biblioteca Virtual de la Consejería de Sanidad",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3420,6 +3413,13 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "noticia",
@@ -3451,10 +3451,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
-    "source": "Gaceta Médica",
-    "date": "2024-02-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
+    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
+    "source": "Madrid Actual",
+    "date": "2026-05-22T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
    }
   ],
   "aemps": [
@@ -3505,7 +3505,7 @@
     "title": "La AEMPS presenta los resultados de CHESSMEN para abordar la falta de medicamentos en Europa",
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkVBWjZwcFBKZkNWR05yMHFrT2xPR0xsRjRYdENCQVpIR0UxcVBRMmZUMGloWlRtbGhueF93UWY3MWN4dU1jV25HVlVKZngySU42WXhZeUMzLU5hSUJ4OGVCaXhPMWM1eTdDQmg5aUExZ0o4RGRaMzBNWVROMEU4TThlczBKZ2JhelpaNThFdjFVMHp4YTNGY3VsMWxLU3VBRkVlaFZTclVScjM0Smc2WVBqdEVJT0FmOUdaSGlOSVFfVThpT0ZKV2ZB0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5040,6 +5040,14 @@
   },
   {
    "kind": "noticia",
+   "title": "La propensión al aburrimiento crónico predice una peor calidad del sueño y agrava los problemas de autocontrol",
+   "source": "ConSalud",
+   "date": "2026-12-13T09:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaTRQQVBtbXh1d24xbEpzbUpxdTM2VERnRUdGS0pRVEZJbEVlWEFFUEprSW93bkpiX3k3WGFOMnNUWlhsTXo5Q1Z4NXlzSW9KYWI0WGoyWHhqby01ZjJXa2ZJUnRkbHZtNDNaZVZ3dEpRWHpjTkRYNFFPa2R2RFRnWnhvczZYY0dWTWlFWUV2VWU1YmtDakplYVY3VVhQLWdYYlRMZVVSV3JrUFlDSnZSQkdzcHUtWjQ4eXExdUI4RkRKb0pqNG5Reks2WEY5SUlVYmdHRWxNSVd4SGlBOG9vZEdGaw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Noticias breves. 13 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-13T08:18:19.000Z",
@@ -5167,6 +5175,22 @@
    "outlet": "Redacción Médica"
   },
   {
+   "kind": "innovacion",
+   "title": "La Comunidad Valenciana compra 42.000 dosis de vacunas frente al meningococo B para inmunizar a niños de 12 años",
+   "source": "ConSalud",
+   "date": "2026-12-11T14:02:30.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcFF3Vk5aZTE1MHhTNTFQWkJzdFJNNEV1SVdWb3FpR2p2ejh5aDNkVnd2OVJNemQ5Z1FkZkFpSFdZejZyNXVtTlhMUTl6Y3c4QlJMM0VYbFVET25vcUZmZWYzSUZzNTBtUVNhY3Fxdy1QOURSX1locDRTalVSVm5HRDZjUE1GM2k1TjJXZDNQU0VFYnRUSGQ3c3hsMlJqVkdmd3Rsdzd0NlB6U3RUMy1Ndy1VcW9DUzljNFhDc1Z1WFktb2lXZnR3UUp6Tl9JREZyczlDTml5bVdPZ1M2TkVIYlRudDRfZzBWQWpNQVBFR3pzTkM1T2pF?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "La Generalitat Valenciana destina más de 19 millones a ampliar la flota de vehículos sanitarios",
+   "source": "ConSalud",
+   "date": "2026-12-11T14:01:49.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMzlnemZ2OXF3RTJqUGtGb21MdXpkU2NiUjJkeEU4MkVkc0tMd2xCTjdGY0xkMWdxUkhyT2Z4cFhCOWRTNjloU1MzeWpfSWN6WTkxQ1BsTk9HZm1jdFU3eWRzck5IMi04NUVUb3B4eGlWVFlTb3dFcl9qYlYyeUFETHVNRDhHSTN4VER0NDhpcWVEMlR3MDhpNWdnYldacmhtQ2txeHBGNDRBVllvZ1UtZU5rLXNuX3d0akxXTU5jamVHUVAydlFpeGtlUi1WdjZXT000blRyNF85bXp5ZlhMRFVn?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "noticia",
    "title": "Europa designa tres nuevos laboratorios de referencia para reforzar la respuesta a amenazas sanitarias",
    "source": "ConSalud",
@@ -5221,38 +5245,6 @@
    "date": "2026-12-11T12:14:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTV9MY19kVkMwX3JfQ3dEZlo1RTZfak84V2I5aFhyWW9hZUZRNk1QZzJnUjQ3OFMwX2UtLTE1aEJraUVHQ3NtNUNUalE3WXNySHRyc1NtREk1SFhjRVExR25aRVByVnA4NXFmcVVCaDB5ekpqMlFHWVptQjg3YnF3a3lUNlV0dw?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La gripe aviar aumenta en Europa durante el otoño y las autoridades prevén que se mantenga en niveles elevados",
-   "source": "Gaceta Médica",
-   "date": "2026-12-11T11:29:19.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbHkzLXJlT3VIT1FkRm8yd0JOMVdCVEdsOHhjRDRGSnhsT0dHd3pYbTUtQ2lMbl85SDhVeXg4R0RBWHRHS3FWYnlEbC1FS3pIOHY0ZGh6a2RVQkJhRmpkcjEtQTRtcDYtRDUzdFlJVU9aWWdIQzcwTlA3MDU2b2RBLUk1T3ZqNTh0bXd4ZHdUbndySlp4Q051elAxY1N2VXNua1Yxa3R5S3pybjFvbXR0SkpCcFJnQUVY?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Kiniksa firma un acuerdo de hasta 750 millones de euros con AC Immune por su cartera de inhibidores NLRP3",
-   "source": "ConSalud",
-   "date": "2026-12-11T11:26:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZFlPb0hUTmVVdUc0TXo4WDROOEFQOWxTQXJCU0R5V1N1aVlxZGoyWDE0ZFhTcDRxVE5UVW9VeWdzdld0bFFKblJ1RTUyYmRVVTlKbTh6U1AwbDJaanV4WWJ3VTZBaTVvdjAtYnV5T2VBU1lOSGJvTk5NVUc1YW9qeV9uYlFkZXk1SXlXOW96VjZrRVVELU5nN0VuVUQ4NnotbmxyVG9FWkpwNGlQcHMybklPVUVrcGFYeWFEOGYtRThaelFDcFFOOHFFVS1WcTZab1UzbEhTdnlOeGNtZ0dPMGNRbUVDOEdtSjVZVw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La FDA paraliza los ensayos de ImageneBio y pone en riesgo sus estudios contra el eccema y la alopecia",
-   "source": "ConSalud",
-   "date": "2026-12-11T11:25:42.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONm1YdjFLcjBORk55b2hXeEk1UmttV3J5RmdZZW5jX1ZpNjNaaExRNFd3RkUzMzNFY3YxZDRvVEthS2JqYW1OVkRkRVFvZjd4UkJCMVJxQjRibWk4YzZZZnI1V0ZQOFRUVkV6MDhJek1oalZLSmNmOTNIdnhOa2Q1Z3FETm1ZWkY3M1VqVUNPMUt5R3h4UEs1cWNEdV9ScE5OVEtvZGkySGwzR2JPeEJBUXBLN3Y1RXBUWkEwbVhzMkFqNmFPeWJ6LXZvd1BuY240Y3F3NWxoRFFWWG5sdUpJWEQ4QXo2NkpF?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Novo invertirá 240 millones en cinco años para ampliar sus ensayos clínicos en Reino Unido",
-   "source": "ConSalud",
-   "date": "2026-12-11T11:24:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdnJndWZabDhmaHNkZzJkSGtGVlVjYmtYcE9BT1NqN3RUMWxoQzZnUS13OVFDbG1qZTFrNlRPNGp2a3Q5MXFxUkdyeUdMUDEzdjhRR0lBNENYQmtjcjdyaEZhZmtUbURLV1YxLWFEQVNNdnZzejljZzJ0enNFWkM2ci1fRDIxTHkyQTNYNkpCaVVvQzFmMHlLdmpiUFY2QXg0WE41aGR5QVNBTXM2Ynk0ODJHZW9aeURXTUs0TFhOWG41WTV4N0NYSzhKdTVaR1pObGpGLUp2dVc?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
