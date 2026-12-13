@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T06:56:45.893Z",
+ "generated": "2026-12-13T07:45:22.302Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -469,13 +469,6 @@
    },
    {
     "kind": "noticia",
-    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-11T17:16:47.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQld1eXo2UFFNczZEMW1LVEFlelExWnFnTDBfSjJieUhBV1NYVHhFNW10X1NSUVFVNEFHUUxReDNoaU0tSW8tZEIzdGFKVEpPTG45ZmpHZm1IVEZ0b3BrbEczRndMTzRzQTFoajlrLXVmWkNvQ0F5UjlFclA5RTNQUkVCWUJKLXNHTkFmOF9aSXhjcUNwMzNqRnduN1FzeS0xaDFyUXZaeFJBUmZHYkxLRXNCUExnRVNmRC12N0RYV0lBcnFRV3FkOVlGOE9Ud085aWNiUzRwSEFxLVo4SkgyNTEtZnNtTGE1?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria | Hospital Clínico San Carlos",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T17:16:47.000Z",
@@ -501,6 +494,13 @@
     "source": "Arch Phys Med Rehabil",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1016/j.apmr.2026.11.013"
+   },
+   {
+    "kind": "noticia",
+    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-10T14:43:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeTlWcTh5bEk0N1JNbF9ZMW5vM2k3cEozVFJObFdQcmdyYXBMZ0xTTXYya1lrTTR0V2tuSHZHUGwzVGU2WlBUbDNOTEZ1bjBxNzFNQzUydEpxQ1R1MEMycTY5MkR4aDhENmVDQXgxeklMaGlTNnhnZUNVMUd2TjFEX2RPY2s0Z2tyNTB2ZFlKYTZJWS03a1U1M0NJMmREMjJaZWFNWkROaTdtNm9vaGtpVlEycTVPc0tUSXdOZ3A1cWEyX0Job2lHVmIwcGViRFRBUGdQMERHRmFicF9kSkdDaEtYZG1HVndQYmhlX3FtRkF0dnl2Ym0teXQ2Qmw0ZHZMdUVv?oc=5"
    },
    {
     "kind": "noticia",
@@ -1484,18 +1484,18 @@
     "url": "https://doi.org/10.1007/s40120-026-01104-w"
    },
    {
-    "kind": "publicacion",
-    "title": "Real-world use of finerenone in heart failure: the FINE registry.",
-    "source": "Intern Emerg Med",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.1007/s11739-026-04616-3"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
     "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
     "date": "2026-12-08",
     "url": "https://clinicaltrials.gov/study/NCT06345729"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Real-world use of finerenone in heart failure: the FINE registry.",
+    "source": "Intern Emerg Med",
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1007/s11739-026-04616-3"
    },
    {
     "kind": "publicacion",
@@ -2831,18 +2831,18 @@
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3dOR01lRTl2Yy1LOU1jUEx2Y3IyTUFiekN2N01XTk02bFhyREVNSUh4ekVadXRjd05ScDVmWml1bXA1QXRxbGFYekdsS0luS2stXzhSU1Z0WDBSeDN0ZTJja0F2SmdGUW9jXzlhVi1KMmtTYlNoaDdNdE9XVGlDWVFkVXBGcVk2bHV6a21kMmd0dk1JblBoUGhWcU5nblZoQ0JoNExYeUx2djRIaU93eHZwWmEwbkE4MWdKdm9abkxHUEHSAcMBQVVfeXFMTTN3TkdNZUU5dmMtSzlNY1BMdmNyMk1BYnpDdjdNV05NNmxYckRFTUlIeHpFWnV0Y3dOUnA1ZlppdW1wNUF0cWxhWHpHbEtJbktrLV84UlNWdFgwUngzdGUyY2tBdkpnRlFvY185YVYtSjJrU2JTaGg3TXRPV1RpQ1lRZFVwRnFZNmx1emttZDJndHZNSW5QaFBoVnFOZ25WaENCaDRMWHlMdnY0SGlPd3h2cFphMG5BODFnSnZvWm5MR1BB?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
-    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-10T12:23:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
-   },
-   {
     "kind": "noticia",
     "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
     "date": "2026-12-10T12:23:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-10T12:23:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4587,6 +4587,13 @@
   ],
   "abc": [
    {
+    "kind": "innovacion",
+    "title": "Una científica de Utrera lidera el hallazgo que permite predecir el éxito de la inmunoterapia en el cáncer de pulmón",
+    "source": "ABC",
+    "date": "2026-12-13T06:18:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdjB1T1Rhamdrbm9WazJ3bW9Ya3g4Nld3SkxnMktKQ2FQSGdFWHVPdUIycFdScnhWU0VabUpvSW9xTHR6OTgxM2RKZlNnVEFJRlE2SFUzQXFrT0otUE9ZVEY4by1JQnlrbjljU2g4eEJVU1dXdDRpU2JzX1J0ODhXRXJJOEU2NXFUbmVGN1o2bjlkT2VFcGppdHRESmFqanNLVEtnYjUzOE1pVGhiYWlFVFNxZ0JMeFZmcWpRYUg5eXB2d9IBxwFBVV95cUxOa21xaVY3R0hFOVh3T2JIdGszeUdRQ090Qy11b1FVSUNNQkEtbjRhLUNfZGpWNUt6ek5raXBNNlBVcnRic1BieFFlMDMwTl9paExvbUROVW9iVWRpLVFwODBTNXhRZGVRTS1xbEZwRnhqUHptazNzTzFiSmdMR0dSVDJ3UXRfSUJxUWNfdWVrSWxUcjdaTmttaW5JSDBrWWFKWVltdW5TYmVqczc0cWUwMmpRZGgyaXVYMjgyb0hrSEZyNEQyWldr?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Sanidad detecta 20 casos de tuberculosis bovina en España relacionados con viajes a Marruecos",
     "source": "ABC",
@@ -4690,13 +4697,6 @@
     "source": "ABC",
     "date": "2026-12-10T00:05:28.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2JWTlJOLVFIdzB3MVVyQ2RSalFvMV81YktITnN1NFBaU1lKWm8wT2hmREl0dW9TUW9YcDN2X1FJMlM1TVVqb0NaVHJmcTJBOWJ0NjJ0Y2dOa3lTUVhJQWhhTm9QVG5mTmZSUXByeEkwREwxM25RZWVIUDZ2N3pFRWtCU0oxVmZIcHZwRlE2TzdWUVZyV2Q1VDlfdnJFcXkwZ2M4T2pCRFlqVUpWVWRuR0ZEONIBuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Bargas estrena uno de los mayores centros de salud de la región, preparado para atender a 50.000 usuarios",
-    "source": "ABC",
-    "date": "2026-12-09T13:45:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEIzNkN0cWVBdlNkLWlzNmJqcnhyaC15UmVzM0h5OUNVM1hEcEdWa1NrSnhJRS1fWmhTWTVSUnd3OUF2N2xWR1lHcWVVaDFaQmRLLVZ5UG00SWt0WEVzS2dTY0hqZDR3OEx5SVRYWHhiTHRGVE0wYW41NVp3SWJvNG1TNW1DMG9RUm1WQ01va3N3bnRGX1JCTTJlN0xGb3R2RjYtcy0wRU1uSHM0Z2RfZTBJcjdnSnRqaG4xNzhIMHJQamZxZzYw0gHMAUFVX3lxTE04WHJESnBGV25YdEN6alpXS0Flb1otMGFCNGhkYVB6ajg1Q0hJMG1ibXotUkEzM0d2eWlYNlZPbzk5Z213T3lwcV9HUGY5a05GSzVQRHhMbFNjVVU4bFhMaE05blgxUDg0dUp2RFhGeUNtbElZRVJvOFEzeXQ3UVYwRkdEcmRPSGlQZWtzaU1KMzlBMUVZcFA0SWFqcDNsTVNZanVsdDNoT0hoUVhGOGhkLU8tTVZqRUx6aEY0Z3hDQnZPY2syWHpsZWdncQ?oc=5"
    }
   ],
   "rtve": [
@@ -4816,6 +4816,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "¿Es efectivo el láser vaginal contra síntomas de la menopausia?",
+    "source": "EFE Salud",
+    "date": "2026-12-13T08:04:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BeFlhV3h0YV9lV09GaHZMS2Fyb2FVakJ0Tk5aNmg0VmpLY2hpTG9HMm5wQjFlSlFSQVREZzZ4YnJtNmZreVg4c0pTdndScklKUjJYenVMelRlVERGOUV6X0UyRjdTMDE5ZzVEOVNPdm5XdkFEeUE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El presidente de Nicaragua, Daniel Ortega, está grave de salud, según la prensa de Nicaragua",
     "source": "EFE - Agencia de noticias",
     "date": "2026-12-12T01:24:14.000Z",
@@ -4918,13 +4925,6 @@
     "source": "EFE Comunica",
     "date": "2026-12-09T14:31:05.000Z",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDY1UFlSdS1BSmlMZDJGSlZFZ3VfWjJQaUprNE5XMzI5eWdCQnJzZUVDOC1uVzNoQmwyaTc2R1RfTG5WeVRSUWtKZ2JJNU11VGl0RXBiNXgtZS1acXg4dkEzNWxWMkhXOVhzcmF4X2o5MG9OSXNpQ004aWE1ejJoLUdWN3kweGlwR3Q2a241Q3ZIaERaUElv?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Expertos abogan por prevenir el riesgo de síndrome cardio-reno-metabólico",
-    "source": "EFE Salud",
-    "date": "2026-12-09T12:52:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PU2VCaHptLUk5YklvZ2NnbGt1bGFraW5zaXhUNWhTNE9FZVZVYWluX25OZ2FlSTVUbG82c3lLNFZOZm95N1M5Wm5GVUlRSEVHNzhJQzg4TUFSbTQ1MUF5MVQ2NW90cklNR3BtaVlJUEI?oc=5"
    }
   ],
   "diariomedico": [
@@ -5024,6 +5024,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Ultraprocesados y salud infantil: “Hay que ampliar la visión de la alimentación en la prevención de Pediatría a Primaria”",
+   "source": "consalud.es",
+   "date": "2026-12-11T21:30:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3EzM2pKbzBSVGs0NVVGN1cxR3RxY3VhMmtQSXdJZVpUWGdseUhKbUxXMWs1QzF3V2tUa2piTVliM21mbFhfQW54WUFWNjNMNGw0WmhDWk1RYU1aSGVHdWUtOGZXZzZYVzZlc25YYTRhNkNsZE9UZi1qTW1yclBYTHNhbFZxS2JfcGVqS2V3czJzbUc1RWFjakQ2MXpBeVFnaUVxSUdnZF82MHdQS1Y2SEZDTTZyY3dqNG40SG5CdkZ0Sm41ZEFqSVRicjlrWmJkSnRZMEQ1UWh5aU5DVU5EZHl2ZkV4VHhHcl9ScU9n?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "La Paz realiza con éxito un trasplante bipulmonar con el donante en asistolia y receptor más jóvenes del mundo",
    "source": "iSanidad",
    "date": "2026-12-11T19:13:24.000Z",
@@ -5071,14 +5079,6 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "noticia",
-   "title": "La ONT sufre un ciberataque que ralentiza sus sistemas, pero no afecta a los procedimientos de trasplante",
-   "source": "ConSalud",
-   "date": "2026-12-11T15:17:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORWV3dXJ1WU9lY0dNbzVpUXN0Q2dKOWVad1dRb1A2V1Azaks0UVNPMHVVMFQ1NXdtckR5U0h4Y1dDN0RnRWJySU05T2xGSjl0Rmp1VHdGOG5QampTLTZHTWVfdXhlNlYxUC0xcXJFWFJoRDFWQnBuaUtiMWF6bUh5dEkyREtDN1RlYml6M0JYZ0s1MG1IQ0JSV2lYd1ZEMi1zLUlSak1TaWVsZllja09lalpuT0ZtdUU2MkNPWjd5UUJqd2FVckNlTzJORW9oNUdQdlFVWTFOVXdRQS1ZV0ZKTkd5MXQtYUdwMVllbVZsVHdtbFU?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "innovacion",
    "title": "Europa recomienda un medicamento para prevenir la formación de hueso nuevo fuera del esqueleto",
    "source": "Redacción Médica",
@@ -5109,6 +5109,14 @@
    "date": "2026-12-11T13:06:57.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUzUwQW95UEc1THNxU2lzblpZUFIwYmFvLUlaMTdORlBRTU1vRWNSZy1VOUEtNk1jbG10STBka25pc2hCLXNpQnlfek5zdWVIbkx5bkdfSVdJLVhSbUtOb0VyY1pWbW9IU3JxNTRsQVhHV3RSTENJdXFTamhMQ21KcXFEaF9wSGJ6bHU3LUVyWjM3U0M4S3o1UjNnMFlHZ0RDNFg3N0hLSWFYZVphdGs0ZkZzeE5id25EcHZDWHRtSXg?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Sanidad define qué criterios debe tener una enfermera de práctica avanzada",
+   "source": "iSanidad",
+   "date": "2026-12-11T12:58:17.000Z",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZE04MENSZzFMb1pfdjJWV29MdVJjRHNRWEwwNUVneTBXUjdHM2FTdHNvUk9ZWEVPbjYtbkpESjd2clQ3a0VqaHRXZGNTVTVMcVh0UE1uRWlfUjc0SDc2Ym9KaW10dklMOTZwazNMMUZCZkRLaHVaMXdlSUxPYmZxUzlsdFFERXA0NDlsSlVvWFQ3NVN6SGJ6d0NOcVQ?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5152,6 +5160,14 @@
   },
   {
    "kind": "noticia",
+   "title": "La UE registra un aumento de las principales zoonosis en los últimos cinco años y más muertes por brotes alimentarios en 2025",
+   "source": "Gaceta Médica",
+   "date": "2026-12-11T10:37:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGxYVS1mRElsSml2d2VxVHhXWmtjblhRVjhKRTJFMzhHbmN2NWVSQ01QMzJaRGhZZy1GZmN6ckQ4QjJ0R3BMektTdmdJdUQzZVZ1WEpua19SX3lnblRVOWs0VHczRWkzTERjQ3lsdTc2Rmk4Tl80VjFXd282eFQwNTZRV09uV1N1TmwzSFBod3ZCbU1VX2FlcTFlenNoMVJOLWk1SF9vX2lXQWRrOW5JemJsakh1N0F2QXZSVjFn?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Un hombre estéril desde niño consigue producir espermatozoides gracias al primer trasplante autólogo de tejido testicular",
    "source": "ConSalud",
    "date": "2026-12-11T10:34:20.000Z",
@@ -5188,22 +5204,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-11T09:47:20.000Z",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52LS1tb1BQU1h4cmF2YVBnYnZoU2ZQbW9ELUpSclRtUHhabjFHemlhYTdHV21xOHpwN3Y2bmdyQ3Y4eXhjYjVELXk1NDVZVzFISmV5cW1LcXZxdW5WYWFRSng0a1czVDljNmI5Mk9n?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La Paz logra el trasplante bipulmonar con el donante en asistolia y el receptor más jóvenes del mundo",
-   "source": "Gaceta Médica",
-   "date": "2026-12-11T09:26:20.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXhuWXl5WjIzeUtjNm9pc2V3ZnVNUnlZbDRHU2lramR2VThqUnltb1RySC1OVDAtRjA1YlJIYkxHa0NDMXRvMXBjWmVXVURteVdtbENQYjFILW5SYjBRTVBIc2E0cGl4VVI4N3ZveU5RSjBtN1NGUzQ3dTdyaGduUEJjSmQwWE1vYkRob2ZGM05CRENRVDdvdGRqc0VFMWFVU3NmX2Z2bG5KM2VPam9JSHA1bw?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Primer consenso internacional para sentar las bases del abordaje del carcinoma ampular",
-   "source": "Gaceta Médica",
-   "date": "2026-12-11T07:55:58.000Z",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYS1tY0p6NWRRMmhmTkE1TGVsZGZXdXNJSWluVTIyc1c1WjFFWkh3bV9Hd0RxVFBXaWhYSi0xQTc1NVJteVVIQlFVN0ZpdG15TkoxVVdPdmttOV90NWJMeG8xdWtlVWpUWDNZOGFRS0t3ekNuR1ZmZE5UUVY0T09STjlJTXk5ckt0bVZsNDNvUW00Y0JJZ3BTN01sS0gtaEV1b0k1WnVhNU5weDROb0E?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
