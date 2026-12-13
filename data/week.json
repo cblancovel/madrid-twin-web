@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:43:56.391Z",
+ "generated": "2026-12-13T21:32:44.994Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -476,13 +476,6 @@
    },
    {
     "kind": "noticia",
-    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-11T17:16:47.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQld1eXo2UFFNczZEMW1LVEFlelExWnFnTDBfSjJieUhBV1NYVHhFNW10X1NSUVFVNEFHUUxReDNoaU0tSW8tZEIzdGFKVEpPTG45ZmpHZm1IVEZ0b3BrbEczRndMTzRzQTFoajlrLXVmWkNvQ0F5UjlFclA5RTNQUkVCWUJKLXNHTkFmOF9aSXhjcUNwMzNqRnduN1FzeS0xaDFyUXZaeFJBUmZHYkxLRXNCUExnRVNmRC12N0RYV0lBcnFRV3FkOVlGOE9Ud085aWNiUzRwSEFxLVo4SkgyNTEtZnNtTGE1?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria | Hospital Clínico San Carlos",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T17:16:47.000Z",
@@ -508,6 +501,13 @@
     "source": "Arch Phys Med Rehabil",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1016/j.apmr.2026.11.013"
+   },
+   {
+    "kind": "noticia",
+    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-10T14:43:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeTlWcTh5bEk0N1JNbF9ZMW5vM2k3cEozVFJObFdQcmdyYXBMZ0xTTXYya1lrTTR0V2tuSHZHUGwzVGU2WlBUbDNOTEZ1bjBxNzFNQzUydEpxQ1R1MEMycTY5MkR4aDhENmVDQXgxeklMaGlTNnhnZUNVMUd2TjFEX2RPY2s0Z2tyNTB2ZFlKYTZJWS03a1U1M0NJMmREMjJaZWFNWkROaTdtNm9vaGtpVlEycTVPc0tUSXdOZ3A1cWEyX0Job2lHVmIwcGViRFRBUGdQMERHRmFicF9kSkdDaEtYZG1HVndQYmhlX3FtRkF0dnl2Ym0teXQ2Qmw0ZHZMdUVv?oc=5"
    },
    {
     "kind": "noticia",
@@ -804,6 +804,13 @@
   "princesa": [
    {
     "kind": "noticia",
+    "title": "Cuatro hospitales compiten por el premio Estrella Princesa de Madrid",
+    "source": "Madrid Actual",
+    "date": "2026-12-13T11:30:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2MzakdNSkktR2F5NUNaN3laTjExV3BFdnFqZXl4RG4tQ01nYkQ0SFBPSHV3NFhJTlVWSjNRTUNKaWpCX1N5bm1JRVBtRUpNY2Z6UTY0RTRiMnpqYk1QWF8yeGl5UWhaX3h3OHBvS2dmTHFVZEJobzlCRnVseWdSZE1KZjg2b0VJRWk4OGtYVE54UnRKRS1xZkRoMHdYTjYxekx4dEFSanhmaDhRNkY1UTlLOEp5WldpQXlOM1dtWDE2MlRHbjdSNDhqczlDWDhTMThVRDZKbW1tRmJnNlAwQWZ3?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Cuatro hospitales compiten por el premio Estrella Princesa",
     "source": "Madrid Actual",
     "date": "2026-12-13T11:30:02.000Z",
@@ -906,13 +913,6 @@
     "source": "Diario Enfermero",
     "date": "2026-12-09T08:00:49.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFlRVFdoT0JJcHY0ajhKaUdFQlRYX0ZYRk5RT3R0QmxnOUxPMnlYVVlDMGRIUVY2aWYwQTJMY1NHd1lENWloZWhySzUybWlndkFnT3dWUjlzQjR4U25iZXh0N3JRX2xoTnJlUUJHY092TkJIUkJPZjg1LUhZT2RpeG1OYzJQbGtp?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
-    "source": "Am J Respir Crit Care Med",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1093/ajrccm/aamag664"
    }
   ],
   "getafe": [
@@ -3167,6 +3167,13 @@
   "sanidad": [
    {
     "kind": "innovacion",
+    "title": "Matute reclama una reforma del acceso a la innovación y del modelo de compra pública",
+    "source": "Diariofarma",
+    "date": "2026-12-13T21:09:57.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVkdJelBTeHdGZkpnd3U1WVVad3B5YWFpSzdrd19oa0JWWlQwZkg4OGZJUjFWUnZmbWNsVXlIc1FySGxjdkVlWXFvNDBRVW5uSTJMbld3NVlTWHNGWFJEN2NwSFlTa3RBbk5JaGNCdWx6QXhFZTdLUU9CR2taMWdPOFlOM2xITF9fYzB1bG5uR3RhYmNYZjdBR1dKWk1zSDg0RmVYWWVidkU4amxCckM2VEdpdDZNTnBpdG5J?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Matute defiende el rol de la farmacia comunitaria y readaptar la Ley del Medicamento",
     "source": "Diariofarma",
     "date": "2026-12-13T16:57:52.000Z",
@@ -3269,13 +3276,6 @@
     "source": "El Periódico de Aragón",
     "date": "2026-12-09T11:57:54.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeFdmblR0LUlwZlBLbWpaSGs2RE5oZVJWWk95UGtsWjVaaV9iQm5QcHVqTTZwajRNVkRLRmR2Tl9VT2doQ2lqNjk3bHJlODQ4a2hibHNtUjhCa0hNZXdmS1NxUTUyN2RZOFFhb1M2UHd6YTlWSHhPX1U3cnRVUUsteXRPdEt5OEdhXzFNM1YwVnJBVUQ5ektLaDYxZXRqVE9UTUVnN1dyWldTVEk1MzludElpNDRrTEU5aENxNDBTLWFQWXpnaDg5RGsxMldiVGxra29ubENyVjJ5WHNqaWowWEFDbnRMbDTSAewBQVVfeXFMTVczUnMzNmhlbnBnZllWVUdwRWNWWWhSNXJKVHJvVzVlREtycWV0SWtSZ2ZlaUlDbE5PSHdvTTFwTGtmaDVCZXJmLTFVRUxCckx1UXZPelJjNXBjcnIxbklyTDNCX1E2a0s4QjNRb0F1WVVXY2JTalNTUXpUTUE4UF9VZEVSZHZvQnRKZUhpYU9takpwaEZhUmhEMlZrNFdIUkdGc1BVS19seGM1YWk5R0NhMFE5S2dDLURfcG5sVmhDOXBpT2JkdjlLWUcwUVVQeE5uWlhpcEpKQlZfNnFzOVcxMVp5WDFDcm5XSUU?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Ceuta necesita con urgencia miles de dosis para terminar la vacunación de los inmigrantes",
-    "source": "The Objective",
-    "date": "2026-12-08T04:25:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkRFdTRmWUF0a3NOM212bGQtSGdsVl9fZUJ2dm04YWtDZWlkOFUyNjVHMjI4cm5veGM5TU9BWko1bUg3eUZmTTNtS2JIUy1TOGxZalpKYlV2R2Fhd2txNmNJTElnWi1wcUp5V3RaY2dySl90OTM5djdCMlJKOWhiSTlNVTViMHE2WGRpaGZn0gGTAUFVX3lxTE9GRVFVZ0plUjRkWFRlZ3dSVnlnRnJOLWxQbHFzMFFpbEFRclpWcC1iVmpYSzdFcV95Ui10N0RmbFZTZ3dVdlZfdkR0ajl1dW13TnlNQkJrMW5RekJNeXRmS19hNHJReFJ2THVkc3NaeUNKTXlCQ29JSGxHZUFPM0ZoNDd2dmRYcVFiRkZDZWc4QzFpNA?oc=5"
    }
   ],
   "ciencia": [
@@ -4448,18 +4448,18 @@
     "url": "https://doi.org/10.1371/journal.pone.0364153"
    },
    {
+    "kind": "noticia",
+    "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
+    "source": "La Crónica de Guadalajara",
+    "date": "2026-12-04T06:17:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHNER05zRkttdW9qcmF4QTJiTTY4bkFkZzZOeEJZVEd2YVEydVktYmI3WV9CLUJ2V2N1UFM4UVowWkU3eXZ1T0NjYXZtWThOcDZ5RFA3N1R1dmVfU0ozVjhDY1pVNmZ1QnhwMlRQbXpCeWt1cjNyMGk4b1dVQzNYZUFuS0NOODU4dG9MUktYRTU1bmdkRUxB?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
     "source": "elDiario.es",
     "date": "2026-11-27T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-26T15:09:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
    }
   ],
   "elpais": [
@@ -5160,6 +5160,14 @@
   },
   {
    "kind": "noticia",
+   "title": "ISGlobal pide blindar la financiación de la seguridad sanitaria en el próximo presupuesto de la Unión Europea",
+   "source": "iSanidad",
+   "date": "2026-12-13T08:28:07.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY29rdTNld3FhQmoyUzhNcVRVZUZzME9TVHIySVRGM2RXQVhmcGRPWmE2R0VqbE5LQzJabWh2elhXWi1JWGRpZ3hBQjFxV1h2eUdlQ2p1TU1Bbmh5ZENJbnBOYTVrVGZ0dTIzLWJCb2dvb3dQbDZiXzNSbG1kWlppMTBuR2VrODJhbEl5ZklHbjVHWF94YTdRMnBYSFdHQURpOHRSWUowSjI3SWdZelZSeXdmdlNTdlBYaFJGT3p0S09ZR1RmdUNZOFR3em05RzY1a0NpWQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Noticias breves. 13 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-13T08:24:06.000Z",
@@ -5208,6 +5216,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Dos semanas de dieta ultraprocesada alteran la respuesta del cerebro a los alimentos en los adultos jóvenes",
+   "source": "ConSalud",
+   "date": "2026-12-12T15:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQkxEUmdSdWtoUkNYSGJCSlRlcWRrTGJncDhXMmlIZzQtSU51X3MzNDlUcm1DQjktUWFuRlRpdkpnN0p2M25mSmdwSkMtbzktRlJzR1RwSS1yTzNHSjdtUENjeTFnZHc2TjBLaHc0UWJRMFNoWWEtbTh4VkdxQnJSS0pPSXpaRVJrN2JuOVBzQW9JMnNWR1FCbmJrZTFnbmdpcThmTngtai1nYTBQM2NMOGpsRkQ5M0xhRXFpTEVKTmhHanVqUk9KYnFjQklvNHVkVVhIWG5ydFJmVmZ6anNz?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "El Supremo avala cambiar la fecha del examen MIR por creencias religiosas",
    "source": "Redacción Médica",
    "date": "2026-12-12T11:30:04.000Z",
@@ -5253,22 +5269,6 @@
    "date": "2026-12-12T01:00:49.000Z",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oZXIxVGwwWXptcGpXdngyM1p0RlozcUZFVm5wNDBoV2hvTjB0b0h3VkladEVpckNIWjBTYm5pN205ZF9zZElvNnItb0RTYzIwN1RBQkxOb1QwRnIt?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Ultraprocesados y salud infantil: “Hay que ampliar la visión de la alimentación en la prevención de Pediatría a Primaria”",
-   "source": "consalud.es",
-   "date": "2026-12-11T21:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3EzM2pKbzBSVGs0NVVGN1cxR3RxY3VhMmtQSXdJZVpUWGdseUhKbUxXMWs1QzF3V2tUa2piTVliM21mbFhfQW54WUFWNjNMNGw0WmhDWk1RYU1aSGVHdWUtOGZXZzZYVzZlc25YYTRhNkNsZE9UZi1qTW1yclBYTHNhbFZxS2JfcGVqS2V3czJzbUc1RWFjakQ2MXpBeVFnaUVxSUdnZF82MHdQS1Y2SEZDTTZyY3dqNG40SG5CdkZ0Sm41ZEFqSVRicjlrWmJkSnRZMEQ1UWh5aU5DVU5EZHl2ZkV4VHhHcl9ScU9n?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "ASP archivos - Página 209 de 4156",
-   "source": "iSanidad",
-   "date": "2018-01-10T23:37:43.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41OW1xV3VDTVE4SHRodm5NRTZxUG1Pa2Q2N0NtSTVMbGVIc0cxN09xVi1xS2dMNlZYSExlbTVoVGpLc0xHSU5QUGI3X1RLVnEtZjFSaFE5cWc?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
