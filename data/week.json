@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:11:19.075Z",
+ "generated": "2026-12-13T10:59:55.931Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -254,20 +254,6 @@
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUthSlFQSEhvVm9XbzFfMG5uQzE0T05PTzJGbjVkR1hVUXp6bHdVMGY0M0JWY1o2Zl9YXzhQMHZnRzZyalNSRWZOTi1hSVVjcU9yVFp2UWdnemUxR1BQSklRTEdMZWhVUmpiZUxLYWJXRTF0MHhOcHJDSjFQaHZWVE1QWTJUaW9ReV9GckRyZFZNMnhrenp2bGI3bHRheDVWMnpseVNB?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "ELEVATE-LIVER: A Study to Test Whether Survodutide Helps Improve Heart Structure and Function in People With Overweight or Obesity and Fatty Liver Disease",
-    "source": "ClinicalTrials.gov · NCT07850063 · recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT07850063"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study of Talazoparib With Enzalutamide in Men With DDR Gene Mutated mCSPC",
-    "source": "ClinicalTrials.gov · NCT04821622 · active not recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT04821622"
-   },
-   {
     "kind": "publicacion",
     "title": "Development and optimization of a porcine endotoxemia model for pediatric extracorporeal blood purification research.",
     "source": "Animal Model Exp Med",
@@ -289,18 +275,32 @@
     "url": "https://doi.org/10.1038/s41591-026-04841-5"
    },
    {
-    "kind": "noticia",
-    "title": "Adicción digital en adolescentes: estudio del Gregorio Marañón",
-    "source": "La Voz de Madrid",
-    "date": "2026-12-10T11:30:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSG1jUUV2YmI1OU1FZGdYQmVqVjFHTTdRaS13YW9WSUpJOS12S0xidWVWQi1GUXQ3bnhHczNsNjFQbEtkcXlaamtBWFI5SVR1aUEydER5cEhNdzBSZjhWLXhidDdMU2JXQzRzS2VVWU1TLVBBc1FEZ19ya0czOG12QzhjQ25aTFF4SndFdEVLa19vNUFFdnJPNVltSTRoVE1QLWhMMEY2VVAtYW9CS0xLVlNfSWUyOUFCZVZIamV0ZEhDY3UwVUdPWHg5N2RROG8wSVlEc19jZ3F3MGY1WG5qU0x0cnRUakFTWVpPbFpJVTYwcm83SERz?oc=5"
+    "kind": "ensayo",
+    "title": "ELEVATE-LIVER: A Study to Test Whether Survodutide Helps Improve Heart Structure and Function in People With Overweight or Obesity and Fatty Liver Disease",
+    "source": "ClinicalTrials.gov · NCT07850063 · recruiting",
+    "date": "2026-12-11",
+    "url": "https://clinicaltrials.gov/study/NCT07850063"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study of Talazoparib With Enzalutamide in Men With DDR Gene Mutated mCSPC",
+    "source": "ClinicalTrials.gov · NCT04821622 · active not recruiting",
+    "date": "2026-12-11",
+    "url": "https://clinicaltrials.gov/study/NCT04821622"
    },
    {
     "kind": "noticia",
     "title": "Un estudio del Hospital público Gregorio Marañón revela que casi la mitad de las adicciones digitales en adolescentes coexisten con dos o más conductas adictivas",
     "source": "Comunidad de Madrid |",
-    "date": "2026-12-10T08:06:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQR2MzZ0ZhREJPQWVFWmQzOERJaHpyV1VlNzJmUERmSkUwRUVNdnF1WktXTU5NYU9PSW1ZVmpWczlHenFWSEtjbkJkbXl2M080akxUeV83aFpvbmhMQ3lpMDJoaU54Ymc4UVliX0FqMXg2RXd6dGhXREh3a29ENndKMDhLQlc3dGpNcjdqeXR0X21OQ01KVEQwMEdPRWhPWUhXekF1bGVTa2xyRVlRSmhFOXczcmY5cHE1dXdsdy1TRHZ6aEw0cU9VX1JGNVZaT0Ewb0FjeVJDSnVtOExzN25VQV9GVkx2M040VG9GczdyNDlvSTZtZFdBWWZmeWhyOTU5NmtzQ09aT2g5QQ?oc=5"
+    "date": "2026-12-10T17:08:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZEQtWml6SWtBUlNZYjhTd2lacThiZTdiYWhSY0RzVFU1WkZLbG9qLWNZcFBxUW81TUdqNGlHX2FMMXFKQ1lzUGE0SzYzdGFIaktJV0VxTk8zanR2SHRDMUZ2cHRQdE1FV0JtZVJHU2hZQ2plbHl4aWtGRGNDZnFLUzBFXzhvWE9rZFdfaHVhUG9MMWRQX0hvajNWU3ZHcWYxQ2FSWC00ZFdSaC1ibzJxVmdORmdLanhMWi1TRlhSTThhWF9VZlNSN3duSjBCZ0RfR2h1aUZqY1pyeUpXMk1YZF9XTGJvVTJaWmp3?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Adicción digital en adolescentes: estudio del Gregorio Marañón",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-10T11:30:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSG1jUUV2YmI1OU1FZGdYQmVqVjFHTTdRaS13YW9WSUpJOS12S0xidWVWQi1GUXQ3bnhHczNsNjFQbEtkcXlaamtBWFI5SVR1aUEydER5cEhNdzBSZjhWLXhidDdMU2JXQzRzS2VVWU1TLVBBc1FEZ19ya0czOG12QzhjQ25aTFF4SndFdEVLa19vNUFFdnJPNVltSTRoVE1QLWhMMEY2VVAtYW9CS0xLVlNfSWUyOUFCZVZIamV0ZEhDY3UwVUdPWHg5N2RROG8wSVlEc19jZ3F3MGY1WG5qU0x0cnRUakFTWVpPbFpJVTYwcm83SERz?oc=5"
    },
    {
     "kind": "publicacion",
@@ -804,6 +804,13 @@
   "princesa": [
    {
     "kind": "noticia",
+    "title": "Cuatro hospitales de la Comunidad de Madrid compiten por la Estrella Princesa",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-13T10:17:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObTRmNnRqM2tZTUlKUUo5dWZYODg3aWZ5aUtEVjhjbmQ0LUNDTHByMkFVUXhmYmx1V0thbHRTODd5aXJKR1hmbTBVLVo0QjZNaXB4ZHV1V2wweVRmVXM2MmtRQzkwbGx6dVRZUnF4bldTd2lWZi1tSzJlNG5UNnMyNWJlYUN1MXl5MXpDZ0o5MjBnUmxlZUdDNUhobWlnczFiOE1Sd0swdGIxUVpSbEZiQ1pRRW9EdERlNXFNV2ZVTQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Cocina hospitalaria: el 12 de Octubre, Fuenfría, Puerta de Hierro y Santa Cristina competirán por el X premio Estrella Princesa",
     "source": "La Razón",
     "date": "2026-12-13T09:56:50.000Z",
@@ -906,13 +913,6 @@
     "source": "ClinicalTrials.gov · NCT06238622 · active not recruiting",
     "date": "2026-12-09",
     "url": "https://clinicaltrials.gov/study/NCT06238622"
-   },
-   {
-    "kind": "noticia",
-    "title": "Salud presenta al equipo directivo de la Gerencia de Atención Intermedia que gestionará el Hospital Son Dureta",
-    "source": "caib.es",
-    "date": "2026-12-08T04:18:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc2lQVzRWNFZ0SzNVNDFhYnhrUTVBY0Y2ZlJBVjc2c1dyeF9qSHVWbk5kR1h5c3U3UkJuNVlMd1NxeFk2ZGFJNy1uZEE2d0pTSnMzQzRlQjI3S1ZCWGlaTjY4Q1hjYjNWYy15Y0xySFd2MTlIM2R4NDNleXQ4SU9yT01VeWc0U3dNTU5oSlZxbUV6bl9pY3dVYUFDSFg1MFFtSWU1ektaX1Nwc3NHdGdFbTU5YXMtQTQ3UE9sLUJKRElUbDN4TGx1Wk9CUXNnbjQ?oc=5"
    }
   ],
   "getafe": [
@@ -1039,6 +1039,13 @@
    }
   ],
   "fuenla": [
+   {
+    "kind": "noticia",
+    "title": "Fuenlabrada: premio europeo a un estudio sobre Crohn",
+    "source": "Noticias para Municipios",
+    "date": "2026-12-13T11:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa04wQlhqZVp5TjFwT0VfbUREajREOGJlX1dWazd5SmRadjRjUFNHc05TbVRuQTB1OUJnYVhaUTA5R29NLTRrZXV6VXlEV2RZWGw5Z0dEdHhoNnZJUnFjZ19FMXJWT3lnd25tbWtrMnVoS3lEaFpsX2thMkp0UE1JV3g0UXhQSVE1aXc5U0JhV2VSWlowSnZETGlQcWVNWlhFQ1NvM1hjTGp2UzZDeHZpYV9Mczl4UFU?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Cómo participar en la jornada de espigueo del Parque Agrario de Fuenlabrada",
@@ -1291,6 +1298,13 @@
   ],
   "alcorcon": [
    {
+    "kind": "noticia",
+    "title": "Donación de sangre",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-13T07:59:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uSzFyby1xZ3FUWS16UzJXWEVzcmhkbWhtd3RjaDhGMzJhekRxRWplaXB0RW95MUxiTXMyM2NVS2R4dzlNUWNkU1RhLW1BZTlSR2lLY0xmQ3dzMEdSWVJ3?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Observatory II on the management of dyslipidemia in Spain: methodological design and action proposals.",
     "source": "Clin Investig Arterioscler",
@@ -1303,13 +1317,6 @@
     "source": "J Healthc Qual Res",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1016/j.jhqr.2026.101256"
-   },
-   {
-    "kind": "noticia",
-    "title": "Donación de sangre",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-10T11:17:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uSzFyby1xZ3FUWS16UzJXWEVzcmhkbWhtd3RjaDhGMzJhekRxRWplaXB0RW95MUxiTXMyM2NVS2R4dzlNUWNkU1RhLW1BZTlSR2lLY0xmQ3dzMEdSWVJ3?oc=5"
    },
    {
     "kind": "noticia",
@@ -1498,18 +1505,18 @@
     "url": "https://doi.org/10.1007/s40120-026-01104-w"
    },
    {
-    "kind": "publicacion",
-    "title": "Real-world use of finerenone in heart failure: the FINE registry.",
-    "source": "Intern Emerg Med",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.1007/s11739-026-04616-3"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
     "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
     "date": "2026-12-08",
     "url": "https://clinicaltrials.gov/study/NCT06345729"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Real-world use of finerenone in heart failure: the FINE registry.",
+    "source": "Intern Emerg Med",
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1007/s11739-026-04616-3"
    },
    {
     "kind": "publicacion",
@@ -2499,6 +2506,13 @@
   ],
   "takeda": [
    {
+    "kind": "noticia",
+    "title": "Un reconocimiento a la voluntad de servicio y al esfuerzo continuado",
+    "source": "Diario de Sevilla",
+    "date": "2026-12-13T10:29:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3hrUXYtUTVYRlpCcm5kUXBvV0NwYjlkTVNfRXlwQ3FWbVdEaS1YSGNWMGpMRnJPZ0tnLUt6SmpCM2x0a1MzV2dNdGNwa1FJcHpVMWlzQjM5SlI3Q2NMWFpVN1B4YnVtN1FaXzhPLUhQUnVYZWRtOE1NTThfU01ncjRIWWhkOGJpcUdraVI1SkR3QV9haEZWX293ZTFkQUV4WXo5eWg1aXdOMThVMzB5SjRwdEdqTHFjc1HSAb8BQVVfeXFMT0FwcEdyRkhQMUtYc2xVd3BTdkR4X3Uzc2JSZEhmaUZYeWQyQ21hSlRsYW1BckpOYldmRHlKRE5wZklGLWhkQXhUUTBvTkN3Z0hqSWZFM05TUzlQYjZVMVo1dVdPcWFrUk05dlJFdFJrS3F5MWsxbmtvc3gyeVRucUdIT1hrOVFleVhCdE9menIwZjNHYUtISkowUXFrcmpoMzNPTmw4Z2s4MzZmZEljLU16UFFyeXJZZzhKVlNRMlU?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of Mezagitamab in Adults With Kidney Condition Called IgA Nephropathy",
     "source": "ClinicalTrials.gov · NCT06963827 · recruiting",
@@ -2852,18 +2866,18 @@
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3dOR01lRTl2Yy1LOU1jUEx2Y3IyTUFiekN2N01XTk02bFhyREVNSUh4ekVadXRjd05ScDVmWml1bXA1QXRxbGFYekdsS0luS2stXzhSU1Z0WDBSeDN0ZTJja0F2SmdGUW9jXzlhVi1KMmtTYlNoaDdNdE9XVGlDWVFkVXBGcVk2bHV6a21kMmd0dk1JblBoUGhWcU5nblZoQ0JoNExYeUx2djRIaU93eHZwWmEwbkE4MWdKdm9abkxHUEHSAcMBQVVfeXFMTTN3TkdNZUU5dmMtSzlNY1BMdmNyMk1BYnpDdjdNV05NNmxYckRFTUlIeHpFWnV0Y3dOUnA1ZlppdW1wNUF0cWxhWHpHbEtJbktrLV84UlNWdFgwUngzdGUyY2tBdkpnRlFvY185YVYtSjJrU2JTaGg3TXRPV1RpQ1lRZFVwRnFZNmx1emttZDJndHZNSW5QaFBoVnFOZ25WaENCaDRMWHlMdnY0SGlPd3h2cFphMG5BODFnSnZvWm5MR1BB?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
-    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-10T12:23:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
-   },
-   {
     "kind": "noticia",
     "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
     "date": "2026-12-10T12:23:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-10T12:23:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3491,7 +3505,7 @@
     "title": "La AEMPS presenta los resultados de CHESSMEN para abordar la falta de medicamentos en Europa",
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkVBWjZwcFBKZkNWR05yMHFrT2xPR0xsRjRYdENCQVpIR0UxcVBRMmZUMGloWlRtbGhueF93UWY3MWN4dU1jV25HVlVKZngySU42WXhZeUMzLU5hSUJ4OGVCaXhPMWM1eTdDQmg5aUExZ0o4RGRaMzBNWVROMEU4TThlczBKZ2JhelpaNThFdjFVMHp4YTNGY3VsMWxLU3VBRkVlaFZTclVScjM0Smc2WVBqdEVJT0FmOUdaSGlOSVFfVThpT0ZKV2ZB0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3651,6 +3665,13 @@
    }
   ],
   "ranm": [
+   {
+    "kind": "noticia",
+    "title": "El trasplante, la cara más humana de la medicina",
+    "source": "Real Academia Europea de Doctores",
+    "date": "2026-12-11T13:27:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EZEtlQ0JxWmx4T3hnR2ZwUlNUYk5EbGNSNEE5RFFManlDUXhlV0Q2b0tJRzR0SjdJWkkxUUlHODI2elJVOUpBaUNnOFJra2JpdDdoSnduUkhUQU1aNVZPcW1RM0NFZ1NZZHVwd0p2em1xT0xjNjNUYw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La Real Academia Nacional de Medicina reconoce la labor solidaria y asistencial de los sanitarios de Ceuta",
@@ -5011,6 +5032,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Incapacidad temporal asociada a la menopausia: Semergen reclama criterios clínicos homogéneos para evitar desigualdades",
+   "source": "iSanidad",
+   "date": "2026-12-13T09:15:26.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkNsT0FUUW1HcmFzeDN3R0V4VnhGOGpmcUp0WVdyd1N1ZzZ1ek1MOHJ1TmtvWjdoUTg2REF4Qk9SejdraEdIRkZEWlFEai13OG1VbTVFckVBRU9UQ0pLc2tqbjYzUDFTa1B0R0h4Wm1WekJ2SUFIdkcxRlVzb1VoRm9EMDNuZHg2OExPR0tPSGtwWnhnZ0p1R045OFlkd0MzS1pBYjRpNTI4UnZ1VWlhVHNxLXllTHJVUFIyZVhTX3VpZnZ1aW1CdDMyQlNBQzlQZEdKVGhSZXFkeVpuLUNEeg?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Noticias breves. 13 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-13T08:18:19.000Z",
@@ -5023,14 +5052,6 @@
    "source": "iSanidad",
    "date": "2026-12-13T07:07:51.000Z",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1FuTjItVXQwTEQzMm5UMEVlX24xVy1qRE1CYVo3ZHpCZzdSTGdENkZhd2xBU3I3SldXaE5zZGI2NFpsU2xBejlYeFZIZm8xNm0tdGJMZ0NrazNVVnR1VVJKWU9yNkowbm5KSWVRR3dpUE9PTm93U2xqRkpWbkdYQWYwOWhKNXVpQVlyd3MxVXRXOE9PemI4UFBPRkZVbFE?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Cirugía robótica de columna: inteligencia artificial y navegación intraoperatoria para mejorar la precisión quirúrgica",
-   "source": "iSanidad",
-   "date": "2026-12-13T07:02:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQelJjNmswOW02VmVMSWlPcEpGRWR5TENjSFZmMUtWaUhBMlZ1dnBCOElPVTI5YVdMLXBEZkFFZFVLU3BGVlZpbXhFT2lfazl6RExUc1VRY2ttTU5XdDBfRm1CeHV1U0tWVWlaZHR0blRjRTNWa2NmMm94UXptR1lEb2ZQckd1ekxkX1RtX1pkVkluUkNCekpGWmM5Y1dZNjJPRXpOSWtuT1kwN1BzSzM2MjhMZ1BXeTEwemVkem9fbVc4UDg1Qk5MWlZkakstZUxsc0ZqMURzS1otU0ZlYUtV?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5091,6 +5112,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Ultraprocesados y salud infantil: “Hay que ampliar la visión de la alimentación en la prevención de Pediatría a Primaria”",
+   "source": "consalud.es",
+   "date": "2026-12-11T21:30:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3EzM2pKbzBSVGs0NVVGN1cxR3RxY3VhMmtQSXdJZVpUWGdseUhKbUxXMWs1QzF3V2tUa2piTVliM21mbFhfQW54WUFWNjNMNGw0WmhDWk1RYU1aSGVHdWUtOGZXZzZYVzZlc25YYTRhNkNsZE9UZi1qTW1yclBYTHNhbFZxS2JfcGVqS2V3czJzbUc1RWFjakQ2MXpBeVFnaUVxSUdnZF82MHdQS1Y2SEZDTTZyY3dqNG40SG5CdkZ0Sm41ZEFqSVRicjlrWmJkSnRZMEQ1UWh5aU5DVU5EZHl2ZkV4VHhHcl9ScU9n?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "La Paz realiza con éxito un trasplante bipulmonar con el donante en asistolia y receptor más jóvenes del mundo",
    "source": "iSanidad",
    "date": "2026-12-11T19:13:24.000Z",
@@ -5139,6 +5168,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Europa designa tres nuevos laboratorios de referencia para reforzar la respuesta a amenazas sanitarias",
+   "source": "ConSalud",
+   "date": "2026-12-11T13:56:29.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWlZmdTVnc01tTjFpVzRjQVloeHA5dmpOc0RvelNUandqU0JobXdNdDFtVFk2YVdrTVZhbkRFcFA2VmtjZ1pGcjYzR3pKMHBXVWQ2bUhmdG9CTGpBbFo5WUhIVHlNVmpWZF91LUs4Z0RaU2kxM0tsOG5XTDBNU0g1ejBTYkxQU0stWkt0clptR0RyeWxYZmhDM21JRzk1cXNud01uUXpHQkZ3MHpzTmMydml1b2tOamRmWlVKQ1VjeXQ1eXJXUUFRa3R4MEN5UXJadjQyNGVMbTdLM0QxaXc?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "La SEMG fija el 2027 como el año de la «transformación real» de la Medicina de Familia frente a la sobrecarga y la inacción política",
    "source": "Gaceta Médica",
    "date": "2026-12-11T13:29:41.000Z",
@@ -5151,6 +5188,14 @@
    "source": "ConSalud",
    "date": "2026-12-11T13:27:20.000Z",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUVFnaDR6c3pYaGdKek1yOWp3VTg1ZVdBM3dNVGppQm5DemphSDdnV2owVVN6MmdZd3pLSFhzeDI4YzZnTHlQZEhTOTVUcTZiR1RXN3FfWmxRM29hYS1XQzZzMzhHTGJpX0Y0M2lpRmtUWWxBVlhnd2dvZWtDbldGcm0tWjZsUHFienZXY291YVpFcGE5YjVoYndfUVVtTGpSbXREbFgzMThHQ0FaNEFfUUlIRUg1U2JwaGxYRW0taHpJUXg4ZTNNT1NPcHBuc05BOUNvUTFieUViMWk0Q25IMFE2a3Z5QnF3YVN1VU1HMkI?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Una bebé de menos de seis meses y sin evidencia en literatura científica: así ha sido el histórico trasplante bipulmonar de La Paz",
+   "source": "ConSalud",
+   "date": "2026-12-11T13:19:22.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc0drc016THpRRHRpMkJVbU5yNjZ6SG15aFByUkxGWmpJMEFRNzZTNWJTNXp5dV9WRFpvMGczYmhBa1N3M0VvcGtrN2JJSTlISWZHN0p6SE16TEhSTUt6bmxoZUhHR2lGV3pzYlZ0TXVJZm1udF84NVZaY1RwZjVva0tZTUJncFRGd2VMWUtxSXNOU1JzeGE4NUFfbFc4dFBhVTg5c0g3N1FDbzhJYURORVRHTmN4anpYVGY4MEtlZ2tkQTBQRXNBNXJFcW5CcWwwalJjQTZOUmUxSjlGSGFCd3NNcURkVlA5NWhlUEhZaGo0aDY2RjBpWXVrRWY?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5207,38 +5252,6 @@
    "source": "ConSalud",
    "date": "2026-12-11T11:24:48.000Z",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdnJndWZabDhmaHNkZzJkSGtGVlVjYmtYcE9BT1NqN3RUMWxoQzZnUS13OVFDbG1qZTFrNlRPNGp2a3Q5MXFxUkdyeUdMUDEzdjhRR0lBNENYQmtjcjdyaEZhZmtUbURLV1YxLWFEQVNNdnZzejljZzJ0enNFWkM2ci1fRDIxTHkyQTNYNkpCaVVvQzFmMHlLdmpiUFY2QXg0WE41aGR5QVNBTXM2Ynk0ODJHZW9aeURXTUs0TFhOWG41WTV4N0NYSzhKdTVaR1pObGpGLUp2dVc?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Cáceres recupera su primer centro de salud con instalaciones modernas, sala de urgencias y nuevos espacios de fisioterapia",
-   "source": "ConSalud",
-   "date": "2026-12-11T11:04:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTnZBbVNzc3UxTHZ0QzRVcHdsOS1YZTJZUjQtejhlb0xoNVBfUEpPcmpzWUhCNEZpQWhRLW00S2Mya0JiNG8wTXJUb0M0aTZCUUl4WHk1VW9MYzhHc29pMmI0Skk1WEg4a1VrTjlManpCbTdnRUM4Mkc2VWZUYUo0OUU4X2NvT1JmSXZMckxNeUhXbnB1OVZlNTBINzFRX3EyWHJhQ3RoY1dSXzJCc0RvVGNNaTlyNDBmZzZqVHB2RWYzRnlVM2VubFN0RTA0ZjlfQ0tEX01vbXBaVGNObjdidG1mc0M0UHBVdkoxd3pMclB0M2ZvSHNJUlRvd045Tk04VEww?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Matute espera tener aprobada definitivamente la Ley de Farmacia \"para Reyes\"",
-   "source": "ConSalud",
-   "date": "2026-12-11T11:00:47.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYU8zNzluNkNadkhzWXR0TVJZTWE2U3FIRXBHODZoWWVaR3BLejl1bmw2TUh5dDJmVXBEVnBCMjFNa1pzcWVpYnBndmgzeUVxSjR2TWZPVnVId1NwbTJweXE3dEF2cjdQdWJDLVQ0OE5EbXB4bG9RaGRjay05Q3FvWGt5TEN5WWdrNklXVTFaRG5jbk5Qb0E3V2NMY0tjb3UzZWlaRi05TTJnVlRKY0YydnROLWVrZDBBNUxhNERBUEg?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La UE registra un aumento de las principales zoonosis en los últimos cinco años y más muertes por brotes alimentarios en 2025",
-   "source": "Gaceta Médica",
-   "date": "2026-12-11T10:37:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGxYVS1mRElsSml2d2VxVHhXWmtjblhRVjhKRTJFMzhHbmN2NWVSQ01QMzJaRGhZZy1GZmN6ckQ4QjJ0R3BMektTdmdJdUQzZVZ1WEpua19SX3lnblRVOWs0VHczRWkzTERjQ3lsdTc2Rmk4Tl80VjFXd282eFQwNTZRV09uV1N1TmwzSFBod3ZCbU1VX2FlcTFlenNoMVJOLWk1SF9vX2lXQWRrOW5JemJsakh1N0F2QXZSVjFn?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Un hombre estéril desde niño consigue producir espermatozoides gracias al primer trasplante autólogo de tejido testicular",
-   "source": "ConSalud",
-   "date": "2026-12-11T10:34:20.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSVpILTNHRVZpaDJyby1BdmpETTVGRHNra1dyN3NPc1dkTEQtOGROYXFxbXVKS2FTd3lhdml2VWR5MFZmTHdTeGM2YUctbkUtRnRMWlRKSG5IcGhiRFNRVnJ6MGRjTWFnODVvbTdoRGtqMFFhRVRFZnRUc2xXeU1WZjdwVmJMMWRFbERLX2xFQWlHbVpib05ja0FZTGF2bEpLWTNucWdHQUw5bzZZWGhSMDRWMHFycmRpNjVRUHNRd3plUG84WFFNZ2JadURDU3JxTHMySGJYV04xUnlJajkzY3RPaTZQcG84Rnh6bmR5ZXVkdw?oc=5",
    "outlet": "ConSalud"
   }
  ]
