@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:40:34.910Z",
+ "generated": "2026-12-13T17:29:04.947Z",
  "since": "2026-12-06",
  "until": "2026-12-13",
  "sedes": {
@@ -2743,18 +2743,18 @@
   ],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -2912,7 +2912,7 @@
     "title": "Dos factores genéticos se alían para mejorar el pronóstico del cáncer de páncreas: \"Esta interacción no se había descrito antes\"",
     "source": "Redacción Médica",
     "date": "2026-12-10T04:08:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPd0EwYTVIa0dFaDRRYUVxdU1CLWlFeHdlX2tZd2k1cFg4RDl1TTNnMG12MEdmbk41UE9YVkp6TVZ0a2R1MmV4eGZiNllWOVlzMlp3blhFMGNkX1RWR2IyZHY2RnZJT2EyTGpXdFhHNnNzZFlnTWVjVVg5bHVvcHJaNDFXV0taRjc2cEdtdlE2bDJLaktxbnJNSkF1VGtRbXlubXl4OGZXWGhhUDJhRDE3MUxTdU1xTXRROG41ZDQxTTRlcHZnQ0dUSmYxSTF5X1h6SmNrcjlPcVg0ei02dnhfXzdnNnlSVWJCam5nNTViQnZoRkFCUXJHdldlX2l4WTB0TnNtTlpUcnBRX3ZaamF0SXF3N3RZdmNTODlYQzlwMjBXQdIBpwJBVV95cUxORjNWZlJfcXRoN2ptNEdYcHpHaXVwZVVvNUFBOVk4UERRZVlmeHAwY0c0cWQ1YjFiUmp3VXlHd2g5MDNrcmFRcHNSZEQ0NkpCVmdpUTJic1gtX0ZxLUpFMlRJOVpfNkRfYmdYVHlfYUs5VG5SQW1abkN1cTQ3dXMwbDRLVGxSZ3lyNElkZjdOVTlIbTZqSFdVQmhHRFVRR2hueGlzT2tPZ29PS2NRUlZIT1ZtRC1aYUVfRS1qdkd3elhyV3lLVEpjR0JISDd0cHN0T2t0Zllacy02VkRodGFQNHYySXVsR0V1cFZ0em5RYnYycnFyMncxREVlQnRLbDRockRYUnlMekJpcmZBSjZDWEVjX0oxWmo4Z3JPX24taGs5cnFsMG8w?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxORjNWZlJfcXRoN2ptNEdYcHpHaXVwZVVvNUFBOVk4UERRZVlmeHAwY0c0cWQ1YjFiUmp3VXlHd2g5MDNrcmFRcHNSZEQ0NkpCVmdpUTJic1gtX0ZxLUpFMlRJOVpfNkRfYmdYVHlfYUs5VG5SQW1abkN1cTQ3dXMwbDRLVGxSZ3lyNElkZjdOVTlIbTZqSFdVQmhHRFVRR2hueGlzT2tPZ29PS2NRUlZIT1ZtRC1aYUVfRS1qdkd3elhyV3lLVEpjR0JISDd0cHN0T2t0Zllacy02VkRodGFQNHYySXVsR0V1cFZ0em5RYnYycnFyMncxREVlQnRLbDRockRYUnlMekJpcmZBSjZDWEVjX0oxWmo4Z3JPX24taGs5cnFsMG8w0gGnAkFVX3lxTE5GM1ZmUl9xdGg3am00R1hwekdpdXBlVW81QUE5WThQRFFlWWZ4cDBjRzRxZDViMWJSandVeUd3aDkwM2tyYVFwc1JkRDQ2SkJWZ2lRMmJzWC1fRnEtSkUyVEk5Wl82RF9iZ1hUeV9hSzlUblJBbVpuQ3VxNDd1czBsNEtUbFJneXI0SWRmN05VOUhtNmpIV1VCaEdEVVFHaG54aXNPa09nb09LY1FSVkhPVm1ELVphRV9FLWp2R3d6WHJXeUtUSmNHQkhIN3Rwc3RPa3RmWVpzLTZWRGh0YVA0djJJdWxHRXVwVnR6blFidjJycXIydzFERWVCdEtsNGhyRFhSeUx6QmlyZkFKNkNYRWNfSjFaajhnck9fbi1oazlycWwwbzA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3159,6 +3159,13 @@
   ],
   "sanidad": [
    {
+    "kind": "innovacion",
+    "title": "Matute defiende el rol de la farmacia comunitaria y readaptar la Ley del Medicamento",
+    "source": "Diariofarma",
+    "date": "2026-12-13T16:57:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQempKSk55MGFTNWFSMW9oSE1KVXJBdXRoWUM0SnJkbEd4RlhuekctNXd4VGFYRVBibW1IT3laOVZiV0xtc0M3ZWxCUTVBSFIxNHZtZF90VnNvTjJqSUpWZ1JyMEZsZjhkTENtQkdaR0ZzUDRrQVhReGNabzQyVTU2UmJIZVRZZ2w3ajExbzM1NGotYjl3b2FZRHJjTjJKdXN1T1BPUU9JczZRQ091U19nZng3SEJpdHFCR3Zj?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Sanidad oficializa el 'nuevo' Comité de Cuidados en Salud con más competencias en planificación enfermera",
     "source": "Redacción Médica",
@@ -3262,13 +3269,6 @@
     "source": "The Objective",
     "date": "2026-12-08T04:25:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkRFdTRmWUF0a3NOM212bGQtSGdsVl9fZUJ2dm04YWtDZWlkOFUyNjVHMjI4cm5veGM5TU9BWko1bUg3eUZmTTNtS2JIUy1TOGxZalpKYlV2R2Fhd2txNmNJTElnWi1wcUp5V3RaY2dySl90OTM5djdCMlJKOWhiSTlNVTViMHE2WGRpaGZn0gGTAUFVX3lxTE9GRVFVZ0plUjRkWFRlZ3dSVnlnRnJOLWxQbHFzMFFpbEFRclpWcC1iVmpYSzdFcV95Ui10N0RmbFZTZ3dVdlZfdkR0ajl1dW13TnlNQkJrMW5RekJNeXRmS19hNHJReFJ2THVkc3NaeUNKTXlCQ29JSGxHZUFPM0ZoNDd2dmRYcVFiRkZDZWc4QzFpNA?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Ministerio de Sanidad propone incluir las máquinas de radioterapia con acelerador lineal y los robots quirúrgicos en el sistema de declaración de precios.",
-    "source": "Vietnam.vn",
-    "date": "2026-12-08T00:59:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT21Ld3U4TmRMeHcxb25hbWswNnA5MHNLZWlNRktHNURZWF9OemtubjJaTXItajZaQ1h4bmNDaFhLUVUyRVdrRUdOZU9Oekgzb1RrZ0QtU0RPczdoYUZ5c05EcDJvWkVwbkVPRjZPQjhPSG8xSjl6b2VrMW1CcEZtWFJnMFkwcGdIMUhZUXR6aUstOEJ4aUVhVE9kVTZNdFI0THJxZQ?oc=5"
    }
   ],
   "ciencia": [
@@ -3540,7 +3540,7 @@
     "title": "La AEMPS presenta los resultados de CHESSMEN para abordar la falta de medicamentos en Europa",
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkVBWjZwcFBKZkNWR05yMHFrT2xPR0xsRjRYdENCQVpIR0UxcVBRMmZUMGloWlRtbGhueF93UWY3MWN4dU1jV25HVlVKZngySU42WXhZeUMzLU5hSUJ4OGVCaXhPMWM1eTdDQmg5aUExZ0o4RGRaMzBNWVROMEU4TThlczBKZ2JhelpaNThFdjFVMHp4YTNGY3VsMWxLU3VBRkVlaFZTclVScjM0Smc2WVBqdEVJT0FmOUdaSGlOSVFfVThpT0ZKV2ZB0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3787,6 +3787,13 @@
     "url": "https://doi.org/10.1177/15533506261517474"
    },
    {
+    "kind": "noticia",
+    "title": "Universidad de Chile concluye la edición XXXIX de la Escuela Complutense Latinoamericana",
+    "source": "Universidad de Chile",
+    "date": "2026-12-11T00:23:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcnp5V2JNTWZkUThNTGNkRmpFVnNFNk5VTnA1aURqNnVRRFhsWTN0SmMwb0VlZlJFTWpWYWRYdThGMElWSE44MVBuMmtPT0Z6YThOaVRURFlWWWZaVnJyUEJDc3FMSnV5bmMyd3RpazJkZFUxUVpHS0tVNWI2UmJjaDlvYm1TQQ?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Electromechanical dynamics and myogenic responses in cerebral smooth muscle cells and capillary pericytes.",
     "source": "J Physiol",
@@ -3876,13 +3883,6 @@
     "source": "Intensive Care Med",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1007/s00134-026-08689-8"
-   },
-   {
-    "kind": "noticia",
-    "title": "El noroeste y el centro-sur de España tienen más riesgo de mortalidad por suicidio",
-    "source": "SINC",
-    "date": "2026-12-09T10:53:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEp0ZEwzWmFHLTBwVUpLYkZLX3ZGanZvaWFsUW1mc2IwYjlEeUVtMjhUMGN2TTAzQVZldWZibE1JdlFIeFdfaXlhYnZ5dWQydDA4cmtkU0JMM3Zib1NwVW5QSHVHandlUGhGNFBmYzZ1QzdyYWhNOUpWWHlBMGdFQkp3aE5ZQndjZl9WRFZpaU9nM2g1R2hHZ2pxQS1iREU1YjhRR001djJUbFQ1aWdOQzVsQmp3LWw3ekE?oc=5"
    }
   ],
   "uam": [
@@ -5066,11 +5066,27 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "¿Quieres hacer otorrino en el MIR 2027? Una provincia se estrena en la especialidad de los R1 'solitarios'",
+   "source": "Redacción Médica",
+   "date": "2026-12-13T17:02:32.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMVlpT2VHVmQ4d0hrb2RURHl0U2UxQlRaNVZMdG81bnJJOU82b1F6enBMczN0SVVLZ3VxRHZJTGNOckU5aVBRTk5oZk9IaU00OHcxcWxSeVpvMFlWWmtkVC1lTlE4cXp5bFEwR05MNnNuQWRqY0VCUk01dm1Kb3lIM3BxdkhtczhJdGhPX1Q5Q1VUdzVUWUNEbkFLdTY2MEtwR1RmZ2o4QmpMaVNhQk9ra1dvQ0Q5Q2p2QTJPQVl1YXQ3QjBBbXVnZ29aZ0dINUdwZVVhWVBJWjNpWGx0V1hmdjB3NnlMTlA2MzlNamk0SmluZ25ZQXfSAfsBQVVfeXFMTkhnSnZHdGd5ZWJyemFKSDFYemtRUUo3LWJxbTJoeXBJd2ctS0lPWmRqTV9RUlZrR2dibjg5aGd2bjNyM1FhMFpaUlg4aEY2UVNVMkNEOUVHVGt3Z3BBdC10YXJHOG9YSWltcmgzYXdrZExZSGVhbk41QWhzZTB4bWFwNE5CM0dtOWlWNlZCN0NYSm5fRV9mODJPajdDV1F5WS1PVVBQVmM4S2tacUtTRHRhbE5BVUN4LS1ZNkxBT09qQ245di1ScnNZVkhMUGpwYTREUEhWT1BsTGc0c1Z4V1NUalRGQnBjS01Sdmt6cm1JazdtMG1OR0tLR1k?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "¿Qué es mejor para controlar el azúcar en sangre, un paseo largo al final del día o varias caminatas cortas?",
    "source": "ConSalud",
    "date": "2026-12-13T15:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzRZVUQwaDJWb2NWanU5TjhQcWJaNlZ5SkRNa2swU0JvMlZQTFpsMjJYRkFLV1VhTWoxU1NncWVvMmpaSzRRbTZuNGwtRUZ5MnFnaFVHX0xKOVFCMnZYXzZUc3EwVWhzYldJWlNIZ3h6N1I0QTJHLW40cXhNTTA4aWlQZnpMS2NvTWwtSDl3MllmX0traWdaN09XOXYyZ1RGS09kc3ZfZjdZc2JZWnB2c2dtMjZtMEJtRGcyc0lWdEhnaV9SZ28ta1Q0cw?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Quince minutos de mindfulness: la app con 'sello médico' que reduce un 30% la ansiedad entre los MIR",
+   "source": "Redacción Médica",
+   "date": "2026-12-13T13:56:56.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0xKNmxtX1gzTGFYd3NuLVlZVDI4cEI0cUtlRVlfZDVGbUNDOXZRb1JwRENoY2lJQ0UwNnJIbmhuX1BoMlVsUmI5WWdCY1NRb3htUlpMTTg1am91MWhoZmFEMjUxcmNKajlVMlRmX19oalZROGtBVktmUnREMllOY1FORmV0WUZyOGFEanFQQzJ5SGFXY0xsZndETHlVUnlWZmhuOUFBam5XMlZ2YmM5VEVpYzZRTmNlVTIwXy0yVHM1bXZpRkxTMF9LNDhncGdNMHF1SGpJSC1fS0gzRDBWU1dVZkZkV2xudk10cVNhaXktWWpGenFfQ3k2MkFsZWkzUlHSAYcCQVVfeXFMTjFVMExPdTc4bE9rQzZidXdSVzlLNkdOWDlqemVRUFBia1A4LWhSbGxUSTJ5NnVHenhDc2FLSzBia0gyS0xucVZPcU93S3RsNFREOERMYU9sRGxjTVBFTVlpRHVjMHY1MWM0WUhJdUFadWJvWG00WEhLajAxVHhPUWZfMzBOcDl1UGdWS29xS0NrdUxQXzd2TUpNUVZGaENyXzNoOTN2R0N0U2tDSGl3bnVsNHg2aUpPeFYyUkhHNlNodVhfazA3Yks4WjdGOFpnc3JaVVh4dFA0SWt1TjM4b3BxLTdVaWR0RlQ5VjdIUm9OWnJlVkFIZ1prV3NoVGVjalIyQV9NSVE?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5150,22 +5166,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-12T15:10:59.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMGFCTXIyWXJkaTd0eU5WXzZoYmNDUWoweC14M2dHMmp2WTJFVWEwU0NXSThjN0JPclhQMVozdjhrZEZ5RlVQU0g5RXMzalpWVnZpbkVYYXlyWmdZNWdQOElkMzhNX3llQ2wtWHo5c0dPc3g3R3lCbnpqNGhUSktyM1hIUGF6MUZNQTR1N3d4ejV1MWNXeEdVTllaQ0JRWGJxZERrN05tODRXRldpbU9WSHp3YkgxeGZsNTltTUk1eWVlcmstd0w2SHJlWVZVSGJ6LXk1RGtic1BVOUZjS3ZwaVN6aUR6WHl1V0JF0gHwAUFVX3lxTE8yckNnZU8xR2FtdUktUFJlZEwyQ21BVG16U3VSVE9UbEtHSXA1UHNfRkZEWVpjWXMtd3FOZFRJVWNNcl9pczRibzRTN2JZc2JidzRVZDJ3dUxfemdIZ0Vkc2JRczJJRGtzeGdkRjEtdVBPaXBSUHVRNTlLWU1UTDctUWZaZjZYMVRHUk9IcjUySWt0bEQwUXVoOXpwTHp2R2xFRVg4NjJzTGw1Vk9MYXlHSk44ZkNzMTBVczNOLVRUV0ZPY29aS3RrSEtHMWhFd1ZmZHFpd3A2Zk9rbHg0N3NDSVgxeU1xYzFXVDJZc1lBdQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "\"Buena parte de la asistencia depende de que los cirujanos sigan operando de forma voluntaria cuando acaban su jornada\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-12T13:51:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPQ1l1enl5bEZnMkVqY0NndVE0N0NBdjQxUGhtaklKSWQtekxiUFZLeVlROFE3Z21DYlJiODQ5MVNEQkxsdjNvVFg4TGFwX2FHTm9IcVFRM0ktMnRtcHNLMjJzTkFvTjVEQ1BUUXExSnBoT1B5bkc2RHhXMURvNlplZmRXZWIzWnNoTERGUEl2WjN5U05FVU5OZm0ybWE0b2E3WHFfbzVFY1NZVU5KM0Q2U0E3aG5QYWpETVh1YUhLYmFtMFJDYnhreF9paDFycjFFZW0zUGZiZEE4OWllMUU0RGV0MFpzU1gtdC1ZTDJKWVlXOTd1Y2dDMUFialdFcG01ZmloSWdBNFJhUTdVTXJJbG9US2dzODUzdzJ1SVlvaHBNdTljSGwtQUR4MNIBsAJBVV95cUxOejFORmVKRmFVXzZ2YWVZM01OdDBxSGlyOS1fUG56cy0zUHFpM3Q0dTVJVXVkeDRCMWNvT2xTSFVmX21UQ2J2c0hNUGVVd01JNnFXZGNBWmkwYi04X1RXaVBwUGdvN1VkLUozNHYyd1M3bUk2a0Z5dGtFeEtlcmlFejRzQXk5V3ZhMUw3RU00clhYc2p2SlNFN0VOY1cydEpWeDJpX3daclV4SWo1VmNKRUlnVjloSjVJMHE3alJsc0lpMzlnZDEzVlZIYm55UTdHb1dGRk9wVXI0Q0ItdkRSN1cwNDYycFVvUWozUUN5ZFFvMGtpeWVOQjNkQlRjbnVTSmpZakV5YVpPT2MwaWw4RkpqRlk3SVgxSGZpUWNFUE5ISUgwdVV0N0l4TnFKUThM?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Ayuno intermitente, cenar tarde o dietas de ADN: la Ciencia pone a prueba los grandes mitos de la nutrición",
-   "source": "Redacción Médica",
-   "date": "2026-12-12T13:01:33.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcEtXczNfcnFLTmpCNEJEWGlLUV85Wm9QR0NVZ3ZTNTNyYWlsUFIzZHlYcXBzVlhpN1RNNjhzOTJTSVFScURXVHo4aFphQVpGTlNuSUx5bEFqMEFiVjVVWjVGcENIZ1B0ZXh3M0pZTHRpN0hYQjFHZl9vR1ZRY1ZGaW9fTmVTaEFaMjNPVEs4SGttc0VOaGd6Rms5VWZqbVE5OTlYb3daZzBaT0M2SUVOb1F0U2RzYXBRNW5mRTEwWm9iWjYzOXh4Q1g1aU1XMzRCOEtBLW9xaUEzYnBvQ2pPM2MzSU9EcnpGZzRyNTBQM1Vxd9IB9wFBVV95cUxORUFNUTNSR0pQU19ISUZIc1Z2Wmt6dGE3R05lR3JuWGctd2t6b0VTa08yYnVBdWZDYkRsb1ZoN0FFbDN5M0syZkZGTEFBOUEzMDQ4b1d4RGhHTUlDN2p4ZUVzTkl4TmRsLVlnME82QnF4VTNUN3pscEg1bnNkdkM2QVdDSzNCc2ZJcTRteDY3M3c4cUpUeU40QmZkWjlpUGgtcGY0STU3cTBTb3ktcXQwak9SbnlYMXg5UElDTmNROWMxUEtnY2NtZmxfRWlrd0E4VmJBY3V4M2tWcUliTkVvdU10aEVoSURETkR3eG5mTmNDcFhxSlYw?oc=5",
    "outlet": "Redacción Médica"
   },
   {
