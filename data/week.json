@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:54:55.947Z",
+ "generated": "2026-12-14T18:43:59.360Z",
  "since": "2026-12-07",
  "until": "2026-12-14",
  "sedes": {
@@ -468,13 +468,6 @@
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEhsXzlOS3kxUUNNM2l4eHd5U1d3dUltYmt3cDNMenZWb01Vb3JlUmEzRnUxbnZIX0ZydnhnV01KSjJlMUZzWnU1b2VrZnJOaHVaU0hNRm5oWFVMaTd4QW1UekFlQ3NMYTVOVHVqUXYxOEM1S1lwQVRqUjZaVG1iNVBxZGhQZDRxTDd5dnRrdGNiUHJtNWZtUldFdklRZ2F1Y25pZUZFWVhnNFFpdzVUYlZoTFRVdHk4VF9BdUU2SkI0bmkxU0l0T3JvbFdUcndCNmNraWhIVjQ4bTBIVDd1ckZaRjhMSXc?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Restoring Autonomy Through Involuntary Electroconvulsive Therapy in Severe Catatonia: Clinical, Ethical, and Transcultural Challenges.",
-    "source": "J ECT",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1097/yct.0000000000001360"
-   },
-   {
     "kind": "ensayo",
     "title": "Study of Abemaciclib and Elacestrant in Participants With Brain Metastasis Due to ER+/HER-2- Breast Cancer",
     "source": "ClinicalTrials.gov · NCT05386108 · recruiting",
@@ -487,6 +480,13 @@
     "source": "ClinicalTrials.gov · NCT06931717 · recruiting",
     "date": "2026-12-14",
     "url": "https://clinicaltrials.gov/study/NCT06931717"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Restoring Autonomy Through Involuntary Electroconvulsive Therapy in Severe Catatonia: Clinical, Ethical, and Transcultural Challenges.",
+    "source": "J ECT",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1097/yct.0000000000001360"
    },
    {
     "kind": "publicacion",
@@ -1468,18 +1468,18 @@
     "url": "https://clinicaltrials.gov/study/NCT07516951"
    },
    {
-    "kind": "ensayo",
-    "title": "Open-Label Extension (OLE) Study to Assess Safety, Efficacy, and Tolerability of Lorundrostat in Subjects With Hypertension",
-    "source": "ClinicalTrials.gov · NCT05968430 · active not recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT05968430"
-   },
-   {
     "kind": "publicacion",
     "title": "Calcium channel blocker-induced chyloperitoneum in kidney transplantation: An exceptional cause outside the context of peritoneal dialysis.",
     "source": "Nefrologia (Engl Ed)",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1016/j.nefroe.2026.501638"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Open-Label Extension (OLE) Study to Assess Safety, Efficacy, and Tolerability of Lorundrostat in Subjects With Hypertension",
+    "source": "ClinicalTrials.gov · NCT05968430 · active not recruiting",
+    "date": "2026-12-11",
+    "url": "https://clinicaltrials.gov/study/NCT05968430"
    },
    {
     "kind": "ensayo",
@@ -1596,18 +1596,18 @@
     "url": "https://doi.org/10.1007/s40120-026-01104-w"
    },
    {
-    "kind": "ensayo",
-    "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
-    "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
-    "date": "2026-12-08",
-    "url": "https://clinicaltrials.gov/study/NCT06345729"
-   },
-   {
     "kind": "publicacion",
     "title": "Real-world use of finerenone in heart failure: the FINE registry.",
     "source": "Intern Emerg Med",
     "date": "2026-12-08",
     "url": "https://doi.org/10.1007/s11739-026-04616-3"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
+    "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
+    "date": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT06345729"
    },
    {
     "kind": "publicacion",
@@ -3055,18 +3055,18 @@
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3dOR01lRTl2Yy1LOU1jUEx2Y3IyTUFiekN2N01XTk02bFhyREVNSUh4ekVadXRjd05ScDVmWml1bXA1QXRxbGFYekdsS0luS2stXzhSU1Z0WDBSeDN0ZTJja0F2SmdGUW9jXzlhVi1KMmtTYlNoaDdNdE9XVGlDWVFkVXBGcVk2bHV6a21kMmd0dk1JblBoUGhWcU5nblZoQ0JoNExYeUx2djRIaU93eHZwWmEwbkE4MWdKdm9abkxHUEHSAcMBQVVfeXFMTTN3TkdNZUU5dmMtSzlNY1BMdmNyMk1BYnpDdjdNV05NNmxYckRFTUlIeHpFWnV0Y3dOUnA1ZlppdW1wNUF0cWxhWHpHbEtJbktrLV84UlNWdFgwUngzdGUyY2tBdkpnRlFvY185YVYtSjJrU2JTaGg3TXRPV1RpQ1lRZFVwRnFZNmx1emttZDJndHZNSW5QaFBoVnFOZ25WaENCaDRMWHlMdnY0SGlPd3h2cFphMG5BODFnSnZvWm5MR1BB?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
-    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-10T12:23:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
-   },
-   {
     "kind": "noticia",
     "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
     "date": "2026-12-10T12:23:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-10T12:23:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3476,6 +3476,13 @@
     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOX3FoeGNWNFljd0lfZDdVZDBrcjcwZEJ6NnBKQUpEdVJ3eG5CbWNMOF80UWFxYVF4bmloYkZ5Ykh6UjBiVHR3Zk1UYnVzSjlicGxWbzdCRW05Y0lSQ1JlYXlaV3l3bjcwcF8yMlU2UkVVMl9pNGVOV0VyYnlfT011Q3ltRk5EekVrQUlXaFpCdHZDcVBxdEFVVVJJY04xc0R3U3d2bHRZNTdseTcxTFVoNEVZdDdudUtkUHNVSklpQmozZlRuelowaExrUm9oM0JjQTdNNnJyRnA1MlVXTHRyVHVGTnRCQnRvR2R4RU5kcVhjeVJCQklYSUM3ZlJDSVVTNDI5Wk1VOE1BSS1hdXNSOUVXYTJRcW1YTWQ1OWU3bmNtazBz0gGPAkFVX3lxTE14YzROU3RUXzhrckVfSlR2eW5YTk8ybDJhczJETDJvR1JFU1RBN3hHSlZLbi1Eek9LVFVWcGtJTFFhLXNoRHlaMjYwbHAyQzFRUHlwM05oTy1DZWtZbUM4TW5hVm9FRS1JU3hKQk1aZWQ4R3NkaWVOVTdyOHNQZTl5dzZKZlBGQWFiWlRRZlRWTExQd3IyXy1oelg1QkZmTXVKZ1EzbVVTWW1MQ3JaUXdnNzUxSzBzNjg0YlJ0QlVtV3JhMTZva2J2T1RHSVNmSVFmSU1wVmhic2hpZEE2TFRTN0ZuYk9wWVZ3WnZkUXlyX2hoWmtHWjJ6Vk52Rm5jOWR6TnFqcEhpLTN1aDJGakk?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Científicos reclaman un Ministerio de Ciencia con capacidad política y presupuestaria",
+    "source": "EcoAvant.com",
+    "date": "2026-12-14T10:15:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaTRjbkdDWkE2MGpNU2lXWEtQZlAxZnhfNkVmYzQ2eXNkbUlvaDF3eldSeE4xOVVDTmVTaTNXeFhmaDRLWjA2V2w1Mk03c1RMcHlleUdaN3dYQUp6MWFqYW5OeHQtSS1XbFdsbG5wOHdWQkdEcExxM3lVTmFUdHVWUm5UbXVmNG5QdHRZaFlXZzJQMjZwYlV5MkoyR1NyTWRka2lZNUdyTmhjSHBoOFJIM2stVW5zUkdTZDladE1YbW1LZktm0gHKAUFVX3lxTE1Ba3ROUDFCQmprU01XR3lfZ0hyLU9vdFBfU3dwUEw4dmlFV0NXMnhfcUI3UVNBaV8yLXJ0Mjk3a2Z2bktueVdiZm9DN05oRUV0YTl1Rk8wcUlzeHYwZVZYODNvbHFESnI3NFpRcXNERy1vejMwQ3NKLUNiQmtpbVVYRzZkdVZnQ0cxNzJ3TVZ1OUlTd2dCNjVsc1FwUmRjejZrOWZaYm5GdEN5SzM4VEd4VEpmUVpLX19KcGZ2bGhaTEZHd3R5ZFZ4Vnc?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Más de 2.500 investigadores piden al nuevo Gobierno que la ciencia y la innovación sean una \"prioridad de Estado\"",
     "source": "Innovaspain",
@@ -3558,13 +3565,6 @@
     "source": "ANPE Aragon",
     "date": "2026-12-10T18:28:58.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE5JUlcta0hlaGhYUUJsRzlSTDFJRXJkQ1lLMW5mbHhVTXlqYm9sV1hZV21LTXJsRnFyNVlxZHExcUI1aV90bjJiS0ZKRFp2bm4tZ01IQTZTWE8yMGljbHU1WlNFNE9PbVRYek9KMEhSdmx6NHBpMDRWWkFVcng4OUZING5SZk9rWllQVEp5TnFoY0w1RnhjcU9KeW1Jc1BlRUIxc1F2eFFaemdSYWVvRjlWQkNDZTBBeTBuZWdkYlNsZlhPZ0NFblp4RW81T0psVDJ6bGZwNW1LT3hhRzVCZ2c2Zw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Ministerio de Ciencia reconoce a Cicytex como Oficina de Transferencia de Conocimiento",
-    "source": "Hoy",
-    "date": "2026-12-10T15:56:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONUJfLUkxcVhoSUZGTHlPUml6ZS1YemZoRHRDelFRVjAxSDBnVmh3NENrNXFWZ0duN0FhVTZRM18xNnk4U3E5TnFLcklWR1NGWExvc1VPaTdGVnhJX1FwQW5HWXUzMGZHODY1WHp3M3VJSThKeElpeXpkOFBkczNZRHhRWThMbE9OX2F4NllKVk5jOWl5MEdRSGJvd3FEWUVUcU83U1dqd0l6YUk0WDM3NzNEdE02bE5Lajk5SVppXzBTd9IBxwFBVV95cUxPNkF1NHZNZnpHLUl1bjJsVzBjU0JRSEQ3TjNiOG9FSzVXc0xZWFRxY1dMZzJERG5FdXVuWC0yci1zLXBtYWNkUGNDSHd1a3FQaFRVcHVxSkRlbWxFdW90STI3ZTFiaXZHeXpyU0UxRGVELU1aVFRTcGFuWDN6dmJhbmpSMEpNRnFUNEh2cUMyLVNfbUtOQ2dyYUF0Q3NFSnhRd0pVbTc3MnFTV0NPSVFiTGp2MmZTaVhpU0VFWmY1NWlNSnpTSjBr?oc=5"
    }
   ],
   "consejeria": [
@@ -4410,10 +4410,10 @@
    },
    {
     "kind": "noticia",
-    "title": "El plan de estudios de Ciencias Políticas que cursará la princesa Leonor en la Universidad Carlos III de Madrid: cuáles son sus asignaturas",
-    "source": "El HuffPost",
+    "title": "La princesa Leonor estudiará Ciencias Políticas en la Universidad Carlos III de Madrid",
+    "source": "Estrella Digital",
     "date": "2026-04-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTjdhYjE4VHZZVWRjajlyUVBBVE9kME5JTzdzMm9WQ190dTlVN2N4dGZiMlgzdmFXVHZJekk2dzltRnhyc04wYlQyWk5NUUI0RGVkMEk3ZmRpZ0Z2eFk3NnJsVjgxT05ZaFlhaEZUZ1IyX2ItTzhhX2lMcFVTVmYwQnFwdF9KRmNRZWlJY3NXX0h5U0o2UjJ6aEh2ZllBSVcwUEVpdmJHMWExaTVRS3BIQTU4UjBZYVppV1JjSlhWMjExcXRjbkd2Z1o5cGdHR0s0RHVnWWxQTDJfLVVwNGotUFIwcXliT19U0gHuAUFVX3lxTFBBd2huQ3BQSVRMV0NIcGpNNTlvekZEZVBnYW9wMTR6MG40a2QyMk1najZSVFlWYjZad1FSUjBaSzVPZzlDd1llRzJoOEkwd042RUpSRDJvWkZhUEVEdjVGSUQ3emUyN0FBQXIydWs2ekU0OFJnX0hoaUhFY0RnVVFTOUFLQ3NIZjZ1OUpvN09RMUJFNlBQdDJzbzVwQVVTWTJQNkl6NXU5V3MxVG9TcXhnS0R3Q3FSdEdSRFdNengwUVIxNjNVdXJlcWFwcmk1ajZBT245Nkw1WnZTUk9GMmhjNWRrXzZOTmtzbmVzT1E?oc=5"
    }
   ],
   "urjc": [
@@ -4623,18 +4623,18 @@
     "url": "https://doi.org/10.1371/journal.pone.0364153"
    },
    {
-    "kind": "noticia",
-    "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
-    "source": "La Crónica de Guadalajara",
-    "date": "2026-12-04T06:17:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHNER05zRkttdW9qcmF4QTJiTTY4bkFkZzZOeEJZVEd2YVEydVktYmI3WV9CLUJ2V2N1UFM4UVowWkU3eXZ1T0NjYXZtWThOcDZ5RFA3N1R1dmVfU0ozVjhDY1pVNmZ1QnhwMlRQbXpCeWt1cjNyMGk4b1dVQzNYZUFuS0NOODU4dG9MUktYRTU1bmdkRUxB?oc=5"
+    "kind": "innovacion",
+    "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-26T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
-    "source": "elDiario.es",
-    "date": "2026-11-27T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
+    "kind": "noticia",
+    "title": "La Universidad de Alcalá celebra la Semana de la Ciencia",
+    "source": "Portal de Comunicación UAH",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlhUzNqU2ZLWnZPMXQ4MDhVdjlFakVnQjEwdVM3U2QzUzEzRVJhck5FMWF1elQ3NElwbzFRb3ZHYkF1akVKWTJVa0VjYUdUcWdpRFA5YVAxQmN4eUFtQzF3aEZnY3dwd1IxV0ItS1VtaHpBRmExNWhzbXI0VUFuN2NVTjhZektIZHNmTy1MNlNORnZqdnNPOWFaenhHZ0ppbXZRcXYzYkFIdEhJQUhPc1lEdDNyQ0E5?oc=5"
    }
   ],
   "elpais": [
@@ -4981,6 +4981,13 @@
   ],
   "rtve": [
    {
+    "kind": "noticia",
+    "title": "Feijóo nombra a su prima en sanidad: polémica por contratos opacos en Galicia",
+    "source": "RTVE Stories",
+    "date": "2026-12-14T18:00:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGs3WGx4dGhhVHVDelV5WDhFUU50eV9sTHBnRXBTZDJFeHFzSUtWNzYwNGFpTWVoMF9qVTJSZGw2UzNyYmI5MEd2U2N6dWRvWnZiY1lOWkI0bDJjb3NiTzFiWHRoZERhdlpMN2xWYlhaeno0ZDRmVU5qVE5EMzhOU2U3eE8?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El Gobierno de Eisenkot aprueba la investigación estatal del 7-O que Netanyahu bloqueó durante tres años",
     "source": "RTVE.es",
@@ -5084,13 +5091,6 @@
     "source": "RTVE.es",
     "date": "2026-12-10T16:00:11.000Z",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hbXRyTi1MWFZzV0pNendSa2MtMWhrZm9NVWJ1bUUyYmdDUTh5U01HdnNrdndBUVBNWEVsU2F2bGdaNy1OV1Q1OWpZV0ZVVHgzRWJXelQxNWM4VnlaRmc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "IV Jornadas de Salud Mental: violencia machista y salud mental",
-    "source": "RTVE.es",
-    "date": "2026-12-10T15:05:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdTBFbTlCVF9WeWVZcm9KVXRkd0d0M0dfeFRBU2VrOGRXQUpVaUpfczR4YWVzN2Q5QWdIOVJBYnNZS3ZGdHkxbThuMTMwOG9NWVhQbnQxODV2aWViZXRLZllnRm1aTzdMV2pSNk9hNUMwN0stOHY1NUxoVHdqdDZLRzh5SU51QlNaMjlMbWRpck5IWHlkeFc4cjlkQ0t2R1RoR0d1OHo3bHZlQU1RakxPRHJxbGY0Vi1BS0laMk5ZekhVMExp?oc=5"
    }
   ],
   "efe": [
@@ -5255,6 +5255,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Noticias breves. 14 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-14T18:18:39.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JR0xrSjZya0pEUHZFRlVKUGZvTzlyNVhpeVd2dnZOZWZqNEdVS2lWd3R3ZWFzVzlfTHhZclJqRU85NU80bEJuRHFCa1g2d2c1UVgxOTVwWmE1emJIUlJTYi1hTUZWX2RiRkRodnlTeE5vS3JtdDVF?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Pasqual Maragall Archives",
    "source": "Gaceta Médica",
    "date": "2026-12-14T17:15:49.000Z",
@@ -5383,14 +5391,6 @@
   },
   {
    "kind": "noticia",
-   "title": "\"Más ciencia y mejor comunicación\": María Neira aspira a recuperar el prestigio científico de la OMS",
-   "source": "iSanidad",
-   "date": "2026-12-14T11:36:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObUZ6cGRVWEpqSEhpZHF0VzBqNjBUVGxDbVFKMG0zNzBlRGExclFXR1daQ3JpSVVaYlA1MGYxRnRPR0NxRC00Ui1kWnR2U24taGxRbHlILXRmX0xQdlhWSENaeGZHRGpCcEd5WkZqeUVkYnp2Vk1lU2dyQ0V3MEVxYkUzWTl3OW9fZ004eW1jWTYyVzl6b0tFVEt6UXNPRzJLajBqMngyUGREaWVvX1o5cVhrcDRkRU9GY1RsWUhFYW9kNnJT?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "María Neira confía en la reincorporación de Estados Unidos y Argentina a la OMS",
    "source": "ConSalud",
    "date": "2026-12-14T11:11:37.000Z",
@@ -5447,14 +5447,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La impresión 3D, llave para impulsar soluciones personalizadas que mejoren la autonomía de las personas con discapacidad",
-   "source": "iSanidad",
-   "date": "2026-12-13T11:17:57.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajFSdzlUYkVJME81WmhqaC1XcE94Sk5pYlYyQXRpaE5hN2lQLUdFcVFhUFRLR0EwT3V0ZnZJUDJobkVSb2hjdWNvZHVRZXotd09FYmNMbHJ3cndFYVFqSHpQbXBmM2N4U1pwSmthZGhnZmRpUjlKeHdPVTRvNndncFdxcG9Hd2NuTFdLSU81Q0VUNHBYMDJpNnhYZ0Q5NU9MNTJHanZNZnNYRHBZQjhqR004ajBBQ1NkNUhfa2ZNU3EyOG5QemlNa2U3XzlCUDV2QzJVUy0ySG05R0ZhdHJBMUlB?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "Las nuevas sustancias psicoactivas y la adulteración de drogas plantean nuevos retos para el diagnóstico clínico",
    "source": "iSanidad",
    "date": "2026-12-13T09:53:08.000Z",
@@ -5467,6 +5459,14 @@
    "source": "iSanidad",
    "date": "2026-12-13T09:15:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkNsT0FUUW1HcmFzeDN3R0V4VnhGOGpmcUp0WVdyd1N1ZzZ1ek1MOHJ1TmtvWjdoUTg2REF4Qk9SejdraEdIRkZEWlFEai13OG1VbTVFckVBRU9UQ0pLc2tqbjYzUDFTa1B0R0h4Wm1WekJ2SUFIdkcxRlVzb1VoRm9EMDNuZHg2OExPR0tPSGtwWnhnZ0p1R045OFlkd0MzS1pBYjRpNTI4UnZ1VWlhVHNxLXllTHJVUFIyZVhTX3VpZnZ1aW1CdDMyQlNBQzlQZEdKVGhSZXFkeVpuLUNEeg?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "La OMS alerta de que los países ricos destinan recursos públicos a sanidad 300 veces más que los pobres",
+   "source": "iSanidad",
+   "date": "2026-12-13T08:28:07.000Z",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXRaOGc3UjQ1eVpvbGc3MGVQMENVR09pSF9PdjZJd3REQ3Z5UTBHVDdJM3BiOHpwY1pBd0pveWFlMFNQLVh2RzV6bllhUEZpb2V5b0V0QUxwQWR3cHU0eFhOMTZpUUlOc056YVBLWlFfeFRJOWZMUDVTci1OV0tzT2l3UlZMUmJ4QVFTVmJ2RC1VLUpJaHh1THdZS1VLM1ZCVDdxMUV5ak45bVh6UFpsV2x3?oc=5",
    "outlet": "iSanidad"
   },
   {
