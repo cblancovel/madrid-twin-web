@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T01:20:10.559Z",
+ "generated": "2026-12-14T02:25:30.827Z",
  "since": "2026-12-07",
  "until": "2026-12-14",
  "sedes": {
@@ -1398,6 +1398,13 @@
   ],
   "isofia": [
    {
+    "kind": "publicacion",
+    "title": "Calcium channel blocker-induced chyloperitoneum in kidney transplantation: An exceptional cause outside the context of peritoneal dialysis.",
+    "source": "Nefrologia (Engl Ed)",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1016/j.nefroe.2026.501638"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of Mavorixafor in Participants With Congenital and Acquired Primary Autoimmune and Idiopathic Chronic Neutropenic Disorders Who Are Experiencing Recurrent and/or Serious Infections",
     "source": "ClinicalTrials.gov · NCT06056297 · recruiting",
@@ -1410,13 +1417,6 @@
     "source": "ClinicalTrials.gov · NCT05968430 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT05968430"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Calcium channel blocker-induced chyloperitoneum in kidney transplantation: An exceptional cause outside the context of peritoneal dialysis.",
-    "source": "Nefrologia (Engl Ed)",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.1016/j.nefroe.2026.501638"
    },
    {
     "kind": "innovacion",
@@ -2198,6 +2198,13 @@
     "source": "Gaceta Médica",
     "date": "2026-10-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2VtSW56UnJXNzBiM1dBNktrNVRjVXVQRVNMbmxDMEJDMmRmaVJ1MHpJMlhiYVBmR2Y3VXhKRWo5cGZxUERyRVA5MU5GWGdMS21WSmRZeDlOR0ktVWRJN3BPQ0QyZ1R0N29sWXNjemgyazZaTG53ZVAwcE9mejZ2SmlnaGg3aTdjRXhnQmowZUVwaWJzc0hScW5kZjQxNDlZM3dXcE5MVDB6djgxUlc0UkRfYw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "David Beas (Johnson & Johnson): \"La innovación biomédica debe evaluarse más por su alto valor social\"",
+    "source": "El Español",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPeXBPTy1nUW5EUmhiU1ZjZUJIRkRtRUR0STVsY3VjQXd3MnN4Ti1sRHYzSVZBcDd1YzVQekVXSmpxRzd5SDYtUkhsN0tDdzBsU0lINW5ES1J6S3ZtbVRvQldMWUhGNFd5RER6QVFYTTRlY3Vpbmt0UlhvaGFaTDVWUGJselZhYTBjNGx1cXVDTE15WmdWUGQwYmRZWG1zcU9xWVBNcmhpcFAxUVZMNUJudmFwaGttN1MwN2FDZVU5MTdQRFhZRmZ4VHRIM2h5QUJ4bFpPSmp1R1dUd3l4TU5ka1NVX0Q0aGZiUjdZajV0U0c3S3JrSFpERkVvMEEzeVN6eHFwbEZ5MUZDWVJfOVI2cUpNai1IU0xp0gGeAkFVX3lxTFBrZEk5ZVpfTXM1ME5vdzhHSlZ0OEFyR3NkT0xlbHZneV82ZXE5RmpiSjJPUzBkMmR5ZEliZ3oyMzBTSDVYaDI0Mzc5Q2RvSUtWZkJvZm5leEFSamhzTnAxZFFDSFd4aG9OZHlTZFlpN09Cd01vVVpCN1N1WmoxckkzTnZBZmZac3VMNnRxT0UtbWx6SGpZcjM5STJVbVlHLW5TQ3BkaENNRGtPbzd5Z0lhNGZQNFUyaVdCQkRrT0VRaU05RHFkVFNaRFFtX0RBNVhuSzFvdEdFMW1OWVJfNGx0Q0kyUFYzQXFOSjNtRGwzV1BGaGFrZmVMZk05N0FDbndsbkdLQTZ3Q3RxSE14MW5RMmxyU1c4X3gtNndHNXc?oc=5"
    },
    {
     "kind": "noticia",
@@ -3429,18 +3436,18 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "La Sanidad madrileña se digitaliza: IA para detectar dolencias y trámites médicos en menos de un minuto",
     "source": "Telemadrid",
     "date": "2026-10-05T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Díaz Ayuso reivindica la sanidad madrileña “generosa, abierta y que no deja a ningún español atrás cuando lo necesita”",
+    "source": "Revista Pharma Market",
+    "date": "2026-09-16T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbkFMRE5COW5XZExWQjJmdkIwZFZDQXpHU3dCdU1sa01qWkI4UlB3Tm95U0VJSXZZOW5SUzV5NWVSZ1JrWEEwaFZTdWQyNXNkTHZ4WjJJVDN5ejhNalJaTjBfdUVZX2d3RWdHX0RESmVqVkFZdDRtRUdWNkVCVS1OYzBfbTlILThnbzdMRDQ3QTdPUlVoWU8zcW45dEt5b3g4SnNRTkRRU3Q2d2RTQkJKNkZrUEFrbjJjLWo4SzZSeURzbmFHUHkxWU9mendhcHREbmZJakVB?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3458,10 +3465,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
-    "source": "Madrid Actual",
-    "date": "2026-05-22T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
+    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
+    "source": "Gaceta Médica",
+    "date": "2024-02-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
    }
   ],
   "aemps": [
@@ -3512,7 +3519,7 @@
     "title": "La AEMPS presenta los resultados de CHESSMEN para abordar la falta de medicamentos en Europa",
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkVBWjZwcFBKZkNWR05yMHFrT2xPR0xsRjRYdENCQVpIR0UxcVBRMmZUMGloWlRtbGhueF93UWY3MWN4dU1jV25HVlVKZngySU42WXhZeUMzLU5hSUJ4OGVCaXhPMWM1eTdDQmg5aUExZ0o4RGRaMzBNWVROMEU4TThlczBKZ2JhelpaNThFdjFVMHp4YTNGY3VsMWxLU3VBRkVlaFZTclVScjM0Smc2WVBqdEVJT0FmOUdaSGlOSVFfVThpT0ZKV2ZB0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3859,6 +3866,13 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT0ZwR05ReW5VaDF0cWdSXzlkNk9Xdnd1NFJqMG1Vdk5BNExTbU9sazlheXhabDNxczlmemdmbU5hSlVfR3ViaWxSSGdkejVXM1ZGMjBIcDVUdFhVejFPMXk2TFVFRVJndEg5YmRHX1ZabXBYOVRycTA0WWN1S3ZYMEJ0YUY0MDJyUS1rbkx1RzQ3enQyWU5icGFuNVI3bVBLQk5iVkcyMEVWZVJ1RzIxU2RhdUhnNGxBekwyWUdDNlhlbGptMWpPQkdrbWZINTJlUUhGbXltQ2lXY2NURG5Xa3hKaTlmTElmbG5RVW8zQjJ1UQ?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "Paula Delgado De Santos, la investigadora de Telefónica que enseña al móvil a reconocerte por cómo te mueves",
+    "source": "Blogthinkbig.com",
+    "date": "2026-12-11T08:44:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDRyVEFsM05Dc2o3SXZ4dzRFSnBYUGtsOXRPTjEtY0hWWjI5NEJlaGJuZnVQTTl6WXBlZC13ZDU1NW54TnA4bWpLS09EVWlFZ3FKNVM0d0lmMHZQUlV3d3pIZnZnLXh4ZXROcjlIUWlSamVsdHU4NnkteGFpbGFNcHptS3hHSlMxLXYxVnJZSTUwaS0tRFVBRS1mREYzWUFra3BFQTdCQlNPVUZ2U2JYbjBocWNvLTdKTHp5Q3pFQ0lZMGd2Qld0U2MxNFQ?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Conclusions from the update in Paediatric Intensive Care series: Doing things differently for patients who are different.",
     "source": "Med Intensiva (Engl Ed)",
@@ -3878,13 +3892,6 @@
     "source": "Pontificia Universidad Católica de Chile",
     "date": "2026-12-10T21:13:41.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkhWMTdXZnlMYVdzUmhoZ0dOanZodGN1aDRqMVNCZU5pcVBVTzgtZkVYVm42bW0tZEV2VnhzQzZFNkFFUTlkN2VKNGZoa1laOEpXcUNyd2h6YlQyRHJDSm1tUkp5V055dmJVTW5INlRQZ3JaWDFkWnZDQ0RjTnVrRW80Yw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Paula Delgado De Santos, la investigadora de Telefónica que enseña al móvil a reconocerte por cómo te mueves",
-    "source": "Blogthinkbig.com",
-    "date": "2026-12-10T18:50:36.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDRyVEFsM05Dc2o3SXZ4dzRFSnBYUGtsOXRPTjEtY0hWWjI5NEJlaGJuZnVQTTl6WXBlZC13ZDU1NW54TnA4bWpLS09EVWlFZ3FKNVM0d0lmMHZQUlV3d3pIZnZnLXh4ZXROcjlIUWlSamVsdHU4NnkteGFpbGFNcHptS3hHSlMxLXYxVnJZSTUwaS0tRFVBRS1mREYzWUFra3BFQTdCQlNPVUZ2U2JYbjBocWNvLTdKTHp5Q3pFQ0lZMGd2Qld0U2MxNFQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -4072,10 +4079,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Madrid instalará su primer computador cuántico en la Universidad Politécnica a finales de noviembre para universidades, hospitales y empresas",
+    "title": "Madrid instalará su primer ordenador cuántico público en la Universidad Politécnica",
     "source": "El Diario de Madrid",
-    "date": "2026-10-05T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUlVNV9pVUR1U3l3T3BSVFhQb2JtOHQwMDNjMnNRY2pUZVR4dy1udDFScUZBZGQtOTVoanU3dlNLLTJvamhvcFJKZ05SblZlZVBtV0NBMFJBRGx4a3BndEtVajhXeDNISU1qYWNJMGNBMG9wQV9hOFFTY0VEUllTbFo4UGNISHR4OXJ3SzJmM1lTNkxBdnRBc2gzU2d6ZHNkcFl2MUhqU1V0OHdDV3paQ2tYQlEzeTNjLUIwcFA0WWRORDFwdEtqMVdvb0FqX0c0WVR4NENheVLSAd4BQVVfeXFMTW1YSmNUV2lVMjkxZ25nbER6U2REdnFHMWhKTk9fLW9RZXJLUGFpT3NCUHB3d3NvT1VRcDl6cHJmTVU4REhyaFFEMEY2Uk9fc3pxWGJLRmJQem1xVWJqZ1FDUS1LUmRLZ0dlaUdFam5GLWh5dW9QeDh1QXN1b1RKWWdVYzZhRnlCeEtfWWZXS2M0ams1aG90VEtBWXd6bUtDaXB0Y21HalZpbFk1dFdfcnVHN1NyU0lKSWE1QXpEdmRyeDFjb1otcXI3TzVTTS1lMXpEM241dnZIRTdlQnB3?oc=5"
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0VrSzFrNm1LOHdfanVTQXk3Y3phb3JfV0t1REVHMWd0TXhJa3Nnbi1RLWprRHFIbkpKZklxRnZKbjZnM3JkemtCcFpCb2wySTZPOW9pQjBMcGxNVHY1dkRxOXA5S0JiZHdOZlpIM0xCQkRDa2ppUWFMZ08yZzBuSHowXzBZMURWbnpBTEpQMzkxTml5MEJHR05SM2VIMXZ5WUFyMmxJeGlUbkVZa0HSAbMBQVVfeXFMTlRsUkpyT0hLMDBVRmhlVEMtRkV2dDFYNk95ZXVDSWg4X0NKODJ3TXZ6LW12TThIcnlEQUw2QWtyS3VJZWZEUzhQWi1jR0o1SDZxWVk4UlVxSXRacnlwOERLaVdqcnc0aW5HTmFLM01DM2lCUEJqWjgxYjNwazdiXzZ5M1FkcFl3QTZwRGt2dURQakh3R0VGMUxBYmhKeWp5VUtXbzJYTFp0VE5relNuQmR4UjQ?oc=5"
    }
   ],
   "uc3m": [
@@ -5205,14 +5212,6 @@
    "date": "2026-12-12T07:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYk1Qd2I0dG1MMGUxdEl0aUJaN21QQXlMNDFlWVNUV0xjbUFiODhRSnN0OGxleU5jVGZBM1p1TU5OdVA1OVRoMFhtcG1VeUZFSDQ5ek1Fa19vVkpUa2FXNmxySTlwdXFvN3lLYVh2T1hKdVFQS0diekk5enNjX1lqM0oza1NHcVB5SmV6ZTVKbzJEMkgxdG5STzAzbXl6NWZSQkVwRDNyOGpjaUhmRTRWSmlpYXZGeUFUampidWVPd3c0c1hENFlyOGRxVnktOG0zYm9UV2lrWk1OS2Vm?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "cátedra Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-12T02:33:11.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ed09JUlZndTJGTEpyREg0eS1VdzRXOUxvS3dyVUQtRlgxVjF0anUxRGNuZkZxM1dTbWlqZjZHOThIVXFZb0dlY1FmNXJxQQ?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
