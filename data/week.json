@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T15:42:01.992Z",
+ "generated": "2026-12-15T16:45:13.621Z",
  "since": "2026-12-08",
  "until": "2026-12-15",
  "sedes": {
@@ -355,6 +355,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Ocho de cada diez españoles consideran eficaces las vacunas",
+    "source": "Science Media Centre España",
+    "date": "2026-12-15T10:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjRyN1B6LU1UN2duVncxRHNkS3FCNzNUeU11UC1xemhvN3pWMmNkU3drRnBUd2J5dWFOWnZnVkxFOW52M2ViUW96R1RfTUtJM1pKaXM4cUpSNldtUjIzb3FiWlFpUXd3TEpwa1FXLVBJSkFwR0k2UFJJXy12YXU4dmxrUW5oQnFIX04yRU5PeURnZks0LXJHd2M1VGxIc2JmZURaX0Q1U1pfc0MyWExfQzFIX3p6ME94RmpRc1ktNEpOenIzNDVr?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "¿Confían los españoles en las vacunas? Los posibles efectos secundarios encabezan la lista de dudas",
     "source": "El Confidencial",
     "date": "2026-12-15T10:00:00.000Z",
@@ -450,13 +457,6 @@
     "source": "ClinicalTrials.gov · NCT07595549 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT07595549"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Clinical Pharmacokinetic Study of Lurbinectedin in Patients With Advanced Solid Tumors and Varying Degrees of Hepatic Impairment",
-    "source": "ClinicalTrials.gov · NCT05101265 · completed",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT05101265"
    }
   ],
   "clinico": [
@@ -1749,6 +1749,13 @@
   ],
   "vithas": [
    {
+    "kind": "noticia",
+    "title": "La nueva Unidad de Rehabilitación y Medicina Regenerativa de Vithas Vigo atiende ya a más de 300 pacientes al día",
+    "source": "Vithas",
+    "date": "2026-12-15T14:51:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOWFtX25RSm5JeFlOdlZyOHpMeXdYRTkxZmtiVEJCV196SmJvalNCbjRSOTZEVFRQaUVFdTVveEZDZUMxR1BrelluOXhXRGFKeVNnT2dDWENJR001XzF1SEQ3QWw2RG5lTFhzWGJDRWxtR0pZWnB0eTBOMksycTRfZjJ0Zk5ZeFNxX1J4ak8tcU9YNDNMa3BoSEhaVXc4TkpPbktQTENXUnVVX3BZNmh2NXZ0S1ZmYnhONE1PVXZqT2ZpZ0I3VUR3cDdZSm80blZLVlVmSF9sWGxKdGNhcjV0UEdWN0lfX0t3VXVnZTgwWWw5a2Jz?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Fundación Vithas premia la investigación en detección precoz del cáncer hereditario y seguridad de la reanimación pediátrica",
     "source": "El Periódico de Aquí",
@@ -1852,13 +1859,6 @@
     "source": "ClinicalTrials.gov · NCT07112872 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT07112872"
-   },
-   {
-    "kind": "ensayo",
-    "title": "AMAZE 4: A Research Study Investigating How Well the Medicine NNC0487-0111 Helps People With Excess Body Weight and Obstructive Sleep Apnoea Treated With Positive Airway Pressure Lose Weight and Improve Sleep Apnoea",
-    "source": "ClinicalTrials.gov · NCT07571109 · recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT07571109"
    }
   ],
   "pfizer": [
@@ -1877,18 +1877,18 @@
     "url": "https://clinicaltrials.gov/study/NCT05452941"
    },
    {
-    "kind": "publicacion",
-    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
-    "source": "Cell",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1016/j.cell.2026.11.026"
-   },
-   {
     "kind": "ensayo",
     "title": "Brentuximab Vedotin Plus Lenalidomide and Rituximab for the Treatment of Relapsed/Refractory DLBCL",
     "source": "ClinicalTrials.gov · NCT04404283 · completed",
     "date": "2026-12-14",
     "url": "https://clinicaltrials.gov/study/NCT04404283"
+   },
+   {
+    "kind": "publicacion",
+    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
+    "source": "Cell",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1016/j.cell.2026.11.026"
    },
    {
     "kind": "noticia",
@@ -2897,18 +2897,18 @@
   ],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -3568,10 +3568,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "El Ministerio de Ciencia reconoce a CICYTEX como Oficina de Transferencia de Conocimiento para acercar la investigación a los sectores públicos y privados",
-    "source": "Junta de Extremadura",
-    "date": "2026-12-10T09:23:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDZQVnFDeWs4d2swY3lzYk9uTDktTjNubnRJazJyMFM4Q3NkbkVIM3pTX3gwdVhQejY0czc3LVFXRXlxalJGZHZsNFhaRXBrOXhIdzVaYjVVb0hRR0c0OXJoN3J0Smc3Wmc3aEFveEdKNzdfX2pwWlZ6Ym9UMTNNTmdnaEFGQS1vSWNmMndLOU1TckVWYXJYUjJoUndpMGI5MkdUZTBLd3pUZ2VVd3hsOA?oc=5"
+    "title": "El ICMol celebra su XXVI Jornada Científica como referente español en talento e investigación en nanociencia molecular y materiales avanzados",
+    "source": "Universitat de València",
+    "date": "2026-12-11T11:02:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOYnZzeVpDdEIxQ3lnRThhR3N6eDBqRTJYYVJxLVZDWlItWVJUTFRWWmtJUzd0b1lOZVF2d0pJOFRuclRUTHktcTNnTzdMMVJJbUxNUVdaWlNjZk1MekNGS1lKTWIyV243MV8tUjlIdmoxWFhIamJKMzNNOHkxczB0dXh4amtLY2RDeXg4ekYzZVJfaF9XMmd5anM0ZGZhVVBkZ2lVQnhyVmhWR1kzYUFuX1dEZ3JlVmtwVTE0Y0Z4VFA1TUxkdkY5QUdBcnk0SmpFeUlveTdZblpXTnNCemNZZXRfRUJBbmpDWWRrTVNQSzJLTF83Z0dHRG1DZmVtak1RMjk3VlpKdXJwOTlXanp1Wi1MNXRzR1RaTENBb2VqUGFldXBWQjlfdXM4a3JySjBuZlk1SnBYcVhZUWJ2aWd0ekt5LXJEenpYU1JyRXNTV2oyV0xKZWZBSVhfQjdneHBPMFhDdDAzdm5rWU41amo1a09aaw?oc=5"
    }
   ],
   "consejeria": [
@@ -4453,6 +4453,13 @@
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYlI1WWVxRVFIVWxRV3FqeENTX0pWTkhPeWFNY0oxRmV4azN6VVVjMWdxYy1QdlNWLUJGaV9ER2k1NzlUU1hBZlJDZ2hjdFVDM1h1TmlLekJMR0tEcjN3QXo2dVZsU2tHT3Yyc1FnVGtTaHd4ekJvQll6dUhzTjYwa1JmNGhuYV93al82WUtIMVdWcXBkMVJhbG5hNmxiWld3OHdYUHJiTV9uQUFHYm95aVBBSm9fQVJvUlZHVFF4TkVMaE1MSlhBUnpZelRqbURq0gHrAUFVX3lxTE1fU3hPMG15MjUyQ2tBcW9ZUDNRdW9ObmNWakRzZ2VXTWRVOTNqSEhTbkNXaXJyV3NUTE1yRHQteWhyMEREY2QwQzJWUXpXUDMzbkg5cE5TQXlhVExJS3U5dzkwUXJ2WncyZk1ZZDdHbmVScUlIWDVIaEhKSVpoLTVUYmh6YlNxSTdKVjl4djhDbVh0SW45UXNOc2dNRkNzdjY4eWFfWjhGSXBhWGdpMm0ybXBTWUtYYlFjNFprT1R2NnBMNGpxeThfQUJkU3VFbTdYSWIyNGxvOVM5QmdqN0R5QWpOZ2c4c1JLMFE?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "Uso de Inteligencia Artificial en las aulas marca jornada académica con Universidad Rey Juan Carlos de España",
+    "source": "https://noticias.ucentral.cl/",
+    "date": "2026-12-15T13:21:33.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeENiWkIwaEJXX1dMd1FDSWsweExTUWU1aXMwTXNUTHdVY3l2YW9kaVNnOG9zczBtbFVqZ19ZXzhFT1FiMThpU1AwSFlBbFhRVTJ5QjM0RmhlclVXOVEyamNhVjZlNlZyOGpZcng5SHBVd1hBcjE2QktIWkM1X3dXMXUzOWhpR1dkNHc4M0tGOEs4Qzd2RWx4SDJYNFRYU0x4RmxLaEJlZy10N0RYRUJtSjJmNGpmeTlJX2J5Z0prTnRKNDhUU2xvNHRNRkRfZEhyOVNLbXdobTY3NmdSdG81ay1B?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Management of Dental Biofilm-Induced Gingivitis: The EFP S3-Level Clinical Practice Guideline.",
     "source": "J Clin Periodontol",
@@ -4549,13 +4556,6 @@
     "source": "Universidad Rey Juan Carlos",
     "date": "2026-06-17T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNOGRuUEY3T1V4UFNheldMU0IzZmEweHBIa0hoY0ZTME9RSTY1T09weWpqWWxVR2dQYUdVcHU3dEREalFCWWdYcERPaFNocm1iYWpCZFNlLTVrN2RoemdobEp4cU5maG90NF80TTF5bjZRUTdEZGFoeGpoZzlfMlJXekduY1RScXZsbW00ZExkWTNMOV9scUVCbXNUMlFDQnl0ZER2dzh1WGFTSEc1blFCNllVanpkVnlSWEZWekxnMjFnNXhUZjNnUEZmYmlUa2h1eUo5akg1ZnZoT3BDczFXbkpQVmpCa05LeTMtT3pTTmZIU3BSaWw5bkZnZlIzLVlTaXE5ZjNlZ29TbkUxNEZuSHl0Z0hJQnlLamVB?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un paso histórico para el básquet argentino y la investigación: la alianza entre CAB y Universidad Rey Juan Carlos",
-    "source": "Confederación Argentina de Básquetbol",
-    "date": "2026-06-17T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOUUV5T1cyZF9Vb3dJRUtKWVZyUFdzamZyUDAyZm5GQm9McVREZGNOenAzb2ZoT0wxbi1mV1NWSmlYQ3lpM05IeU9yVnkyNTJTNldZS3FoVmdQZFhKU2NPb0ZCYXBVM0FoVkxNZVhOVHdzeHNJTkN5d3FJUXFfMUlGa0FzQjMzWnNjTDUwRG8wcm1HRDRhWExNV1Y0YWU0SUlDa2dxV3NDVDgzbTVmUkFCYXo4Q0FjeGsyQXIzc09EMFRQaXFhMDZCQWRjbTVEVnV4ME5DVU5haGRrazZnT2FQRGpUbVlxREhxYnRGUXQyTmJ5MmViWEMwS1ZNTDBLTG1Oajl1d0Z0dDE2cnByREpvWWxlLXpwLUpDTGpUSUVuNms?oc=5"
    }
   ],
   "uah": [
@@ -4675,6 +4675,13 @@
   "elpais": [
    {
     "kind": "noticia",
+    "title": "PP y Vox tumban la iniciativa legislativa para blindar la sanidad pública andaluza impulsada por Marea Blanca",
+    "source": "EL PAÍS",
+    "date": "2026-12-15T15:39:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbWJ5XzJrbDlxYzVnVU5yd0t4OXk0aDV5TWtHM0ZobU1kRWVGWHUwRUNRTmNvYkw5b3poMTJZSk9jZElPZnE1dmdLaUZfVjc4czNpUC1uSmxLRWJldEtWZU1jVC1zdjVuTjE0aExrOHRBNDZjbTJTV1NRMXN1N1UyUEprSXlRU3hybHlUbHVUVnotVzNJWGhsbjlBQkdGeHlmLS1vRU55VzJjbTlGUFRUTkFqUm9qWWhMazFHUXJob1U4QzRDeTBLa0lxYm1yRDRTTXBQOEpad2VfSl91VXQya0RSeXVwcjIwNGJYaWVYS3F4Tld40gGIAkFVX3lxTE43Zm9tbHhDOXBtYzlnTjRkS2VkTEl6MmpmalFTQlZtM1dqVnloREgxQzNJWnVOUUdtTDBRaGpWNWhXZXdWcEw2azJFNXUwcHgyOW9qZkFyRkJId2RnVVh5NVBXQUl1LVFNWjF6aXJkX3ZtOXBURnRhN2gwczlIT2hCbTlKd3ZHUzJ1ZG9xYmNRVTRzYzg4bXpxdzNqVzVCSHctRVBwazV5UnY5TXl6MGtyZnZoTFNTOWxmckxWMXA1dVRQUksta3R0S2ZuWXNhWjNjWnpKYzREbnowbllfVjZJZGNmN3ZxY09RSEVfaC1zMU1wbzN3WTRIVHJHeDBBTVVDQlF3QjNGbw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "PP y Vox tumban la iniciativa legistaltiva para blindar la sanidad pública andaluza impulsada por Marea Blanca",
     "source": "EL PAÍS",
     "date": "2026-12-15T15:39:36.000Z",
@@ -4777,13 +4784,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-12T09:30:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRDlvalZzWHA4RGgyZnVacVNYcUdhNm5GZGh1bmhnRFl4b0xtdGhlYXZoRE1PUFZVYUdBUEhZY3otUGtMYmkwVTV3OTRiNVJnVjNUaG1LWlNJVDdpWnBXMFVRMG5NUkJURHFYY29zdFpHRXlyOGcyb0xCdUtsMmlWUWVxRWpGZTA5SkZZbU1GR0lHczNXaGxyam1Ra1NYaFBRdHNQNWtzbnNndVN0X09xLTljcnYtQ1ZS0gHMAUFVX3lxTE1Jdmh1TXRPbi1ydkdoaFVYMXFTRTJWRnpscV9zNm9WR3lSSXV1eU4wbmlLUkxIRWpELWI5anc2QXdNb2FNeGdUVWdnblJEZlAyZVJTMVlOb19vUnVEWG1MczNaYUFScG8ydm9mRHdfbVRtYXVvbU54TzBXX1lXVGNHMlZrQ1ZUZmFQVzNOVkFKVVk3alJncGduMlp6ZWxkQVU3WjhPM096MVFmRmc0TXlTakItWEdESzdJVGRwRzRpdFpCNVI4Z0UySVA5LQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Glya, la healthtech que vigila la salud de los pacientes crónicos sin que salgan de casa",
-    "source": "EL PAÍS",
-    "date": "2026-12-12T01:10:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHdhSkJERk0tdmlGazQwd096WlZ5VE5nUzZGSjExbzEtMVowLVFZUVpka2Z0UlZ4bUlNR0s3UE1mcEg5bmdlWUJOQmlSNVFTbngzT3VraVFyaVQzVVhFcG80VENwM2JxMGhzWlZhMWJkMjAxWnlydnJfWnNUZFFnVWRmNFFpUnlnck1PQWdnOFN0SHdmMWFUaE5GcVo0X0gtdWUtaXhUU01hem5PZE9Wbi1hME1KRDZlNm0wZThSR3pJb0RhcGNHU05BN1VjcWtGTFFnQnVlaEUtdzc0WTRnV2VPQUlTb2JidV96Z28zUHYyNVpUdzBoVTNPalVrdTZL0gGUAkFVX3lxTE9LeU03eC1BX04yRjd1NER4TTBRNGlTSVhJSVltSnVQSGhvbGNNSkg3Tm9rQmtqMlNCb21QU0J4djhtd0MxQUw1T09qbnpfV1ZSalRtajdvMG5IMTB1T0RvemMyY2xSdTFVQVdYUUdrajRpcnB0aF9tTFNDZ09xbllIblJwWGljeWdkSmFEVXlQclVvcXFpVUNqdk15WjAxTFZ4eDNFMUlGTlN2Slc1LUN4RXd5NDZRQUNmQnRXOVdJXzNJcTg0dDJacjNKUlJOeWdHaFZWdXZubWxsWm44b01jNWFnSjF4cXJVX0V2WXVBT3VlOG04SEgtLW1maEhuS29hQ2V1VEViU1BfMFV1QUFxNDVoTw?oc=5"
    }
   ],
   "elmundo": [
@@ -5352,14 +5352,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Los anticuerpos contra el ébola desarrollados hace más de una década mantienen su eficacia frente a la variante Bundibugyo",
-   "source": "Gaceta Médica",
-   "date": "2026-12-15T12:03:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWZ2V1BON1ptVzI1S1hiTjlUVGNwYnhBSkQ1LVE4eUJvamU4NEFRcDB3TG1HOWVYWGJOdFJJaDg0M0xjNWQzQ0dTN3VNRUdoNTI3RlBaemJoOGFtOVhMTmh0bEYwbWoxenRwTHM4MUZYN3M2UXBkZ1hEekcyajczWURsS1pRUC1fNW1Yakw1dF9SN0c4eVRTREZOclAzWTNzaHFVZDFPU2RSXzFDemlyLWNB?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "IVC Evidensia Iberia amplía hasta los 200 centros su red de hospitales y clínicas veterinarias",
    "source": "Redacción Médica",
    "date": "2026-12-15T11:56:15.000Z",
@@ -5420,6 +5412,14 @@
    "source": "Gaceta Médica",
    "date": "2026-12-14T21:32:44.000Z",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50emkzOElXY2hsb1RDbFp4cWxEbzU4VGJWY3NNVzlyYTh5UkdWUGJkbkpCN0FDSmlEdnRFRl9HNElqOHdzNklFWkowaXJGV2JORUMxaWJJUjZLSUNEZDYtZkZSSVZVWWc?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Hemodinámica Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-14T20:32:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ON1ZMdkdvRjIySnVMWTFqZks3cXlUWjk4UWNfRUhzSkZTRXE3SGtraDlmVm0yNk5Pd1NPQ1oxOXdpcTBIWEhfWmtTZ3MxSXlVLWc0aA?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
