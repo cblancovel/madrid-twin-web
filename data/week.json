@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:23:08.312Z",
+ "generated": "2026-12-15T19:12:08.280Z",
  "since": "2026-12-08",
  "until": "2026-12-15",
  "sedes": {
@@ -2852,7 +2852,15 @@
     "url": "https://doi.org/10.1016/j.ijbiomac.2026.155609"
    }
   ],
-  "normon": [],
+  "normon": [
+   {
+    "kind": "innovacion",
+    "title": "Minsa fortalece la atención en zonas afectadas por el terremoto con donación de más de 385 mil medicamentos",
+    "source": "La Verdad Panamá",
+    "date": "2026-12-15T19:10:23.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzZMR0RmMWRtSUFsVDUxSVR1OFFUTFJWM1dZMlFZM1V4S1JWMEpqWF8xbXcyc2dkNzRxdEdhNy1INUlJTV9HNHFPTjVxWWt0bEVERzZsa0NSczFOOGZKX3Fobk03Mk5nY1Ztcm1JMmRQc2thelpVRVdvUTF3X0FrQ0kxZlBHeFUwUmx2aVFNZ0l1UDlCdWhaVktUcUY2amNBbWZaQ3p1cXgzbGdDaWNJOVJMOU9Yb2c0TF9mSlpXT1JPVTFBM0xiT25EeVdKVVdk?oc=5"
+   }
+  ],
   "medtronic": [
    {
     "kind": "ensayo",
@@ -3639,6 +3647,13 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3651,13 +3666,6 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
-    "source": "Diario Público",
-    "date": "2026-11-10T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
    },
    {
     "kind": "noticia",
@@ -4530,13 +4538,6 @@
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Conferencia del Almirante Kawakami en la Universidad Rey Juan Carlos",
-    "source": "Universidad Rey Juan Carlos",
-    "date": "2026-11-21T14:16:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVpwbi0xR1RVWk82YmpCSkhfTHJ3Z0hBSnRIVF9fRWlVYjFzdWc1UjNtcm1PR1RYQ0dlSEJmSXZfeTRDX3k4YnlJdDdnV2F4cGUwakdLX2l6Q3BGRkRYWGNnZ0VBMXhYXzJ4ODk4N3hYWGdEcDdMNWR6ZjRQRnllLUgzRF9Qa3YwZHZReFFZTGNseGl0b2YtOUhMZHN6X01aWV9pZ1pVbnJpeFliM1lYOTh5LUpqZGlEdVVNa3JwdGd5UXhSaEFSYg?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "FlixOlé y la Universidad Rey Juan Carlos anuncian los ganadores de los 5º Premios a la Investigación del Cine Español",
     "source": "Audiovisual451",
@@ -4563,6 +4564,13 @@
     "source": "Universidad Rey Juan Carlos",
     "date": "2026-06-17T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNOGRuUEY3T1V4UFNheldMU0IzZmEweHBIa0hoY0ZTME9RSTY1T09weWpqWWxVR2dQYUdVcHU3dEREalFCWWdYcERPaFNocm1iYWpCZFNlLTVrN2RoemdobEp4cU5maG90NF80TTF5bjZRUTdEZGFoeGpoZzlfMlJXekduY1RScXZsbW00ZExkWTNMOV9scUVCbXNUMlFDQnl0ZER2dzh1WGFTSEc1blFCNllVanpkVnlSWEZWekxnMjFnNXhUZjNnUEZmYmlUa2h1eUo5akg1ZnZoT3BDczFXbkpQVmpCa05LeTMtT3pTTmZIU3BSaWw5bkZnZlIzLVlTaXE5ZjNlZ29TbkUxNEZuSHl0Z0hJQnlLamVB?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra pionera en Cirugía Robótica",
+    "source": "El Independiente",
+    "date": "2026-05-14T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0VvTkJucmlYWjFDelFqLTJ4Zk10VG1maGFkbG1VbXExXzNHZ3RrcUVQMXVHQnlXeFFpb2tzY0hhOTBxTXRSeV9NOF9UVlJGRF9PTEtOYVlnQndhX0owcGJSVmxkUGsxYmZIZDBiM01CRFJYSHB0dEhrZEozblhzREZqZGtTWkd5aHJEMHoxeE9PQzRXRXlTLWlRNkVJS2NGNXJKRHp1NkZaQW5iSnFwRm5Db2J5X2szWGlHNUNfUWlydW5RcWx6NUkwZ01jOWVwenFpeDJEMlPSAd4BQVVfeXFMUDVUQ0pKVXdsY1QxZTQ0c3M5eUU2NlNwWUkwaEtlSnlLeXVLR1phUUd2M0V3RjJKREg5VTRKSGZNRDZ1bDR4dEgzYXd1cDU0RTAxSmNkblgzdzg0QWRKSWFQNFYxU1llWmFLazl6c1VXcFYzOEFkdGMwMGJGWFFaWXlBT0MtdDQ2MU1IQlhNaHRUeTEyQXpmZjNnSEtFc1htRV9zYlp1UTlCbUJaWmpSQ3FZR2YwVXF2Y3I2VUxHVm83QWg1LUhNZThOZ1VyXzhVQ1h6aGxxOVl1UEdOam1n?oc=5"
    }
   ],
   "uah": [
@@ -4682,13 +4690,6 @@
   "elpais": [
    {
     "kind": "noticia",
-    "title": "Una muerte, denuncias de corrupción y acusaciones internas sacuden al Gobierno de Milei",
-    "source": "EL PAÍS",
-    "date": "2026-12-15T16:01:21.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZzM1Ync2MVhiWnNtNFZVTE5pTmktQm5Kc1Z4SVJEQlV1VFNDOVlqZDhWOWZPempVN240ZWg0Mm12VWJFYkFwY2lJLTZLZXE4UVR0YjA1dmJIMjQyOU9BMzVDOEtZSHhMMXg3aE1nQ01GTE1EaDEwYXY3TUJlb1QwanlKUkpnOHFHWm1aaVdqN2oyRmxicjhzRl9FQ1c1WnRjTkRUUFdPRExHNElqZXFIbTI3SUtnUkFWNnJQa1U2ZS1wak1ramNXY0tnWdIB3wFBVV95cUxPeXAxQkFqT0ZWdHdLWUZvM3lDT20tRkw2VzdtLTk5YVVpNnIzOUFldHVXb0RKS1NTb2U2QmdDOTRtZVkyRy0tZEtHUm5SeGZHZUZTQW9XZDVaS2hSNW5mZ2lfbTJBQnVfWlAxQlAxRjlmX19wc3ZhaFlpOThkdURoUE9QdURobFJlRVRzUWlJak5EbTZZclVOWUV4V1B4SFB4RmVWb3hzb0x3S2UzUS1ScWdEdDJTRkNWRVEyM0dWY25aZUZoLWROc2RGRzVKM1dxRzh4UHBqTHE0eUdsZ2sw?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "PP y Vox tumban la iniciativa legislativa para blindar la sanidad pública andaluza impulsada por Marea Blanca",
     "source": "EL PAÍS",
     "date": "2026-12-15T15:39:36.000Z",
@@ -4707,6 +4708,13 @@
     "source": "EL PAÍS",
     "date": "2026-12-15T12:14:21.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLUdRQTdlNGpXOEw2aWtZSU9vTEJSN1JvYmVLbEZsVlVwdjdWRUZ1eXpicGI2Z0s2clpJNWZoNHNvRW9VLXRIVERlREVjVlp1bDl3SU9NZDdKTDZCUXNjX19PVlhQVS12cEJoM2RLdWFxbDZfQ1cwcEI1VzRXVXdsLVRmUDBBemlJWmJaa2xwejFRbXZhcjFrVV9EXzlxZWRXRndjRjQyZFNmMTdKaUxxY2E2c3NydkVFWkx0dG9KdVRoM3cyZVloeDhrQ1JqLVJhM2lLcGxuMHl0elVaTTRlS0xIaE9wenIxeGhqTlRIeUZ4bVRwVFRpYjZZdTBMbHh1djB30gGXAkFVX3lxTE0zalphUGx5T0QwS205bUtteERGRDFTRjdfOVBMdmtxbkNDYy1jcjhXcFlJWFhMdkpvbGN1VzMtbTVPM2xKQW5VNXdQTVRGX0lWUjN1ZDlqcW9aaXR1YnZENjc5dU9fS05Wa0FhaWVzUEhFMTdFbFNJMW1aLTNqVVNUR1FoVEhUVDVwNnFqckRoUG1jdFpudlJ1OWtIdzRnZDZ5amtqbE9LNDN1SWIzN2ZGQTFMUDNVMDF2U2tZUy1zRDV3VGFTRjJPMXowRmhrR1JJR3dpb0JqZW1rZENkN3RNZ01BSHF1YXZBZDRDelQ4bDB6REJzYUgxYldOYnhKdVc3eUd5NndlSWZ2RFRWbWhIOFpELWQwMA?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Una muerte, denuncias de corrupción y acusaciones internas sacuden al Gobierno de Milei",
+    "source": "EL PAÍS",
+    "date": "2026-12-15T09:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZzM1Ync2MVhiWnNtNFZVTE5pTmktQm5Kc1Z4SVJEQlV1VFNDOVlqZDhWOWZPempVN240ZWg0Mm12VWJFYkFwY2lJLTZLZXE4UVR0YjA1dmJIMjQyOU9BMzVDOEtZSHhMMXg3aE1nQ01GTE1EaDEwYXY3TUJlb1QwanlKUkpnOHFHWm1aaVdqN2oyRmxicjhzRl9FQ1c1WnRjTkRUUFdPRExHNElqZXFIbTI3SUtnUkFWNnJQa1U2ZS1wak1ramNXY0tnWdIB3wFBVV95cUxPeXAxQkFqT0ZWdHdLWUZvM3lDT20tRkw2VzdtLTk5YVVpNnIzOUFldHVXb0RKS1NTb2U2QmdDOTRtZVkyRy0tZEtHUm5SeGZHZUZTQW9XZDVaS2hSNW5mZ2lfbTJBQnVfWlAxQlAxRjlmX19wc3ZhaFlpOThkdURoUE9QdURobFJlRVRzUWlJak5EbTZZclVOWUV4V1B4SFB4RmVWb3hzb0x3S2UzUS1ScWdEdDJTRkNWRVEyM0dWY25aZUZoLWROc2RGRzVKM1dxRzh4UHBqTHE0eUdsZ2sw?oc=5"
    },
    {
     "kind": "noticia",
@@ -4794,6 +4802,13 @@
    }
   ],
   "elmundo": [
+   {
+    "kind": "noticia",
+    "title": "La hoja de ruta de la longevidad: \"El envejecimiento saludable no empieza a los 65 años, se construye durante toda la vida, desde la infancia\"",
+    "source": "El Mundo",
+    "date": "2026-12-15T18:10:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55Q052eldBbmd1eXAtTkp2S3ozNk5KSEtkRzlNUzJxTk5vMURVLW5ZYm9iOUkwVk5pbUt1aXIxSnRscjdWbnFuVE1qd000bGhUaE9URGJrUWlYWjIwTVo3RjU0azNyeXhVQXM0NVRtX2FSV2JIZkd5Xw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Condenan a la Sanidad de Castilla y León por no diagnosticar a tiempo un tumor cerebral mortal a un joven de 21 años",
@@ -4898,16 +4913,16 @@
     "source": "El Mundo",
     "date": "2026-12-12T16:32:27.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSY0pqZWVZbk5PZXFmMjVDNFlHcWRLb2Vodm5KOTNwRzFPbHBPcDA4cDZBTk9ueDJCVGFtU3NxYlVRTlY0dXIxNkRqYmdrWVM4bWNRTWZuZWhqdTExaWF3d0FZcUgxeG14bzlqbDUxQ0s0cmN6QzVNNdIBeEFVX3lxTE1KSVFNNmJoWjFEblEyX2NMMzZPTnhPdERMUEF2OHd3dkF6OEIzcjVGSUhGUmZXanN5MEQ3ZEIxeF85ekNzZEdhZFAtWWtSZllBbTFOSmQ5V0VVWFhKM2ZSNVRJQm5yU1ZWUzc1ZDhjN0cyc3c3Zjk0Xw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer",
-    "source": "El Mundo",
-    "date": "2026-12-12T13:52:50.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UZ3QzZ0k4YUd6YjlJM2VBZUNoaTBMQzMyeXVsWGkwWFdvVFRaSk10S2tFYXZXRE9ISE9LMUI2U19VMkFlNEdqeGpzSEI3Q2JydHJSWjl6dWFQb3I5UUg0UDl2cFByQWF3bXRRSzVIYnRoalc2VlBheXhuZnfSAXxBVV95cUxNM3JNZGZiVEpodF8tQW9tLXRFbEt0LVVYQmFzWkIybVd4SVJIQXZkZHFFeU9JUDRGQTlrSUxJSENWaWRKY1pNVzU4UGgzaTUtU2VyUG5QY0V5eVdXRUFPR19leGM0bVVvUU8tVTA0WjJEbjFONnA5TldsNlI2?oc=5"
    }
   ],
   "abc": [
+   {
+    "kind": "innovacion",
+    "title": "Entre el 50 y el 70% de los pacientes con cáncer precisarán radioterapia en el tratamiento",
+    "source": "ABC",
+    "date": "2026-12-15T18:32:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZWM4QTlTbGNzelFKNVhKcFN0a0RBTGlZT2tRZ2RMNUZiT2dnNDVFaUZQaFRuOVdOU3NPNFBiWWJLX21VbE1NSkNLSXVzSFBRSWpVSkN3ckVPdG1acTZ6MEdfZ0V5dy1MUl9IWFpTTXVvNVMxaEFvUl9WaUgwdHlpM0JtNXozU2kyZm85eG9UdE1uNkxrV0JYSXRqeWs3NDZsV0JTSzFraXBkMGtTNGdBcDBrallQVlU3NGlVb9IBwgFBVV95cUxQY3F1WnI2cDBYVWc2dVVJdm00UEV0NHp2RGhYc252cFotQm44ZUJkSFUtbm5iX3BRdjRaOHJuVDRwblItUFpleWYyUDZpcEpGQTFRSFpFN1FudjNzQ3lfNGNZaVBSVkJWVVphcXhzdkJXZ0FrNXV3OWxNQXlMNlpqblVaaURLa1pGeGlobVJhS3B2Mmp1UC1NQ012LWFSQWRYR1R3X0J1cjh1enZHV2RvOFR0VDVLcTVoT081Sm5ZM3FCdw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Finaliza la rehabilitación del centro de salud de Reinosa, tras invertir 3 millones",
@@ -5012,13 +5027,6 @@
     "source": "ABC",
     "date": "2026-12-14T15:15:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNFZqVGg2d3dBcVB0S1J4MlV5LUZpRzl4c2pJcTZPNmFvZ0VDZHY0RklmV2cyZTZsZng0OFluTDRRSG9NSUwyUG44UTdSdWhDM0ZjLXlJWnhMdDQ5MXdkSFRlaUtrTHI3Q1RYT092ckpGQnhzcDB6cEdtYnk0SEgzNFJRT0t6QVF0THJvalJ0SVVvR0NnQkVWNHBtRS1oM2NIYVpMQURqdDd1WnpiekVKa3RUNXhPLS0zMU93czhkNUJmUEJkS1RNQ21aNTVxM25DY1B1eVlXOHozd9IB3wFBVV95cUxQQ1J3Y0R5RV9rMFFrRXplY3pfU3hvXzkyMWs3YjZvbTkwY0dDQTZDQ0FGVm85X01Bdlo5SnJGQXBkaDU0RURycWxvd0pfOXlDdE4xRnNEY3hEamVnS05MektkZkVBNUZkSGsxajV2NlluU0lxeGhWdDJ5STNiLVhpbWh1Y3BSdWRPTkpacVRUNlo0ODJkODlYRHlmMFI0TzNwdDBncWh1X09TakVfVjF6VDJtZ1BERzZ0YWlGWnBMMEQzVElPcVQ0TElNM2ZrOFJNdHpxdXFzZ0Vzd291UlJr?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Reina Sofía culmina su cincuentenario entre el orgullo y la emoción",
-    "source": "ABC",
-    "date": "2026-12-14T14:43:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTVJaVVVGb1FsemJQWWpDeGt0UXdJVC1VYjNvNGVLcmU4MDUyQkdaUmMxeXRYeGtEa2M3cjZLMFpIZTJIUThkUzdfdElLTzI4TnM2UHprVHBDRlhvU1lodVZqTmZsaFZJN3RaQ3JfaXp4V2xGWGdRVEVWTnpGcGNPX1JFMXJiaVZUcnRQYng3TTE2MHlXZXRsNUMyLWNCMVdtWVpJMDdyZzF5ZzN2ZTdlTVpQdGZhUGljT2c5bWtKS1FXbHNkdlHSAcsBQVVfeXFMTS1lR2xWdllpdE03eHNyWVJ6ay0zSWxBVmlubGxrdUdrWGxQaThjSnVtZXNic3lub09PQ1ZlZWdteGN0S2tva2ttX2I1eVBQUkU2RW8zemZzSURiOWo3RWpkUHl5MVF2eVJrRExFVVBXMzhDOVR1QktRcVdBQjlHbVhhWWJkU244Q2cyN21XUU11RWFOUE0tUHY3ZVAweF94M2Fva0dabVZtTHZ1Ri1ldmJmQXZpc1hxX2ZLNHRaTzlPX0FWMGNnOElFQ1k?oc=5"
    }
   ],
   "rtve": [
@@ -5319,14 +5327,6 @@
   },
   {
    "kind": "noticia",
-   "title": "ASH 2026: nuevos datos de belantamab mafodotina y momelotinib",
-   "source": "iSanidad",
-   "date": "2026-12-15T18:13:46.000Z",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFZld4Vml5b29SZTBCX0ZfdDJyYW9LMkk3Rl9MZDJ1WDlIVWhLYkVDR0hZbHFySjdvN3NZY2hzdkhzaFRqbzVjYXc5TFJRU0d1a19mRmhqT0xxN3hwQnc3dENMREdxM1lxT2FSdmRfVXV0R3VDcEdyNWxwa1RZUQ?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "AstraZeneca adquiere por más de 10.000 millones una biofarmacéutica que investiga la regulación del apetito en obesidad",
    "source": "iSanidad",
    "date": "2026-12-15T18:13:44.000Z",
@@ -5467,6 +5467,14 @@
    "source": "iSanidad",
    "date": "2026-12-14T19:26:18.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPck1wTUJVOWNESktIcVhaU1A0bXZKd2VFVFdtTVFJa2RjZmtiX0tZY293azAxQjdIZkhMdk9DR2I0MWpRVDZPQ0pWZWl6WW14Z1J5NF83WXFNUktNTTlNU19NVmR0cU1Qb0hIeEdQOW9JSFVXeGlzckF4VXNkSm1vaXF3YUN0clhwblBIRWptcTI0ODBkanRwYUZFZHJkcjN4Wmw1R3JMRHh3WTZnUWJ1eklyOWlaN2d3ZW5HZFdSbFk2cjN3NWFMYm9WanVkbklMTmJpNlNZUUY3TjAzT3d1QjBXNG9qY2hoaURv?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Vivir con una enfermedad rara no debería depender del código postal",
+   "source": "iSanidad",
+   "date": "2026-12-14T18:33:32.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3RUM0ozRFJ6OVo1QU82emtHREw2VkFrNVZkekR1dDdfNWlIR2M1ZEJNMDRWNXpTWER0ZWswaWExUWh4cTg4cENpR1ZyQlVjR2ZHRzR0OGFEQXAwbkwzUGhvV09wVGJGeEJkYWRGQ1lQdGczU0NtWnFlM2pxY2VsYlJaSFQzZWdL?oc=5",
    "outlet": "iSanidad"
   },
   {
