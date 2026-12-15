@@ -1,23 +1,9 @@
 {
- "generated": "2026-12-15T06:08:36.706Z",
+ "generated": "2026-12-15T06:57:35.640Z",
  "since": "2026-12-08",
  "until": "2026-12-15",
  "sedes": {
   "lapaz": [
-   {
-    "kind": "publicacion",
-    "title": "Early-Diastolic Cessation of Aortic Regurgitation in a Ruptured Sinus of Valsalva Aneurysm.",
-    "source": "Eur Heart J Cardiovasc Imaging",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1093/ehjci/jeag355"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Disentangling domain-specific associations between negative symptoms, cognition, and real-world functioning in clinical high risk for psychosis: findings from the AMP® SCZ program.",
-    "source": "Psychol Med",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1017/s003329172610662x"
-   },
    {
     "kind": "ensayo",
     "title": "Study to Evaluate Loncastuximab Tesirine With Rituximab Versus Immunochemotherapy in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
@@ -31,6 +17,20 @@
     "source": "ClinicalTrials.gov · NCT06824467 · recruiting",
     "date": "2026-12-14",
     "url": "https://clinicaltrials.gov/study/NCT06824467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Early-Diastolic Cessation of Aortic Regurgitation in a Ruptured Sinus of Valsalva Aneurysm.",
+    "source": "Eur Heart J Cardiovasc Imaging",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1093/ehjci/jeag355"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Disentangling domain-specific associations between negative symptoms, cognition, and real-world functioning in clinical high risk for psychosis: findings from the AMP® SCZ program.",
+    "source": "Psychol Med",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1017/s003329172610662x"
    },
    {
     "kind": "publicacion",
@@ -118,6 +118,13 @@
    }
   ],
   "doce": [
+   {
+    "kind": "noticia",
+    "title": "El Hospital 12 de Octubre lidera el primer Atlas nacional de enfermedad traumática grave",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-14T12:18:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcGEta2pxaVkwajlQVEpoOEl6a2RxVERtbDdCZXNmOG1tNHJZVlladlR4aDNuQVMzWUlUaDMzVVNsNmpTMVFLcTJRY0U3R2Q4SzUyam5pUEtRR0oxMDdIOFY1U1MzME1VVGVmR3VYbVNPTUk2SDh6Z2ltZXNVTm1KNExKX2pzYkRqUHh6WUMtbDJjZmpObHR1cWxRZ0dCWlM3dDlvQzNhdHBQLU12eWh4NFFGUDlYdi1ZSGpKdXlKZkdOZk1yVTBZS1haMW9nSWc?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El Hospital 12 de Octubre impulsa el primer Atlas nacional para optimizar la atención al trauma grave",
@@ -222,13 +229,6 @@
     "source": "Intensive Care Med",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1007/s00134-026-08689-8"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Gammagard Liquid (Immune Globulin Infusion, 10%) to Prevent Infections in Adults With Multiple Myeloma",
-    "source": "ClinicalTrials.gov · NCT06980480 · recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT06980480"
    }
   ],
   "gmaranon": [
@@ -3059,6 +3059,13 @@
   ],
   "csic": [
    {
+    "kind": "noticia",
+    "title": "Los centros vigueses del CSIC evalúan los efectos de las olas de calor y la contaminación en la fauna marina de Illas Atlánticas",
+    "source": "Faro de Vigo",
+    "date": "2026-12-15T05:10:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTlLeHBreWxDUjA2WGVBYnh1dklRUU5JbG9rRzFsYnVkblRYLXlpelpudXFMbkx1eWV5N0UxcUJ0elNSYzdHckYwVjNQbDFPWWNTVjBtNTJyWS01OVJMWGRZUnRTcjVvN3pMZWRfTDdwbEpnMm1nTTB4S0NtaFJSQUJfSGdmTlVXNXdIaFlHazlxb3JmZzU2TURFMXFGUXR20gGmAUFVX3lxTE9BOVRwejdRMEV5Q1BnVjZNQ3lrNktXVDhJZGtSbmFSTTIyNWROMWhqRlI3UkxyRXJyUkM0WkJzcmExYkdnYVVjM2UzSXg2MkFYeXhnZTJHMjc1dGJFZjNaVXpJMTFTT1pLb3pVQUJOM0ZiUkY3MlhwWWhsZGY3NzRWTHpib3RwYmdHYjd0WFdDYVBWb25vYnZ0YldtMW1fMWNFUFpCU2c?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El IRIAF abre una etapa de colaboración con el CSIC-INIA para avanzar hacia un sector agrícola, ganadero y forestal más innovador y sostenible",
     "source": "Gobierno de Castilla-La Mancha",
@@ -3162,13 +3169,6 @@
     "source": "Europa Press",
     "date": "2026-12-09T13:06:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORGhIX2RlZ0F2cnYwX291OVBiMUNpY2NRNDVCQU8tS3Q2Y3dPbF9fanE3QkZ0T3RYZzFvMU5HaXk3dGNtSFI0OWIzZ2tXLV9DcWpQUnlXenladkphVnYxbW82cjIxZGhObEdTamVFRGM0cUVrbC1MWjkyUV9ZZmZUeExlMzRkX09fQjhjNjVKMXp1LWxLVWI3ZnNyTTFxMlZ5T3ZvQnktU00wQUs2Tm1wOHByV180N0ZpMVRTNl9OQzlPVHNqSVdB?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "CICLO DE DIÁLOGOS DE TRANSFORMACIÓN",
-    "source": "Universidad Internacional Menéndez Pelayo - UIMP",
-    "date": "2026-12-09T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkZpS2hEZHhWWjk1OVlXTndmYmdRTDRDNUVFM3pGTGltWWV6LUcxZWhWbF92d3VldFptanI2OW5zbm1IQ2IwUmpFUXRydmFqMlBIS2V3RW1pdGNWZ0tPcGJjWjRnSHpJdHdGRmh4RzhFejJFVlRVMVJKeXkyUFZoOUxueEVnUHFxRjAxWURnbzdTQldnOF9ZSktMVklqa1Z2UmpjWVVvbk93TjFhMjRSRGtlUU0?oc=5"
    }
   ],
   "sanidad": [
@@ -4051,6 +4051,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "La UMA y Andalucía Emprende acercan con una jornada en Málaga la investigación universitaria al tejido productivo",
+    "source": "Andalucía Emprende, Fundación Pública Andaluza",
+    "date": "2026-12-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORk9pdmo5cU1fd1M3OThpTDNVS19rNndyMERVMGtaendoRGVTRE5GLXdFdzI3M1N1dU5YdVdPOThiWUZQLVRsWUN6eEVmSkZzSWtXb1dual82aG03Nll1Z05TWEhYRDZrb1MtdG5pSTJpTlRHMUFvSUt0S0o4UkJraWdPX0dtZGllY1hua01NcHl4X0hlSkFQTnFfb25ZemZKSWRlWVBtcHNwd1hzNTB0RVZOZm8zSmhKTU1rbnlmUzlXb0lUbEtrSkg4NWhvRHBObmxWZzBpNjRBcjRGbDhtQWpLZGJRc3VRUlVIb1FHWjVXZw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Caso Leire: Pedraz separa la investigación sobre sumarios judiciales de las operaciones con empresas públicas",
     "source": "El Diario de Madrid",
     "date": "2026-12-09T12:53:33.000Z",
@@ -4111,13 +4118,6 @@
     "source": "El Diario de Madrid",
     "date": "2026-10-05T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUlVNV9pVUR1U3l3T3BSVFhQb2JtOHQwMDNjMnNRY2pUZVR4dy1udDFScUZBZGQtOTVoanU3dlNLLTJvamhvcFJKZ05SblZlZVBtV0NBMFJBRGx4a3BndEtVajhXeDNISU1qYWNJMGNBMG9wQV9hOFFTY0VEUllTbFo4UGNISHR4OXJ3SzJmM1lTNkxBdnRBc2gzU2d6ZHNkcFl2MUhqU1V0OHdDV3paQ2tYQlEzeTNjLUIwcFA0WWRORDFwdEtqMVdvb0FqX0c0WVR4NENheVLSAd4BQVVfeXFMTW1YSmNUV2lVMjkxZ25nbER6U2REdnFHMWhKTk9fLW9RZXJLUGFpT3NCUHB3d3NvT1VRcDl6cHJmTVU4REhyaFFEMEY2Uk9fc3pxWGJLRmJQem1xVWJqZ1FDUS1LUmRLZ0dlaUdFam5GLWh5dW9QeDh1QXN1b1RKWWdVYzZhRnlCeEtfWWZXS2M0ams1aG90VEtBWXd6bUtDaXB0Y21HalZpbFk1dFdfcnVHN1NyU0lKSWE1QXpEdmRyeDFjb1otcXI3TzVTTS1lMXpEM241dnZIRTdlQnB3?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Telefónica y la Universidad Politécnica de Madrid firman una nueva ‘Joint Research Unit’ para reforzar su alianza en tecnologías cuánticas",
-    "source": "Telefónica",
-    "date": "2026-05-11T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORHYwUENGZjdUUWhSaDd0MjlQZDBUcjRBWmhsRTYzdE9Ebm9tOUlNQ3BQX2ltSW5obGNVbmxoUjVLNmlPUzJQSXhMQTNfLThDbjRLSDg2WFlCTFJPLUp0R044eGtsWmNjaUQ4Z1pqZ0pHQ2J0WUJ6ZXdOcDA2NW9uN3E3V2IyTEtleFMyVmt5b2F5R0h4R1QxY0hic3FyMkJjT3N1c283ZXZlZFhLM25oT0ZIdlVmTGRvY1REN0R5YkpWRHRPbEpycFM2b2lzOXpOcTNiWm42TmU0LVRkdmNxUGpETFlxV21nREZhOVdVLTN2dWZWT2UzZVRCdWJvUQ?oc=5"
    }
   ],
   "uc3m": [
@@ -4427,20 +4427,6 @@
     "url": "https://doi.org/10.1016/j.medcli.2026.107712"
    },
    {
-    "kind": "noticia",
-    "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
-    "source": "La Crónica de Guadalajara",
-    "date": "2026-12-04T06:17:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHNER05zRkttdW9qcmF4QTJiTTY4bkFkZzZOeEJZVEd2YVEydVktYmI3WV9CLUJ2V2N1UFM4UVowWkU3eXZ1T0NjYXZtWThOcDZ5RFA3N1R1dmVfU0ozVjhDY1pVNmZ1QnhwMlRQbXpCeWt1cjNyMGk4b1dVQzNYZUFuS0NOODU4dG9MUktYRTU1bmdkRUxB?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
-    "source": "elDiario.es",
-    "date": "2026-11-27T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
     "source": "Comunidad de Madrid |",
@@ -4453,6 +4439,20 @@
     "source": "Portal de Comunicación UAH",
     "date": "2026-11-12T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlhUzNqU2ZLWnZPMXQ4MDhVdjlFakVnQjEwdVM3U2QzUzEzRVJhck5FMWF1elQ3NElwbzFRb3ZHYkF1akVKWTJVa0VjYUdUcWdpRFA5YVAxQmN4eUFtQzF3aEZnY3dwd1IxV0ItS1VtaHpBRmExNWhzbXI0VUFuN2NVTjhZektIZHNmTy1MNlNORnZqdnNPOWFaenhHZ0ppbXZRcXYzYkFIdEhJQUhPc1lEdDNyQ0E5?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Universidad de Alcalá entrega los Premios Doctora de Alcalá a la Excelencia Investigadora",
+    "source": "Portal de Comunicación UAH",
+    "date": "2026-10-30T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR3FrQm1odUFHQTgweVZIc3BMOXB4UGFvVjJwVHN6aHZIVjdxQ1gyLXhTV25VSDI0Z3d2c05oZ0RUVFpBeElXZEVyWEZwLTBwZEUzbnRQX1lqNlNyZnoxRkt0UXJlX3V2Q1FEalU0ZVd0dkd4T0JNMjB3Qi1nVVRORTVBOThVVHN3S1VDbG1RWE82MEpzZXVEX1VOR0RyZmV1X1JDUTFuN2dDSHpHU3FpSzZ3RlRlb293T1g2bWk3NTFxM1laNFdQWFhNTWNUNXl6ZWV5Mnp0eWNIRE1xcUF5dWpzcGt5QVZP?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Hospital Príncipe de Asturias y la Universidad de Alcalá participan en el desarrollo de un sistema de IA para detectar una de las infecciones sexuales más frecuentes",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-10-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONUxiU1kxcEg2MmJ5Mkl1M2ZHSWN6RTBobENjSTM1b0ZQakREcGNXXzJiUk41aE1weWdnQU95OFJ4ZUtJWG5WUW9kcTdYSHhLRzR6NU10dURhSEVROUZkLUZEZnE3VjhTSzh6eVFRcDNYbm5fVVlVSXlJcThlWVpEM3AyV2FSV0NIWnhxUnpkQ2haRV9QZ3R3SzR4MTZHSVJoMHk1Um9Xc0NqN2FiWEd3eS1DcDEtSVh5aU04eHpmdXBxN0lNT1hDVHFhc3RiM1BFZjQ0bzkzVW8yN2h0NlUxUnRCQXJnbURjdmNULVVzUWgwTENt?oc=5"
    }
   ],
   "elpais": [
@@ -5082,6 +5082,22 @@
   },
   {
    "kind": "noticia",
+   "title": "Noticias breves. 14 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-14T18:23:30.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JR0xrSjZya0pEUHZFRlVKUGZvTzlyNVhpeVd2dnZOZWZqNEdVS2lWd3R3ZWFzVzlfTHhZclJqRU85NU80bEJuRHFCa1g2d2c1UVgxOTVwWmE1emJIUlJTYi1hTUZWX2RiRkRodnlTeE5vS3JtdDVF?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "La ONT desconoce el alcance del ciberataque tres días después y asegura que no ha tenido incidencia en donaciones y trasplantes",
+   "source": "iSanidad",
+   "date": "2026-12-14T18:23:30.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa0tJd2ZraEVKUWd2cmNWWFpIcFo2N2tPWC1XYWotci1vVllIU0kxWGRxbnFlcWUwdjluQ2xzRE4tNjNfRWFvS1BtN2xaSHlnNXE0R2NFYWhSTWlvUnNISWZuNWRab3MwMmZXWVJ5WFVMYWZQaXl3UmxldHd4NDN1emk5ajZmU2FtSTZrRjRFaWVXYXJyalhGTFhaMGoySlpPWWU4U2RfNEVjQzZTZGRGRlJHVEQ1dUdzYXlJbTlBTHdqa3NyMkl3S3FGNW5pbjVEVUZMcHhwNEVuQ041SndsNHlITEFDTHlRczJRZFROamc?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Pasqual Maragall Archives",
    "source": "Gaceta Médica",
    "date": "2026-12-14T17:15:49.000Z",
@@ -5249,6 +5265,14 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "noticia",
+   "title": "La impresión 3D, llave para impulsar soluciones personalizadas que mejoren la autonomía de las personas con discapacidad",
+   "source": "iSanidad",
+   "date": "2026-12-13T11:17:57.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajFSdzlUYkVJME81WmhqaC1XcE94Sk5pYlYyQXRpaE5hN2lQLUdFcVFhUFRLR0EwT3V0ZnZJUDJobkVSb2hjdWNvZHVRZXotd09FYmNMbHJ3cndFYVFqSHpQbXBmM2N4U1pwSmthZGhnZmRpUjlKeHdPVTRvNndncFdxcG9Hd2NuTFdLSU81Q0VUNHBYMDJpNnhYZ0Q5NU9MNTJHanZNZnNYRHBZQjhqR004ajBBQ1NkNUhfa2ZNU3EyOG5QemlNa2U3XzlCUDV2QzJVUy0ySG05R0ZhdHJBMUlB?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "innovacion",
    "title": "La IA abre nuevas vías contra el cáncer: “Buscamos actuar sobre proteínas hasta ahora inaccesibles”",
    "source": "ConSalud",
@@ -5278,30 +5302,6 @@
    "source": "iSanidad",
    "date": "2026-12-13T08:28:07.000Z",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXRaOGc3UjQ1eVpvbGc3MGVQMENVR09pSF9PdjZJd3REQ3Z5UTBHVDdJM3BiOHpwY1pBd0pveWFlMFNQLVh2RzV6bllhUEZpb2V5b0V0QUxwQWR3cHU0eFhOMTZpUUlOc056YVBLWlFfeFRJOWZMUDVTci1OV0tzT2l3UlZMUmJ4QVFTVmJ2RC1VLUpJaHh1THdZS1VLM1ZCVDdxMUV5ak45bVh6UFpsV2x3?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Noticias breves. 13 de diciembre de 2026",
-   "source": "iSanidad",
-   "date": "2026-12-13T08:24:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HemZiZWExWV9zSElqVWNBWE9lN0M2dDFOLTY1azhia3MtTG96MGhLQTg5ZmxjeTI3am00aFlUUlo2N2x5ZmZvTFN0MXNiRFRaME93QTRqb3BFVGdxTGU1ZmRmZVIwZzhxWnR4YlRDcUhsTXV3bzgw?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "«Conservar el diente natural es el objetivo principal de la endodoncia»",
-   "source": "iSanidad",
-   "date": "2026-12-13T07:07:51.000Z",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1FuTjItVXQwTEQzMm5UMEVlX24xVy1qRE1CYVo3ZHpCZzdSTGdENkZhd2xBU3I3SldXaE5zZGI2NFpsU2xBejlYeFZIZm8xNm0tdGJMZ0NrazNVVnR1VVJKWU9yNkowbm5KSWVRR3dpUE9PTm93U2xqRkpWbkdYQWYwOWhKNXVpQVlyd3MxVXRXOE9PemI4UFBPRkZVbFE?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "“myLoop, powered by CamAPS FX, combina sencillez y versatilidad, adaptándose a situaciones y perfiles muy diversos en diabetes tipo 1”",
-   "source": "iSanidad",
-   "date": "2026-12-13T07:07:51.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNEJJb0F1Vk5DMkFhdWFYeUJCcWhiT2NSQWZKc1VwSE52RFZxYjlyOF9yMHliNVh6bl9MbWFwcTZzTnRVWGtxSWktc19lWFBGU2I4a0VzZWZ1N3RqTGhsS2xGSWRVRXlJXzRBNnljRVlvT09RN3poS3hVajB4N05jd05OdEdWcTZLZmpxeU1MQ0l5UG5ZSkdtRzRWcGFXeVZUeVJ0ZDQ1Smpwc3B3M1lvRW5zTEFNSFZEM2ttbnFmU214R2ZCNUVyNVNfZzlUTGZNUEJrWTh2OXFXRUM0Vlc5VllmendOQlJjX2M1U2daNA?oc=5",
    "outlet": "iSanidad"
   }
  ]
