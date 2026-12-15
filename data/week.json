@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T16:45:13.621Z",
+ "generated": "2026-12-15T17:34:17.141Z",
  "since": "2026-12-08",
  "until": "2026-12-15",
  "sedes": {
@@ -120,6 +120,13 @@
   "doce": [
    {
     "kind": "noticia",
+    "title": "El 12 de Octubre frena el nuevo Ébola con anticuerpos de hace 11 años",
+    "source": "Noticias para Municipios",
+    "date": "2026-12-15T12:59:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGZfeUVYRW1VYXJVMS14WEJMYVQ1ZUVYYjNwX2oyd2FHZTZWcnQ1THZVbGRtNjJZZVpwendSOVRiQnNFMVVBblN5c0dDbFpYWDRQM3hYY29xRzk4N0xmZnFsZEhteGlINGJqelQzNHM4OExoU0xQX2xSY3d6WTFsbEwtZHIwRFZpMWFGOTlqcGtOREFuS0dCMEZR?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El 12 de Octubre frena el Ébola con anticuerpos de 2015",
     "source": "Noticias para Municipios",
     "date": "2026-12-15T12:59:41.000Z",
@@ -222,13 +229,6 @@
     "source": "Amyts",
     "date": "2026-12-12T12:50:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUkFTNHd2NGR0UGFSWG9nX1RKa0NPUkxXSUpQdnAwdGVhbDRQdFdETW85WEVfdjJaSjdudWREUExQVzF0dFdjYTZnMXFfWk5UUS1MRU9GNGstVGZneTNrNmNVT2xKYm9yb3c0S0Q5QUFqTWhuNlBpZkFTOThkQllvVjltNUtvSDhWUHZYOVBpUDVzVlF6WFNkZVFqMmJtNkxIYTlfTUFNNl9aeUl5eTJMZ2RKbU5QMGhDYmRnTDlidDlYajA3UW1vSjN3YXljS0hyUDZtSkFBRnJrbktBNy1zNzFNeHd1ek54d3B0TjdIR0VMOFYyVXVuUUlybDFXWGpxQVlseTJhaV9QenM?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "European Expert Consensus on Controversial Topics in BCG-naive High-risk Non-muscle-invasive Bladder Cancer: A Modified Delphi Study from the European Early Bladder Cancer Consensus.",
-    "source": "Eur Urol Oncol",
-    "date": "2026-12-12",
-    "url": "https://doi.org/10.1016/j.euo.2026.10.023"
    }
   ],
   "gmaranon": [
@@ -916,6 +916,13 @@
    }
   ],
   "getafe": [
+   {
+    "kind": "noticia",
+    "title": "Más Madrid registra 41 enmiendas a los presupuestos de Ayuso para Getafe",
+    "source": "Noticias para Municipios",
+    "date": "2026-12-15T13:01:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2xQNTBzWWc4c2hxRWRiQWlTWmFRM0FkeHk4TVdjcTM2MlNtZmZnMXJVbDZqU1pWeWFMMllfbWFYZUxHeWkxUmo5TFZnVlJZak9ILUlUUkpLTjdRRndlR0NhZ1FBTlZXUWxUOXdZTkJuNU9SRzVoWVN5dktPdVdDclZBWEFUR0lEWG9YUG9JSWY4Ujg2d3BSZndoODNKaUp3NFNDMURjU3pYOVNoRWV4ODFuVQ?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Más Madrid pide a Ayuso 41 enmiendas para Getafe",
@@ -1877,18 +1884,18 @@
     "url": "https://clinicaltrials.gov/study/NCT05452941"
    },
    {
-    "kind": "ensayo",
-    "title": "Brentuximab Vedotin Plus Lenalidomide and Rituximab for the Treatment of Relapsed/Refractory DLBCL",
-    "source": "ClinicalTrials.gov · NCT04404283 · completed",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT04404283"
-   },
-   {
     "kind": "publicacion",
     "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
     "source": "Cell",
     "date": "2026-12-14",
     "url": "https://doi.org/10.1016/j.cell.2026.11.026"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Brentuximab Vedotin Plus Lenalidomide and Rituximab for the Treatment of Relapsed/Refractory DLBCL",
+    "source": "ClinicalTrials.gov · NCT04404283 · completed",
+    "date": "2026-12-14",
+    "url": "https://clinicaltrials.gov/study/NCT04404283"
    },
    {
     "kind": "noticia",
@@ -2380,8 +2387,8 @@
     "kind": "innovacion",
     "title": "La sostenibilidad como motor inseparable de la innovación farmacéutica",
     "source": "PMFarma",
-    "date": "2026-12-14T02:15:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNanhzWENueFZDWk1lUVQzTktBTk5HVERKNjdVTmQ1WUlhT0hmdlhwODRoYjFnZ1gyY0ZzWUFmSHI3M1BqazBRZ1JHU1NDajNWVkZBNTJTRG15TUdLR2VKa1VOVEI2d0J4cm5UakN1OTdnU0pid2ZFVlpKVTc2cnRiWXZ3c1VaSVBxcU9qWDdxcE1YTER1YWFZUGdRMy1Xd0xUUE5qTExjOTczWEcxUlhBdjdnUQ?oc=5"
+    "date": "2026-12-14T01:14:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0ZPYTRUTk5YODdTd0xJZHlTRHJ1d1hZRXAyWnZWRW4yc2taY2lzWkxiZGc1NVNnVENTUlYwNHlvbk1ibWJweW53cFNnVnQ1SDdoTnhhcGR3WXFMb2VpcWF2Sml1UU8wS0hwLS0yMFNBUWU2Y1FXaXpUQ19LTEIxZk9lVXdfY0hGOUYyUzdqOHJRTFpZME50amF2WV9LX2NSSm5kRFV1TkRiYnR4aDRMb0JpQmxKdVFHbm9xRk55VkRMTFk?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2897,18 +2904,18 @@
   ],
   "abbott": [
    {
-    "kind": "ensayo",
-    "title": "Abbott Structural Heart Device Registry",
-    "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT06590467"
-   },
-   {
     "kind": "publicacion",
     "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
     "source": "Am J Cardiol",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Abbott Structural Heart Device Registry",
+    "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
+    "date": "2026-12-10",
+    "url": "https://clinicaltrials.gov/study/NCT06590467"
    }
   ],
   "isciii": [
@@ -3463,6 +3470,13 @@
   "ciencia": [
    {
     "kind": "noticia",
+    "title": "Comunidad científica de España se moviliza contra la propuesta de Vox de suprimir el Ministerio de Ciencia",
+    "source": "La Tercera",
+    "date": "2026-12-15T16:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQek1nMDJ4OXpCcDZtcDZDN0dDWmZxdmlLVzRrVmdEMmh1OWlUNVh5REVpLXdCOUl3YV9OV1lIZFRTVzhVTDN3SmFycmpUeXVpVFZ4N01zNVlkMlNWdlJncFZBRTY2QU1pOWxnd2pUR3hjekplNzVnd2pxelVfUzd5NTJGMmxub2RBSTl4VHdENkdkYXE1OWFrWlg4X3BuODdad25aSXRfT3ZIX2RlQTYtRUNmb1RqVFppeTkzSlhPdXllYm5fQUdjUlZlZGJ2ZXVlSldia0lteE9namNEd1BYVtIBggJBVV95cUxOczhYMS1HNWRhcDJVeFZmYkVNdWNRdzVlNF95cHNwdzVrSzQ3dXAwOWhvNjI4Z3RIWGhva2JkRUUtdUFTcmx5b3BNX01pb3ZrOVBDUnh3aTFGalFFUlNwSmhMdWpQUFhpYTV2VHNqSnR4X0RVNUxPb0RFSEUtRWhLOFBLelNkUENWTkd3Q0M5YmxaYzB4MVp1Wmp6ZVFIeEVJRE51VzFJWkM2ekFzSllOOXdGSk9PNTVYNzFVMTFvdGF2eG5wMWhHaHhOTkdNci1fYWpmSHZZaGRENE50OTZPMlYwUW5KMXFGTGdMVlFISW1sMHpkYUVfemZ3dktzLXlrQ1E?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "España: movilización contra la propuesta de Vox de suprimir el Ministerio de Ciencia",
     "source": "RFI",
     "date": "2026-12-15T10:11:51.000Z",
@@ -3565,13 +3579,6 @@
     "source": "elDiario.es",
     "date": "2026-12-11T12:26:42.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNmMzWG9pSGozcklJRE9sVW5ld2tPeDhMMnh5dE1DUVY4ZGdJU3V0bVBJVkJFQ3libGRGc3p6U0xwMmRxSHExVDhhdTFWTmNzeVE1UURENkJBR1RFOEZ3bm92eDZGS3RaYmFfUmJieWtGc3hnOGRreXhWbmJGMndBbHBOMXgyZFh4NjE1LTJtVUo1YjJvNFBBVzFSNEtta1FaY3BQU0JkdUhtRXlJLUZoMVJ2Yl9QOEFRb0pMa3pLejhJZFNTNzdMcGdTU091YnZsS1JfaDdEV1kxQdIB3wFBVV95cUxNR21KRmVkblRENEhkMGxEV1E0dzYxaTNoLW14QV85QU5mMlRYeVJ6OERJeV9GVGh6cm9xMGV5eldTazB2dmM4UkFWY0ktWXFEY2dqVEJLYlNTdl91eWNNNHlaaGtFOGlvZjA4X2NWUURWM2Nod0JFSmR0LW1GakRoQk1vSVRpZHlGbU40RXJOeHNJVEFocV9Bb0VFX0NVaGlVVEh5bUVjWlpBaFdHZk53Q0dJckhYWHFHOFVzU2hLckJKc2JYSWZWZU9WT2s0NGhHcEhtLUZ2Q25wVnZGVlZz?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El ICMol celebra su XXVI Jornada Científica como referente español en talento e investigación en nanociencia molecular y materiales avanzados",
-    "source": "Universitat de València",
-    "date": "2026-12-11T11:02:05.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOYnZzeVpDdEIxQ3lnRThhR3N6eDBqRTJYYVJxLVZDWlItWVJUTFRWWmtJUzd0b1lOZVF2d0pJOFRuclRUTHktcTNnTzdMMVJJbUxNUVdaWlNjZk1MekNGS1lKTWIyV243MV8tUjlIdmoxWFhIamJKMzNNOHkxczB0dXh4amtLY2RDeXg4ekYzZVJfaF9XMmd5anM0ZGZhVVBkZ2lVQnhyVmhWR1kzYUFuX1dEZ3JlVmtwVTE0Y0Z4VFA1TUxkdkY5QUdBcnk0SmpFeUlveTdZblpXTnNCemNZZXRfRUJBbmpDWWRrTVNQSzJLTF83Z0dHRG1DZmVtak1RMjk3VlpKdXJwOTlXanp1Wi1MNXRzR1RaTENBb2VqUGFldXBWQjlfdXM4a3JySjBuZlk1SnBYcVhZUWJ2aWd0ekt5LXJEenpYU1JyRXNTV2oyV0xKZWZBSVhfQjdneHBPMFhDdDAzdm5rWU41amo1a09aaw?oc=5"
    }
   ],
   "consejeria": [
@@ -3807,7 +3814,7 @@
     "kind": "noticia",
     "title": "El ISCIII y Farmaindustria exploran nuevas vías de colaboración para impulsar la medicina de precisión",
     "source": "IM Médico",
-    "date": "2026-12-15T12:02:43.000Z",
+    "date": "2026-12-15T12:45:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWxybHYwTk1yQXdLbU5hYUZ2c0d5Vi04NzE3LUVyOFJwUnczeXk2M0loTGFRTENBVFpnRXREWGIxRkIwTEtyN0lVQVVtbEpEcXBHQ1JYcnNUMzdmbDdPd1hOM0RCOFlYQm9SVTZOYU9FUDFZdmdiYzMtOXlLNDhsbGhKZXFXVDlBNlNBQnpQc01BXzhlRlluNUJkaS0xSTNnR1l5ZzFwUllqNjV2VGVhU3d4WEs4UWRUN1RqQ3dBTnPSAbsBQVVfeXFMUHlORWhNZXF4cDFFVTZmTXdtd21GRGU2VWhnVE9oLThKZ3FEb0dYRjYyekNtT0JPbXJvZVhwU0NjaHVNTjFNb2Q2Wk5Vd1FfRnBmMWljbjBkM2VTQmFvLTNnZnZyUlBlVE5aRGVxZ0Y2eHV2eG9CSFBRcHV0RlN6c3JBVG16SWM2LV83MS1mLWJ0dGZzOVNwRlJvV0ptZTNpQ3dfbXNIYS1hUUZPVjduV0lMS3F2bkluN0JaOA?oc=5"
    },
    {
@@ -3991,6 +3998,13 @@
   "ucm": [
    {
     "kind": "noticia",
+    "title": "La Complutense lidera los Premios de Fin de Carrera en España",
+    "source": "Madrid Actual",
+    "date": "2026-12-15T17:02:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZTdvdDBRWEFzbzl5azFuY2E4VDI5elZXQWNQX0lxc0NkTC1VRDdEbV9RYWF6cFJGcXdOenZWemV2ekVSTjZ1SjNNQWZOVy1Fckp2MFg2V0g0azFvVGphalkxcjE1ZnZELXRCZ3NnLVgxVk1zcURFSEpxRkhHcFNfVkxfbTJTVnZtNHZVeGdteHZDMG5fMm1xQU9UYjV3LU5hRzNEX3M2S2x5UlJPOEg3LXRHRWJ4RGdNdGtsZjZn?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "CentroCentro reforzará su proyección internacional con nuevas residencias artísticas en 2027",
     "source": "Cadena SER",
     "date": "2026-12-14T18:56:38.000Z",
@@ -4093,13 +4107,6 @@
     "source": "El Diario de Madrid",
     "date": "2026-12-10T11:59:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPanpId0NPTHI0ME16dnpMUVpXTzNfdHh4ZWdfNTVGU19IeHVieDlCSG9pQlUxdkVjcTRhWUI4N2pyYXR0UVFoUVctQzJPYWFKdVVBM3BWcC1RRjZPTFE3VG1pU3FWOTZEWEh5UkcwNDc2N3JGTDl5dFoySnByamxjQ3pDbEtxeFo3MEdHN3VpaE1IY3NfeldxRkhGTzY1YnBGSlhBYWRQTEVXX0Q1bzNVT2lzbUFHRXM1Q2h1bFVrdDlEdlM3VWpCMHpPb2xJZHJoMjhmQkh4dkJuUExIbi16d2JYY3R4VFdEWUlPc1RDa3NQTjZkOUZjT9IB_gFBVV95cUxNNWFCMGhmYzFwbURCLUgxa2wzYzRhU0REYmNXYjRtcDlZOHJaZHZDS0tSeU5jTy1La0szcEZEYmtBNzcwaDBXN01lNHpkZ3lQcHAyREQyV3g0RFIzT2hjVzR3bHAtdkROSDZES3J4MWM5b1dILXRzb1NYdGtVN1FoeWQxR2ZsTW9KekF4aWFHX3B1cFlRaVdPNDI5OS1ZTWpPR0VCcFZFancwSnRrT21Xbk12Q3U3eFlvV0R3N3pPQmp4aDMzdEEzUERzcjRJVkg4OXlTQl9lSVVvTVhSeGV0UXNZSTQ0dVVUQUdoR25YTGluRlVQQWVvZFFDQ2pTZw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El profesor Juan Luis Tamargo será el nuevo académico de número de Farmacología Clínica de la RANME",
-    "source": "La Voz de Madrid",
-    "date": "2026-12-10T11:19:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdk03eTd1d21pbFN6RkpScDVwMlRub09IUGNzX204c1FBRjl3blRRdXhEMVFUYXpVX0ZhaWRYS092SjJUTEtwTThQSmtnSW5uM2Q3aVBXa0JIdjF2bF9YbDFXQkRDYlBwRFFCa2RDbnRScWdESTdNdFZUbmhDTFRHZkpreWdkUGgwMHBQVVJNZXVDNWJqZUo3QWh3ZDR0M3JuRjN5QVV1d2xhSWxBZXpRREhqWVN2R0xOT3Vuengwb0FHSmFKRmkxWm82Y1JQb0xXMFlTcTIzTmFlOU1o?oc=5"
    }
   ],
   "uam": [
@@ -5017,6 +5024,13 @@
   "rtve": [
    {
     "kind": "noticia",
+    "title": "¿Por qué la tele en el hospital es gratis solo en seis comunidades?",
+    "source": "RTVE Stories",
+    "date": "2026-12-15T16:28:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdnZmV01ib0c3MzhaeDg0OU5fOXM0UXdGZ2NHTFZDOHBZdjlzUHBucXFEUlRZaFV6S2RTaThlYW9VRm10dzhjbW85WWt2eUVkR1V5blZiaEdIRFBDU09MOGxWUUtJVjdCbW1kdTFjN1Y1cnJ3dXA2eXl0MGwtMkp4cGZ1YmE2VXpq?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La Salud Importa x 14: Apoyo asociativo y rehabilitación en la lucha contra la esclerosis múltiple",
     "source": "RTVE.es",
     "date": "2026-12-15T15:19:40.000Z",
@@ -5119,13 +5133,6 @@
     "source": "RTVE Stories",
     "date": "2026-12-11T12:56:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXV1UDIzQk9HUG1FdFFNRWZfQnZzUVlhZ29rWndDajlmNDBaeGltYklSeGxNZ1VtWTVkSkVicl9ZTExIdGVVcEV3eUp4UXEybFhxUE1MNnJPeV9PeTVLYXdyZXhiZEc3WFJlTXVhQ0d2YXJYNDctVWIxNEExZXNLdGhIUFRGMF9XRDlydEVtT2Q1b2NjR00yZ3BSc3dsUV9ZVmxKOGpCcmhPVDJpSDdkRzRDSWx5X3MzcERVZUhrOS0tSTN3TF9pQUhNYjdfYzA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Julieta respira sola tras un trasplante pulmonar exitoso en el Hospital La Paz",
-    "source": "RTVE Stories",
-    "date": "2026-12-11T10:20:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DdFh1NVdOblRmTzNfU1NZcEg4a1lDcDAyRjBqMnJtd0hLWWxWVnJZcDZYN0U3Wkx0M25zLU8yUzFHNUFmOVY3RFZ1dGQ3RFJFNXc5a1NHMFpmdXlqUzJvcUhZS1hmZ3VVTzV6WTI4MUs?oc=5"
    }
   ],
   "efe": [
@@ -5304,6 +5311,30 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "En la frustración del médico está la respuesta a la reforma del sistema sanitario",
+   "source": "Redacción Médica",
+   "date": "2026-12-15T16:35:42.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnVseVUtMm1JVUYwbEFkVGVmelZZTmcwd05LTVh4U3dGa2k1Y0dfOFl2Vml4MHdCSWN0X0V1SGxvZDZabFdTSW9WZmZpVzlNdTg2Z2VmRE5OYUV0U3paVEJIOEl0T3V4UFVYcUl6UTgxRmYxRjJ1bm0zZnJQUkxTclhVQUxFOEpwbko2WHlkVHNtdS1HVm5hbTl6NmlubVNmMmhJc2t0cnNJaEE4WmJicG1fdkVoQS1PQnkwRTRRVzZHeFdJaXRyY1VQTmJ4Z9IB0wFBVV95cUxNMXpSOXo2aWlYLTAwbDJpZnFLb1Y1Yzd2NTJOMG03SmNmbXhRVWN6M3JEWHJVdElkMGV2amRDb0hxTFFMck9qV2JyWm90dExEcnhtdUZPNHVXVS1lcFZVLU4zN1lPcUVJSkE5ZlFCRmtUbjBmeU5NQ25jTXN6ZHlNSnJ6azBIX2ZyLXNzWU50S0JJTXFIQXAtQWNyVDJsdGJsb0UtMlFudDNtaGxvdXRfREwybEw5bkpYRUQxNlhLZXBiN2pCNEExV1A0RXM0YUloTEVv?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Cataluña abre el mapa de la ayuda celíaca en un país con pocos mecanismos para recortar el sobrecoste de su alimentación",
+   "source": "Redacción Médica",
+   "date": "2026-12-15T16:10:05.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPX2huUjZucjRJeVJzcERBcUxHM2JpUHI2NUl0RTlGbUZuMl9kMTNRRDN4cmR2QjMtSkl4aml4T3VrMnpyaFU3WjUxdks2TTJ6Sml5NlVBTTFaMk5fTVVmQXFTYkQ5M0RRVTBTN1VYNmt4bWNjREpuNnRDVEJUVVhBQ1l6aVNuYTRVa1FmcDBFcVlTQVZ4NEFMS2ViSjRkRmF5VGhRT25pcWxyUlc3bm9DYWwwY011WVc4YkxtclphdU1EQVJZc1Q4RWFMSV8wUGtONU40ejZRZkdQWVJRb3p3cnQ4RGs3TjZMNXFIXzUtNGhNWkRsTHdGeXZRTjlOWmxqbXZIRC1LdkxVMVXSAZACQVVfeXFMUG5MenFPRjU0R1RTemllWG03VlNDekJfdHJhQnU5QjZqWVJhZ252ZHI2ZjZZNmRkbEpxeW9pZ29yWTRGeUpjN1Nuek42UkdnYWoxT09qWXdKeEpxX2xWVFc3MThuU3FXelBiYXRrNGY5UzhNSVZqME9uVDFTcXd5UE1UQlZWYkltV3V4bzJiN0NrOXduSEM3ZWswb0Y4b2M5ZW5TU2ZqSThNMUV3c01FY3ZzeTR0Y2pSUnNjbmpWeFF4Q0FqdXozME5BUE1pWVI0Sks5ekNRTmszWkxqMnRRcDFzYzJGMzhPanZzYVJXdlhtemVzOUdteGtraTNlSFpodUVaUW1icUUwcFFlSVB5MF8?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "El paciente de ELA exige al futuro Gobierno blindar su ley y suprimir el copago en dependencia extrema",
+   "source": "Redacción Médica",
+   "date": "2026-12-15T15:51:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMGdudGYyamJVdkNHdVphcEJCbEt5Tk43d0d6NnF0aHlsMVNtRkFZZHpRUUdvNkRHc0FvMXZiOWFDSmVrTkhEZ0hGNER2WFQzdjVaRUdMVmNBODFkSkdzVUYwWHlyeWNlUWwycS1iNXEybFppTGNGWGtaaW84MXZJZzlPLXdTQ0lmYWhDUGFETG9TSkNiT08xRVB1WXh1WDJuc29uQ2tlejNaaEtYaFhwekxHYmhBUk9IeU9SMDUydEJfektjR2pqX2ViYzdrR0Zmb2dZODJ5LUJQWmIyYXU2ZkxUeVRPZnh5WUZGTDY5RFRUdG5iOWxoWm1MOHdodDk5TVEwQkFFY9IBjAJBVV95cUxOUFBWbVpJLXVnb1lmYUFVQWs5OVdGVXpyMDRQUmJfRFZkX2dKSWZlN2tfWTlSWF9fUTQ5bDFab1ZMamQ2V0dNVTBTc3BLZWdwZHp5UndIT2ZwMm1Ha3JhS0ZacW5yNHlQdlRSSkJZV2hGMXdEMVR0aTU0dnIyMUtablp3QTFDaTFhNGhkd1RFNlIxanFjbmhTeU9mdUdPQTRucnFnb0Y4SzAzVXBMUWdWRDZkaTJVRGJmTDl2ekN1bXpTd3B4NzY4S2hPTU5hWlJNZ3RTNFdsT3lnVFoxSWctaWtIN2ZMZEpYa0cwU1dMWlk1QVh2VVVaUWJPS2x5eldYOGdLTnROVDY0UGZk?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "El uso de antibióticos aumenta en Europa y subraya la necesidad de una acción sostenida para combatir la resistencia",
    "source": "Gaceta Médica",
    "date": "2026-12-15T15:36:24.000Z",
@@ -5328,6 +5359,22 @@
   },
   {
    "kind": "noticia",
+   "title": "Consenso médico mayoritario por una regulación laboral específica para la profesión",
+   "source": "Redacción Médica",
+   "date": "2026-12-15T13:33:31.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM2hOVEhkNnNpQmh2djMtbVlXRUk4YU1KaTU1NFBEMTZWZXptWWtmUUNwcDdkNENONkxKWjRuSm93dUEteE00anhvVFh1dkNocFBta3d2NS1IY05SQVYzajR3ZG8zc293WC02TlZ6alZoT044TG4tUUI0aDBRMnBPS3dEcWNnUW5Ja2tnV2tGYTB1Tnd5d2tOTFZLbHhEaWZTR2lzM1FvT2ZZaU02ajdwYXI3dEsxYjFLZmlpekFHemlNUlpPUWNGNUFMQ2VPNDlFLVhsUFdXaFozQnN0NmthN0xyS3BRbmt6Rld5MHFNU0Z6OFHSAfgBQVVfeXFMUENMdHJlWnUzMmVqRUttU0J6OFVSaktfeXNtckFOc0N0ZEIwT2Y0c1dHV05Eck9oeDI0d0c2cXI2cEc5LWljYnVtS0NLOUhfUFVvZWFFTzBQaFNYbUs4dnZMejhWNkFTRVJoWFJIR3NQSHVFLXE3dzA0dWw1TGxFRTFRcnluNGY0aU8xaE5HMTZuMHZGaS1paGtZcHRkRGRGMHloS2NHeVVaSWRDOEhLeU45R0dYMG0zZzl1WlJKODdIUXczLUNDS25zNEFHbDhta1R1dVZJY2c4N1E2Vjl0QjRTU3BPeTFLTDFsbXYyT0dmbVJfM1RJc18?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "La carga asistencial y las condiciones laborales impulsan el malestar en el 95 % de los médicos",
+   "source": "Redacción Médica",
+   "date": "2026-12-15T13:33:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWWRKcHdzTVAtbGtHR0JPMV90NHJ4WUpDbjFtMlRmRXNTQjVnRlJpd1B2eEE1dkZVeW4xT2JWWUFlaWZ4Y2FDMHVGd2ZRemNDQTNEbmNJMC0wak1aXy1FSDNOWGVPOW40cTRYOU9HdmpiTjQ3ejlQZ29aT3hvVlFSMGxRa2RaTTVHVzBSc3dHRko5Uk1aVlpuaWJIdFY4ei11QXV6RjlablFHZEl5dzFVYVBDVHh2aWVaZ0dPMGUxc2ZUQ2ZqWUQ2bWdMcDg2eFdySmRpMnlYUmRRQnRBMTIyM3pLdzZGRTVLWFhoY2hCb0pTTm5IMXfSAfsBQVVfeXFMTzQ0dU5kNWtCb0F2MVJ3YS1MSWg0bWVld19pR2lFV0NJZldDSWJFdEEydTdkY0NKdXY4eGJFbDVWWmV4SEx2NkVyUnoxaUljSTVmVmVURi1TZ1NQUVYtbW52a2pKVHBWSzJ4aDBtZ1lTVFBuczBsUDVuN3Nxa3RkUVdORktGYXF4Zk5qVHBDZXNwS2QzV3dRT3JZNlVZQzRwQmY4dlpYQXhhUEpfQzY3UlZOWlEweWloUXlwYWxoeWIwVFBBLU1BZjg5WS1HdHdWWTVKeWV2ZUJKdUpFZzQzTGJJVzhqSElySEE0T0ZkWW94aExyR3FUMDFFZlE?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Sanidad publica un plan de contingencia para el SNS",
    "source": "iSanidad",
    "date": "2026-12-15T13:17:15.000Z",
@@ -5340,46 +5387,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-15T12:52:14.000Z",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZVp6RFFyWnFobVpmZzhQZWI2TzRNR3FVTTFaV1JYTUZ0OGc1dUVZZThxNzcwbFFDZkVQbVJ5QU1RZ1FwNGxXdzZNNWlpMGszNkkyMEFrSG50M0hiVFE5YmdpYk1tamZOWEp6dUFIX3F1QzZ6eFhBYU9LM3JpSkx2RW5wQWZOV29aY0ZnRTM1ZUlIY1I3MFUwbW9aRHpQaUZvcXdYanZkVWpNdTNxdV9NM1hlTzMzWTNzWllfb2VSTWJJdzRsX00wNzFXLXZSVm9zWjNLUXR1Zl9fUlBlVktTT0pUc1hsQkY3MFVUWG0tLWdVdV9Pb0R6QTNBcXJJSk9oUnhDVC1B0gGLAkFVX3lxTE5UaDZrRVhYMDhobC1MVWE3OVlpQ1NHXzdCdUpGTThnajdPZFVQQVhFeEhMYm9RcnJqN0FCMGhmaHJIV3VOdkt0MjFVVlhhbl9mM1dZYTNTWE0zZHdJNThCSXJ1M3FBQjRZU1BKMHBOdjBCcmhSanJveHp3NG5oQzdXQzdIczJvNHlIRjFSRlN1dExhZHJtZ05oMWR0ekhhVE1yZkhoM2NRY2JBb1paVzByUWM4cjFYR2tJYWtTZ05Ga0RKellBSjFEUUp5Y2I5MTV4WnlxdzBBS0pjeWF6bXBtU0hROWMyTWVieUI5V3NacE8wQVNYcWlRdm9hNFNyR3JxbVlpX3dSZWVrbw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sanitas CIMA de Barcelona revalida su excelencia asistencial con una nueva acreditación internacional",
-   "source": "Redacción Médica",
-   "date": "2026-12-15T12:18:58.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTTRNb1hMck5GNFg3dUI4d0p3TmEzdmc3U1N3ZDJXZGVCaWtxLXRzSGVDcFplem4tTG9zemQtSFlXR1ZyZjZOWW4wbV9lekVTME50YmloOTlQR183OTA1SDFhU2tSSjhDM0pVUFFDNHlNa3p6eDV1dnVKbU5BbVZoQURodkNLS01BX2YxRF9sYWNocjI5aTZ6VVJQNGZhbVZtTHZjYjlFRHRuYjRjNWdEN3p4MEJjUWlNbnRjZjlFTGJRdDcyTlRONzhielg2Uk42T3VqOENDNzR5N0FPQnlGbmpfbWNFTzA5R1lidDZGbG93dUdSdk9DcmpNTElyNE0wT29hbFpkamk5MVF2RUHSAZMCQVVfeXFMTkl0bmxUS0wwR2YyVXJyaUl3ZnJCNm5QbHF5d1pMOVlGcmloVk9hZTV0TFZrNDRKbXV2N0ZOSWJqS0thTEZJU3A5Z29VcWRuRmJLSG0zQzN3clEzNXlJRWQ0a0EzckZRQ0RITGZTSTduNlBoTDBVc01zaUd5T1hUZkFCanRjc0hmNXVKWGExMnBYT19SR0xJYUxPdzRIbHpOY3FPZ2I0X0pXNHVsS0hXZVVoT29aV0JZdG1NTzg5bjNRNmZ5QkMzVTI4UTkySnEtd25UQnU3NUhmUnJMbnJ2T0otVlpKR2xZSEI2YjN2RjBsMTlLVlYzZk04RlhreF9JYVFOWlpDby1McGwtQmhnanBIOEk?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "IVC Evidensia Iberia amplía hasta los 200 centros su red de hospitales y clínicas veterinarias",
-   "source": "Redacción Médica",
-   "date": "2026-12-15T11:56:15.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeEtCb2JFUTh3YU5UNEhIS1gxOWZXbVZ1OC1qR3MxQURmSGhvbUljRW9zazRub3FHa2hIdEp5ZGtEQnYwVEpBVHlaN1h4bENKNFd3aUllUUxINjExODI1UTRydkdsOE5WT2lnaHJ0aG5ZSHpVNnplTXNHOXNZdzRNTnRNWXlMNm9LdmRwdVhtb2FkaGlWWjFrM0llVmt0LVdqSUhvNkZoRVZaLU8tYUxnMl9RLThURi1PeGxxaXJhUVEySjdFSzZxaVNrVVJCZ21PcVp6aFFJS0VMcEktLUdwd201S0F5bzY0YWpVcdIB8gFBVV95cUxPN0NjWDJLbE44T1dLNGZrSUtCZ0hZdDBFbUI1UFQyV2JRM2tvSFh0U1ZjWWIyWC1GbzBudC0wMXFEMThZbnRTTFkwZlNZY3Jubm1zRUFtWTNSbXZCWmxabFgxWFFZN2hjUlk4Ti1wMkRaNllFUnA2c05raDZickFPT19nT1dnV3FodlBDQVpEYVJZd2hFRGRNNUtiejIwM1dDcWY3b1Fxb2RkNEw5NEhIcXFsZWdlZng3eGlEWE5ScS1yTTFzNGUzVzNrYjhVZEdyN3JvRXhuN0xDNHdad01GZlJMY3ZHdnZPLUVQT0ZHT2toUQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "María Neira: \"El nuevo rol de la OMS debe ser ayudar a los países a desarrollar su propia soberanía sanitaria\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-15T11:51:09.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZzV2MS1RVGtxaVNHV1VSTjFlSXBRYWYtVkpHTnkwQUNQWUVPeGZVZ3AwLWpMNTE3UWVUeGZUUTdlaGtkSFVIWjV4YjVOUndwaUVHaHZNYjNQcVkybkppb1VPTHVnTTJTNDBnUEEzNE1ucjJnRmRTWXE3aC1wTWVWZF9PSkRMdjl3cVBNU3NnSWluMk9PV2kyQ0dXX19oWUl2WWg5UXlMVWhhZG1zcDhER2Z0RzNjMEZqeXhoeXNzd1g0ekRQRXlTd2VLeEppSE9rYU95QThSTXp2LW1yQkh0cmdwZkJpZUdOUTNkaWVDOUt5MUI1VHpxMGZHRFUzdXNVNXMyTnE0SjVRUGNNdHfSAZMCQVVfeXFMTVVmbUVCckxNQnMtbzZRNkZUSlNzVjRxaG5DdW10MXA2eHk0UjhtdzdhTFVCNUJBc0JJRWVkMjJwUFRtYlctNmNxUVA3cmxqM1ZPRHNMTG50UGx3YWowOUxrdWFPamFwdnJSWWg1NzE1b2E1bzVaeDF3bnNobGlOUzNNZVpUd0hsMzhSZDJIZlVZOWdiVzV6N05CQm9tbDlTdmZ5NldEYVctQUlpbExBUmEzUkV1dDJmcnhvNWdyZ1ZEZ3RxYzYyYTJkb0hOU2VHQ3hNU1VoTmplUHFhOW5DU0NsTWlpSy1rZ2I5cUZ4aTl4M1hrRGpsdlVnLTBMQmN3N2tWVzhZbmNINmRBV213a2xSY2c?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Farmacia Hospitalaria y Roche Farma convocan nuevas becas para la recertificación de farmacéuticos en Oncología",
-   "source": "Redacción Médica",
-   "date": "2026-12-15T11:32:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQbW5Mb1d5SHdOeFh5Yk5QejU2NnU1bU5CNnVkSzdRMFZQYXdURXd2TWtzeGY1UGdmcVJCcklZUU4yd0hJdXd0bHZLc0NIZ1lyV2FONTBha3RXajZ2a0t5bFpaZTViWE52M1d2SlJEakJCWFNWU2MtSXdlYnBIaTVONWZEdk1BdVNZQi1LVWF0YlBqUUZpNTJIWjJ3Yy0tbUNTQ3VUM0ZLNGxfbGdIYnRnZXRZcmRQZ1FHYlJxMjc5MG5GYXZ4RFI1Q0c3SjBsZXpIc01HYnBha05ueEE3TE1oZWdGMEZkYXZUbUY0WHpDZ3hVOHNRUFZUZm9Lb0NEQ0lKeTlrbWw4eHloaFp5OEFQUVFhMVlIcVBYeFd4YnRCTHVCWWxwQ1hsQtIBrgJBVV95cUxOcy04OGpwR1hNWVVwUzR1VlBTcGtSUHdWZ2dEa283YV9Kc2pHQWdwcXA0aFVxVUl1ZlZkNFV0Y2l4emVXakpKOERBLVdvRWRmSkxNV1E3bW1sTHBkSnJ1aVozUDN4REVfUGZ2Uko5SndldUJqdHpnZUR4QThUdFUweDFMWTk0R3hmYTRMZE40QU9nVEhaTkIzbzU5S0tFZjA1b0pDbkZTUGtINHVES3FoelRYMGtDQkcwNG9xWWx5ZW1GaVE1NDVQVUt4UlBYUlhSVy12am9XSjRwc0pkbXhZR2FXY1phNm96Wk9rYXJ5bUZLTkdrYXl0Sm1CVTRWU3N3QkdHdmlzcV9ieGUyY2JUOE54QUJ6bUxLaEhUQURRTExDb3pKSWN4dHZqeFNJUQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Censos de electrodependientes y reserva de fármacos: así es el plan de Sanidad ante apagones",
-   "source": "Redacción Médica",
-   "date": "2026-12-15T11:22:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN1dnTXJ0R1VrNEdnNmlQdWNZMTdGem1jQUNhSHEzUXc4V0pDNnlTTURwejZ6M0pzZXJTUXdWVUxZZk1rSXVicGlrUHRSYkpha21LWjdQcnkzV1RvS1R5dFdQa0VSZXVoMDNRY3Z3ejROSUdpdEIwWGlmTk9RWU9hRDJXckVhVGFaSUdZQTFEOTVaNEk3SVZMY3NIUzR5YktLVkMweXJCRlBoRWdyUmRQb29Ha3FHbDlHSWlkVWZVcmF5WDlhTkxlUVJhbzlKcGFYaUhpbGhxUkFXbHRmWnRjeDNkcTZ0alJ5VXo4ckgzOXF2d2hGTVM1RFNB0gH_AUFVX3lxTE1TRnRKaGg0WHQzV2h0b0N1YmFGdnc2NUNqdWdCS1h4T2tTVXRSekdJelB2RUNNZEFYYk1mU1kwSEsxbzlNdERZNExtQlBneDA0WDVZVkxKemJLQzVuYlBvLUMtNl9Vb1BXazZqUW5ibmw0SmMxM19KZVNYSEtkM0RZWnpoTTFKUkZFRVRUcXh5NGNQcTNqbTR2SnU0QVo5WW8zTE9pQnJRcFBzWnRwejJOYTNGRDF5dGFEbEhENEVQTUpNMFU5WTR3aWFlN2dhZmZyNzE0ODVkZG0wTXc5WVVDWklYTFJROWhqUVJ5ZlI5U19XYUFjT1E1NHlweE4wcw?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5444,6 +5451,14 @@
    "source": "iSanidad",
    "date": "2026-12-14T19:26:18.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPck1wTUJVOWNESktIcVhaU1A0bXZKd2VFVFdtTVFJa2RjZmtiX0tZY293azAxQjdIZkhMdk9DR2I0MWpRVDZPQ0pWZWl6WW14Z1J5NF83WXFNUktNTTlNU19NVmR0cU1Qb0hIeEdQOW9JSFVXeGlzckF4VXNkSm1vaXF3YUN0clhwblBIRWptcTI0ODBkanRwYUZFZHJkcjN4Wmw1R3JMRHh3WTZnUWJ1eklyOWlaN2d3ZW5HZFdSbFk2cjN3NWFMYm9WanVkbklMTmJpNlNZUUY3TjAzT3d1QjBXNG9qY2hoaURv?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "CSIF denuncia esperas de hasta 70 horas para ingresar en planta por la saturación hospitalaria",
+   "source": "iSanidad",
+   "date": "2026-12-14T19:24:17.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3VGU0lnUnZWWUtQQWNZbHlJZmxCcWtuTDNIQVU0c1NuX3UzVmZkdVNYTDlSVTNRZGhDdlRlbFFVR1ZwVG9xOHZnOHZqNDl3R3FGSHQ4cWVHY2EtVHNfbzUtYUZnbjVSbmtlRWl2bDVxcTRoMDdSZDVzbF9WcHpZcXd5OFJVSktzZk5xOFZDc3NTREJaSlEtYzNvYllNOHpkajBKSEx6c1hpMm1uS3lpenBHVEQtU0FqbG5iUEhLYnM?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5524,14 +5539,6 @@
    "source": "iSanidad",
    "date": "2026-12-14T13:36:42.000Z",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObUZ6cGRVWEpqSEhpZHF0VzBqNjBUVGxDbVFKMG0zNzBlRGExclFXR1daQ3JpSVVaYlA1MGYxRnRPR0NxRC00Ui1kWnR2U24taGxRbHlILXRmX0xQdlhWSENaeGZHRGpCcEd5WkZqeUVkYnp2Vk1lU2dyQ0V3MEVxYkUzWTl3OW9fZ004eW1jWTYyVzl6b0tFVEt6UXNPRzJLajBqMngyUGREaWVvX1o5cVhrcDRkRU9GY1RsWUhFYW9kNnJT?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Las seis academias de enfermería de España se reúnen para impulsar una profesión que “investiga, genera conocimiento, innova y lidera”",
-   "source": "iSanidad",
-   "date": "2026-12-14T13:26:40.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR0g5VU1qZzhUZFU2cUlmdGRaZ0dBUWtqeVBaYzIzOWtPcnZ3ZjROSDhZWnJHRGxaRlM4VVJmSnhIQ1BJajZRbWF4SHN5QUhWNk5hX0ZVMzRoUzVLUWJfS0FzcngxTGdkcmhscTNlWWVQR0NJSkl6ZngxNHpTWXBkX0ZXUG5TQmNkYXRrSElURm9KcTNLTTFuQTc2MjZWcXNyUGdMUHJhNk94VXdJazVvcWt4RzF1UkNuZVJTOTduLTRaZmUzUVJiRzZwaWVtN3EwMWhSalRON3A4NW9VeFVydlhhblhxQkY5cVFtNmpKNVg?oc=5",
    "outlet": "iSanidad"
   },
   {
