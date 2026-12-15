@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-15T00:25:53.418Z",
+ "generated": "2026-12-15T01:14:56.871Z",
  "since": "2026-12-08",
  "until": "2026-12-15",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "publicacion",
+    "title": "Early-Diastolic Cessation of Aortic Regurgitation in a Ruptured Sinus of Valsalva Aneurysm.",
+    "source": "Eur Heart J Cardiovasc Imaging",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1093/ehjci/jeag355"
+   },
    {
     "kind": "publicacion",
     "title": "Disentangling domain-specific associations between negative symptoms, cognition, and real-world functioning in clinical high risk for psychosis: findings from the AMP® SCZ program.",
@@ -108,13 +115,6 @@
     "source": "MiraCorredor",
     "date": "2026-12-11T08:12:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa181RFA2X3BJc3dFVnNZZnp0WkwzS0JYSnBBaVZCNnIxU25WdmF4aWZBby10d09WZ0dnU2swVk9tdFNRaGplMUd2c3JlVFhVWnBjNG1zVkNYOTRvOVhjWGoweTZiX0V5VVI0V1RuNHRHMFNERWpFQjQwc0xlN2NubkIwemh4ZWgtaXd1QVRXbEQyeHRzSnNFMGNyT0xxbTZXZ09FU2lHRXhlSlFQdC1sS1NhcE9mSHZZejFFNHV0ZWZIZFFkMkhHSjNn?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Julieta ya respira: el Hospital La Paz trasplanta con éxito los pulmones más pequeños del mundo a una bebé de seis meses",
-    "source": "LaSexta",
-    "date": "2026-12-11T08:08:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdXh1NjVkZWJWcS1mQmltSmtmQzBsOG1yQXBlNHlabXdwZ1Uyc3A3ZEdjTVFBM0pEQ3NWY1NGT1NLWEdtYk4zbGt5RUNRVzRDV09sdjZ6WGwzSWItVFR1ZG5Kc3RBWlN3MTRqaHlJWnBXMk1PRjJGNUZRR25wQ2RPalZGRnpjdDZKMUNIR3NNQjIzTE0wZVg4WVpwaHBEVF9DbjFZVnB0clpZR2VremhQQWgtbVFjbEpvUDFYZkFWLUxVYnVPZjJlWVdqTXE4WTk2NUE5dW4wVUNXWWRPc3VTalBHSVllaFd0UmhoWFBmZlZLbDVTLXcyZHJWU1RHcG9Ja3VRM1VicFJFd1dZeFVpMdIBkAJBVV95cUxNNTNpMTZhSVFPeVBNbzFmaktjOEFnR2x6ZmhJWXhhN2ZDT2RXQ1pxQk9JVUhvVmszVUVDV2dLUUFMbGpRbDEzSkh6Y3N0cVNKWFY1ZDViNWZ3WjJ6aHF5X21CM2NiQjlUVHdCeGQzVUVTanYxWEJKQnlpY0NPOHdGYjcxSFVkUXZ0am9EVmVCVHZ1RkZJLUV3MjdWMjE3LTF3SkczQ2xaYjNaNldRVm5WZk9pUGlyeEFMLVdBSDFjaGwxcEpwTUZ0MG1jVHljaThVNDlSUEdmMURMQ1Jodzg1cU5PNFhLRDhNejVIZ2Q1T1pQQkR3SmlJN2ZiX3c0UjNXaDY4TEN2WmNlMl9iSU1ZTw?oc=5"
    }
   ],
   "doce": [
@@ -183,7 +183,7 @@
    },
    {
     "kind": "publicacion",
-    "title": "Use of Guideline-Directed Medical Therapy Among Patients With Heart Failure in Peru: A Nationwide Study, 2019-2025.",
+    "title": "Use of guideline-directed medical therapy among patients with heart failure in Peru: a nationwide study, 2019-2025.",
     "source": "Curr Probl Cardiol",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1016/j.cpcardiol.2026.103530"
@@ -579,7 +579,7 @@
     "title": "El Hospital Fundación Jiménez Díaz, premiado por su proyecto 'Del miedo a la confianza'",
     "source": "Diario de Sevilla",
     "date": "2026-12-14T12:00:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVhlU01wd2lFWXpUSERuaHMyT1Uyek1BTXphdmw2Nmp0ejRVSjhBZVpDaW41LWN3X3Z6amtOYWNkcVpyTktzRDVSSjl4RjZ1OGU2Z2dBdEhIRnhYUmJ4eVpEOTA4cm1sT0J1LUlYR3MzZDZKbHNUNjZtUDVqbldnbjBocGgyTEZGMHR3RHZBaVVaTkRTbFVGRWd6SmR5aUM2SWtPU2l2TUM5U2NZSDZv0gGvAUFVX3lxTE5RWGVTTXB3aUVZelRIRG5oczJPVTJ6TUFNemF2bDY2anR6NFVKOEFlWkNpbjUtY3dfdnpqa05hY2RxWnJOS3NENVJKOXhGNnU4ZTZnZ0F0SEhGeFhSYnh5WkQ5MDhybWxPQnUtSVhHczNkNkpsc1Q2Nm1QNWpuV2duMGhwaDJMRkYwdHdEdkFpVVpORFNsVUZFZ3pKZHlpQzZJa09TaXZNQzlTY1lINm8?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDE4dlJJNUFYODIwUmg3WS12UEJqaENVX1FoQ3NhQUZVXzBYdkp1OTZFNGJ3QnQ4a0dhRDVxbTNjbGh1TFpMX00yWnFySXZFeC1ZaUFZTVFrZUNqcUxES0dzVjFILXU0Y1dTYVpYQmJNZUF2ZlRmdl8zemJJa1VrZUlmT2FrTjJwWW1QbVJRYU9sdFpDZVFNSHdGSUJwb2ZlQ05fUDJsMi1YZ9IBrwFBVV95cUxOUVhlU01wd2lFWXpUSERuaHMyT1Uyek1BTXphdmw2Nmp0ejRVSjhBZVpDaW41LWN3X3Z6amtOYWNkcVpyTktzRDVSSjl4RjZ1OGU2Z2dBdEhIRnhYUmJ4eVpEOTA4cm1sT0J1LUlYR3MzZDZKbHNUNjZtUDVqbldnbjBocGgyTEZGMHR3RHZBaVVaTkRTbFVGRWd6SmR5aUM2SWtPU2l2TUM5U2NZSDZv?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2111,7 +2111,7 @@
     "title": "SEPAR pone en marcha rotaciones clínicas sobre el tapón de moco en el asma grave",
     "source": "Demócrata",
     "date": "2026-12-10T13:18:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVms3YUJDYWdmNlZDb0tTOS1tN1lLRzJ2dFlTcEpBS1o4WEZfb0J3UWlvYUJaenBTejhkQ2RFS2ZRRFkxNEhuT1ROeHlfYjkxaENtNFZ3QWlKRGJmSnRxTnI1dHFIOVh1YzdZSEI4YV9tUVJnbk5VQlJqV2haMVVwaEd1VzNReEZwSDc4Uk1QcUhPLW1yYTB4UzlJTmFpdUpWbGFtYl9ZR1lmbXo1LW1fN0lnc0ZVNUFSWFHSAboBQVVfeXFMT1ZrN2FCQ2FnZjZWQ29LUzktbTdZS0cydnRZU3BKQUtaOFhGX29Cd1Fpb2FCWnpwU3o4ZENkRUtmUURZMTRIbk9UTnh5X2I5MWhDbTRWd0FpSkRiZkp0cU5yNXRxSDlYdWM3WUhCOGFfbVFSZ25OVUJSaldoWjFVcGhHdVczUXhGcEg3OFJNUHFITy1tcmEweFM5SU5haXVKVmxhbWJfWUdZZm16NS1tXzdJZ3NGVTVBUlhR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkR2X3p5V25TalQzUDRYSmRUWkFQUHJlNEpZNEdiUVUxYkNBbFAxYXVJUkdzSHVWN0QwTHpRYjhMU0VOMjZXU1FMWENsQUtPLWgxNFFrRHhXN00temdaYWo2NnBMOWRQQU5rZGduNEdkSGMtT1RJbm1RX1VfQy1sTzk1SmJ2SU9HWkJmdm9iTG1kQW1HOUdIa1d4Y2wwMU1nLWxOYm1ZLWwxX3ljNUR2NFZSNXHSAboBQVVfeXFMT1ZrN2FCQ2FnZjZWQ29LUzktbTdZS0cydnRZU3BKQUtaOFhGX29Cd1Fpb2FCWnpwU3o4ZENkRUtmUURZMTRIbk9UTnh5X2I5MWhDbTRWd0FpSkRiZkp0cU5yNXRxSDlYdWM3WUhCOGFfbVFSZ25OVUJSaldoWjFVcGhHdVczUXhGcEg3OFJNUHFITy1tcmEweFM5SU5haXVKVmxhbWJfWUdZZm16NS1tXzdJZ3NGVTVBUlhR?oc=5"
    },
    {
     "kind": "noticia",
@@ -2739,6 +2739,20 @@
    },
    {
     "kind": "publicacion",
+    "title": "Best Practice Recommendations for Antibody Mediated Protein Detection in Cardiovascular Research.",
+    "source": "Am J Physiol Heart Circ Physiol",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1152/ajpheart.90026.2026"
+   },
+   {
+    "kind": "publicacion",
+    "title": "The intersection of loneliness and stigma: Challenges and research directions.",
+    "source": "Perspect Public Health",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1177/17579139261506324"
+   },
+   {
+    "kind": "publicacion",
     "title": "Effect of GLP-1-based therapies on resting metabolic rate and its relationship with body composition changes: a systematic review and meta-analysis.",
     "source": "Int J Obes (Lond)",
     "date": "2026-12-13",
@@ -2827,20 +2841,6 @@
     "source": "Chem Soc Rev",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1039/d6cs00937a"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Gijón acogerá en 2027 el XXXI Encuentro Internacional de Investigación en Cuidados",
-    "source": "El Comercio",
-    "date": "2026-12-10T19:06:08.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSWczeWliNzhGVE9rOGJqSUt6eFVHUDg5ZFNZYmhNVGs4WVREQVVPZHZaSmM4bEN2QTVxRXBNVTVaOC01UHRiaV82eXVLX3ZWRWVxV282a0VST1BVblNwX29XU19ZRFYzMTVXQ050eTBhTjB2TEJRMjZLQ3Z4WXlEN19wc0lBUnM5eklSUHFjUHFlWlZJVTdxaW9hUGlWN2c5MWx5WjZJZlpiRk1BQVVKSG93QVRYbEHSAbwBQVVfeXFMTS14UjROSVNJR2tPdmEyd2pJNTRrR1JQcHlUb09GVFlGdnNWcjU1Rll1UDhWMFFKa2dyTEYwNmpxdkJZVHJyTWRVVlNvWnQ4elhjQ1ZsYjNTdnBIRFctM3F1NnFDLWQzWG56eE41U2xLNHpRUjRtS2VCS0w4RUxodmx0SlRzbEo3Yld2WXFKeExoeVBEZV9FbTl5MUlrR3d2ZXlfWGVKdTNfbDFDeE45a05Lc19Lc2pZb1NHMjY?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Una investigación española identifica una bacteria con potencial para frenar la transmisión de la leishmaniosis",
-    "source": "Diario Veterinario",
-    "date": "2026-12-10T10:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3BlVVJoOV9ocktGejZlRjI0YzR5NVR3c3REQ1FKYlh6aURyUFhyU0syRmYxVFNYaW93bjdBbW9pT2Q1cEcxNk9IQVA0RHNPS2hWTC1pbGN3SlQzRkNGeTQtckxfdDI2SUMyRm1qcy1GWUl3MlNpdFZ6akJiZEkzbzNBM2hlLUYxelM3aEJmNV9nTG85aE8zSDhpVUlzOHRyekZfMjhWa1BzVHJz?oc=5"
    }
   ],
   "cnio": [
@@ -2881,6 +2881,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El CNIO participa en un consorcio internacional que busca personalizar el tratamiento del cáncer cerebral",
+    "source": "Infosalus",
+    "date": "2026-12-10T13:27:24.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckc3d25SdUpKWFJlRXZ5enAwQ0k1cnd6bWswZWRBQ3ZhN3BMZ0JBaUEtOGttdVc4UGlTbDczSndsM1hxZFRfeV9TTk5qVVo4ajI0VDBESmNOQ0lOa0IyeXFNcy01VTJVNzdOaXJFemw5a3BtM3FPYmZzbW9GNFJGUG4za1ZQaXAxS1Axb0MxVWJNM3A2Q25EMXA4WnVFT3JqZEtHTEtFRU5FOS16M3l0WFRDYVJnaEhscjEyR0RBS0QtdW5yNzFYUjBFbWtfdkZSV2lwNDQzeUtNX2VndkY0TzNNMDRoYkZ5WFdOVmpPbWo?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
     "date": "2026-12-10T12:23:56.000Z",
@@ -2904,8 +2911,8 @@
     "kind": "noticia",
     "title": "El talento científico más joven del CNIO, ¡de premio!",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-09T13:31:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTG9JRmIxVGo4MFNTUXZ1dWtMenhhbVQwZFRfbHJoSkNlVkNGVXFnX0NMRXlJQW5fMUtad051YVRoN09oTDBaVWY0WlhZeDZzUTFUcGlkUjN1Wk1fekswUUhDbE8xSXMzWHkyZmtxWmMyOGdZZnJsdDY1M3BRcUM4MU1pd1FqNHpsMEVweFk0MzBZZEtxMDJjeXlKTUZXX2dicU0xMENB?oc=5"
+    "date": "2026-12-09T13:31:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGptbTdJZ201T3lsY0NqMnRwcjNtaW0tbnF1cFE4UVMxZFlQWlI5cjRDM2hTVFpyOHZiWVd0WUFBYXhUbXotMUNYWWZ2NjVfcDFCXzVpc0E2cHFWMXc1NWN6TC1GVkpITTktTTROZ2ZYV1ZVSFN0ajJCeXU0Y19IQVc1aUxsMDdPWFJ6a2tYa0F1R0NENzdILTlCS0xMUjhsbjBBalowWk0?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3881,6 +3888,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Mapping the Growth of Two-Dimensional π-Conjugated Polymers on Au(111): Organometallic Intermediates and Edge Terminations.",
+    "source": "ACS Nano",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1021/acsnano.6c13439"
+   },
+   {
+    "kind": "publicacion",
     "title": "Matching Two-Sided Messages to Individual Differences in Holistic Thinking: Consequences for Information Processing, Persuasion, and Attitude Strength.",
     "source": "Pers Soc Psychol Bull",
     "date": "2026-12-13",
@@ -3976,13 +3990,6 @@
     "source": "Pregnancy (Hoboken)",
     "date": "2026-12-10",
     "url": "https://europepmc.org/article/PMC/PMC13856341"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Metabolomic signatures link dietary patterns to type 2 diabetes risk.",
-    "source": "Nat Metab",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1038/s42255-026-01671-0"
    }
   ],
   "upm": [
@@ -5047,18 +5054,18 @@
   },
   {
    "kind": "noticia",
-   "title": "Proyecto PRAISE-U Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-14T19:49:39.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fRkVPTUpqd2xuZFBQaEdsMkhtQ2NadTRzdXhpSDZ2amx1M2RUbXl3VmRIYkRsZDJDNlUxZHRDR0tubmhZdG0wNEZFYnZkVUFuU1JEMUhJamUwdUE?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "CHUF Archives",
    "source": "Gaceta Médica",
    "date": "2026-12-14T19:49:38.000Z",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92SUMwZk1IR0tyWWEtbmhFVHQ3UGF0RjcxRGNsdVdtTEVGaFhMeVhVMldJTENhQ1M4aUZ3TnhsdkhkSjN2SjE4Wk5R?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "European Urology Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-14T19:49:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTb2ktemVveDI3MV95a1Y2NVFqMG1fZEhZT1dBRWJudFFLMTlQSXhnTFV0LWZoY2NiTGpaTlZrcTc4RUxfSzhuSWRwRDRaLVFVQndDVFJTWEY0Zw?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -5083,6 +5090,14 @@
    "source": "Redacción Médica",
    "date": "2026-12-14T17:13:16.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR0kwMS0xaEVSTFRzeWJlT1oxTWF6QkxVQWdsZ3FNc2EwX3lNRU1tN0RiYTVaNzlZM2xTa2lMT1NBYUxrbDUwdjZRSGJYcjZ2UDg2Vks3VUVkczNiNC16R284V3UwUVV2aDlZZnlqbmVScnNWU3VVd2Uyam5yYVRvdm1Ibk02b0VZWEhJV0pDS3dDd0lzZXF4XzY4cnZMRFlHRlVDV2U4Q1BjaGs4TEUyVlhRbGs4eUxUbWNKMlVVQlRvc3NOemFMbk1fUWhDNmdxVjVnWmJwT2hKeU4wSENHRnhkazhEZ9IB6wFBVV95cUxOVWRsc2s3TUJtN1p3bG5Eb1p5WDlKdjJQRkVoeV84UW02cnBaYzRUTmVaWUc4NjUxWTI0d19YRUVPM3dRRW5UTGJQSm1tc3ZfRHc3UGE3aERYOHBHRFZnN21KLWZCcGFYUGlQMHdvTHQ3bXBWLXdpSjR2ZXU5bjZRUUgwVHV5WTA2NEpjUUNrQlNkd3RyOFlzYzNpMDMzMXVtTnBZMGIwaHdhT0xMOWZPaVljOXFtalpKcnBkNmw2bmFoZUNWMnJzU2RYejdQRmJlV0Q1VXVNYkszR0k5YmxqRlJjak1GUzQxWGFZ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Adiós al precinto tradicional: el Sergas y las farmacias implantarán el identificador único en los medicamentos",
+   "source": "Redacción Médica",
+   "date": "2026-12-14T16:59:22.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPM2g2MktaZ1d5dWk2NDdrWWJjeURTNzRFOWNHVTEwc0VkQnlWRlJ4MjBmQWJsQ3c4RkxzY2sxVURUV0ZNblQySjFpeHlxQ25DemxPYmNTaW1XN3RBR2dYeFBHNVFTZFFiWGVKNVhUUVdYNURJQ3Uxak9uZVNEbm9BcjVlcy1KVzFOdklOdXNEdkNNSHYxVEczUWVBR2NLR2x6Y1I5UnpFRzdqUWVCcGdFbDktWEhyRkE3UDhmWDd1bVZoY3dmNHdCanNxT3VGY1dtMWhxM0ZEVUREdlVYNUEzTGlTRUxQX29aQjEwVnhybzVxM0ZkYWprR2p5cXltMmpwRUxlSEthSzZYWFHSAZACQVVfeXFMTmJ6Zl9heFBhR0JnSFVtLW5JMk9KcldyTUY4U211dy1QMVZ0aUU3VU9NUjhDOE04X0xKTnpkdDdtT1VXTVJIYjFlQkozSmpzb1BzWGJVajZEeFA0cUN1bnM0T0V0SWN1R0h6M2xHaWRQazQxYkdLcFJKNHpjOWh6SnFCMnN3RG05TVM2UFlOdDdVckg5TmRmUHdRS210ODFTMkpwM2szUFBUTjVKQ25qalpBTFVzcEVZMTU1d1ZzODhLU0pLRXUtMm9OMk5rODlkZGRjNXd4Ung5TlV2eXRaMTZDcnBFVDAtbWxJNDdkQUFjNDczZmlTZHF1SWZkcndGQ3JVV0ZPV1ZjUk52cFJzMmQ?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5139,14 +5154,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-14T14:47:41.000Z",
    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNMklhTG1FOGFkZzBZWU5mTUJSZDdRS00wTnFVVEh4a0ZNYTJlcjNWb3gzbG9QZWdDa3dCSDh3SFUtVVNjUWUzWFBySm8zMmpaU3pXc1dSSEJyYkhVQkEzdURyWmEzb29adVJFT2xzRmZqeDZhMFhLV21sU0RpcHYwYlhZV2t0d2R2VGVBbjNJSXJNRXprRTl6bjZnLUl6d2FodVpkaXVZNnczdkpHS3ZpSmZJMlpwZVdKN1c3NXBSWXJuTWpqYXJ2OVlOQUJLb0hISklMTm5fVE5XeGtFVGdpb3V2UWU4a0lRRzFhUVJmdEg5MFg0WE8ydlZVMjlONDA3NVhoNFhCekJ3S0NJYW4yWGtvemNQcFVEenU0UzQtcFNXQdIBpwJBVV95cUxQVy02eDhpcndZaEUxR1RjdnFsT2FuNTdpeTBnM3RtLWZxUVhRTm40QmU1Nlg5dFF4NmpvT0hxMTg2b2hpVWI0dnVWdExUZmMzNDdHYVFGRXZNenc4NjN3ZWRRX05RdDEtNWJKcVNPTXZENG14UHROMFdoal9YWm0yeW5STkYySnM0U1B1N2oyY2ZweFNxTm9KdW5KYjJWZnd6N3hlVURMSjdLTXF0OGRNV1oycXA2bkQzNW5MNm5XaHFfNGU4NlRkZFpSVEw4U3V0TWZXVnFUVk40SDkyNDJCbjhIbDhZX3RSbkw1cFlaVk5MZGFwdm5hQmtWSGw3U216WTNlVkI1VEYtZ1FoY042ajFmYzd5Wk1RYjN5eDhJRGRwMFVzM3RN?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Galicia anuncia la OPE de 2026 que incluye más de 1.300 plazas para sanitarios",
-   "source": "Redacción Médica",
-   "date": "2026-12-14T14:42:16.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZGlzVTZrRHBzUU1xM001eGlOeGIwdmxMVmN4UXc3WHV1RlpsQjNCb1dXaGZoNzd2X0VTWG1fazREaGJsVXd0UExlcjFMdTRmQ2g5LS1Bb2FGdFpDU2tkQ3FOUG56c2tscmo0UUhnR3JubGFkTlJibjdmQ2dHd0cyekRvN2NZTTNKV3ZsTG15Z0wzbEQ0OE1JRHNVa3owYmZNQzBMZEtUUTJIUVkzMWhfQ2d5V29sWWFDdmlVdG9ONU42RzNBUzRUR0VNQ2dfcjhqWnp4VdIB2gFBVV95cUxNOS1PcGtGWWRaYlA1RUg3SXItVHFrMzJDeThTTzEwYmNSN3paZHBFOWR5SHR0dUdMcF9JU3N6YTR3Z2g2NzJxRmduUG1YM2tDSW5VdWVHM2RxaVdLaEtJbE5wR1RXbndRdE5zZjY0YWE0akVYcjdhYVNiWnhiWk9HRDVhdW9FaUQ3QzlzUW4wMlB0TTBlVUZIQmZiVlBnVUZFMXdzSGdSVVpDNUZBU215SzRvZk5sRXJLd2lVa0U2T3BWaUVyT0dtYjNPaUF0WldfVVBhOE9PbVBNQQ?oc=5",
    "outlet": "Redacción Médica"
   },
   {
