@@ -1,23 +1,9 @@
 {
- "generated": "2026-12-15T06:57:35.640Z",
+ "generated": "2026-12-15T07:46:09.440Z",
  "since": "2026-12-08",
  "until": "2026-12-15",
  "sedes": {
   "lapaz": [
-   {
-    "kind": "ensayo",
-    "title": "Study to Evaluate Loncastuximab Tesirine With Rituximab Versus Immunochemotherapy in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
-    "source": "ClinicalTrials.gov · NCT04384484 · completed",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT04384484"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Maintenance Treatment Versus Standard of Care in Participants With Platinum-sensitive Recurrent Ovarian Cancer (MK-2870-022/TroFuse-022/ENGOT-ov84/GOG-3103)",
-    "source": "ClinicalTrials.gov · NCT06824467 · recruiting",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT06824467"
-   },
    {
     "kind": "publicacion",
     "title": "Early-Diastolic Cessation of Aortic Regurgitation in a Ruptured Sinus of Valsalva Aneurysm.",
@@ -31,6 +17,20 @@
     "source": "Psychol Med",
     "date": "2026-12-14",
     "url": "https://doi.org/10.1017/s003329172610662x"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study to Evaluate Loncastuximab Tesirine With Rituximab Versus Immunochemotherapy in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
+    "source": "ClinicalTrials.gov · NCT04384484 · completed",
+    "date": "2026-12-14",
+    "url": "https://clinicaltrials.gov/study/NCT04384484"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Maintenance Treatment Versus Standard of Care in Participants With Platinum-sensitive Recurrent Ovarian Cancer (MK-2870-022/TroFuse-022/ENGOT-ov84/GOG-3103)",
+    "source": "ClinicalTrials.gov · NCT06824467 · recruiting",
+    "date": "2026-12-14",
+    "url": "https://clinicaltrials.gov/study/NCT06824467"
    },
    {
     "kind": "publicacion",
@@ -717,6 +717,13 @@
     "url": "https://clinicaltrials.gov/study/NCT07900633"
    },
    {
+    "kind": "innovacion",
+    "title": "El VI Congreso de Cuidados del Puerta de Hierro premia las iniciativas enfermeras innovadoras que mejoran la calidad y eficiencia de la atención sanitaria",
+    "source": "Noroeste Madrid",
+    "date": "2026-12-12T08:12:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPLWtrNzhmbmJqSDY0UnVwMzdUY09SUmVnNXlsRlpWZTQ3MXVNb0lhaGVVRGRiZk1od3U2cXp6TFlHTWVGZGZFU01vQlFFcmwzX0JSRm5MQ0JkcXhhNVVEendfSkl5MGtiRFM2U28xNU5CMnRxZng1VllyZ1JaS2lGYk5RczNDd05Dc3NRYkc0UHBLVUVYM293WldRa2k3NGI3TEk0ejd3cXlvVHhHU3dQOG13aHhDejZuTjRqazNrQy1BWkJWMjBvWHJjY00taUhaX1k1QU92RmlWaUpXUHJuMEl2Zlc5R3M2ejctYXZZOFRaeHotQWRQaE9MeWZDanhlMEQwQXVIMHRnendXQVpDMEp2Q0g5aC1VWlpTZ19nUQ?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Diagnosis and treatment of ATTR wild type amyloidosis: ISA guidelines.",
     "source": "Amyloid",
@@ -792,13 +799,6 @@
     "source": "ClinicalTrials.gov · NCT05548296 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT05548296"
-   },
-   {
-    "kind": "ensayo",
-    "title": "RADIANT: A Study of Radium-223 Dichloride (Xofigo) vs Enzalutamide or Abiraterone (ARPIs, Androgen Receptor Pathway Inhibitors) in Patients With Prostate Cancer That Has Spread to the Bones (mCRPC, Metastatic Castration-Resistant Prostate Cancer)",
-    "source": "ClinicalTrials.gov · NCT04597125 · completed",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT04597125"
    }
   ],
   "princesa": [
@@ -2125,7 +2125,7 @@
     "title": "SEPAR pone en marcha rotaciones clínicas sobre el tapón de moco en el asma grave",
     "source": "Demócrata",
     "date": "2026-12-10T13:18:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVms3YUJDYWdmNlZDb0tTOS1tN1lLRzJ2dFlTcEpBS1o4WEZfb0J3UWlvYUJaenBTejhkQ2RFS2ZRRFkxNEhuT1ROeHlfYjkxaENtNFZ3QWlKRGJmSnRxTnI1dHFIOVh1YzdZSEI4YV9tUVJnbk5VQlJqV2haMVVwaEd1VzNReEZwSDc4Uk1QcUhPLW1yYTB4UzlJTmFpdUpWbGFtYl9ZR1lmbXo1LW1fN0lnc0ZVNUFSWFHSAboBQVVfeXFMT1ZrN2FCQ2FnZjZWQ29LUzktbTdZS0cydnRZU3BKQUtaOFhGX29Cd1Fpb2FCWnpwU3o4ZENkRUtmUURZMTRIbk9UTnh5X2I5MWhDbTRWd0FpSkRiZkp0cU5yNXRxSDlYdWM3WUhCOGFfbVFSZ25OVUJSaldoWjFVcGhHdVczUXhGcEg3OFJNUHFITy1tcmEweFM5SU5haXVKVmxhbWJfWUdZZm16NS1tXzdJZ3NGVTVBUlhR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkR2X3p5V25TalQzUDRYSmRUWkFQUHJlNEpZNEdiUVUxYkNBbFAxYXVJUkdzSHVWN0QwTHpRYjhMU0VOMjZXU1FMWENsQUtPLWgxNFFrRHhXN00temdaYWo2NnBMOWRQQU5rZGduNEdkSGMtT1RJbm1RX1VfQy1sTzk1SmJ2SU9HWkJmdm9iTG1kQW1HOUdIa1d4Y2wwMU1nLWxOYm1ZLWwxX3ljNUR2NFZSNXHSAboBQVVfeXFMT1ZrN2FCQ2FnZjZWQ29LUzktbTdZS0cydnRZU3BKQUtaOFhGX29Cd1Fpb2FCWnpwU3o4ZENkRUtmUURZMTRIbk9UTnh5X2I5MWhDbTRWd0FpSkRiZkp0cU5yNXRxSDlYdWM3WUhCOGFfbVFSZ25OVUJSaldoWjFVcGhHdVczUXhGcEg3OFJNUHFITy1tcmEweFM5SU5haXVKVmxhbWJfWUdZZm16NS1tXzdJZ3NGVTVBUlhR?oc=5"
    },
    {
     "kind": "noticia",
@@ -2729,18 +2729,18 @@
   ],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -3472,10 +3472,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3507,10 +3507,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
-    "source": "Gaceta Médica",
-    "date": "2024-02-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
+    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
+    "source": "Madrid Actual",
+    "date": "2026-05-22T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
    }
   ],
   "aemps": [
@@ -4427,6 +4427,20 @@
     "url": "https://doi.org/10.1016/j.medcli.2026.107712"
    },
    {
+    "kind": "noticia",
+    "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
+    "source": "La Crónica de Guadalajara",
+    "date": "2026-12-04T06:17:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHNER05zRkttdW9qcmF4QTJiTTY4bkFkZzZOeEJZVEd2YVEydVktYmI3WV9CLUJ2V2N1UFM4UVowWkU3eXZ1T0NjYXZtWThOcDZ5RFA3N1R1dmVfU0ozVjhDY1pVNmZ1QnhwMlRQbXpCeWt1cjNyMGk4b1dVQzNYZUFuS0NOODU4dG9MUktYRTU1bmdkRUxB?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
+    "source": "elDiario.es",
+    "date": "2026-11-27T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
     "source": "Comunidad de Madrid |",
@@ -4439,20 +4453,6 @@
     "source": "Portal de Comunicación UAH",
     "date": "2026-11-12T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlhUzNqU2ZLWnZPMXQ4MDhVdjlFakVnQjEwdVM3U2QzUzEzRVJhck5FMWF1elQ3NElwbzFRb3ZHYkF1akVKWTJVa0VjYUdUcWdpRFA5YVAxQmN4eUFtQzF3aEZnY3dwd1IxV0ItS1VtaHpBRmExNWhzbXI0VUFuN2NVTjhZektIZHNmTy1MNlNORnZqdnNPOWFaenhHZ0ppbXZRcXYzYkFIdEhJQUhPc1lEdDNyQ0E5?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Universidad de Alcalá entrega los Premios Doctora de Alcalá a la Excelencia Investigadora",
-    "source": "Portal de Comunicación UAH",
-    "date": "2026-10-30T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR3FrQm1odUFHQTgweVZIc3BMOXB4UGFvVjJwVHN6aHZIVjdxQ1gyLXhTV25VSDI0Z3d2c05oZ0RUVFpBeElXZEVyWEZwLTBwZEUzbnRQX1lqNlNyZnoxRkt0UXJlX3V2Q1FEalU0ZVd0dkd4T0JNMjB3Qi1nVVRORTVBOThVVHN3S1VDbG1RWE82MEpzZXVEX1VOR0RyZmV1X1JDUTFuN2dDSHpHU3FpSzZ3RlRlb293T1g2bWk3NTFxM1laNFdQWFhNTWNUNXl6ZWV5Mnp0eWNIRE1xcUF5dWpzcGt5QVZP?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Hospital Príncipe de Asturias y la Universidad de Alcalá participan en el desarrollo de un sistema de IA para detectar una de las infecciones sexuales más frecuentes",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-10-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONUxiU1kxcEg2MmJ5Mkl1M2ZHSWN6RTBobENjSTM1b0ZQakREcGNXXzJiUk41aE1weWdnQU95OFJ4ZUtJWG5WUW9kcTdYSHhLRzR6NU10dURhSEVROUZkLUZEZnE3VjhTSzh6eVFRcDNYbm5fVVlVSXlJcThlWVpEM3AyV2FSV0NIWnhxUnpkQ2haRV9QZ3R3SzR4MTZHSVJoMHk1Um9Xc0NqN2FiWEd3eS1DcDEtSVh5aU04eHpmdXBxN0lNT1hDVHFhc3RiM1BFZjQ0bzkzVW8yN2h0NlUxUnRCQXJnbURjdmNULVVzUWgwTENt?oc=5"
    }
   ],
   "elpais": [
@@ -4686,6 +4686,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Plan regional de cáncer marca la hoja de ruta para que cada paciente tenga mismas oportunidades",
+    "source": "ABC",
+    "date": "2026-12-15T07:57:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkZyUmVoMFhMUkx1eEJ0REl3Zzd1UlRaY25lNTQ2MXNpNEZwTEVHcXdWZGNwQkJvS3dQMG9fVXdyWTNPNms5aTZMZ3EtUWV3bWloUjFWRm82WnZ0NXc4NmNvLThuZjloNEdrWWp1RUwyRmNlNlJhYTQwVEs3WEFTZ2Y2OGZIalpqYlJieFZVVUhIN09DZTJMVXd30gGfAUFVX3lxTE9EeEJ3Q0tWd3JxNjRrOVRfOC1iRFRlY2gzN2lxUG9VSEJNRms3MWlsVmRHS1o2ek95SVU0aWpYMWljWFRkYTJaY3pJaDhnak95c19DWEpmMS1XekpNUG9ZaU03dmpRSmp4eFZtUE5XejhVY1lNOUptd1NuYlB6Q2JYQjJMcnZpMVFOWUpoZFRpbDZURjVxRG43dERSTE9sMA?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Por qué tus datos médicos son objeto de deseo para los ciberdelincuentes",
     "source": "ABC",
     "date": "2026-12-15T00:20:49.000Z",
@@ -4788,13 +4795,6 @@
     "source": "ABC",
     "date": "2026-12-14T06:58:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT0FYR01RX2NCTlAzeFRxLVlxdnk5MHh1bkQtb01uZi1sWVhROEdpR2ZGMmNtZTlYS2xnMmRMWnQ0aWpyRUVzMktQTDROaWFmd1Vud2J1RHBNSlJfMmdpVEtPR2VkRDkyaWxqVkVuZnhHaHpFUS1KS0RjRTY1WUtJb25VNTUtNTB5TmNfcjdpR2hTWmp0dG0tQmFxdWp1RDUtYlNuTzBQOUd5dVVZcGJ3WDBZQllmd2dBUVA4Q3hXZ3dTbTF0aXVPeVcwRDNyeFQ3SDJOcGQ0dVpGUERsUTBMbE51bjNFUS1CR29uSA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Perder peso es el objetivo. Cuidar tu salud, la prioridad",
-    "source": "ABC",
-    "date": "2026-12-14T00:26:53.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkQ4XzZnT3plZ2NRN0g1elp4RDI2ODV2TXY0Ri1Vb05XRzZYRXZXVTZObjdrWVFPN29scDhyQnF2YXlnaUEzSkNyZGNCSnNQYjRreWNkZTNYTkdTRkM5QWJvMVM1a21Kcm5kLTV3VmM0QUtkb3pGb254Y0twY1RRUnpHYmcyMV96anhpZUhZcnlKZmdieFY5U0cza2FsTkhKX2x0YnhaTHN4SkhDeDhaMy13?oc=5"
    }
   ],
   "rtve": [
@@ -4984,14 +4984,14 @@
    },
    {
     "kind": "innovacion",
-    "title": "Qué hacer después de la cirugía bariátrica contra la obesidad",
+    "title": "La cirugía bariátrica contra la obesidad no termina en el quirófano, los retos llegan después",
     "source": "EFE Salud",
     "date": "2026-12-11T06:14:12.000Z",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBscHoyRUpBdFpqNFBzVmhLS1JJQ3F5T1JCQnZHbzNXQ0hqOGhGTmp1dy1GREQ3aVVFelhZcFRvRmVzZVZfczY2WTZHN0EwYjI0YXhPYjBQNF8zNkI3dTF5cjExekhnRFR5SFVnR3N5aG5PbjFRZWc?oc=5"
    },
    {
     "kind": "innovacion",
-    "title": "La cirugía bariátrica contra la obesidad no termina en el quirófano, los retos llegan después",
+    "title": "Qué hacer después de la cirugía bariátrica contra la obesidad",
     "source": "EFE Salud",
     "date": "2026-12-11T06:14:12.000Z",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBscHoyRUpBdFpqNFBzVmhLS1JJQ3F5T1JCQnZHbzNXQ0hqOGhGTmp1dy1GREQ3aVVFelhZcFRvRmVzZVZfczY2WTZHN0EwYjI0YXhPYjBQNF8zNkI3dTF5cjExekhnRFR5SFVnR3N5aG5PbjFRZWc?oc=5"
@@ -5026,6 +5026,13 @@
    }
   ],
   "diariomedico": [
+   {
+    "kind": "noticia",
+    "title": "Edición 2026 del ‘Diccionario de la lengua española’ (y III)",
+    "source": "Diario Médico",
+    "date": "2026-12-15T07:37:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0ZXNi1VRDFYc29vSFNjNWtwU1JBNGVUdlR4bERRT1ktRl8yWXNMcmVxLU8zWnFWRmM4Z01QNGlQUUlpYzlfb3lYT3BwWlBPN0lCUlZqVlU4QTlBSVJIdWVwSE1adEdvcXJDYW1qQkJ5MWtUZ3ViZ09RM3V2eWtvQVRwb0JWWjBhTVV6c3JjVWhvZjhwM0ZLS1VTaDlzU2kwcnBFUkJR?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Las (casi) médicas SÍ saben escribir: Margaret Mitchell (1900-1949)",
@@ -5265,14 +5272,6 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "noticia",
-   "title": "La impresión 3D, llave para impulsar soluciones personalizadas que mejoren la autonomía de las personas con discapacidad",
-   "source": "iSanidad",
-   "date": "2026-12-13T11:17:57.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajFSdzlUYkVJME81WmhqaC1XcE94Sk5pYlYyQXRpaE5hN2lQLUdFcVFhUFRLR0EwT3V0ZnZJUDJobkVSb2hjdWNvZHVRZXotd09FYmNMbHJ3cndFYVFqSHpQbXBmM2N4U1pwSmthZGhnZmRpUjlKeHdPVTRvNndncFdxcG9Hd2NuTFdLSU81Q0VUNHBYMDJpNnhYZ0Q5NU9MNTJHanZNZnNYRHBZQjhqR004ajBBQ1NkNUhfa2ZNU3EyOG5QemlNa2U3XzlCUDV2QzJVUy0ySG05R0ZhdHJBMUlB?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
    "kind": "innovacion",
    "title": "La IA abre nuevas vías contra el cáncer: “Buscamos actuar sobre proteínas hasta ahora inaccesibles”",
    "source": "ConSalud",
@@ -5294,6 +5293,14 @@
    "source": "iSanidad",
    "date": "2026-12-13T09:15:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkNsT0FUUW1HcmFzeDN3R0V4VnhGOGpmcUp0WVdyd1N1ZzZ1ek1MOHJ1TmtvWjdoUTg2REF4Qk9SejdraEdIRkZEWlFEai13OG1VbTVFckVBRU9UQ0pLc2tqbjYzUDFTa1B0R0h4Wm1WekJ2SUFIdkcxRlVzb1VoRm9EMDNuZHg2OExPR0tPSGtwWnhnZ0p1R045OFlkd0MzS1pBYjRpNTI4UnZ1VWlhVHNxLXllTHJVUFIyZVhTX3VpZnZ1aW1CdDMyQlNBQzlQZEdKVGhSZXFkeVpuLUNEeg?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "El consumo de tabaco baja al 34,7%, pero atención primaria advierte del auge de los vapeadores entre los jóvenes",
+   "source": "iSanidad",
+   "date": "2026-12-13T09:15:26.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNejR3VU1sVFo1dGN1Mm9DYXpwd1FUeHdIMU5XNUthZWRfSVNEaWJ3RENhTnVIaDZ3ZENlV0xYUzNFTE9UQzgySEVEWWx6LXcyWDhfcldCZWdZT2x5ZnRSOHYtc05CbjE4X3lqc3NFSnNrQTNHWC1HYVcyRXdfWksydkJiWHc2a3hYOVVRRFRBTjFUOE85NnJsSUdsejRtbF9CM0tBVHlCN1JoMzFZNFE?oc=5",
    "outlet": "iSanidad"
   },
   {
