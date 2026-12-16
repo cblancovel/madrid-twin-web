@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:34:36.856Z",
+ "generated": "2026-12-16T16:19:38.245Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -1125,6 +1125,13 @@
    },
    {
     "kind": "noticia",
+    "title": "NOTICIAS | Más Madrid Fuenlabrada denuncia el abandono del Parque Miraflores",
+    "source": "Soy de Madrid",
+    "date": "2026-12-11T12:47:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa01RV2liX3RnYmxaZGItM1FmbzVhSjl3bWlfZ0JnODRycnQwYWF2RVBvVGJEQlJWa2RRZHZKVUNGTHNnVGJHRXJlaUlXNUVCMzlCN19reE9WSjI5MnV5TTlZMHhqM2Y2RktiMFNjY1JoWmZrNnpjS2lWUmdES3BDTWMxUzM1bXAzOGZPRTd0eWRMNkZQbkZ1RzUxempKU2tXSnNfUkJXblNuWmhEdEhDNXl3NkJRTkdyblpiOVExU21Kd3M?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Casi mil estudiantes de Fuenlabrada asistirán a un road show para concienciar sobre la seguridad vial y los accidentes de tráfico",
     "source": "Fuenlabrada Noticias",
     "date": "2026-12-10T20:26:14.000Z",
@@ -1185,13 +1192,6 @@
     "source": "Soy de Madrid",
     "date": "2026-12-09T14:30:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2l5cmlxcDhjb0RjR09vZDZiaWtBVG5SempyUlhpT0JCdzU3dXBCSzk1b2ZJem9LV3dxY0lWVDFTYXZIZUJmVmlRNFE5QzBLTUVrVWd5eHExVVFSanNsb0YyNFBXU2x5b0k3Nmo0SDRtN2hxc2VVRi1lbklpTDZBdGRGeHh5NVF4c1Z6TURZR20xelJXYnNvbWVacVV6M21BX3ZzMjZIeUhNOENLckszcUd3bUM3c0FXYmZ1TDEtSUwwSmtOZHE0?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital de Fuenlabrada, reconocido en el Congreso Europeo de Gastroenterología",
-    "source": "Espacio Diario",
-    "date": "2026-12-09T10:43:49.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkRUVW9Qb2FLQzB4LV9TTENoeGtiVWVmWWtadUpHekpjQktLS2hIclJVRFJXSVc1UGdkNXNTS2s2eVZjSkE5M292VVNUQjFhSUozNTR6N0VvWTFpUjIzYzBEZHctMzVSNkEtREpZRW5rRXpIbHJwcUIwMWtFZGVCT1Z4WXY3TGhqcnZBT3o3VFh2M1EwSVoweDdCX3hoVmt1VVVRaUVveTZfU24x?oc=5"
    }
   ],
   "ileonor": [
@@ -1730,9 +1730,9 @@
    {
     "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
-    "source": "chamberi30dias.es",
-    "date": "2026-12-16T14:58:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEtVeTltRDZVeFlsYmlqcV9KSnl1OC1reWJCdkJXMTgyVW5QUVRXOFR5aUpnM0ljMXVuRXRleWZIZXlzczEyeXlnd3hGQkx1NFNPOXdUREVSTFFDSnYtS2xfUWdGVFRqaU1lM0lmbVoxWXJWNlBKTHpleC1Ycms5Wm95TnBDb3Z3ZmVPbGxMVGNJYnVPT3MtUHF6eTlMVGJYN0hV?oc=5"
+    "source": "Vithas",
+    "date": "2026-12-16T14:50:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1pzOU9CX21TaGxQWHNlUThWZjYtYlIycGtLZHY5bnltLXdRSXd2M05PMzZuZWVWUEsyS0FaZXZVRFZTTFNKUndMMHowT3VDbjNwLXA1YkZrX3dpeTRaSURGUjZ0QW96WXlJdjBwWXdBd2hHUF9uWDd1amhiTDVUeVJMQ2xRNXhweWlWb1RSdGx2UmE1c0FSNjJiZHBYY1QweE9YSXp3SFl6WG02dGdpcGhCeDAxMlpPb1hOczRUdGdwRklaU0Z4Qjg3OA?oc=5"
    },
    {
     "kind": "noticia",
@@ -2898,18 +2898,18 @@
   ],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -3027,6 +3027,13 @@
    }
   ],
   "cnio": [
+   {
+    "kind": "innovacion",
+    "title": "Roger Castells, del CNIO, entre los diez investigadores premiados con los galardones europeos FEBS Excellence Awards",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-16T15:58:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV2xCWkZKbGRlT3dZUFVuUE5nX0hhWUNRQkhDTXZOSGdtWjJtX1J0RnkzYVNPaEI1eXJwdDVYYkhxM1dkM0Q0S1o4T2FHcmJGaEZwRFlPTFhTTGhxZXFOcGFLQnYtNVBJRkVSbjAxdVBQY0g3ZG5pWEVpM3ZFaDdQNHlCbkZCcW9FNGtvbEY4enBiMGFLQkxnd2RoYmplTjJCc2pCWGlFTFRyTGQ1cHVTMkNqWDZnSnhtLUJ6dHpGMndDSHZfNThKQ0QwZGRkSDVxRWQ3TTZ1d2dXWUY0?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "Las pacientes también deciden: premiada una investigación del CNIO frente a las metástasis cerebrales del cáncer de mama",
@@ -3350,6 +3357,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Sanidad publica una guía sobre sufrimiento emocional y limitaciones de los fármacos",
+    "source": "Diariofarma",
+    "date": "2026-12-16T10:16:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGM0empTWjVlUnBoY3ZUa29scVNoOWVheTNvOUtuYS1FMHlBNmpBVUs3UUZ4N2tqZDlsalBxcWdtM3N1UlpFT0FSaWMza0RxZG02c3ZqLU93cWVrUXhpY3JMQWQ4MDNpYjF5THZLMi0zVXNjeFdjN0l1bEN2VExJbC1CbmtldHBrUF9tYVRjUjlSemM4RUxnVnhSQXlSQ2o2OXNyUlhfODR1c3ctakp6V3FnMA?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Sanidad publica una guía sobre sufrimiento emocional y límites de los fármacos",
     "source": "Diariofarma",
     "date": "2026-12-16T10:06:37.000Z",
@@ -3445,13 +3459,6 @@
     "source": "Redacción Médica",
     "date": "2026-12-12T10:38:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNejRJSWt6UHVkRjNkVmRTSUNGOFAzWHhjbk9LSTVvMjRLRGRlVmVrQ1hqSjE2RnRFbURUakltRTlfUUt6NDhUT1MtR3huQnVNSG1OV1RJN09zcWx2TDBlUHB0NW5vZ2NsVmF1VXpwbkxhUFlXdnlNcmVEeVJ6YThjTUwyT0ZyUGxmaVNsZTIxNFFsRlJTQm9mZll3c2dJSVVzbmNzajZ3bVZpSDdTMFBWaUxpdkpGNFBJbktkc1BkUTN3ZjVRbjhLWDdfNlZBZjU4Z1h0cDhwcXhKS3l6U1FSVENTU3g2cXhjbnE2emZqT2MwOXRrOVZWek1seUJELU5SSTNHZGdMdWs5TGVTYmFVdtIBlgJBVV95cUxNLXQ1R21wQ2N4N25hNnpERDBGY3BfTDd0QktXdjB5dUFwQlFoaExxaW9rQjJLVGlCaDRTRk1jMDdyYnhabkRYSUlPc3BGaTBZUE43YzE4UTdlUXotWUV6WHlzamtxSnNSNElLTkFUWk5NdVlReWoyZDFpd0NpNlNadDhmS09ONXJjSFhpaUkxdW9WR0F1SG12QzBJa0VVUnl4bVdsMnI2Y3o4TGFlZ3ZuVksxVnF4Z3U1X0tJQnY3SDFDOGZoUVJDSlRZdFJzM1A3UGREZDV1aFNQRGZOVzJ1dVNlZ2VUMjdObjhRVDVKaVM3bGVIdUpLSWIyT29pOXdzZHZ6ZHFQUnByem14STZDZXBhY3BiQQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Los medicamentos como Ozempic disparan el gasto farmacéutico de la sanidad pública: 496 millones en un año",
-    "source": "El Periódico",
-    "date": "2026-12-11T16:37:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGdzNDF1bHd3QzJBX01GYXp1VDNOaVhrVGdnZWpNQmtlYlhMMG5oWHloZ05tNTBvYkZ2eUFyRW9vSnEtbmppb3ZvMFo2SFdNMWdPQktTcml0QXpEcHJRZ2x5NXFsV3FfZ04xY2tIajNpUGdnYi1xcW9kZTRYMUNQeU5zSnViQXdRaVFXZXJJSnhPN1NYTEkwaXlYbnpZVEk2VGRwWFNrVndMM0tGdEFUMndKdnhYdkJQdmx2NnZPUG92Uk1mTzYxeDFoZjFwc2PSAc8BQVVfeXFMTW53aXotd0xtekxHSzlOLVVSejVKT0JXRWhBd3dlRTNDSkhIXy1zVjdyRThvN3IxV095LWlPemN6dVNlNkk0VWZJdU9pNXBwU0JlWENHMHNkRTNXOVdCcXAxWXpvTHRLQ3k3TzNvNFc4S1g1MVpYbUh1VVlWazB2QjNRRkFMTDFZMFk3ZS1mV3BDcE1IaVZQa0lOMUVxMUlDVGZOMTZsUC1kN1BpTGhLSHVLUUtNZmVVVHZjSk9YVnB5bm92ZXlFV2FvR2Y0WjI4?oc=5"
    }
   ],
   "ciencia": [
@@ -3641,10 +3648,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3669,10 +3676,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
-    "source": "Gaceta Médica",
-    "date": "2024-02-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
+    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
+    "source": "Madrid Actual",
+    "date": "2026-05-22T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
    }
   ],
   "aemps": [
@@ -3992,6 +3999,13 @@
   "ucm": [
    {
     "kind": "noticia",
+    "title": "Tribuna Complutense",
+    "source": "Tribuna Complutense",
+    "date": "2026-12-16T09:53:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVJHRFR1dFNIenNnQUVPM0lLR3ZQRS1BQUt5dHJoME1EWTk3Q2Nzc09IczNmSXhVWm5RcmJxRTBPb25HSC1zMzkwOTRVS3FTR1psd2J1OVBpVk4wNHZjZ3l1RVd3OVI1UFB0UHhHSGxUTEFOdDQ4M0JWZktScURIei1UbC1ldFZVVFN3b056b3ByRUlTQWNWb0phUW9tNE1OUEh3eFBCN2ExbnlLdnBZRXZ1ZFlDdzVhMzVGM0ZaRU5wN3VQRFBlRkU2Q1BkUGJzT2N5amI5bEUyaXBq?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La Complutense lidera los Premios de Fin de Carrera en España",
     "source": "Madrid Actual",
     "date": "2026-12-15T17:02:05.000Z",
@@ -4094,13 +4108,6 @@
     "source": "Universidad de Chile",
     "date": "2026-12-10T18:01:51.000Z",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2ZTdEhSUDNET1hxbDJMZHdfQURLWGJGZGR6aDUxS3RKZk1pYUJSWmQwX2hCMkpNMEZnVWMtZ3BLcl9XSE5yam9YZFAxRUNfaHFRNHVuRVdnR0hFZXNoaTVIVEo0eGFWZmNCUFNYVTRqWTBlRHhvZG5FZW1OejhpRmtnZ2tmSlVZZEVrdmJQOA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "FEN U. de Chile fortalece su internacionalización con el programa Modelos de Negocios y Emprendimiento Sustentable junto a la Universidad Complutense de Madrid",
-    "source": "Universidad de Chile",
-    "date": "2026-12-10T16:03:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemg4bTR1UGVwbVM4WE5YMEtFMkNid25KM25qWVVGR1oycVlLSDBaRG1ZSGZvTlBYaGNFbjNoajNrcDhfaHM3Z01UX01YcWNtdWUwdmFqbmQxXzhnYURMUnQ3UTRLYnZQTm92c0FIMUJwaW0wb2NvRnRmZzI2U2lsTWJEMzFsTGhZclBDRHBSel9zRWxLX3ZZUkhEQmZFZw?oc=5"
    }
   ],
   "uam": [
@@ -5018,6 +5025,13 @@
   "rtve": [
    {
     "kind": "noticia",
+    "title": "Laura denuncia que la sanidad andaluza le diagnosticó cáncer tras dos años de espera",
+    "source": "RTVE Stories",
+    "date": "2026-12-16T15:34:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZmdGSFAtTHNvdGxNTEg0X2N4OUdsa3RKbkxCY3BVYXl5b093TDFDWXZWVGdBb3hYQ0dtRjBPOWhPVndSMFNtMVFoemNnZUNXRk1VUzBNc09FajhOUU1zdUd1SXNKaWg0SWY3UmhPd1FRaVgySlREZWJtbXp5WEI2YUJ5WnlmUllK?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital de Cuenca realiza su primer simulacro desde su inauguración",
     "source": "RTVE.es",
     "date": "2026-12-16T14:17:06.000Z",
@@ -5120,13 +5134,6 @@
     "source": "RTVE Stories",
     "date": "2026-12-12T20:45:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTXUxMzVYTG1qdnJfV1lQSHd1Z2RrVXZFckpsVERNNXU2N2FjdlZ6dDhMZm5GZ1FpZnZuX2tNMjRRSXNnVHotdkU5YW5hbUhSMlVGeml4MVJlSEdMZlRsRFJLOWcwQTN3ZlFLMWVOa3h3bVJoaWw3a3dBUHhCNnJSZzVScVk?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Hospital 12 de Octubre logra un 97% de éxito en ablaciones de fibrilación auricular",
-    "source": "RTVE Stories",
-    "date": "2026-12-12T18:37:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNRUlGdjJfejZmT2lQMUlDVDM4b3lZdF9jWnltMWRzZDg3ZWxyTlp3aUxHdXdGX2pBeUxsaXdNd1NJUU1KNUxvaWxJc1FGVzJMOXh0bERuUzRoam9nTWhPNGluWlRvOGRJdmFJZy1XVDJod1FPanNhN01CYzd4dVk1NS1LdXNVZjNOZDRxTTlOWk5XSFMxVEVldjNHcm9HbS1vRlhaVE1Ka2hsamZzQU5SdjZ4NzVKeGduRzRXMDNIZzI5UzN1SHcxVkhGSlNnYlN4NTYxVmRkdHg5a1NQNVZGQnozS0tldkRiajBYeTF5ZFlSN1VJUnM0b2podVREMzg2STlGdUZlQk9JQU1sbjZpbmFSa3hpNzV1czNXdFd3?oc=5"
    }
   ],
   "efe": [
@@ -5155,7 +5162,7 @@
     "kind": "noticia",
     "title": "Sin acné por la vía clascoterona",
     "source": "EFE Salud",
-    "date": "2026-12-16T09:04:50.000Z",
+    "date": "2026-12-16T09:09:08.000Z",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5"
    },
    {
@@ -5406,6 +5413,14 @@
    "outlet": "Redacción Médica"
   },
   {
+   "kind": "innovacion",
+   "title": "Valentín Fuster recibe el 'Premio Anitschkow' por su contribución al estudio e investigación de la Medicina cardiovascular",
+   "source": "ConSalud",
+   "date": "2026-12-16T08:37:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVXFaaVFMdEhTeTN2eFdiREZyMGFBN3JYazhLX3Vma0h1bW85eVhtaG9nRUN1azdScTZodG91R2pRQ1otZ2ZvLXNONXUxQWwzdlk3QWVMeUtNckg5NkVCSS0xSDJycUMxejhJTDU5RkRwcTNYTDNZMDVsa1hDT0JvMXRDM0ZkT3NLd0FJZTF5TjBRRDA0cl9vbTk3TC1TSFNQZXJwVWJrMzM1Y19ReWYyREVZM0NCT2JBY3RtUlVHNlRuZkd6NmgyYl80dUFCZTBSZXVlQy1ELVhuanhMYzNVVVltQ0N5UUQzR3VxWlFFVWtpd3JlLWtZ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "noticia",
    "title": "El Instituto de Neurociencias Vithas desafía la complejidad clínica neurológica con más equipos médicos de referencia",
    "source": "Redacción Médica",
@@ -5471,6 +5486,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Lipfendra recibe la opinión positiva de la EMA para para reducir el colesterol",
+   "source": "ConSalud",
+   "date": "2026-12-15T15:07:07.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTmVnRWhuOFVheGdYYzk2M0h4S1VmcHJCVnpnYVM3UWFCcDVDRmVST0VnWl9xR3pxV1AyeTgtTHM4b1pMdW92MFpuWFpGZW5aWEFoRHZBSUNvaGotVTE1VnBXUVVaTlhmVjFGYm1KRW9uWF85VTZXbzgxWU9neDlLNnJWNDdMcy1MWmFXNFNOSDdXRnE3YXZiQ1VxNl9KUUpJejVWVDFubWFqYnVqejRCTGdxaFFMT053eU9pSEN3ellLRmFiVVBKLUJn?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "María José Soler, nueva presidenta de la Sociedad Española de Nefrología",
    "source": "ConSalud",
    "date": "2026-12-15T14:47:31.000Z",
@@ -5483,6 +5506,14 @@
    "source": "ConSalud",
    "date": "2026-12-15T10:40:13.000Z",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjR2bS1QRDl0ekVfVFRNOXZZNWVSWW05cWVydU5KRnllai1oRGp0RDFUSmtRWFhMTlg5dFNHQWNFLWM1eFR1emdWOVB3WGpMbTE2SE1BN1JDUXFoZU8xVG5RTGw0a0h0cUlRczlUWC14bGRQZDBxOXNDdU9yT21tVFFnMUVYR05rODU1LVVTb09PWFRfTFpTZ1Nvd3gxa0xDS1hqVkpDUjloeUZuNGRpa3BOZEhEcnVfSnRXM3d0V1d6WXc1dko1NjVR?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Piden seis años de prisión para un médico por acceder al historial clínico de dos doctoras sin su consentimiento o conocimiento",
+   "source": "ConSalud",
+   "date": "2026-12-15T09:32:39.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaFdFbGV0Z2xJSEVEeWg2ZUpKYnVUMERkSVJMdDVTVDl6ZHU2YVlwLXRwR0MwaW1uVkdFY1h1N1lXbmRkRk91aWtNTjZVcWlYYUI1MUM2NThGdE5qN2FtbFhZSThfd2RheXlBendLY1pncXUzTS1GYXN4TW51S2s1aTBvbTU0dGhDRnZnU1RtbG82X29Pa1NEWmZrNkZEZGtkLWNsSWtQTWg2dWNvb1VmUGIzWnpRX2lqZG5RenZlelJka1QtWTkyR0Nkd0dyaVlMb3JDWkc0dGUtcWplTkhpZ2FaY3VzclA5RlpOdTBsQzhENEJGYkJiTnBpMG5MSm9TOFlVT0gwb1A?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5532,30 +5563,6 @@
    "date": "2026-12-14T18:18:27.000Z",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ2piaHBjUU5HWjhISXdNbzljcXJ0RHNaUkhjay1wVGtDRWVyQ01mWnRwcGdpcnRZOUlfcFVyWUQ4R1ktTmgzS0FtN05hamFiWW9zVkdBV0pITkk3Y2lNT2lualBIWFdTSUVfV3FuYWdCWjFJUTVhYnRXWjgteTU4bGdfVmh4UWl3TVhGRUZwV0NKNW96SjFCTzdhTUIxbWpmUXZmM3BmY1ZWbkw4QXVNWUluX0YtbUkwTXF1Q01pNDhLV2lQamc0V0l5NlREdXZab0w3RURkT3ZRbUVxay0tNktPTFhZN0hmMTBIeUx6c0UyMVg1QVZXd0ZlZw?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "multas Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-14T17:15:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mVkdSckZPQVVjV05XdVU0TzgyMnk4MlN2QzNpNTZWMHVkOWtnbGd5WE4zZTRRXzYwWEx3ekxYV0JiOHRvMWloa01OZnc?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La presencia de H. pylori en tumores gástricos se asocia con una menor respuesta a la inmunoterapia",
-   "source": "Gaceta Médica",
-   "date": "2026-12-14T16:44:08.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObW5uVWlZMlBjN0ZhVHc3YXpGcnZ4akEtS1VYWE90QnV4RGdJSW1GWkNnZXg0eEVhN1NtTGdjTTVjOHNwT2trLU1wSWg5MVhLZWxfTV9LdXlOUG5JX0hVSU9oenA3eDZjekZmYjA5OG1LQUIyNnVhZHczTzNiTWk5WXV5YlFRaTJFMzN6VXplN2pIenRPbll1VW5RZEpxME5JQ3RhV1dOb1QyaGxldDdSMTk2LWZOY3BBUTJFcjJTUG4?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La ONT mantiene su actividad tras el ciberataque con 78 trasplantes en tres días",
-   "source": "ConSalud",
-   "date": "2026-12-14T16:21:55.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZno4T2NISDBralhrVFl3UnluYUN0R0g1eFdFWkFCcGN2MEJoYmRTRmNqNjMxVTNUSlpKS1ZlSXQ3bGFiWnAzOGZKa0lCZ1VqeW95MEh2bl9YbDVCN2hJUDFfdzBvQ0R1cWxNMXI0ZFJ2dTBqWmJUQldqQXJYbTRyalRmSVp1Q2cyVFJrUUU3c1FHbldLeUpVZkc3LS1TX3BCZVBhU1M4djd1dDhoc0VwcmlqUXJfY1NGaXZzVHFHX24?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
