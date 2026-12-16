@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:32:13.788Z",
+ "generated": "2026-12-16T02:31:47.757Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -119,6 +119,13 @@
   ],
   "doce": [
    {
+    "kind": "innovacion",
+    "title": "Alfonso Lagares Gómez-Abascal mejor médico de Neurocirugía en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:18:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVVZOdWEzMUdPbTB3SmJHOUphM2dGUkpNOUU1T3hLSjlpM3lsb0J6NzFDQ2xBZGFyZzB2cDBKSTh6bFlEYXdhWVR4czRFZmF1Z3p6cmtTZWVLVUJWUm1oa2ZyY08yLWgxTi1HVWlFUG5PN2x6b1ZPcWh1VnQ0aUJCQ1BaMW1BZw?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El 12 de Octubre frena el nuevo Ébola con anticuerpos de hace 11 años",
     "source": "Noticias para Municipios",
@@ -175,6 +182,13 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0tWcW1QS1J0aDRkaUR4eFQxdkRlRGI5bFVKc1FkRjhjeHFUZmVpTVJFTUpRMHpISEZrdDlhMThkVTZpX3R0ZDd5NXBqTW5XTGZpM0N4NEk3a3hJeVVEUU40c3pzeXU5bDNFUGI0NXNGUnhXaXdwekoxMFBLSWtCVDA5RWJfbl95b2hHOElsUEM5WGxCZW84aFpOZ1dXQ0huYkwwV2x4NnQ1TGpFNXBJNHhfODJuZy1zZF9EZVZNdktjd05WXzktSk5SejE5OThwVnRSM0FZZkVNdw?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
+   },
+   {
     "kind": "ensayo",
     "title": "DiamondTemp Global Registry",
     "source": "ClinicalTrials.gov · NCT04735016 · active not recruiting",
@@ -187,13 +201,6 @@
     "source": "ClinicalTrials.gov · NCT06598306 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06598306"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -222,23 +229,9 @@
     "source": "ClinicalTrials.gov · NCT04384484 · completed",
     "date": "2026-12-14",
     "url": "https://clinicaltrials.gov/study/NCT04384484"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Maintenance Treatment Versus Standard of Care in Participants With Platinum-sensitive Recurrent Ovarian Cancer (MK-2870-022/TroFuse-022/ENGOT-ov84/GOG-3103)",
-    "source": "ClinicalTrials.gov · NCT06824467 · recruiting",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT06824467"
    }
   ],
   "gmaranon": [
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
-   },
    {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
@@ -252,6 +245,13 @@
     "source": "ClinicalTrials.gov · NCT07418099 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT07418099"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -346,6 +346,13 @@
    }
   ],
   "rycajal": [
+   {
+    "kind": "noticia",
+    "title": "Francisco Javier Burgos Revilla mejor médico de Urología en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2J6UzJHN3lCQnctQUJreVpSbm9melRfTXhrcVpOYjVuSXBBR3NDRGRfcEtoVmsydHQ1UEVmNEdpT0RyNWg3U3kxaGVoTHI2b3hsTjlFd2wzZlRQYlhacGx1dDlGdzdWSFNkaTY0b29pRzBVMlM1ejI3QmF4dllQY2xrQnp0MTRo?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "Madrid une startups sanitarias y hospitales en Ramón y Cajal",
@@ -450,13 +457,6 @@
     "source": "Diariofarma",
     "date": "2026-12-12T11:31:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalMwcnhZeV9QZG90SUJjU0s4STM1ZVMtb1VGdXhPd3pDXzA0RG84cnVPTUd0ajh5dnM3V0VTMW5FTklTbEhsbDVtSV9CWjJCeElTbWFjVTNsYzRQMWJxZWlzZHpDdnFmTUE0cDB3ZXBzZzA4OFMwbThMZG43QjR2VV9vMTJ6TmEwdXJtUnVKeGhyT3ItTFdSR1d4SzIxQUc4eUZJZVlTVW1pMVZCZU1lUG9ncWtWS2c?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "¿Usas auriculares con cancelación de ruido a diario? Un otorrino explica sus ventajas y las precauciones que debes tomar",
-    "source": "Infosalus",
-    "date": "2026-12-12T06:59:51.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWVNveldtTDI1OWhBcVotcklCYjNWTmNad1J1SDZ6N2JOd2N1T1drSENXaFhRaG9VdG1DYV9MbGd1SmFXYVNUOVNVcnl2R2tfNlpDR3ZGTlk3bU90WEczTGxoWEM2b3FDZlFzdFlOUTJJczlXMmdMRDZDei0zdUVZNzdrcFRiVnBFM2thWFJpZlE0NllicEpkNGpxcDhUemdWSU9TX1ZUZEFSUHNmckZPSzFkdGlkSXQ4RktPWlNvVGtLNDhUc0ttMGJFSkJ5aC0tNDNvbU4yMWtRTnpkeGd1dmNoOElNUlNwZjVIbHBiWVdQWTFITTdIY1Fn?oc=5"
    }
   ],
   "clinico": [
@@ -1587,6 +1587,13 @@
   "hmsanchinarro": [
    {
     "kind": "noticia",
+    "title": "Carmen Rubio Rodríguez mejor médico de Oncología Radioterápica en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91Wl8yQWYwQkhJaXN4eWY0WnZNUkQ5ZFhuYVNmd2NvSHpxcUo0UlJyLWIxellkQUpvcGxhRnVzRkY4ZURoSlRoNDJuVEFGWDdnV0czUWg0SjV1eEZaTGI4UENiS3BtZ0FSdVdkRVpUajY2QzZ4Q0pSRHpVazU?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "HM Hospitales comparte con las principales autoridades de Málaga el balance de 2026 y sus próximos hitos en la provincia",
     "source": "HM Hospitales",
     "date": "2026-12-15T16:38:25.000Z",
@@ -1689,13 +1696,6 @@
     "source": "Fotocasa",
     "date": "2026-12-09T17:00:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUR6WklvcTJXVVlrMGZsY0hyR0N4Z2FaUmo2elM5WlhzS1hUc3VCcWtLdVlyTXpFSDQ1d0hKTkI3SmlQYW1rZXVLcndqOEVBMjJZX2JtMkpBUWxGYzNWU0dSTlA5WlRoTTY4LTZiNWNCLTdLXzhYdkFWSjkzVGhzWkttcHFqWndjd0lKck5fYXRrVndUY1ZLVGxyUQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "5 Pisos y apartamentos de alquiler en Calle Vicente Blasco Ibañez, Madrid",
-    "source": "Fotocasa",
-    "date": "2026-12-09T11:39:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTdHN0gtVzRvSzJPVVJVY0RRcEVkelJHS1JSdm5kTzRkZks4aHhTLWJxLXJSWElqb2FtTk9Xbmx1aHhRS0pPR0haZk5YYUpqZWhMUEtCSVNDY2hmLW14VG9GY0ZlR2lpMnlUYXNnOFhXc2NOZWNIVlRweWFhd2tHSFlQSU80dE9xbmxKNHd1XzAtMVhmVUE?oc=5"
    }
   ],
   "vithas": [
@@ -1821,13 +1821,6 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02eEg0S3FUcF9PaEliZTFBUFRBYWtYVE9ULUt0N01ZNG5ZU1FQZGxrSUg5YmQwZUZ0YTM4MVlLWHVIT3h3VGtYcEs2WmNIT2w2U1FoemI5OERlQ3I0a3BvNnN6Ri1vZnl1YnJ5UVlZaHhRSGJkMk5TZEVfRi1JZw?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
-    "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT05452941"
-   },
-   {
     "kind": "publicacion",
     "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
     "source": "N Engl J Med",
@@ -1836,10 +1829,10 @@
    },
    {
     "kind": "ensayo",
-    "title": "Brentuximab Vedotin Plus Lenalidomide and Rituximab for the Treatment of Relapsed/Refractory DLBCL",
-    "source": "ClinicalTrials.gov · NCT04404283 · completed",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT04404283"
+    "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
+    "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
+    "date": "2026-12-15",
+    "url": "https://clinicaltrials.gov/study/NCT05452941"
    },
    {
     "kind": "publicacion",
@@ -1847,6 +1840,13 @@
     "source": "Cell",
     "date": "2026-12-14",
     "url": "https://doi.org/10.1016/j.cell.2026.11.026"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Brentuximab Vedotin Plus Lenalidomide and Rituximab for the Treatment of Relapsed/Refractory DLBCL",
+    "source": "ClinicalTrials.gov · NCT04404283 · completed",
+    "date": "2026-12-14",
+    "url": "https://clinicaltrials.gov/study/NCT04404283"
    },
    {
     "kind": "noticia",
@@ -2625,8 +2625,8 @@
     "kind": "innovacion",
     "title": "PharmaMar, incapaz de reponerse al ensayo fallido de su principal fármaco, cae a mínimos de hace dos años",
     "source": "Economía Digital",
-    "date": "2026-12-10T16:19:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTzJacGs0SmZYem9oMDRDdEttQ3BvNzVkZnhoaGVITXAxZlFvd1ctMWtDaC1ESVVGTWxPZlRzdnBjNFZwWXV0d0N5ekI5QWhvVmVJQ3B0Y1UtZkhTYnhMdjVuSlRSakVROWVCY0VWWFdnM2pCTmF0TXh0bDdSQ1I2RFM3amhqbmQ5WnFCSnVDLTRRaExpMjNhQjJIWE94MkJsdnJ4Q0NVN0J0Si1Nd3NMN1F0TEFRTENfOUdURjFRekgtTTlkZkJSWHBRdnBQX19rS2RBMTNodXRxcjjSAdsBQVVfeXFMUE8yWnBrNEpmWHpvaDA0Q3RLbUNwbzc1ZGZ4aGhlSE1wMWZRb3dXLTFrQ2gtRElVRk1sT2ZUc3ZwYzRWcFl1dHdDeXpCOUFob1ZlSUNwdGNVLWZIU2J4THY1bkpUUmpFUTllQmNFVlhXZzNqQk5hdE14dGw3UkNSNkRTN2poam5kOVpxQkp1Qy00UWhMaTIzYUIySFhPeDJCbHZyeENDVTdCdEotTXdzTDdRdExBUUxDXzlHVEYxUXpILU05ZGZCUlhwUXZwUF9fa0tkQTEzaHV0cXI4?oc=5"
+    "date": "2026-12-10T16:19:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbFVHbVJXV1FQMnFNNEtGNkNlTHZPZW05Wl9LVTBtQno3dHozMURuUk1mSXoycGE4UXdZYXJ2RU85RGdQRlVaU0pPcUhCZlZMdkhPZmRsQnFYX0FxQl9FNFl6U0pYR25CRXNrSXVKeENJY0c1Ulh2Z0E2SHU0UmMwUlVBdFppTGgyRFRUblYyOFBrQUxTTERfaThQT2U0NDVtVUp1WHJCdkNxdnpTTkwzcGJoR2JEWVZURDZmZm5SZHZIQThRX1B4VTJCQndiMy1QTG5DenBB0gHbAUFVX3lxTFBPMlpwazRKZlh6b2gwNEN0S21DcG83NWRmeGhoZUhNcDFmUW93Vy0xa0NoLURJVUZNbE9mVHN2cGM0VnBZdXR3Q3l6QjlBaG9WZUlDcHRjVS1mSFNieEx2NW5KVFJqRVE5ZUJjRVZYV2czakJOYXRNeHRsN1JDUjZEUzdqaGpuZDlacUJKdUMtNFFoTGkyM2FCMkhYT3gyQmx2cnhDQ1U3QnRKLU13c0w3UXRMQVFMQ185R1RGMVF6SC1NOWRmQlJYcFF2cFBfX2tLZEExM2h1dHFyOA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3507,6 +3507,13 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3519,13 +3526,6 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
-    "source": "Diario Público",
-    "date": "2026-11-10T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
    },
    {
     "kind": "noticia",
@@ -4298,18 +4298,18 @@
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El plan de estudios de Ciencias Políticas que cursará la princesa Leonor en la Universidad Carlos III de Madrid: cuáles son sus asignaturas",
-    "source": "El HuffPost",
-    "date": "2026-04-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
+    "kind": "innovacion",
+    "title": "Indra Group y la Universidad Carlos III de Madrid formarán a los futuros ingenieros en Tecnologías Cuánticas de España",
+    "source": "Atalayar",
+    "date": "2026-06-26T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid crean una cátedra de investigación en tecnologías cuánticas, espaciales, radiofrecuencia y electromagnetismo",
-    "source": "Indra Group",
-    "date": "2026-02-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNLVNJYmM5dHFsb1EwTkh2RnZ5X2VKQlFmUVNsVnA2NFpTNEJ2VkZSMFdOWElZQUpqYWNDOW12blFubmF6b3g4SmxKYlpIa0JBS21QSng4STJDeUEwRHFsdUJvOGx0Z2g0UG0wSnZaaEYyTzVCMmh5MHM2Vnc0Ry1NbjhXcUh5aG1kVGh2S01JTjZjMDBOU3k4WGRJR1lPd3A3UDhCZER5d0t3ZmJPclF2NnlnVGVXWnlGakQ3TWlydlo3bzBrWVlsQ2I4Y3JzcmMwUFpXLUlIek1BN2FrakxjNEgtOWltR3dJY1dfeHZLWkw1MGZETUFSSUtZWWc5V3c4dlh3UVZTLWhpbmxWbGE3Q2xTcjFUNEIxWmdhWDFfRHo?oc=5"
+    "kind": "noticia",
+    "title": "La princesa Leonor estudiará Ciencias Políticas en la Universidad Carlos III de Madrid",
+    "source": "Estrella Digital",
+    "date": "2026-04-27T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTjdhYjE4VHZZVWRjajlyUVBBVE9kME5JTzdzMm9WQ190dTlVN2N4dGZiMlgzdmFXVHZJekk2dzltRnhyc04wYlQyWk5NUUI0RGVkMEk3ZmRpZ0Z2eFk3NnJsVjgxT05ZaFlhaEZUZ1IyX2ItTzhhX2lMcFVTVmYwQnFwdF9KRmNRZWlJY3NXX0h5U0o2UjJ6aEh2ZllBSVcwUEVpdmJHMWExaTVRS3BIQTU4UjBZYVppV1JjSlhWMjExcXRjbkd2Z1o5cGdHR0s0RHVnWWxQTDJfLVVwNGotUFIwcXliT19U0gHuAUFVX3lxTFBBd2huQ3BQSVRMV0NIcGpNNTlvekZEZVBnYW9wMTR6MG40a2QyMk1najZSVFlWYjZad1FSUjBaSzVPZzlDd1llRzJoOEkwd042RUpSRDJvWkZhUEVEdjVGSUQ3emUyN0FBQXIydWs2ekU0OFJnX0hoaUhFY0RnVVFTOUFLQ3NIZjZ1OUpvN09RMUJFNlBQdDJzbzVwQVVTWTJQNkl6NXU5V3MxVG9TcXhnS0R3Q3FSdEdSRFdNengwUVIxNjNVdXJlcWFwcmk1ajZBT245Nkw1WnZTUk9GMmhjNWRrXzZOTmtzbmVzT1E?oc=5"
    }
   ],
   "urjc": [
@@ -4656,6 +4656,13 @@
   ],
   "elmundo": [
    {
+    "kind": "innovacion",
+    "title": "Mejores médicos 2026 de la especialidad Neurocirugía",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT05ZVC1RODlhQ3UwbEFuQnh0VS1PN2dpSERqNUVfX0tjbHdURzJ5bDJyNjBDQmU1Qm5SaGxGWU1YSkhDVkhSMXcxSlNKVWRKTVlqQ0xKdnhUcDBVMW41SEwxVHZMeWFIdHIycVBrbURmVDZlM0RLMFRDcF9INUxpQW9DNA?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Mejores médicos 2026 de la especialidad Medicina intensiva",
     "source": "El Mundo",
@@ -4759,13 +4766,6 @@
     "source": "El Mundo",
     "date": "2026-12-13T00:38:49.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ic1E1LVBjY0RhWWhUTkhJeGRtTWNUWG1GSURGSHNnb0g4V0o2aS1JQzRUaTJpUUg4aFQ1eXlDb09RQ1VfQjl4V1RLLWUtamhVT2hoaXIycGMwZUQya0NkSlZ0am9UWGJGNjU5emVFXzVQbGJvWVlWWNIBeEFVX3lxTE0tRzJrcmcxQkpkMVhHRjI3clh4b0Z0VHpHdTlrT3RpZzhqcFFab1liTDZtbWJxc2VTY2tyeEdkVmszNHEyWGp3TjEyOEJvTGN3enVsSXVfYm02UVJkQTJrMVdiVE5oRFJPLWpYcmZ6RzIzLWtPLXBZXw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Las bebidas estimulantes elevan la presión arterial en niños durante horas, aunque cumplan la normativa europea",
-    "source": "El Mundo",
-    "date": "2026-12-13T00:38:24.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5aWhWSDZGVV9qdkpnUmRwdmEzRDlia3dOSTRsbGJoRDhXSExsbGR4N1BaTG5kanBEdWtWemVSUV9fRW5GWVVpSnBwTlhLcjlqYzdZVTZFNW4xT3lCWmJzdHczcDhLakRYbmhRS093bG1MSlpZLU1xatIBeEFVX3lxTE9xeEVnTXM1dGo4cVZIQzJkanVGRlprT0twWVBwdHJYeWRfbk1XU0hhaVZGSVNXR0pabWFZNXNQTVpfeEFTd1JSdER6ZjFST1ZEejc4SnlaV0dGREU3UE5LcjBSTlNWTUtSTG1QUjZKNkJCNGp2VGdNMQ?oc=5"
    }
   ],
   "abc": [
@@ -4795,7 +4795,7 @@
     "title": "¿Qué ocurre en la piel cuando envejecemos? El Dr. Francisco Gómez Bravo desmonta los mitos del lifting facial",
     "source": "ABC",
     "date": "2026-12-15T15:33:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNVzNrbzRRWkFqZEVhd1IyY0Q4dG12M2dlNnI2Nno4ajloN1FlMkRJZHNlS3VBeFZLd0daTm0tV0RVbnp2Y3N1TDBIclAxWk9NaGhtYmozbTM4bFpSX0FWR1ZOajRPRkIxdG9VMWVNTzk1X3pUOG9OUy1vSk9QMnZ6MnRJblZacUNuT3VNRXlxcU13eDhVN250dHR4ekVrWE5tUk1QeTd4U1JnQ0ROOFBZT3JlemZDQnF5ZlVTVm13VkgxQWVVT3BRdC1NdFYxOHVtdWhvcXM1bDF5VXZMbEdTR0Z6M2ptczl5ZFV1My1xbnRNb1UtSjM2cTZCdU1oQ0hVU2tkbXJ1V3F5VC1oVmhsS1NqY091ZTUtal96QjJZRHVOS2cxc0NnQ2FrSUR0eHFTcW1YZTRpX3VYVU8xbTdrXzd4d3dsOFYzQXZ6ZzBSV0tnZ0t4T2hTS2xhTQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb0xhTWJNbXlGTVAyajZyZXVCX2lESnBsdHI5WTB6dHhqYng3WUE2ZGVyR0pfNEY0LXBuRGltZXl4d1ZBcDFLUkd4dXAzc3JUM0pJTkNEeVk5NWZCRXplVmtLcVF1ZWktYUtmdGFmMmN6REo4ZktGMGxGUTJ1eTBkRHZBTTZSX1JXODV5cDVHWHZWZjhRY2Q1ZWhfWVV4NVBuZ3JtbkVwSmhGc3V4QzhuLVljRGd0eGVsdjBMZEdIVU9SSXNiRXFwOXJVZFA4OU02eXAzVkw0YTBBUnM2TUZDOEJPaHFYZzhjcDR3VERVUl84ZGFTUWRzVkVBY21HR2ZtT2tIRkNncw?oc=5"
    },
    {
     "kind": "noticia",
