@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:09:24.999Z",
+ "generated": "2026-12-16T04:58:24.628Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -10,13 +10,6 @@
     "source": "Espacio Diario",
     "date": "2026-12-15T11:02:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMk5mOEFGM2MxenA2eXVsVWtfYWtyWkx1NlpqS19RS09ySDhicDQ2LVV3TlNZLW5vQWVXZkRXVGMtSXdEb3A4RW1pS2RGWmNFeV9lTERLLXFndnVhSENPb0JjbDhaM2Fla29Id2dXVUlqWjFoQXJIM0JqRDB5RVB5cUozZUU4OGdRWVRESXR6R01NSlIxaFhoRjQ3VEZsRzJORjY3OVR4TURtQVNzeFFGc1I5Yl9GNEZKUDJ0cjVqN0ZJeF8zVF9VN1BR?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "ensayo",
@@ -31,6 +24,13 @@
     "source": "ClinicalTrials.gov · NCT05457283 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05457283"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "publicacion",
@@ -462,6 +462,13 @@
   "clinico": [
    {
     "kind": "noticia",
+    "title": "Fernando Martínez-Sagasti mejor médico de Medicina Intensiva en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:18:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeFI5MmgxeWMyUkxxUmdtbU1sYk1fOEVxTDY1ZTdfT0pteVVBdENSeENyd0lQS2pEWW10NG9NeW1NZmJ4dUtFWEhrSDZJTHRBYndLYktQRF92ZGt6dDNqazc5eUNTVXZUcVhxemhWLU9YT0tqZUlneW1kR1cwZzM3Wg?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Especialistas del Hospital público Clínico San Carlos forman a médicos bolivianos en el diagnóstico y prevención de infecciones de transmisión sexual",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-15T10:46:33.000Z",
@@ -525,13 +532,6 @@
    },
    {
     "kind": "noticia",
-    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-11T17:16:47.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQld1eXo2UFFNczZEMW1LVEFlelExWnFnTDBfSjJieUhBV1NYVHhFNW10X1NSUVFVNEFHUUxReDNoaU0tSW8tZEIzdGFKVEpPTG45ZmpHZm1IVEZ0b3BrbEczRndMTzRzQTFoajlrLXVmWkNvQ0F5UjlFclA5RTNQUkVCWUJKLXNHTkFmOF9aSXhjcUNwMzNqRnduN1FzeS0xaDFyUXZaeFJBUmZHYkxLRXNCUExnRVNmRC12N0RYV0lBcnFRV3FkOVlGOE9Ud085aWNiUzRwSEFxLVo4SkgyNTEtZnNtTGE1?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria | Hospital Clínico San Carlos",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T17:16:47.000Z",
@@ -560,17 +560,17 @@
    },
    {
     "kind": "noticia",
+    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-10T14:43:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeTlWcTh5bEk0N1JNbF9ZMW5vM2k3cEozVFJObFdQcmdyYXBMZ0xTTXYya1lrTTR0V2tuSHZHUGwzVGU2WlBUbDNOTEZ1bjBxNzFNQzUydEpxQ1R1MEMycTY5MkR4aDhENmVDQXgxeklMaGlTNnhnZUNVMUd2TjFEX2RPY2s0Z2tyNTB2ZFlKYTZJWS03a1U1M0NJMmREMjJaZWFNWkROaTdtNm9vaGtpVlEycTVPc0tUSXdOZ3A1cWEyX0Job2lHVmIwcGViRFRBUGdQMERHRmFicF9kSkdDaEtYZG1HVndQYmhlX3FtRkF0dnl2Ym0teXQ2Qmw0ZHZMdUVv?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Suministro de Aflibercept para el Hospital Clínico San Carlos",
     "source": "boletinbien.com",
     "date": "2026-12-10T12:07:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXBWWDJ2RElSTmQ1c0NDOWZXcHlkd3lSVHhzU2U5V0g2c295bDJ0dlpSV1lMNTRWZ1QyeDNQb043R1BkNW10Slh5amhBOFBZbG5laEVFU3pDd1RsNnVLNkVxVW0xVkJ4WjJwX0g1VnNrZHBRRm1mV24wNWlURzBaSVpNLV9ka3BDN2Y3TWpSYkdfVHpmaVBuTXdPdmVtVXla?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Multicenter Clinical Trial Comparing Treatment With Allogeneic Mesenchymal Cells Versus Autologous Mesenchymal Cells and Versus Active Control With Hyaluronic Acid in Patients With Knee Osteoarthritis.",
-    "source": "ClinicalTrials.gov · NCT05086939 · completed",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT05086939"
    }
   ],
   "fjd": [
@@ -2807,18 +2807,18 @@
   ],
   "abbott": [
    {
-    "kind": "ensayo",
-    "title": "Abbott Structural Heart Device Registry",
-    "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT06590467"
-   },
-   {
     "kind": "publicacion",
     "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
     "source": "Am J Cardiol",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Abbott Structural Heart Device Registry",
+    "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
+    "date": "2026-12-10",
+    "url": "https://clinicaltrials.gov/study/NCT06590467"
    }
   ],
   "isciii": [
@@ -3252,6 +3252,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón",
+    "source": "El Globalfarma",
+    "date": "2026-12-15T10:13:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Última información del Ministerio de Sanidad sobre la calidad de los medicamentos de Traphaco.",
     "source": "Vietnam.vn",
     "date": "2026-12-15T06:19:20.000Z",
@@ -3340,13 +3347,6 @@
     "source": "RTVE.es",
     "date": "2026-12-11T09:01:27.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnViai1rNndwWk44b0xXS2ljZVpWNTd6NG5KaDhjSWMtSENYbGV2b0M3bHhqWVByc00zSE02RHk2RjMzMU9WVWxveW1pM1RMTVJDWWtwRm4tVkV5S3JQSUthaVk3M0VUNXBMVTF6WEwxUGdRN09iemJ2Vm12N2ZoUnJoUXlvWmxmU0hPdl9vRnhxMFhULWpGdXAtVkptQUVrUjRvRFlrbTVoY1YxdmtWdjE4RTcySzREZXJNeHRDVjUxNjR3aGp5d0dVXzdhMUdielRETVRR?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Las pastillas para el colesterol desbancan al omeprazol y ya son la familia de fármacos más recetada en España",
-    "source": "Redacción Médica",
-    "date": "2026-12-10T15:25:43.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQelBQYW9fd0Z4dDlKNThRLS1hX2hZbEpYemM0ZnpLRWhNNk9oalB3aG5MZW16VGdxaHV4XzF5RXhudHRKdTlUOHBwakMxVXBBNm9VSUJlTUgwck1ZeHpYVzdJZ192V1RuN19IcHdjd1g3NlRDSnduTGJuTzhydHNfT0tMNExXT1JySk1RVmp1ZHYyNlB6QnlKVHlBYThVaDF2X0dkdzBGNkowZExpLUdGNGxRQ1QyVEl3LVZkUWY2SVZBTUlWYVduSGpCcWJEQjZpZDNZSVllcTQyTHBYcjRTMU9kSkUwX1ZsSmNWVjN1eC00ZlRQUkNqcEtRNlpmdC1ZX1ZDUW5mOWpoZXlyMl9VOGh5cjFmR25pU0NzRE45VnjSAaYCQVVfeXFMT3VFRHBVS2RkbEg1SldwLWhZbU44N3NDdm9Id0hFNWFGNU5VRWpOZnNPNjlQNk1iUzdOR01SN05XZER6emczSnFXU2JQaGEwRl9lQW9pWkpLaFhBdTF4dDhoQXRvVmFGS0xURnpoblZ1RnVrNFVIZlRCejhNa1hVWFZlWEZtUENQOHF0Q1ZFc1d1MWRwTkU5a3BmUHdNWnE5SUdIVUY4NHdQaUVJekpDTEMwXy1KOWRjU055Y1ZzVXF5YjhfVFZlZG9PSmlhZXEyR0JnZE1QQWhNRS1lUGdvRWdJR2NSZElNb2U3WFd4REkySkFlRHZMcWJZRGxhdC1jTFBaSzhCWXhUejB5cWdDZXhaaVQyNjBCLXMyT21kN1dpWVluNkpn?oc=5"
    }
   ],
   "ciencia": [
@@ -3514,6 +3514,13 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Biblioteca Virtual de la Consejería de Sanidad",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3526,13 +3533,6 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
-    "source": "Diario Público",
-    "date": "2026-11-10T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
    },
    {
     "kind": "noticia",
@@ -3571,6 +3571,13 @@
    }
   ],
   "aemps": [
+   {
+    "kind": "innovacion",
+    "title": "La española María Jesús Lamas se juega este miércoles ser elegida como directora de la Agencia Europea del Medicamento",
+    "source": "EL PAÍS",
+    "date": "2026-12-16T04:30:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd2kwcS1qc2xsUEw3Z0RGT09FMGVtblA1ZHdqZWsxM0xwNFNCNlpVMnNjeEIwVnJ5VUE2SVhhVEVCU3d0WnhlT3BDejI4Wk5kSzkzVGE0TmxiWEFCOVFkQ1MtN19NY3JDV0pNRHdpeWd0RTloem9IVmlNTDdiZGR2WkhRdVNWNmFkUkJ0X3FqaGNiWXFEQUdQMVcxaWh5djkwYjVVdmNNdG9MMllxOGxqY3JxZEpRYkEzaFJjOXNwN0RFN25sUFc1TEh6ZFZRa2FqWm4wZE1CODNNaHhiT1FJajNONU9FU3lyb3hWTUk5NktjSFJh0gGIAkFVX3lxTFBSWmJmVm9CdFRxcEhPRmttT0tvQnNFTEhoblcxOFlfNzltY3BtTnNiS2dLSWptWXVzUy1OMF9jODZ1S2FHM3hzbG9TT2ZvOGdSemtoczlTUDlFdmRKVS1kWkhMazc4anAxSWp6LTI2dUd3QUU4UFgtU2FSTG1CMVQxV0RGcFk3UG9rMVF0VzdFTFJjN3JrOEhZSkdrczJRUDl6dEhEOEttSnNzN21xMHJfMXY0RlNHbVNTcGNSYVk4dHp6SnBUY25NVEV1NGl6cEtVUXE5SUQyZ3dfMTJhVjZTVWxFVHpFUGdlVzlIS2tzdkoxV2E4Ql93MWgzWlBkZ1RMSTh5UVpYVg?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "La Aemps da luz verde a 93 nuevos medicamentos, el 90% de ellos genéricos",
@@ -3872,6 +3879,13 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZTdvdDBRWEFzbzl5azFuY2E4VDI5elZXQWNQX0lxc0NkTC1VRDdEbV9RYWF6cFJGcXdOenZWemV2ekVSTjZ1SjNNQWZOVy1Fckp2MFg2V0g0azFvVGphalkxcjE1ZnZELXRCZ3NnLVgxVk1zcURFSEpxRkhHcFNfVkxfbTJTVnZtNHZVeGdteHZDMG5fMm1xQU9UYjV3LU5hRzNEX3M2S2x5UlJPOEg3LXRHRWJ4RGdNdGtsZjZn?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "La Complutense es la universidad con más Premios Nacionales de Fin de Carrera: logra 29 y lidera en Madrid",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-15T12:07:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMlVoY2hnd012dGdPSkRwR0VvQXJkQ29EUkwzRkxUTi05ZFN1Mms0VTZ6UG41a3NsYzhhOTdsSE1LZV84UjMya1pfbW9BMFpyNDVhNDNLb04zUHp6Z1VqbGVsSmxXSDZvZ0pIVW12NTQyY2dPWEkybEtsSzBzR1lTeVJtWGFsell6Q2JGc0xPUVAzeVpIX25WN1p0clotUnJFNGtSaklQSlRESHFtNHJKc3lTSzlRUUVmQ1NFZlpRbVQ1M0Q1OXlPMkpfdmtveGFnOHJ5ZzFRaVBZMzIxQWJkY19zWlBwNFhHOXfSAe8BQVVfeXFMT1hmTVBXdlpNQTNrNUpMSTljRGppOW4xdWtFaDJPb2dQbTVxQkJCZk5UQ0xNbmhVZU5vQm9wVFZmS21pZXY0YlByREJ0WXZZTGtMaWQzX1l5VFh6QkszamFOSDJhNjZrQ21vR1BDYUNfS0Q2cGo4QjRQNTBFVmZuc21ZU0hydjdqX2tGU2pNa2pJdV9ZRUxJT180cG8xY2ZnbEVIVTdxMUcySmdwd09pc3RkLS1tb05xVjZQd0MzSDFHblhvVVd5RFhHdExwRGYyZ1lVUDBLV0xnTnE1Q241TFY3d0RPTGc3MWtYekxMaXM?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
     "source": "Aliment Pharmacol Ther",
@@ -3968,13 +3982,6 @@
     "source": "Universidad de Chile",
     "date": "2026-12-10T16:03:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemg4bTR1UGVwbVM4WE5YMEtFMkNid25KM25qWVVGR1oycVlLSDBaRG1ZSGZvTlBYaGNFbjNoajNrcDhfaHM3Z01UX01YcWNtdWUwdmFqbmQxXzhnYURMUnQ3UTRLYnZQTm92c0FIMUJwaW0wb2NvRnRmZzI2U2lsTWJEMzFsTGhZclBDRHBSel9zRWxLX3ZZUkhEQmZFZw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Juan Luis Tamargo será el primer académico de número de Farmacología Clínica de la Real Academia Nacional de Medicina",
-    "source": "El Diario de Madrid",
-    "date": "2026-12-10T14:02:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVzBDa2lfTlZMVmRyQTFZazlLZ2JESFNqcUd3Vkk3SzdWVVdNendNajZGdGc4VGhOaFdka1dWU0pJdExIYXlmdFlTMUJRVkQ4eGJ2ZFlTZGxqQ2F1eGNQeUhOQnlmQ1FfWmZ1R3ZRMElsSk53RkR6Y3NkWV9DZUtuMjFDd1VHRGFuQVQ3V3J2cEFrUFUwa2lidXFjUy1vSThYcC05Wi1oSHN3Q29OWXNGcGlENkZjWXJOWHJCLTFlQjZFUGt5R1ZhTEpvY25nQkNFdGhsTEFlcmQyVUw0YXNXZTJmbGJFQjBYVEtiOGE3elN5Q3pUXy1vRUQxTVlMdkhBM0wtUNIBigJBVV95cUxQWjFVN0hpWE5vRGdJTzRZdDFBUjFmbHFYUEctS2hDOTh3c2J5a1Z1Z25EMzVoTGtsSlJzYmQ1dllEOUpuMWQxWnZxUGNJck94Z1ZSdkJjUUpyXzhUaWotZUVObERyZFNOZ3pMM29ES1JmeFlvQlR5YTdwcTkwdnRsVWt3empnZkVHaUlSSWRSenYzMVk0NkZ6MHZ6dW1SaWI4X2FRWmlfY2x5empjYUdEZm5najNVN2ZNUElIVE1aYTF4WkRMOGtNN1dvUURXSjgxM2R3NUxmQXFiSjQ1OHFWcVVwV2tqWmI5cXJsUXBUdUUwV01xMlRnQUQ2MGJiZ0lfR0R4YkZsc1pEdw?oc=5"
    }
   ],
   "uam": [
@@ -4549,6 +4556,13 @@
   ],
   "elpais": [
    {
+    "kind": "innovacion",
+    "title": "La española María Jesús Lamas se juega este miércoles ser elegida como directora de la Agencia Europea del Medicamento",
+    "source": "EL PAÍS",
+    "date": "2026-12-16T04:30:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd2kwcS1qc2xsUEw3Z0RGT09FMGVtblA1ZHdqZWsxM0xwNFNCNlpVMnNjeEIwVnJ5VUE2SVhhVEVCU3d0WnhlT3BDejI4Wk5kSzkzVGE0TmxiWEFCOVFkQ1MtN19NY3JDV0pNRHdpeWd0RTloem9IVmlNTDdiZGR2WkhRdVNWNmFkUkJ0X3FqaGNiWXFEQUdQMVcxaWh5djkwYjVVdmNNdG9MMllxOGxqY3JxZEpRYkEzaFJjOXNwN0RFN25sUFc1TEh6ZFZRa2FqWm4wZE1CODNNaHhiT1FJajNONU9FU3lyb3hWTUk5NktjSFJh0gGIAkFVX3lxTFBSWmJmVm9CdFRxcEhPRmttT0tvQnNFTEhoblcxOFlfNzltY3BtTnNiS2dLSWptWXVzUy1OMF9jODZ1S2FHM3hzbG9TT2ZvOGdSemtoczlTUDlFdmRKVS1kWkhMazc4anAxSWp6LTI2dUd3QUU4UFgtU2FSTG1CMVQxV0RGcFk3UG9rMVF0VzdFTFJjN3JrOEhZSkdrczJRUDl6dEhEOEttSnNzN21xMHJfMXY0RlNHbVNTcGNSYVk4dHp6SnBUY25NVEV1NGl6cEtVUXE5SUQyZ3dfMTJhVjZTVWxFVHpFUGdlVzlIS2tzdkoxV2E4Ql93MWgzWlBkZ1RMSTh5UVpYVg?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Corchos como proyectiles o por qué hay que tener más cuidado al destapar una botella de champán",
     "source": "EL PAÍS",
@@ -4652,13 +4666,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-13T04:30:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdjRoOUZ4cGpzQjQwMVdCYjZGQlZEZC1KMjhTcENTZDFfaHVpVkRITW5XVkRJdzNTQ19TREJPZGFsMjFjLS05S29QVGt5eUhMT1BJRjNnbDAtYXR6ci11WF9NZ256SlE5YXlCVzlGSWlhcElITlZDRWhCLTBhMzBpR1J0R2s3aV9idVVNSVl0S29hWWU1QkNsX0R0VEhmekxRTXZ4NXBlR094SE5LdjZCcGJrd2xXSUlzNFVadlhYcUs2RlRHZ3pIbVJKaDVZOU5haUh6dEtJYlktNjBiclBJUnRSNNIB9wFBVV95cUxQZlBWS2dVSm5QZlBSOGU3V3lyYXhmcjFpd0NJLTlNaEJleUpXWGt5N2pKdnpEZlVEZlYtRFh2SGVPVGFmcDVLbWYzZTJMRXE5dVA5VW5PbU1CSUEzUldNRHZLLThOR2JjOExtUC1EZFNtRDdrZjIyS05Wd1ZrdjVqZFNiRE5aSzhtRzVraFR5Vk5vRlJVV1pobXN0ZmZ6dnZ2SDJadmltU3RtYnB4WHNsa0FJZGV6c2dBLU1zVkZZT0MzVktvR2daeTlFQmFkNEdkTHlrbm5LS3psNXg4TmpFNS1saGc4aUwzM2xWa0Z2RFhwbFpNX1o0?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El estado de salud de Daniel Ortega vuelve a llenar de incertidumbre a Nicaragua",
-    "source": "EL PAÍS",
-    "date": "2026-12-12T19:58:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVQtbWt0QkF4SFhtWTNZeFBZVzIwNzZQd1V1cG9uc25uN2hJcGc4VTcwMDJWajhDR0VoelJ0cFJ3Nk1OaWdIYkFWSHVtRFRSN0NrRDlPVGdvR2xPNkJNUnlsWkRKZjBNQmFia1A1d0RjRmVnWFl2VzNSVnU4QVpreG1iaFlmYmtmQ2diaU5hZDhTT01VSFF2ckxXejRXT1duOWk2QUlpTDQ2N1dYb1ZaMHpscXpYLTEwNE1zRHo1UkTSAdQBQVVfeXFMUEJTbnlwbjg4RUc0Sl9leDhFNzRUWmJEQWRVek5xWW1ndUZDeWNXU0dhZlNtd0NtRGZmNVJ4VllneFNYYzdKZGM1SmJVSURibFRJYS13eDJxLXlmYkdBSXpIdFNWME9qbnJFMUhXOVlmSDNkN1B0OE9KTnhNaFdNWmdSb1RlZUwxRXJ2T1RPNC1xckFRRFI2UkJXendITnplV1RSN1hRQlU4Qkwyb1hnZ0syTUwxeFFDZVAyRmxoTnVkYUJ1LXppeUN6VFBVUEczR1dNaUs?oc=5"
    }
   ],
   "elmundo": [
@@ -4675,6 +4682,13 @@
     "source": "El Mundo",
     "date": "2026-12-16T01:20:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JekRuZDVNMDVHWWZTY1YzMUdJRHdCQmhUWXFfWUdaZGdESTZ4VXA1dG1XWkNDOUpxQ0ZzOWdyTm1tN2MtODJyTTdWQVlFQTVZbXdHUzRnLVBXQjJ1NVdIcXZnN0k0TmZyZ3VaX2JRMWh4Y2V3N2NZ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Mejores médicos 2026 de la especialidad Alergología",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb19PV2hsa1MwU2xlX0NzR0xydmtQNmZaZjVoeE1yMWVod0V6clpvX2VMNlltLXItTGtVQ1I5Y0FmVTZXU1ZVMS01YmszTHY0MHREdmFNRkhZMDdsbVNPWURGVnQzTHNmN2N2VDNJcmh4eEFvb3pIUUxxTDdIbVcxUzdR?oc=5"
    },
    {
     "kind": "noticia",
@@ -4766,13 +4780,6 @@
     "source": "El Mundo",
     "date": "2026-12-13T13:37:09.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmSU1Ra3pBRnR1RUctckVnM1NUZ0lsdnlYOFpGYWl6YVZpLTlKQXY1ZmJIYWNOYXNKZVdocmpzbTFvLVV6ODlwX1NfeTZfZXowd3BiM2lybnpDX1pBNW5zeFU5eGJCZW01VU9yTHVEQ3VfMEQ1QXFiSNIBeEFVX3lxTE9lc2J5Ti0zRGt0OF9BTHdxNVdRSmhVdzBhclBpaFJDWWxzNFdtNjRDb0hYNjYzN0Zzb043NkFjVGYtTjhkUEZZVjVXMFJpRm1fVzRqY2d4c0p5bEp1Yi1Xdkg3dTM4Y3pNQmhZS0RlY0Z5ZUR0cE1yQg?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Confirmado un caso aislado de difteria en Euskadi ya controlado",
-    "source": "El Mundo",
-    "date": "2026-12-13T12:56:15.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMWVjd3ZCUmhzMFE1MVZOdURWTU45bDFUbTFtSVJoUXBXdnN4YzdKeFNhNmlDZ2RoVGVCcmMyMFBsOWRkSTlzcENsVzVXSmExZzd3V2pOdkRWanpiXzc0WlBDakloSmFtWWxKczFzOGFUckhNV0p5ctIBeEFVX3lxTE1PQ2RNeWFvMFZUTDZUY3VyZVl0c2Rab0VOb2F5blZZc2FBa2I0RmFScWRjZjBuVHlCX3lEazI1WnFvU2FIeWRLemIydEpDb0xVd1lDNWF2QW5maXNCOVk0WEk0Um00bFd4VS0yTk5IaHR0S1p4YXlHVA?oc=5"
    }
   ],
   "abc": [
@@ -5346,18 +5353,18 @@
   },
   {
    "kind": "innovacion",
+   "title": "El XXIII Congreso de Secib impulsa la colaboración universitaria y aborda los últimos avances en cirugía bucal e implantología",
+   "source": "iSanidad",
+   "date": "2026-12-14T19:26:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPck1wTUJVOWNESktIcVhaU1A0bXZKd2VFVFdtTVFJa2RjZmtiX0tZY293azAxQjdIZkhMdk9DR2I0MWpRVDZPQ0pWZWl6WW14Z1J5NF83WXFNUktNTTlNU19NVmR0cU1Qb0hIeEdQOW9JSFVXeGlzckF4VXNkSm1vaXF3YUN0clhwblBIRWptcTI0ODBkanRwYUZFZHJkcjN4Wmw1R3JMRHh3WTZnUWJ1eklyOWlaN2d3ZW5HZFdSbFk2cjN3NWFMYm9WanVkbklMTmJpNlNZUUY3TjAzT3d1QjBXNG9qY2hoaURv?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
    "title": "Los medicamentos genéricos de apixabán podrían producir un ahorro de 200 millones de euros anuales",
    "source": "iSanidad",
    "date": "2026-12-14T19:26:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVQxaGFlM0txcFdTZlVSMWlBeFpPZkMzRGxobll3dlc5ZWYzQnAwYUxiM1M2aUwxdmU4RjZQQmlwbFk4X2ZKbXp1LUtxNzBlNFluRDZ6dHBQQWt5UjRyV0pFclNrc2hZUUVsR1BSajNFem56TVNPTjZpUEY1VW9jaDZQdkJfdk1sT29aOEQ1cFhiQkNzVDRNNy0tV3VSU09LYkthZVhydHlVOFRULUxiZg?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "CSIF denuncia esperas de hasta 70 horas para ingresar en planta por la saturación hospitalaria",
-   "source": "iSanidad",
-   "date": "2026-12-14T19:24:17.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3VGU0lnUnZWWUtQQWNZbHlJZmxCcWtuTDNIQVU0c1NuX3UzVmZkdVNYTDlSVTNRZGhDdlRlbFFVR1ZwVG9xOHZnOHZqNDl3R3FGSHQ4cWVHY2EtVHNfbzUtYUZnbjVSbmtlRWl2bDVxcTRoMDdSZDVzbF9WcHpZcXd5OFJVSktzZk5xOFZDc3NTREJaSlEtYzNvYllNOHpkajBKSEx6c1hpMm1uS3lpenBHVEQtU0FqbG5iUEhLYnM?oc=5",
    "outlet": "iSanidad"
   },
   {
