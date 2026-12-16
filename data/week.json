@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:50:36.242Z",
+ "generated": "2026-12-16T19:39:06.355Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -2654,6 +2654,13 @@
   "takeda": [
    {
     "kind": "noticia",
+    "title": "Takeda reafirma su compromiso con la salud en Andalucía en los Premios Salud y Bienestar de Grupo Joly",
+    "source": "Takeda Pharmaceuticals",
+    "date": "2026-12-16T17:22:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hWUp4ZHJvN0JpTFE0ZUt2YTdnUUxleVBCc096YmxnUnVKOWJTVHM1OVZkUXhvQnpqWTh4Q3ZIalRtWW1xVkEzUzlqUkZTUFJWZldCSzE1NjR6WFNLUWRnRy0wREkzbkQwbko5MjRhSlhQZEFMQ210V0dLMkhxQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Un reconocimiento a la voluntad de servicio y al esfuerzo continuado",
     "source": "Diario de Sevilla",
     "date": "2026-12-13T10:29:20.000Z",
@@ -3706,6 +3713,13 @@
   "aemps": [
    {
     "kind": "innovacion",
+    "title": "Siete cosas que debes saber de María Jesús Lamas, la española que dirigirá la Agencia Europea del Medicamento",
+    "source": "Redacción Médica",
+    "date": "2026-12-16T13:06:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONjNVd29ZVEFTUXJWeXI0eUEtVlk2aEFpSzBHSDE4d085QS1EV3BVclBzY2RTYzg2QVJ4X0dyUkcwT1BjWkNuRVMxNnk4Sjl1Rk8zeGxaZG9xTmtuMldVcFpfR3pSRXZvemRmbWQySS1qQnEzR3FEaFNmenVuMEIzdEF0dkpzMW80ZUNLT21wc1R1ZG9yMmgybWxFZDhuUVRTRVM3d1FfYlMyajlHcHQ5SHRBeHZiSWRSM2Rpel93dzdUSFpEejR5MXVPRDBtdV9PR0dnUW5aM1hQb3AtbzFzdkhUdHhXWV84Y0VRNlRvVUdQMlV2dFo0aE54WmJBLUgwTGhuNmdCaVFXX3BQTC1xQ3NR0gGXAkFVX3lxTFB3MnFKWUJOWWs2Tmhsc3hhTjVkbFBwckhrb3NRM3pJbFBsa2RScm9JcXEtSjdWY2U1c3N0WmtJRnROQ0ViZGtab2ZyOUlWVlF0YWxsVmVSa3Rza1N5UWMzMERwcnBYREZYMzdkQkVFV3FoYUtMdDUxYlJSaklCNktqWnd4ZG8wRTdldWl1MVB4c1UzX0YxNmZXNC10T1ppWmtZNlRlTGtkNVR4UngwdXgyY2VicXlPc3lPeWFhSmQzWnlpaUxxa1RMN2U3MjR1aVVmZ0doS19GeVlqQmdDSWkyakwzY3djN2VhYndOSnhRMTRPMzRxaHZyZjBfTGJzczVBcS15RS1tTGhMU3NSNW00NTdidDVOcw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La española María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento",
     "source": "EL PAÍS",
     "date": "2026-12-16T12:19:43.000Z",
@@ -3808,13 +3822,6 @@
     "source": "Agencia Española de Medicamentos y Productos Sanitarios",
     "date": "2026-12-09T16:03:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQa1R0V1pReDh5S1YyUnd5Qmd3alBkZUhJV19jQVlEMW10ejVON25SenkxZU5vYmk1ZUVXUU5HM1REa1RoY2xzSEtqNnZKWmp3ejlaS3F3QmhVdFdnVUhGd3B0cmtwc3VISVdRQ2taNnAtWG1ITmNYLXpjMzlXVFg0T0JINkFqSHl6N0VpZmFJS0J2MlRpbDRyTUdpSVlndHV1dnFaTUR1eGM0WGZxM3ZpLUF6ajM0NjBMVGJVZnNVeUJCZEcwcUV2bHo0dm04U081bzhyZ3BKRXFabEZsZ0hBX0VkSXEzbHNoN0tNcGVwN01TdTVUeV9LQTQzaW9xOEZxb1NQU1l2cVBfOUoxY3dBbTlWMXVWUQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Sanidad aprueba un nuevo IPT para un cáncer de piel poco frecuente",
-    "source": "Redacción Médica",
-    "date": "2026-12-09T13:17:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORmU5b19SYXNJTWRpY1RaRmZPQkh3dU5LanpEYktEeU1ld3ZycHNRRmtFbFBieEFjSldfTUJ2czBBZkZFTHpaelE2aHNub0xsSkt2NXRBS1l5U2F5LUhRYXZHU21qUXlkXzN4elNVR1RoTl9NeUtWbV9nOUJieGVBSTE5NUVMRjR6eWdNVDBRdGIzaFpGMmZOQzFScDZUSWsySU9Xc2FCMU5pQXk2VU1SNDFoM293TFBsZkZOeG05UUozVFZLcmluWEgtZGV2cnJKZVZMdDFFQ2w5M3pkNVVVRkhKX1rSAeoBQVVfeXFMUGpvS0o0QkR3YS1kb0psdzFCalk1U0dTdGxDdmZWUkpvUXhnNjVzbjhaWE1ZLWd5VzhCcTBzNnRtZmJXUVFCYkNEWTNLRnRBTGJhRGg4cmRDTlg0QWUybnZGXzVyWlROWkNIeFNDM0pXVzZXVzVEa05VQVprNmFPY0pHTjJsUWQ1VU9keVN0cE1tcTZGOHNJbF9Vd0xLRXFveTZWS2pSU3JqNmN6eTVmTXVUQmhhM01WbGo5OHIwcXdHVW11c3VfQk53Qy1nN2l3YVhJNTZpYjMzZjdia1dEemM4V0RFOVdPNUVB?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4474,10 +4481,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
-    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
-    "date": "2026-10-09T13:49:11.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
+    "title": "La princesa Leonor empieza Ciencias Políticas en la Universidad Carlos III de Madrid este lunes",
+    "source": "El Diario de Madrid",
+    "date": "2026-09-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNEFlZjYwR2lTcUZ0aVRjNXRTWUNnWHBwN01nMi1qTlhlVkloa1pOVHR5OHZhV1Zfd01Rc3hKOUFXYkFPcFZCZ2NGTG5BSEFNSHdVM29lQmRTaFMxM283YkY1NXVfaWtDLThMNHVRaGxPVFlqNVlxRkZSb3N2WTI3aTBfeXkyeVo5bnlnVUs1TkdWZjh0b2doZDBvNXJGOHZNQ2NYVmlhUTNjN0dwazZOaFVBU0VCdHI0emdiNS1maHRGX3J3NFpMUzRZRW02RkFjOWRHU0swR2XSAd4BQVVfeXFMTWlHallRbTMxVF8tcmZycXVHVFdrdGNVTExqZVlvS01PbDdyVldjeDF3QXJiQ0gtLUdhdElROFZlR1BtUFhzdDdDWFNQRk9XV05GUkRpUnVqV0psaWFsWWdKb1RWLURHdVNBSU91Z2dDWlJqTDNwVkd0WFRqMWNZaU52Nmh1X21BZXhlXzlkalNQWjlaR3Bxb0N5OHU0Zjg2RWJFaGpQTDB4Wk5ENVAwamlWQ3VuOWU0d0JhQ2ljZE5DbE0yQ2ZOVVJGRDdvbGd5Q3RyXzBUZkdGeXdXS0ZB?oc=5"
    }
   ],
   "urjc": [
@@ -4559,18 +4566,18 @@
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Conferencia del Almirante Kawakami en la Universidad Rey Juan Carlos",
-    "source": "Universidad Rey Juan Carlos",
-    "date": "2026-11-21T14:16:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVpwbi0xR1RVWk82YmpCSkhfTHJ3Z0hBSnRIVF9fRWlVYjFzdWc1UjNtcm1PR1RYQ0dlSEJmSXZfeTRDX3k4YnlJdDdnV2F4cGUwakdLX2l6Q3BGRkRYWGNnZ0VBMXhYXzJ4ODk4N3hYWGdEcDdMNWR6ZjRQRnllLUgzRF9Qa3YwZHZReFFZTGNseGl0b2YtOUhMZHN6X01aWV9pZ1pVbnJpeFliM1lYOTh5LUpqZGlEdVVNa3JwdGd5UXhSaEFSYg?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "FlixOlé y la Universidad Rey Juan Carlos anuncian los ganadores de los 5º Premios a la Investigación del Cine Español",
     "source": "Audiovisual451",
     "date": "2026-11-13T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Universitario Rey Juan Carlos, reconocido con el Premio Best in Class 2026 en “Esterilización y Reprocesamiento”",
+    "source": "Quirónsalud",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4825,6 +4832,13 @@
   "elmundo": [
    {
     "kind": "innovacion",
+    "title": "La Marcha contra el Cáncer impulsa una investigación de la UJI que frene la invasión tumoral y efectos secundarios",
+    "source": "castellonaldia.elmundo.es",
+    "date": "2026-12-16T19:26:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMVdSVXN4b1drZElmOHg3a0UxdDUwNVVxR0NCNUtXeS15SWpPSThUSVJCVGdockpxTmJZZkZMeUhLTkM1ZEFXSm9tWDlFdzVLejJ2WHFOREpUek5xVGZzVy1qNE1PV0dwQUlGWUNlc0JlR1hyeUJyNXN2WFhZclFDWHd2QTZkYlhYcWt4WTR1ZTRWaWxZeE5FTmRLckJuMXYtX2xZQmhLU0xnbUJCbGxVbHFNandaS3hfa1dTU0NfUU9HVFNyV3E0QUtES1FpczJzUkJydVpHbW9hYjlrVHdPRDB0N0dmVEE2QzhfTG1xZzVidw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento",
     "source": "El Mundo",
     "date": "2026-12-16T12:30:02.000Z",
@@ -4924,13 +4938,6 @@
    {
     "kind": "innovacion",
     "title": "El Gobierno israelí aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-O",
-    "source": "El Mundo",
-    "date": "2026-12-14T11:10:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHpoWlhYVC1hUkJ4LW9iYVRXcmFfckxYUkg0RjRMRUFabl9Tc1A4VE41cm4ybXRQSDBGLUw5QTJKeDdaNFBjYndWNlJpYnNEbHdKakZwVnUyck9FN3VpcmdSZEtmdlBmZTJyQjEzNVcxcEt2N1JqeDYxVDZqWHpOR3ZTd9IBgwFBVV95cUxQT2ZjRWo1bjJSaEtRZE45OGJBYlVMYXpPQmtPcEdUZmpXdWpfbnE3dnQwV2JyUWE0S3BHYWdiSzlZWXZPcGZ0WUlEbDBOZlowRzdaMmo5QU9SODIwNlpTQ014aU9RZklDRnFvZzJFam1yR3pEZXJQQWMtd0RtQkR4TG84aw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El gobierno israelí aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-0",
     "source": "El Mundo",
     "date": "2026-12-14T11:10:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHpoWlhYVC1hUkJ4LW9iYVRXcmFfckxYUkg0RjRMRUFabl9Tc1A4VE41cm4ybXRQSDBGLUw5QTJKeDdaNFBjYndWNlJpYnNEbHdKakZwVnUyck9FN3VpcmdSZEtmdlBmZTJyQjEzNVcxcEt2N1JqeDYxVDZqWHpOR3ZTd9IBgwFBVV95cUxQT2ZjRWo1bjJSaEtRZE45OGJBYlVMYXpPQmtPcEdUZmpXdWpfbnE3dnQwV2JyUWE0S3BHYWdiSzlZWXZPcGZ0WUlEbDBOZlowRzdaMmo5QU9SODIwNlpTQ014aU9RZklDRnFvZzJFam1yR3pEZXJQQWMtd0RtQkR4TG84aw?oc=5"
@@ -5361,12 +5368,12 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "noticia",
-   "title": "El 'burnout' como enfermedad profesional en sanidad mira al nuevo Gobierno con la expectativa de la presión europea",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T17:18:29.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORHdYdVNmUU5JazJrOUhlOGVZbTVZN2UtM3lOR2FFdEtadW8xRGpXVGM4MFVzSnpXOFdPZ0s5MmNCdDlJb2tRNVBOOWdhd25kN01WNlp4a3hYbmtpNUZjbUN2YWRWclYtVTRHNnBTWnhXNHBHTENSelJPWlprZzQ4Mjh1UjBfc2N3WG84andHYXFmZkVvNG51WVhSMDRiNVFKUHRscjBwbkJNV3RqRkxiM05YdjJoc0NqU3FHVHdOWWdjNVhJUUQ4MlpYOU8zNXFycVVYV1FwejFJeXpobmxQLTk2SEFkSUVTaURTOWFVeWVQc0VDZ3JoOXdyc29BVkwxbE40SDk5SjNUWjJNT0hueE5RT0zSAZoCQVVfeXFMT09DN1VLdDJLaFk0NGxqbTYtY3FXdnc2akIzelRyRGdtNkRpem5IclgtaVJXd1hITE5jQTNvZTVTUDBPYUxGT1ktVGVkdkJnVW5WVmdZVk1DNFZ4TTNvYlNISjZaZ2dWcF9uOTlScHRURkVNQ1NtSVlfY2RBWGk0cnQ0RlRwNEEyV3lWTVJVMVFCRjBFeWZyN3BlSjFDQzU4dWk4bFVqV2gwNUlkUGY5RDZzLXpYREkzRUM5V2RjbHJhVmF1cGxlWHlMZ0pZRllNSmhEVG9CWUdrekZoN0licjBUYllxSU5YYkNxVEtERGJhZVBOTjdGNm5mdkZaMThiSXlTWTdQVzVOWDEtSWNrdGdScmEyS2FaM01R?oc=5",
-   "outlet": "Redacción Médica"
+   "kind": "innovacion",
+   "title": "El Parlamento Europeo reclama una ley específica sobre enfermedades raras para mejorar el diagnóstico y la investigación",
+   "source": "iSanidad",
+   "date": "2026-12-16T18:08:11.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaFNLUEZqOC1uVHdVcEdsSUVLaVZ5OHlYT20yT3JSclc5NlJ6ME4xemEzNWdVRDZKSDFfUHBVX0czWURrR1E0Rzh3ODlGN3NaT0Q1M2t5RzVxNEp6RldoS1Jzcy1lMWdwVFdreEJsQmcySVVGb2FIRGhpNkJnY0pHZnNESzRScGgxaGZOb2N1RVhsSVpteWxaYktfcV9nT1pmdGlTdk1jMFV4bXdSMlYyRmZpQm9BNUpZZWpwSWl3bFQ5ZnZqY1VMNWtYQWF2R3ZXUFo1M1ZISUVKMnE0U2k2cVJpWQ?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5378,75 +5385,11 @@
   },
   {
    "kind": "noticia",
-   "title": "Raquel Sánchez (Foro Español de Pacientes): “Tenemos que pasar de estar presentes a que se nos escuche y podamos decidir”",
-   "source": "ConSalud",
-   "date": "2026-12-16T16:30:03.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWm83VEpWb0g2RkE0aHgyaHJlYzR3Z24tWEo0YTFzaG9sVWhjYlU1RlBQeGdIOTJCV0V6R0lmVnlFemgxQTBwTjJ4dzZHMGU4WTd5X1dsM0tuczY5djE0S1NrZ0x2bUhHOUVaVGxGVk1ScUxVelJ6NDZndGtrY2dvWUxmR3ltcUI4dVlZYTQ3b05rRVNaQ2hJaktOd1R0OXJYbS1CYnBCYUY1SkpoLXJhY3hxNDVQNnVUSXdaRDRuYUVsdkFxTENCTGsyS292eUMxZnJ2ckoycmlIYjFZSG5URmJyeWZHVmU1NTduVXpzaWNOWVpwTUg0X2tKQUQ0bE01cFhUNWVnQkJIOTNDRjhnWkNB?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los afectados por el macrobrote de listeriosis provocado por carne mechada serán indemnizados con cinco millones de euros",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T16:13:04.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZTQ5aVFQS0x2OWh3QUZGaUh0ZTNxZXd0NzJhSU1ETXVublpUQWoxWFpmdV9rTHdNR2hjaGdDQldJdl9TLUZvdWpmNWJZQVBScldETnlJNlM5aVYxQzFqZUNrMXNFZUplWV9idk5HcnFZTUxSeWpzd1JMc0g3XzJ1VDhvRzFlWlk2dDFLZFZZVlEtM2N3R3l5M3Z1RlRWTTN3TDZmR24xU1NsSzV0ZDc4U21pRzVhODJ3cXJ1TklSa1dUeWRrMEdBV2tRNnAwZWRwaGhybGlpZzZ0TTFYcTFoZC1GQ2xjbGJMSTlLTjVnVUY5M240VG01TmV4WFlJQk1yek9WcTVrLTJ6VlI0Yy1sWlNRcVhyYk5YVnfSAZ8CQVVfeXFMUDhSck15YUx5MW05Mmp6S0FyVWs3dVp2VGtnNUMwS3J6M1E1R2hYcXRtN29ZNkdKSGVhUzdwRkJBajRoN2J0VHplblJCNzRXTkJRSHd4SHNwWWNlRGVOWm0xNDIzQlRvNkphNGZLN1dQU0RIaFJLUmVXWUtvNjFlV0lNaUlVRjRsRndlenVsQmU5WUh2ekZ0dHZuaHJLR0F0ckJZNkZVYmY3V0UzN2hFdy1fSlpDV3EwdW41bFpONWExS3NIbHVJc1VFRVBqcnRxTkotT0ZwMEZwTUFDNmVQS3VNWEp6dmYybTdlRE5ZMEk3SV8tNjVXMkR5Wk9Ta0Z2a2JwaGNMTmctZkk2QXlNSjVlN1RWNzQtMkJWNXlGdjA?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Osakidetza ofrecerá asistencia dental gratuita a 185.000 niños vascos en 2027",
-   "source": "ConSalud",
-   "date": "2026-12-16T14:40:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeUNFZ1IwbENwUWpfR1dOb0p2S080ZHdoU3RHZHdJTmpLbXhsbC1ITk5HTVltQWRxUWloaW1zZTZEZTB4OTZmd2c5WjZERzNoU2gwM0o2VUktcURWU3BaYmtaTTVUejA1YnpVVjZOa0wxZzNXX09ad25fNnlkUGVIRnNYTmZiUEwxbFplVDU5Y1VheHdNenIyZ2dtYjhUUEtnTDBiM1NzZFVuQ01sOHA0VHlYTzBYRF94V0VUdzdHZ2NmZnRPTXc?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Todas las noticias de ConSalud",
-   "source": "consalud.es",
-   "date": "2026-12-16T14:20:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nZGM0Sm51YWVIcFlsRmRkQ09YdWZLdlBXT21uY0dWRTZKcmNSNF8ybUVBZkhGNkNiek1zNVVSeFFFTHpvcXVtcXppM2NoMF9VZDRWUFNzeTA?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Cataluña iniciará en 2027 una travesía de tres años para unirse a la red de centros de excelencia en terapias avanzadas",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T14:20:03.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXVBN2dPSm9Fdk9SdFltLVhsV2tvZ1I0a3poTTdDZjIxcklmVHI3LVAxWE1DMWpOQVlhS1V3YlBtWUR1OWFvYlBLa0ZlVklNX3V5WGNkMlItVWp4U2FINHp6U1RnM1NFMmJKeG5tWG9jV1U3TnQydkpfQmRlWVRsTUFlS2RRZ3lnaTlnbmc0WmllQ0RlTHI3OENCOFBTRDVMUloxT1pWaTRNYWRaTXNDdkxudnEwNVI1T3l2S1g2SFpuV19jOUJGYUxRNlhCUTRjTUJYeGlmVng5MVk1QVY2N3ZEWVpqdWhYMEZ6RFo0ZkJlQkp5al85eGZpdEFlejI2Q3J4R0lzSU15ZmvSAZACQVVfeXFMTVpKdFp4aXBQU09TVkFVblJsUEQtVjFZUTNTcXhOVXZSVTEtckdocFdaVllIdFJnbUU5aE9pa0JkNGtIRnpqTU5OM3c3LWgtS0FmXzV6NEFzaDF3MXFXXzlLZnk4R2NhWmlNY1M0OHNSU3dBYm8zSVA5eUNaNVo5b2UzdU5XT3BWc2JfQlhCZTE1eE5JVGx2ZjFVT1A0aVZCejNLQmk0SjVtQmZjZm9RdlFLMXJSSnJsR0lRREYySnNlVnFFd3lMREdLSzYyamgzS080R1NNRGJJWk9zMGJUREZGTVpnTm1GdVpIOU9DMUxjMndtNkNua2M4aGNraEsxSjRaOThlYUQ5djFDN3F6dk8?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El futuro del modelo de economía social en Primaria requiere más comparativas y garantías normativas",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T14:13:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbEszNEpsLVBIYlV3LTVlYjNPNDlybnpGX1pPdmZ4WmJBVW5ld1RpX0pudjZoUlI1b1RsdjJlel9WQjNHQzVDUUlHS091SF9FMjZ0Um1rUlFUTHM4b0xoeVpvdXBSLXNEa2ZtU3BYWUVpNkNHR0dSaFFLLU5mZHhhOFN6U3pJZVZCTk8yWkhMYTJQSmh4cXRVbWFWdHY3X2pXaEdhamhMaldtdURYQ01qcmpza3g3QVQxNF9qVzY5b0NQeHRHVUk1d2RaTWo2eGtoV3otRVVKSEM5dE5IRHRnY3lRYUJFX2dKUXFfWmVSVDhGYmNhU1pnZTRjdWd2MzVRN0RjeNIBigJBVV95cUxOeF9Ec0ZFVFVJT0NnUFBVRVM0N3ZfM09QN2t4elhRT0R2VDV2WkhPRDI1bEdZekNkaXUwQ0JLUHlUeUJIR1Z0ckFxcXUzYUE0MTJZMXEyYXdVZHVhTnhYNmxmTzlEYmsySmQydXVBb2tOc2hOSjBaQ05aNVlTZ0hRdlZrUmRqUm5BazBzeXc1M1UxLUNCZlBaSVdaV3pOZThUNUhQTnpBVmhzSWw2QXktTklFdkQ1WFJFaEhsSkRmTjFoUkNnNFFyMUVhWWZmbkhMcW9HS0M4RE1IVk43bDJkd3FvRWdoMVFwM3BvTFBJRW1zckVLbU5mMW9EWnN3aEYxRlYtTGE3c3JMUQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La EMA nomina a María Jesús Lamas Díaz como su nueva directora ejecutiva",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T12:23:07.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV0tEaVVmUEJvQUlwWnpHZnBnV1JTdUdKM2lCQjFONklUSWM1SGZnTzNxQlpzWjhBX205MEh1Y1pUUW54NlllSHBnRWpaLUhZZi1LcFZ4LUtuRDB2M1E0SXdFaV9lN3ZUclYwanlzSGgyLTJtY2lDWGFxR0dpaVVTWThsY1BNNERjOGt0Z2lWWGhqUW9NbWZYX093YVNPLWxENTJTb21zSDBmVVhYc3N5MzVZSUtyZmN0LXY4RUNMWlUwdGlaSDZIUGowQ0MxMk5CNGRheFhWMXMxM2xITG1fTnVlSGpxRXRzN193TFlB0gHzAUFVX3lxTFBEOC1hMmMyX2MzamJFOTJWQllVMmtlNUlvdWxsbXdNb3o3OWdvT1Z0dExhOEk3ZzI0UllDV2F2U0NOQ1I2eDlxNDZXMV9ZaXdSY3N4U3lQLUdQQlk1YVN6QkM1RUJuS3ZyS2lobXE0UGlkbjItNGgxSUdxblpXMnJlcXpfZlNEbjhXeGNOenFvU215ajl4c3B2M19pYVpiYWlUT1lpUDRxTmdNSmNpUmZTTXJ5VGx4dmVYNlZVSFBqQjJObzk1RFRKSndldTNWSUgwX29kNlB4WTJsTG0zVUJsMUtBSkJsZHJyRlM1OVoybDNibw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Confirmada la condena de cuatro años de cárcel a un celador por agredir sexualmente a una menor en Urgencias",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T12:03:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNcDlaWkxwb0xCQlNUa3QzeEUxVWh4ZUVJMHBCXzR4WnlKdllMa1dIM0pZU1lhQ2tjUE1nNFJ1eXpfYzU1S29BT3JpS1JQU2NpTU0tdXhJQjF0Mm05YmNadE1iWDJYYlRmRDY3VkxDX0ZSN0dEWjVpcThMTEJkbTU4Vk42YlBHc2Ztb2F6NUw1ZUFRVWYzaXpFR2ZNYUptY1RPMGY5LTU1MHVjNk5COVZ6bTRsSzI5d1VFR0J0am1DM09rUjVzRDZEdkt0UUNyWjMxSE1lQU9iMDVwT2dzX2Y5OUNhc2pIVTl0LVdIak14TjBoeGJFYzZKUTNGRHMyVDhCOVowWUt3ZFl0ZjJvVFJ0cmEza0pqbnfSAZwCQVVfeXFMTUVqVlBEZklPRWk3TERnUEh0bU1vSEwtQUJFc2tzLWpZMDVtR3M2VkdQdTFPMzhYdWdlTFFBVllvNnRRSm9RSmVXSEtudUFaYktUUVJDYUZza05tMzR2ZHN6QW5PWlRtel9MRU1mNnhvR3FqdTYwbVNUUkFyS2s2SXB5elpPcnZHb0pwSUxGZlZpb1NESTBsNEhHWjVIUzJKZzkxdFFLSVRVRWFENTM2dUVyM0ZxakxuOEt5WU11cmtMVnlCVXo4Uno3WWQ0cUxJQi13YWlYcE50andGS2RQREJhTDktT2U4Q0ZySVBJeUIxZW9LV3lHVnp6di1vYkVQSTFvTFNLd2hqQ2FLYXpxVHNZU3VpWHJZTzRjRmM?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Colegios de médicos piden reformas legislativas para perseguir las pseudociencias",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T10:16:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU0EzdGl4MGkxSV9DQ2R4cUZ0dGpiTDFJM3I2M0JBYUhMM3ZRZnNaWlR2QVNFaENPYUlEN0FBaHhTekxJejhYNzdsdkNFUThDTjNzVUl2UGwtRi1UNzNnQThfX0RTMko3cE5mbXVuMEZvTzF3VEVMQWZER3d0VThJVmJIZGRsb3JRM01ia3FyOGx4bnJmUHhVWE5sNUx6SFdPbXYxZG1JTFBZR0cyQUZqOWRhQk9fajZnZzNBSUNyaW9UVzhhemVMZ0lfS1JFSDBhbXBLS0xjNlp4cjhSUUU0a1JpWC1IZEpLejktbE9BbmPSAfYBQVVfeXFMTUlqengtQkZaQUlzazVKSmNSV2FYUDFyZEoxOHpjbV9pd3Foa01OQjhPYk9xMEdqS185QlAwMmZ5cjJZM05reFVnYVFrbFBjQW9CNDc1TVBLTUpjcVpNRncwazJ0Vnd6eWV0TEpiVXRsVWpZSk9qNW01V1o3Nm9adnRvNjlmSUpnaFhqRmprS0JwaEpPcy1jUVhRTjZ0RjVSQ3lJZkFiS3hscEplUDdVZ0k5Z1dtR2l1RmRMcFBWXzNibTBwVW5OYWg3RTVGMTRGTGtMTGdSbDNNeVlPMTVqUGlmVUR0MThjZi1JX2M4cTRMRDl4ZGNB?oc=5",
-   "outlet": "Redacción Médica"
+   "title": "La EMA elige a María Jesús Lamas como su próxima directora ejecutiva",
+   "source": "iSanidad",
+   "date": "2026-12-16T13:11:56.000Z",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHFsNTFXUWpOV052RXVGVGhZSXFWOFBRdUdYQjdNaVBWVUJwSnFRMjFuNkFCU3pZU0ExSU9fQkxsV1hwQVBUaTlTTjBSV1RwcGphZkxqcWpoWm5xVkxuN1VzWW1aVGJoV2t2dUVXZDNPUHRFNGpUOUdGZUxIUG15ajBqOUlXN0UwZ1lrdnBWd1FUcV9jd1EtSDRKMy1Ndw?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5455,22 +5398,6 @@
    "date": "2026-12-16T09:58:23.000Z",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXQxTTJnYzlxUi05M3pacVNDa2lUYUd6UFBPVnJYRUlVNUJXM3FnS2FGTGI2VEtwVGVtVXhnMnFWVXNTMUJQTE4wS092cEo2SV9yNk1wZ05WTjdJZ25RUU1YSEdEQUtNLTRQM1NRdjY0c3dKVXJ3dmpkSUR2QXpBeF9yX1JsWVZmT3NOTw?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Valentín Fuster recibe el 'Premio Anitschkow' por su contribución al estudio e investigación de la Medicina cardiovascular",
-   "source": "ConSalud",
-   "date": "2026-12-16T08:37:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVXFaaVFMdEhTeTN2eFdiREZyMGFBN3JYazhLX3Vma0h1bW85eVhtaG9nRUN1azdScTZodG91R2pRQ1otZ2ZvLXNONXUxQWwzdlk3QWVMeUtNckg5NkVCSS0xSDJycUMxejhJTDU5RkRwcTNYTDNZMDVsa1hDT0JvMXRDM0ZkT3NLd0FJZTF5TjBRRDA0cl9vbTk3TC1TSFNQZXJwVWJrMzM1Y19ReWYyREVZM0NCT2JBY3RtUlVHNlRuZkd6NmgyYl80dUFCZTBSZXVlQy1ELVhuanhMYzNVVVltQ0N5UUQzR3VxWlFFVWtpd3JlLWtZ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Cribado sistemático y coordinación asistencial: claves para eliminar la hepatitis C en personas con trastorno mental grave",
-   "source": "ConSalud",
-   "date": "2026-12-16T06:00:03.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZVJXNldZS0d4aFgtbFR5VllVVjlIVk5qQV9YSWVLajlTZ042d2doYWVyb3lzSXRkZzlhclBTSGx5dDRiaU56TkxvVjN6N1IyWlNlbDNkUFV2bmxMd3FNS2Fxb2pxelNTT0ZxdlVLbktYZWdtYjU0V3F0YXlyMkFkRk94aGh6Ul84VFpiSDJ4NU9KR0RvUDdZR3FhdWVNSVBlYW1jcHZobWlpeFBhUjNqVGJLRnF4U0pTM3ZtOVNmWGx0azUtTXo5ay1uTkRMbWVBWTlvYUFGQTJBYzVmaURaU2ItRGRLZTFfaUlEMXJ2WlByQQ?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5486,6 +5413,14 @@
    "source": "iSanidad",
    "date": "2026-12-15T19:30:58.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMTJDWmlwNnM0MkRUWHB5UHMtSWVXR205SVFIZ3RMT0ZZM2R6OWotYzRmQzVJTUlNMHJjejZXbXY4MG9lUXNCRTFFZk15VzdjQlJ4WUhoVWh3WE55YWhsMC1ZSDlFVmFILTQ2NnFRZWNkRW1rWm1PSVVpbGltYmwwNl83Q2FWVGIxTUYtS0NMMklpeEFxSHM2ek1YaDdZX2wtWVlLUUx0TjJtTUpXeTZUeHo1UDl3azZfUzhoeEdweVVhdkE?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Nódulos tiroideos: cómo decidir entre vigilancia y cirugía cuando solo el 5% son malignos",
+   "source": "iSanidad",
+   "date": "2026-12-15T19:30:58.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0RGTkVfSFZiSmtKb1NsZ2ZQMFU4a2ZRcjB6OWVwYXVRNlkxeG8wMjVPN3UyUkJiSEJnUGtjRUhXWlliTlR1Nms2SGliZ09fTUpudTdZQkJhaXpwWU5LUGlQVXh1YnNQMV9GUVhRSHhacFpEQTZwUVVSTk9YY2VQS3BhbEFzeVJHVmhQMmRrYVVKcTRyVkxsSHpIeFI1blJVWEhHb3VwVW0?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5522,43 +5457,11 @@
   },
   {
    "kind": "noticia",
-   "title": "La carga asistencial y las condiciones laborales impulsan el malestar en el 95% de los médicos",
-   "source": "Redacción Médica",
-   "date": "2026-12-15T16:33:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWWRKcHdzTVAtbGtHR0JPMV90NHJ4WUpDbjFtMlRmRXNTQjVnRlJpd1B2eEE1dkZVeW4xT2JWWUFlaWZ4Y2FDMHVGd2ZRemNDQTNEbmNJMC0wak1aXy1FSDNOWGVPOW40cTRYOU9HdmpiTjQ3ejlQZ29aT3hvVlFSMGxRa2RaTTVHVzBSc3dHRko5Uk1aVlpuaWJIdFY4ei11QXV6RjlablFHZEl5dzFVYVBDVHh2aWVaZ0dPMGUxc2ZUQ2ZqWUQ2bWdMcDg2eFdySmRpMnlYUmRRQnRBMTIyM3pLdzZGRTVLWFhoY2hCb0pTTm5IMXfSAfsBQVVfeXFMTzQ0dU5kNWtCb0F2MVJ3YS1MSWg0bWVld19pR2lFV0NJZldDSWJFdEEydTdkY0NKdXY4eGJFbDVWWmV4SEx2NkVyUnoxaUljSTVmVmVURi1TZ1NQUVYtbW52a2pKVHBWSzJ4aDBtZ1lTVFBuczBsUDVuN3Nxa3RkUVdORktGYXF4Zk5qVHBDZXNwS2QzV3dRT3JZNlVZQzRwQmY4dlpYQXhhUEpfQzY3UlZOWlEweWloUXlwYWxoeWIwVFBBLU1BZjg5WS1HdHdWWTVKeWV2ZUJKdUpFZzQzTGJJVzhqSElySEE0T0ZkWW94aExyR3FUMDFFZlE?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "González Casares (S&D) pide acabar con las desigualdades en enfermedades raras: \"No pueden depender del código postal\"",
-   "source": "ConSalud",
-   "date": "2026-12-15T15:46:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWduZDdPYXRveTd5Rkg3U3BLWkdHODRsa25EckRpWXI5SVJsZjRlZlBQci1hSlppMTV2TE5ZaElXZXVWRHJhSWZfY0JMOGREd1FKdGQ5aFFxTDRQa2dHanMxdmlqVUpIWXExcVl5d0o4Q0pLbDZOTUNUMjVtSmlqcFBIU2dSeE02QWh4dDRkdEF5aW9NUUZINHczRWlQOVpaS0pZRUNOUHh5QWtRd1VmYkRENktjclhua0RuZF9KaVZ1eXR6WVR4UTd2Tkw5NXJTdGtrM1NOUWd6VTZad3Q0LXNvQk0?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "El uso de antibióticos aumenta en Europa y subraya la necesidad de una acción sostenida para combatir la resistencia",
    "source": "Gaceta Médica",
    "date": "2026-12-15T15:36:24.000Z",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXJiY0pnQTdhNno1Mkh1MkZ6YllTa3FMa0V0cnhQcXNZbUliX2tEQkpSYlBnMDNoZkJqUUZjaXNZSnkwcjlQOHhSSjZadDVGeHRsSFFsSUpraHRTTEJoVUh3bnpQODB6V2ZSZWpjTjZlMFdKVE1ZemZEQnJ5aS1CQTYwODNvOGhrOUF1U01mYUdtTS1KclhLcDYwSWQzSEVC?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "María José Soler, nueva presidenta de la Sociedad Española de Nefrología",
-   "source": "ConSalud",
-   "date": "2026-12-15T14:47:31.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOck5DdE12UVUwQ3lZZFI3MUEyak1PaTFjU2NvMWNCaHYyYllwelZUYWpiejdseE5McC1tMVRzdkVnNmhURjUwUHhiQU9YdlRYdllJWXQwYVYtX0JNUFljbFZyTll3UzhZTmMxN2VOM1AxOUk3MG96LW5UTlRRX1RRLVNCVDA1b0I3QzI1eDhmOUdLQ2xMbWhWbWNlRXRNanR1OXFrckstTjhxTFRFX2taV3I1WEhYcFZUQ0lncUk1MlA?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Alipio Guitérrez se jubila, referente del periodismo de salud en la televisión regional",
-   "source": "ConSalud",
-   "date": "2026-12-15T10:40:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjR2bS1QRDl0ekVfVFRNOXZZNWVSWW05cWVydU5KRnllai1oRGp0RDFUSmtRWFhMTlg5dFNHQWNFLWM1eFR1emdWOVB3WGpMbTE2SE1BN1JDUXFoZU8xVG5RTGw0a0h0cUlRczlUWC14bGRQZDBxOXNDdU9yT21tVFFnMUVYR05rODU1LVVTb09PWFRfTFpTZ1Nvd3gxa0xDS1hqVkpDUjloeUZuNGRpa3BOZEhEcnVfSnRXM3d0V1d6WXc1dko1NjVR?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "innovacion",
@@ -5583,14 +5486,6 @@
    "date": "2026-12-14T19:49:38.000Z",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92SUMwZk1IR0tyWWEtbmhFVHQ3UGF0RjcxRGNsdVdtTEVGaFhMeVhVMldJTENhQ1M4aUZ3TnhsdkhkSjN2SjE4Wk5R?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Los medicamentos genéricos de apixabán podrían producir un ahorro de 200 millones de euros anuales",
-   "source": "iSanidad",
-   "date": "2026-12-14T19:26:10.000Z",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVQxaGFlM0txcFdTZlVSMWlBeFpPZkMzRGxobll3dlc5ZWYzQnAwYUxiM1M2aUwxdmU4RjZQQmlwbFk4X2ZKbXp1LUtxNzBlNFluRDZ6dHBQQWt5UjRyV0pFclNrc2hZUUVsR1BSajNFem56TVNPTjZpUEY1VW9jaDZQdkJfdk1sT29aOEQ1cFhiQkNzVDRNNy0tV3VSU09LYkthZVhydHlVOFRULUxiZg?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
