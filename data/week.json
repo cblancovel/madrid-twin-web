@@ -1189,13 +1189,6 @@
   ],
   "ileonor": [
    {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
-   },
-   {
     "kind": "ensayo",
     "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
     "source": "ClinicalTrials.gov · NCT06667700 · recruiting",
@@ -1208,6 +1201,13 @@
     "source": "ClinicalTrials.gov · NCT06091865 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06091865"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -2835,18 +2835,18 @@
   ],
   "abbott": [
    {
-    "kind": "ensayo",
-    "title": "Abbott Structural Heart Device Registry",
-    "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT06590467"
-   },
-   {
     "kind": "publicacion",
     "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
     "source": "Am J Cardiol",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Abbott Structural Heart Device Registry",
+    "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
+    "date": "2026-12-10",
+    "url": "https://clinicaltrials.gov/study/NCT06590467"
    }
   ],
   "isciii": [
@@ -4585,6 +4585,13 @@
   "elpais": [
    {
     "kind": "innovacion",
+    "title": "EE UU aprueba el primer test de sangre para la detección de distintos tipos de cáncer",
+    "source": "EL PAÍS",
+    "date": "2026-12-16T09:07:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT1FLMjEyYVdIbEl1dlZLNXg2RXNvWkZSdFIwT3JEVWRNeHlkRGVCYVRoWFlLcnBTc1l1OWVVU1Q0cHY3TXB2T2xOZVlvME11RHZRWmxKNU9ibVdGSUNMaWJlbFg1bFI2elozRE1kOTk0MVBaRDViendKZTlhWjBrTk14SUhGeERGbEZBOWFkZ25JMzVDeENicWttZ1FvRWhzSnBSVzVtVFF6YmQ2ZE1kQ1pQdjFxbWw2S1Q0ZkZwb3QwWlFuc2RKcQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La española María Jesús Lamas se juega este miércoles ser elegida como directora de la Agencia Europea del Medicamento",
     "source": "EL PAÍS",
     "date": "2026-12-16T04:30:01.000Z",
@@ -4687,13 +4694,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-14T04:15:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQUtCSTVXbW5nZ3lnSHNrYjdKRVpTWTFyUnBsOHF3dDQ4QXZ2aHBXakdMZlRzY0lKOHp0d0ZaaVVBRkFieHdPaEpIQ3JBeUJYTmpkd25VaDlQTjJhSkpobDFueUhEdno0SS1hQUQ2YlR5U2Nic3hhOWpOdVRzeW5KVG8zLWVpck52OUVPQnVxQkgtSHFBaldjMFNuVkpPNTBGMXR1Qm54cmRVVmdPRmpCQzlSVXR3Yzk40gHMAUFVX3lxTE5lb3kzelBadDktYjhmWlhLeXhqaEt2UktvRGZiejZON3dKNkczbDhjbFh0eExZSWpMUFFhbDdHOTdJM3hXd2lHT3FxcXl6RlNzay0zdjR5aFk5WUotVTNBbzYzbGhpY1pwMm5ZVEdKcUIyTzdzM05jMlgzT1NfajZzeWN3TnByTlA4UE1EMlNPMk5kUGJ6YzFPX0dTT3ZSemRndGVlckdJWUdNRGlzbm5vR3cwSFhXTFVmdlp3N2Rvc0FPWHd5NjdvQVgyLQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La abuela no cocinaba con carragenina: cómo abandonamos los fogones para tirar de ultraprocesados",
-    "source": "EL PAÍS",
-    "date": "2026-12-13T04:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdjRoOUZ4cGpzQjQwMVdCYjZGQlZEZC1KMjhTcENTZDFfaHVpVkRITW5XVkRJdzNTQ19TREJPZGFsMjFjLS05S29QVGt5eUhMT1BJRjNnbDAtYXR6ci11WF9NZ256SlE5YXlCVzlGSWlhcElITlZDRWhCLTBhMzBpR1J0R2s3aV9idVVNSVl0S29hWWU1QkNsX0R0VEhmekxRTXZ4NXBlR094SE5LdjZCcGJrd2xXSUlzNFVadlhYcUs2RlRHZ3pIbVJKaDVZOU5haUh6dEtJYlktNjBiclBJUnRSNNIB9wFBVV95cUxQZlBWS2dVSm5QZlBSOGU3V3lyYXhmcjFpd0NJLTlNaEJleUpXWGt5N2pKdnpEZlVEZlYtRFh2SGVPVGFmcDVLbWYzZTJMRXE5dVA5VW5PbU1CSUEzUldNRHZLLThOR2JjOExtUC1EZFNtRDdrZjIyS05Wd1ZrdjVqZFNiRE5aSzhtRzVraFR5Vk5vRlJVV1pobXN0ZmZ6dnZ2SDJadmltU3RtYnB4WHNsa0FJZGV6c2dBLU1zVkZZT0MzVktvR2daeTlFQmFkNEdkTHlrbm5LS3psNXg4TmpFNS1saGc4aUwzM2xWa0Z2RFhwbFpNX1o0?oc=5"
    }
   ],
   "elmundo": [
