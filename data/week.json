@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:58:24.628Z",
+ "generated": "2026-12-16T05:47:16.438Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -10,6 +10,13 @@
     "source": "Espacio Diario",
     "date": "2026-12-15T11:02:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMk5mOEFGM2MxenA2eXVsVWtfYWtyWkx1NlpqS19RS09ySDhicDQ2LVV3TlNZLW5vQWVXZkRXVGMtSXdEb3A4RW1pS2RGWmNFeV9lTERLLXFndnVhSENPb0JjbDhaM2Fla29Id2dXVUlqWjFoQXJIM0JqRDB5RVB5cUozZUU4OGdRWVRESXR6R01NSlIxaFhoRjQ3VEZsRzJORjY3OVR4TURtQVNzeFFGc1I5Yl9GNEZKUDJ0cjVqN0ZJeF8zVF9VN1BR?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "ensayo",
@@ -24,13 +31,6 @@
     "source": "ClinicalTrials.gov · NCT05457283 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05457283"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "publicacion",
@@ -532,6 +532,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-11T17:16:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQld1eXo2UFFNczZEMW1LVEFlelExWnFnTDBfSjJieUhBV1NYVHhFNW10X1NSUVFVNEFHUUxReDNoaU0tSW8tZEIzdGFKVEpPTG45ZmpHZm1IVEZ0b3BrbEczRndMTzRzQTFoajlrLXVmWkNvQ0F5UjlFclA5RTNQUkVCWUJKLXNHTkFmOF9aSXhjcUNwMzNqRnduN1FzeS0xaDFyUXZaeFJBUmZHYkxLRXNCUExnRVNmRC12N0RYV0lBcnFRV3FkOVlGOE9Ud085aWNiUzRwSEFxLVo4SkgyNTEtZnNtTGE1?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria | Hospital Clínico San Carlos",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T17:16:47.000Z",
@@ -557,13 +564,6 @@
     "source": "Arch Phys Med Rehabil",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1016/j.apmr.2026.11.013"
-   },
-   {
-    "kind": "noticia",
-    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-10T14:43:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeTlWcTh5bEk0N1JNbF9ZMW5vM2k3cEozVFJObFdQcmdyYXBMZ0xTTXYya1lrTTR0V2tuSHZHUGwzVGU2WlBUbDNOTEZ1bjBxNzFNQzUydEpxQ1R1MEMycTY5MkR4aDhENmVDQXgxeklMaGlTNnhnZUNVMUd2TjFEX2RPY2s0Z2tyNTB2ZFlKYTZJWS03a1U1M0NJMmREMjJaZWFNWkROaTdtNm9vaGtpVlEycTVPc0tUSXdOZ3A1cWEyX0Job2lHVmIwcGViRFRBUGdQMERHRmFicF9kSkdDaEtYZG1HVndQYmhlX3FtRkF0dnl2Ym0teXQ2Qmw0ZHZMdUVv?oc=5"
    },
    {
     "kind": "noticia",
@@ -916,6 +916,13 @@
    }
   ],
   "getafe": [
+   {
+    "kind": "noticia",
+    "title": "Francisco Ángel Fernández, director de Seguridad del H. de Getafe",
+    "source": "Cuadernos de Seguridad",
+    "date": "2026-12-16T05:08:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kLUptNTM5WktSa0NNS1NCcEJCQ1dQQlRNYW4xbHVkbGRtMHRlWGNGaVQtWm5zU1NvM0V6T1YzY0JpaWxDOFl2M1V0c1FyR1lYRll1N0NRbWdxYUt6UDYzT2toZUtoMW5CM3hob0pQTml3QzBxa2FV?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Ivon Yamileth Rivera Deras mejor médico de Geriatría en España",
@@ -1828,13 +1835,6 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02eEg0S3FUcF9PaEliZTFBUFRBYWtYVE9ULUt0N01ZNG5ZU1FQZGxrSUg5YmQwZUZ0YTM4MVlLWHVIT3h3VGtYcEs2WmNIT2w2U1FoemI5OERlQ3I0a3BvNnN6Ri1vZnl1YnJ5UVlZaHhRSGJkMk5TZEVfRi1JZw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
-    "source": "N Engl J Med",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1056/nejmoa2613294"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
@@ -1843,10 +1843,10 @@
    },
    {
     "kind": "publicacion",
-    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
-    "source": "Cell",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1016/j.cell.2026.11.026"
+    "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+    "source": "N Engl J Med",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1056/nejmoa2613294"
    },
    {
     "kind": "ensayo",
@@ -1854,6 +1854,13 @@
     "source": "ClinicalTrials.gov · NCT04404283 · completed",
     "date": "2026-12-14",
     "url": "https://clinicaltrials.gov/study/NCT04404283"
+   },
+   {
+    "kind": "publicacion",
+    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
+    "source": "Cell",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1016/j.cell.2026.11.026"
    },
    {
     "kind": "noticia",
@@ -2629,6 +2636,13 @@
   ],
   "pharmamar": [
    {
+    "kind": "noticia",
+    "title": "Francia frena la gran apuesta oncológica de PharmaMar para crecer en 2027",
+    "source": "El Economista",
+    "date": "2026-12-16T05:00:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWG9UeV9DNlgtaFNpQ2tTb2tpZEhTR3lDOFpWN1NqLVAtN0prMHVqR1FJZHlFUDhLajVQZ0hHamRMeEVWMnRlQXBudHlvTlRnUk5XZERRRW1YUFd0ZE8wdGdmaFdCZ3pOZEQwZUxEZlh5NWRMc0RDc3RQRzBaYkVLTnVOcjZjRkNVUkRxR0ZHaVhQVmVlcGJScm9ucXJhMDlWWHpXY2h1T0swSWNBUE9RQlhHRmhvYjJwMTN0bkxUQVhQV1FxazRGOHF3SXNfTnM0Z2lnTUdMeG8teEZ5Z2dF0gHKAUFVX3lxTE1pZGlfd05ZYWlRUjZsVFJYZVlESVhMcjNhV3hlbDc1ZXFNcmNsVVJKSi1ZMENEdEoxY1FsemFjMU5oeVdWYlVLSlktQzNSaC1EZzVVLXFJZDlVOV8tZHZqcXFnMnhONndfZlZyX1V4QzVjYXZMaWJvOFpiLWx0eWpJWmZGdXpjYWJTWUk1MV9BR2ZHTTFXMkw4R1pZYURpMlByelhOTkdNdmR4SVBPXzl5dlRQTkY5bUwzSWstM1JxV1A3bkdfbEFiMUE?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "PharmaMar, incapaz de reponerse al ensayo fallido de su principal fármaco, cae a mínimos de hace dos años",
     "source": "Economía Digital",
@@ -2807,18 +2821,18 @@
   ],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -4412,13 +4426,6 @@
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El Hospital Universitario Rey Juan Carlos, reconocido con el Premio Best in Class 2026 en “Esterilización y Reprocesamiento”",
-    "source": "Quirónsalud",
-    "date": "2026-11-12T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "EL AYUNTAMIENTO DE ARANJUEZ, LA UNIVERSIDAD REY JUAN CARLOS, INDRA GROUP Y SALESIANOS LOYOLA SUSCRIBEN UN PROTOCOLO PARA IMPULSAR LA COLABORACIÓN EDUCATIVA, TECNOLÓGICA Y DE INNOVACIÓN",
     "source": "Ayuntamiento del Real Sitio y Villa de Aranjuez",
@@ -4438,6 +4445,13 @@
     "source": "Universidad Rey Juan Carlos",
     "date": "2026-06-17T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNOGRuUEY3T1V4UFNheldMU0IzZmEweHBIa0hoY0ZTME9RSTY1T09weWpqWWxVR2dQYUdVcHU3dEREalFCWWdYcERPaFNocm1iYWpCZFNlLTVrN2RoemdobEp4cU5maG90NF80TTF5bjZRUTdEZGFoeGpoZzlfMlJXekduY1RScXZsbW00ZExkWTNMOV9scUVCbXNUMlFDQnl0ZER2dzh1WGFTSEc1blFCNllVanpkVnlSWEZWekxnMjFnNXhUZjNnUEZmYmlUa2h1eUo5akg1ZnZoT3BDczFXbkpQVmpCa05LeTMtT3pTTmZIU3BSaWw5bkZnZlIzLVlTaXE5ZjNlZ29TbkUxNEZuSHl0Z0hJQnlLamVB?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra pionera en Cirugía Robótica",
+    "source": "El Independiente",
+    "date": "2026-05-14T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0VvTkJucmlYWjFDelFqLTJ4Zk10VG1maGFkbG1VbXExXzNHZ3RrcUVQMXVHQnlXeFFpb2tzY0hhOTBxTXRSeV9NOF9UVlJGRF9PTEtOYVlnQndhX0owcGJSVmxkUGsxYmZIZDBiM01CRFJYSHB0dEhrZEozblhzREZqZGtTWkd5aHJEMHoxeE9PQzRXRXlTLWlRNkVJS2NGNXJKRHp1NkZaQW5iSnFwRm5Db2J5X2szWGlHNUNfUWlydW5RcWx6NUkwZ01jOWVwenFpeDJEMlPSAd4BQVVfeXFMUDVUQ0pKVXdsY1QxZTQ0c3M5eUU2NlNwWUkwaEtlSnlLeXVLR1phUUd2M0V3RjJKREg5VTRKSGZNRDZ1bDR4dEgzYXd1cDU0RTAxSmNkblgzdzg0QWRKSWFQNFYxU1llWmFLazl6c1VXcFYzOEFkdGMwMGJGWFFaWXlBT0MtdDQ2MU1IQlhNaHRUeTEyQXpmZjNnSEtFc1htRV9zYlp1UTlCbUJaWmpSQ3FZR2YwVXF2Y3I2VUxHVm83QWg1LUhNZThOZ1VyXzhVQ1h6aGxxOVl1UEdOam1n?oc=5"
    }
   ],
   "uah": [
