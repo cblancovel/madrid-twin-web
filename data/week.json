@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:31:47.757Z",
+ "generated": "2026-12-16T03:20:39.085Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -10,13 +10,6 @@
     "source": "Espacio Diario",
     "date": "2026-12-15T11:02:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMk5mOEFGM2MxenA2eXVsVWtfYWtyWkx1NlpqS19RS09ySDhicDQ2LVV3TlNZLW5vQWVXZkRXVGMtSXdEb3A4RW1pS2RGWmNFeV9lTERLLXFndnVhSENPb0JjbDhaM2Fla29Id2dXVUlqWjFoQXJIM0JqRDB5RVB5cUozZUU4OGdRWVRESXR6R01NSlIxaFhoRjQ3VEZsRzJORjY3OVR4TURtQVNzeFFGc1I5Yl9GNEZKUDJ0cjVqN0ZJeF8zVF9VN1BR?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "ensayo",
@@ -31,6 +24,13 @@
     "source": "ClinicalTrials.gov · NCT05457283 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05457283"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "publicacion",
@@ -182,13 +182,6 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0tWcW1QS1J0aDRkaUR4eFQxdkRlRGI5bFVKc1FkRjhjeHFUZmVpTVJFTUpRMHpISEZrdDlhMThkVTZpX3R0ZDd5NXBqTW5XTGZpM0N4NEk3a3hJeVVEUU40c3pzeXU5bDNFUGI0NXNGUnhXaXdwekoxMFBLSWtCVDA5RWJfbl95b2hHOElsUEM5WGxCZW84aFpOZ1dXQ0huYkwwV2x4NnQ1TGpFNXBJNHhfODJuZy1zZF9EZVZNdktjd05WXzktSk5SejE5OThwVnRSM0FZZkVNdw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
-   },
-   {
     "kind": "ensayo",
     "title": "DiamondTemp Global Registry",
     "source": "ClinicalTrials.gov · NCT04735016 · active not recruiting",
@@ -201,6 +194,13 @@
     "source": "ClinicalTrials.gov · NCT06598306 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06598306"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -355,6 +355,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Ricardo Díez Valle mejor médico de Neurocirugía en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:16:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BV19UTXpDWTB1S3d4TGktQ01JTUg3VkZpQXBnNHppc29HSzVRSU1Nd1RfWFRzLVBWTDFWTk1WeWRsaTREQ0lyVE9zRHdSVHN6aElEblRmbko0eXYyTW04dExZNzlYRGtyaDlEaUt4NXlXMkNvYVMw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Madrid une startups sanitarias y hospitales en Ramón y Cajal",
     "source": "El Ecosistema Startup",
     "date": "2026-12-15T17:25:14.000Z",
@@ -450,13 +457,6 @@
     "source": "J Intensive Care Med",
     "date": "2026-12-13",
     "url": "https://doi.org/10.1177/08850666261498146"
-   },
-   {
-    "kind": "noticia",
-    "title": "Del diagnóstico molecular a los resultados en salud: el reto del gobierno del dato",
-    "source": "Diariofarma",
-    "date": "2026-12-12T11:31:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalMwcnhZeV9QZG90SUJjU0s4STM1ZVMtb1VGdXhPd3pDXzA0RG84cnVPTUd0ajh5dnM3V0VTMW5FTklTbEhsbDVtSV9CWjJCeElTbWFjVTNsYzRQMWJxZWlzZHpDdnFmTUE0cDB3ZXBzZzA4OFMwbThMZG43QjR2VV9vMTJ6TmEwdXJtUnVKeGhyT3ItTFdSR1d4SzIxQUc4eUZJZVlTVW1pMVZCZU1lUG9ncWtWS2c?oc=5"
    }
   ],
   "clinico": [
@@ -575,6 +575,27 @@
   ],
   "fjd": [
    {
+    "kind": "innovacion",
+    "title": "Emilio Calvo Crespo mejor médico de Cirugía Ortopédica y Traumatología en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rcTN5WXJTRkNWckppRDAycDZGRm5pU01uQjIwZlk0QW1Rb3BMdDFsbndfa0t6X3I5bE5vck1yUXhhZXM4aEZ6VzBpZFBCNTJiLWg4MmU1a0g0ZVhIMVhkZEhhMmxCU0ZPUWdXM1JsS2FBeFR6OGRMaQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Ricardo Díez Valle mejor médico de Neurocirugía en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:16:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BV19UTXpDWTB1S3d4TGktQ01JTUg3VkZpQXBnNHppc29HSzVRSU1Nd1RfWFRzLVBWTDFWTk1WeWRsaTREQ0lyVE9zRHdSVHN6aElEblRmbko0eXYyTW04dExZNzlYRGtyaDlEaUt4NXlXMkNvYVMw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Damián García Olmo mejor médico de Cirugía General y Aparato Digestivo en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:15:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NdUhfbWRDb01LT0tPVnJHaUJRQ20xclhRWldsa1EwUXpnNm9rWnp0NHJpUmVPUGxsSXBWV1BMSkhTS19lM2ZEWUtTTXlZdXNKajduSkZaWm5RRkFBN19SMHpvc3lfSXkzMXE2ZUowTFhFS25tMGtJ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La Fundación Jiménez Díaz busca mejorar la atención nutricional de pacientes mayores con cáncer",
     "source": "ConSalud",
@@ -664,27 +685,6 @@
     "source": "ClinicalTrials.gov · NCT05623020 · recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT05623020"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Evaluate the Safety and Efficacy of MK-3120 in Participants With Advanced Solid Tumors (MK-3120-002)",
-    "source": "ClinicalTrials.gov · NCT06818643 · active not recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT06818643"
-   },
-   {
-    "kind": "noticia",
-    "title": "Fundación Jiménez Díaz renueva la acreditación Joint Commission International y consolida su excelencia en seguridad del paciente",
-    "source": "Comunicae",
-    "date": "2026-12-10T11:30:18.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVI4TnhtcE5qcEdkSkJMejQwZV92ZUYwaDZncEtsSE1QRU5DTnNMM0RNb2trYl9XUEllMGlhMVBWQ2NvRXM5UHVYb0kzSTgyMm0zbEtteXNiaEpTYkxkdU9GckJqZkwxbU5jY2pUS3RnZHJDNFBHQVV0QWdRRjdrUFpBNDJqN0h2RVBv?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Universitario Fundación Jiménez Díaz refuerza la detección precoz del cáncer de próstata, que afectará a uno de cada ocho hombres",
-    "source": "Quirónsalud",
-    "date": "2026-12-10T09:57:32.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjMxaVRiSzdtTTU1cE1XWUdPOGw1MTVueExKVnBOMG0yZldZWGR4WkZMZ0tmby1rbnljeXJNdlJFOGVtVlRnNlNVdlVnbE1VR0tpQUlYN0VxWlk1Y08yTkN1TlVXVlYxRzVueHYtQVN4RkNEYmR3WFhfc3EwTHlid1UwN2tmckJyQUc2SHZGejhRcWktSWRHNUhidDEyQkhRcE94dFZjWEp1dFo4Qm5qOVJGVDQ?oc=5"
    }
   ],
   "phierro": [
@@ -916,6 +916,13 @@
    }
   ],
   "getafe": [
+   {
+    "kind": "noticia",
+    "title": "Ivon Yamileth Rivera Deras mejor médico de Geriatría en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:16:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZXZSYk5yRlBfNnRYQkpRZnYtd3dVRXlNQzhkekRiRW9abnR2QXI1NFRyd3JaZlRoTm5IZzMwOFBxTUttb2ZXTjZtUm9yR1RvQVRuMEctY2ZIbmtCZldPc1hsZ2lFcGk4UEM3ZE8xbmkzRlBrTUtiVFpjZnpjTDA1Tkp3?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Más Madrid registra 41 enmiendas a los presupuestos de Ayuso para Getafe",
@@ -1701,6 +1708,13 @@
   "vithas": [
    {
     "kind": "noticia",
+    "title": "Ivon Yamileth Rivera Deras mejor médico de Geriatría en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:16:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZXZSYk5yRlBfNnRYQkpRZnYtd3dVRXlNQzhkekRiRW9abnR2QXI1NFRyd3JaZlRoTm5IZzMwOFBxTUttb2ZXTjZtUm9yR1RvQVRuMEctY2ZIbmtCZldPc1hsZ2lFcGk4UEM3ZE8xbmkzRlBrTUtiVFpjZnpjTDA1Tkp3?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La nueva Unidad de Rehabilitación y Medicina Regenerativa de Vithas Vigo atiende ya a más de 300 pacientes al día",
     "source": "Vithas",
     "date": "2026-12-15T14:51:48.000Z",
@@ -1803,13 +1817,6 @@
     "source": "Clin Transl Oncol",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1007/s12094-026-04592-2"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Compare Different Doses of Tifeglipron (RO7795081) With Placebo or Semaglutide in People With Type 2 Diabetes",
-    "source": "ClinicalTrials.gov · NCT07112872 · recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT07112872"
    }
   ],
   "pfizer": [
@@ -3972,6 +3979,20 @@
   ],
   "uam": [
    {
+    "kind": "innovacion",
+    "title": "Emilio Calvo Crespo mejor médico de Cirugía Ortopédica y Traumatología en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rcTN5WXJTRkNWckppRDAycDZGRm5pU01uQjIwZlk0QW1Rb3BMdDFsbndfa0t6X3I5bE5vck1yUXhhZXM4aEZ6VzBpZFBCNTJiLWg4MmU1a0g0ZVhIMVhkZEhhMmxCU0ZPUWdXM1JsS2FBeFR6OGRMaQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Julio Acero Sanz mejor médico de Cirugía Oral y Maxilofacial en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:16:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DX1NQSmtYc2J4b2hHUWtLSkVpQ3k4WERieTVUZHVoS09lRUZDclRrMjF0MGw2TjJ6ZnlJR2pEYVJZXzhfUGpYN3pldXJhWXRKXzAtQzVYTGpkQ25Kbk9Fb3QxSnRoemRHaEJZWnh6dEZDTFFX?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El ISCIII y Farmaindustria analizan marcos de colaboración con IMPaCT para la I+D en salud",
     "source": "Diariofarma",
@@ -4068,20 +4089,6 @@
     "source": "diariogallego.es",
     "date": "2026-12-11T12:04:41.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT0ZwR05ReW5VaDF0cWdSXzlkNk9Xdnd1NFJqMG1Vdk5BNExTbU9sazlheXhabDNxczlmemdmbU5hSlVfR3ViaWxSSGdkejVXM1ZGMjBIcDVUdFhVejFPMXk2TFVFRVJndEg5YmRHX1ZabXBYOVRycTA0WWN1S3ZYMEJ0YUY0MDJyUS1rbkx1RzQ3enQyWU5icGFuNVI3bVBLQk5iVkcyMEVWZVJ1RzIxU2RhdUhnNGxBekwyWUdDNlhlbGptMWpPQkdrbWZINTJlUUhGbXltQ2lXY2NURG5Xa3hKaTlmTElmbG5RVW8zQjJ1UQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Paula Delgado De Santos, la investigadora de Telefónica que enseña al móvil a reconocerte por cómo te mueves",
-    "source": "Blogthinkbig.com",
-    "date": "2026-12-11T08:44:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDRyVEFsM05Dc2o3SXZ4dzRFSnBYUGtsOXRPTjEtY0hWWjI5NEJlaGJuZnVQTTl6WXBlZC13ZDU1NW54TnA4bWpLS09EVWlFZ3FKNVM0d0lmMHZQUlV3d3pIZnZnLXh4ZXROcjlIUWlSamVsdHU4NnkteGFpbGFNcHptS3hHSlMxLXYxVnJZSTUwaS0tRFVBRS1mREYzWUFra3BFQTdCQlNPVUZ2U2JYbjBocWNvLTdKTHp5Q3pFQ0lZMGd2Qld0U2MxNFQ?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Conclusions from the update in Paediatric Intensive Care series: Doing things differently for patients who are different.",
-    "source": "Med Intensiva (Engl Ed)",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.1016/j.medine.2026.502660"
    }
   ],
   "upm": [
@@ -4391,18 +4398,18 @@
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Conferencia del Almirante Kawakami en la Universidad Rey Juan Carlos",
-    "source": "Universidad Rey Juan Carlos",
-    "date": "2026-11-21T14:16:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVpwbi0xR1RVWk82YmpCSkhfTHJ3Z0hBSnRIVF9fRWlVYjFzdWc1UjNtcm1PR1RYQ0dlSEJmSXZfeTRDX3k4YnlJdDdnV2F4cGUwakdLX2l6Q3BGRkRYWGNnZ0VBMXhYXzJ4ODk4N3hYWGdEcDdMNWR6ZjRQRnllLUgzRF9Qa3YwZHZReFFZTGNseGl0b2YtOUhMZHN6X01aWV9pZ1pVbnJpeFliM1lYOTh5LUpqZGlEdVVNa3JwdGd5UXhSaEFSYg?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "FlixOlé y la Universidad Rey Juan Carlos anuncian los ganadores de los 5º Premios a la Investigación del Cine Español",
     "source": "Audiovisual451",
     "date": "2026-11-13T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Universitario Rey Juan Carlos, reconocido con el Premio Best in Class 2026 en “Esterilización y Reprocesamiento”",
+    "source": "Quirónsalud",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4664,6 +4671,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Federico Rojo Todo mejor médico de Anatomía Patológica en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JekRuZDVNMDVHWWZTY1YzMUdJRHdCQmhUWXFfWUdaZGdESTZ4VXA1dG1XWkNDOUpxQ0ZzOWdyTm1tN2MtODJyTTdWQVlFQTVZbXdHUzRnLVBXQjJ1NVdIcXZnN0k0TmZyZ3VaX2JRMWh4Y2V3N2NZ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Mejores médicos 2026 de la especialidad Medicina intensiva",
     "source": "El Mundo",
     "date": "2026-12-16T01:15:06.000Z",
@@ -4759,13 +4773,6 @@
     "source": "El Mundo",
     "date": "2026-12-13T12:56:15.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMWVjd3ZCUmhzMFE1MVZOdURWTU45bDFUbTFtSVJoUXBXdnN4YzdKeFNhNmlDZ2RoVGVCcmMyMFBsOWRkSTlzcENsVzVXSmExZzd3V2pOdkRWanpiXzc0WlBDakloSmFtWWxKczFzOGFUckhNV0p5ctIBeEFVX3lxTE1PQ2RNeWFvMFZUTDZUY3VyZVl0c2Rab0VOb2F5blZZc2FBa2I0RmFScWRjZjBuVHlCX3lEazI1WnFvU2FIeWRLemIydEpDb0xVd1lDNWF2QW5maXNCOVk0WEk0Um00bFd4VS0yTk5IaHR0S1p4YXlHVA?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El cóctel de fármacos que lleva a urgencias a jóvenes para mantener erecciones eternas sin importar los riesgos",
-    "source": "El Mundo",
-    "date": "2026-12-13T00:38:49.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ic1E1LVBjY0RhWWhUTkhJeGRtTWNUWG1GSURGSHNnb0g4V0o2aS1JQzRUaTJpUUg4aFQ1eXlDb09RQ1VfQjl4V1RLLWUtamhVT2hoaXIycGMwZUQya0NkSlZ0am9UWGJGNjU5emVFXzVQbGJvWVlWWNIBeEFVX3lxTE0tRzJrcmcxQkpkMVhHRjI3clh4b0Z0VHpHdTlrT3RpZzhqcFFab1liTDZtbWJxc2VTY2tyeEdkVmszNHEyWGp3TjEyOEJvTGN3enVsSXVfYm02UVJkQTJrMVdiVE5oRFJPLWpYcmZ6RzIzLWtPLXBZXw?oc=5"
    }
   ],
   "abc": [
@@ -4795,7 +4802,7 @@
     "title": "¿Qué ocurre en la piel cuando envejecemos? El Dr. Francisco Gómez Bravo desmonta los mitos del lifting facial",
     "source": "ABC",
     "date": "2026-12-15T15:33:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb0xhTWJNbXlGTVAyajZyZXVCX2lESnBsdHI5WTB6dHhqYng3WUE2ZGVyR0pfNEY0LXBuRGltZXl4d1ZBcDFLUkd4dXAzc3JUM0pJTkNEeVk5NWZCRXplVmtLcVF1ZWktYUtmdGFmMmN6REo4ZktGMGxGUTJ1eTBkRHZBTTZSX1JXODV5cDVHWHZWZjhRY2Q1ZWhfWVV4NVBuZ3JtbkVwSmhGc3V4QzhuLVljRGd0eGVsdjBMZEdIVU9SSXNiRXFwOXJVZFA4OU02eXAzVkw0YTBBUnM2TUZDOEJPaHFYZzhjcDR3VERVUl84ZGFTUWRzVkVBY21HR2ZtT2tIRkNncw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNVzNrbzRRWkFqZEVhd1IyY0Q4dG12M2dlNnI2Nno4ajloN1FlMkRJZHNlS3VBeFZLd0daTm0tV0RVbnp2Y3N1TDBIclAxWk9NaGhtYmozbTM4bFpSX0FWR1ZOajRPRkIxdG9VMWVNTzk1X3pUOG9OUy1vSk9QMnZ6MnRJblZacUNuT3VNRXlxcU13eDhVN250dHR4ekVrWE5tUk1QeTd4U1JnQ0ROOFBZT3JlemZDQnF5ZlVTVm13VkgxQWVVT3BRdC1NdFYxOHVtdWhvcXM1bDF5VXZMbEdTR0Z6M2ptczl5ZFV1My1xbnRNb1UtSjM2cTZCdU1oQ0hVU2tkbXJ1V3F5VC1oVmhsS1NqY091ZTUtal96QjJZRHVOS2cxc0NnQ2FrSUR0eHFTcW1YZTRpX3VYVU8xbTdrXzd4d3dsOFYzQXZ6ZzBSV0tnZ0t4T2hTS2xhTQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5162,6 +5169,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Dermatología integrativa: nuevas estrategias para la longevidad de la piel y el cabello",
+    "source": "Diario Médico",
+    "date": "2026-12-09T19:10:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVURFYUh5NzN0NjFqOW5vRmZ2dDFXdjhIOU5HTHFoMjNia3BjUFByOXNLaVVEYWQyRFg1cm82czB4LU51VlpwcjJlWkF6eFhmakZqNEdDOXYyTFQ3RVhnVjFTdVpReTNLcHFCWUFiVU1QWF9vSXBQYlpzVEdQVWtabXNJdDNmSXFfUHEzbGRQaHlkX0tqUDRCZ3pCeWVvR0pSYXVDbkhSWWtpdG45blJv?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Las apariencias engañan… (XXX)",
     "source": "Diario Médico",
     "date": "2026-12-09T07:32:00.000Z",
@@ -5170,6 +5184,30 @@
   ]
  },
  "prensa": [
+  {
+   "kind": "noticia",
+   "title": "supuestos Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-15T23:10:23.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BekxCNWJ5ZnRUSGt5LXJrMkFsM0VrZmR5dFpfdnlNZU9kRVBTVkNfVWVqeXdXenAxdk40R3ZXRFhZdlJJWno3UnYxaldrdlN2?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Wolbachia Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-15T23:06:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55b3RUMEtlc29vU0o2MXZnQXFUN1JZVVRaRDk1U1BuQTJSNmU4bkFFbE13dENOS2lVRnd6Skk5ZWMxNzdBdF9DTkRNdFlGdlJs?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Anito-cel muestra una supervivencia libre de progresión del 69% en mieloma múltiple",
+   "source": "iSanidad",
+   "date": "2026-12-15T19:30:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVh0MTc3QTJheG9QelZiWlB4NENyTzNsd0RnVTFxNWlmcHlaSEp2b0NabURlOWdSampQU3Jhd01RX2YzME1INmstRVdIRlR2Q3dnQmJaUDNtb1ptUmdoOWFDVnU2MDBGRElmdTdoNHU5VUJFMzE4QTkxSFBYZmhyZlNJaExTTHBoUzN3VnMzWQ?oc=5",
+   "outlet": "iSanidad"
+  },
   {
    "kind": "noticia",
    "title": "Dientes impresos en 3D y evaluación digital para medir la destreza clínica de los futuros odontólogos",
@@ -5209,22 +5247,6 @@
    "date": "2026-12-15T16:10:05.000Z",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPX2huUjZucjRJeVJzcERBcUxHM2JpUHI2NUl0RTlGbUZuMl9kMTNRRDN4cmR2QjMtSkl4aml4T3VrMnpyaFU3WjUxdks2TTJ6Sml5NlVBTTFaMk5fTVVmQXFTYkQ5M0RRVTBTN1VYNmt4bWNjREpuNnRDVEJUVVhBQ1l6aVNuYTRVa1FmcDBFcVlTQVZ4NEFMS2ViSjRkRmF5VGhRT25pcWxyUlc3bm9DYWwwY011WVc4YkxtclphdU1EQVJZc1Q4RWFMSV8wUGtONU40ejZRZkdQWVJRb3p3cnQ4RGs3TjZMNXFIXzUtNGhNWkRsTHdGeXZRTjlOWmxqbXZIRC1LdkxVMVXSAZACQVVfeXFMUG5MenFPRjU0R1RTemllWG03VlNDekJfdHJhQnU5QjZqWVJhZ252ZHI2ZjZZNmRkbEpxeW9pZ29yWTRGeUpjN1Nuek42UkdnYWoxT09qWXdKeEpxX2xWVFc3MThuU3FXelBiYXRrNGY5UzhNSVZqME9uVDFTcXd5UE1UQlZWYkltV3V4bzJiN0NrOXduSEM3ZWswb0Y4b2M5ZW5TU2ZqSThNMUV3c01FY3ZzeTR0Y2pSUnNjbmpWeFF4Q0FqdXozME5BUE1pWVI0Sks5ekNRTmszWkxqMnRRcDFzYzJGMzhPanZzYVJXdlhtemVzOUdteGtraTNlSFpodUVaUW1icUUwcFFlSVB5MF8?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "supuestos Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-15T15:54:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BekxCNWJ5ZnRUSGt5LXJrMkFsM0VrZmR5dFpfdnlNZU9kRVBTVkNfVWVqeXdXenAxdk40R3ZXRFhZdlJJWno3UnYxaldrdlN2?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La prueba de acceso extraordinario a Medicina de Urgencias: así fueron los exámenes y sus resultados",
-   "source": "Gaceta Médica",
-   "date": "2026-12-15T15:54:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVBIQnRJcnhwWG9URE9KUEo2MDV1YWVXQ3FHTk45TlU0M0J3VC1HZl9mQzdkNDYxR1YtazlKMjluZl9hTDJNNzE0OUxBQWtPa1B5SXppQ0M3eURrbWVzQkx3dUEzYnhBdnlxdDBzbjVHTHYzNklCLUFtaHo0QjNpSm52akwxRjlUQV9XYXZiUVh4YWU5WF83MVU2WG45RHZxdHRySHNB?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -5299,14 +5321,6 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "noticia",
-   "title": "UCI, quirófanos y pacientes electrodependientes: cómo deben actuar los hospitales ante un nuevo apagón",
-   "source": "Gaceta Médica",
-   "date": "2026-12-15T09:58:52.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkFJRXM0Zl9qR2RFUzk1b0MxRXlUVjJmc1J2NTZqNUpFV2g3OGhvWUQyTU5xcmZUNHpPd2dYLW9NaEU1NGpINTBub190Sjc2blhmdU9WR3ZESWRTaGxFazcwR0hMamh3R1VwNkRuMzhWRlRKeGVYbUxlcWo0N2FTS2taWjg2R0twU1E?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "La presencia de H. pylori en tumores gástricos se asocia con una menor respuesta a la inmunoterapia",
    "source": "Gaceta Médica",
@@ -5315,12 +5329,12 @@
    "outlet": "Gaceta Médica"
   },
   {
-   "kind": "innovacion",
-   "title": "El XXIII Congreso de Secib impulsa la colaboración universitaria y aborda los últimos avances en cirugía bucal e implantología",
-   "source": "iSanidad",
-   "date": "2026-12-14T19:26:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPck1wTUJVOWNESktIcVhaU1A0bXZKd2VFVFdtTVFJa2RjZmtiX0tZY293azAxQjdIZkhMdk9DR2I0MWpRVDZPQ0pWZWl6WW14Z1J5NF83WXFNUktNTTlNU19NVmR0cU1Qb0hIeEdQOW9JSFVXeGlzckF4VXNkSm1vaXF3YUN0clhwblBIRWptcTI0ODBkanRwYUZFZHJkcjN4Wmw1R3JMRHh3WTZnUWJ1eklyOWlaN2d3ZW5HZFdSbFk2cjN3NWFMYm9WanVkbklMTmJpNlNZUUY3TjAzT3d1QjBXNG9qY2hoaURv?oc=5",
-   "outlet": "iSanidad"
+   "kind": "noticia",
+   "title": "Prótesis mitral percutánea Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-14T21:32:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50emkzOElXY2hsb1RDbFp4cWxEbzU4VGJWY3NNVzlyYTh5UkdWUGJkbkpCN0FDSmlEdnRFRl9HNElqOHdzNklFWkowaXJGV2JORUMxaWJJUjZLSUNEZDYtZkZSSVZVWWc?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -5353,6 +5367,14 @@
    "date": "2026-12-14T18:23:30.000Z",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa0tJd2ZraEVKUWd2cmNWWFpIcFo2N2tPWC1XYWotci1vVllIU0kxWGRxbnFlcWUwdjluQ2xzRE4tNjNfRWFvS1BtN2xaSHlnNXE0R2NFYWhSTWlvUnNISWZuNWRab3MwMmZXWVJ5WFVMYWZQaXl3UmxldHd4NDN1emk5ajZmU2FtSTZrRjRFaWVXYXJyalhGTFhaMGoySlpPWWU4U2RfNEVjQzZTZGRGRlJHVEQ1dUdzYXlJbTlBTHdqa3NyMkl3S3FGNW5pbjVEVUZMcHhwNEVuQ041SndsNHlITEFDTHlRczJRZFROamc?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "multas Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-14T17:15:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mVkdSckZPQVVjV05XdVU0TzgyMnk4MlN2QzNpNTZWMHVkOWtnbGd5WE4zZTRRXzYwWEx3ekxYV0JiOHRvMWloa01OZnc?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -5400,14 +5422,6 @@
    "source": "consalud.es",
    "date": "2026-12-14T13:08:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeG0yUzdlc0F4X01NOXMzcDRoT080Z2pUZnZjUG1VcW4wcGgtU2FBZGxIbXZUNTFiZUlsREF1U191YW1VWURjWVZHTnE2SHhxX3NvV2tqVk9IOWpGaU1ncWFKQmxlVWJPc1hHdzFUcmJXX09GcnN2MFFabGp6QkRjZ3Y5ZXg?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "MIR 2027: cuatro horas y media para decidir el futuro profesional de miles de médicos",
-   "source": "ConSalud",
-   "date": "2026-12-14T11:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0VFV3VGMTBXSVFUZno4N1pxRnQ1WFUtdUs2enh1Q2tKT1NobEU4TE5KQ1cxOHBkdWFFNGM0ZWo0RnhHMFl3LTlkNmxIc0hGM1BTQ0pnNVNVQjVKcmNZaXVUcWEtbl84VW5PSGJ1SlJUajM3ZTRxSUtCZS1vTU5ZdENBN1lyUQ?oc=5",
    "outlet": "ConSalud"
   }
  ]
