@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:20:39.085Z",
+ "generated": "2026-12-16T04:09:24.999Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -10,6 +10,13 @@
     "source": "Espacio Diario",
     "date": "2026-12-15T11:02:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMk5mOEFGM2MxenA2eXVsVWtfYWtyWkx1NlpqS19RS09ySDhicDQ2LVV3TlNZLW5vQWVXZkRXVGMtSXdEb3A4RW1pS2RGWmNFeV9lTERLLXFndnVhSENPb0JjbDhaM2Fla29Id2dXVUlqWjFoQXJIM0JqRDB5RVB5cUozZUU4OGdRWVRESXR6R01NSlIxaFhoRjQ3VEZsRzJORjY3OVR4TURtQVNzeFFGc1I5Yl9GNEZKUDJ0cjVqN0ZJeF8zVF9VN1BR?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "ensayo",
@@ -24,13 +31,6 @@
     "source": "ClinicalTrials.gov · NCT05457283 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05457283"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "publicacion",
@@ -182,6 +182,13 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0tWcW1QS1J0aDRkaUR4eFQxdkRlRGI5bFVKc1FkRjhjeHFUZmVpTVJFTUpRMHpISEZrdDlhMThkVTZpX3R0ZDd5NXBqTW5XTGZpM0N4NEk3a3hJeVVEUU40c3pzeXU5bDNFUGI0NXNGUnhXaXdwekoxMFBLSWtCVDA5RWJfbl95b2hHOElsUEM5WGxCZW84aFpOZ1dXQ0huYkwwV2x4NnQ1TGpFNXBJNHhfODJuZy1zZF9EZVZNdktjd05WXzktSk5SejE5OThwVnRSM0FZZkVNdw?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
+   },
+   {
     "kind": "ensayo",
     "title": "DiamondTemp Global Registry",
     "source": "ClinicalTrials.gov · NCT04735016 · active not recruiting",
@@ -194,13 +201,6 @@
     "source": "ClinicalTrials.gov · NCT06598306 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06598306"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -233,6 +233,13 @@
   ],
   "gmaranon": [
    {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
@@ -245,13 +252,6 @@
     "source": "ClinicalTrials.gov · NCT07418099 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT07418099"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -817,6 +817,13 @@
     "url": "https://clinicaltrials.gov/study/NCT07668388"
    },
    {
+    "kind": "noticia",
+    "title": "Hospitales Madrileños Compiten por el Prestigioso X Premio Estrella Princesa",
+    "source": "Noticias.madrid",
+    "date": "2026-12-14T02:15:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1I4SmJ0OU9KMjFMNnQ4YzZoZTZGTmRLa1htOXdxeVBBOWR4bGVDQXgzVkNnZnphRzVxdGpkMl9fQzQ5RlFtLWtFeVhlSTFRMm9hVmRlcXRWN2QyWUhnZnF6ZFBlYzk4d3BIejZWSnc0cXA2aGJ2UHFsVll4Mk5ud1pYSVRiTkpDenhJM1ZtYk9TOFdtV2t0azhmd08xNE42UWh3?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Ibrutinib Monotherapy Versus Fixed-duration Venetoclax Plus Obinutuzumab Versus Fixed-duration Ibrutinib Plus Venetoclax in Patients With Previously Untreated Chronic Lymphocytic Leukaemia (CLL)",
     "source": "ClinicalTrials.gov · NCT04608318 · active not recruiting",
@@ -906,13 +913,6 @@
     "source": "Redacción Médica",
     "date": "2026-12-10T11:28:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaHZrUWt0VjNLNGdQYmdwWllzWmljX3o4dzlkRlRHVThyVnE0NmxZVWtSeFdfelRpR2hSYmFXakthSlRlQjZJY2FNaFpEdDJ2RXBUVFAxMlozM19QMnFrTWVlTldRMkFZVkp4dE8wQy1Vbkt2TXJ5bnEyTGhqTUlSZE5LQnp1cE1wbUFJaTAtSDRoLVhKWjQyQ21Qel8zTGZ0NFdWTDVQYWVJc3loUGplTVl3S0d1a255LWZDU09qTXhWUmVFTXRPZUFTSWNvTEVXZjV3R29XUGREVWVWeU02YURKZC03aTM1a0F5Skd6ZnllbXVQMVJmMdIB-AFBVV95cUxQaHZrUWt0VjNLNGdQYmdwWllzWmljX3o4dzlkRlRHVThyVnE0NmxZVWtSeFdfelRpR2hSYmFXakthSlRlQjZJY2FNaFpEdDJ2RXBUVFAxMlozM19QMnFrTWVlTldRMkFZVkp4dE8wQy1Vbkt2TXJ5bnEyTGhqTUlSZE5LQnp1cE1wbUFJaTAtSDRoLVhKWjQyQ21Qel8zTGZ0NFdWTDVQYWVJc3loUGplTVl3S0d1a255LWZDU09qTXhWUmVFTXRPZUFTSWNvTEVXZjV3R29XUGREVWVWeU02YURKZC03aTM1a0F5Skd6ZnllbXVQMVJmMQ?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Altered Skeletal Muscle Composition and Intermuscular Adipose Tissue in Adults With Type 1 Diabetes and Obesity: A CT-Based Study.",
-    "source": "Diabetes Obes Metab",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1111/dom.71644"
    }
   ],
   "getafe": [
@@ -2807,18 +2807,18 @@
   ],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -3510,15 +3510,8 @@
     "kind": "noticia",
     "title": "La sanidad madrileña obtiene el reconocimiento al mejor proyecto autonómico de transformación digital",
     "source": "El Diario de Madrid",
-    "date": "2026-12-02T07:55:29.000Z",
+    "date": "2026-12-02T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Biblioteca Virtual de la Consejería de Sanidad",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3536,10 +3529,17 @@
    },
    {
     "kind": "noticia",
-    "title": "Hacia una sanidad madrileña más digital y moderna",
-    "source": "Madrid es Noticia",
-    "date": "2026-10-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUUF0SlRNcHFVdmFQRTc3SWdWUXB4blV3TlpSNVVGZHBFeHE5VFJfZG1TY1k2WlYtbFJMQmhMX3NBR29heTZWNFcyY2RBbnowUHhLNkpLOGVDUEtyWXl6SEFrajdRUTdPdGtpa3BKWnpyd00?oc=5"
+    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
+    "source": "Diario Público",
+    "date": "2026-11-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3564,10 +3564,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
-    "source": "Gaceta Médica",
-    "date": "2024-02-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
+    "title": "Sanidad madrileña premiada por proyectos de IA innovadores",
+    "source": "Madrid Actual",
+    "date": "2026-05-22T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNclppWU5FRFdtcmxIcC1naUJJWE03b1N6UFJidy1rbGtnTi1JM0pTMzI0eFBndV9yU3o5YzlWcXdLWWYtMUdUOHZxc1hRR29NenQ1dW83d2F6cjNldVc1WmM1bDhnRUZUbzVFbVRqMnVtUVlkVl90UWxneDdnMG96d2hLeWRvTW5MdVpTejEwdUlVRVlBWlR5ZVdVR1JfeWp5eGF0MXdjMTgtSEVrRTNVSkwxMmZIVjh6OXQyaER5ZjI4X294TDNsaTZGMUswaWNjVzNkVlNRSQ?oc=5"
    }
   ],
   "aemps": [
@@ -4802,7 +4802,7 @@
     "title": "¿Qué ocurre en la piel cuando envejecemos? El Dr. Francisco Gómez Bravo desmonta los mitos del lifting facial",
     "source": "ABC",
     "date": "2026-12-15T15:33:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNVzNrbzRRWkFqZEVhd1IyY0Q4dG12M2dlNnI2Nno4ajloN1FlMkRJZHNlS3VBeFZLd0daTm0tV0RVbnp2Y3N1TDBIclAxWk9NaGhtYmozbTM4bFpSX0FWR1ZOajRPRkIxdG9VMWVNTzk1X3pUOG9OUy1vSk9QMnZ6MnRJblZacUNuT3VNRXlxcU13eDhVN250dHR4ekVrWE5tUk1QeTd4U1JnQ0ROOFBZT3JlemZDQnF5ZlVTVm13VkgxQWVVT3BRdC1NdFYxOHVtdWhvcXM1bDF5VXZMbEdTR0Z6M2ptczl5ZFV1My1xbnRNb1UtSjM2cTZCdU1oQ0hVU2tkbXJ1V3F5VC1oVmhsS1NqY091ZTUtal96QjJZRHVOS2cxc0NnQ2FrSUR0eHFTcW1YZTRpX3VYVU8xbTdrXzd4d3dsOFYzQXZ6ZzBSV0tnZ0t4T2hTS2xhTQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb0xhTWJNbXlGTVAyajZyZXVCX2lESnBsdHI5WTB6dHhqYng3WUE2ZGVyR0pfNEY0LXBuRGltZXl4d1ZBcDFLUkd4dXAzc3JUM0pJTkNEeVk5NWZCRXplVmtLcVF1ZWktYUtmdGFmMmN6REo4ZktGMGxGUTJ1eTBkRHZBTTZSX1JXODV5cDVHWHZWZjhRY2Q1ZWhfWVV4NVBuZ3JtbkVwSmhGc3V4QzhuLVljRGd0eGVsdjBMZEdIVU9SSXNiRXFwOXJVZFA4OU02eXAzVkw0YTBBUnM2TUZDOEJPaHFYZzhjcDR3VERVUl84ZGFTUWRzVkVBY21HR2ZtT2tIRkNncw?oc=5"
    },
    {
     "kind": "noticia",
@@ -5306,6 +5306,14 @@
   },
   {
    "kind": "noticia",
+   "title": "España reduce su riesgo de muerte pese al envejecimiento, pero repunta la mortalidad infantil",
+   "source": "Redacción Médica",
+   "date": "2026-12-15T12:52:14.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZVp6RFFyWnFobVpmZzhQZWI2TzRNR3FVTTFaV1JYTUZ0OGc1dUVZZThxNzcwbFFDZkVQbVJ5QU1RZ1FwNGxXdzZNNWlpMGszNkkyMEFrSG50M0hiVFE5YmdpYk1tamZOWEp6dUFIX3F1QzZ6eFhBYU9LM3JpSkx2RW5wQWZOV29aY0ZnRTM1ZUlIY1I3MFUwbW9aRHpQaUZvcXdYanZkVWpNdTNxdV9NM1hlTzMzWTNzWllfb2VSTWJJdzRsX00wNzFXLXZSVm9zWjNLUXR1Zl9fUlBlVktTT0pUc1hsQkY3MFVUWG0tLWdVdV9Pb0R6QTNBcXJJSk9oUnhDVC1B0gGLAkFVX3lxTE5UaDZrRVhYMDhobC1MVWE3OVlpQ1NHXzdCdUpGTThnajdPZFVQQVhFeEhMYm9RcnJqN0FCMGhmaHJIV3VOdkt0MjFVVlhhbl9mM1dZYTNTWE0zZHdJNThCSXJ1M3FBQjRZU1BKMHBOdjBCcmhSanJveHp3NG5oQzdXQzdIczJvNHlIRjFSRlN1dExhZHJtZ05oMWR0ekhhVE1yZkhoM2NRY2JBb1paVzByUWM4cjFYR2tJYWtTZ05Ga0RKellBSjFEUUp5Y2I5MTV4WnlxdzBBS0pjeWF6bXBtU0hROWMyTWVieUI5V3NacE8wQVNYcWlRdm9hNFNyR3JxbVlpX3dSZWVrbw?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Los anticuerpos contra el ébola desarrollados hace más de una década mantienen su eficacia frente a la variante Bundibugyo",
    "source": "Gaceta Médica",
    "date": "2026-12-15T12:03:06.000Z",
@@ -5375,14 +5383,6 @@
    "date": "2026-12-14T17:15:48.000Z",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mVkdSckZPQVVjV05XdVU0TzgyMnk4MlN2QzNpNTZWMHVkOWtnbGd5WE4zZTRRXzYwWEx3ekxYV0JiOHRvMWloa01OZnc?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Muface de las Fuerzas Armadas ya tiene calendario para 'proteger' su sanidad en 2027",
-   "source": "Redacción Médica",
-   "date": "2026-12-14T17:13:16.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR0kwMS0xaEVSTFRzeWJlT1oxTWF6QkxVQWdsZ3FNc2EwX3lNRU1tN0RiYTVaNzlZM2xTa2lMT1NBYUxrbDUwdjZRSGJYcjZ2UDg2Vks3VUVkczNiNC16R284V3UwUVV2aDlZZnlqbmVScnNWU3VVd2Uyam5yYVRvdm1Ibk02b0VZWEhJV0pDS3dDd0lzZXF4XzY4cnZMRFlHRlVDV2U4Q1BjaGs4TEUyVlhRbGs4eUxUbWNKMlVVQlRvc3NOemFMbk1fUWhDNmdxVjVnWmJwT2hKeU4wSENHRnhkazhEZ9IB6wFBVV95cUxOVWRsc2s3TUJtN1p3bG5Eb1p5WDlKdjJQRkVoeV84UW02cnBaYzRUTmVaWUc4NjUxWTI0d19YRUVPM3dRRW5UTGJQSm1tc3ZfRHc3UGE3aERYOHBHRFZnN21KLWZCcGFYUGlQMHdvTHQ3bXBWLXdpSjR2ZXU5bjZRUUgwVHV5WTA2NEpjUUNrQlNkd3RyOFlzYzNpMDMzMXVtTnBZMGIwaHdhT0xMOWZPaVljOXFtalpKcnBkNmw2bmFoZUNWMnJzU2RYejdQRmJlV0Q1VXVNYkszR0k5YmxqRlJjak1GUzQxWGFZ?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
