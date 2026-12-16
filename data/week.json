@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:53:56.040Z",
+ "generated": "2026-12-16T01:32:13.788Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -175,13 +175,6 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0tWcW1QS1J0aDRkaUR4eFQxdkRlRGI5bFVKc1FkRjhjeHFUZmVpTVJFTUpRMHpISEZrdDlhMThkVTZpX3R0ZDd5NXBqTW5XTGZpM0N4NEk3a3hJeVVEUU40c3pzeXU5bDNFUGI0NXNGUnhXaXdwekoxMFBLSWtCVDA5RWJfbl95b2hHOElsUEM5WGxCZW84aFpOZ1dXQ0huYkwwV2x4NnQ1TGpFNXBJNHhfODJuZy1zZF9EZVZNdktjd05WXzktSk5SejE5OThwVnRSM0FZZkVNdw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
-   },
-   {
     "kind": "ensayo",
     "title": "DiamondTemp Global Registry",
     "source": "ClinicalTrials.gov · NCT04735016 · active not recruiting",
@@ -194,6 +187,13 @@
     "source": "ClinicalTrials.gov · NCT06598306 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06598306"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -232,6 +232,13 @@
    }
   ],
   "gmaranon": [
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
+   },
    {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
@@ -336,13 +343,6 @@
     "source": "ClinicalTrials.gov · NCT04821622 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT04821622"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Conclusions from the update in Paediatric Intensive Care series: Doing things differently for patients who are different.",
-    "source": "Med Intensiva (Engl Ed)",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.1016/j.medine.2026.502660"
    }
   ],
   "rycajal": [
@@ -461,6 +461,13 @@
   ],
   "clinico": [
    {
+    "kind": "noticia",
+    "title": "Especialistas del Hospital público Clínico San Carlos forman a médicos bolivianos en el diagnóstico y prevención de infecciones de transmisión sexual",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-15T10:46:33.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVkFDYjZqcGF3MkZxWFlRTDNPRmRVM3RVd3ZjN1lJVk1CNi1xZjBBM3d6YU5Cc1Q1a0Z5bzRaVklRdjMxeUJibmFTMEVBV29OV0ZZakdzbmJCbU1qOFVPYWpwbURiUGZWT3FfWGp3eTczbVVCLUNFRklGeUVvSEE0dHJVWHl1OGJXc3Vja0FVaDBtNVJZcC10UlhOMXU2Q2lTRExZT0lFek16MDBaNWhHUlVIM1pLOWJ3WkZGdXlPSDFfbWdsTDVPNGVlZTFtTmY5WVJ2QUItOHR6QWt4d05DRW9kUmY5RVRIOFFTZDlpaEI2RVU?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "SYNCHRONIZE®-HERA: A Study to Test Whether Survodutide Helps Women Who Are Living With Overweight or Obesity and Are Going Through or Have Finished Menopause, to Lose Weight",
     "source": "ClinicalTrials.gov · NCT07850050 · recruiting",
@@ -473,13 +480,6 @@
     "source": "ClinicalTrials.gov · NCT05633654 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05633654"
-   },
-   {
-    "kind": "noticia",
-    "title": "Especialistas del Hospital público Clínico San Carlos forman a médicos bolivianos en el diagnóstico y prevención de infecciones de transmisión sexual",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-14T13:35:13.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGp5SDdnM2YzNzRYY2h0VXk5TmtBSlRWcWE1YXl1WXRKZ1U1Tm5idmI3SDBFTGdGUHVVTzNTXy1INldZR1ZXbThtYUdhVEdUWTJRaUdvTDZaWDFnalNGUW1FSmJtdmJRN2xHWjlTb1JuQk5vQ3dlMWRVVm5nYmIyaXlfZzRKSE4xYzZKWkFfVmJHZ25Wb3ZYVWhBWWZ0a2NYUXhfd2FBUWR0dE5wS0ZndDNId0dZZS1sa0hpNUN4Y1U4dUpnQUQ0ZW9la1ZuVzc0VGU5RGlSWG1TWUtndklEQ1B6TnVTOGF0R295WVRaelhvY0V4Wkg4NlVtVk1JV3JvWHEtNG5kV0xqQQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -1175,6 +1175,13 @@
   ],
   "ileonor": [
    {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
+   },
+   {
     "kind": "ensayo",
     "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
     "source": "ClinicalTrials.gov · NCT06667700 · recruiting",
@@ -1814,13 +1821,6 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02eEg0S3FUcF9PaEliZTFBUFRBYWtYVE9ULUt0N01ZNG5ZU1FQZGxrSUg5YmQwZUZ0YTM4MVlLWHVIT3h3VGtYcEs2WmNIT2w2U1FoemI5OERlQ3I0a3BvNnN6Ri1vZnl1YnJ5UVlZaHhRSGJkMk5TZEVfRi1JZw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
-    "source": "N Engl J Med",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1056/nejmoa2613294"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
@@ -1829,10 +1829,10 @@
    },
    {
     "kind": "publicacion",
-    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
-    "source": "Cell",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1016/j.cell.2026.11.026"
+    "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+    "source": "N Engl J Med",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1056/nejmoa2613294"
    },
    {
     "kind": "ensayo",
@@ -1840,6 +1840,13 @@
     "source": "ClinicalTrials.gov · NCT04404283 · completed",
     "date": "2026-12-14",
     "url": "https://clinicaltrials.gov/study/NCT04404283"
+   },
+   {
+    "kind": "publicacion",
+    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
+    "source": "Cell",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1016/j.cell.2026.11.026"
    },
    {
     "kind": "noticia",
@@ -3500,13 +3507,6 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Biblioteca Virtual de la Consejería de Sanidad",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3519,6 +3519,13 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
+    "source": "Diario Público",
+    "date": "2026-11-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
    },
    {
     "kind": "noticia",
@@ -4291,18 +4298,18 @@
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid formarán a los futuros ingenieros en Tecnologías Cuánticas de España",
-    "source": "Atalayar",
-    "date": "2026-06-26T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
+    "kind": "noticia",
+    "title": "El plan de estudios de Ciencias Políticas que cursará la princesa Leonor en la Universidad Carlos III de Madrid: cuáles son sus asignaturas",
+    "source": "El HuffPost",
+    "date": "2026-04-27T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "La princesa Leonor estudiará Ciencias Políticas en la Universidad Carlos III de Madrid",
-    "source": "Estrella Digital",
-    "date": "2026-04-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTjdhYjE4VHZZVWRjajlyUVBBVE9kME5JTzdzMm9WQ190dTlVN2N4dGZiMlgzdmFXVHZJekk2dzltRnhyc04wYlQyWk5NUUI0RGVkMEk3ZmRpZ0Z2eFk3NnJsVjgxT05ZaFlhaEZUZ1IyX2ItTzhhX2lMcFVTVmYwQnFwdF9KRmNRZWlJY3NXX0h5U0o2UjJ6aEh2ZllBSVcwUEVpdmJHMWExaTVRS3BIQTU4UjBZYVppV1JjSlhWMjExcXRjbkd2Z1o5cGdHR0s0RHVnWWxQTDJfLVVwNGotUFIwcXliT19U0gHuAUFVX3lxTFBBd2huQ3BQSVRMV0NIcGpNNTlvekZEZVBnYW9wMTR6MG40a2QyMk1najZSVFlWYjZad1FSUjBaSzVPZzlDd1llRzJoOEkwd042RUpSRDJvWkZhUEVEdjVGSUQ3emUyN0FBQXIydWs2ekU0OFJnX0hoaUhFY0RnVVFTOUFLQ3NIZjZ1OUpvN09RMUJFNlBQdDJzbzVwQVVTWTJQNkl6NXU5V3MxVG9TcXhnS0R3Q3FSdEdSRFdNengwUVIxNjNVdXJlcWFwcmk1ajZBT245Nkw1WnZTUk9GMmhjNWRrXzZOTmtzbmVzT1E?oc=5"
+    "kind": "innovacion",
+    "title": "Indra Group y la Universidad Carlos III de Madrid crean una cátedra de investigación en tecnologías cuánticas, espaciales, radiofrecuencia y electromagnetismo",
+    "source": "Indra Group",
+    "date": "2026-02-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNLVNJYmM5dHFsb1EwTkh2RnZ5X2VKQlFmUVNsVnA2NFpTNEJ2VkZSMFdOWElZQUpqYWNDOW12blFubmF6b3g4SmxKYlpIa0JBS21QSng4STJDeUEwRHFsdUJvOGx0Z2g0UG0wSnZaaEYyTzVCMmh5MHM2Vnc0Ry1NbjhXcUh5aG1kVGh2S01JTjZjMDBOU3k4WGRJR1lPd3A3UDhCZER5d0t3ZmJPclF2NnlnVGVXWnlGakQ3TWlydlo3bzBrWVlsQ2I4Y3JzcmMwUFpXLUlIek1BN2FrakxjNEgtOWltR3dJY1dfeHZLWkw1MGZETUFSSUtZWWc5V3c4dlh3UVZTLWhpbmxWbGE3Q2xTcjFUNEIxWmdhWDFfRHo?oc=5"
    }
   ],
   "urjc": [
@@ -4384,18 +4391,18 @@
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Conferencia del Almirante Kawakami en la Universidad Rey Juan Carlos",
+    "source": "Universidad Rey Juan Carlos",
+    "date": "2026-11-21T14:16:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVpwbi0xR1RVWk82YmpCSkhfTHJ3Z0hBSnRIVF9fRWlVYjFzdWc1UjNtcm1PR1RYQ0dlSEJmSXZfeTRDX3k4YnlJdDdnV2F4cGUwakdLX2l6Q3BGRkRYWGNnZ0VBMXhYXzJ4ODk4N3hYWGdEcDdMNWR6ZjRQRnllLUgzRF9Qa3YwZHZReFFZTGNseGl0b2YtOUhMZHN6X01aWV9pZ1pVbnJpeFliM1lYOTh5LUpqZGlEdVVNa3JwdGd5UXhSaEFSYg?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "FlixOlé y la Universidad Rey Juan Carlos anuncian los ganadores de los 5º Premios a la Investigación del Cine Español",
     "source": "Audiovisual451",
     "date": "2026-11-13T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Universitario Rey Juan Carlos, reconocido con el Premio Best in Class 2026 en “Esterilización y Reprocesamiento”",
-    "source": "Quirónsalud",
-    "date": "2026-11-12T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4650,6 +4657,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Mejores médicos 2026 de la especialidad Medicina intensiva",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:15:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDhDMXZWVWxYb0ZzTmJ5UjMyU09CcnlZd2hVZnBxdVhWTnE1cnd4WTFEYmo1RGNZdWxzY2phMXJCMjkzd1lHVGVicnZNXy1DaEdvRGlGVHZSMklseWRuNjZZVUM1MzhCVEZjTkpSQzUwMC1ONno2Q2pSSVA4UlhFREZjOExnRVNxcGx3?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Mejores Médicos de España 2026",
     "source": "El Mundo",
     "date": "2026-12-15T21:34:38.000Z",
@@ -4752,13 +4766,6 @@
     "source": "El Mundo",
     "date": "2026-12-13T00:38:24.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5aWhWSDZGVV9qdkpnUmRwdmEzRDlia3dOSTRsbGJoRDhXSExsbGR4N1BaTG5kanBEdWtWemVSUV9fRW5GWVVpSnBwTlhLcjlqYzdZVTZFNW4xT3lCWmJzdHczcDhLakRYbmhRS093bG1MSlpZLU1xatIBeEFVX3lxTE9xeEVnTXM1dGo4cVZIQzJkanVGRlprT0twWVBwdHJYeWRfbk1XU0hhaVZGSVNXR0pabWFZNXNQTVpfeEFTd1JSdER6ZjFST1ZEejc4SnlaV0dGREU3UE5LcjBSTlNWTUtSTG1QUjZKNkJCNGp2VGdNMQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Ciberataque contra la agencia de investigación de fusión nuclear del Reino Unido",
-    "source": "El Mundo",
-    "date": "2026-12-12T18:05:59.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmlZdi10REtCQWUxaUVMQXRhZnE0cGdvRmxoNlNFVGpWd1gzdXRZX2Roa0lDcXE1ZGdYeHpTQVFNOUMwaWs1TnlrZzVaSlVsVmJiV2o2b0ROS3JpN1FwZ0VWc1AtcF9jZ21zME5qeUNKZlR3UlY1dlBQSFEyLUdUTzB1ONIBgwFBVV95cUxQT1MwZG9yd3diaWZZN0ZsWmdQZlpQSXVCS2tGM0trWkdCUTE0aWFqRDd5akYwUy1tekZKSTZPOFVUWUNzaVUzVmdxcUVZRFN5aUlUNENRZEhQVlVKckdLUENoZnpROVJYVWR6Mmh6STFfYzlvZER0UkRMb1l1WDhyUGJJcw?oc=5"
    }
   ],
   "abc": [
