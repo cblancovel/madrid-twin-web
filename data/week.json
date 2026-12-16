@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:24:46.290Z",
+ "generated": "2026-12-16T08:13:26.253Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -10,6 +10,13 @@
     "source": "Espacio Diario",
     "date": "2026-12-15T11:02:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMk5mOEFGM2MxenA2eXVsVWtfYWtyWkx1NlpqS19RS09ySDhicDQ2LVV3TlNZLW5vQWVXZkRXVGMtSXdEb3A4RW1pS2RGWmNFeV9lTERLLXFndnVhSENPb0JjbDhaM2Fla29Id2dXVUlqWjFoQXJIM0JqRDB5RVB5cUozZUU4OGdRWVRESXR6R01NSlIxaFhoRjQ3VEZsRzJORjY3OVR4TURtQVNzeFFGc1I5Yl9GNEZKUDJ0cjVqN0ZJeF8zVF9VN1BR?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "ensayo",
@@ -24,13 +31,6 @@
     "source": "ClinicalTrials.gov · NCT05457283 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05457283"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "publicacion",
@@ -1189,6 +1189,13 @@
   ],
   "ileonor": [
    {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
+   },
+   {
     "kind": "ensayo",
     "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
     "source": "ClinicalTrials.gov · NCT06667700 · recruiting",
@@ -1201,13 +1208,6 @@
     "source": "ClinicalTrials.gov · NCT06091865 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06091865"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -1842,13 +1842,6 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02eEg0S3FUcF9PaEliZTFBUFRBYWtYVE9ULUt0N01ZNG5ZU1FQZGxrSUg5YmQwZUZ0YTM4MVlLWHVIT3h3VGtYcEs2WmNIT2w2U1FoemI5OERlQ3I0a3BvNnN6Ri1vZnl1YnJ5UVlZaHhRSGJkMk5TZEVfRi1JZw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
-    "source": "N Engl J Med",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1056/nejmoa2613294"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
@@ -1857,10 +1850,10 @@
    },
    {
     "kind": "publicacion",
-    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
-    "source": "Cell",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1016/j.cell.2026.11.026"
+    "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+    "source": "N Engl J Med",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1056/nejmoa2613294"
    },
    {
     "kind": "ensayo",
@@ -1868,6 +1861,13 @@
     "source": "ClinicalTrials.gov · NCT04404283 · completed",
     "date": "2026-12-14",
     "url": "https://clinicaltrials.gov/study/NCT04404283"
+   },
+   {
+    "kind": "publicacion",
+    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
+    "source": "Cell",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1016/j.cell.2026.11.026"
    },
    {
     "kind": "noticia",
@@ -2835,18 +2835,18 @@
   ],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -3014,18 +3014,18 @@
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckc3d25SdUpKWFJlRXZ5enAwQ0k1cnd6bWswZWRBQ3ZhN3BMZ0JBaUEtOGttdVc4UGlTbDczSndsM1hxZFRfeV9TTk5qVVo4ajI0VDBESmNOQ0lOa0IyeXFNcy01VTJVNzdOaXJFemw5a3BtM3FPYmZzbW9GNFJGUG4za1ZQaXAxS1Axb0MxVWJNM3A2Q25EMXA4WnVFT3JqZEtHTEtFRU5FOS16M3l0WFRDYVJnaEhscjEyR0RBS0QtdW5yNzFYUjBFbWtfdkZSV2lwNDQzeUtNX2VndkY0TzNNMDRoYkZ5WFdOVmpPbWo?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
-    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-10T12:23:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
     "date": "2026-12-10T12:23:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-10T12:23:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3472,7 +3472,7 @@
    {
     "kind": "innovacion",
     "title": "El Ministerio de Ciencia reconoce a CICYTEX como Oficina de Transferencia de Conocimiento para acercar la investigación a los sectores públicos y privados",
-    "source": "Extremadura",
+    "source": "extremadura.com",
     "date": "2026-12-11T15:12:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNNGFmT1R3OFJKVzQ3WVIyNTV0bDc3c0t0aERmTFAyWDFTd1FRVV85ZDNZR2lnNnNDTk5rdVNpNVNMNHlhOEdaWFMzRVkxX3JaM2lUU0IwVWVneTNsZ3Y3UmVOZ3NrUGtFTXotcEliaG4zc0Z1SmhPbnNyZnl3NTBmTjdoc1VpdU12U3VWcDAzaXFUdGF1Unc5ME05U0l4X0hCR1Zab1N3YUJDTkhzYlV0UmZQMHBRYkVsWE11R2dQdWJWSW84TnZCRXEyU2g5VU5hTFBucjR6QTg5V01BSFlOclVlampTdzUzWUJJTkZmb282bmZQN0JnQ3IwZklQLUMwN0diblptallTTFdMNUxhSzZaY1hFb0dCaXVuQXpxNy1sa1lvaUlfeTl3?oc=5"
    },
@@ -4341,10 +4341,10 @@
    },
    {
     "kind": "noticia",
-    "title": "El plan de estudios de Ciencias Políticas que cursará la princesa Leonor en la Universidad Carlos III de Madrid: cuáles son sus asignaturas",
-    "source": "El HuffPost",
+    "title": "La princesa Leonor estudiará Ciencias Políticas en la Universidad Carlos III de Madrid",
+    "source": "Estrella Digital",
     "date": "2026-04-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTjdhYjE4VHZZVWRjajlyUVBBVE9kME5JTzdzMm9WQ190dTlVN2N4dGZiMlgzdmFXVHZJekk2dzltRnhyc04wYlQyWk5NUUI0RGVkMEk3ZmRpZ0Z2eFk3NnJsVjgxT05ZaFlhaEZUZ1IyX2ItTzhhX2lMcFVTVmYwQnFwdF9KRmNRZWlJY3NXX0h5U0o2UjJ6aEh2ZllBSVcwUEVpdmJHMWExaTVRS3BIQTU4UjBZYVppV1JjSlhWMjExcXRjbkd2Z1o5cGdHR0s0RHVnWWxQTDJfLVVwNGotUFIwcXliT19U0gHuAUFVX3lxTFBBd2huQ3BQSVRMV0NIcGpNNTlvekZEZVBnYW9wMTR6MG40a2QyMk1najZSVFlWYjZad1FSUjBaSzVPZzlDd1llRzJoOEkwd042RUpSRDJvWkZhUEVEdjVGSUQ3emUyN0FBQXIydWs2ekU0OFJnX0hoaUhFY0RnVVFTOUFLQ3NIZjZ1OUpvN09RMUJFNlBQdDJzbzVwQVVTWTJQNkl6NXU5V3MxVG9TcXhnS0R3Q3FSdEdSRFdNengwUVIxNjNVdXJlcWFwcmk1ajZBT245Nkw1WnZTUk9GMmhjNWRrXzZOTmtzbmVzT1E?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4440,6 +4440,13 @@
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "El Hospital Universitario Rey Juan Carlos, reconocido con el Premio Best in Class 2026 en “Esterilización y Reprocesamiento”",
+    "source": "Quirónsalud",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "EL AYUNTAMIENTO DE ARANJUEZ, LA UNIVERSIDAD REY JUAN CARLOS, INDRA GROUP Y SALESIANOS LOYOLA SUSCRIBEN UN PROTOCOLO PARA IMPULSAR LA COLABORACIÓN EDUCATIVA, TECNOLÓGICA Y DE INNOVACIÓN",
     "source": "Ayuntamiento del Real Sitio y Villa de Aranjuez",
@@ -4459,13 +4466,6 @@
     "source": "Universidad Rey Juan Carlos",
     "date": "2026-06-17T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNOGRuUEY3T1V4UFNheldMU0IzZmEweHBIa0hoY0ZTME9RSTY1T09weWpqWWxVR2dQYUdVcHU3dEREalFCWWdYcERPaFNocm1iYWpCZFNlLTVrN2RoemdobEp4cU5maG90NF80TTF5bjZRUTdEZGFoeGpoZzlfMlJXekduY1RScXZsbW00ZExkWTNMOV9scUVCbXNUMlFDQnl0ZER2dzh1WGFTSEc1blFCNllVanpkVnlSWEZWekxnMjFnNXhUZjNnUEZmYmlUa2h1eUo5akg1ZnZoT3BDczFXbkpQVmpCa05LeTMtT3pTTmZIU3BSaWw5bkZnZlIzLVlTaXE5ZjNlZ29TbkUxNEZuSHl0Z0hJQnlLamVB?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Facultad de Ciencias Jurídicas y Políticas de la Universidad Rey Juan Carlos inaugura con éxito AI-LEARN, el primer laboratorio inmersivo de IA y Legaltech en España",
-    "source": "Universidad Rey Juan Carlos",
-    "date": "2025-05-14T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOc3dmcFYzdEpKUXdMbGtKMzlnZEIxSHp1NTg0OHdYR0s5em9MM29NZTc5UUQ0cmRBdXQyZmlQZnk2N1VkZy1sRk85MFo1OWFhSzU1Y0trYzE5UWdzZVJRbFNvTDlGOGxTTks1T0pzbTBTWmtEWkJuODBJSk56bnE4WnNEX0xCQ29UX1ZSNV9pcUQwSDVyR3hqXzYwRjVUR1R5NDdpU0Uzekp5R011TDV6eFVGS0h1MkMzNGZRWV9LSEI2Q1N6NFVNQktxSmFuLUVzX0VVVWJrTjRETmZCNTRBLXpreGNUeHFBZkJKMUJSQ2NLNGhqdlE1RHJGd0dKak1PMFNEbFh0MDJSSFowSGJQaTc4OElYWVpXLXhHZTFJNzIyN2dKSFY4eENnb2YtMGtSUDUzOHFvLWFpWEs5LU9OV0dRY3lBdGt0Qmo0?oc=5"
    }
   ],
   "uah": [
@@ -4699,6 +4699,13 @@
   "elmundo": [
    {
     "kind": "innovacion",
+    "title": "La investigación y sus avances, claves en la reputación de los médicos",
+    "source": "El Mundo",
+    "date": "2026-12-16T08:11:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRDNyYmI2dUxES3FINjE2WXZDeWw2Rldmbk5mazJyc04zRHpIV1JJQk0xSGpTM3VnaVFzOUxlT3U5bnE3b3BqTEFnd2Z1QXZGNVFIaGFYZEN1WUoydFk1eVNKb2NsNHhTU2d6by03dDVBQkhyVjkyY09KVU9ZVFVqZnh2Z1RXTDZCWGcxUlZn0gGOAUFVX3lxTE53Z3JtaUh3bF80MnFkUVMyQVpienFMQmFpYW5UWTNwSHpQWTM3bXcwX0dfem43ZmNUZGFCUVJxQzV6ckNMY2t6NVVrMXdGblBveW9ON045TWw0eUU0UUkxd0FqZzRLNHQ3bkt4NHFDbmpVVWtObW5kQ1plUjY0ZUFVWGpjU1R2TGh1cjlzSHc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Mejores médicos 2026 de la especialidad Neurocirugía",
     "source": "El Mundo",
     "date": "2026-12-16T01:20:47.000Z",
@@ -4801,13 +4808,6 @@
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-13T21:16:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWpHWXJKT1UyVTl1RDRRZTJHRFh0LTdTLU1wU0hEVGpER3lQbGpyNXNHR3pMbnBBTDdkbm1HcGVMTGFKc0FLYlM3cHVsOS1Lc3o1eXV1alFNelVYTUh0aG4wYlJ5TnZfS3BPMkluUm9FOGhZS0w5MEZleGQwTlBTc0o1eFU2czN0SlpiaXA1b1FKQVFpTlFKNFdjem5hLTNrRXg3ZWZtVTVUdjMxcUgySnktVDM1NHRI?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Pólipos nasales, así es vivir con una uva que crece y crece dentro de la nariz",
-    "source": "El Mundo",
-    "date": "2026-12-13T13:37:09.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmSU1Ra3pBRnR1RUctckVnM1NUZ0lsdnlYOFpGYWl6YVZpLTlKQXY1ZmJIYWNOYXNKZVdocmpzbTFvLVV6ODlwX1NfeTZfZXowd3BiM2lybnpDX1pBNW5zeFU5eGJCZW01VU9yTHVEQ3VfMEQ1QXFiSNIBeEFVX3lxTE9lc2J5Ti0zRGt0OF9BTHdxNVdRSmhVdzBhclBpaFJDWWxzNFdtNjRDb0hYNjYzN0Zzb043NkFjVGYtTjhkUEZZVjVXMFJpRm1fVzRqY2d4c0p5bEp1Yi1Xdkg3dTM4Y3pNQmhZS0RlY0Z5ZUR0cE1yQg?oc=5"
    }
   ],
   "abc": [
@@ -5276,6 +5276,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Consenso médico mayoritario por una regulación laboral específica para la profesión",
+   "source": "Redacción Médica",
+   "date": "2026-12-15T16:34:12.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM2hOVEhkNnNpQmh2djMtbVlXRUk4YU1KaTU1NFBEMTZWZXptWWtmUUNwcDdkNENONkxKWjRuSm93dUEteE00anhvVFh1dkNocFBta3d2NS1IY05SQVYzajR3ZG8zc293WC02TlZ6alZoT044TG4tUUI0aDBRMnBPS3dEcWNnUW5Ja2tnV2tGYTB1Tnd5d2tOTFZLbHhEaWZTR2lzM1FvT2ZZaU02ajdwYXI3dEsxYjFLZmlpekFHemlNUlpPUWNGNUFMQ2VPNDlFLVhsUFdXaFozQnN0NmthN0xyS3BRbmt6Rld5MHFNU0Z6OFHSAfgBQVVfeXFMUENMdHJlWnUzMmVqRUttU0J6OFVSaktfeXNtckFOc0N0ZEIwT2Y0c1dHV05Eck9oeDI0d0c2cXI2cEc5LWljYnVtS0NLOUhfUFVvZWFFTzBQaFNYbUs4dnZMejhWNkFTRVJoWFJIR3NQSHVFLXE3dzA0dWw1TGxFRTFRcnluNGY0aU8xaE5HMTZuMHZGaS1paGtZcHRkRGRGMHloS2NHeVVaSWRDOEhLeU45R0dYMG0zZzl1WlJKODdIUXczLUNDS25zNEFHbDhta1R1dVZJY2c4N1E2Vjl0QjRTU3BPeTFLTDFsbXYyT0dmbVJfM1RJc18?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "La carga asistencial y las condiciones laborales impulsan el malestar en el 95% de los médicos",
    "source": "Redacción Médica",
    "date": "2026-12-15T16:33:21.000Z",
@@ -5300,14 +5308,6 @@
   },
   {
    "kind": "noticia",
-   "title": "González Casares (S&D) pide acabar con las desigualdades en enfermedades raras: \"No pueden depender del código postal\"",
-   "source": "ConSalud",
-   "date": "2026-12-15T15:46:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWduZDdPYXRveTd5Rkg3U3BLWkdHODRsa25EckRpWXI5SVJsZjRlZlBQci1hSlppMTV2TE5ZaElXZXVWRHJhSWZfY0JMOGREd1FKdGQ5aFFxTDRQa2dHanMxdmlqVUpIWXExcVl5d0o4Q0pLbDZOTUNUMjVtSmlqcFBIU2dSeE02QWh4dDRkdEF5aW9NUUZINHczRWlQOVpaS0pZRUNOUHh5QWtRd1VmYkRENktjclhua0RuZF9KaVZ1eXR6WVR4UTd2Tkw5NXJTdGtrM1NOUWd6VTZad3Q0LXNvQk0?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "El uso de antibióticos aumenta en Europa y subraya la necesidad de una acción sostenida para combatir la resistencia",
    "source": "Gaceta Médica",
    "date": "2026-12-15T15:36:24.000Z",
@@ -5316,26 +5316,10 @@
   },
   {
    "kind": "noticia",
-   "title": "María José Soler, nueva presidenta de la Sociedad Española de Nefrología",
-   "source": "ConSalud",
-   "date": "2026-12-15T14:47:31.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOck5DdE12UVUwQ3lZZFI3MUEyak1PaTFjU2NvMWNCaHYyYllwelZUYWpiejdseE5McC1tMVRzdkVnNmhURjUwUHhiQU9YdlRYdllJWXQwYVYtX0JNUFljbFZyTll3UzhZTmMxN2VOM1AxOUk3MG96LW5UTlRRX1RRLVNCVDA1b0I3QzI1eDhmOUdLQ2xMbWhWbWNlRXRNanR1OXFrckstTjhxTFRFX2taV3I1WEhYcFZUQ0lncUk1MlA?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Cataluña rompe la tendencia de nacimientos a la baja después de 16 años y con mayoría de madres españolas",
    "source": "Redacción Médica",
    "date": "2026-12-15T13:40:27.000Z",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPazVjSmpheWdScUdrcTlCTnFHeUV2QnhWcUV1dVJpZGI5cFdpSE5KSnAySzZ2WWpOTGJSWXcyZTNjRnVabThSem02QjhyMmR5MmJoaHV6QmljQWx5ZXc0WUEtT29mMUFIcFZGZjZoSWNUSFlOdDYxMkhhREV2T2pSWGFNYlgwQ2wzZ3VKaWZ4cGRUTzkzNzk3ajdaQlN4ZHpxVG9NVVhhRkJZaVludjJLVDFXLUJZMUpnVHNPYi00d2FTRU5jeFJiQ0NOOHRsd0pqR1NsdWhDQmhPUS1oSTdaUm83TEZmUHFab0hrYXRFd2JyTlVyemtRLdIB_gFBVV95cUxQaU5sNlRHakQ4eWhoXzNXcFNfSXBYSC1lWkQySDJBcXdqVU9lTnFMVTBRNVVreTZaVkxDUzQyS0o1aUZFQVd3ZmVCQ2tCOHVZNl84ck1iOFlTWGhjRG14TVp3MGdGOGZFWGFpazBtTlhzbGVlR3k4YThRRFh5ZTVTWmdwazVmTzlLLXp1V3dxZzFfV0pCX21PZ19CM2psNEt1T3l2ZC05QUZmSjRtTXhWQmZkY2wzTHV5WGJkV1NBQjFIUXpHZ29KNnNrcnUweWMxaG5UamtoRnF0YW1aOG45STVvcWNFMDk2bllHdkFyS055TnRybzBVSVlGSUJhQQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Consenso médico mayoritario por una regulación laboral específica para la profesión",
-   "source": "Redacción Médica",
-   "date": "2026-12-15T13:33:31.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM2hOVEhkNnNpQmh2djMtbVlXRUk4YU1KaTU1NFBEMTZWZXptWWtmUUNwcDdkNENONkxKWjRuSm93dUEteE00anhvVFh1dkNocFBta3d2NS1IY05SQVYzajR3ZG8zc293WC02TlZ6alZoT044TG4tUUI0aDBRMnBPS3dEcWNnUW5Ja2tnV2tGYTB1Tnd5d2tOTFZLbHhEaWZTR2lzM1FvT2ZZaU02ajdwYXI3dEsxYjFLZmlpekFHemlNUlpPUWNGNUFMQ2VPNDlFLVhsUFdXaFozQnN0NmthN0xyS3BRbmt6Rld5MHFNU0Z6OFHSAfgBQVVfeXFMUENMdHJlWnUzMmVqRUttU0J6OFVSaktfeXNtckFOc0N0ZEIwT2Y0c1dHV05Eck9oeDI0d0c2cXI2cEc5LWljYnVtS0NLOUhfUFVvZWFFTzBQaFNYbUs4dnZMejhWNkFTRVJoWFJIR3NQSHVFLXE3dzA0dWw1TGxFRTFRcnluNGY0aU8xaE5HMTZuMHZGaS1paGtZcHRkRGRGMHloS2NHeVVaSWRDOEhLeU45R0dYMG0zZzl1WlJKODdIUXczLUNDS25zNEFHbDhta1R1dVZJY2c4N1E2Vjl0QjRTU3BPeTFLTDFsbXYyT0dmbVJfM1RJc18?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5361,14 +5345,6 @@
    "date": "2026-12-15T12:03:06.000Z",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWZ2V1BON1ptVzI1S1hiTjlUVGNwYnhBSkQ1LVE4eUJvamU4NEFRcDB3TG1HOWVYWGJOdFJJaDg0M0xjNWQzQ0dTN3VNRUdoNTI3RlBaemJoOGFtOVhMTmh0bEYwbWoxenRwTHM4MUZYN3M2UXBkZ1hEekcyajczWURsS1pRUC1fNW1Yakw1dF9SN0c4eVRTREZOclAzWTNzaHFVZDFPU2RSXzFDemlyLWNB?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Alipio Guitérrez se jubila, referente del periodismo de salud en la televisión regional",
-   "source": "ConSalud",
-   "date": "2026-12-15T10:40:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjR2bS1QRDl0ekVfVFRNOXZZNWVSWW05cWVydU5KRnllai1oRGp0RDFUSmtRWFhMTlg5dFNHQWNFLWM1eFR1emdWOVB3WGpMbTE2SE1BN1JDUXFoZU8xVG5RTGw0a0h0cUlRczlUWC14bGRQZDBxOXNDdU9yT21tVFFnMUVYR05rODU1LVVTb09PWFRfTFpTZ1Nvd3gxa0xDS1hqVkpDUjloeUZuNGRpa3BOZEhEcnVfSnRXM3d0V1d6WXc1dko1NjVR?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "innovacion",
@@ -5428,30 +5404,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La ONT mantiene su actividad tras el ciberataque con 78 trasplantes en tres días",
-   "source": "ConSalud",
-   "date": "2026-12-14T16:21:55.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZno4T2NISDBralhrVFl3UnluYUN0R0g1eFdFWkFCcGN2MEJoYmRTRmNqNjMxVTNUSlpKS1ZlSXQ3bGFiWnAzOGZKa0lCZ1VqeW95MEh2bl9YbDVCN2hJUDFfdzBvQ0R1cWxNMXI0ZFJ2dTBqWmJUQldqQXJYbTRyalRmSVp1Q2cyVFJrUUU3c1FHbldLeUpVZkc3LS1TX3BCZVBhU1M4djd1dDhoc0VwcmlqUXJfY1NGaXZzVHFHX24?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Diario Online líder en el sector salud | Pacientes",
-   "source": "consalud.es",
-   "date": "2026-12-14T16:20:31.000Z",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUxjQ1h1MUlySHRQcW1Ub0ozQV9oU2paV0thQ0daWnpTZU1aX2pwUmI0UzNhY0xUMjhCT0FzNV9Fb3cwRTJRWDNEVnEwVC1YbEFYQUdjX0Jib3Y4RnRENmpfQjVJUTNSSnlHdklEWFZhREd6OGhLaFdOTm04djdMN2NGNXJiWlg1SEpZaEpxckowQmI0SmpNSkdjU2dRUll1NEdLSWZYZ0pCbFpK?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Canarias desactiva la emergencia sanitaria en El Hierro",
-   "source": "ConSalud",
-   "date": "2026-12-14T15:31:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTBBYUtoUUc0LTFjbkJhR0dsUjdpajdjVDF5RXR5RUFoODV0MVF4U3FhRnJIUC1RNDFseEZrRDlmb3dncDQ0QkNOMGZ2cWkweFc2aTdnNlVDa0xweE1tMmZNeFNxRnM4eDQxMEtVREtsTVNzQ1NRSDJDMjhqdmlLVGtPNXBYeFBEc0Q1OXFseVhVT01NekpTaHZrNWo1LVIwYy1HQjVKWQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "\"Más ciencia y mejor comunicación\": María Neira aspira a recuperar el prestigio científico de la OMS",
    "source": "iSanidad",
    "date": "2026-12-14T13:36:42.000Z",
@@ -5460,11 +5412,11 @@
   },
   {
    "kind": "noticia",
-   "title": "¿Por qué normalizamos vivir con ansiedad?",
-   "source": "consalud.es",
-   "date": "2026-12-14T13:08:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeG0yUzdlc0F4X01NOXMzcDRoT080Z2pUZnZjUG1VcW4wcGgtU2FBZGxIbXZUNTFiZUlsREF1U191YW1VWURjWVZHTnE2SHhxX3NvV2tqVk9IOWpGaU1ncWFKQmxlVWJPc1hHdzFUcmJXX09GcnN2MFFabGp6QkRjZ3Y5ZXg?oc=5",
-   "outlet": "ConSalud"
+   "title": "Galicia se sitúa como referente europeo en detección del cáncer de próstata alcanzando un 80% de tumores clínicamente significativos",
+   "source": "Gaceta Médica",
+   "date": "2026-12-14T10:07:58.000Z",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRlktOTJQOGxoblRtbTBzWUJMYVBaQlhzeFU1Ry0tQm54eXFrWU5MNldQREZNYVJ0TnVjZVlTSkk2Qk5hYkgyU1R1LUdJM29TTk45NEpPYWNyRGcyT3hZUGFlVkV6Z2M4NkQ2NkpmeXVKNFlZSjdIcm5hMHhSNG03QUdYdG9MUU00U3VHSV9VMHNZVTBsZGRXMTFDaGxXZi15?oc=5",
+   "outlet": "Gaceta Médica"
   }
  ]
 }
