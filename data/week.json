@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:51:28.810Z",
+ "generated": "2026-12-16T10:40:30.079Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -182,6 +182,13 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0tWcW1QS1J0aDRkaUR4eFQxdkRlRGI5bFVKc1FkRjhjeHFUZmVpTVJFTUpRMHpISEZrdDlhMThkVTZpX3R0ZDd5NXBqTW5XTGZpM0N4NEk3a3hJeVVEUU40c3pzeXU5bDNFUGI0NXNGUnhXaXdwekoxMFBLSWtCVDA5RWJfbl95b2hHOElsUEM5WGxCZW84aFpOZ1dXQ0huYkwwV2x4NnQ1TGpFNXBJNHhfODJuZy1zZF9EZVZNdktjd05WXzktSk5SejE5OThwVnRSM0FZZkVNdw?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
+   },
+   {
     "kind": "ensayo",
     "title": "DiamondTemp Global Registry",
     "source": "ClinicalTrials.gov · NCT04735016 · active not recruiting",
@@ -194,13 +201,6 @@
     "source": "ClinicalTrials.gov · NCT06598306 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06598306"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -461,6 +461,13 @@
   ],
   "clinico": [
    {
+    "kind": "innovacion",
+    "title": "Fernando Marco Martínez mejor médico de Cirugía Ortopédica y Traumatología en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41LU1mWUtseEJqMVd4V1ZHZERnTTI1SzNPcDFBdDdfZjQzM3E1QWdxRk1SUG9MNnc2UVBtSW1OOXM4T0JlLUd5SGxOMElody12X3NBLVljWHZUakY3c1FGV1U2aVBlZFY0MXJKRHZ2VmlMWGJrYk1JdE9vdXVrZw?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Fernando Martínez-Sagasti mejor médico de Medicina Intensiva en España",
     "source": "El Mundo",
@@ -532,13 +539,6 @@
    },
    {
     "kind": "noticia",
-    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-11T17:16:47.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQld1eXo2UFFNczZEMW1LVEFlelExWnFnTDBfSjJieUhBV1NYVHhFNW10X1NSUVFVNEFHUUxReDNoaU0tSW8tZEIzdGFKVEpPTG45ZmpHZm1IVEZ0b3BrbEczRndMTzRzQTFoajlrLXVmWkNvQ0F5UjlFclA5RTNQUkVCWUJKLXNHTkFmOF9aSXhjcUNwMzNqRnduN1FzeS0xaDFyUXZaeFJBUmZHYkxLRXNCUExnRVNmRC12N0RYV0lBcnFRV3FkOVlGOE9Ud085aWNiUzRwSEFxLVo4SkgyNTEtZnNtTGE1?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria | Hospital Clínico San Carlos",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T17:16:47.000Z",
@@ -567,10 +567,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Suministro de Aflibercept para el Hospital Clínico San Carlos",
-    "source": "boletinbien.com",
-    "date": "2026-12-10T12:07:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXBWWDJ2RElSTmQ1c0NDOWZXcHlkd3lSVHhzU2U5V0g2c295bDJ0dlpSV1lMNTRWZ1QyeDNQb043R1BkNW10Slh5amhBOFBZbG5laEVFU3pDd1RsNnVLNkVxVW0xVkJ4WjJwX0g1VnNrZHBRRm1mV24wNWlURzBaSVpNLV9ka3BDN2Y3TWpSYkdfVHpmaVBuTXdPdmVtVXla?oc=5"
+    "title": "El gerente del Hospital público Clínico San Carlos, galardonado con el premio 'New Medical Economics' a la mejor trayectoria profesional sanitaria",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-10T14:43:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeTlWcTh5bEk0N1JNbF9ZMW5vM2k3cEozVFJObFdQcmdyYXBMZ0xTTXYya1lrTTR0V2tuSHZHUGwzVGU2WlBUbDNOTEZ1bjBxNzFNQzUydEpxQ1R1MEMycTY5MkR4aDhENmVDQXgxeklMaGlTNnhnZUNVMUd2TjFEX2RPY2s0Z2tyNTB2ZFlKYTZJWS03a1U1M0NJMmREMjJaZWFNWkROaTdtNm9vaGtpVlEycTVPc0tUSXdOZ3A1cWEyX0Job2lHVmIwcGViRFRBUGdQMERHRmFicF9kSkdDaEtYZG1HVndQYmhlX3FtRkF0dnl2Ym0teXQ2Qmw0ZHZMdUVv?oc=5"
    }
   ],
   "fjd": [
@@ -917,6 +917,13 @@
   ],
   "getafe": [
    {
+    "kind": "innovacion",
+    "title": "La Fundación Jiménez Díaz, líder entre los grandes hospitales madrileños en cirugía de varices",
+    "source": "Consumidor Global",
+    "date": "2026-12-16T09:28:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNUVQOUQ3ZTVyWi15VGltZEQ0NXdwZW5Jdy1hTm1ZTk44ako0QVVrMkpmSGVkN0RIOXBSY3k4aEdwNmYwanB0emNpcW1XLU5ra2xYYjl0NGJLemxUandQbDV1QllpS2JZNjZYckpETzFsdGk3OTNUTi1idTlLd1lMV3FhRjFHZmVvdUU5cWtieEZoN2dvN3QtU3ZYZEpqUlBrdjNiT29KV0Y2dUFvd2QxMmZRZGxvNm1qeTNqcTNWRmhsQUkxajZ6Z2kwZzNmYzl2WGJROWN4cDBOeldIQjNyYlNJNnF3QdIB6wFBVV95cUxOLU5yb1NhQ3hXUHByYlJBbUM0dy1EdUJfdGM0WmJ3MWdlSnU2QU92UjN6SzBJTVFIUm1odmVsdC10TVNjQUNMaFNxOVFEN2VDQVpOMXNsb1FZaHF4YU9pM1ZzLWpfVzFNTTJ6Qkc2cTFZZF85UllGWTRrUU9mWW9KcFFRTnNXWkpySDduSU1MaVhtc2xfWjVwVUZFSWpEYmptLWlEMGxCcWdtckt3WXlWTGRZS0JSbERqYmtZWHVLODlIa3NCcXBQaU9MWVpYWDdhcGlyRUtDMzVoME5aWnNzMDRrRmozTzFHUlBn?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Cribado del cáncer de pulmón en Getafe y otros hospitales",
     "source": "Noticias para Municipios",
@@ -1020,13 +1027,6 @@
     "source": "Gaceta Médica",
     "date": "2026-12-10T15:38:58.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVdhLXhuYkRwM3Q0UUo2ZTRiemtfVnJFanFHYzZKeFJlYmt0aVlib1RYRDBvY0JhakhRVEduRGVWY2dCTnQ1bFE5bERxTkVrTWdmM1VPVWFrQzhIQ1pTOW82RzJleHczVzRkYldIRlZXaXNRM2tWN213Uk5ZM08xRkcydlI1RDdiM2Y2czE1eFYxQVNLU1N3Sm1GMVVKM3ZaNmt5aEhBemhuNU03Rlo2Tl9GRHpldUJHd0hMeHhPT1piQ0VJZU5NaXEtaVNRS3QyclE?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Vascularized Denervated Muscle Targets for Bionic Reconstruction After Pan-Brachial Plexus Injury: A Cadaveric Technical Feasibility Study.",
-    "source": "Clin Anat",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1002/ca.70261"
    }
   ],
   "pasturias": [
@@ -1189,13 +1189,6 @@
   ],
   "ileonor": [
    {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
-   },
-   {
     "kind": "ensayo",
     "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
     "source": "ClinicalTrials.gov · NCT06667700 · recruiting",
@@ -1208,6 +1201,13 @@
     "source": "ClinicalTrials.gov · NCT06091865 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06091865"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -1842,13 +1842,6 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02eEg0S3FUcF9PaEliZTFBUFRBYWtYVE9ULUt0N01ZNG5ZU1FQZGxrSUg5YmQwZUZ0YTM4MVlLWHVIT3h3VGtYcEs2WmNIT2w2U1FoemI5OERlQ3I0a3BvNnN6Ri1vZnl1YnJ5UVlZaHhRSGJkMk5TZEVfRi1JZw?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
-    "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT05452941"
-   },
-   {
     "kind": "publicacion",
     "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
     "source": "N Engl J Med",
@@ -1857,10 +1850,10 @@
    },
    {
     "kind": "ensayo",
-    "title": "Brentuximab Vedotin Plus Lenalidomide and Rituximab for the Treatment of Relapsed/Refractory DLBCL",
-    "source": "ClinicalTrials.gov · NCT04404283 · completed",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT04404283"
+    "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
+    "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
+    "date": "2026-12-15",
+    "url": "https://clinicaltrials.gov/study/NCT05452941"
    },
    {
     "kind": "publicacion",
@@ -1868,6 +1861,13 @@
     "source": "Cell",
     "date": "2026-12-14",
     "url": "https://doi.org/10.1016/j.cell.2026.11.026"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Brentuximab Vedotin Plus Lenalidomide and Rituximab for the Treatment of Relapsed/Refractory DLBCL",
+    "source": "ClinicalTrials.gov · NCT04404283 · completed",
+    "date": "2026-12-14",
+    "url": "https://clinicaltrials.gov/study/NCT04404283"
    },
    {
     "kind": "noticia",
@@ -2437,9 +2437,9 @@
    {
     "kind": "innovacion",
     "title": "La financiación de Mounjaro en diabetes tipo 2 ayuda a que la innovación llegue a quien más lo necesita",
-    "source": "Periodista Digital",
-    "date": "2026-12-09T10:17:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkl2dnZDSzVXMnFGcEt5QTlRcWhrYkVmcTNVRHhMU3FZekQ0M3hHdWQxYWtSaENvWlZRajBhMGxyRmVGbWFYWERKWVd5MmhlYXJWSEx1XzF5M0QxY1pwTWVqY2JDc1pJaGN4Rk9jbzdMMUZXOTI5Y3VNWFlEVTFPenFFRGxsZkdWaGdHaTVoSnIwalpLZVJ4cHFHSmZLNV9XbUUzaTV5WGZLQ3NxRWE0WndXSVJ3Y19XcEotNm5wbE5Uel85NkpyOE5kSy1mdlNZaGVxcmFISTA5M2NrZEllanNkSlc0blN6QWx1b3l30gHyAUFVX3lxTE1WYlpoUHNIdm1qUFdtUFM1dE8zNUw4bmZYUTRiMlpTdXU1S1g4UHc0UUJSbEhuYzlwblNQNTUxaFQ5MEQxdFFWYWsyVmlXRHo4RmhaQ2NOY2ptM1BEYkk0NEprSlJSRWhrVUdWbGRzMmFZSG9FbFZjS2s4MXEzVXpmUE5iR3BwZktqMTJtbF9oa3dtcUJ0ZnZubVhraVduNl95WEFHQTZaTGdwNWpSZ1dsVFZSSklVWGxITFJoNXhIdUFwcWVEcUw0ZGc3cVh0R0hRZEpySjdKWkZvWHVEWWlBRFNRUnF6MXQtb0Nhc09zYVJR?oc=5"
+    "source": "Europa Press",
+    "date": "2026-12-09T12:52:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVEYzdzNIckpIYmZyNmxOWF9WeFBVd2tWWkVLR2o2bEV0Nmp4ZGVXNGtreUFwQTJKSnluTVVTVFJhYngyOE5hTGcySnJyNC05VFRGYnVwUWd6eWpDczExYnNBY1B1ZnlpRGtwaEtfaE1pVGxlcUlTU2k5OTN4X3ZFNllNVldvT1kwNVkySmZsMGMxTW9keE1VNXN6cnBWT0VsY08xc2U2bVFJR3BsUnFKVTJZVWRhVWRPU0JMaXE4UjBWc1ktdVBNbVBycC13NmptV1pKcWFwU25PcUlrTlFvV0REdC1QR1cxTERqbVlsYWVHcVktTURDZW9pMWRhTFZ1?oc=5"
    },
    {
     "kind": "noticia",
@@ -3835,6 +3835,13 @@
   ],
   "ranm": [
    {
+    "kind": "innovacion",
+    "title": "Fernando Marco Martínez mejor médico de Cirugía Ortopédica y Traumatología en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41LU1mWUtseEJqMVd4V1ZHZERnTTI1SzNPcDFBdDdfZjQzM3E1QWdxRk1SUG9MNnc2UVBtSW1OOXM4T0JlLUd5SGxOMElody12X3NBLVljWHZUakY3c1FGV1U2aVBlZFY0MXJKRHZ2VmlMWGJrYk1JdE9vdXVrZw?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El trasplante, la cara más humana de la medicina",
     "source": "Real Academia Europea de Doctores",
@@ -4231,6 +4238,20 @@
     "source": "J Exp Bot",
     "date": "2026-12-09",
     "url": "https://doi.org/10.1093/jxb/erag619"
+   },
+   {
+    "kind": "noticia",
+    "title": "La Universidad Politécnica de Madrid celebra sus 50 años de Campus Sur con una carrera contra la ELA",
+    "source": "MARCA",
+    "date": "2026-12-07T09:03:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHEzMnc4bFBvc1lqMmllSDlrZUdKeFdleHlYU1JZcmNnUnhyT2ktb1hPeFh6aWJvd3pjWHFQVE9PYmdwNS1BSjVZSEdPd2xrUFBwV1JmYWtudzJpamRVRDgtSEY2Zk1zRkFIelc4M0NUcWNsZ3RaYXFtZVBndDFUYzNMMkFnb296Z0ZZR3cyOERlRUMyd0VZcXFvSm1nWUVLTkdBalF2MEhCa3hZLVJjbHpDTlBYQnhPZ0dKR0J4UdIBvwFBVV95cUxOODVicjJSeXhSYndmMUhwVDV2R1ZxTHZwUUI5dFVaa1h0ZTZNLW90b3hWTjk5NTFGV2Vla2VuUTU5X2VmRUFzdXNOQWZUekhQTmRQN25QQm1iQVhlM3QyR19LYTg4S3BJaTAwbnpfUFlvR09YOHd4aWpMR0lvMnBJSWs3aHhiWWpadjBWRVpYcmJzbUxvTHJPM1ZVQlVreFRnNG5MUFl0MGl5dWt1ZUo0TXUzc2V2QmVjbzRpNVNvdw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Comunidad de Madrid creará junto a la Universidad Politécnica un laboratorio de investigación e innovación urbana con proyección internacional",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-06T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdHVpTEN6WUw1SFZJcWJZMGIwWm1GZU5ORXBJX2NFdEJqdXFBOE5SOWxuWWE4dDBSNl9tb1NjQnRvUHh3bGFzZlZEOEJDcTRGUGFPX19aNWhIVlF5TWVfOUo5RUtFbjRuWGZBX2VLWjRKQWYtaWp4ZWllXzBUQUl3aktyTmtfeTRFNHVSc1R0aV9rWXF2Wko1UDV3N2lDWGY5RzdDYjFNb1NCdWRfTFNUd3VLa0IxbnR4d1d3MjJGdEg5SV9KSWtFWG1ZTGpIZ1lwY0J2d2tsNWxPUWxWbTZyYnZHZWlhYmdsVXFHeHM3VERBNEJ2Q2tCaTZLZ3FDbnd2Uzhj?oc=5"
    }
   ],
   "uc3m": [
@@ -4334,10 +4355,10 @@
    },
    {
     "kind": "noticia",
-    "title": "La princesa Leonor estudiará Ciencias Políticas en la Universidad Carlos III de Madrid",
-    "source": "Estrella Digital",
+    "title": "El plan de estudios de Ciencias Políticas que cursará la princesa Leonor en la Universidad Carlos III de Madrid: cuáles son sus asignaturas",
+    "source": "El HuffPost",
     "date": "2026-04-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTjdhYjE4VHZZVWRjajlyUVBBVE9kME5JTzdzMm9WQ190dTlVN2N4dGZiMlgzdmFXVHZJekk2dzltRnhyc04wYlQyWk5NUUI0RGVkMEk3ZmRpZ0Z2eFk3NnJsVjgxT05ZaFlhaEZUZ1IyX2ItTzhhX2lMcFVTVmYwQnFwdF9KRmNRZWlJY3NXX0h5U0o2UjJ6aEh2ZllBSVcwUEVpdmJHMWExaTVRS3BIQTU4UjBZYVppV1JjSlhWMjExcXRjbkd2Z1o5cGdHR0s0RHVnWWxQTDJfLVVwNGotUFIwcXliT19U0gHuAUFVX3lxTFBBd2huQ3BQSVRMV0NIcGpNNTlvekZEZVBnYW9wMTR6MG40a2QyMk1najZSVFlWYjZad1FSUjBaSzVPZzlDd1llRzJoOEkwd042RUpSRDJvWkZhUEVEdjVGSUQ3emUyN0FBQXIydWs2ekU0OFJnX0hoaUhFY0RnVVFTOUFLQ3NIZjZ1OUpvN09RMUJFNlBQdDJzbzVwQVVTWTJQNkl6NXU5V3MxVG9TcXhnS0R3Q3FSdEdSRFdNengwUVIxNjNVdXJlcWFwcmk1ajZBT245Nkw1WnZTUk9GMmhjNWRrXzZOTmtzbmVzT1E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4692,6 +4713,13 @@
   "elmundo": [
    {
     "kind": "innovacion",
+    "title": "EEUU aprueba a un test para detectar múltiples tipos de cáncer con una sola muestra de sangre",
+    "source": "El Mundo",
+    "date": "2026-12-16T10:20:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50b3loNkV0SHUwMXNlOTB6bFpfM2FadXJxTktfd3hTQWl5Q0ZRbFBPQml4X1ZEQlVnUzcyTHpibFRFM0htOG9Rd2M2eXBUb0JUMlM3X3p3eWxPMXJ3R2JlWEM4X1BMeElrYXRfbnBBOEk2TXVhcmJ0U9IBeEFVX3lxTE1QNkZUVDRGZTRKRDJsRWV3UjVxb2R2VTRkQmNoS1BlSm9yS0s3NlJETnJ4V0g1UENWaDNjNC0xMF9WU1BzU3MtOTQyeEtaLVk3WlNNZzJxc2c5QXVzZDlJU2x1SGhCWHZ6czVRLXB4S0lrTGJTdFRwTA?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La investigación y sus avances, claves en la reputación de los médicos",
     "source": "El Mundo",
     "date": "2026-12-16T08:11:15.000Z",
@@ -4794,16 +4822,16 @@
     "source": "El Mundo",
     "date": "2026-12-14T08:34:13.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNRnFvck44eTBzb2dKam9Tb2lkWWpNR0p4YXJESVl4RVZKQTJSZkFnVVlaZUtfZnpuc2JoeFA0U1cxSHpsaUtPOGJmdTdtaFlWdGVJbTlHVFNNcWlvaXExZ2lyekZhSHQwaTM5aW1rV1RreG1kMkd0ddIBeEFVX3lxTE40OFMtN1JSS09yYi1ISmwtd01OTEZrZkpUM2pWQ0Zkb1pjem9LUnpfM045OUZyZnFYSnk5VXpVRjJVbjluNVJEVXhHOGNYM0pRYTBIelNxVlczZV9PeHBNcko0OElCSUVtang3Z1FRSmYzN29WZlRFNw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Veinte sanitarios de Castellón llevan salud al corazón de África",
-    "source": "castellonaldia.elmundo.es",
-    "date": "2026-12-13T21:16:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWpHWXJKT1UyVTl1RDRRZTJHRFh0LTdTLU1wU0hEVGpER3lQbGpyNXNHR3pMbnBBTDdkbm1HcGVMTGFKc0FLYlM3cHVsOS1Lc3o1eXV1alFNelVYTUh0aG4wYlJ5TnZfS3BPMkluUm9FOGhZS0w5MEZleGQwTlBTc0o1eFU2czN0SlpiaXA1b1FKQVFpTlFKNFdjem5hLTNrRXg3ZWZtVTVUdjMxcUgySnktVDM1NHRI?oc=5"
    }
   ],
   "abc": [
+   {
+    "kind": "innovacion",
+    "title": "EE.UU. aprueba el primer test de sangre que detecta signos tempranos de cáncer",
+    "source": "ABC",
+    "date": "2026-12-16T09:53:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3RUUHJWUms0aTQ2WVFFdzA0V29VclNNWWFkMFd2UjFxWTFKTWxWdG1Yd1RiZUh4bGxseU9CYmVpZXZYeGhnbTQ0dHRYZEp0X1NFUDMtVE1MUmZhM2Mxb3ZvRmI2b2I4cno0YnZ4Y2NId0xkSUxKczdEdzVzX1ZKZDYwMVdHTnl2RERic09mTEt5WGVZc2JtRENB?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "Raúl Méndez, referente en investigación génica: «Comer continuamente hace que el hígado pierda su reloj interno y acelera su envejecimiento»",
@@ -4908,13 +4936,6 @@
     "source": "ABC",
     "date": "2026-12-14T17:53:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZjFidFZuZDdvaDZhQjk0RXdEMmdEOTRSMFlwNE9YVkJJUDVUSnNjLTlKZ0wteVlTaXRDTzFZQWEwdm5PSXhmVjdnOURoRk5BTUlrOVFsNTdlWFVKWjNNamJIRHR1aUZlSzM3bjRjaDBZN19vY1hPMDAwMXUyNVBXYTZ5NkRpOFBfaFhPWHctRklHR3duRllDUC1JMzdjWnlFUmVoODhic0lwYTI5VXBnLXFTS0hDOGJQbkw4dFFFRDhJWWtM0gHKAUFVX3lxTFBjOWx5LXZ4RmZpOTRXNUxYeG1rTFMzYzg1VUVtOEVXeXp5eldHMUU5M2pKSmxycGFUbl9hRllwcjJldWl0VUNEX2doWE13Yy1YNkJWc0l2OGhSZHUzUGFNUk9wdWNRMjVjY2Q0RHVDZ01XTVBQQ2ZLU0JTVnBCTFlZdlVCeVhSdGhiMF9ieEZHQ3l0b1pLblcwOFU0WE5Ncl9xNFd0WS1PMzVBNmw4V1Rxc2xGYUo1akk5TWxuTk1RNmRxOWducE43YXc?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Netanyahu acusa de parcialidad a la comisión de investigación del 7 octubre tras oponerse durante años a investigarlo",
-    "source": "ABC",
-    "date": "2026-12-14T16:39:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQemkxY2Y2M1hsNGZIWTluYWxSNEhCUW1JampkWHVPVzQxNlhHM2dENUlRNmtMb1ktaWlTZDdLVnp0SVVENXd6OE8xYlFyU0NTTEhibXpCZnJtbVlVNVpPOF9xdUdUcWYxbElmd0wzM0JlT1ZVSWNjMmVWRHFBZEdsNWFJSmdVeGpvSTVkYTlJVXdEVENTeGVKMGZueVV3R2FGb3Y1WjY5eHIzREJ1RXI0NXBB0gG3AUFVX3lxTE9xQnVKdEhZLTJnTVM5VlpVelJUcklRZ3BxNlc1WUN5WURad3k4cnZQc3ptRTE3bTFBUElRWkJEQ2MwNW1FZVB0SXZfX196TkdOeEhiT3BidzhXNUdCamZuTzdVMlI5ZzVWcUxCREpXcnJWcjFiUXI2eFpVcGJJZHhWLURwTzZpVXAwakNlZWNoSVNRYlhUbHN4VlJvX3QzQ1dad2RjVmdMUk9ERkJDUTNPbDZGRkJOTQ?oc=5"
    }
   ],
   "rtve": [
@@ -5221,6 +5242,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Colegios de médicos piden reformas legislativas para perseguir las pseudociencias",
+   "source": "Redacción Médica",
+   "date": "2026-12-16T10:16:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU0EzdGl4MGkxSV9DQ2R4cUZ0dGpiTDFJM3I2M0JBYUhMM3ZRZnNaWlR2QVNFaENPYUlEN0FBaHhTekxJejhYNzdsdkNFUThDTjNzVUl2UGwtRi1UNzNnQThfX0RTMko3cE5mbXVuMEZvTzF3VEVMQWZER3d0VThJVmJIZGRsb3JRM01ia3FyOGx4bnJmUHhVWE5sNUx6SFdPbXYxZG1JTFBZR0cyQUZqOWRhQk9fajZnZzNBSUNyaW9UVzhhemVMZ0lfS1JFSDBhbXBLS0xjNlp4cjhSUUU0a1JpWC1IZEpLejktbE9BbmPSAfYBQVVfeXFMTUlqengtQkZaQUlzazVKSmNSV2FYUDFyZEoxOHpjbV9pd3Foa01OQjhPYk9xMEdqS185QlAwMmZ5cjJZM05reFVnYVFrbFBjQW9CNDc1TVBLTUpjcVpNRncwazJ0Vnd6eWV0TEpiVXRsVWpZSk9qNW01V1o3Nm9adnRvNjlmSUpnaFhqRmprS0JwaEpPcy1jUVhRTjZ0RjVSQ3lJZkFiS3hscEplUDdVZ0k5Z1dtR2l1RmRMcFBWXzNibTBwVW5OYWg3RTVGMTRGTGtMTGdSbDNNeVlPMTVqUGlmVUR0MThjZi1JX2M4cTRMRDl4ZGNB?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Sanidad publica una guía para atender el sufrimiento emocional sin medicalizarlo",
    "source": "Gaceta Médica",
    "date": "2026-12-16T09:58:23.000Z",
@@ -5340,19 +5369,11 @@
    "outlet": "Redacción Médica"
   },
   {
-   "kind": "noticia",
-   "title": "El Parlamento Europeo reclama una ley vinculante para que las enfermedades raras se diagnostiquen en un año",
+   "kind": "innovacion",
+   "title": "La Organización Colegial Veterinaria aprueba sus Presupuestos de 2027 con foco en la protección de sus profesionales",
    "source": "Redacción Médica",
-   "date": "2026-12-15T12:52:31.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQzhqVTRQenMzSF91ZjJfckZCRFJLRjdFSjBsaE1WUW0tbm03SmJCajJQbHFSN2RQS0tTSm51MWpTMTZOZU1ETXZFQWp4ZS1VZHNnT2plZF8td1hTWmR1YXJEY2lFb2pDOVJGdUpUenkzZ0IzbVNIMl9VOHRwWUQ0Z3ZDOTU4ZDNDc0RwRE9hTVo1bG1wczNtR1pldXVaTzBwd1FJSEdnTE10dlMySGt5V1A4QUZET21CUEJoRnFnQzVwdHlYRVNwRjFNU2tWSVAyN2k4eHhRWW53X0FLSzNQZGI4QjNISV9oTHFnY3drbGRDaTJFbWUyM3g5bFFNdmpzcEg3ZmlfUFNVUlZDVlpna0dmONIBmAJBVV95cUxQSUlyZnViTjk1VXhpejJSeUEtMENaVHZrUjZFYXBkVExjeEg4d29LUzFndGl4cUpDX2YxVmxaV0Z0d2dRdmdBWVJYRjIxUnZRLWRLV28zaU5OYkRiaFdac2tMendoWEtJSU41UVlhb3RGSFBfQ2p6TTRfN2Q4TEt2VXVqUDBucl94QzZFbXlYUXZlMVhNZnRnVFBKMnBydTVndGRVT1VXdlROdzFWQnVzcHlOMk9zZ2dNc1BybXZpT01OeUFHVzF4NUd2cVFYSEVmbnZNeTd1M2ctNVg0eEY4Q3BYQ1c2R3lwb05GT1RRWDdsYUpwMm45a05wYTNFOVcwcl9MZE1xUmZKaWNIZXdOZ0JpNHhiNWRB?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "España reduce su riesgo de muerte pese al envejecimiento, pero repunta la mortalidad infantil",
-   "source": "Redacción Médica",
-   "date": "2026-12-15T12:52:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZVp6RFFyWnFobVpmZzhQZWI2TzRNR3FVTTFaV1JYTUZ0OGc1dUVZZThxNzcwbFFDZkVQbVJ5QU1RZ1FwNGxXdzZNNWlpMGszNkkyMEFrSG50M0hiVFE5YmdpYk1tamZOWEp6dUFIX3F1QzZ6eFhBYU9LM3JpSkx2RW5wQWZOV29aY0ZnRTM1ZUlIY1I3MFUwbW9aRHpQaUZvcXdYanZkVWpNdTNxdV9NM1hlTzMzWTNzWllfb2VSTWJJdzRsX00wNzFXLXZSVm9zWjNLUXR1Zl9fUlBlVktTT0pUc1hsQkY3MFVUWG0tLWdVdV9Pb0R6QTNBcXJJSk9oUnhDVC1B0gGLAkFVX3lxTE5UaDZrRVhYMDhobC1MVWE3OVlpQ1NHXzdCdUpGTThnajdPZFVQQVhFeEhMYm9RcnJqN0FCMGhmaHJIV3VOdkt0MjFVVlhhbl9mM1dZYTNTWE0zZHdJNThCSXJ1M3FBQjRZU1BKMHBOdjBCcmhSanJveHp3NG5oQzdXQzdIczJvNHlIRjFSRlN1dExhZHJtZ05oMWR0ekhhVE1yZkhoM2NRY2JBb1paVzByUWM4cjFYR2tJYWtTZ05Ga0RKellBSjFEUUp5Y2I5MTV4WnlxdzBBS0pjeWF6bXBtU0hROWMyTWVieUI5V3NacE8wQVNYcWlRdm9hNFNyR3JxbVlpX3dSZWVrbw?oc=5",
+   "date": "2026-12-15T13:25:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQlRlVi00ek50V3c0bHdKTWtXTTBCTkJzWXU4dnlfYmRPQ1BxTVdxU2FfRW9RODc0dHBuMHVWNUlYMkJLUXNUQkc5UDJjX05peUQ4VE1Rb0VwMktmY0oxcllvbmF2ekI0YWdULU83VjJPUTFPUzR5MVVOMXNya2xEcnpyTW14ZWJGR1V3SVhjdFZic1lmdXdxNjFmQWNvYW9wWFpBbmpidEpWYjRzOXJRVktNVUplSVFIMVhjM0NYZ1hQcHZiSXVCZ2lOQ2FYMlBxdjliRTB1UzRkeVdoWjYzNGF6R25MTWN3aDBVOXZRRldlb3JoMFlINE1hUlhEWHVBbXfSAYcCQVVfeXFMTVFSUk52RHRhczVPbVU5akZFckNZR3ltdHhNNzE1V09SNmZqbVV1UEIwMjM5X25PUkJTam03VjJob0RpeTVfRnF6MFpxdUpTdF9Jc1hMVFdDWW0xMVNwOENxZUJ6TGpBMVpTcExkQjdiZnlWMDVsMEFHZ3pxc28yOUxCV0FvNk1aN2R6WUk1dW50Vzh6V0x0TXNJR1RfR1BKRmtScEQzVWJzREpsalRTTW80TFlKTXBBS1hrdGxjVkFwd2tCVFF1VGE3My1qT2xEMnJkWmpWaC1jQjBadWQ5ZVJFc29hd2s2XzdLa1lCMzFEQ2R4UmlBUUFZTjExaWVKYUctU29zYzg?oc=5",
    "outlet": "Redacción Médica"
   },
   {
