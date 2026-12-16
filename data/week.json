@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:49:07.841Z",
+ "generated": "2026-12-16T09:51:28.810Z",
  "since": "2026-12-09",
  "until": "2026-12-16",
  "sedes": {
@@ -10,6 +10,13 @@
     "source": "Espacio Diario",
     "date": "2026-12-15T11:02:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMk5mOEFGM2MxenA2eXVsVWtfYWtyWkx1NlpqS19RS09ySDhicDQ2LVV3TlNZLW5vQWVXZkRXVGMtSXdEb3A4RW1pS2RGWmNFeV9lTERLLXFndnVhSENPb0JjbDhaM2Fla29Id2dXVUlqWjFoQXJIM0JqRDB5RVB5cUozZUU4OGdRWVRESXR6R01NSlIxaFhoRjQ3VEZsRzJORjY3OVR4TURtQVNzeFFGc1I5Yl9GNEZKUDJ0cjVqN0ZJeF8zVF9VN1BR?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "ensayo",
@@ -24,13 +31,6 @@
     "source": "ClinicalTrials.gov · NCT05457283 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05457283"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "publicacion",
@@ -182,13 +182,6 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0tWcW1QS1J0aDRkaUR4eFQxdkRlRGI5bFVKc1FkRjhjeHFUZmVpTVJFTUpRMHpISEZrdDlhMThkVTZpX3R0ZDd5NXBqTW5XTGZpM0N4NEk3a3hJeVVEUU40c3pzeXU5bDNFUGI0NXNGUnhXaXdwekoxMFBLSWtCVDA5RWJfbl95b2hHOElsUEM5WGxCZW84aFpOZ1dXQ0huYkwwV2x4NnQ1TGpFNXBJNHhfODJuZy1zZF9EZVZNdktjd05WXzktSk5SejE5OThwVnRSM0FZZkVNdw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
-   },
-   {
     "kind": "ensayo",
     "title": "DiamondTemp Global Registry",
     "source": "ClinicalTrials.gov · NCT04735016 · active not recruiting",
@@ -201,6 +194,13 @@
     "source": "ClinicalTrials.gov · NCT06598306 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06598306"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -1189,6 +1189,13 @@
   ],
   "ileonor": [
    {
+    "kind": "publicacion",
+    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
+    "source": "Aliment Pharmacol Ther",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1111/apt.71141"
+   },
+   {
     "kind": "ensayo",
     "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
     "source": "ClinicalTrials.gov · NCT06667700 · recruiting",
@@ -1201,13 +1208,6 @@
     "source": "ClinicalTrials.gov · NCT06091865 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06091865"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    },
    {
     "kind": "noticia",
@@ -1715,6 +1715,13 @@
   "vithas": [
    {
     "kind": "noticia",
+    "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
+    "source": "Espacio Diario",
+    "date": "2026-12-16T09:44:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQlRrNkxDcS1aOTg3MUV5RXpPMnJ4ZEYwdVFsXzNSS0FVMFprYnRRUDl4cTJPZ0RoRjN4RElMZktCNXppUzBMY2ZxTkZRWDRZZmdkeW9xSXpWMjYtMjc5OUV1UFZtckRMc1VVLVRzbVR2bU80c1VoazhvU1Bkd2h3WjNQeGhoMjQ0a214WlJFb3lPaGtfQW5zT2tMMFEwOXgxdy1qZlBuOEM4YXcxWmhhdlp5VG5wZw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Ivon Yamileth Rivera Deras mejor médico de Geriatría en España",
     "source": "El Mundo",
     "date": "2026-12-16T01:16:52.000Z",
@@ -1817,13 +1824,6 @@
     "source": "Vithas",
     "date": "2026-12-10T09:25:10.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaE5EcjMzU3RsemN5dFdRRUtWV284TkFralBxanhRSXc5aXQ0OUpWNkhpMlJuQ21mSE1kdFNzU0tTR28ycm84SUhtU2F6QXZial83QTZGckt0b2hMWWkteWZiMGRnbER3YzdycVZMeF9YTXdabk5aTjJkb2dHTFRBNHZOUHBpX3BZYkxtVjFtZTVNZG9McG5YWUEwMXhTX3lwTWhOb3pxellGZnpjU1I4WDZGNWtzUWRsVTVPeHBfcThqNm1OdU9veUdjdlFFTHJjRjNzNmZpWGlUZw?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Elective pelvic nodal irradiation in high-risk prostate cancer: are we still asking the right question?",
-    "source": "Clin Transl Oncol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1007/s12094-026-04592-2"
    }
   ],
   "pfizer": [
@@ -2994,6 +2994,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El CNIO forma parte de un consorcio internacional que impulsa la personalización de tratamientos para el cáncer cerebral",
+    "source": "Uruguay Al Día",
+    "date": "2026-12-10T15:13:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMndkV3A5ZFhmRmYtOHk3Y3ZZd0dOMU0xa3daWnRpamNLTTI0LXVtZmZOdlI1TVNZdnRaMTVLWXlhN2dVN2VpMDlIODg5MDRsellBdW1XRkpNaVFJcWs4VGdKNHhwS29PQkJQR3RqLTRvRzIwVlJpMFEyMF9tRjFvMmpqT0FlOGc5UDBQakV5NjBuVWR1Qk83cDZVaXBiOEFDVmt1a01jc1EwWlpsX2UwMnBWTmEweFpDQ3pCbnJrNVpQNHlUbHQyNk5CUzR2MlJnN2RscHZDTVhZMUNCRGc5c3VFYw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El CNIO participa en un consorcio internacional que busca personalizar el tratamiento contra este tipo de cáncer",
     "source": "El Confidencial",
     "date": "2026-12-10T14:35:00.000Z",
@@ -3014,18 +3021,18 @@
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckc3d25SdUpKWFJlRXZ5enAwQ0k1cnd6bWswZWRBQ3ZhN3BMZ0JBaUEtOGttdVc4UGlTbDczSndsM1hxZFRfeV9TTk5qVVo4ajI0VDBESmNOQ0lOa0IyeXFNcy01VTJVNzdOaXJFemw5a3BtM3FPYmZzbW9GNFJGUG4za1ZQaXAxS1Axb0MxVWJNM3A2Q25EMXA4WnVFT3JqZEtHTEtFRU5FOS16M3l0WFRDYVJnaEhscjEyR0RBS0QtdW5yNzFYUjBFbWtfdkZSV2lwNDQzeUtNX2VndkY0TzNNMDRoYkZ5WFdOVmpPbWo?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
-    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-10T12:23:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
     "date": "2026-12-10T12:23:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Cultivar el tumor de cada paciente como ‘banco de pruebas’: un consorcio internacional con participación del CNIO busca personalizar al máximo el tratamiento del cáncer cerebral",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-10T12:23:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkNXRHJRd05LX1hrdmY5NXFuallIMWpOcGYtelRTbGYtX3VoMUgtSmNNUUV0em40OUlNLXdIWmM2Y0ltNDRkWkRZdVZtQ01LU3NxYklHZDFoLUtlVVVkUldSdlc0WUhoZEt5QXpyT09BcHFxMmVzemNiZmtpRmVrMHhwdHYyWk9GOWZTX0dfNUR1NnRwT3ZXdGZBNDRtN0pVRjVHMmpLckYzTV95SUNWNkdVV1c1UTZ2dVllcDFQVmNuR2Y4Z0QwZnFERG9VUnlJdTBRbzNZSXNlNUpBb2FGdWlfVzVqWGIzaHF4RVRhSU5BYTJOVlZaTWxSS0pDRDlxdDJEWGlHanlVVFR3cEYxZElJQ0E2cFBaVVdtcFFDREsteVdIT2pUQWowd2s?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3266,6 +3273,13 @@
   "sanidad": [
    {
     "kind": "innovacion",
+    "title": "Sanidad publica una guía sobre sufrimiento emocional y límites de los fármacos",
+    "source": "Diariofarma",
+    "date": "2026-12-16T10:06:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGM0empTWjVlUnBoY3ZUa29scVNoOWVheTNvOUtuYS1FMHlBNmpBVUs3UUZ4N2tqZDlsalBxcWdtM3N1UlpFT0FSaWMza0RxZG02c3ZqLU93cWVrUXhpY3JMQWQ4MDNpYjF5THZLMi0zVXNjeFdjN0l1bEN2VExJbC1CbmtldHBrUF9tYVRjUjlSemM4RUxnVnhSQXlSQ2o2OXNyUlhfODR1c3ctakp6V3FnMA?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Censos de electrodependientes y reserva de fármacos: así es el plan de Sanidad ante apagones",
     "source": "Redacción Médica",
     "date": "2026-12-15T11:22:14.000Z",
@@ -3368,13 +3382,6 @@
     "source": "Ministerio de Sanidad",
     "date": "2026-12-11T09:03:37.000Z",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rdGZvd2Z4ekdQODFQdENMSTMzMnFrc0RJa2lpeG95UlA4VmZ2RFVFa3FoTHQ1VjJJNncxMHQ3czFqZzlEUVJMUWN5VXZnX29hQVkzaVhucUQtVkdmbVRJajc5YUpGYUNxNHc?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Ozempic se afianza por quinto año como el fármaco más costoso para el Sistema Nacional de Salud",
-    "source": "RTVE.es",
-    "date": "2026-12-11T09:01:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnViai1rNndwWk44b0xXS2ljZVpWNTd6NG5KaDhjSWMtSENYbGV2b0M3bHhqWVByc00zSE02RHk2RjMzMU9WVWxveW1pM1RMTVJDWWtwRm4tVkV5S3JQSUthaVk3M0VUNXBMVTF6WEwxUGdRN09iemJ2Vm12N2ZoUnJoUXlvWmxmU0hPdl9vRnhxMFhULWpGdXAtVkptQUVrUjRvRFlrbTVoY1YxdmtWdjE4RTcySzREZXJNeHRDVjUxNjR3aGp5d0dVXzdhMUdielRETVRR?oc=5"
    }
   ],
   "ciencia": [
@@ -3542,13 +3549,6 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Biblioteca Virtual de la Consejería de Sanidad",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3561,6 +3561,13 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
+    "source": "Diario Público",
+    "date": "2026-11-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
    },
    {
     "kind": "noticia",
@@ -4128,6 +4135,13 @@
   ],
   "upm": [
    {
+    "kind": "innovacion",
+    "title": "Las startups ganan protagonismo en la apuesta de Madrid por la innovación sanitaria",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-16T08:23:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1lVdUt0d3o2Szl5VHdVRzdBNjNZZTM1WldzT0NkZ0tSd0x6XzdOSUhrZEhWbEJhSk1adkp1ZUNUSGpsbWxoak1iQjIxeDRjRlllMDF2VWRvWkZPX2ZGb2J4eERXMklvWmtmVHpiTWd2eWVDcHVJSFl6N1U2TjVHanM2U25lNjZTa05ySUdiNmtBR0VtLTJUY0xnOEFhRkdsZC1DYkVYcmxrenlGNGdpLVd1SklOeVF1bjU2VmJWUdIBxAFBVV95cUxNeVJwQzVXcmM4bWhYSFBtWmZkVEE0RHRkaHhvQnZoMnNDLWRvTjdudHRSU0pWX2xleFN2Y0NyT2JGWERHMjVNSFZyLXpMamVKZTJLYlpEYkhfMFo3QmhTSXB6VWtreF93NzBUVVRHNmFsblFReWhJX0FlWkgtRkZKeHphWlZRN1VHbHV2TzZQd2otVDE4by1iVEcxS0t1OHdMYkhKajlyNUhRU1pHdndMdWJhZlkyRm1RSFM1dmd5bENzREhU?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Tres estudiantes de Veterinaria de la Complutense consiguen Premios Nacionales de Fin de Carrera",
     "source": "Animal’s Health",
@@ -4217,27 +4231,6 @@
     "source": "J Exp Bot",
     "date": "2026-12-09",
     "url": "https://doi.org/10.1093/jxb/erag619"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Universidad Politécnica de Madrid celebra sus 50 años de Campus Sur con una carrera contra la ELA",
-    "source": "MARCA",
-    "date": "2026-12-07T09:03:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHEzMnc4bFBvc1lqMmllSDlrZUdKeFdleHlYU1JZcmNnUnhyT2ktb1hPeFh6aWJvd3pjWHFQVE9PYmdwNS1BSjVZSEdPd2xrUFBwV1JmYWtudzJpamRVRDgtSEY2Zk1zRkFIelc4M0NUcWNsZ3RaYXFtZVBndDFUYzNMMkFnb296Z0ZZR3cyOERlRUMyd0VZcXFvSm1nWUVLTkdBalF2MEhCa3hZLVJjbHpDTlBYQnhPZ0dKR0J4UdIBvwFBVV95cUxOODVicjJSeXhSYndmMUhwVDV2R1ZxTHZwUUI5dFVaa1h0ZTZNLW90b3hWTjk5NTFGV2Vla2VuUTU5X2VmRUFzdXNOQWZUekhQTmRQN25QQm1iQVhlM3QyR19LYTg4S3BJaTAwbnpfUFlvR09YOHd4aWpMR0lvMnBJSWs3aHhiWWpadjBWRVpYcmJzbUxvTHJPM1ZVQlVreFRnNG5MUFl0MGl5dWt1ZUo0TXUzc2V2QmVjbzRpNVNvdw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Comunidad de Madrid creará junto a la Universidad Politécnica un laboratorio de investigación e innovación urbana con proyección internacional",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-06T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdHVpTEN6WUw1SFZJcWJZMGIwWm1GZU5ORXBJX2NFdEJqdXFBOE5SOWxuWWE4dDBSNl9tb1NjQnRvUHh3bGFzZlZEOEJDcTRGUGFPX19aNWhIVlF5TWVfOUo5RUtFbjRuWGZBX2VLWjRKQWYtaWp4ZWllXzBUQUl3aktyTmtfeTRFNHVSc1R0aV9rWXF2Wko1UDV3N2lDWGY5RzdDYjFNb1NCdWRfTFNUd3VLa0IxbnR4d1d3MjJGdEg5SV9KSWtFWG1ZTGpIZ1lwY0J2d2tsNWxPUWxWbTZyYnZHZWlhYmdsVXFHeHM3VERBNEJ2Q2tCaTZLZ3FDbnd2Uzhj?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Ferrol acerca el puerto a los alumnos de la Universidad Politécnica de Madrid y refuerza su compromiso con la formación",
-    "source": "Naucher",
-    "date": "2026-11-26T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTEVaT2FaQ0REcWRBWmRPbDFnekdERFJBRHk5NmpaLURUckZUeUJMT0VWR0I3YVh6VnpPY0R0SUxTdEJsNFJsei1rSDlQUnhYSmpNdzBhYmtlTnhSc1pnR1hVQks1dmthRFlFQW96S05kYS1NaV9qS3p4RVBXSVgxdDJGQjJjeFFrVjlITEc0Z0tGS2xPOVFzczB4MUI2eU9mVy1XdGJ6MUxzT3BvTlh5TFU0QjhMZkN5clpOb2tac2hxVmpHczhmNGR6ejlLVzFqYUhNdnZkNlZuZVZM?oc=5"
    }
   ],
   "uc3m": [
@@ -4340,18 +4333,18 @@
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid formarán a los futuros ingenieros en Tecnologías Cuánticas de España",
-    "source": "Atalayar",
-    "date": "2026-06-26T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
-   },
-   {
     "kind": "noticia",
     "title": "La princesa Leonor estudiará Ciencias Políticas en la Universidad Carlos III de Madrid",
     "source": "Estrella Digital",
     "date": "2026-04-27T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTjdhYjE4VHZZVWRjajlyUVBBVE9kME5JTzdzMm9WQ190dTlVN2N4dGZiMlgzdmFXVHZJekk2dzltRnhyc04wYlQyWk5NUUI0RGVkMEk3ZmRpZ0Z2eFk3NnJsVjgxT05ZaFlhaEZUZ1IyX2ItTzhhX2lMcFVTVmYwQnFwdF9KRmNRZWlJY3NXX0h5U0o2UjJ6aEh2ZllBSVcwUEVpdmJHMWExaTVRS3BIQTU4UjBZYVppV1JjSlhWMjExcXRjbkd2Z1o5cGdHR0s0RHVnWWxQTDJfLVVwNGotUFIwcXliT19U0gHuAUFVX3lxTFBBd2huQ3BQSVRMV0NIcGpNNTlvekZEZVBnYW9wMTR6MG40a2QyMk1najZSVFlWYjZad1FSUjBaSzVPZzlDd1llRzJoOEkwd042RUpSRDJvWkZhUEVEdjVGSUQ3emUyN0FBQXIydWs2ekU0OFJnX0hoaUhFY0RnVVFTOUFLQ3NIZjZ1OUpvN09RMUJFNlBQdDJzbzVwQVVTWTJQNkl6NXU5V3MxVG9TcXhnS0R3Q3FSdEdSRFdNengwUVIxNjNVdXJlcWFwcmk1ajZBT245Nkw1WnZTUk9GMmhjNWRrXzZOTmtzbmVzT1E?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Indra Group y la Universidad Carlos III de Madrid crean una cátedra de investigación en tecnologías cuánticas, espaciales, radiofrecuencia y electromagnetismo",
+    "source": "Indra Group",
+    "date": "2026-02-18T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNLVNJYmM5dHFsb1EwTkh2RnZ5X2VKQlFmUVNsVnA2NFpTNEJ2VkZSMFdOWElZQUpqYWNDOW12blFubmF6b3g4SmxKYlpIa0JBS21QSng4STJDeUEwRHFsdUJvOGx0Z2g0UG0wSnZaaEYyTzVCMmh5MHM2Vnc0Ry1NbjhXcUh5aG1kVGh2S01JTjZjMDBOU3k4WGRJR1lPd3A3UDhCZER5d0t3ZmJPclF2NnlnVGVXWnlGakQ3TWlydlo3bzBrWVlsQ2I4Y3JzcmMwUFpXLUlIek1BN2FrakxjNEgtOWltR3dJY1dfeHZLWkw1MGZETUFSSUtZWWc5V3c4dlh3UVZTLWhpbmxWbGE3Q2xTcjFUNEIxWmdhWDFfRHo?oc=5"
    }
   ],
   "urjc": [
@@ -4462,10 +4455,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "La Facultad de Ciencias Jurídicas y Políticas de la Universidad Rey Juan Carlos inaugura con éxito AI-LEARN, el primer laboratorio inmersivo de IA y Legaltech en España",
-    "source": "Universidad Rey Juan Carlos",
-    "date": "2025-05-14T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOc3dmcFYzdEpKUXdMbGtKMzlnZEIxSHp1NTg0OHdYR0s5em9MM29NZTc5UUQ0cmRBdXQyZmlQZnk2N1VkZy1sRk85MFo1OWFhSzU1Y0trYzE5UWdzZVJRbFNvTDlGOGxTTks1T0pzbTBTWmtEWkJuODBJSk56bnE4WnNEX0xCQ29UX1ZSNV9pcUQwSDVyR3hqXzYwRjVUR1R5NDdpU0Uzekp5R011TDV6eFVGS0h1MkMzNGZRWV9LSEI2Q1N6NFVNQktxSmFuLUVzX0VVVWJrTjRETmZCNTRBLXpreGNUeHFBZkJKMUJSQ2NLNGhqdlE1RHJGd0dKak1PMFNEbFh0MDJSSFowSGJQaTc4OElYWVpXLXhHZTFJNzIyN2dKSFY4eENnb2YtMGtSUDUzOHFvLWFpWEs5LU9OV0dRY3lBdGt0Qmo0?oc=5"
+    "title": "Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra pionera en Cirugía Robótica",
+    "source": "El Independiente",
+    "date": "2026-05-14T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0VvTkJucmlYWjFDelFqLTJ4Zk10VG1maGFkbG1VbXExXzNHZ3RrcUVQMXVHQnlXeFFpb2tzY0hhOTBxTXRSeV9NOF9UVlJGRF9PTEtOYVlnQndhX0owcGJSVmxkUGsxYmZIZDBiM01CRFJYSHB0dEhrZEozblhzREZqZGtTWkd5aHJEMHoxeE9PQzRXRXlTLWlRNkVJS2NGNXJKRHp1NkZaQW5iSnFwRm5Db2J5X2szWGlHNUNfUWlydW5RcWx6NUkwZ01jOWVwenFpeDJEMlPSAd4BQVVfeXFMUDVUQ0pKVXdsY1QxZTQ0c3M5eUU2NlNwWUkwaEtlSnlLeXVLR1phUUd2M0V3RjJKREg5VTRKSGZNRDZ1bDR4dEgzYXd1cDU0RTAxSmNkblgzdzg0QWRKSWFQNFYxU1llWmFLazl6c1VXcFYzOEFkdGMwMGJGWFFaWXlBT0MtdDQ2MU1IQlhNaHRUeTEyQXpmZjNnSEtFc1htRV9zYlp1UTlCbUJaWmpSQ3FZR2YwVXF2Y3I2VUxHVm83QWg1LUhNZThOZ1VyXzhVQ1h6aGxxOVl1UEdOam1n?oc=5"
    }
   ],
   "uah": [
@@ -4588,7 +4581,7 @@
     "title": "EE UU aprueba el primer test de sangre para la detección de distintos tipos de cáncer",
     "source": "EL PAÍS",
     "date": "2026-12-16T09:07:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT1FLMjEyYVdIbEl1dlZLNXg2RXNvWkZSdFIwT3JEVWRNeHlkRGVCYVRoWFlLcnBTc1l1OWVVU1Q0cHY3TXB2T2xOZVlvME11RHZRWmxKNU9ibVdGSUNMaWJlbFg1bFI2elozRE1kOTk0MVBaRDViendKZTlhWjBrTk14SUhGeERGbEZBOWFkZ25JMzVDeENicWttZ1FvRWhzSnBSVzVtVFF6YmQ2ZE1kQ1pQdjFxbWw2S1Q0ZkZwb3QwWlFuc2RKcQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT1FLMjEyYVdIbEl1dlZLNXg2RXNvWkZSdFIwT3JEVWRNeHlkRGVCYVRoWFlLcnBTc1l1OWVVU1Q0cHY3TXB2T2xOZVlvME11RHZRWmxKNU9ibVdGSUNMaWJlbFg1bFI2elozRE1kOTk0MVBaRDViendKZTlhWjBrTk14SUhGeERGbEZBOWFkZ25JMzVDeENicWttZ1FvRWhzSnBSVzVtVFF6YmQ2ZE1kQ1pQdjFxbWw2S1Q0ZkZwb3QwWlFuc2RKcdIB3AFBVV95cUxPOGhrMEVYbHhQOG80Sm5uRnpfalBSWDlQZW53TV9jNF91UU1HZ2xZaWIybE84LThsc2YxQ2JqOXZyQTVZUVhNN0dDbEFjSzJSMkNDRWRpeHRRR1V0THRHaTVjRWdCckVCTGR6Y0pESUZRU1MzMVo0QXNjejFLeXJjMFhoaEZDWDMzSEhvYl9sTlMyMFl3c05udHFMOXo0SndEVTB6bF9IRF91ekh0dVEzbkFnOWVySmVSNlF0aG5MY3FKVmF4ajdVY1dZTXI4MXpIelBhd3YzZnRGQkhH?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5228,6 +5221,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Sanidad publica una guía para atender el sufrimiento emocional sin medicalizarlo",
+   "source": "Gaceta Médica",
+   "date": "2026-12-16T09:58:23.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXQxTTJnYzlxUi05M3pacVNDa2lUYUd6UFBPVnJYRUlVNUJXM3FnS2FGTGI2VEtwVGVtVXhnMnFWVXNTMUJQTE4wS092cEo2SV9yNk1wZ05WTjdJZ25RUU1YSEdEQUtNLTRQM1NRdjY0c3dKVXJ3dmpkSUR2QXpBeF9yX1JsWVZmT3NOTw?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "supuestos Archives",
    "source": "Gaceta Médica",
    "date": "2026-12-15T23:10:23.000Z",
@@ -5380,18 +5381,18 @@
   },
   {
    "kind": "innovacion",
-   "title": "El XXIII Congreso de Secib impulsa la colaboración universitaria y aborda los últimos avances en cirugía bucal e implantología",
-   "source": "iSanidad",
-   "date": "2026-12-14T19:26:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPck1wTUJVOWNESktIcVhaU1A0bXZKd2VFVFdtTVFJa2RjZmtiX0tZY293azAxQjdIZkhMdk9DR2I0MWpRVDZPQ0pWZWl6WW14Z1J5NF83WXFNUktNTTlNU19NVmR0cU1Qb0hIeEdQOW9JSFVXeGlzckF4VXNkSm1vaXF3YUN0clhwblBIRWptcTI0ODBkanRwYUZFZHJkcjN4Wmw1R3JMRHh3WTZnUWJ1eklyOWlaN2d3ZW5HZFdSbFk2cjN3NWFMYm9WanVkbklMTmJpNlNZUUY3TjAzT3d1QjBXNG9qY2hoaURv?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
    "title": "Los medicamentos genéricos de apixabán podrían producir un ahorro de 200 millones de euros anuales",
    "source": "iSanidad",
    "date": "2026-12-14T19:26:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVQxaGFlM0txcFdTZlVSMWlBeFpPZkMzRGxobll3dlc5ZWYzQnAwYUxiM1M2aUwxdmU4RjZQQmlwbFk4X2ZKbXp1LUtxNzBlNFluRDZ6dHBQQWt5UjRyV0pFclNrc2hZUUVsR1BSajNFem56TVNPTjZpUEY1VW9jaDZQdkJfdk1sT29aOEQ1cFhiQkNzVDRNNy0tV3VSU09LYkthZVhydHlVOFRULUxiZg?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "España tarda 465 días en financiar medicamentos innovadores desde su aprobación europea y 358 desde que se registran en el país",
+   "source": "iSanidad",
+   "date": "2026-12-14T19:26:10.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSVlGaFU5OTk5cEVaUFRjLVZBWXAyMmdHdVdoUjJIWkpjNk9oRUVQdTBSOV96T3VkRUxyVzM2UEtfRnliaTlyLVFXbE9uQk5VZTROdW1lcy1rWnE3aktLN3JnYTlCTmtUMXVkRzdPMG9pQXZIREhPSTlyd20zd1dJdXBJZVRIMHA5WlMwblowV2x0dDdKY3l4RnNGaFhmY0lkRXl5MUN1eHVHaHNJVnVCN0taRDhKamlYSlBfdlFRdHA0LXFXaDlEalhtUVdycTBoSnUtLWVMNnNnWVp1ajBBdVg2S181ZklzQ1BQQg?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5457,14 +5458,6 @@
    "date": "2026-12-14T13:36:42.000Z",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObUZ6cGRVWEpqSEhpZHF0VzBqNjBUVGxDbVFKMG0zNzBlRGExclFXR1daQ3JpSVVaYlA1MGYxRnRPR0NxRC00Ui1kWnR2U24taGxRbHlILXRmX0xQdlhWSENaeGZHRGpCcEd5WkZqeUVkYnp2Vk1lU2dyQ0V3MEVxYkUzWTl3OW9fZ004eW1jWTYyVzl6b0tFVEt6UXNPRzJLajBqMngyUGREaWVvX1o5cVhrcDRkRU9GY1RsWUhFYW9kNnJT?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "¿Por qué normalizamos vivir con ansiedad?",
-   "source": "consalud.es",
-   "date": "2026-12-14T13:08:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeG0yUzdlc0F4X01NOXMzcDRoT080Z2pUZnZjUG1VcW4wcGgtU2FBZGxIbXZUNTFiZUlsREF1U191YW1VWURjWVZHTnE2SHhxX3NvV2tqVk9IOWpGaU1ncWFKQmxlVWJPc1hHdzFUcmJXX09GcnN2MFFabGp6QkRjZ3Y5ZXg?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
