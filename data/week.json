@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-17T10:30:22.578Z",
+ "generated": "2026-12-17T11:08:30.375Z",
  "since": "2026-12-10",
  "until": "2026-12-17",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "innovacion",
+    "title": "Abre el nuevo túnel de la Castellana, el mayor soterramiento de Madrid desde la M-30: a 50 km/h, sin cortes de móvil y con inteligencia artificial",
+    "source": "El Confidencial",
+    "date": "2026-12-16T16:46:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWm9JUENzZVlhVDJjWEhDckltb2gyYzdhclAwUnJNTy02N0FodHhweVlObHVXUFZMQmNjZEh6SDdQeDNyUlBzTjFSZ2pIV0lIOFJjRWg2dms5Y0NKMFZMNTd6RkdfYXV6UzdycHdfLWVtN1FQUC1ERllNQlZVclp4VVFnRy1uV0Iyc0dZcEdkaVhfbDFyZ3hvVVhvYnBGQXFIUTBtci1vU0hWeDJIWG1OZDV5aGYzYXNQYWVRbEV1RlB1LW5XYmRIZ3NaSlpsUURidWltM3NBVQ?oc=5"
+   },
    {
     "kind": "ensayo",
     "title": "Safety and Tolerability of Difelikefalin in Adolescents on Haemodialysis With Moderate-to-Severe Pruritus",
@@ -108,13 +115,6 @@
     "source": "Med Oral Patol Oral Cir Bucal",
     "date": "2026-12-13",
     "url": "https://doi.org/10.4317/medoral.28440"
-   },
-   {
-    "kind": "publicacion",
-    "title": "European Expert Consensus on Controversial Topics in BCG-naive High-risk Non-muscle-invasive Bladder Cancer: A Modified Delphi Study from the European Early Bladder Cancer Consensus.",
-    "source": "Eur Urol Oncol",
-    "date": "2026-12-12",
-    "url": "https://doi.org/10.1016/j.euo.2026.10.023"
    }
   ],
   "doce": [
@@ -966,18 +966,18 @@
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR1JpbTJLN0d6aFFkcEhOVXM0NXZBYVJVUXV1QjdVTmphZkgwd1BtelNIQXFmdW85QUoybHQ5YUNFd0xLMXJsNi1DZlVIdk9JdEdCSjBpMmdVNGhZZzluamNvYnJNS2xJYzlMR1BZRVJJbjg5emVjdGJMOWU2YU5XSDBGN09PamRlSGotOXBCWVgzSkdWOEhxdXVmakI1eUljdDNvUXo3cWdzcnVIa293UHNyT2RyLW1Kd01CdnplWkZHMG9oSnF5T2dTSFFPTEFpYjAyc3NMUWxQbWM?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Clinical and biological determinants of extended survival in multiple myeloma.",
-    "source": "Blood Adv",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1182/bloodadvances.2026021297"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05452941"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical and biological determinants of extended survival in multiple myeloma.",
+    "source": "Blood Adv",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1182/bloodadvances.2026021297"
    },
    {
     "kind": "noticia",
@@ -2095,7 +2095,7 @@
    {
     "kind": "noticia",
     "title": "La Fundación AstraZeneca impulsa el talento científico joven junto a un Premio Nobel de Química",
-    "source": "www.consalud.es",
+    "source": "ConSalud",
     "date": "2026-12-17T09:18:17.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeU9tZVFsUkJremFtZFBIOEp3N1lRLTg3aHFiTWNVank2QjFZNTk3c3lXbXZOeVEtR0w2bGgtSE9JY3ZrY01aOC1FTkVHcHhnRS1KekFNZl9hczZXUWVCUTBreWVWS05veGltcG5zZHZySnZ4bHhSTEN5R0hyUWNoSHV6V1NQZUlKamlxYjBNYWNFa1o1TmdmaTFYam1BbWRCSzRVRnExellXOEh0cG5iUzJFekU4a3NDSjZRYXV5SWJMck5XNGlyNE1tQ2dEanF4XzlMZWEyR3YyRDhZbTVtVw?oc=5"
    },
@@ -2794,7 +2794,7 @@
     "kind": "noticia",
     "title": "El Picadillo del 17 de diciembre de 2026",
     "source": "Destino Panamá",
-    "date": "2026-12-17T05:03:05.000Z",
+    "date": "2026-12-17T06:31:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTJFTjVqeWpUQTFmUFdNWi15R214eFRIeWxlblFqRURkejk4UkxzTUhzOFdtanpWNExLY0RUd0xaMjBHLU81WFg3bWhjQVZnM1JZWWo1UzVBZnlrbmtXZXQ5V21nLVc0OXdoekpOUlhRU1ZTdGRHY09OLVN4TXh0cDNMeDY?oc=5"
    },
    {
@@ -2848,18 +2848,18 @@
   "gehc": [],
   "abbott": [
    {
-    "kind": "publicacion",
-    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
-    "source": "Am J Cardiol",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
-   },
-   {
     "kind": "ensayo",
     "title": "Abbott Structural Heart Device Registry",
     "source": "ClinicalTrials.gov · NCT06590467 · recruiting",
     "date": "2026-12-10",
     "url": "https://clinicaltrials.gov/study/NCT06590467"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-Coated Balloon Versus Drug-Eluting Stent for Revascularization of De Novo Coronary Artery Disease.",
+    "source": "Am J Cardiol",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.12.009"
    }
   ],
   "isciii": [
@@ -3655,6 +3655,13 @@
   ],
   "aemps": [
    {
+    "kind": "innovacion",
+    "title": "La Aemps alerta de un desabastecimiento de un medicamento para la hipertensión: hasta cuándo dura y qué alternativas hay",
+    "source": "El Confidencial",
+    "date": "2026-12-17T07:34:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazg1NWxzOWJDVzhUYW41OUdiTzE4dWJ5eTNDcGNDZjZiQ29VcVZqeUFUQWJQMGNaaXBfLTY0WTdRRXVCZDNRR25YQ2ZNNDRrMkdBNDZyc01qRjlBSUxYaF9WbUdUUV9LNktmNGNaMmliTTNYT2h0VUx1MjhNeDY4aWtNNEZYM0EwSjRQLUxVamk5UWIzaUxJc05hV3lmMkhnekNZTEZIX1ZFd1pNUlBHQjgzQQ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La Aemps alerta de un desabastecimiento de enalapril 5 mg en farmacias: hasta cuándo dura y qué alternativas hay",
     "source": "El Confidencial",
@@ -3758,13 +3765,6 @@
     "source": "Demócrata",
     "date": "2026-12-10T18:00:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzBGemN1ckgtTG9xUDFNckh5a00zN3FlWlYtVXlkdFZadmxVdzN5YUs0LW9BTWJ4anNKU3huUER2MmJVSldsa09sY0VGeXRmYzJJYzdMTVlESDV0RDZQV3pubEhCOElSMlJaT1JTMFhfY2k1N3gxcUxtWjZLLXluOXUyd0xmNWZ2TkIzdlNTek0yVEdBeUkwMEhwODMyMUNfRkRsV05OdXF4ZEZCV1NsQnVERTdKMzNPclVaaEZBaXpKTkJi0gHKAUFVX3lxTE9aRUFaNnBwUEpmQ1ZHTnIwcWtPbE9HTGxGNFh0Q0JBWkhHRTFxUFEyZlQwaWhaVG1saG54X3dRZjcxY3h1TWNXbkdWVUpmeDJJTjZZeFl5QzMtTmFJQng4ZUJpeE8xYzV5N0NCaDlpQTFnSjhEZFozME1ZVE4wRThNOGVzMEpnYmF6Wlo1OEV2MVUwenhhM0ZjdWwxbEtTdUFGRWVoVlNyVVJyMzRKZzZZUGp0RUlPQWY5R1pIaU5JUV9VOGlPRkpXZkE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La AEMPS participa en el proyecto europeo de acción conjunta CHESSMEN para mejorar la disponibilidad de medicamentos",
-    "source": "Infosalus",
-    "date": "2026-12-10T17:59:22.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNkJ2T2tiN2MtaHhsZXp4VUZFdlpuWlo1SFp5Q24xSVJ0RUx2clpkYkhxaG96SG5JcHZvS3JoRFZ5U1BxRU9PSzhyeXNmTUVKVkx5RFB0RTdMQmpkZmVnMGctQTE5bDRQQ012aTJHSXlWd2t0Z0JRakloQl80LTRYaU01cC11bElxMUNhOHk4WkFWN183QXpaQk9NNGNEZWZpMGM3YnB2MGVlc3h3LVBBeXpaa21xb2hlY1FZZFE5T3ZxZDFQdDBJNVlDSlRvRWQ0WHlSQXBMX3I1MDVmY2xPTy1uWlFGMWdQenBHZg?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4726,6 +4726,13 @@
   "elmundo": [
    {
     "kind": "innovacion",
+    "title": "Sanidad anuncia seis meses de desabastecimiento de enalapril, uno de los fármacos más usados para controlar la tensión arterial",
+    "source": "El Mundo",
+    "date": "2026-12-17T10:12:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uRXBmQ1IwRk03a005MGpSdnhUOHpOQnNsVXJjZllaQjFYaHNYbFZ0UlZoV3NDNmZOTER0dGN3cFpHdi1ndm1yaS1sN0FUd1dESDV4QUoxVjFjcUo0Nm56aU1wY3NJdlZaUTlZMWdjdDkySERSNzRJONIBeEFVX3lxTE9SaG9USzFaM3dNdnhmc0lmOFl2YUU1eE8tRzYzck9oYnZnOV9jbHJiV2duSko3Q0tvQTVWSllqUDhPVlBESnVnNFFiWGhnQzhwdDJ1V2lBZFAwODNkdGFYUkh1S2VOYTZZLU1ocGp3eDRYRlh3WFMxZQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Vox insiste en atribuir la investigación a Buxadé a un \"intento de persecución de Sánchez\": \"Absoluta tranquilidad\"",
     "source": "El Mundo",
     "date": "2026-12-17T09:11:25.000Z",
@@ -4828,13 +4835,6 @@
     "source": "El Mundo",
     "date": "2026-12-15T12:33:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPc043OExSNU5hZEh3MkNkUHg4ZlR0dVhJZWVudkJ3dGs3QjRRQmFnc1lpZ0l0ZzFfU1c2MnlMUmJmV2JVQTlRSmhYZ3RsOXIyVENWSmI0RGlzUXhnRFIwLTB6d1BWcEhPMElHR0Vpc1RIOVl6UzBMckdB0gF6QVVfeXFMTmVuUEY0NTAtRnM5RWhqWVpiSVpWdzdwbmVDZ002MFdIV3p2NVJxZ25jbkNTYjlPdzFNc09QcFEzSGpFSlZLdkd2VDZqTmJwV3p0YnhhX05Jald5QldXenc3MGQ1TEFyM3NHMUJtanBrMjZzMC1RWmtLQ0E?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Condenan a la Junta de Castilla y León a indemnizar a una paciente por tardar 257 días en extraerle una muela",
-    "source": "El Mundo",
-    "date": "2026-12-15T10:03:12.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OVFE5YkxkZ3ROSURPc2poZDB4TVg2NngtY3pUUldEbnlETmFKOU03bm5xQk9Xb0YtMGNpSTVFTlo0c2M1b3pVSzVTZkdKTXdueFJwMXlYQWdKNHhXODhDQ1FoRVpmeTZTQ0pUZ21FOUhMaG5FWDZGbkNB0gF6QVVfeXFMUDdmeWxqRUpiSWJVaGgzQXpSTktTZGdQSU5mdDVLcUVPWVlhRFBzNTZaWGVsaU55LXFVWWVaNm5EdVlDX2NyTmJ4YzUxZ09FMm5GSGZXWTdjYmN3VV9KdWQ5VU90eGctM1ZzU1p0TjNYT01DeWwwb3V5VGc?oc=5"
    }
   ],
   "abc": [
@@ -5255,11 +5255,35 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Cantabria da categoría propia a los ópticos-optometristas y crea un mapa con sus competencias",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T10:37:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlhqOTJfd3A2eS1vWFZscjNVbzlZZFgyZUZrbmNYNFVfRnRJZ0s3ZnlZT0dkQkFTMGdZNWdyODlqWlU4aUdPUHJ0ZFpGVXREN3N4TzVzSzRsb3BJX0FwUnBDZ19uVzdLUVpad3BZWmF0UUtpRkhIQTNVVzdVeFU0ZXNJem1uMmFMaTJ5OEltR3ZEXzF3dkMtWDBMdHp2Sll6dUNOQlJfV0Z3UnhPX19kN0J0XzBIeWprd09XdkJlM1pqMUU0YnRyOGhhb09makFZX1N4dlE0UWdKUW4wY3ZnbFZvMW1KZ2dXOFVz0gHwAUFVX3lxTFA5SGJWd1FRWkpHUFNJWWRSMjZmVWU5RGloaGVkVENjWndfdzZGc3dxalQ0UmpDTjZZcFZOZXRZNUpyeVNyYkM2R19SMWhrV2VSTER3WVV1YTI3eWZwTE85TWxvelFJcEVESUk3UmlIWUd6TnNrbEVTMldic3licGhJM05mQ281b0dEVEJxc2dRZS0tOTR4bGt2eVF2MkpYSXFNMWhPdGVRd2NubWVEUlNvWVEyVVpmYkZSUEhCREEzUzRGOWtvU1kwOUVfazRWUXNZN1kyT194OEtrbDVUX1BpUmIxM2pWR0hEOUwyOVZGaQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "UMYF pide reunirse con PP y Vox para impulsar una negociación y un estatuto propios",
    "source": "Gaceta Médica",
    "date": "2026-12-17T10:05:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU5xZGMyNXhjcnJqWVRja0F4Z3pWbkg0MjB1QjNvOFFuYTlacnVnVkJDbHVvRU04VlJBRzhPa3ZUbmJOU2Y4VU9MaGpRbkVKdnpNeUlqTGV0ZTNxamZRd2Roc2tsNW1JdHdQbEVfLWhuU0Jra1F4dWlyZ2x6M1ROdEpKb3F4TWtOX2FVVnpR?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "La industria farmacéutica europea urge eliminar trabas geográficas y burocracia en los productos in vitro",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T08:54:20.000Z",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVmxlQ0psSHlvOEJsR0hRSjY3WW5PdVVpSnZBYWMtWDR4WG92SkZ0VW5lZ2lDajFUV0Y4ZVJTLW90MDc5cUZwb2J2bzAxTmlEeExQQ0RrX082U0dGalBXVXA4dDNmZURiVTU4bXBoMy1Vamp0MmVNSWlDcV9lY2NpZVB6TzRJaDJxR1M4alZfMUFwLXlMYW54S0tObTdfNU1LaXcwZGllM0JrTzRna0VPYldxcFhSakJ5XzVYT2dzTllGNTJjX3lSZURLWkxNQlZBMVpiUFVTTXdMMkZnbF9RY0ZDX2ppWmJuMnhkcU90d01zQ0RYVlRVOU1Qb1B1VERjR3V2Q0VtVEVCSE1seVFudlJvTUhkUlJRaXfSAZ8CQVVfeXFMTTl4U2tCREx3MWRsckdrTENRZl9BdXBxbE94VGRrTUowX1dhM09iWHVndVJIS0UtQTNkRkQyaXFKWkRIcXJ4ZEtXbnVTN0dIc3JOZlA5RllzTVZ2LWlGWl8wa1JaR2JkWUh3RzhGWmhBaVhHNExDSS12MmY1NHNpY1I0dE1ycEQxc25IX2VfMXdrbmlSeldiMWtEd09TNjB1WThaYjdQRnd6NU5DcTJFN2FHbzljRXg1Um5ZaUZNTVhONU83c1FELUJ0WVFTcFhrenFHQzFvWFgxZ2VtREw0UkNhVEhFLWpSMTVsOVIxa0xVRkpCTkw5c0RnMlI0Y0t6LTdCU3BlaTFwREZfYVNJNnpJSTVxaUJqTGFPQUhMZk0?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "ZEUS, el revés médico de 2026: bajó la inflamación, no el riesgo cardiovascular",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T04:05:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMEZGQVFLbGtaclVKNjhyenVXREZiTVppaGpfVy1UTTdZVlFuM0tBbUJab0JEU3dtcWZYbGlsNVFVMkZIVUtGVGN3UlB6WWRxMnJNM0VtU1d1a0lPaktOcE9TcGliQkJwRGdVT1FOZXlvZElSYVRvZkc5UFJxWG9BWl85SkdJTThwRUZoYnhpWW52REpteXotNmJpVlp1M1p5N0ZWVC0ybVl3dzdEMUdpQTZwanJnQjVRZ3QyaUF3YWRjUS1NOWJZSXdqRHTSAdIBQVVfeXFMTjFORDRLZFg5VlFCVE1FeXF5dXVPa1JrQmdIQ1pDaUJxelBzRi1iemVVZW5qdVZjS2VNbVM1c3FKVkNXb1lKTEhSRS0xZmJEaE5ham5YZWNaeGVDVzNXdmZ1YVhiaDQzU2dqd2Q3UkpCaDBzRGxfLW0zbGVOSTh0dUhuUWNwTjhWanZwa2xpUmczeFgzRkVMQmVzb3dESDNESm41YWhHbl9nU2tfMkdtSlhJNERaczFvRV9ocGxLMzZ1bnhMdTVTX2tzYW1OMkVlZ3dB?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5303,19 +5327,19 @@
   },
   {
    "kind": "noticia",
-   "title": "La trampa del modelo funcionarial: seguridad laboral y malestar profesional",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T19:18:22.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeS0wOUhRWU1QWXYyWjI3TXVNWmY5czlLUUI2MDNVOHRJS3JURlJZenktbGNVT1kzVW8wc1pBSFJZXy1uMUNScm4teWc3MGFCU01wTU5hXzV1cG9kNnlFS3NibVVfSUNVU1pERDBRRW5JSnVwNkVRU1p6MHlqeFBtdTNTeU5SU0pBZmxlWlNfZE5iemxfWUtoTVpDdnh5aVJ2ZTVDYjVoT2hZT1I2NHktcE9NMHlFRW1IUXNZVDBJRGpCRFZFMjlCV0RkTlF1bTVGamfSAdcBQVVfeXFMTzVnUDZhdFY2RWpNS3Vjdmc3M200WEc2a1JOd2JSWGlleWI5T1NwbVpUUXZab1pTd3dfZ2dkNHJFTGxoSVZmZ0diTlp5OW1VclJYTWNxZHpNdldTV0JIWDkwMVBJRUZOVEVxUjRUQV9kcDZ0aC15cGJQWG9qQjZhZk5nNDczT2RtUkJ4bXFzRGlwR09YUHItY3JuS1l4MWxBMHllZ2xWeFBFbzFUSUtiVUFmWmdJbTJnaEMySEJEU0hvVVlPZkQtdmlnVi1GdGl4cmR1ZTJEeFk?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Noticias breves. 16 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-16T18:27:50.000Z",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nMXVtSDlOSW5kenUxLXdHM1ZXN05qXzhnRzRHakxSYlRURDRKVndnRkIxMWtJRVNHN0R5REQ5YndfVG0xc1RnNFVKTDNWM1ZFX1BqZkh2OVAxaFh2STdrTzFRREpCQm1FQWtyMXAxRVhCVi1fUmFB?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Ultimas noticias de cbonilla@consalud.es en ConSalud",
+   "source": "consalud.es",
+   "date": "2026-12-16T18:25:06.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91SklDalRDMXBuMmwtTGR3RzV2eEVfSW9tamhpV1NRY0ZjV0d5NzI0TkRGQTFwRm1BOEo3Ym1hcUpDOE9JU0xoRG9WRHppa1M2c2UtWnVjMkFPcGtiR1NJ?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5332,14 +5356,6 @@
    "date": "2026-12-16T18:12:45.000Z",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaFNLUEZqOC1uVHdVcEdsSUVLaVZ5OHlYT20yT3JSclc5NlJ6ME4xemEzNWdVRDZKSDFfUHBVX0czWURrR1E0Rzh3ODlGN3NaT0Q1M2t5RzVxNEp6RldoS1Jzcy1lMWdwVFdreEJsQmcySVVGb2FIRGhpNkJnY0pHZnNESzRScGgxaGZOb2N1RVhsSVpteWxaYktfcV9nT1pmdGlTdk1jMFV4bXdSMlYyRmZpQm9BNUpZZWpwSWl3bFQ5ZnZqY1VMNWtYQWF2R3ZXUFo1M1ZISUVKMnE0U2k2cVJpWQ?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El 'burnout' como enfermedad profesional en sanidad mira al nuevo Gobierno con la expectativa de la presión europea",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T17:18:29.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORHdYdVNmUU5JazJrOUhlOGVZbTVZN2UtM3lOR2FFdEtadW8xRGpXVGM4MFVzSnpXOFdPZ0s5MmNCdDlJb2tRNVBOOWdhd25kN01WNlp4a3hYbmtpNUZjbUN2YWRWclYtVTRHNnBTWnhXNHBHTENSelJPWlprZzQ4Mjh1UjBfc2N3WG84andHYXFmZkVvNG51WVhSMDRiNVFKUHRscjBwbkJNV3RqRkxiM05YdjJoc0NqU3FHVHdOWWdjNVhJUUQ4MlpYOU8zNXFycVVYV1FwejFJeXpobmxQLTk2SEFkSUVTaURTOWFVeWVQc0VDZ3JoOXdyc29BVkwxbE40SDk5SjNUWjJNT0hueE5RT0zSAZoCQVVfeXFMT09DN1VLdDJLaFk0NGxqbTYtY3FXdnc2akIzelRyRGdtNkRpem5IclgtaVJXd1hITE5jQTNvZTVTUDBPYUxGT1ktVGVkdkJnVW5WVmdZVk1DNFZ4TTNvYlNISjZaZ2dWcF9uOTlScHRURkVNQ1NtSVlfY2RBWGk0cnQ0RlRwNEEyV3lWTVJVMVFCRjBFeWZyN3BlSjFDQzU4dWk4bFVqV2gwNUlkUGY5RDZzLXpYREkzRUM5V2RjbHJhVmF1cGxlWHlMZ0pZRllNSmhEVG9CWUdrekZoN0licjBUYllxSU5YYkNxVEtERGJhZVBOTjdGNm5mdkZaMThiSXlTWTdQVzVOWDEtSWNrdGdScmEyS2FaM01R?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5364,14 +5380,6 @@
    "date": "2026-12-16T16:30:03.000Z",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWm83VEpWb0g2RkE0aHgyaHJlYzR3Z24tWEo0YTFzaG9sVWhjYlU1RlBQeGdIOTJCV0V6R0lmVnlFemgxQTBwTjJ4dzZHMGU4WTd5X1dsM0tuczY5djE0S1NrZ0x2bUhHOUVaVGxGVk1ScUxVelJ6NDZndGtrY2dvWUxmR3ltcUI4dVlZYTQ3b05rRVNaQ2hJaktOd1R0OXJYbS1CYnBCYUY1SkpoLXJhY3hxNDVQNnVUSXdaRDRuYUVsdkFxTENCTGsyS292eUMxZnJ2ckoycmlIYjFZSG5URmJyeWZHVmU1NTduVXpzaWNOWVpwTUg0X2tKQUQ0bE01cFhUNWVnQkJIOTNDRjhnWkNB?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los afectados por el macrobrote de listeriosis provocado por carne mechada serán indemnizados con cinco millones de euros",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T16:13:04.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZTQ5aVFQS0x2OWh3QUZGaUh0ZTNxZXd0NzJhSU1ETXVublpUQWoxWFpmdV9rTHdNR2hjaGdDQldJdl9TLUZvdWpmNWJZQVBScldETnlJNlM5aVYxQzFqZUNrMXNFZUplWV9idk5HcnFZTUxSeWpzd1JMc0g3XzJ1VDhvRzFlWlk2dDFLZFZZVlEtM2N3R3l5M3Z1RlRWTTN3TDZmR24xU1NsSzV0ZDc4U21pRzVhODJ3cXJ1TklSa1dUeWRrMEdBV2tRNnAwZWRwaGhybGlpZzZ0TTFYcTFoZC1GQ2xjbGJMSTlLTjVnVUY5M240VG01TmV4WFlJQk1yek9WcTVrLTJ6VlI0Yy1sWlNRcVhyYk5YVnfSAZ8CQVVfeXFMUDhSck15YUx5MW05Mmp6S0FyVWs3dVp2VGtnNUMwS3J6M1E1R2hYcXRtN29ZNkdKSGVhUzdwRkJBajRoN2J0VHplblJCNzRXTkJRSHd4SHNwWWNlRGVOWm0xNDIzQlRvNkphNGZLN1dQU0RIaFJLUmVXWUtvNjFlV0lNaUlVRjRsRndlenVsQmU5WUh2ekZ0dHZuaHJLR0F0ckJZNkZVYmY3V0UzN2hFdy1fSlpDV3EwdW41bFpONWExS3NIbHVJc1VFRVBqcnRxTkotT0ZwMEZwTUFDNmVQS3VNWEp6dmYybTdlRE5ZMEk3SV8tNjVXMkR5Wk9Ta0Z2a2JwaGNMTmctZkk2QXlNSjVlN1RWNzQtMkJWNXlGdjA?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
@@ -5484,14 +5492,6 @@
    "date": "2026-12-15T15:46:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWduZDdPYXRveTd5Rkg3U3BLWkdHODRsa25EckRpWXI5SVJsZjRlZlBQci1hSlppMTV2TE5ZaElXZXVWRHJhSWZfY0JMOGREd1FKdGQ5aFFxTDRQa2dHanMxdmlqVUpIWXExcVl5d0o4Q0pLbDZOTUNUMjVtSmlqcFBIU2dSeE02QWh4dDRkdEF5aW9NUUZINHczRWlQOVpaS0pZRUNOUHh5QWtRd1VmYkRENktjclhua0RuZF9KaVZ1eXR6WVR4UTd2Tkw5NXJTdGtrM1NOUWd6VTZad3Q0LXNvQk0?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El uso de antibióticos aumenta en Europa y subraya la necesidad de una acción sostenida para combatir la resistencia",
-   "source": "Gaceta Médica",
-   "date": "2026-12-15T15:36:24.000Z",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXJiY0pnQTdhNno1Mkh1MkZ6YllTa3FMa0V0cnhQcXNZbUliX2tEQkpSYlBnMDNoZkJqUUZjaXNZSnkwcjlQOHhSSjZadDVGeHRsSFFsSUpraHRTTEJoVUh3bnpQODB6V2ZSZWpjTjZlMFdKVE1ZemZEQnJ5aS1CQTYwODNvOGhrOUF1U01mYUdtTS1KclhLcDYwSWQzSEVC?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
