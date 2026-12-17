@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:03:35.950Z",
+ "generated": "2026-12-17T07:52:24.328Z",
  "since": "2026-12-10",
  "until": "2026-12-17",
  "sedes": {
@@ -3541,13 +3541,6 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Biblioteca Virtual de la Consejería de Sanidad",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzRzYzSmlCWlg5WGk4RnJORVpvTU9Xd0tSa0czdTZNM18wZFRaMHp0cURmZEppWG5XcTdNamoteTVNeTVBSnhhUGpadm9ZVDRPeFd5T2UwLUp3M2U1Y2VoVll6aFZOV1lhMF9CczBWYnQzbEFfa3dzR2IyUk4?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
     "source": "Madridiario",
@@ -3560,6 +3553,13 @@
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
+    "source": "Diario Público",
+    "date": "2026-11-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
    },
    {
     "kind": "noticia",
@@ -3591,6 +3591,13 @@
    }
   ],
   "aemps": [
+   {
+    "kind": "noticia",
+    "title": "La Aemps alerta de un desabastecimiento de enalapril 5 mg en farmacias: hasta cuándo dura y qué alternativas hay",
+    "source": "El Confidencial",
+    "date": "2026-12-17T07:34:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazg1NWxzOWJDVzhUYW41OUdiTzE4dWJ5eTNDcGNDZjZiQ29VcVZqeUFUQWJQMGNaaXBfLTY0WTdRRXVCZDNRR25YQ2ZNNDRrMkdBNDZyc01qRjlBSUxYaF9WbUdUUV9LNktmNGNaMmliTTNYT2h0VUx1MjhNeDY4aWtNNEZYM0EwSjRQLUxVamk5UWIzaUxJc05hV3lmMkhnekNZTEZIX1ZFd1pNUlBHQjgzQQ?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La EMA elige a la directora de la AEMPS como candidata a su dirección ejecutiva",
@@ -3695,13 +3702,6 @@
     "source": "Infosalus",
     "date": "2026-12-10T17:59:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNkJ2T2tiN2MtaHhsZXp4VUZFdlpuWlo1SFp5Q24xSVJ0RUx2clpkYkhxaG96SG5JcHZvS3JoRFZ5U1BxRU9PSzhyeXNmTUVKVkx5RFB0RTdMQmpkZmVnMGctQTE5bDRQQ012aTJHSXlWd2t0Z0JRakloQl80LTRYaU01cC11bElxMUNhOHk4WkFWN183QXpaQk9NNGNEZWZpMGM3YnB2MGVlc3h3LVBBeXpaa21xb2hlY1FZZFE5T3ZxZDFQdDBJNVlDSlRvRWQ0WHlSQXBMX3I1MDVmY2xPTy1uWlFGMWdQenBHZg?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La AEMPS participa en la conferencia de clausura del proyecto CHESSMEN en Lisboa",
-    "source": "Agencia Española de Medicamentos y Productos Sanitarios",
-    "date": "2026-12-10T08:45:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjNFQnhRVnI1ZWx3S0x4cWkzY3gyMVZ1X0JIc1hVTENYZGZETnd6ejlYbXNGSlZ0bkZKajVMWWdSWDRZdlduQ1JoVmdQcVZqajlXajdUaW10YVdPcXYxdkREVXVmX3NueWZqM0FRa2hwQS1IZU9lWXJINGVWOVVYRmRyZUx2T1Bod2xTeUN1SExUSkN2dVFDc1BoZTNaOTJlMzJLN2NOZi1yYUpudGRqY2x4cEI?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4662,6 +4662,13 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMVdSVXN4b1drZElmOHg3a0UxdDUwNVVxR0NCNUtXeS15SWpPSThUSVJCVGdockpxTmJZZkZMeUhLTkM1ZEFXSm9tWDlFdzVLejJ2WHFOREpUek5xVGZzVy1qNE1PV0dwQUlGWUNlc0JlR1hyeUJyNXN2WFhZclFDWHd2QTZkYlhYcWt4WTR1ZTRWaWxZeE5FTmRLckJuMXYtX2xZQmhLU0xnbUJCbGxVbHFNandaS3hfa1dTU0NfUU9HVFNyV3E0QUtES1FpczJzUkJydVpHbW9hYjlrVHdPRDB0N0dmVEE2QzhfTG1xZzVidw?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "La Agencia de Seguridad Alimentaria alerta de que el paté de cuatro marcas contiene semillas tóxicas",
+    "source": "El Mundo",
+    "date": "2026-12-16T17:00:53.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qckRGUml1RkRYd21JVVBmNGI3RTJndFhxamM0VDU2Y1hwSHpLNWNzcWZvYjNFdGM1bzJnRWdzU1ZkUWV0bkllZ29aSVR6eUZHWUlRSDFkWklrMTV6WXpDMmZ3VWR3NWR5VkVCa09Yek1YVGxUdGVlTtIBeEFVX3lxTE12TEJOalFqcnMyNUhaOFBrTzF4VXlqd0VTX0JZckpXQ0ZvUGNXU2h2RGlJYm8tRGsxZU5SQzRNSjAwb2ZWOVI0VjNBU1BKNVJRYV9YOEc2ZGxqUUd0U3k0MXpzYURDTFYtN0lEbUp2RE90STNteFcycw?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento",
     "source": "El Mundo",
@@ -4751,13 +4758,6 @@
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-15T05:59:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWstVVVyRnFuT284OVpHa2stQzZ6MlVSOW03RG05N0w3dFNlNmplTklqV0N0UjdsX2NVR21XNFFpSWNEMHdMdWJya2RNZEVJWWxOYmU4UFhqOFYzMmxzX1NOazJHMkV3Q2Z1WDd4MUx1VlE5dFplY21BMHZxbHFsNmpWdmI4UWlrSGNkbVNKM3dxTktpR2tLSVE4S0NVOHJXaG84QTJmY1FPM00yZlVLcElFbno1ZXZBNzdya2JPZWdUUkZmbnFGTXV0UGdocWRGNk94ZENvVi1mdjND?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Centro de salud 9 d'Octubre",
-    "source": "castellonaldia.elmundo.es",
-    "date": "2026-12-14T15:06:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDZxTzd4dGhwOUMxUlphRDQtOFYyQTNqYUdCeF9CRlg2SVBfOU40cVFyZXFLVno0emZCRlloUWJOQXJmRFRkUklYNnhUalk1RnZ3VW1ReTdGUlAzZ3QzM0RiVmg4YWVESEhqU0piSER2d2VZQWtwRV9NTkxZMUZSdlVzZjlqZw?oc=5"
    }
   ],
   "abc": [
@@ -5105,6 +5105,13 @@
   "diariomedico": [
    {
     "kind": "noticia",
+    "title": "Afrânio Peixoto (1876-1947)",
+    "source": "Diario Médico",
+    "date": "2026-12-17T07:14:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUnJtWGNkeWx4UzlrdWFOM25sOWlvQ3BraVZpUGZfZ0poUUxVLWtsQ2gtdmRXZGJocnRtbl9XZFBieHpPNktTd2FwZmpMSDZRT2p1bUtmeDFNSWlJTjhKZjVVRHFTeDhuYUo5TVJrWjNnUkliVHowNHFzQjlWRWFtekdzLU1PSkpVRjJITQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Un plan para evitar el desabastecimiento: así prepara Sanidad al SNS ante una crisis de suministros",
     "source": "Diario Médico",
     "date": "2026-12-15T15:02:16.000Z",
@@ -5186,14 +5193,6 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "noticia",
-   "title": "Ultimas noticias de cbonilla@consalud.es en ConSalud",
-   "source": "consalud.es",
-   "date": "2026-12-16T18:25:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91SklDalRDMXBuMmwtTGR3RzV2eEVfSW9tamhpV1NRY0ZjV0d5NzI0TkRGQTFwRm1BOEo3Ym1hcUpDOE9JU0xoRG9WRHppa1M2c2UtWnVjMkFPcGtiR1NJ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "innovacion",
    "title": "El Parlamento Europeo reclama una ley específica sobre enfermedades raras para mejorar el diagnóstico y la investigación",
    "source": "iSanidad",
@@ -5232,6 +5231,14 @@
    "date": "2026-12-16T16:13:04.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZTQ5aVFQS0x2OWh3QUZGaUh0ZTNxZXd0NzJhSU1ETXVublpUQWoxWFpmdV9rTHdNR2hjaGdDQldJdl9TLUZvdWpmNWJZQVBScldETnlJNlM5aVYxQzFqZUNrMXNFZUplWV9idk5HcnFZTUxSeWpzd1JMc0g3XzJ1VDhvRzFlWlk2dDFLZFZZVlEtM2N3R3l5M3Z1RlRWTTN3TDZmR24xU1NsSzV0ZDc4U21pRzVhODJ3cXJ1TklSa1dUeWRrMEdBV2tRNnAwZWRwaGhybGlpZzZ0TTFYcTFoZC1GQ2xjbGJMSTlLTjVnVUY5M240VG01TmV4WFlJQk1yek9WcTVrLTJ6VlI0Yy1sWlNRcVhyYk5YVnfSAZ8CQVVfeXFMUDhSck15YUx5MW05Mmp6S0FyVWs3dVp2VGtnNUMwS3J6M1E1R2hYcXRtN29ZNkdKSGVhUzdwRkJBajRoN2J0VHplblJCNzRXTkJRSHd4SHNwWWNlRGVOWm0xNDIzQlRvNkphNGZLN1dQU0RIaFJLUmVXWUtvNjFlV0lNaUlVRjRsRndlenVsQmU5WUh2ekZ0dHZuaHJLR0F0ckJZNkZVYmY3V0UzN2hFdy1fSlpDV3EwdW41bFpONWExS3NIbHVJc1VFRVBqcnRxTkotT0ZwMEZwTUFDNmVQS3VNWEp6dmYybTdlRE5ZMEk3SV8tNjVXMkR5Wk9Ta0Z2a2JwaGNMTmctZkk2QXlNSjVlN1RWNzQtMkJWNXlGdjA?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Asturias destinará 20 millones a tecnología sanitaria e inteligencia artificial durante 2027",
+   "source": "ConSalud",
+   "date": "2026-12-16T15:26:16.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORDZrNHh2TUdrSGVDTEF3QVVJWWcxY01GODFYZWRVRFhkRzMtZm9KcFRSX1hOcVFSd1ZMVGRYYk5pTFN1SjR5Z095ODAyRmhyM0ZoaVRQdzk4S0tRamdaMWI2NC1WUzhQMkZ4dU81UU9lZ1ZiM0NXVV9BMjhsWWpFUHUxNmdsaUJYOFgwVjkybzlkUmVoVjZQZUFRZUhka0NiMVpiZVk2RjE1WWp5R25TNDVxTjhDVnA2XzZOWlhvNXpYNzRsQ01ueVlPOFlJSXdvbFZfZmZoZ1I?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
