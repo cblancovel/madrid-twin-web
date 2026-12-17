@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:52:24.328Z",
+ "generated": "2026-12-17T08:41:10.504Z",
  "since": "2026-12-10",
  "until": "2026-12-17",
  "sedes": {
@@ -690,6 +690,13 @@
   "phierro": [
    {
     "kind": "noticia",
+    "title": "El Hospital Puerta de Hierro estudia la supervivencia tras trasplantes de células madre",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-17T08:19:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUF95dzZGSlcwVm5DY1RsOXpXbzJ0eEpoLXBUM0U0QXBaT1VlcnFvSVRyMjlpQ3VpSzBSY3lXak9EejU0VGtNT0hYMVo5RnhVblotczRyZmFLS2hwVEpUWFdUMk04Y1ozWFVyYjBYMzBGXzd5R0ZZNG9odm5UbmtSTUc0Nk1LN19CSnlvV2RTcmhaODNWUVpvSGo4TGVkeWluX3FweDNGTy12Sy1JX3UxM0dTNFVUR2N2SGF3YkJqc0Fia0JmcFc0aHpsR0gxY1NBQlJWQlpHV0ZjUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital público Puerta de Hierro recibe tres reconocimientos por ofrecer una atención humanizada de excelencia en sus servicios y procesos",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-16T15:07:25.000Z",
@@ -792,13 +799,6 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-12-11T11:46:58.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNTZQajc1SGhpajBEZUROazdxdjlOUWtTQ0s5M0ZaY05lbTZjN0IybHlSdV9Wb0ZTdXhpb3F3VnZCWWYxUm91bFNUUHZfSGc5Q215ZVMtb0ZyTDk2enFSbnMwOTlGWVphelRXOFVEcm1vUjg4WDdaNmp2Wml4empMN0Y4ZWhJREFUNzZEQmptVW53NnczRHl1VzBVQ191cEEwRTRrMmtOSzB0Z3Z4LTVJZHpTMG5mWnNXYUJueW1mS2N5VWNCaHA2ZGl0c3RncGNJNzR0Nk41a3c1SUxhRVVySW53VXhCWHdjZE1lZlFn?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Hospital Puerta de Hierro premia la innovación digital en enfermería",
-    "source": "La Voz de Madrid",
-    "date": "2026-12-11T11:17:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVlRIVUJqTGFoeE5aU192TlhnZ01oYnQzc0c1Y2NudXhlNTk4RDhYSDQ5ZFBKWnpGYjBHOXZrRjRuM1dQVXNrbmpZbDFDU25jVkxpWV9nVmJlUnY4RTE3RkIxd09RMUl5WVdPazgzRjlqQm44aEtFWjJQWXZydzNpTVBtQV9wdzQxczh3VjJLa19PbGVWRlVoeGtRUkpWVm95QTFnZ2dXQ0tsT0x4V01EZHJreHpLSy1jUDVXdVB6UQ?oc=5"
    }
   ],
   "princesa": [
@@ -1100,7 +1100,7 @@
     "title": "Fuenlabrada aprueba definitivamente su presupuesto para 2027: 250 millones con la congelación de impuestos como eje central",
     "source": "Fuenlabrada Noticias",
     "date": "2026-12-16T11:38:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTDJnSHZzZlpUR0pVUEJzWjdDNnZPeVV5Zkd1V3RBWGFWRWtrVDFSbEk3M19GZFp3Y2x1MUtLeUlOajhqOVV2dVAzNjMzcUZsUndiNHUzWEJWbklJdXR3ZlpTTlBRMkYxS3NXLVEzdkR5b2NDYUFITkpMMkNzMXNLaW45OHQtRXByT3J5RE9uWjkydEpHQjBKbDRlb0xVU0J2aTZSSVhWbUhfU0xLdWRrMzB0QjIzWnc2YjZVd2ZfNUNhRC0tUmVTalR4X3k3RjR3cXJZVzlCLTlKLVNsdmxYSzN3dUdrcjRqWU9Pd2lWbjVmU21PNWpfOHhra2tsSXlrLWNvRXVqbEJEQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTDJnSHZzZlpUR0pVUEJzWjdDNnZPeVV5Zkd1V3RBWGFWRWtrVDFSbEk3M19GZFp3Y2x1MUtLeUlOajhqOVV2dVAzNjMzcUZsUndiNHUzWEJWbklJdXR3ZlpTTlBRMkYxS3NXLVEzdkR5b2NDYUFITkpMMkNzMXNLaW45OHQtRXByT3J5RE9uWjkydEpHQjBKbDRlb0xVU0J2aTZSSVhWbUhfU0xLdWRrMzB0QjIzWnc2YjZVd2ZfNUNhRC0tUmVTalR4X3k3RjR3cXJZVzlCLTlKLVNsdmxYSzN3dUdrcjRqWU9Pd2lWbjVmU21PNWpfOHhra2tsSXlrLWNvRXVqbEJEQdIBjwJBVV95cUxOZEJsUmFacmYtY09WdERDX1AxOEdjS3VGRV9wc2QxdVEyV3V5VkU5OGt2UmVtZmZpdmNvVUZZdVAwRS03VG5ta1lqQ1k1b1FvUkEtMUl6Nk1za09PamJNM0VfUTVMNHdoc3haSExfOGdSLXY4eFRjc05DcFdsN0JuN0xoQWtKRXpOOENIbzVJQXE4ZjI4aDVoNzZBekN2VHhUallSXzQ5REJzNjhtd1lLeUJrNEgtX18yUTFyWHBCakNBaDNVQ1NONnRoS0RvdFlYcjJxaGYzaXNSSUgydkNWWGQ4dkpEZ05NZUp1eWhFZHc0bGozbjNIQUhJMW5sVWpYS2c2T0swRUpUOHFJR0Fn?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2051,6 +2051,13 @@
   ],
   "az": [
    {
+    "kind": "innovacion",
+    "title": "El Premio Nobel de Química Hartmut Michel se reúne con más de 1.100 estudiantes y jóvenes investigadores para inspirar a las nuevas generaciones científicas",
+    "source": "Servimedia",
+    "date": "2026-12-17T08:12:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxON3lnbkVaM1BSYndLN3NhcWhya19kUHhtUG5GNExRbEFMSno4VmZJajhxUUp1Z3VNSjNIZENnRDRNX240Uy1GeHM5NDFoWW03ZTV1MlNtcmRqNjNhVUM0S2NMN291TXJ1V2l5MjdyVTJwbUMzYXBMTS1faUpQSS1vaDlFUDdJdUNxY0h1cUQ1N2dpaktjMFY1bXhYUV8tX2lTZEZjQmhkc255aU5ONkRrX0U4dS1CeWNYTHNGVGpsNHVpVXJBMFctZGNTMXlFOHB2OUNsbWFCQmkzQTdwdGM1a0lLZExOSTRyTjVSNnZkU1NBb2JSemxTTkVfdHFPODl0MTMxc1M1QVI?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "AstraZeneca adquirirá Rhythm Pharmaceuticals, ampliando su plataforma de enfermedades raras al ámbito de la obesidad poco frecuente",
     "source": "PMFarma",
@@ -2154,13 +2161,6 @@
     "source": "Infosalus",
     "date": "2026-12-10T13:16:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRlpqZnpQWHUyRVdTTklhdzJwdDVUa0hjUkRQR09MSkVZYmpsU1hiVXRxNUwtd2wwODVpbEw2UmlKcmlSVTlpWC1FcmRfaWxiMUM4UTZHWWUzZl91X3RtMmdMd19KYWdkVmNpQzZsUzNmN09ZVmJ3UDZpaFdfT0xUZ2s2VzRyUHFDWW1EQzBOZ051bzktS18yQ3dTME8zcHJYaFdLenFucmhlRzFFTDQ4UnZWSExadlNLR3NGSUtGc2ozYlFkTVBPbWVkMFc3eGxObDVTSWhhRjIxNEl1NGtpNE5FRGlMVXZ0RUpERVhB?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study of AZD0120 in Newly Diagnosed Multiple Myeloma Ineligible for ASCT",
-    "source": "ClinicalTrials.gov · NCT07764978 · recruiting",
-    "date": "2026-12-10",
-    "url": "https://clinicaltrials.gov/study/NCT07764978"
    }
   ],
   "janssen": [
@@ -3251,6 +3251,13 @@
   "sanidad": [
    {
     "kind": "noticia",
+    "title": "El Ministerio de Sanidad y SALUD MENTAL ESPAÑA impulsan una formación para prevenir la sobremedicalización y la patologización de los malestares de la vida cotidiana",
+    "source": "Confederación Salud Mental España",
+    "date": "2026-12-17T08:00:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGJpZ2dWWmc2dEgtTl9IOExIUDhqNFkwZ3gyVldCRU4xNmNLTjZvRU0wdVo1dHFianptTzBFbjVjZUJaSnc0YWlXTEoxOUU4eHRuei1oaDFIbjduS2F5UHYzZEtob2RHZGdMbjlFRWd4OFREUlZzdW9BeXhmcktCWFc3MzZKNl9XV0cwR2J2ZWI0V3piYjhONUFGZWk1SVM4R0tXVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Ministerio de Sanidad ha solicitado una reestructuración del sistema de atención primaria de salud para enero de 2027.",
     "source": "Vietnam.vn",
     "date": "2026-12-16T21:19:58.000Z",
@@ -3353,13 +3360,6 @@
     "source": "All Israel News",
     "date": "2026-12-14T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOWc5T1lib0tHMUZ2NGE3Xzc4SElmOFFQbi1iQmZ2YzJLWHJzZlVJOUF1UnNZZzUzWWJiVU5UWFhlTUowanZRbkpCUk93dG4tX3R3bjQ3MG5hYmpsRG4zdXhJd0dHY2hpeW9EUnNtdG82RjRpR1dnYVRMZ2d6OTk3X0R4UkRfVDVOVWd0eTlLMDVrajBSY19ZckJ0Tkp4amlkUnZjOHU1X09MbDhHTVVVVFhFWVJackRyRWJSeHR1OFZlbWVGNVVUbXZOV2pYUXNSd3c?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Matute reclama una reforma del acceso a la innovación y del modelo de compra pública",
-    "source": "Diariofarma",
-    "date": "2026-12-13T21:12:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVkdJelBTeHdGZkpnd3U1WVVad3B5YWFpSzdrd19oa0JWWlQwZkg4OGZJUjFWUnZmbWNsVXlIc1FySGxjdkVlWXFvNDBRVW5uSTJMbld3NVlTWHNGWFJEN2NwSFlTa3RBbk5JaGNCdWx6QXhFZTdLUU9CR2taMWdPOFlOM2xITF9fYzB1bG5uR3RhYmNYZjdBR1dKWk1zSDg0RmVYWWVidkU4amxCckM2VEdpdDZNTnBpdG5J?oc=5"
    }
   ],
   "ciencia": [
@@ -4877,6 +4877,13 @@
   "rtve": [
    {
     "kind": "noticia",
+    "title": "Sanidad mantendrá las cuarentenas para toda la clase con cinco o más contagios",
+    "source": "RTVE.es",
+    "date": "2026-12-17T05:05:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EMFNab2ZfS3JHQm9zVmlneXU0MVlFSlVjbnhBck5MZXBlRk4zZVJ6RlRFU3hnU2EtckhNMDE4LWZJNGkwMlJhbGROU0FLQ2VuZ1JqVUxsajRycUl3a3pOdWNIRjQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Sanidad observa un escape inmunitario parcial en personas con solo una dosis inoculada",
     "source": "RTVE.es",
     "date": "2026-12-17T00:37:41.000Z",
@@ -4979,13 +4986,6 @@
     "source": "RTVE Stories",
     "date": "2026-12-14T17:57:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2U5ZEJnMTFIQ3d1dnJlTEwyTmVDRjZZRnZOYXlyZl9RQkw4RmFydHN1bE9DZGlmb1F4ZHVqU1FyaGJfWlFVZHk1S19FTXpIVTJBdFZhVzJXeC1qckhMc0lGamVUZDdYU2JJbHAzWTFZcWNTcWhkY0JtRWRBcHRKaXczWGE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Gobierno de Eisenkot aprueba la investigación estatal del 7-O que Netanyahu bloqueó durante tres años",
-    "source": "RTVE.es",
-    "date": "2026-12-14T11:23:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5"
    }
   ],
   "efe": [
@@ -5178,6 +5178,22 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Los hospitales cierran la puerta a la FP Dual en sanidad: solo el 1,4% de los técnicos sanitarios se forma en este modelo",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T04:05:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNVpONmNZaEJYWk1xN2dLbFlJUDZsYVBqNXUxZ09sQkpNY0FkdUV4UFVwVk44S3Fpbk9sb3dxMDZkSDI5VG9hYXNHTm1GTVRJRW0yN2ZsdUNpQV8taVo5VHRYZ1FZM3lJelNQdGMwSl9wdmVDUnpORnlyRlZrOXJWbmZCdXlLR1NTUFZac2RKMmhGMjF3RVZBRlBiNTF0eHp6TXVKQUQtVUYtRXl2d1M5OXpvU2ZJQXQ3ejd5N2ExSkVWenZSUVpvcU96Y0JfdElQcmdSdTR5MDVKeGo3cmIzMGpKeThjQzRUUFE0OXFsNVlkajl3R3Y1ZnMxdWdkX0J6SHg4VHFKZDJOUGZ0bkZac2Rn0gGXAkFVX3lxTE05c3o3eXh3c0o3OEdkaVFfa091bjhVOTE3YmR3Sm0zRXBOZzh2MUdoc3htdzduZnhrUi1yNE1zMnJNXy1UODZVdkdHQzdmMDRaZkpVRlhhektTMzNQbVh1Y1lrbXJBRVA0SFRpZnE1cGMyTkh4UHlVb2xaSzlVbmd6dFFSd1dnb21ncEV6UHZxLU9ZUXBydGJBRHdqckh6d1NiS19QVkk5amJLdmg5VVU4V1h1dk0tZFh0MHQ4SUlPaUJRcjFrcnZnN2J6WW1FdWpCTnhWSEFxTW5BNEo5NUR5NkJvYUQ5MGJYQlVLSzhlSUVId3ZtSHJsWHdoWlR0RHUxN0pMbXUzRlBUTXowem9vVU9Temh2QQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Redacción Médica, cada vez más líder: saca más de un millón de lectores a todas las cabeceras de prensa sanitaria",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T04:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdEJSblJjSUdmVFN6NDY3Yy1RVE9TVGFUQmtVMFprVk9EUFR6MDZ1QXZJRllVT19SM1h6TUVaeUMwdDV6c2ZyMjNPMkRBMU5uOEVGVjQ3cVNHZTNiME56aXl2LXRtX0psdkNoQjRrUUNRMUVuTnBuYkdzR0dlRGtUUmQzcjhzRHNtdmRKOENOTnJ4MGFHb29jVGxhREZFbHFQX1V3dnAwLXJrcmZwUzAzWDUxUktKakZYSWV6aXRuTmFmT0pveUx4MGxtaVJCMUs5YmgzdWY5N3UxQUNVNExtUVBXdVVuRWJrQmM1dllYMEJmVGpUdWVYTtIB_gFBVV95cUxQYlY1NUNJRmVudnZpQXdWMG0tTkR1SFVvUWcxc1o4bmpBNWpQSWFLUlVXV21jSjdXZGJIeUpfYnJxZW1HdFUwWEFmWjhLRGkxd3dzVzZRYjBQR1laT2hkd24xRlczNWE3WjU2Njc3WmxFSmVyOTRDMWNXSUdubVFCSnY4dU83VGxtYjM5Z2tYT0xHYzd5cExObnY1Rzl5WnNnZVp0bE9CR201dHdvRU95NW9FVm51ejRxRkUxODhEanBHbXROX1gxbGhvRE10UXc1cHFrQy1lbmttdUlFcDZMOU0tckpURUszUUFaMTFzT1FsYlZPZjMxODRiLUxYUQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "La trampa del modelo funcionarial: seguridad laboral y malestar profesional",
    "source": "Redacción Médica",
    "date": "2026-12-16T19:18:22.000Z",
@@ -5214,6 +5230,14 @@
    "source": "Gaceta Médica",
    "date": "2026-12-16T16:50:33.000Z",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcHpaWTRSbGhqem5hMHJZSVU1NU80TjU3ZVJrRlZOYk5FZkM0el9aTWJ0TjUySVNsWHB4amdSb0k3LXBBRkFFX3duTmkzaGM4Q1lPc0tPajlqMXZwcVk0ZUYxbnp4OGw1SVFRVDRJYTVsUDdsb1hpTGRNLTFlMm11MA?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Profesión",
+   "source": "Gaceta Médica",
+   "date": "2026-12-16T16:44:39.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8weElJb3pSVnlaWUtOSXdJREJpODNnYnBKTzZjcVRYRFdUTEx0bmRRazBBU1duY3Rtck5HdXdJS3ZlSC1BWXM4ZVVJLXFnb2NWb2lGWVZtamJzWGVBeEZSU3d3?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -5281,28 +5305,12 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "innovacion",
-   "title": "Siete cosas que debes saber de María Jesús Lamas, la española que dirigirá la Agencia Europea del Medicamento",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T13:06:30.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONjNVd29ZVEFTUXJWeXI0eUEtVlk2aEFpSzBHSDE4d085QS1EV3BVclBzY2RTYzg2QVJ4X0dyUkcwT1BjWkNuRVMxNnk4Sjl1Rk8zeGxaZG9xTmtuMldVcFpfR3pSRXZvemRmbWQySS1qQnEzR3FEaFNmenVuMEIzdEF0dkpzMW80ZUNLT21wc1R1ZG9yMmgybWxFZDhuUVRTRVM3d1FfYlMyajlHcHQ5SHRBeHZiSWRSM2Rpel93dzdUSFpEejR5MXVPRDBtdV9PR0dnUW5aM1hQb3AtbzFzdkhUdHhXWV84Y0VRNlRvVUdQMlV2dFo0aE54WmJBLUgwTGhuNmdCaVFXX3BQTC1xQ3NR0gGXAkFVX3lxTFB3MnFKWUJOWWs2Tmhsc3hhTjVkbFBwckhrb3NRM3pJbFBsa2RScm9JcXEtSjdWY2U1c3N0WmtJRnROQ0ViZGtab2ZyOUlWVlF0YWxsVmVSa3Rza1N5UWMzMERwcnBYREZYMzdkQkVFV3FoYUtMdDUxYlJSaklCNktqWnd4ZG8wRTdldWl1MVB4c1UzX0YxNmZXNC10T1ppWmtZNlRlTGtkNVR4UngwdXgyY2VicXlPc3lPeWFhSmQzWnlpaUxxa1RMN2U3MjR1aVVmZ0doS19GeVlqQmdDSWkyakwzY3djN2VhYndOSnhRMTRPMzRxaHZyZjBfTGJzczVBcS15RS1tTGhMU3NSNW00NTdidDVOcw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
    "kind": "noticia",
    "title": "Choque entre García y Fúnez con el Ministerio de Sanidad pendiente: «Esto no va de cargos, sino de mejorar el SNS",
    "source": "Gaceta Médica",
    "date": "2026-12-16T13:01:04.000Z",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZXVsRmtZVkE5TWN0dmdDeld6VE84RGFIZWc3X0hzcUMzWFdaWC1ZU3RmWXltQVJjYmQ1c3JPVW1ENDVoVUJFenM5YkVLUkVTeG5MQWRkQWRRZU5pX0NmZzhjcG8taXMwdkN6RTA1b3B6RlV6RU54U0s1MEFEOUYtTjd2bWloRXEtRFBV?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La EMA nomina a María Jesús Lamas Díaz como su nueva directora ejecutiva",
-   "source": "Redacción Médica",
-   "date": "2026-12-16T12:23:07.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV0tEaVVmUEJvQUlwWnpHZnBnV1JTdUdKM2lCQjFONklUSWM1SGZnTzNxQlpzWjhBX205MEh1Y1pUUW54NlllSHBnRWpaLUhZZi1LcFZ4LUtuRDB2M1E0SXdFaV9lN3ZUclYwanlzSGgyLTJtY2lDWGFxR0dpaVVTWThsY1BNNERjOGt0Z2lWWGhqUW9NbWZYX093YVNPLWxENTJTb21zSDBmVVhYc3N5MzVZSUtyZmN0LXY4RUNMWlUwdGlaSDZIUGowQ0MxMk5CNGRheFhWMXMxM2xITG1fTnVlSGpxRXRzN193TFlB0gHzAUFVX3lxTFBEOC1hMmMyX2MzamJFOTJWQllVMmtlNUlvdWxsbXdNb3o3OWdvT1Z0dExhOEk3ZzI0UllDV2F2U0NOQ1I2eDlxNDZXMV9ZaXdSY3N4U3lQLUdQQlk1YVN6QkM1RUJuS3ZyS2lobXE0UGlkbjItNGgxSUdxblpXMnJlcXpfZlNEbjhXeGNOenFvU215ajl4c3B2M19pYVpiYWlUT1lpUDRxTmdNSmNpUmZTTXJ5VGx4dmVYNlZVSFBqQjJObzk1RFRKSndldTNWSUgwX29kNlB4WTJsTG0zVUJsMUtBSkJsZHJyRlM1OVoybDNibw?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5407,14 +5415,6 @@
    "date": "2026-12-15T14:47:31.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOck5DdE12UVUwQ3lZZFI3MUEyak1PaTFjU2NvMWNCaHYyYllwelZUYWpiejdseE5McC1tMVRzdkVnNmhURjUwUHhiQU9YdlRYdllJWXQwYVYtX0JNUFljbFZyTll3UzhZTmMxN2VOM1AxOUk3MG96LW5UTlRRX1RRLVNCVDA1b0I3QzI1eDhmOUdLQ2xMbWhWbWNlRXRNanR1OXFrckstTjhxTFRFX2taV3I1WEhYcFZUQ0lncUk1MlA?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los anticuerpos contra el ébola desarrollados hace más de una década mantienen su eficacia frente a la variante Bundibugyo",
-   "source": "Gaceta Médica",
-   "date": "2026-12-15T12:03:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWZ2V1BON1ptVzI1S1hiTjlUVGNwYnhBSkQ1LVE4eUJvamU4NEFRcDB3TG1HOWVYWGJOdFJJaDg0M0xjNWQzQ0dTN3VNRUdoNTI3RlBaemJoOGFtOVhMTmh0bEYwbWoxenRwTHM4MUZYN3M2UXBkZ1hEekcyajczWURsS1pRUC1fNW1Yakw1dF9SN0c4eVRTREZOclAzWTNzaHFVZDFPU2RSXzFDemlyLWNB?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
