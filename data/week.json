@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:23:49.610Z",
+ "generated": "2026-12-17T19:58:01.777Z",
  "since": "2026-12-10",
  "until": "2026-12-17",
  "sedes": {
@@ -2777,6 +2777,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "PharmaMar emplea UNIQO, una IA para predecir la progresión tumoral, optimizar los ensayos clínicos y apoyar la toma de decisiones",
+    "source": "The Objective",
+    "date": "2026-12-17T16:34:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWDcwX0p6RDF5cFprZ2lOQUtPUWRtV2Y4T2lqZXNLRHNNX05LTUlBZ2lmbzF3X2oyc0NyZnhLaXlQXzV6UDdkay1BdTVDLVlFZnd1bHpGeTFYSks4X1FJT3h6VnV5S3FWb1JreXNSU0EwYW8tSk9jYmZoZ2xNVjQxMTZYSmJIR1pPSXlwMFhB0gGTAUFVX3lxTFBxM3Y0RUZkcnFrRkpjZEFUTjQ0eVZPV0o3YmI5NVNhREtzTklaLTZJbllWeDZMU2hSM0ZVNGZVM0RIU0xEd0Q3ZVlJd1NkbWxYbVZMWTA0REtVcnRsQnNILVduZko2eV9TN0FMYXZiSlNMSGhMV2N5eTdHWVJRcGhQU2l1YlhfaE9ISnRrR294YlBsVQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "PharmaMar crea UNIQO, una IA para predecir la progresión tumoral, optimizar los ensayos clínicos y apoyar la toma de decisiones",
     "source": "The Objective",
     "date": "2026-12-17T16:34:56.000Z",
@@ -3496,6 +3503,13 @@
   ],
   "sanidad": [
    {
+    "kind": "noticia",
+    "title": "La Junta de Castilla y León aprobará el registro de objetores de conciencia tras la llamada al orden del Ministerio de Sanidad",
+    "source": "Cadena SER",
+    "date": "2026-12-17T19:31:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPUWdmTGo0RGhHQ0JiQmJDbTNlaWN4SjFHRW5MVUtjQXhPUlkyNGJLYlNVbWFyaVFueEJ1akFIWV9Ddlg0eXVma0E3c2FSOWdrUWJqdnlFTkdOQ05oaFk3enJrNGFKRlh4RFhwbkozeVlZekFVY0ZfeFR3ZjhncEg0Z2tBWWttVlc5RXl1dVJydFgyQjJucUpITmlqdTdGbk84dW9Bdnl5MklmSjhLUGQ1dGM5NEtKQjRreFotbUo2Z2ZSd05ucWJzRlZEc0huendlWHRQMTZVRy1wMFBkcnVjZkc3UnlzcDYtU1BNdTJ1TGpSWDZGXzBtQkFXSVdZNFFoZ2pyNEZzSl9acjdwSmZqVTVZQWlVRnU4SkZoalJB0gGyAkFVX3lxTE9LVnZURk5EbEFrdFMyR0s3aTVXSmdtOTBmQzNIRlRPZlo0aEFsU2gtQ3IxOWN0NWE2UE5NRFd5Mi1pM2lEU3R3Vkl0b05xc0M2UXR1dThLbzU3REd3Y2hNenA0dkFnYWZOa0J3TWl2UjZFeDdKV3l0WGNFNzF6YXk0QTdMeUhucTlpci11QndDdVhNZnZ3MERybTViUFpLNVhacjUxSGVNc1MxYkhjdGZpa3BNX3Bob3UwODVFYU4zRXdXQWgtQzRWc00xdjE5NFJEMlNITkNYdkZjZ2VGVkZOT1pLcEhtcDZZX0x4SEplWFNFZC1IeUxMMTRVYmZzV2ZIU0p6QXF3NkZYVjNiR0REQ3gyZU40ZXdXSS1CeWhSVUNkenJFd0F0OTFOMWZrcExUZw?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La sanidad pública española añade en diciembre dos nuevos medicamentos y una nueva indicación",
     "source": "Redacción Médica",
@@ -3599,13 +3613,6 @@
     "source": "El Economista",
     "date": "2026-12-14T11:45:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSXhBQ1NaTVJTZDY3eE9wWENELXpKbGhnZWZNbHJwYnc1Vmdab0JIRjVWNE10VnM1QTBpblBUMDB6NC1KQzg1LW9naS01X0lkSU5rWXF6SGNESGtJY0pXRUhlSHlmVXIzTU1jZXBNakw2aDNEeUhaWDBqa2o2ZWlMb3N2WkdrZ1ZTMEtpSFN4RWZwYWVyU2lpVmFVaU52VVVDM21RUWN5NVlzVC1hQk5YVnJCWVAycm5nQXlBc3NvUGZrbkE2aVRSdDlMdWJSZUZrYUEyQ2xxcDRZTlAzcGVxY2h6cGJVMUVZdnZMZVB3Y3FhVWVNdVZlOFFkaEhqcXJZUWRvOUMzc1bSAfMBQVVfeXFMUGVETC03MHBReWJaWlFBTGJCbUVmdHNrTnZMeXJjRVB1Q0MtamVxbElTM191ZGhLRVItbnByYmMxR3FVYUxaUk1Gemk2NlgxVi1KVFVNZ1FyZ25iOXpMd05nU2lOaEVUX3BBdFczY0lXTzRaUlRDTVczUW8tWmx0bkRiWW9VNWpvc2dPS0Z1RXRUSmIySGlGeDU1TFdNVGlGOGtHMEV5NlZwRk1xaTlSYXdGOVJxRHBKZllJendZWi1uYTBFbXpZOFQ4SElGV3g0OHNsakZ0U0l1ZzdwNGxkWDQyOGFFUGhtQ3NzelFTbHJROHcw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un estudio analiza la efectividad de la vacuna de la gripe en Inglaterra durante el inicio de la temporada 2026/2027: estas son las claves",
-    "source": "Gaceta Médica",
-    "date": "2026-12-14T10:49:32.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkpucEFOc3hsY2xhbFJETHVfRk9CRVZlQklldjhXamxHR0VlYmJTVEs0VHRxZ2V5T2d1a0V2T3VVVU1aZ0hjZXdjZWtfa2Y0VUZnSWI3N1lQcUl4bjcyLXZDVkVIMUkwNXFYRXBoVTRpeGRTbVI4aEIxTEo5aTJGNmRTdVJBVUNrZE94cjNvU0RWYndNaVF6Mmg0b1R2OWlK?oc=5"
    }
   ],
   "ciencia": [
@@ -5483,6 +5490,22 @@
   },
   {
    "kind": "noticia",
+   "title": "Perfil del agresor sanitario en Cataluña: uno de cada tres es reincidente",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T15:20:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS2o3aTk0MUJTMktnN2ttU05YU1hmWmVSLUtvMjlZSHFlelBoUEJfOHFiSGRxLXh4NEc5SThqa0ZUWmZJZDNEMFpUSTc4UEtsUlB2UktZT2l1ZDFWQnNKeVA0LW9yak1fNE5iSHU5NFFzX3N4WHZrX3ppbFAwaUUwTkRVakp3OXZvU21IMUNlZkU3Uk1iSzdhVlNZcDh5d0NPNzVXSFRJdVNFbjVJMUI0YjNCcW9tTVpWV0dXWTQ2ZlJiU192RWpPbTVrcXVBVlRidFBTdWM4OW1zQ3dPcS1Lc2Zn0gHnAUFVX3lxTFA2bUtjNzZGc2ZGZFhFUl9HUlVfQWFJZVQwQkZSN3pLZXY2bnlWbjVnZTY4dHFJbF9ZYjBBM0RWWmlEeVFuamVGTmpZRXgxcXh4ZF9yeklEcDIyOEx4ODQ1X19KUmI2TnJjZVdkbmZKd0N0SDR0WU53SmVubjNBdG1FV3NUbDZad1NlaUhmSDhDbTlvNDBVYmhzUVQ0dmUzVTFodDh6bGhkaUJOb3FzMEphdE1LS2gtaEZJT0l4Nmh4eGF4MmI0bDVhSUhVNW1YdmZKNnZWWUJsUXNGNVgyLVdONlVfbzdiZw?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Sanz asegura que el plan de apertura del Hospital de Teruel se está cumpliendo \"a rajatabla\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T15:15:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeERlX0VrRkxjYmN1UnQwYkowMmpXSVJoelRJbGQ0TllrS25FeGgzbVZDR2t3dWRhUXRBOXo5VExwOVFUa0FYazN3VmE2Tkc3NDFaVFpzeklTVFlNY0RWUXYyVDVlLW1aMjlxVzkxelVCLXNTTzRzcHVWbDNuOWZpdkFwcW9YTWl2ZGFPY0ZCV1lPZ0RmS2FFQnIxUlU0NWh1aV9fTFhGQVBuNWc4V0p3TkpGWnBjNXhUbkQyS01memFDR29EZjRKMEJSMG5sTzhoZHRnRkJEOXFZVS0wRGx0UkZYeEFKd9IB6wFBVV95cUxONHZjTzYxMEJVMEsxekk0UlV2VmhEemFxbzRDQTQxMWk4RGlyb1pWUDVjVHhBNmpyT1hucldIWmRWX01fQjcyUWFsblFVQ2ppNkpfWTU3UDFOdmE4c3Zxd0dhOWNuZXd0ZGRYVGdOa2ZYajZBbWxOOTlKM2hfbFZ5MEMzd0ZlNVpDOWx5cjFsemx4Y19UVzk3VzNsejJma1VCVmFEejl5T0xtTXBOdFRMZ2h6SjU2TkY5N3FNMTd4Z1ZkbWxIZTU0dlpUaTFDUncwNnUyS3NRdG5iS2g3cHJGUGhrT25sbHBOZjE0?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Andrés Íñiguez Romo, nuevo presidente de FACME",
    "source": "ConSalud",
    "date": "2026-12-17T15:00:29.000Z",
@@ -5503,6 +5526,14 @@
    "source": "Redacción Médica",
    "date": "2026-12-17T14:55:03.000Z",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWmkxSmpIdFVZWnBoU0FIZ3NsWlVFblZTNGRJRC0wZEYwUHV1VnMzNzFpYVBBTldKQjdpaXpjUFpxMTJJTlJoTjZVSEJKeWg3cGFveHdlUE5Va3VsTnFXdmd4MmJCZ2lVamE0TXZDakRHUTZQMkJaN211aG9jV2ZSRlJEcUJSQVJ3d0NoblM2XzZvXzB0N1NVSkhsY3hSWGVnX3ZzNFROYUFZd3Z0ZFR3NlBlbEg5TDUyVjUyeTJBSVFiNnQxakF0NU44R29RMEJGd3h0SlRMbG1rLXFjRkh2R2NSZkFPSlNHUmVtbG9PVzV2VTg5c0HSAfsBQVVfeXFMT0FmbFNGSnJJcjdEUDFQN3Zkc3dTYkc5V2s0QWhHdWRiaGpoc0hrYlBJWXNNbFRKMVVidXRzUTU0SGxEbnpILVB1OTY0QTFaTEUzeU5SR25tTkExTkZ0U2xHMS1vRnk4UG9wVk8wLUJCN1AzWUhlcGR2R2w4d3ctRERzV0d5VkJneU5zYXJqZnVYc1NxaTB1ZnRaQUxaeWJKZjhrQ3hYWGR1dHdHSUw4Y1ZKSUh0dURBcG5kODJabTA4clE4NWxkNUh2TEdzSm10QzcyUzNMSHB4VVF3SEhjQlVhZ1F5TlRvc3ZVbDZEcVVEc0U2WmV0c25VN1E?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Prefiero hablar de proyectos",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T14:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHV6ajNPWEFuYlhLVTdOYkxpNllqTTMwNm80SkJnLVRXR19XcGR0dzg3R1VNSkhSdlRqRjlXUmJxd0R0ZEdXdjhYSFdCSHotVzRPSFMtNTV6dUcwUDlJZG5lWTJhenVpMVBqczJfV29RcTRpcmZTTzVZUnd0cE5EcE1ESnlLZ3p5b2txNjBQRmNna2lwNnBN0gGcAUFVX3lxTE9LazhmcjBCY0hfQXlWZXZXMnRIbERGc0JNSEJXeDZGN1Flb0daZzVKQXZkeTczcVpESHJYaF93UjV1ZGhnYk9oOWV1alFodWJidTgyUENYdjJfYlR6WE96OEExd0gxTVlSMnhjZlVHX01aZldIZU41YnlrbmhYOEJJeFM4S3hGNjhaRjRGNm4yeWhmb0RoaVNzUGlwQw?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5531,35 +5562,11 @@
   },
   {
    "kind": "noticia",
-   "title": "\"España no puede incorporar médicos de fuera de Europa a costa de rebajar las garantías\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-17T12:10:09.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdG8yem1CTEg3enRWOU9nQV9TTnk4QldhVHk0OVdCMEpRS2c1OVJWTGlfWTBpZUNsMGpSYi0xdUJsZm1GNGk1ODVQdkpDU05sLV8zVi0taG1TQ3Rfb0NBN1lncUk0UXhYd1NFOG1ONS0wQXI0YTVrUFdQY3VtRkpKZ3VOUHdxWVQzVmMwd0VkMTVUazAyenR6SmdwMUJsc1lEemlUNWhaMnNweElYZFpXa0lmQ1Iyc0oySm16UDJpckF3MnNBUlRzREpmal8xSG5MbUFIQWxmMklpNHBkMm1SRlc4b2tDbW42bVc4ZEZvWk9KWHF3VnlSYUtCb29Vc2_SAYQCQVVfeXFMTlp1VGRONFpDbU84S3hHNXlxeXBCbklNaWFlQW5FYThpQXFxNzZVUTU2OW9tZmxEWDZwU1AyNVdJNDZvajdsWXEwZTBpVlBFRHZ6OVRCSkxDQnBHaUM5VmlwT2VaOGVYNHl5ZThsem5OamNGYlZPX1pHYjkyclpGX29TdjZiS1p5Q1hvOW5PVDZ2bFBteTd4YlNZanpxV2l5V0lWbUhnMklDeTBId0FzU1dwNkh3ankzejFXRE5XLWpldG1DbnduMGdLTVdhdDhMSmxrUElva2pxN0FCUTRrejI5ZXI5c0MwVnR3ZkluNzh6Yi1Ianp2eXBKZnRRN2tHWFFQUDA?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Farmacias y centros autorizados deberán declarar la venta de antibióticos animales a partir de febrero",
-   "source": "Redacción Médica",
-   "date": "2026-12-17T12:08:38.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMmUya1hGNUJpeTNVQXVLQ0NFRi1KWXc2MlBtUC14Y3NrYmotYnV1NzhhaXpiVk9ZZXA1LWZlQzVYQmM3SVFJMEdZVzNXZVRaMUZsR3dmLUV6MmtLZVA5bVRPc051OEVHOXNoY1pCUm5xZGZBQXY2U25SNVhneFRnOXhKeWlTZ0Vmd21RZlV5NWItZTd0VGJXUzgxdXVKbGpkV3ljZmtHOXV6Zkp1YjJKNHVVUkE2ZDZrVEExRlVCTmJPQ0M4NzA4c2lZM3hoYTg0SVVjZ19ZR3FqSGkzbVRIcVNwNUNMcEJKd3RQdTZnSF9LTnB0MHfSAfsBQVVfeXFMUEJkaVJXZHhhMG9OajZCYVRFdjE0bG5CTElmX1RUT0RRYmxJQWxWY0ZaMlhTZ1V5Y2VoWW15X3IzWk5HWkRTTmFSczY1b05CZnNHRzdIbHd6cmZMZ0lBYXM0dkdsSkdWQW1uR2NfYUxuVXJZODdBV0c3WW8tWWZQSHktekFYcjBDN3dqYUgzNGp6WmkwNEhhc2JxcHVka3NWbE1ELTBBbEhVRmd3R2gzSjc0VWV3WVRZbmN3TkljY2E3dS0zdC1aQVI5cU14czg1aGplNE1MNl9sZy1MMHVjc05yUHNxMkdPSDY0S3ItcHNaRjkyT3VLWWJub28?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "UMYF pide al PP y Vox un Estatuto Médico y una mesa propia",
    "source": "iSanidad",
    "date": "2026-12-17T11:21:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fMEdQeTl0MkhaTVQwMEZxc19IMUQ4SHl4aXJ4UkFNWmJwTTZaTzM0UndfME9JY1BReVZ6RW9TWXNYaEE2QWp6TXZURHU5b0xGVXAxWUxPOG9ZdURPZUhtS1NJN21pc3hDZWk2ck9WMlljMVpZVXNkRlo5dlpHQQ?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "¿Desabastecimiento de medicamentos veterinarios en 2027? La pharma europea avisa de unas restricciones \"irreparables\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-17T11:02:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOFRVdklmWXhfQU9WbTBSTGhsQmpHMlJmb2Z4NUxhb25uSF9yZTVzdWU5WUZqWUF4SVZyQTUyMmk0eFlfanQtbW1KeXVCaTdSWnZNc2t3S295SnNRMlYxRU5MTDZHbEJkNW5tNnZNLVBxdTZQVjZKSGZWZU9fMkxOYm91R0lxZU5pYzg0X1JucUVpX0pWUU9BOGdzUUc3OXhpdXpXS3A3eE9MMXd6LXo1b2VDc1hiU2N6VHZYZXlVWjRMeVlUZTFmNV9XZV9HZ0FYbnlSdkZTQWxORE00V0w1UDFuNGEwTXBxMUcwVENkTmtINFdEMGcwSGR6Qk9EQVdXV29r0gGIAkFVX3lxTE1CR1E1SUMxOFNzMVFnOTloMHhPSEFCVjF4cDMtV1lTNHk1UnIwcEFTanRaRXBiWnhlSXJaeDc5eHBqbWJtZ1JVRFdZQkpWeVREOUFzVE1obFFjTGp5dkRnR18tb3plMXc2bnhtbWhPa3NmR2p4OGNoUzRsNVkxSTg3NWEybEo4NUk2Q09kVTNuRkJJZUZSS2VnRldUSHFCbXBBRThSLWFTbVVyRTdMQ21fcHNMV2hSbFJ2VVp0akFDUEZFSW9TU0ZIeXBES29HVlZUdnlKS1VoNnZ1aHBtRVBjdDlJM2QxNzdZZWFMOHlYTGdwbGVhYzI0SHpCMkZid19xaXEtTUlGRw?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5579,6 +5586,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Noticias breves. 16 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-16T18:27:50.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nMXVtSDlOSW5kenUxLXdHM1ZXN05qXzhnRzRHakxSYlRURDRKVndnRkIxMWtJRVNHN0R5REQ5YndfVG0xc1RnNFVKTDNWM1ZFX1BqZkh2OVAxaFh2STdrTzFRREpCQm1FQWtyMXAxRVhCVi1fUmFB?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Ultimas noticias de cbonilla@consalud.es en ConSalud",
    "source": "consalud.es",
    "date": "2026-12-16T18:25:06.000Z",
@@ -5594,11 +5609,27 @@
    "outlet": "iSanidad"
   },
   {
+   "kind": "innovacion",
+   "title": "El Parlamento Europeo reclama una ley específica sobre enfermedades raras para mejorar el diagnóstico y la investigación",
+   "source": "iSanidad",
+   "date": "2026-12-16T18:12:45.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaFNLUEZqOC1uVHdVcEdsSUVLaVZ5OHlYT20yT3JSclc5NlJ6ME4xemEzNWdVRDZKSDFfUHBVX0czWURrR1E0Rzh3ODlGN3NaT0Q1M2t5RzVxNEp6RldoS1Jzcy1lMWdwVFdreEJsQmcySVVGb2FIRGhpNkJnY0pHZnNESzRScGgxaGZOb2N1RVhsSVpteWxaYktfcV9nT1pmdGlTdk1jMFV4bXdSMlYyRmZpQm9BNUpZZWpwSWl3bFQ5ZnZqY1VMNWtYQWF2R3ZXUFo1M1ZISUVKMnE0U2k2cVJpWQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "La gripe aumenta el riesgo de infarto e ictus y la mayoría de la población lo desconoce: \"La evidencia es abrumadora, pero no nos la acabamos de creer\"",
    "source": "iSanidad",
    "date": "2026-12-16T17:27:42.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaC1oOUVNRVZmTE03cjhMaF9WdV8wakxuQnBPaGlQMnZaU2hwSjFKYk1qaVhrUnV6QnRGanY3amVZSmRWYXJHRUJvdTAzQjhraEdLN0h1ZFo4Qi1QMFptQmk2QVBuSHNjZlEweVQxS1VsSndSUFdCVUlJMUpYZFRqckxyVWRSNGJmb0pBVmp2M1JTYnlRZlZEaV9sc2FRTk9hMXBCSmRxMmpvRUhyeUV3LTkteF9mZWFaSnUtZF9PQXRuME1ObFlhUlRZalBISS1RdGFLY1hlY2pjZzdHSEI4UVpFQURER0tP?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Sun Pharma completa la adquisición de Organon para ampliar su capacidad de innovación y desarrollo de medicamentos",
+   "source": "iSanidad",
+   "date": "2026-12-16T17:27:42.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2VlS1JkQW1HS1B3VHZIZFRXLUdza09wZEc4NDAzSjhoRTZBUjZXYTVVb21CVlBma1VwSlh4d0plMU5JWGlhZ2RoXzE1V2VZdTRQbjJTUXV3VElmRHV0U1FVSWxpZmNHWlFCbk9FUV9rNEE1MVlCRTR5M28wM0NMYzhySmd1d3FZaWdGRC1DMXQ2VEVEcnc0NFFtQUJ3Mkx1S1Vvb2FHRmo1SUp3VE1MLWJZZXZ2d0VYVThXb3lR?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5672,30 +5703,6 @@
    "date": "2026-12-16T09:58:23.000Z",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXQxTTJnYzlxUi05M3pacVNDa2lUYUd6UFBPVnJYRUlVNUJXM3FnS2FGTGI2VEtwVGVtVXhnMnFWVXNTMUJQTE4wS092cEo2SV9yNk1wZ05WTjdJZ25RUU1YSEdEQUtNLTRQM1NRdjY0c3dKVXJ3dmpkSUR2QXpBeF9yX1JsWVZmT3NOTw?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Cribado sistemático y coordinación asistencial: claves para eliminar la hepatitis C en personas con trastorno mental grave",
-   "source": "ConSalud",
-   "date": "2026-12-16T06:00:03.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZVJXNldZS0d4aFgtbFR5VllVVjlIVk5qQV9YSWVLajlTZ042d2doYWVyb3lzSXRkZzlhclBTSGx5dDRiaU56TkxvVjN6N1IyWlNlbDNkUFV2bmxMd3FNS2Fxb2pxelNTT0ZxdlVLbktYZWdtYjU0V3F0YXlyMkFkRk94aGh6Ul84VFpiSDJ4NU9KR0RvUDdZR3FhdWVNSVBlYW1jcHZobWlpeFBhUjNqVGJLRnF4U0pTM3ZtOVNmWGx0azUtTXo5ay1uTkRMbWVBWTlvYUFGQTJBYzVmaURaU2ItRGRLZTFfaUlEMXJ2WlByQQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Wolbachia Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-15T23:06:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55b3RUMEtlc29vU0o2MXZnQXFUN1JZVVRaRDk1U1BuQTJSNmU4bkFFbE13dENOS2lVRnd6Skk5ZWMxNzdBdF9DTkRNdFlGdlJs?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "‘Paseos que curan’: la iniciativa que lleva a los pacientes de la UCI al exterior para favorecer su recuperación",
-   "source": "iSanidad",
-   "date": "2026-12-15T19:30:58.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNEVyTFBMdjFOSzAzajRTRTBvNGRndW9FZm5VYUJMcEFwYWwzUW5uU3F5Uk56cFhBY3NOVDZJRHRiNzQxVTZrMWJEbnliTl8xVEczVl8wb3hjc2Rkcy1nTUZ4MVpTM1RMNkRvckpzNTZRWHp0RDdROTlfbWdqdmlMRUR4SFFGNkc4dVZrTlI5SXJuempxeGVVOFhhd2tNZGZ2R0tERHVGbFdQanVENXgzTjFlRDZ6NlRfdExPeHdqb0V6NHFCVVZzNFo0SHNWeG1JNVB3Mw?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
