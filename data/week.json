@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:03:21.325Z",
+ "generated": "2026-12-17T18:34:38.469Z",
  "since": "2026-12-10",
  "until": "2026-12-17",
  "sedes": {
@@ -3041,6 +3041,13 @@
   "isciii": [
    {
     "kind": "innovacion",
+    "title": "El ISCIII financia la investigación en salud con 218 millones de euros en 2026, un 13% más que el año pasado",
+    "source": "iSanidad",
+    "date": "2026-12-17T18:13:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmZmb2hidHdJMEh4SHFtNnlPREc5RFd1dFd2Z0Fqb0taaVFXOU84UmZMNUIxS1B6R3ZZVjhIdmhKeTNZNDdOdzRub3dKdHMyNmlDQl9tSzh3OVR6Y0xNQXktNHZPUnAtbTcwcXhqdjJLMURxTVJ4eXprYzRubWJlOWZqUDJFMTJTVGh4WGpuR0Q1ajZ0SURBWUh1UWxOcUVKcUtocWh6bHFPUlhWVDVlb0dSS1NpMmZpeHhjVzUxTmJ0MUVWc1hQUnRZUTEzMnVa?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El ISCIII eleva a 218 millones las ayudas a la investigación sanitaria en 2026, un 13% más",
     "source": "Demócrata",
     "date": "2026-12-17T16:22:29.000Z",
@@ -3143,16 +3150,16 @@
     "source": "Endoscopy",
     "date": "2026-12-14",
     "url": "https://doi.org/10.1055/a-3006-9942"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Beyond worsening renal function: Prognostic value of dynamic renal trajectories in acute heart failure.",
-    "source": "Int J Cardiol",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1016/j.ijcard.2026.135151"
    }
   ],
   "cnio": [
+   {
+    "kind": "noticia",
+    "title": "Infosalus.- El CNIO incorpora un microscopio que distingue poblaciones celulares y desvela características con gran detalle",
+    "source": "Notimérica",
+    "date": "2026-12-17T16:18:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUHpfb3B5YXRlcXBmM2dudU9IQ3d3dFd0aVh6Q3IzSjVyeVRBY0NFYmY4U1U5a0QyRVdjQ2RyS2x6ZkxrN245Zkp0RGFFVDRMbFAwc2hlcFdxZS1KRzZydUEzUmpiVk1tblQ0UEd2bEpKVk5kWDVDejdfMDVNM0tVaVNxVXZ2QXRNR0IxNHcyc3h5cjFVXzk2LWROUVdxLVhFOTRLcl9ndERQamJUS1BRaVZPRi1nbXZrRktGNWluQjFWbFFDYU9vZHlIUVJDdlYzUGZ0aXpBbkpRZjZyX2pDZTh0VjVlYWNDRktpSnNWVXk1UU8wNkcxSA?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El CNIO incorpora un microscopio que distingue poblaciones celulares y desvela características con gran detalle",
@@ -3257,13 +3264,6 @@
     "source": "Gaceta Médica",
     "date": "2026-12-10T12:40:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOF90TTFEeUJwaVpORU9tU3N3YTNseW8yekYzNEQ5SVVyTEtWZ1V3QmlCdUlsUGdHbEJsb0FZQV9PY1ZwZmk3cTZfM09Cb1h2bE4zTXVhdDdUM1ZmYXUzczRuSDhGNEJOSUo4aFhnNlg5OFkxVHVGSHZEVWt6WlNETV9VSHdxN1liMi1hUUVSZG9ISGlWT1YtaWZIRzd0U2dOZVpQMnJ6QQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CNIO recuerda a Marta Shahbazi creando un premio que anima a la comunidad investigadora del centro a divulgar ciencia",
-    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
-    "date": "2026-12-10T12:23:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1JlRWMyWUliaWdKa0dTVTRnbmV5ZVl4VW56ZEJkak5jQWhKTUpfRDRzWWxqZEx3TzQ1S1gzVDZjc2lwOHdVWFk5UnNxQ3YzWlVoYnZ1dldwaGhMakVzellreFpFUjg5RDVYdUt4dEI2V2RQS1BSZXQ1OEpUUUk2M0UwMnZxUF9KelhSWWNiVk5JSXY1eXpwNWJSNkktQnVkelJnOU8weUxqOFFESWNidk5ZS2tBQUE0VEhXUVZGSnlLdmpBTmZ4QjY0c1ozRF85QjFiM0J4V0xpREtuVnRoZjBxdHM?oc=5"
    }
   ],
   "cnic": [
@@ -4590,7 +4590,7 @@
     "kind": "innovacion",
     "title": "Firman UATx y Universidad Rey Juan Carlos de Madrid convenio de colaboración académica y de investigación",
     "source": "El Sol de México",
-    "date": "2026-12-17T06:15:31.000Z",
+    "date": "2026-12-17T15:46:24.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ2RBbHZhME1fNDlBd0NXbFJyU1k4b3ZURWUzR1lydUlxNVJhVVBhTGZFcGs3SWFFaUdra2NiQ3F3QjZoYVROeVVLVjBBTm9xOVBOci16MVl3Y3hCSVFOTWlZWF9iOFlidE8tRmRVdHBLY0NLeVlPc0VvcnBvbWRGMllLUHlLVmt3b3VfYjM5TXdHMTF2R05qSnphVXEtYkhGZWNyNlU4UE9qeEpDd2RVcFFJQUQ2R1J6YjJYdWZnRVJOWHNxTmh5b1hrM214R2hfZFVzaUppM2czd2J0ZllOSFhiOHQ5U1ZwdXNR?oc=5"
    },
    {
@@ -5157,6 +5157,13 @@
   ],
   "rtve": [
    {
+    "kind": "noticia",
+    "title": "La UDEF acude a la sede de Vox en Madrid tras pedir la Fiscalía Europea investigar a Buxadé",
+    "source": "RTVE.es",
+    "date": "2026-12-17T18:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1ZHM1hrSkZVNzgyTWNaSk1qeTI4TU4zZjd6MGZNMnI5LVNFQ0U4dmxiblFENGlDYkkxTUJoOHNPaE1WNGN3Q3hMLWc5NnFoT3BJTmsyYS1sMEt3ZkowcWxFS2Nra0szZjJDQ2NJSHhUaGkzYzNka1JsSnJCc3llTFllRENTbkVfVERndllTQkNCMmNMQzlfTEZHS2J3dWZLaTJBa1ROT0RrTl82N0E?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Claves de la investigacion de la Fiscalía europea a Vox: un caso que recuerda al de Marine Le Pen",
     "source": "RTVE.es",
@@ -5169,13 +5176,6 @@
     "source": "RTVE.es",
     "date": "2026-12-17T10:01:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmc4OGZ6ckhDSFNXU3JRT3YzdXJUaElTRExsc1Jkb1NFTmltN2J6R2t1MVRoNS1DZUtkMS1WT18yMndtUC0xR2FmMGU5UFoxQ3o1TDdCWFktd3FlZnN5bWRIdWhZWVRxUnJaOUJVNWhxUU4ybFZCaHBvNGpYd3RjeWU2Rm9nZEZs?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La UDEF acude a la sede de Vox en Madrid tras pedir la Fiscalía Europea investigar a Buxadé",
-    "source": "RTVE.es",
-    "date": "2026-12-17T08:37:25.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1ZHM1hrSkZVNzgyTWNaSk1qeTI4TU4zZjd6MGZNMnI5LVNFQ0U4dmxiblFENGlDYkkxTUJoOHNPaE1WNGN3Q3hMLWc5NnFoT3BJTmsyYS1sMEt3ZkowcWxFS2Nra0szZjJDQ2NJSHhUaGkzYzNka1JsSnJCc3llTFllRENTbkVfVERndllTQkNCMmNMQzlfTEZHS2J3dWZLaTJBa1ROT0RrTl82N0E?oc=5"
    },
    {
     "kind": "noticia",
@@ -5459,6 +5459,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Noticias breves. 17 de diciembre de 2029",
+   "source": "iSanidad",
+   "date": "2026-12-17T18:17:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPVm9QTW5oeXZBalN6ZVFfWHRXaXNDdUVNOXhoWXZvaUdTaUhObGQxeWIwWUpaUHRiZ21pbVJndW9kRWdBb01PbE1IVWRSc01XenFvYzdaOFdobHFJeFVSOXptTW9VRFV5c2xzVHUyeGVwcnpvelpz?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Todas las noticias de ConSalud",
    "source": "consalud.es",
    "date": "2026-12-17T16:39:24.000Z",
@@ -5499,6 +5507,14 @@
   },
   {
    "kind": "innovacion",
+   "title": "¿La aprobación de la prueba multicáncer Galleri por parte de la FDA abre la puerta a un cribado poblacional?",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T13:54:24.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPczM2M2lHbTVMX2JaX21SMEpSUExfc0FWeVZTQXp1WnBoUFN1ejBucUtURGpCTGtKV2Fucm9QOGFBczhPa0ZVVk5EMndnV3Y0TWJyT0E1bGRnZ3ZfOEtSNWpGdFpraFFDcHJaSDdqQ1owYWRUcEpPMVBWT2JXUkY5U1l2MnYzNGVFMVhFOXNrdXZwZG1iRGFiTE9lSm5KWXJJcXdoUHd0VmhxUHZ2SVFoMVZzSC03QWE2T3V2TWlwaVdpeDZaTmFUak1CRnZna1FJc0pHbXZzSm9xTjNHODhZVDZlSnN0RWZZajZOWTllV0F5ZEp5R0dxc0d2N0tFZ9IBgwJBVV95cUxOY0RfOUFidV9BSkdhUXQ4MVpYcTNGWjBhT3MyUk5sR1MyWUtha2lPb2hGMEp2elVQZTBHc2kwUWd1MjVsRy1XQ2swc3c2Zk9ZNTNCd2Via0NNZ2NUSGJkRDRBUVBTUjFFYzlRbk1nNXdOeGkxQkxySVNkUjh5Sk5BSjZucmpXbkh1QXJkRnYzdDJYc0dlcHJkUnBreXJhRjF0enJhNW5IY3dMV0hQX0xma3F4T2EzbUFET0c0eEFHNUVMcHd1VFNyVktzd2RTaWJtWTFOaENoRjgwVHhjS3VkNjk2SWZWeGhGMEpoT1EydWdyR0x1d08yQ1NLcFpMb3BhQ25v?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
    "title": "La sanidad pública española añade en diciembre dos nuevos medicamentos y una nueva indicación",
    "source": "Redacción Médica",
    "date": "2026-12-17T13:00:46.000Z",
@@ -5514,12 +5530,28 @@
    "outlet": "Gaceta Médica"
   },
   {
+   "kind": "noticia",
+   "title": "\"España no puede incorporar médicos de fuera de Europa a costa de rebajar las garantías\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-17T12:10:09.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdG8yem1CTEg3enRWOU9nQV9TTnk4QldhVHk0OVdCMEpRS2c1OVJWTGlfWTBpZUNsMGpSYi0xdUJsZm1GNGk1ODVQdkpDU05sLV8zVi0taG1TQ3Rfb0NBN1lncUk0UXhYd1NFOG1ONS0wQXI0YTVrUFdQY3VtRkpKZ3VOUHdxWVQzVmMwd0VkMTVUazAyenR6SmdwMUJsc1lEemlUNWhaMnNweElYZFpXa0lmQ1Iyc0oySm16UDJpckF3MnNBUlRzREpmal8xSG5MbUFIQWxmMklpNHBkMm1SRlc4b2tDbW42bVc4ZEZvWk9KWHF3VnlSYUtCb29Vc2_SAYQCQVVfeXFMTlp1VGRONFpDbU84S3hHNXlxeXBCbklNaWFlQW5FYThpQXFxNzZVUTU2OW9tZmxEWDZwU1AyNVdJNDZvajdsWXEwZTBpVlBFRHZ6OVRCSkxDQnBHaUM5VmlwT2VaOGVYNHl5ZThsem5OamNGYlZPX1pHYjkyclpGX29TdjZiS1p5Q1hvOW5PVDZ2bFBteTd4YlNZanpxV2l5V0lWbUhnMklDeTBId0FzU1dwNkh3ankzejFXRE5XLWpldG1DbnduMGdLTVdhdDhMSmxrUElva2pxN0FCUTRrejI5ZXI5c0MwVnR3ZkluNzh6Yi1Ianp2eXBKZnRRN2tHWFFQUDA?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "Farmacias y centros autorizados deberán declarar la venta de antibióticos animales a partir de febrero",
    "source": "Redacción Médica",
    "date": "2026-12-17T12:08:38.000Z",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMmUya1hGNUJpeTNVQXVLQ0NFRi1KWXc2MlBtUC14Y3NrYmotYnV1NzhhaXpiVk9ZZXA1LWZlQzVYQmM3SVFJMEdZVzNXZVRaMUZsR3dmLUV6MmtLZVA5bVRPc051OEVHOXNoY1pCUm5xZGZBQXY2U25SNVhneFRnOXhKeWlTZ0Vmd21RZlV5NWItZTd0VGJXUzgxdXVKbGpkV3ljZmtHOXV6Zkp1YjJKNHVVUkE2ZDZrVEExRlVCTmJPQ0M4NzA4c2lZM3hoYTg0SVVjZ19ZR3FqSGkzbVRIcVNwNUNMcEJKd3RQdTZnSF9LTnB0MHfSAfsBQVVfeXFMUEJkaVJXZHhhMG9OajZCYVRFdjE0bG5CTElmX1RUT0RRYmxJQWxWY0ZaMlhTZ1V5Y2VoWW15X3IzWk5HWkRTTmFSczY1b05CZnNHRzdIbHd6cmZMZ0lBYXM0dkdsSkdWQW1uR2NfYUxuVXJZODdBV0c3WW8tWWZQSHktekFYcjBDN3dqYUgzNGp6WmkwNEhhc2JxcHVka3NWbE1ELTBBbEhVRmd3R2gzSjc0VWV3WVRZbmN3TkljY2E3dS0zdC1aQVI5cU14czg1aGplNE1MNl9sZy1MMHVjc05yUHNxMkdPSDY0S3ItcHNaRjkyT3VLWWJub28?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "UMYF pide al PP y Vox un Estatuto Médico y una mesa propia",
+   "source": "iSanidad",
+   "date": "2026-12-17T11:21:26.000Z",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fMEdQeTl0MkhaTVQwMEZxc19IMUQ4SHl4aXJ4UkFNWmJwTTZaTzM0UndfME9JY1BReVZ6RW9TWXNYaEE2QWp6TXZURHU5b0xGVXAxWUxPOG9ZdURPZUhtS1NJN21pc3hDZWk2ck9WMlljMVpZVXNkRlo5dlpHQQ?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "innovacion",
@@ -5531,27 +5563,11 @@
   },
   {
    "kind": "noticia",
-   "title": "Cantabria da categoría propia a los ópticos-optometristas y crea un mapa con sus competencias",
-   "source": "Redacción Médica",
-   "date": "2026-12-17T10:37:46.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlhqOTJfd3A2eS1vWFZscjNVbzlZZFgyZUZrbmNYNFVfRnRJZ0s3ZnlZT0dkQkFTMGdZNWdyODlqWlU4aUdPUHJ0ZFpGVXREN3N4TzVzSzRsb3BJX0FwUnBDZ19uVzdLUVpad3BZWmF0UUtpRkhIQTNVVzdVeFU0ZXNJem1uMmFMaTJ5OEltR3ZEXzF3dkMtWDBMdHp2Sll6dUNOQlJfV0Z3UnhPX19kN0J0XzBIeWprd09XdkJlM1pqMUU0YnRyOGhhb09makFZX1N4dlE0UWdKUW4wY3ZnbFZvMW1KZ2dXOFVz0gHwAUFVX3lxTFA5SGJWd1FRWkpHUFNJWWRSMjZmVWU5RGloaGVkVENjWndfdzZGc3dxalQ0UmpDTjZZcFZOZXRZNUpyeVNyYkM2R19SMWhrV2VSTER3WVV1YTI3eWZwTE85TWxvelFJcEVESUk3UmlIWUd6TnNrbEVTMldic3licGhJM05mQ281b0dEVEJxc2dRZS0tOTR4bGt2eVF2MkpYSXFNMWhPdGVRd2NubWVEUlNvWVEyVVpmYkZSUEhCREEzUzRGOWtvU1kwOUVfazRWUXNZN1kyT194OEtrbDVUX1BpUmIxM2pWR0hEOUwyOVZGaQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "UMYF pide reunirse con PP y Vox para impulsar una negociación y un estatuto propios",
    "source": "Gaceta Médica",
    "date": "2026-12-17T10:05:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU5xZGMyNXhjcnJqWVRja0F4Z3pWbkg0MjB1QjNvOFFuYTlacnVnVkJDbHVvRU04VlJBRzhPa3ZUbmJOU2Y4VU9MaGpRbkVKdnpNeUlqTGV0ZTNxamZRd2Roc2tsNW1JdHdQbEVfLWhuU0Jra1F4dWlyZ2x6M1ROdEpKb3F4TWtOX2FVVnpR?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "UMYF pide reuniones a Feijóo y Abascal para impulsar un Estatuto médico: \"La demanda sigue vigente\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-17T09:44:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV0l0Z0xkTnZlUzhyWVRQQWZQdF90X2dzOEE2TkRxQmw2NVZ1NVhFZjBuRlVxSHcyT01HeS12UDV6MkU1blhIb0lmcHZhOHAtT2hBcXdYQzJNdmY0UVhfM0dUNk1WcGRIZDlJQ2x0UUZ3RkpDeDZ0d0xnZC13bmVBX29fcnZNUDdUUWFXMzhaaXF4b09sdmlGYUhkeGxJM1pMVXJ0ekZmYmdVcVlHM2RxclN6Qmx4bFZTeFpEcEM4OVNEUHpHMk9CeTVKODl3ZHlHWXpWWGZFcGlKS20yMTFGeXY2M3NiMk9wejhLdNIB8gFBVV95cUxQQ2N0TExCdk5HU2d1M3UtWUxrMU9HS1d6OW9XM2I3aEEtZnBtWGdVaW00bjExTmZXZ0t5VXJLTzc0WmNRY1VsLURVU0lWNms0SFNFRXJoaW5nRDhVVU8ybFV1U1A0MnlXa2VwcG5leEFOaGJ0Skp3cE1jRkdDb045TTFfcHJLdmN1M2pwS2pRZ2w4ZmkwUkpKZThxT082SnVTQmswOU9ndXNZTFBSbHZBVmJtTWttUFU1U0ZOaDBIbzMzQllXakdlZlNTTHl5ZDhwSzJsN19KbGlzVGdfZERtM3E0clhmZk00Z2VqdkZzRWV3UQ?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
@@ -5560,14 +5576,6 @@
    "date": "2026-12-17T04:00:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdkhldFFNZEVveHlsVWk1RGhzNFcyOVNETTBTb3hqMW5YX3hSNWUzVXBwR19xRWNMX0VxbWFOdUZsVTNfSWwxVUFfanNoQUt1ZmVNam9pS0tINk9xejY4b05kWHN4Qjd0YVVjRGI0YTBibFRTckNYamQtUUNuUV9iN3V3dmZ1SlIxVFdzT3RVWGszeUVEc3F0aDNmNlJVSzJaYXNxTjRhNzlCMjVvcUxvUGMtM285dmxhNUxzaEF5TGVIM21TMFNkSWNsb3AzX2RkVnZiWGYyZ29pajFKSFNLV2dmWDFaNm4wSVdQdzJuWnA3dzQzdUFqQVBsYUdrdm84YU8yM0VfaGZ3c2NZYzAxV2t30gGXAkFVX3lxTFBiTDRTTk5aN0JkZGQzVkZocDRmTTNYZVI0R0N5TTBkVWRYOFB6UnF0UjRZa00yZk5Dc1M4aUFrNHFqZWJZcFptN0JiWUVkanRXdEZtYXlBcm41Uk4tdnpaN19UU05SSnEwRm5JMFhfMGJnTDg1WHhEalNocFVRQVotTmdOV1IwRVdSQWZXbmpQWElDaHh1WjREaTBJNHV2WE5DQ2FwUHpjMkRnaklySUt6c1JqY0IyRVlYRl8zRzgzUmRJN0ZWSzlaTVN3Vi00Qjkyc2ZiQVpQdTMtd2JQZmlrX3NnSTNPZ2h6QjJxOFZtc29JSkhsVE9zM3ZMREtGd2hiNW90VmV0T3lOQVlJdlV4RWZBTEliQQ?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Noticias breves. 16 de diciembre de 2026",
-   "source": "iSanidad",
-   "date": "2026-12-16T18:27:50.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nMXVtSDlOSW5kenUxLXdHM1ZXN05qXzhnRzRHakxSYlRURDRKVndnRkIxMWtJRVNHN0R5REQ5YndfVG0xc1RnNFVKTDNWM1ZFX1BqZkh2OVAxaFh2STdrTzFRREpCQm1FQWtyMXAxRVhCVi1fUmFB?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5591,6 +5599,14 @@
    "source": "iSanidad",
    "date": "2026-12-16T17:27:42.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaC1oOUVNRVZmTE03cjhMaF9WdV8wakxuQnBPaGlQMnZaU2hwSjFKYk1qaVhrUnV6QnRGanY3amVZSmRWYXJHRUJvdTAzQjhraEdLN0h1ZFo4Qi1QMFptQmk2QVBuSHNjZlEweVQxS1VsSndSUFdCVUlJMUpYZFRqckxyVWRSNGJmb0pBVmp2M1JTYnlRZlZEaV9sc2FRTk9hMXBCSmRxMmpvRUhyeUV3LTkteF9mZWFaSnUtZF9PQXRuME1ObFlhUlRZalBISS1RdGFLY1hlY2pjZzdHSEI4UVpFQURER0tP?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Sun Pharma completa la adquisición de Organon para ampliar su capacidad de innovación y desarrollo de medicamentos",
+   "source": "iSanidad",
+   "date": "2026-12-16T17:27:42.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2VlS1JkQW1HS1B3VHZIZFRXLUdza09wZEc4NDAzSjhoRTZBUjZXYTVVb21CVlBma1VwSlh4d0plMU5JWGlhZ2RoXzE1V2VZdTRQbjJTUXV3VElmRHV0U1FVSWxpZmNHWlFCbk9FUV9rNEE1MVlCRTR5M28wM0NMYzhySmd1d3FZaWdGRC1DMXQ2VEVEcnc0NFFtQUJ3Mkx1S1Vvb2FHRmo1SUp3VE1MLWJZZXZ2d0VYVThXb3lR?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5680,22 +5696,6 @@
    "date": "2026-12-15T23:06:18.000Z",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55b3RUMEtlc29vU0o2MXZnQXFUN1JZVVRaRDk1U1BuQTJSNmU4bkFFbE13dENOS2lVRnd6Skk5ZWMxNzdBdF9DTkRNdFlGdlJs?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "‘Paseos que curan’: la iniciativa que lleva a los pacientes de la UCI al exterior para favorecer su recuperación",
-   "source": "iSanidad",
-   "date": "2026-12-15T19:30:58.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNEVyTFBMdjFOSzAzajRTRTBvNGRndW9FZm5VYUJMcEFwYWwzUW5uU3F5Uk56cFhBY3NOVDZJRHRiNzQxVTZrMWJEbnliTl8xVEczVl8wb3hjc2Rkcy1nTUZ4MVpTM1RMNkRvckpzNTZRWHp0RDdROTlfbWdqdmlMRUR4SFFGNkc4dVZrTlI5SXJuempxeGVVOFhhd2tNZGZ2R0tERHVGbFdQanVENXgzTjFlRDZ6NlRfdExPeHdqb0V6NHFCVVZzNFo0SHNWeG1JNVB3Mw?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "AstraZeneca adquiere por más de 10.000 millones una biofarmacéutica que investiga la regulación del apetito en obesidad",
-   "source": "iSanidad",
-   "date": "2026-12-15T19:30:46.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRWxBSlZraTVNRndydDZ1ZTJKdENyREJwQlB4S0s5UEctVTlXVGx6Mjd6eExZVVRnVVF3R0steHExQTlpdjR4UTR6WUY2aFZyV01KRTlpSTdoaDVkU01kZWwzaGpacWNwXzJ5RnVDYUp6OW5Jc2ZHZEhtVWJrODJQTkNiY1M5aVNWYmstM0Y1WHVwZ0I4WGs3bGtfYWEwamNwbDNtWWZ1Tmlnc0pmcWtNMHFLY18wN21kOTF0Q2dMNVZYdi0t?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
