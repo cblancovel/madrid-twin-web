@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:27:45.016Z",
+ "generated": "2026-12-17T22:39:31.459Z",
  "since": "2026-12-10",
  "until": "2026-12-17",
  "sedes": {
@@ -5479,6 +5479,14 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "Temporalidad sanitaria Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-17T20:01:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLdGJtVXFtRnZZbEZHTS1mQjZzaEhiNEoxM0FDb2NiM3I2Mk1wOV95Y1NrUFdZZGtCaGtpWGlkeWtBcnhCbENYUVlNZ0EwRWNQODZ5TmNqUEtzWmdmSkJjaFp3?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "Actualidad para la innovación farmacéutica",
    "source": "iSanidad",
@@ -5608,14 +5616,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Noticias breves. 16 de diciembre de 2026",
-   "source": "iSanidad",
-   "date": "2026-12-16T18:27:50.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nMXVtSDlOSW5kenUxLXdHM1ZXN05qXzhnRzRHakxSYlRURDRKVndnRkIxMWtJRVNHN0R5REQ5YndfVG0xc1RnNFVKTDNWM1ZFX1BqZkh2OVAxaFh2STdrTzFRREpCQm1FQWtyMXAxRVhCVi1fUmFB?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "Ultimas noticias de cbonilla@consalud.es en ConSalud",
    "source": "consalud.es",
    "date": "2026-12-16T18:25:06.000Z",
@@ -5671,14 +5671,6 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "noticia",
-   "title": "Galleri: el nuevo test de sangre aprobado por la FDA que busca señales de decenas de tipos de cáncer con una sola muestra",
-   "source": "Gaceta Médica",
-   "date": "2026-12-16T15:57:53.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSi0yR3lCaWRZN21obmtySXVZXzl5dEpDbGpPdWtBTkkxY2lid1VhY1VVYzdwZnRCOXRfcEVMTDZ2bTFnbnhPd0YyQmJBZDFOa0pPMHhrdWJCN2NmX28xWFNYQ1IyUHJPcjFfVzJpTmo1YS1QZVR6Y2JjWldoQzlZd1M0Wm5zQnFrOXpoZnFoVHNKajRHUEZnYnRYMDFnRTdaaFBaVDRnNm1wV2s?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "Asturias destinará 20 millones a tecnología sanitaria e inteligencia artificial durante 2027",
    "source": "ConSalud",
@@ -5709,6 +5701,14 @@
    "date": "2026-12-16T13:01:04.000Z",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZXVsRmtZVkE5TWN0dmdDeld6VE84RGFIZWc3X0hzcUMzWFdaWC1ZU3RmWXltQVJjYmQ1c3JPVW1ENDVoVUJFenM5YkVLUkVTeG5MQWRkQWRRZU5pX0NmZzhjcG8taXMwdkN6RTA1b3B6RlV6RU54U0s1MEFEOUYtTjd2bWloRXEtRFBV?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "ASH 2026 archivos",
+   "source": "iSanidad",
+   "date": "2026-12-16T10:01:20.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4SU5YNWdaYzB4TjJNWnNxd3loMHVpVDZ3ZHZuSlYzVHprcEFuMjlhZHU4dDcwN1JTLTlnUWZXVDNkb0YtMmRCLWx5WEFiZkR2b2c?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
