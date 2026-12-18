@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:06:16.907Z",
+ "generated": "2026-12-18T01:55:11.548Z",
  "since": "2026-12-11",
  "until": "2026-12-18",
  "sedes": {
@@ -3067,6 +3067,20 @@
   "csic": [
    {
     "kind": "noticia",
+    "title": "La Fundación General CSIC impulsa 10 proyectos para abordar los retos del envejecimiento en su programa ComFuturo iAGE",
+    "source": "Servimedia",
+    "date": "2026-12-17T15:12:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRmd2RHNyZFNrQVZPOXRndU5YLXh3VlYxWE5fOGFJOTk2ME5rSWJER3NYdHhmS2ZSNXhnNTR5NXRYbmQ1SjdEbDdkZEJnbUZWQ1JpMXZQWlgtUHQyNDc1NEFlYU1jSGdGUUJMcmxSWXhzcnlFLWRTejBTNUw4N2dfVU10R0JaNldYRWdOMU5lRlJHMHRWOU9adTJtOEZiTU5PWFlKT2VkUGhjaHhFeXpScmttR1JkWWFJVUstNHFUazhqdkIzRmFrWGpIcV8tVkVza1N4TkZWY2tfeHRJWTJfMg?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Hacia una descolonización de la salud global",
+    "source": "Univadis",
+    "date": "2026-12-16T16:41:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEZ6M0NRdkxfelZpWG16dkFUSU5fejVDY2d1WDZIUGp3U3Y0aWpmX18zMV9ray1PMUhSSTBYR0xYclFxSk4wNHd2LXdaUnNjQmljR2JxSGhQOHpmSS1odE5KQ1lyMWZRTzFtLU85aUprTmtTRGw5WU1WU05YenhUajFXNm1zTHRjcHc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Los centros vigueses del CSIC evalúan los efectos de las olas de calor y la contaminación en la fauna marina de Illas Atlánticas",
     "source": "Faro de Vigo",
     "date": "2026-12-15T05:10:26.000Z",
@@ -3129,6 +3143,13 @@
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUWE2MllLUGY1bU1yeTlEcGl5R3FfQVJjTHZRa0xEa0E4RG51Wm9Eekp1a2xMdUM4RjBybzg0cnBQYXlJZHpISVhBMmZTXzlEcFFPYW1PcGt0SUhtZ3BmWl9JVGRGbGpjYmoydGtjdHpxcU10a215TWhaZEN5TWxja2phZFltN2RQbnZwcl90SkNreHVnQ2NvV1FIMElRYkJoVWdpWlM0UHl1ZHZ5WlhZNjlSY2RpS0IzbXZwVjNrUjN0WU41RmNYenRxN2twVlhhb0xVRGY5LW5GeEh3NVNORzItR2N3Zk1rOHN3ckFKbVlyVl9jQmlRRA?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "Consejo Superior de Investigaciones Científicas",
+    "source": "Consejo Superior de Investigaciones Científicas",
+    "date": "2026-12-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcnFENkxoRVdFTm5zcnJobHk1MXNhcmFXcGU1aHBrMHZMbGlnNGFzYlhiQmIwdXVhaTVIZnpVZHhXMDVOMUNJeUhyTjQ3em9wYTZaNFVrLXFoZFVhUFVtY3ZzcmpiUTAxLVBZeU1sWElfQ0tYbTVSNVdha3V6VkhFQldEa3ptWm9jQlY2NGdJYXN6eGFWcUZmci13Qmx4Sm1faGtFVkItMGdQRGJmYXdPVFVfNA?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La ciencia española vive una jornada de excelencia",
     "source": "Innovaspain",
@@ -3141,41 +3162,6 @@
     "source": "Chem Soc Rev",
     "date": "2026-12-11",
     "url": "https://doi.org/10.1039/d6cs00937a"
-   },
-   {
-    "kind": "noticia",
-    "title": "Una herencia de 400.000 euros permitirá al CSIC investigar nuevas vías contra el cáncer",
-    "source": "Telemadrid",
-    "date": "2026-12-02T08:20:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2tpTXBEUGJDbEZ5cFl4QWNxcU9XUXdIeld1WHNXUmZ4SkdLS0RKcTVWaTZuZE5BRTd0OERRdk9DY3RWSnhNTGVxZWxvbkNxYXlUSWI3QnpSQXF1TkFfOWpfa1ZTWERlTWFUQmdrRmpybFJVOS01emh3UlBlUk55YkIyMmtaX0lhOHkzWnhZYnNKWlBBbHfSAZsBQVVfeXFMTzM0dGdtZkxuMExuM2EyS1RaY016by1RWUxxZ1h1aldHZUhIRHJfTE1ZV2syR3VwTS10VFVIUlBwWEFoMzRXajdEaXdremlmUDk3YkplOUIwUDMzdVF4d3ZXTXBCekZLVU55cnBxRHNiU2RFbm1VOXNIcHlhTTZYSmtRR0JxT2o0QzJmZ2pSRmFxdGRnRmJCWjFDWVE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El CSIC otorga 400.000 euros a dos proyectos sobre cáncer tras donación ciudadana",
-    "source": "Diario en Positivo",
-    "date": "2026-12-01T15:46:36.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcFlnLURfLTNhb2pxX0RjOHJGSGpTT0hTS01CakZHT1o2enB5NDJRRVgtVDFnT2MxRm5WVTdPUEttMExxMXk0ejZ2MDd0a1Bfa1NTT2ozT2NtZTRqZkFnYVFEUlBnbHJOWkxQUUdmRmNwZ2NTOXBxSE5CUGhXZlpfREh3bjYtTEdxblVpODB4azExbTBxei1BR1dXNHFqZTdVanpHTW9xNlhHeDVnN1ROcjZmTjViVE1HRjQzQl85STU1YVlUaC13dXp3V053RlZOV0JVUHFjVjY5WndEZUE3MVp5c21TS2V3NHI40gHwAUFVX3lxTFBmek9CQUd4MEFrX1E5dzdINHVwblA4S3pPSUx4Z3h5dXBfMGNleFhpRld0NUFuTEdWdkZzSm5vcG43VXlwcXptcWxEVUlVclp0QkxxcVlPQ25sZzVrVENkbjhfdWFfalFWM3U0NXhSWWo4TnUyZEFrbWFOdGVLaHBWTUdVbTlSb0pfUl9OWVdUX3hFX205bk5Gbjl2VzJBSHFNSEt3N0xzbERxSXEyVHA5MHotZ0hDVTlRc01Kc1E0eTRHZGFtdjItVUFtbUNjR0VZWDhEQ2NtS3ZEbWRaa3JrTzVJRXZQV2JnUkJsVzNyYQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El CSIC financia dos proyectos contra el cáncer con 400.000 euros gracias al legado de una ciudadana",
-    "source": "Demócrata",
-    "date": "2026-12-01T15:39:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUDliTnBXd0VHMUJsbTZhRVRXc2tWWEpWRThRSzZIdlhUWjdtVW5mQ3RGQ0JUR3VjMlItaEs2QXRVMlMybHlNeU1sczg5VHp2VU5LUVVLbTBoMmd0SDA5d25QaDdzU3dKLWZUSXh4U3ZzMDNfZWYtOVI3SElDcFpBMFhsYjJ4TkZITEJwWFhsd21SNjZ4eU9ZanNfUG0wWV9udXA1RUxIUzRDN2xsSzEyVzB3R2wzeEo3Y3NjVnVPRTlPVDUwWWRCUFJ5bTNPSVXSAdQBQVVfeXFMUGh4RFJXbDg0V1FrMkZtM1Y2bFNBMlBvcHhPb0V0bVVadmhadVRTQnlxZW1wREtOZDdzamFiZXNici1WQ0hDdkJVcm1MUS10WjcwX2JOWHJUbkl2V2JMRnJ1YWxyMUNtYWNsdVkzSTVYNWdYb3NOLTJ3amluWVpObnpWSnNDZld2c01CUUpXSHNSdXhTQzRRaUg3OWRMSjd6QlpaZHpubEMwNWlLZWZBaGg5T0tnTG1kbnpndVk4enhiUkZuQkF2YUthcDY4dUNlbEhNUDg?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
-    "source": "Europa Press",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHdtcFJsRnY2UWg4TTVuVVUya01rcFdlTW52bmVlR0dKTTRJS1JPRUVSaW5janlFTXkzUHRwN1ZlcG81MEhDbUt1N1l4ZHRGTEV3aFYyWE1qdW1wa0p2UDZITjlJMEMxcUNFWVlPMTgtM0xzX3k1Z3VDX21tejlOVEEzeXZrTnplV2hpS0RxNThaMGx1dHFCMlVaYmFuTFM2d2pBejBuQjZVMk10Y2NXRnhDMDFtcVQzME5XU2U4X0x3V2ZFLWtaX0E4UmNoQjNrRGYzcGVXckFyUThZMkhSaXg2VXVudy1DVzhmcy1IUERrQXh1?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Mariano Carrión, investigador del CSIC: \"Un fármaco en estudio impediría que un recuerdo con su carga emocional se fije en la memoria de manera permanente, previniendo traumas y estrés postraumático\"",
-    "source": "COPE",
-    "date": "2026-11-24T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSWF1dE1mOFBIdW4wQ2stRnlyZXV6M1JBaWRpZVJHT0huTXJ5NFB4a3pzYlJCQjdwMm12eHdkOUdaSGtmd2U5Z1dHdEwxWjBCbEN6WGZhSEczQ3I1U3UycGZrZXBWS3gtZ0RhR1dmZjRuczVOTnpqUmV3TnNuSlU4VUpCMzBlUGl5MmRvRzQzR3BGZU1xc0VzQi1iSk5ZR1NRRHYycGpjYktMYlRob0VNeUdHZTFFM2UwVkFkSl9yWE82U3piclZTV0hGTW8yY2R4YkI0cVljQ3FEQ1hscndpX1JkalNQMGQ0cmZ4RnBnRjh1Wll3QjJRZk43cEFTSVFEMGdHNGl5LWphYzFKcFFjMnVHMkhNZFFsMk9QTVFCUGtQVkJaOEZPQkNiSFVmWmo4cmRCNVQyUlozaEc3Wk1wSWYyTl96ZWVxZy05T0N6cWJ6Q3dwVTBUbFdlR2psY29WQWRLNlhEWXU0c1FUai1IVFRqOWFxQdIB-wJBVV95cUxQak5Od2IySWZtampvY2d2dVJNWFR4anpDUmx2Qnk3bzBwYkxRdEJGWE5vT2NBWXBVak9iRi16TFlpWTI5eEdoYUV0bzljSDQ0RkFSSGVpQ2N1UmVwdkFHVEs4aUZfT05CMmpTb1ZSbGxuZ3JHclZxckFGa282TTZqTk9MUmdORnFwWUUtTnFSaXU5TWV3T3NzUDNsM1FmWm5TdFVwM2pRYmF4R1pLeUhybElVOXFmQjZBN01OVHRhZmF5Y1NBdXVoUGJud0hiTWpLbXdRanFDcUJyS19GN1ppZWlPcVBNREcyNGE4cHUtMVUzcVA1UzF1ODMzWWxUV0ctNWNuMWJXcWRjdzgyTkotbS10V0JYTzlZN3pKeUJGRlhaT1hqOE9mQmlncUwwVlhRMTM1OG55Q3ZFMXZLMWlPQ29zTzdZSktkRjdmR3VLZUc5d1NnZXZPNXhmcnItQXB3elM0WEtOeDE0QVNyRWItekJ2STMzdFJQUjhV?oc=5"
    }
   ],
   "sanidad": [
@@ -4321,17 +4307,17 @@
    },
    {
     "kind": "noticia",
-    "title": "Conferencia del Almirante Kawakami en la Universidad Rey Juan Carlos",
-    "source": "Universidad Rey Juan Carlos",
-    "date": "2026-11-21T14:16:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVpwbi0xR1RVWk82YmpCSkhfTHJ3Z0hBSnRIVF9fRWlVYjFzdWc1UjNtcm1PR1RYQ0dlSEJmSXZfeTRDX3k4YnlJdDdnV2F4cGUwakdLX2l6Q3BGRkRYWGNnZ0VBMXhYXzJ4ODk4N3hYWGdEcDdMNWR6ZjRQRnllLUgzRF9Qa3YwZHZReFFZTGNseGl0b2YtOUhMZHN6X01aWV9pZ1pVbnJpeFliM1lYOTh5LUpqZGlEdVVNa3JwdGd5UXhSaEFSYg?oc=5"
+    "title": "El Hospital Universitario Rey Juan Carlos, reconocido con el Premio Best in Class 2026 en “Esterilización y Reprocesamiento”",
+    "source": "Quirónsalud",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
    },
    {
     "kind": "innovacion",
-    "title": "FlixOlé y la Universidad Rey Juan Carlos anuncian los ganadores de los 5º Premios a la Investigación del Cine Español",
-    "source": "Audiovisual451",
-    "date": "2026-11-13T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
+    "title": "EL AYUNTAMIENTO DE ARANJUEZ, LA UNIVERSIDAD REY JUAN CARLOS, INDRA GROUP Y SALESIANOS LOYOLA SUSCRIBEN UN PROTOCOLO PARA IMPULSAR LA COLABORACIÓN EDUCATIVA, TECNOLÓGICA Y DE INNOVACIÓN",
+    "source": "Ayuntamiento del Real Sitio y Villa de Aranjuez",
+    "date": "2026-09-23T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQYTFGSWw2eUF2OEE3MDdrNUlKSTZWYkdqdUJOdG4tM09tUjl0ZEFsOGFYQS1pRk5ibU1ET3RVa0dMX3V4NkEzamtwSDFrWUQ5ZzhLLWk2UE44YzJZVjVWNjJpdXh0eGh6bm44VXQxTXpYbXVGSDlQaEZsNVdwLVdZQWgwd0hrZ29iblhaaG5CV05GaS13QlBIbEkxalRzQ2ZzSlNWTUp6VnpyUkhOWEUtM295RkRpbTNrbUZsb2VPX1djT1lpSVdiMGtRcmlJV3ZCWEk3TWVGMFVySzBHVFpPQUNIMzJlX21WUEljZEFUUzBHWFFXbXdqVDJwT0R3TmM4ci03MFphckNkSXdna3Fuc3JnUjN2blFzY213ZlJCWEJLcDMycVFwLXRqOXFpaVU?oc=5"
    }
   ],
   "uah": [
@@ -4340,7 +4326,7 @@
     "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
     "source": "Portal de Comunicación UAH",
     "date": "2026-12-17T12:30:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZ2tSdG04ck9iY2VoSTZNRkhocUt6dDNKa3pVeGpXeHl3aEdFTnh5a1N1VGU4UTZORHFVbVpmNEdQZkRZeHA0d1dQaDZPZUREYmFYcW8yUzNNVlBjRzdmaHRQVENNdDNSZWxUQ0QySm1JWjVOdUhYbWJZTlpZcWxQdWlzcm12alc0Z001VnRNRnNNZDJpMG5xcHlzc3VXSlk4aDZ1OU9ickExNU1oQ2pGLVdsc0xxOEhtNlVMSjlDcks5clg2X3dEc0wtUTVjbjJiZnRINjF3UXVwOF8zSmp2bmFCUFM1WU00a045Ql9OMzRSeFlLdFFMS3YzSVU3b00xb1pzMHBkODExQnZfSUE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOFpQUERkVUZxNjZfem1aampfcWhHdExDSmxXUFhJcnRtQ0pxVG9EbGdINXlPVzBWTlNXbE1PV09hQ2N6ZzZtMHFqaEJjUkcySi1BUWhQUGx3UVl0LVNkVjJyRW1YNUt2aFlBQWxMZ0dVX0hRNHViSk5DSWdlLTk3S3E2M3Zmb25qR0R4dGtwYkxURGhkazdoR1pMbGJPWV9LWWE1R0JCUzRVejVjTmNUQ3h0YmNsQ01iNmhOTUNIR3d1dkNHNWNwaTdKZWFmTFEtd0hTMVI1T1d5RUdhbmNIQlRERVhsSzhGUWNoSVpDNUVMUHlUUUJydXlBdDJHUUVIY1lPbkwzdk4?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4572,6 +4558,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
+    "source": "El Mundo",
+    "date": "2026-12-17T22:36:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LLVFyUWZVR3gtSHUyc0NtanYzV3Z6b2U5WDdwcGFxa1pfaVBTeWdRZmxPMzZyMzZUZ1pSeDdENUQ3dkd3eWFqRmU3dENyY0dYR2FtUnNxSEV5TENtak1hNElBZUE2ejlWQnA4SlNKQ2x5UG9pUm1XMkdn0gF6QVVfeXFMTnRPbnFLWmJ4eFZNazBNdG4yWUd1MzJVeDlkLWx2ZEJXdEZBR0VIeUcyWHptWWpsR3NyVHlTTnRvZ0ZUT1ZUT2tCMlhvSEJjS2VpOTJTaWQwTDNLMFhpWjN4RlNZZVBadFpoQ1JiWjNzYXN4bVhvMUJxLXc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Buxadé responde a la investigación: \"Todos los trabajadores contratados como asistentes locales trabajan para Vox en Europa\"",
     "source": "El Mundo",
     "date": "2026-12-17T20:48:34.000Z",
@@ -4667,13 +4660,6 @@
     "source": "El Mundo",
     "date": "2026-12-16T01:20:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT05ZVC1RODlhQ3UwbEFuQnh0VS1PN2dpSERqNUVfX0tjbHdURzJ5bDJyNjBDQmU1Qm5SaGxGWU1YSkhDVkhSMXcxSlNKVWRKTVlqQ0xKdnhUcDBVMW41SEwxVHZMeWFIdHIycVBrbURmVDZlM0RLMFRDcF9INUxpQW9DNA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Federico Rojo Todo mejor médico de Anatomía Patológica en España",
-    "source": "El Mundo",
-    "date": "2026-12-16T01:20:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JekRuZDVNMDVHWWZTY1YzMUdJRHdCQmhUWXFfWUdaZGdESTZ4VXA1dG1XWkNDOUpxQ0ZzOWdyTm1tN2MtODJyTTdWQVlFQTVZbXdHUzRnLVBXQjJ1NVdIcXZnN0k0TmZyZ3VaX2JRMWh4Y2V3N2NZ?oc=5"
    }
   ],
   "abc": [
