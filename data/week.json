@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:26:08.508Z",
+ "generated": "2026-12-18T23:14:48.246Z",
  "since": "2026-12-11",
  "until": "2026-12-18",
  "sedes": {
@@ -700,7 +700,7 @@
     "title": "Once profesionales del Hospital público Puerta de Hierro, entre los mejores médicos de España",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-18T11:18:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FKajdtX0xIVjBwWk45NXhuNWVjYXJZVnJWR0p1Rzl5dnlDdm5hbUc5OU03OXgxb3c4U2x1ZDBIOERmcE9hS3h5SW5sNHhRNDMwVUppX011amRYSk5PeXJlOVlPOF9tbVREX2lWdVRZZ1RWMDQtdXZVdGhyVXp5amdNNXlOUlZGNmFJOU1tM1JOSlpzNmxBMXBHb3JDaGpGdzI3YW9WQk1KdzY0NXhPRFBHREdTSWdjdTY1S2txb3VuTGoycTZUVVh4M2pUQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LWHJldjFYa2owXzNyaVJ5VTZRM1hpLVlrQlBTYW80bWM2bUpBSE9nd2dVRExDN3poNXpVTTVVa0FOVUtrSmxuUHRuQl9pUVhHbHEtNHlNTTdwcTh1cW1KQkVDWWJLTzhHczhNX3licjM3Rmg1X3c?oc=5"
    },
    {
     "kind": "ensayo",
@@ -918,6 +918,13 @@
   "getafe": [
    {
     "kind": "innovacion",
+    "title": "El Hospital de Getafe entrega sus Premios de Investigación 2026",
+    "source": "El Iceberg de Madrid",
+    "date": "2026-12-18T16:29:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN1BrRS1UYTV0TExKMUMtMkFDeF95bmVCNmV2b3NSM296bmxXMlZtVGptSnNoczVJMG96V05vaklvNFVjbzItaU9VcE52czZZSjJSQ2gxNmg0ODZiXzBYR0FNTHhpZXFVRXA2TzlIRTgxSUdDcFpkaF9sT3VsWEdwTXBodGQycDdkTEdYRDZsVWVYZw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El Hospital público de Getafe entrega sus 'Premios de Investigación'",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-18T14:13:00.000Z",
@@ -1020,13 +1027,6 @@
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05452941"
-   },
-   {
-    "kind": "noticia",
-    "title": "La industria farmacéutica lleva a los tribunales la batalla por los contratos hospitalarios",
-    "source": "El Economista",
-    "date": "2026-12-14T05:00:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWdpNXN6REZ2TWJLS0pJbzctQWxla2lKUzBxRWhhNl9TVzJlQVRKUmZHdGx2dzZOVUZ1c2ZjSGhodmRoV0tpUk5IS0M4YlhUY0syMEpFbGNfbW5HUV9ZWktBcVBOeEM4bmJ3U3ZRS29IellNRWE4ZjVTNjlvM1hGcHRhXzZkZ1lXWHpNbE9jNExEelZWLUI0UVFwd1R1eDRhU1d0S1NWNFR0RGFZM2pncWNhUUpmQUE2N3ptc0hpS01rd2dyTFgxeTc2am5WMm1LTWJGc2V3WXFMYmRfMmRua2d1R0xNMzVhRjZhNm1XdHJnbERZNldJ0gHiAUFVX3lxTE5Oa2RVbmZsRV9sNG42NEcxU1NmX2VNLWxoTHE5MjJuM29LZzdSbDdRMDVwSG10NEUwTnRTVDRheG40VzJTMnJGNHk4M09tb21SYnBwdUJRR0xieFdvMktaNlpIT1phOVJqeGRKVHk5S3h3UE5ucG9ZSHp2ekVLay1Ob2ZSUFhkamxCbzhKSXU3b1FmdXNuV2JlVGlCYlJ4ZW0zWUJmN2NrSUpIWGRESUlGcmg4UDBDdzREOW1udTI2MFRYbjFrWENZU1JnMEY3VmxtakZCOGpyWFI2ZmNiSTNwc2c?oc=5"
    }
   ],
   "pasturias": [
@@ -5458,12 +5458,20 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "noticia",
-   "title": "Cultivan cartílago en laboratorio para avanzar hacia mejores tratamientos contra la artritis",
+   "kind": "innovacion",
+   "title": "Adiós al cupón precinto de medicamentos en Galicia: las farmacias tendrán seis meses para digitalizarlo",
    "source": "ConSalud",
-   "date": "2026-12-18T13:15:53.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkpORWs2MVBibmlySElBRUZWQzJ3NFNtU2g3cVhMNDJ4UkpNQjJjWXNEOVdrZmlhclhXYWJLOWlaRFYzd0RQTE1KSWN5ckMtT0NMUHVNRmpQV3VmRm0tZ1A5bGNrQnptdXVtMzVBTWpiRThQbTFuT2JEYVNoZENiZWVBM2ZWOS1ZeXQ4SDBkMTdDUVk2QmZUNWpmNjJHMWhra056aDlyMzAwS2k3MGtwLVFXVGUtWTZ6bUZnR0VoUjlNdUNjNzBMY2stTQ?oc=5",
+   "date": "2026-12-18T13:48:53.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSTc3V0c0OGtEMlBLelVFR2hTV2FjVFF3MWlKT2dXem8tek9OX2ZQNVgzZXdXc25YQTlOUEJiX1BPcTROY0xKbE1KN3pzNHNhbjdWQnpZM1lyOUFFX1V5WGV3WDcyQk5zME5IU1pEWVJGb1VaaUhydzRqXzJNZ1o2WnhwaVBxRUktNkxDeTd0VHpHZGhrTUpfbmZ2Tk9mVnptenU0blhtbHVYdWtKb2QxeVNkc0pabHFLalZfLVc0eU94T0NUOElpTy1HQU9VTE1wd2h0eHd5UDFlWHlsMnZaZjNXeHhMOGpOVmpycA?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Los médicos andaluces reivindican ante la Consejería de Sanidad el reconocimiento profesional y retributivo",
+   "source": "Redacción Médica",
+   "date": "2026-12-18T13:36:14.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORHFWYU9xX1gxV3BvT3JleUQ5U1JuV2tqekZxVUpvSkFVdUY2OGo5T3NmVW5PODg0UjRSa0RoZ01uVjQyUDhHN1N5R0RweFdyc2otd05QYXdUeHhvUjRDNDcwSElyX3pQcWhGNkE4VUNlM0dzVGF3LTI0TkJQTTFCNXVSRGl0Tm54M3lzSWVjanZKS2FPNWRlOXlqakpBaVNvbFc4b214eEswbTNkZWNnTnJmbXVaM1BIOE9RWVIwaDlSSjAtdk1JQlVyYjlZcWhlRERKQ1RvaWNDVlU2Y280U2FRYkRxRWUxQ1VIZkZmSUdzZTFBR2NHblgzeDZsTHU2NVctaWF6dkhzWm1MenfSAZMCQVVfeXFMTkxGaE9YU1BBRWktNWItSWFuNzVobmdJc2JkcWpKSGV4OXNwM3F3VkhyM1pDdkhsdUltb2c5UmJ5VExIUmtMcU84RF8yWDNJNG1NS0YzdENtQzhVNTl5SWxDS0pwME1XY056Uy1mSmFMSGN1ak5FR2dCWm05dXRkRnozeWYySHZIckZmeTBVNFVjMEUyM2dNeUpGSnd0V191MDV4WkVoeUt1Q0lZVzhrQnpWNGJfVnVnQ1QySlUyaE5WVmVwSE9fUVdpU21PVEU3NkxMVm8zeGxwYzF4VzBtVGxob0xRVDZoS1g0T1o3ODR4WTdJQzVScnhzd3dBLXFNU0JXby1YTGFNd3AyZFhUR0VXRmM?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
@@ -5571,10 +5579,10 @@
   },
   {
    "kind": "noticia",
-   "title": "\"Lo interesante de los tratamientos asistidos con psicodélicos es que pueden ser potencialmente curativos\"",
+   "title": "\"El objetivo es recuperar o construir conjuntamente un proyecto de futuro para cada menor, y no limitar la intervención al período en Acompanya’m\"",
    "source": "iSanidad",
    "date": "2026-12-17T17:42:43.000Z",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVdnYV93OVJydlBDdGdhZUQwVXBpaU5vTzNXTkpNZ0lzdmVaakJoWW9OSmd6RGRVVzkxdWhQdTgyeXVBaU1LN0lGNm95RHlHa2UyUDJGUllqbFRkRzlVMmo4UmJSYWh5YkhPVTgxZGpBQkRrSXhBZ25vaFY5NGQ0b210M1p3aGVWR1VzVWpKZkZpWnlRanlSRDRNeDBnbG5RcVVmU2pSSFVjOWxtMGJ6MEpuRjc1MDViRnV4b0o1VkdoZ2tlWUlzeTFVeDVMQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOVhneGVCaVkyazFVMlV3dWF1TlQxWUFFU01sdXNFbFFyN1lhUnFsWldCT1pmRUZBWjlWVW9xVXc5Z2tycDFfbFhTeGVTN2g4ekhqVk1hUHUwb1FZdG9VSmtKa0JNQWxDUDloTzR3UGpMc1hHa1lBWjZXUGtCQkI1Y2hqU291bVBmaHNGVTBEbW03OXZQcW1XbWRmMEZwZlpyVk1rSm1FbEJQVUxpSkpvZDhxWkNMTWYtdEhLZGU1NHJqNWlHUWtkNzItLWIwUU9MNXFaTENpOHJJVHZVcmhQV21lcXo4UTNvQXFFT3VmdmxLbDZRWjZCSmNsUnc1ZVJT?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5584,14 +5592,6 @@
    "date": "2026-12-17T16:39:24.000Z",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYRUJBMHZ5V0ZMZTFnX3RETFFlUWZQSEtYb1d0OEN4ZGpoLXlveEJuNG9DS1ppbm04X2FnQkFMVk9nU3JxWVVRbC1jUkREcURyV1hYQzRhaHI?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Investigadores japoneses logran cultivar corazones derivados de células donantes en ratones",
-   "source": "Redacción Médica",
-   "date": "2026-12-17T16:10:04.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSlJZS19nbFA2Q1g0TTRqWDlqbGZta1BoWVJRa3BZUTlhVlZzQ2Nvc1cwSS00dFUwZDNScE5wa2Rla2hUTzBxZms0alZpTDRUZGhEZV9PNFdqN0tBSFZja1J5NjBYM2JCbGoyaF9sSVdNYnVMaVFQLU1SQk5TRWIwQnhOUkF1SGswdTlpdUd4c1FOZXVvdjdGUkdzSm9Fb2Zudno4aXNqd2pydmNRR3JRS1JVTDVDVngyS1lDM1FjTzB2a2x5dmN5RlFmdlZUSFpmZTdPNWxJenhkYW16dG41MHl5Y1ZMTVNVZlVWNjZmTTZCcDhIVG14WtIB_gFBVV95cUxPSUs4MU9GTEFCQ203SmFUWFZCMXYwc3I1cFFHYXpPNnpGODhYTWRwanRQRzZ2RDV6V1NGQTRqVDliNWZqZC1QXzJNdUNmRDk2TFYyLVlqaWZaWUVuc2pOT01EYjlLSjNOb19rUHlHSVVWX01wM05LSU0wd2M3YzRoM2JfQnVMN0RhV1BiVEdlbnZUYUhjZzJlUjNlaHMzeEhGYjltLTc1YlIwZGF0dVdic2ZVblVPaUcxQ2FhbllNN2U0OGdPSUlwU0k5bzR1SVlzaHdQT2VNT3FzT1FQVmU5akpxNW55Mlo4RDdxRXdTeFJqODY5M2hSXzlmM2lEUQ?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
