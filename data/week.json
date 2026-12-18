@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T00:16:51.190Z",
+ "generated": "2026-12-18T01:06:16.907Z",
  "since": "2026-12-11",
  "until": "2026-12-18",
  "sedes": {
@@ -411,6 +411,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Weekly Gamified Case-based Quizzes for Continuing Medical Education in Infectious Diseases and Clinical Microbiology: A Retrospective Observational Study of ToREIMC.",
+    "source": "Open Forum Infect Dis",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1093/ofid/ofag807"
+   },
+   {
+    "kind": "publicacion",
     "title": "Correction: Predicting workplace absenteeism using machine learning: a pilot study in occupational health.",
     "source": "J Occup Med Toxicol",
     "date": "2026-12-16",
@@ -450,13 +457,6 @@
     "source": "El Confidencial",
     "date": "2026-12-15T10:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3R6V1JQa0pfTU9jYUxsVG9QM3h1MjlJZUJabGlfMWVvRkpsYjhVQmFOOC1uYm12MXFqU0hkcXRjSVlyRWVPRURkOTVBQnlsMGk3cXNmdFA3cmZnMGg2cVBxT1ZQSEFPVUc3VjBDS2J0MHdvb21GakFMVTVHS0Juclo2dzJTSEsxX0lnNGJjaFp3TUVrdjZxZFJlV3pJZkNOSkltY3oxQzBjYXdHQmpPaW15OE9SQVU?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Presymptomatic cDC1 Transcriptional Downregulation and Proinflammatory Serum Activation in Radiologically Isolated Syndrome.",
-    "source": "Neurol Neuroimmunol Neuroinflamm",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1212/nxi.0000000000200697"
    }
   ],
   "clinico": [
@@ -575,6 +575,13 @@
   ],
   "fjd": [
    {
+    "kind": "publicacion",
+    "title": "Pulsed Field Ablation for Sinus Node Modification in Inappropriate Sinus Tachycardia.",
+    "source": "JACC Case Rep",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1016/j.jaccas.2026.112005"
+   },
+   {
     "kind": "ensayo",
     "title": "Multiplex8+ Tumor Signatures in Early-Stage Triple-Negative or ER-Low/HER2-Negative Breast Cancer Treated With Neoadjuvant Therapy.",
     "source": "ClinicalTrials.gov · NCT07962188 · recruiting",
@@ -646,6 +653,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Weekly Gamified Case-based Quizzes for Continuing Medical Education in Infectious Diseases and Clinical Microbiology: A Retrospective Observational Study of ToREIMC.",
+    "source": "Open Forum Infect Dis",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1093/ofid/ofag807"
+   },
+   {
+    "kind": "publicacion",
     "title": "Difficult-to-control hypertension and aldosterone dysregulation: an expert perspective on clinical relevance and therapeutic opportunities.",
     "source": "Eur J Intern Med",
     "date": "2026-12-16",
@@ -671,20 +685,6 @@
     "source": "Vozpopuli",
     "date": "2026-12-15T16:10:10.000Z",
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMms5U1dFczN2bVB3SkZEUmRKN3N6cGsyNGM4bTBmS1JzdXlSamlZOHY1YV9rVEo5M3lRM2VCX09nUG9KUkMtdVROb1dTUkJFUzhDTzFndWJmajNIYk9pRzU1b19aa2hNekoxb21TbHJIRmJ2ZlRrWEYyRm52ZjdUMFl0RjBSNTFrdkFBYVIxUDB1S2p3X0FndTllQjhFQmdZTVRkdkhvQVp2dGRLM2x0N3hDdE1IWmlvRUhlMmtiQVVFOUwwMmhzTzVLV2FXTl80R05zSUVVQXRPZHptM3FZR0ZJX19BUE1TRURRMDdpNFlsRWhkV29yU2ZpNkXSAYICQVVfeXFMTW5fcWVuQUkwQXB2T0ttMEZzMUJBWUxNdW01dVE5YklXNHAzalhLamVLS1FGVXo2bmtOQ1hWMVFkWVI3M2lfbzYzYmxOYkRrWU5CSzdXRkNWdm5kTExuUnR2aEVnS2RUdlQ4enBSWC0wZVI0dExjY2tHendCNndjUVNUUElITlA3S0wwS0ExTldpSWw5TDRGMGlvbFJLcnR2SWpVcU04dGFtMEZKdy1odnhUc3ZnZGxmbGxhMThGdnBfZm81Uk40M0RUSV9uMGI5eDF4VnlWVjZ0VFpubmNiLWJKc3BNUlBGRWNPaDduUE16bVJXRmJ4all2cXhyd3NBVU1n?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Fundación Jiménez Díaz busca mejorar la atención nutricional de pacientes mayores con cáncer",
-    "source": "ConSalud",
-    "date": "2026-12-15T12:17:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdDI4Mld2Q1VsU2JvYjczVU0zYlc0eFEtdWFyMmZBVXJ0dHRGeXkyRFRKa2xLenkzVE1GSDktZG1lQ0drZW1TNjZ4aDIybWhubzZPZzkwbUlYM3dNWTlvdE14VnVYLTk1QW1ZZTR2V0I2amg5V0JIaFRCZUhlMzFXeU9JbTdfeEJXY1YzMVQ1RXF2RGZyOTlQZVZuSF84ek5tVUl6RzRwSmxlZEJNcFZNbEJaSTFzdWUwX196WnpFSzFYanNFZVd4RU9nejkzcEt2VUNDaEltYVNqM1NXczB0UEFfeEFMbjhtYVBadXZFNnpyZmVQdS03UkV4TG5ycHFnYW16Qzl6NEQ1UU0?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Incidental Postoperative Iatrogenic Colorectal Kaposi Sarcoma in a Patient Receiving Chronic Immunosuppressive Therapy for Refractory Ulcerative Colitis: A Case Report and Review of the Literature.",
-    "source": "Int J Surg Pathol",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1177/10668969261511042"
    }
   ],
   "phierro": [
@@ -846,6 +846,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Inflammation-lipid interplay underlying cardiovascular risk in chronic inflammatory rheumatic diseases.",
+    "source": "Clin Exp Rheumatol",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.55563/clinexprheumatol/k5mxft"
+   },
+   {
+    "kind": "publicacion",
     "title": "Practical care coordination document of the Spanish Working Group on Inflammatory Bowel Disease (GETECCU), the Spanish Society of Gynecology and Obstetrics (SEGO), and the Spanish Association of Pediatrics (AEP) for the management of pregnancy and breastfeeding in inflammatory bowel disease.",
     "source": "Gastroenterol Hepatol",
     "date": "2026-12-15",
@@ -903,13 +910,6 @@
    {
     "kind": "noticia",
     "title": "Cuatro hospitales compiten por el premio Estrella Princesa de Madrid",
-    "source": "Madrid Actual",
-    "date": "2026-12-13T11:30:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2MzakdNSkktR2F5NUNaN3laTjExV3BFdnFqZXl4RG4tQ01nYkQ0SFBPSHV3NFhJTlVWSjNRTUNKaWpCX1N5bm1JRVBtRUpNY2Z6UTY0RTRiMnpqYk1QWF8yeGl5UWhaX3h3OHBvS2dmTHFVZEJobzlCRnVseWdSZE1KZjg2b0VJRWk4OGtYVE54UnRKRS1xZkRoMHdYTjYxekx4dEFSanhmaDhRNkY1UTlLOEp5WldpQXlOM1dtWDE2MlRHbjdSNDhqczlDWDhTMThVRDZKbW1tRmJnNlAwQWZ3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Cuatro hospitales compiten por el premio Estrella Princesa",
     "source": "Madrid Actual",
     "date": "2026-12-13T11:30:02.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2MzakdNSkktR2F5NUNaN3laTjExV3BFdnFqZXl4RG4tQ01nYkQ0SFBPSHV3NFhJTlVWSjNRTUNKaWpCX1N5bm1JRVBtRUpNY2Z6UTY0RTRiMnpqYk1QWF8yeGl5UWhaX3h3OHBvS2dmTHFVZEJobzlCRnVseWdSZE1KZjg2b0VJRWk4OGtYVE54UnRKRS1xZkRoMHdYTjYxekx4dEFSanhmaDhRNkY1UTlLOEp5WldpQXlOM1dtWDE2MlRHbjdSNDhqczlDWDhTMThVRDZKbW1tRmJnNlAwQWZ3?oc=5"
@@ -1078,7 +1078,7 @@
     "kind": "noticia",
     "title": "Un profesional del Hospital de Fuenlabrada publica un libro dedicado a la atención del paciente",
     "source": "Comunidad de Madrid |",
-    "date": "2026-12-17T14:51:53.000Z",
+    "date": "2026-12-17T14:51:54.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEkxYVhFYTAyUzNCTk05UVdMUWd1VEEyZFFIVmIyYmRkWXhtbXhQclJObWVfem5tb2lqTDJQLVUydXktZ2JaRHVUR2tZRVpnbW9MMnB3MTZWN0s1aGRZWlg4b1ZJa2pjQ1hLcXpNRzYwOGkzUDd3MHZ0Nmdmc3VVZVFEZFQ5blp4YXNIVXdCVXBGbWZ1ZWFRNHF1QWNlS0o5RWtuUzl0T2UzTmNGVUF4RjhpVEd6dzI2aUlfRTc3cU1FVVJyN3NwbkpIRQ?oc=5"
    },
    {
@@ -1093,7 +1093,7 @@
     "title": "Fuenlabrada aprueba definitivamente su presupuesto para 2027: 250 millones con la congelación de impuestos como eje central",
     "source": "Fuenlabrada Noticias",
     "date": "2026-12-16T11:38:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTDJnSHZzZlpUR0pVUEJzWjdDNnZPeVV5Zkd1V3RBWGFWRWtrVDFSbEk3M19GZFp3Y2x1MUtLeUlOajhqOVV2dVAzNjMzcUZsUndiNHUzWEJWbklJdXR3ZlpTTlBRMkYxS3NXLVEzdkR5b2NDYUFITkpMMkNzMXNLaW45OHQtRXByT3J5RE9uWjkydEpHQjBKbDRlb0xVU0J2aTZSSVhWbUhfU0xLdWRrMzB0QjIzWnc2YjZVd2ZfNUNhRC0tUmVTalR4X3k3RjR3cXJZVzlCLTlKLVNsdmxYSzN3dUdrcjRqWU9Pd2lWbjVmU21PNWpfOHhra2tsSXlrLWNvRXVqbEJEQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTDJnSHZzZlpUR0pVUEJzWjdDNnZPeVV5Zkd1V3RBWGFWRWtrVDFSbEk3M19GZFp3Y2x1MUtLeUlOajhqOVV2dVAzNjMzcUZsUndiNHUzWEJWbklJdXR3ZlpTTlBRMkYxS3NXLVEzdkR5b2NDYUFITkpMMkNzMXNLaW45OHQtRXByT3J5RE9uWjkydEpHQjBKbDRlb0xVU0J2aTZSSVhWbUhfU0xLdWRrMzB0QjIzWnc2YjZVd2ZfNUNhRC0tUmVTalR4X3k3RjR3cXJZVzlCLTlKLVNsdmxYSzN3dUdrcjRqWU9Pd2lWbjVmU21PNWpfOHhra2tsSXlrLWNvRXVqbEJEQdIBjwJBVV95cUxOZEJsUmFacmYtY09WdERDX1AxOEdjS3VGRV9wc2QxdVEyV3V5VkU5OGt2UmVtZmZpdmNvVUZZdVAwRS03VG5ta1lqQ1k1b1FvUkEtMUl6Nk1za09PamJNM0VfUTVMNHdoc3haSExfOGdSLXY4eFRjc05DcFdsN0JuN0xoQWtKRXpOOENIbzVJQXE4ZjI4aDVoNzZBekN2VHhUallSXzQ5REJzNjhtd1lLeUJrNEgtX18yUTFyWHBCakNBaDNVQ1NONnRoS0RvdFlYcjJxaGYzaXNSSUgydkNWWGQ4dkpEZ05NZUp1eWhFZHc0bGozbjNIQUhJMW5sVWpYS2c2T0swRUpUOHFJR0Fn?oc=5"
    },
    {
     "kind": "ensayo",
@@ -1153,6 +1153,13 @@
    }
   ],
   "ileonor": [
+   {
+    "kind": "publicacion",
+    "title": "Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis.",
+    "source": "Anesthesiology",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1097/aln.0000000000006547"
+   },
    {
     "kind": "ensayo",
     "title": "Azacytidine, Venetoclax Plus Minus Quizartinib for First Line Older/Unfit AML Patients (VENP-A-QUI)",
@@ -1312,18 +1319,18 @@
   ],
   "alcorcon": [
    {
-    "kind": "noticia",
-    "title": "Donación de sangre",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-17T01:49:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uSzFyby1xZ3FUWS16UzJXWEVzcmhkbWhtd3RjaDhGMzJhekRxRWplaXB0RW95MUxiTXMyM2NVS2R4dzlNUWNkU1RhLW1BZTlSR2lLY0xmQ3dzMEdSWVJ3?oc=5"
-   },
-   {
     "kind": "publicacion",
     "title": "Safety practices, risk management, and learning in informal home care in Spain: An illustrative two-case qualitative study.",
     "source": "J Healthc Qual Res",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1016/j.jhqr.2026.101268"
+   },
+   {
+    "kind": "noticia",
+    "title": "Donación de sangre",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-15T06:29:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uSzFyby1xZ3FUWS16UzJXWEVzcmhkbWhtd3RjaDhGMzJhekRxRWplaXB0RW95MUxiTXMyM2NVS2R4dzlNUWNkU1RhLW1BZTlSR2lLY0xmQ3dzMEdSWVJ3?oc=5"
    },
    {
     "kind": "publicacion",
@@ -2787,6 +2794,20 @@
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa080ZnBkM0FiRk9YeTFLenJtTmNqX1JuY0t2aUNnVmZXdmFXeTNNSzJjZTJRU2d3WERnZFRUeU1Ba29NR2JzNjVpcWxrQWRDTGExdDlRNnM0ekhIc0JLazNfWDZacjNWOS1HZUVLNVJCeDJtbWQ0elNoYWtXWGtnU1lESjJZSVNPRk45clVfNXU4Um4xb0hmREdLV2NERmc1S1doUDhSUmlPaHl1S1YxNllHdUYyVXlKUXZ3MjNmUzdMd01JZTZ1eHNoTzFpOTBQYjdoc1RrWXQ0UWhpdEhDUHlyVV9fcWRheTM2dQ?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "ShigaLMS: an &lt;i&gt;in silico&lt;/i&gt; artificial intelligence prediction tool for &lt;i&gt;Shigella&lt;/i&gt; species identification and serotyping from MALDI-TOF MS lipid profiles.",
+    "source": "J Clin Microbiol",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1128/jcm.01085-26"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis.",
+    "source": "Anesthesiology",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1097/aln.0000000000006547"
+   },
+   {
     "kind": "innovacion",
     "title": "El Hospital Universitario de Cuenca reconoce a 13 referentes de la sanidad y la investigación como sus nuevos embajadores",
     "source": "El Digital de Cuenca",
@@ -2862,20 +2883,6 @@
     "source": "BMC Cancer",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1186/s12885-026-17472-3"
-   },
-   {
-    "kind": "noticia",
-    "title": "Tres Unidades del ISCIII, designadas Laboratorio Europeo de Referencia en Salud Pública para Enfermedades por Bacterias Invasivas",
-    "source": "Gaceta Médica",
-    "date": "2026-12-14T11:43:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeXBEYk9LYmYxcGZKb0xKekJEa2JpeVZSQkRqTzJGeThEdS1XRUhFU3pRbjR6WDZzV2h4RllVZFVPdTFrTzdyQ2pHcmxGaHNLRW9icUZwT1FtblJDb01Sb3lyQy1wSm9VdGk1cVh3a1VsSlFVcWVqbWExd0FvbXhOaENJUjBNMnVRS3FkT1prb3cxdzVJQWNrME85NVRvRHNZZlFvVDhDX2Y0UmZqbkR5My1Uc3RveTVxRU5KM0tLM2htVl95aUpOUUdVMDlxU09sc1BHamV0UngtOGJB?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Does the evidence hold water? Aggressive hydration added to rectal nonsteroidal anti-inflammatory drugs for prevention of post-ERCP pancreatitis.",
-    "source": "Endoscopy",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1055/a-3006-9942"
    }
   ],
   "cnio": [
@@ -2967,6 +2974,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Cardiovascular Digital Twins for Atherosclerosis: Integration Across Modalities, Scales, and Time.",
+    "source": "Arterioscler Thromb Vasc Biol",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1161/atvbaha.126.324765"
+   },
+   {
+    "kind": "publicacion",
     "title": "AEOL-10150 Attenuates Ischemia-Reperfusion Injury in Murine Heart Transplantation.",
     "source": "Circ Res",
     "date": "2026-12-16",
@@ -3048,13 +3062,6 @@
     "source": "cnic.es",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Dr. Borja Ibáñez, director científico del CNIC, recibe el Premio Rei Jaume I de Investigación Clínica y Salud Pública 2026",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-03T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
    }
   ],
   "csic": [
@@ -3874,6 +3881,13 @@
   "uam": [
    {
     "kind": "publicacion",
+    "title": "Pulsed Field Ablation for Sinus Node Modification in Inappropriate Sinus Tachycardia.",
+    "source": "JACC Case Rep",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1016/j.jaccas.2026.112005"
+   },
+   {
+    "kind": "publicacion",
     "title": "Wine by-products as source of high value-added polysaccharides-an underexploited opportunity for sustainable pectin production.",
     "source": "Crit Rev Food Sci Nutr",
     "date": "2026-12-17",
@@ -3937,6 +3951,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Weekly Gamified Case-based Quizzes for Continuing Medical Education in Infectious Diseases and Clinical Microbiology: A Retrospective Observational Study of ToREIMC.",
+    "source": "Open Forum Infect Dis",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1093/ofid/ofag807"
+   },
+   {
+    "kind": "publicacion",
     "title": "European Guidelines on Eosinophilic Esophagitis: Evidence-Based Statements and Recommendations for Diagnosis and Management in Children and Adults. Part 2: Induction and Maintenance Treatment.",
     "source": "Allergy",
     "date": "2026-12-16",
@@ -3965,24 +3986,10 @@
    },
    {
     "kind": "publicacion",
-    "title": "Practical care coordination document of the Spanish Working Group on Inflammatory Bowel Disease (GETECCU), the Spanish Society of Gynecology and Obstetrics (SEGO), and the Spanish Association of Pediatrics (AEP) for the management of pregnancy and breastfeeding in inflammatory bowel disease.",
-    "source": "Gastroenterol Hepatol",
+    "title": "Inflammation-lipid interplay underlying cardiovascular risk in chronic inflammatory rheumatic diseases.",
+    "source": "Clin Exp Rheumatol",
     "date": "2026-12-15",
-    "url": "https://doi.org/10.1016/j.gastrohep.2026.502933"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Fluorescence-coupled droplet microfluidics for ultrahigh-throughput screening of Neu5Ac aldolase activity.",
-    "source": "N Biotechnol",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1016/j.nbt.2026.12.004"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Energy-Transfer-Driven Construction and Engineering of Photocatalytic Covalent Organic Polymers through [2 + 2] Cycloaddition.",
-    "source": "ACS Appl Mater Interfaces",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1021/acsami.6c20756"
+    "url": "https://doi.org/10.55563/clinexprheumatol/k5mxft"
    }
   ],
   "upm": [
@@ -4558,6 +4565,13 @@
   "elmundo": [
    {
     "kind": "innovacion",
+    "title": "\"Haré campaña con las manos esposadas\": la investigación que no frenó el fenómeno Le Pen y que ahora alcanza a Vox",
+    "source": "El Mundo",
+    "date": "2026-12-18T00:50:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kWXRMQzJiOVNwNUZQZTFyczEtejBkU3E5Nk40X0JtVXAxejNZT2tLTnVvelVzeGxWWU43S3NhQloyQnFkeFV3c1g4a1VaZFdjYjljXzNScGdPbDFJeDJHR0dtdHJFeUs4aUFrN2dSZ1JIa0YwdXE0U1V30gF6QVVfeXFMT1pwdmd3N3kxRmxodzFmQjBUU01MOGRYMldiUWVINDRFd3UteG52TzNqMzdWNmlnVWxWYWg1VUhXejRLMVU4c0NhcHVhVVhkZTRSMThHOEpoM191Vy1wOU9Gc3UtWmQwNVdUd1dTSjhIQll1Vm15OWFnWXc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Buxadé responde a la investigación: \"Todos los trabajadores contratados como asistentes locales trabajan para Vox en Europa\"",
     "source": "El Mundo",
     "date": "2026-12-17T20:48:34.000Z",
@@ -4660,13 +4674,6 @@
     "source": "El Mundo",
     "date": "2026-12-16T01:20:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JekRuZDVNMDVHWWZTY1YzMUdJRHdCQmhUWXFfWUdaZGdESTZ4VXA1dG1XWkNDOUpxQ0ZzOWdyTm1tN2MtODJyTTdWQVlFQTVZbXdHUzRnLVBXQjJ1NVdIcXZnN0k0TmZyZ3VaX2JRMWh4Y2V3N2NZ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Mejores médicos 2026 de la especialidad Radiología",
-    "source": "El Mundo",
-    "date": "2026-12-16T01:20:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmVFQVpHRjhlazgxOS1SaUlqcGJUYjllUC13YlFobHBkdTZ4TjQ1ZFRrcmQ5MTgxUUtPTFBmdy1ZTHpwN1NFQkZpRklBeTNzb1VtUXNMZlZ6YWFaekdHek1heVU5Wlg1Vzd3UnE0QmtUVUVqeWdPNUxFU2JxdmxMbQ?oc=5"
    }
   ],
   "abc": [
