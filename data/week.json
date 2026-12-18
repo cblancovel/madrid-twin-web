@@ -1,9 +1,23 @@
 {
- "generated": "2026-12-18T12:31:39.395Z",
+ "generated": "2026-12-18T13:20:39.951Z",
  "since": "2026-12-11",
  "until": "2026-12-18",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "ensayo",
+    "title": "Outcome Study Assessing a 75 Milligrams (mg) Dose of Macitentan in Patients With Pulmonary Arterial Hypertension",
+    "source": "ClinicalTrials.gov · NCT04273945 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT04273945"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of TAR-200 in Combination With Cetrelimab Versus Concurrent Chemoradiotherapy in Participants With Muscle-invasive Bladder Cancer (MIBC) of the Bladder",
+    "source": "ClinicalTrials.gov · NCT04658862 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT04658862"
+   },
    {
     "kind": "publicacion",
     "title": "Increase Relative to Which Baseline? Desmopressin Response in Children With von Willebrand Disease.",
@@ -101,23 +115,23 @@
     "source": "Aliment Pharmacol Ther",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1111/apt.71141"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
-    "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT05452941"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Learn More About How Safe the Study Treatment Finerenone is in Long-term Use When Taken With an ACE Inhibitor or Angiotensin Receptor Blocker Over 18 Months of Use in Children and Young Adults From 1 to 18 Years of Age With Chronic Kidney Disease and Proteinuria",
-    "source": "ClinicalTrials.gov · NCT05457283 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT05457283"
    }
   ],
   "doce": [
+   {
+    "kind": "ensayo",
+    "title": "Outcome Study Assessing a 75 Milligrams (mg) Dose of Macitentan in Patients With Pulmonary Arterial Hypertension",
+    "source": "ClinicalTrials.gov · NCT04273945 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT04273945"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of TAR-200 in Combination With Cetrelimab Versus Concurrent Chemoradiotherapy in Participants With Muscle-invasive Bladder Cancer (MIBC) of the Bladder",
+    "source": "ClinicalTrials.gov · NCT04658862 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT04658862"
+   },
    {
     "kind": "innovacion",
     "title": "El Hospital 12 de Octubre demuestra que terapias contra el ébola de hace 11 años neutralizan la nueva variante del virus Bundibugyo",
@@ -215,20 +229,6 @@
     "source": "Breast",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1016/j.breast.2026.104981"
-   },
-   {
-    "kind": "noticia",
-    "title": "El 12 de Octubre frena el Ébola con anticuerpos de 2015",
-    "source": "Noticias para Municipios",
-    "date": "2026-12-15T12:59:41.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGZfeUVYRW1VYXJVMS14WEJMYVQ1ZUVYYjNwX2oyd2FHZTZWcnQ1THZVbGRtNjJZZVpwendSOVRiQnNFMVVBblN5c0dDbFpYWDRQM3hYY29xRzk4N0xmZnFsZEhteGlINGJqelQzNHM4OExoU0xQX2xSY3d6WTFsbEwtZHIwRFZpMWFGOTlqcGtOREFuS0dCMEZR?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El 12 de Octubre frena el nuevo Ébola con anticuerpos de hace 11 años",
-    "source": "Noticias para Municipios",
-    "date": "2026-12-15T12:59:41.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGZfeUVYRW1VYXJVMS14WEJMYVQ1ZUVYYjNwX2oyd2FHZTZWcnQ1THZVbGRtNjJZZVpwendSOVRiQnNFMVVBblN5c0dDbFpYWDRQM3hYY29xRzk4N0xmZnFsZEhteGlINGJqelQzNHM4OExoU0xQX2xSY3d6WTFsbEwtZHIwRFZpMWFGOTlqcGtOREFuS0dCMEZR?oc=5"
    }
   ],
   "gmaranon": [
@@ -238,6 +238,20 @@
     "source": "La Razón",
     "date": "2026-12-18T08:11:26.000Z",
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS3R2YlMtUnBmeTZfLUN5endLNk9YR2tlNHZ5cm9Ra213bDZ3THNVY1B4YlJVeDhkaFRBQVdQcWFPVDRVV2FUbGtNYVhtLXpvT0F0ZWpMRlpDdFZraUVHN2RyMjVHdHVMbDRYUmxmZGtoQlZXQzVZX1NzbE83YmRJQ2ZyY1NfTXQ2eFBBWVJtZEZ3dkJYQ1E2dTZ0LUk3Y3Vxcy1SNU1Vd0IwNHhNZndiYU1NQU4wQkFfLXBaZVpWTk1yWUhTX0cyczhxaWdDQ0tpcFJiT1Jqc2RFQmJPZjZOa2x1NU9MYVEwd08yOXROcHNKMkRoOUdGYkU1QUjSAZACQVVfeXFMUGc1cGtpWEpKckl6LXgybTR2V21oQU4xdG9sMTkxTjJ1aVlYbU9IblQtYlJHV2xZbFZzbFFySkRlMWhCWVFBLUs1SU16ZTMwUFJ1QUhEakEzeWtkTkprRkd2ZHFaSm5GRm1JbmsydEdjYWczbXRwRTFqMmRaNjB2Z0VMWFYzLUZKRW0wQS1QWGZPR0t4bkt1b3hZR3dQWjV4OHRTSUhqVlR4OUxES1BrS1p2ZE44YUFrajNwdDJ0VVBnMDNDeHAxUDZNallLS1JnX0JyU1Z6b216c0F2eVpsYW81OE9wY0h5OXUwUnQwdzZ3Unh3YV9UUElYakd1UjZoSEJBeWlkUVlrdGtNNVJHMWI?oc=5"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A First-in-Human Study of MEN2501 in Participants With Platinum-Resistant Ovarian Cancer",
+    "source": "ClinicalTrials.gov · NCT07226427 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07226427"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Clinical Trial of MK-1045 in People With B-cell Cancer (MK-1045-006)",
+    "source": "ClinicalTrials.gov · NCT07709000 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07709000"
    },
    {
     "kind": "noticia",
@@ -329,20 +343,6 @@
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05452941"
-   },
-   {
-    "kind": "ensayo",
-    "title": "External Multicenter Validation of the APTTO Model for Prolonged APTT Using Clot Waveform Analysis",
-    "source": "ClinicalTrials.gov · NCT07418099 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT07418099"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital público Gregorio Marañón acoge una exposición para acercar a la sociedad la realidad de las personas ostomizadas",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-14T13:43:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTGdBZ1F3SzhSZ2JSTGJjNERzSmp4LTgxSGRnYVdQMHhEOHJacjZFSnRSRlc0OTlwckl5MlYycVZrOW44UW10dEE5Q1VFRVl6WmMyUm1xeHp3TmZMcUpiLUZVWGV3QkMwS094MlhCRnJZZ3M1b2p1U1FKWmJrMEJxeFVUSmdYWVc4bnM1VUloVkVDX2ZZVGV2SnpDYUxjS3ZCM3lWVVgzYy10OU9YOFdMd3l1TFA3UnNRY1hwcmVLbVh5YWJ3UHJyY1dTeUtJVGtPNmRFb1d2NG1RQ1lUY1Fv?oc=5"
    }
   ],
   "rycajal": [
@@ -355,10 +355,31 @@
    },
    {
     "kind": "innovacion",
+    "title": "Hospitales Madrid premios QSIA 2026 innovación prehabilitación CardiologIA",
+    "source": "vivirEdiciones",
+    "date": "2026-12-18T11:09:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlFWRE5EN1Y0bUtEWkpHUlRBZXBHNVpjVVEyRVBVdWVDY3VwaEc0VWNiTWc5RmE0U2JJZXJVZm52eDV6MGVtbXNDa3VWT1ZCVjJGS3IyS1JSQU1xVDdhWFpjb21mSEZqQmxyaEx0ckJpeWhMNTE3MFNiYmdkTlltNkpxMmdXeHkz?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Biomarcadores y personalización de las terapias: las claves para cambiar el abordaje de la esclerosis múltiple",
     "source": "ConSalud",
     "date": "2026-12-18T10:00:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGpyYnNEWGxtRnJPNU5TTnROUG9mcHZQakpDYlFKcE9jMEdNVGRaaGtPMU5yb09FX0lNU2xPQWZkaGhGYTlKYmpRNkhwSlZDMkFLMElyY2QxR3lRZDgyQlVjYWh6eThGUVNuOFJJel9CM1NHMXM2cXRKeDBnTlVhbEZBd3FtdHN5TUdXZ25CRlFLUDdSTTJjUnlRWFVBY2JEVTRjdndVaU8wR1RaVUJqZmVBR2lVWDlTRURFZi1vam16UklpMDk0N2tlemY1NlFHMEJ1LVJpSWZiNXZWeUtEV1Zn?oc=5"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Phase 2 Study of ACR-368 in Endometrial Adenocarcinoma",
+    "source": "ClinicalTrials.gov · NCT05548296 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT05548296"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of Adagrasib Plus Pembrolizumab Plus Chemotherapy vs. Placebo Plus Pembrolizumab Plus Chemotherapy in Participants With Previously Untreated Non-squamous Non-small Cell Lung Cancer With KRAS G12C Mutation (KRYSTAL-4)",
+    "source": "ClinicalTrials.gov · NCT06875310 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06875310"
    },
    {
     "kind": "noticia",
@@ -436,27 +457,6 @@
     "source": "Open Forum Infect Dis",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1093/ofid/ofag807"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Correction: Predicting workplace absenteeism using machine learning: a pilot study in occupational health.",
-    "source": "J Occup Med Toxicol",
-    "date": "2026-12-16",
-    "url": "https://doi.org/10.1186/s12995-026-00540-6"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Changes in Anxiety and Depressive Symptoms, Functioning and Health-related Quality of Life After a Nurse-led Group Exercise and Relaxation Programme (ActivaMente): a Pre-post Study",
-    "source": "ClinicalTrials.gov · NCT07998562 · completed",
-    "date": "2026-12-16",
-    "url": "https://clinicaltrials.gov/study/NCT07998562"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Madrid une startups sanitarias y hospitales en Ramón y Cajal",
-    "source": "El Ecosistema Startup",
-    "date": "2026-12-15T17:25:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXhjeXdDQk1STU10d1pfenViWU1YbkJGUnBqUkF1N1QxYUF0Vi1mQmt5SzRSZjh5WXo5SC1NQk5DOHlQcjF6bUxHeEdVdy1HT04zSHhiQV9PSktqMDFScmdybThDZDNJY3hnOUZUaHlHUzMzZ3ZKYzZXVkNWZlJFUzJXOTZ1NVBXSV9QVVdtdjZQQXMwY1E?oc=5"
    }
   ],
   "clinico": [
@@ -473,6 +473,13 @@
     "source": "ClinicalTrials.gov · NCT06490536 · recruiting",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT06490536"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study Of Ivonescimab In Neoadjuvant Treatment For Non-small Cell Lung Cancer Patients",
+    "source": "ClinicalTrials.gov · NCT07999797 · not yet recruiting",
+    "date": "2026-12-17",
+    "url": "https://clinicaltrials.gov/study/NCT07999797"
    },
    {
     "kind": "ensayo",
@@ -564,13 +571,6 @@
     "source": "ClinicalTrials.gov · NCT05386108 · recruiting",
     "date": "2026-12-14",
     "url": "https://clinicaltrials.gov/study/NCT05386108"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Clinical Study to Assess the Efficacy of Adjuvant Immunotherapy With Cemiplimab in Patients With Surgically Removed Non-small Cell Lung Cancer Who Have Not Received Prior Chemotherapy",
-    "source": "ClinicalTrials.gov · NCT06931717 · recruiting",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT06931717"
    }
   ],
   "fjd": [
@@ -615,6 +615,20 @@
     "source": "J ISAKOS",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.jisako.2026.101269"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Oral Decitabine Plus Ivosidenib as First Line for Older/Unfit Adult AML Patients",
+    "source": "ClinicalTrials.gov · NCT07507760 · recruiting",
+    "date": "2026-12-17",
+    "url": "https://clinicaltrials.gov/study/NCT07507760"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study Of Ivonescimab In Neoadjuvant Treatment For Non-small Cell Lung Cancer Patients",
+    "source": "ClinicalTrials.gov · NCT07999797 · not yet recruiting",
+    "date": "2026-12-17",
+    "url": "https://clinicaltrials.gov/study/NCT07999797"
    },
    {
     "kind": "ensayo",
@@ -671,20 +685,6 @@
     "source": "Consumidor Global",
     "date": "2026-12-16T09:28:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNUVQOUQ3ZTVyWi15VGltZEQ0NXdwZW5Jdy1hTm1ZTk44ako0QVVrMkpmSGVkN0RIOXBSY3k4aEdwNmYwanB0emNpcW1XLU5ra2xYYjl0NGJLemxUandQbDV1QllpS2JZNjZYckpETzFsdGk3OTNUTi1idTlLd1lMV3FhRjFHZmVvdUU5cWtieEZoN2dvN3QtU3ZYZEpqUlBrdjNiT29KV0Y2dUFvd2QxMmZRZGxvNm1qeTNqcTNWRmhsQUkxajZ6Z2kwZzNmYzl2WGJROWN4cDBOeldIQjNyYlNJNnF3QdIB6wFBVV95cUxOLU5yb1NhQ3hXUHByYlJBbUM0dy1EdUJfdGM0WmJ3MWdlSnU2QU92UjN6SzBJTVFIUm1odmVsdC10TVNjQUNMaFNxOVFEN2VDQVpOMXNsb1FZaHF4YU9pM1ZzLWpfVzFNTTJ6Qkc2cTFZZF85UllGWTRrUU9mWW9KcFFRTnNXWkpySDduSU1MaVhtc2xfWjVwVUZFSWpEYmptLWlEMGxCcWdtckt3WXlWTGRZS0JSbERqYmtZWHVLODlIa3NCcXBQaU9MWVpYWDdhcGlyRUtDMzVoME5aWnNzMDRrRmozTzFHUlBn?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Emilio Calvo Crespo mejor médico de Cirugía Ortopédica y Traumatología en España",
-    "source": "El Mundo",
-    "date": "2026-12-16T01:20:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rcTN5WXJTRkNWckppRDAycDZGRm5pU01uQjIwZlk0QW1Rb3BMdDFsbndfa0t6X3I5bE5vck1yUXhhZXM4aEZ6VzBpZFBCNTJiLWg4MmU1a0g0ZVhIMVhkZEhhMmxCU0ZPUWdXM1JsS2FBeFR6OGRMaQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Ricardo Díez Valle mejor médico de Neurocirugía en España",
-    "source": "El Mundo",
-    "date": "2026-12-16T01:16:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BV19UTXpDWTB1S3d4TGktQ01JTUg3VkZpQXBnNHppc29HSzVRSU1Nd1RfWFRzLVBWTDFWTk1WeWRsaTREQ0lyVE9zRHdSVHN6aElEblRmbko0eXYyTW04dExZNzlYRGtyaDlEaUt4NXlXMkNvYVMw?oc=5"
    }
   ],
   "phierro": [
@@ -694,6 +694,27 @@
     "source": "La Voz de Madrid",
     "date": "2026-12-18T12:20:25.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR1d4MVEwTW1YMTlhVE54M0FFcEdoUElmYVFMelhIa2hkc0NnQ05SVEloME1JMjRIQVR3b19aWjVUdTRwWF9rRTAydVhXNld4QkVPeFhhR2xUancxVGN3Nl9WWUJ0WURsUzN5cWhrdk9tTkR2QWl6LTg1US1uVG54eEU3R2JtUElaQV94YURQemlnNmRWR2JPRTJ6Mms2S1VWQXJiYWVYZVNSUS14TEdKdWRnT3c3bFFUMWp0Y25McmtNdGdqOGh2ZUtHMldBRTNWYzBDT29URExtbk0tQ0J6Qmpob0V0ektI?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Once profesionales del Hospital público Puerta de Hierro, entre los mejores médicos de España",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-18T11:18:04.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LWHJldjFYa2owXzNyaVJ5VTZRM1hpLVlrQlBTYW80bWM2bUpBSE9nd2dVRExDN3poNXpVTTVVa0FOVUtrSmxuUHRuQl9pUVhHbHEtNHlNTTdwcTh1cW1KQkVDWWJLTzhHczhNX3licjM3Rmg1X3c?oc=5"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study of Izalontamab Brengitecan (BMS-986507) Versus Platinum-based Chemotherapy With or Without Amivantamab for EGFR-mutated Non-small Cell Lung Cancer After Failure of EGFR TKI Therapy (IZABRIGHT-Lung01)",
+    "source": "ClinicalTrials.gov · NCT07100080 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07100080"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Phase 2 Study of ACR-368 in Endometrial Adenocarcinoma",
+    "source": "ClinicalTrials.gov · NCT05548296 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT05548296"
    },
    {
     "kind": "noticia",
@@ -778,30 +799,23 @@
     "source": "ClinicalTrials.gov · NCT04534205 · active not recruiting",
     "date": "2026-12-16",
     "url": "https://clinicaltrials.gov/study/NCT04534205"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Practical care coordination document of the Spanish Working Group on Inflammatory Bowel Disease (GETECCU), the Spanish Society of Gynecology and Obstetrics (SEGO), and the Spanish Association of Pediatrics (AEP) for the management of pregnancy and breastfeeding in inflammatory bowel disease.",
-    "source": "Gastroenterol Hepatol",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1016/j.gastrohep.2026.502933"
-   },
-   {
-    "kind": "publicacion",
-    "title": "[&lt;sup&gt;177&lt;/sup&gt;Lu]Lu-DOTATATE Retreatment in metastatic neuroendocrine neoplasms: should PRRT rechallenge be considered a tumor-agnostic strategy? a multicenter study from the Spanish SEPTRALU registry.",
-    "source": "Eur J Nucl Med Mol Imaging",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1007/s00259-026-08256-9"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Treatment Of Steroid-Refractory Acute Graft-versus-host Disease With Mesenchymal Stromal Cells Versus Best Available Therapy",
-    "source": "ClinicalTrials.gov · NCT04629833 · active not recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT04629833"
    }
   ],
   "princesa": [
+   {
+    "kind": "ensayo",
+    "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
+    "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07196748"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of Milvexian in Participants After a Recent Acute Coronary Syndrome",
+    "source": "ClinicalTrials.gov · NCT05754957 · completed",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT05754957"
+   },
    {
     "kind": "publicacion",
     "title": "Expert opinion-based recommendations promoted by GTIPO-SEDAR to optimize the therapeutic management of severe nosocomial peritonitis caused by multidrug-resistant Gram-negative bacteria.",
@@ -899,23 +913,16 @@
     "source": "Noticias.madrid",
     "date": "2026-12-14T02:15:38.000Z",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1I4SmJ0OU9KMjFMNnQ4YzZoZTZGTmRLa1htOXdxeVBBOWR4bGVDQXgzVkNnZnphRzVxdGpkMl9fQzQ5RlFtLWtFeVhlSTFRMm9hVmRlcXRWN2QyWUhnZnF6ZFBlYzk4d3BIejZWSnc0cXA2aGJ2UHFsVll4Mk5ud1pYSVRiTkpDenhJM1ZtYk9TOFdtV2t0azhmd08xNE42UWh3?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Ibrutinib Monotherapy Versus Fixed-duration Venetoclax Plus Obinutuzumab Versus Fixed-duration Ibrutinib Plus Venetoclax in Patients With Previously Untreated Chronic Lymphocytic Leukaemia (CLL)",
-    "source": "ClinicalTrials.gov · NCT04608318 · active not recruiting",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT04608318"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Metastatic Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥ 50% (MK-2870-007)",
-    "source": "ClinicalTrials.gov · NCT06170788 · recruiting",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT06170788"
    }
   ],
   "getafe": [
+   {
+    "kind": "innovacion",
+    "title": "El Hospital de Getafe entrega sus premios de investigación 2026 en la XVIII Jornada Científica",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-18T12:40:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVRGaTF3anNudnROY0tZNkZ5SGFqc3lQaXMwZmJnWmszVjgxV3E5NzJ3TnhSclluQTI3VWxvbW1FekxWZzhtbnVETnRLSDlWdGNGQnc3UUo2ZElZSzMxM0RENmJkODl0MG9pb1A1bTJBYmt6NnYxbHdTWnZmanNyNG5TcS1oQVNmRlJZaHcyOTVYdXhSaGtWWEZ6Z0ZRQk5NWi1lU2VyUm04Y0pWYnc0clRZUWJjOHhfcU82Z21tVkNZNXhwZko0Y1VxTUg0Nm52Q3hPR0VBSER6UQ?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "El Hospital público de Getafe entrega sus 'Premios de Investigación'",
@@ -1020,13 +1027,6 @@
     "source": "Redacción Médica",
     "date": "2026-12-13T17:02:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSGdKdkd0Z3llYnJ6YUpIMVh6a1FRSjctYnFtMmh5cEl3Zy1LSU9aZGpNX1FSVmtHZ2JuODloZ3ZuM3IzUWEwWlpSWDhoRjZRU1UyQ0Q5RUdUa3dncEF0LXRhckc4b1hJaW1yaDNhd2tkTFlIZWFuTjVBaHNlMHhtYXA0TkIzR205aVY2VkI3Q1hKbl9FX2Y4Mk9qN0NXUXlZLU9VUFBWYzhLa1pxS1NEdGFsTkFVQ3gtLVk2TEFPT2pDbjl2LVJyc1lWSExQanBhNERQSFZPUGxMZzRzVnhXU1RqVEZCcGNLTVJ2a3pybUlrN20wbU5HS0tHWdIB-wFBVV95cUxOSGdKdkd0Z3llYnJ6YUpIMVh6a1FRSjctYnFtMmh5cEl3Zy1LSU9aZGpNX1FSVmtHZ2JuODloZ3ZuM3IzUWEwWlpSWDhoRjZRU1UyQ0Q5RUdUa3dncEF0LXRhckc4b1hJaW1yaDNhd2tkTFlIZWFuTjVBaHNlMHhtYXA0TkIzR205aVY2VkI3Q1hKbl9FX2Y4Mk9qN0NXUXlZLU9VUFBWYzhLa1pxS1NEdGFsTkFVQ3gtLVk2TEFPT2pDbjl2LVJyc1lWSExQanBhNERQSFZPUGxMZzRzVnhXU1RqVEZCcGNLTVJ2a3pybUlrN20wbU5HS0tHWQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Seis contratos blindan la tecnología y logística en los hospitales",
-    "source": "boletinbien.com",
-    "date": "2026-12-11T12:06:34.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdGVRZENPRVJsRy1HdlNYNTh5Ykt6Nkw4SWk3UTNacDhvalpVZzYyYkY0VG4yTHM2RFhhTEtsRnVFeGlxR0M0V3pQbWhpX3FwQ1h1eFZJSHJVLV9naHpVVGtub3NWMzhyanV2eVdjTHdMVlFUZU9idkFncjFIa3hwaHc1RnU2aVNFSmlIRXY0MzF3MzlfYmZCRmFUOXY?oc=5"
    }
   ],
   "pasturias": [
@@ -1118,17 +1118,17 @@
    },
    {
     "kind": "ensayo",
-    "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy (ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63)",
-    "source": "ClinicalTrials.gov · NCT05633654 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT05633654"
-   },
-   {
-    "kind": "ensayo",
     "title": "Behavioural Intervention to Decrease Exposure to Emerging Chemical Pollutants",
     "source": "ClinicalTrials.gov · NCT07465315 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT07465315"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy (ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63)",
+    "source": "ClinicalTrials.gov · NCT05633654 · recruiting",
+    "date": "2026-12-15",
+    "url": "https://clinicaltrials.gov/study/NCT05633654"
    },
    {
     "kind": "publicacion",
@@ -1174,6 +1174,20 @@
    }
   ],
   "ileonor": [
+   {
+    "kind": "ensayo",
+    "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
+    "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07196748"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Learn About a Study Medicine Called Ibuzatrelvir in Adult and Adolescent Patients With COVID-19 Who Are Not Hospitalized But Are at Risk For Severe Disease",
+    "source": "ClinicalTrials.gov · NCT06679140 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06679140"
+   },
    {
     "kind": "publicacion",
     "title": "Adverse ocular outcomes in periocular locally advanced basal cell carcinoma treated with sonidegib.",
@@ -1271,23 +1285,23 @@
     "source": "Telemadrid",
     "date": "2026-12-11T17:18:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2JXQ2ZhbExfQVVoT3RGQ0xRZkJ1RjFxZkQ5eGNnbEtKTjFHX1NKNHc2bWZBUExzbGRPOWwyMGhIX1NDS1JLMkI3M2dTWVZMdVJENTg3ekZ4WnJRN09sMXZHWnhvWUNMWHRqSmNLNWJ4dzlueGl2aTBIdkRQcmY5RTNNTnl5dmxxckpFcW9jT0lxbkZjLVZxeFhYbFlDZnpuUG9NONIBqgFBVV95cUxOWUc3UHIzdC1Nc2ZkN0Zod1luY3cyWVBwTWpnVlFyS1RSMVVNaURPbW9sNXZrMzRqZWlkQjNzbnBZNUxwMFpNUFVuVmViR2pJR1E2TUxJYWNBS1g1SmRNZ0QzZWJicmxIOUctMFNOOGRqWGNMYzk3VTJTY25CSF80RTVsQ2phYmhUa2FPZ3RyRC03MmY0V1JnZ3M2TXpRZjNVNkZpRkJCdEdjZw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Hospital de Bellvitge realiza el primer injerto de nervio con supermicrocirugía robótica en España",
-    "source": "Revista Pharma Market",
-    "date": "2026-12-11T11:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcmNocjVya2dzNUc3OUlIbXBtdTV6V2VDSFNrX0o4YjRxZmRUeHh1M1JSeWNkbFZMUjR0VkhjdVYyV1FSc290alYyR0FZdVNGM2tvdjZycUJWcjgzSmY4UTVqMWRhd3ZWSkxOcGJyTTVzU1VFX0gzaHFIUGhQQ3lIaGQzY2FJTjlFNUZZYzczYjJYa1BsZXhFWWdobEdLU0RONkdLWU5aZlIzek9XckcxMjZMd0JZbndRMjdIcTdVQmFxc3F4X0JHdXNjaWE?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Mavorixafor in Participants With Congenital and Acquired Primary Autoimmune and Idiopathic Chronic Neutropenic Disorders Who Are Experiencing Recurrent and/or Serious Infections",
-    "source": "ClinicalTrials.gov · NCT06056297 · recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT06056297"
    }
   ],
   "ninojesus": [
+   {
+    "kind": "ensayo",
+    "title": "Substudy 01A: Zilovertamab Vedotin in Pediatric and Young Adult Participants With Hematologic Malignancies or Solid Tumors (MK-9999-01A/LIGHTBEAM-U01)",
+    "source": "ClinicalTrials.gov · NCT06395103 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06395103"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Assess the Long-Term Safety and Efficacy of Lebrikizumab (LY3650150) in Participants 6 Months to <18 Years of Age With Moderate-to-Severe Atopic Dermatitis",
+    "source": "ClinicalTrials.gov · NCT05735483 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT05735483"
+   },
    {
     "kind": "noticia",
     "title": "Resonant Surfaces – From Matter to Sound by NEOLITH",
@@ -1398,6 +1412,20 @@
   ],
   "isofia": [
    {
+    "kind": "ensayo",
+    "title": "Nipocalimab in Moderate to Severe Sjogren's Disease",
+    "source": "ClinicalTrials.gov · NCT06741969 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06741969"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Learn About a Study Medicine Called Ibuzatrelvir in Adult and Adolescent Patients With COVID-19 Who Are Not Hospitalized But Are at Risk For Severe Disease",
+    "source": "ClinicalTrials.gov · NCT06679140 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06679140"
+   },
+   {
     "kind": "noticia",
     "title": "FUNDAL reparte ilusión en el Hospital Universitario La Paz",
     "source": "Diario de Alcobendas",
@@ -1487,7 +1515,7 @@
     "kind": "noticia",
     "title": "De ‘Silencio, se juega’ a ‘El Intermedio’: 42 años en televisión con el Wyoming",
     "source": "Merca2.es",
-    "date": "2026-12-18T11:53:37.000Z",
+    "date": "2026-12-18T12:52:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RbzE5VmNSckp2dzRLQXMtSHdkMUtHVEhubGdUWEpZQ3ZFQjFTcnJRMmw4ZXZFaUJzZmF0MGsxd19EODRSNXRsUWpBblJyQjhqWXFPdkdJb2lnV3JqZzF6U1ZuaUtxQU9heGdaYVRkRGs?oc=5"
    },
    {
@@ -1498,6 +1526,13 @@
     "url": "https://europepmc.org/article/PMC/PMC13880145"
    },
    {
+    "kind": "ensayo",
+    "title": "Study of Sacituzumab Govitecan With Atropine to Improve Tolerability in Advanced TNBC and HR+/HER2- Breast Cancer",
+    "source": "ClinicalTrials.gov · NCT07367178 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07367178"
+   },
+   {
     "kind": "publicacion",
     "title": "Breaking the silence: barriers to communication about sexuality in the care of women with gynecological cancer.",
     "source": "Support Care Cancer",
@@ -1506,17 +1541,17 @@
    },
    {
     "kind": "ensayo",
-    "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
-    "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT06345729"
-   },
-   {
-    "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05452941"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
+    "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
+    "date": "2026-12-15",
+    "url": "https://clinicaltrials.gov/study/NCT06345729"
    },
    {
     "kind": "ensayo",
@@ -1570,6 +1605,20 @@
     "source": "Infosalus",
     "date": "2026-12-18T09:43:05.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVlNEMFd1ZXJPVWNvdlNOakR6TEZ2dGlHVVo2WUF1SlpMS2hPS0VFaDItYVBMblpMekduTHA1YS15aHlUbDQwMWZ1ejMzbFVXWVpaWGUzZTFQalh6LXBDeG1Uc1FPTnNKSmRzcTdvMFRmNFhDbG9XTEp4Z3pLckwzSlJnbkRBckE2dXNIa2V6Q3owbUFERk9OaTdsaWdWZEY1VXg0aE1vcUFtT2JOVkl5TkdqRmtfRDROZG50aHE4Z0NMNEVqb0JHbjZ0RmZzUVNBQjJKOGZWbVJQUFFvUWdaNWFHREUxZDdZ?oc=5"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination With Pomalidomide and Dexamethasone in Participants With Multiple Myeloma That Returns After Treatment or is Resistant to Treatment",
+    "source": "ClinicalTrials.gov · NCT05455320 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT05455320"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of TAR-200 in Combination With Cetrelimab Versus Concurrent Chemoradiotherapy in Participants With Muscle-invasive Bladder Cancer (MIBC) of the Bladder",
+    "source": "ClinicalTrials.gov · NCT04658862 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT04658862"
    },
    {
     "kind": "noticia",
@@ -1661,23 +1710,23 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-12-13T07:59:59.000Z",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uSzFyby1xZ3FUWS16UzJXWEVzcmhkbWhtd3RjaDhGMzJhekRxRWplaXB0RW95MUxiTXMyM2NVS2R4dzlNUWNkU1RhLW1BZTlSR2lLY0xmQ3dzMEdSWVJ3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El grupo HM Hospitales advierte de la filtración de los datos personales y de salud de sus pacientes",
-    "source": "Telemadrid",
-    "date": "2026-12-12T17:46:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2xxVkpiaUptcmZ4eG9CdmJEQVRIVVI0c2d0aldwcFFYSnloTnVYcVplQ2VtVEhQY2MweldsaGhfZ2dnSkxmOE1sQ3BLQ3hWRkZWN2VabHdHV1RrTkpXR0NtTlluT1RLWS1vc2xQczhnbXFUd09LUDU1bnJ5LWM2eHk4SVVMNmU2NU9lTWF6Y3lHOFd0ajY4NnZ1UkjSAaIBQVVfeXFMTmh5d1N0ODBUcUxMSmx2RE1teTFBRjV6QjRqencwdFBTcmJDLVNjZ29RWVZtUTZGOUprSS02WTVRSUo3UG9fTEI5MEtOajZFQ3NWb3JYS29BcTVBTGNxS29lZ2d4UVV6NF85N1l3a2RPbnhsbmVXN0M3SndmWDNPMFBlclpNdldNdklYLWxpVWt4cHFuV0RBNzF0MGtxNVZnMUlR?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El expresidente y exalcalde Pasqual Maragall, en estado grave",
-    "source": "Telemadrid",
-    "date": "2026-12-12T14:32:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjJHTDhKUXFTeHkyRzgyR1VHNjJrT1VfV1FHa2ladGYxYVFJc05sM0d5NDlORzV1aWlXNVpmbWFMS2JTZ2U4T0oxc2VFSEdkWUFYamQxUjBpcmRpdVA5WEZmYWZnWTN4VWJZMjVVdjU2XzQ1b1ZuRk5EN01STWRfQmR0c3VCd2ZRMEZjY2xhaDFIRUItbnJOVk4yZVJjUmphaVRua3BmONIBrAFBVV95cUxOZ09RcmZjRjhjb3ZMN2wyTV84Q3I0SEVXS1RDX2dlOU5Ld3dOeDRHeEl4N25UMmREUHFMeDdxeGRhZExZVFpOMmFhYjlmSVVWeWI5T1l1RUhhT1ZhWExqN2xhX0djSHYwQS1zRndMTlczRHVQV1NWWVl1NHgzakE0b2dyWU9yLWZzZzVTNXQ1dERmZDRabzIzTlNDNmxXN1h2aklUOU5zWDFCMVZk?oc=5"
    }
   ],
   "vithas": [
+   {
+    "kind": "ensayo",
+    "title": "A Study to Learn About a Study Medicine Called Ibuzatrelvir in Adult and Adolescent Patients With COVID-19 Who Are Not Hospitalized But Are at Risk For Severe Disease",
+    "source": "ClinicalTrials.gov · NCT06679140 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06679140"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Evaluate the Safety and Efficacy of AC01 Compared to Placebo in Participants With Chronic Heart Failure",
+    "source": "ClinicalTrials.gov · NCT07584967 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07584967"
+   },
    {
     "kind": "noticia",
     "title": "Un médico de Vithas Vigo, entre los 15 cardiólogos con mejor reputación de España",
@@ -1775,23 +1824,23 @@
     "source": "ClinicalTrials.gov · NCT07403058 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT07403058"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Astroscape: A Study of Radiprodil on Safety, Tolerability, Pharmacokinetics, and Effect on Seizures and Behavioral Symptoms in Patients With TSC or FCD Type II",
-    "source": "ClinicalTrials.gov · NCT06392009 · active not recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT06392009"
-   },
-   {
-    "kind": "noticia",
-    "title": "Psicología en Valencia: nueva consulta en Vithas Turia",
-    "source": "Vithas",
-    "date": "2026-12-14T14:45:35.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRFBzc095Z3M5S0JZS29Jd3FOaFdpbThhblp4ZVBHNDE5VTNHdGNwQjdCODhkeXZBYmd1SW40WWk3bXEzS0dpOEZZUTdXSHlDR0RnQW1TaTFtbkFJcVJURDlCa2hKNV9KRDFORTh0WHdmdVVsR3NxQmFTdVdQNkFsRU1zbmdpanJUeWJvSkVQaDE3N1Bx?oc=5"
    }
   ],
   "pfizer": [
+   {
+    "kind": "ensayo",
+    "title": "A Study to Learn About a Study Medicine Called Ibuzatrelvir in Adult and Adolescent Patients With COVID-19 Who Are Not Hospitalized But Are at Risk For Severe Disease",
+    "source": "ClinicalTrials.gov · NCT06679140 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06679140"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Learn About the Study Medicine Ibuzatrelvir in Adults With COVID-19 Who Are Severely Immunocompromised",
+    "source": "ClinicalTrials.gov · NCT07013474 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07013474"
+   },
    {
     "kind": "publicacion",
     "title": "Cost-effectiveness of bivalent RSVpreF vaccination in older adults in Spain using real-world effectiveness data.",
@@ -1889,16 +1938,23 @@
     "source": "ClinicalTrials.gov · NCT07845500 · recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT07845500"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Symbiotic-Lung-10: A Study to Learn About PF-08634404 Alone or in Combination in Early-stage or Locally Advanced NSCLC",
-    "source": "ClinicalTrials.gov · NCT07489066 · recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT07489066"
    }
   ],
   "msd": [
+   {
+    "kind": "ensayo",
+    "title": "Study of Patritumab Deruxtecan in Participants With Gastrointestinal Cancers (MK-1022-011) (HERTHENA-PanTumor02)",
+    "source": "ClinicalTrials.gov · NCT06596694 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06596694"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Substudy 01A: Zilovertamab Vedotin in Pediatric and Young Adult Participants With Hematologic Malignancies or Solid Tumors (MK-9999-01A/LIGHTBEAM-U01)",
+    "source": "ClinicalTrials.gov · NCT06395103 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06395103"
+   },
    {
     "kind": "ensayo",
     "title": "A Clinical Trial of Adjuvant Intismeran (V940) With or Without Pembrolizumab Coformulated With Berahyaluronidase Alfa (MK-3475A) in High-Risk Stage I Non-Small Cell Lung Cancer (V940-014)",
@@ -1978,6 +2034,20 @@
    }
   ],
   "gsk": [
+   {
+    "kind": "ensayo",
+    "title": "Study to Assess Real-world Effectiveness of Belimumab for Treatment of Adults With LN",
+    "source": "ClinicalTrials.gov · NCT06527872 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06527872"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of GSK5764227 in Combination With Standard of Care (SoC) or Other Agents in Participants With Advanced Solid Tumors",
+    "source": "ClinicalTrials.gov · NCT07277270 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07277270"
+   },
    {
     "kind": "noticia",
     "title": "La EMA nomina a María Jesús Lamas Díaz como su nueva directora ejecutiva",
@@ -2072,6 +2142,20 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2NRRkFSSGRvTHV3TlJ5SFJxWFVGWXBnT2FWUkZuWWNEZlU4bFJTQzVONFJxRVVLa1B1dWdOMlRWVlN5cjRwTkI3YnFGWTQwRjhnY3NXbXNXcWRfYW1HeWd6b1p6TXh5azRfQUJ6dWFsejdhbmxMeGVrR2RRYzhmVkIxVlkwSVVfcXR2OEZGaG1Xd0VGQllzYzBLdzdzSkczbkRRWV82d3DSAa4BQVVfeXFMUGpoRmIwWXVibDh5SjgzRVpwUnA4Zy1iT2ZaN25sb1NjV3l4RmxvT3dqVmZaV090SnZlLWNCa1V0MEk5bXl3WExvbmpUODNlanRFV09GZklKTkhvMGtXbTJ6SzdaRWVWelRuNTV2OFBUeUp5SFdxRnhCLWZucE4zdDFLSUZHS1hOVE9HOUVOc0pTMExNVlI3bGFCQmxwd0VqdHYwN2hNTVZqSXl4UnFB?oc=5"
    },
    {
+    "kind": "ensayo",
+    "title": "Durvalumab and Platinum Chemotherapy Then Durvalumab and Olaparib in Advanced or Recurrent Endometrial Cancer in Spain",
+    "source": "ClinicalTrials.gov · NCT06746116 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06746116"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unresectable Urothelial Cancer",
+    "source": "ClinicalTrials.gov · NCT03682068 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT03682068"
+   },
+   {
     "kind": "noticia",
     "title": "La Fundación AstraZeneca impulsa el talento científico joven junto a un Premio Nobel de Química",
     "source": "ConSalud",
@@ -2161,16 +2245,23 @@
     "source": "ClinicalTrials.gov · NCT07088926 · active not recruiting",
     "date": "2026-12-11",
     "url": "https://clinicaltrials.gov/study/NCT07088926"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Phase III Study of Ceralasertib Plus Durvalumab Versus Docetaxel in Patients With Non Small Cell Lung Cancer (NSCLC) Whose Disease Progressed On or After Prior Anti PD (L)1 Therapy And Platinum Based Chemotherapy",
-    "source": "ClinicalTrials.gov · NCT05450692 · active not recruiting",
-    "date": "2026-12-11",
-    "url": "https://clinicaltrials.gov/study/NCT05450692"
    }
   ],
   "janssen": [
+   {
+    "kind": "ensayo",
+    "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
+    "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07196748"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination With Pomalidomide and Dexamethasone in Participants With Multiple Myeloma That Returns After Treatment or is Resistant to Treatment",
+    "source": "ClinicalTrials.gov · NCT05455320 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT05455320"
+   },
    {
     "kind": "ensayo",
     "title": "A Study to Assess the Efficacy and Safety of Golimumab in Pediatric Participants With Moderately to Severely Active Ulcerative Colitis",
@@ -2228,6 +2319,20 @@
     "source": "Actualidad CEU",
     "date": "2026-12-18T09:27:49.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWk1PcnRkMGZ2WjA1RWFkWngwbUpvb1lvQWtkeVNoVXJJY1RvdFoxXzNrVUlOOVVUMk5SSDlvZThBcWt5YmVkaTNDUURzUnlOMENBRThWZFRSRDc0dXA2VkJ0NDBuNjk5WTVkQmtqRXZBRzE4dllxLUdueGVZUDc2MFJzMmNJc0R6SHVIeGp5ekFjZ1liVjBLS01ydnpNV2Z0NVRsbGxiX1B4dw?oc=5"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of Lebrikizumab in Participants With Uncontrolled Asthma on Inhaled Corticosteroids and a Second Controller Medication",
+    "source": "ClinicalTrials.gov · NCT01868061 · completed",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT01868061"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Assess the Efficacy and Safety of Induction Therapy With Afimkibart (RO7790121) in Participants With Moderately to Severely Active Crohn's Disease",
+    "source": "ClinicalTrials.gov · NCT06819891 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT06819891"
    },
    {
     "kind": "ensayo",
@@ -2312,20 +2417,6 @@
     "source": "Diario Siglo XXI",
     "date": "2026-12-14T20:32:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEpjNExPZHMtblpRWTNRc1JMWEhQNDJNQm5TR3hPWFFpTzd2eGFyVEJsM0prOHRFVEhzN1ZQVG5Ha3A3d0pqM0k5bmlDNnZhSFpXU1NIZXhfZjdxVDRjaEhIdHdLS1NJV1ZCOE42bDVaaktmVTRGZTcwWWVacEVmcHctZW56WlFyM1dOMFFWV3NwMFJlcEZGT01yNDI5RXVEWm90VE1RbEtxTTNJcFB0ZFdzNU5GQkU5Q0E?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La sostenibilidad como motor inseparable de la innovación farmacéutica",
-    "source": "PMFarma",
-    "date": "2026-12-14T01:14:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0ZPYTRUTk5YODdTd0xJZHlTRHJ1d1hZRXAyWnZWRW4yc2taY2lzWkxiZGc1NVNnVENTUlYwNHlvbk1ibWJweW53cFNnVnQ1SDdoTnhhcGR3WXFMb2VpcWF2Sml1UU8wS0hwLS0yMFNBUWU2Y1FXaXpUQ19LTEIxZk9lVXdfY0hGOUYyUzdqOHJRTFpZME50amF2WV9LX2NSSm5kRFV1TkRiYnR4aDRMb0JpQmxKdVFHbm9xRk55VkRMTFk?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics (PK) and Preliminary Clinical Activity of RO7673396 in Participants With Advanced Solid Tumors Harboring Rat Sarcoma Viral Oncogene Homolog (RAS) Mutation(s)",
-    "source": "ClinicalTrials.gov · NCT06884618 · recruiting",
-    "date": "2026-12-14",
-    "url": "https://clinicaltrials.gov/study/NCT06884618"
    }
   ],
   "lilly": [
@@ -2342,6 +2433,13 @@
     "source": "Geriatricarea",
     "date": "2026-12-18T06:13:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbHU2c2tOTHU5YU5najVZNG1zbUpCb01ZbGw1TVk5dzRxQXlGSjdPeXE3Q0VhYl9DOFNRTTBod3c4QVV5THpRcUhKR0NoUHFhaDV4SmN5WjEwdEJyeFRhT3Q2QV9Ra19DNV9GUnVyd240d201bFZTeGF6aEdwbzhHdHJOaDJ1SmgwMDViSlVrSnhkczRkdVhEalRYaFhjWHBRQ1ZvQUpDc3ppUzVMUlJ1SlpoemlqdHFObHZKN0N6UQ?oc=5"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study to Assess the Long-Term Safety and Efficacy of Lebrikizumab (LY3650150) in Participants 6 Months to <18 Years of Age With Moderate-to-Severe Atopic Dermatitis",
+    "source": "ClinicalTrials.gov · NCT05735483 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT05735483"
    },
    {
     "kind": "ensayo",
@@ -2419,6 +2517,20 @@
   "bms": [
    {
     "kind": "ensayo",
+    "title": "Study of Izalontamab Brengitecan (BMS-986507) Versus Platinum-based Chemotherapy With or Without Amivantamab for EGFR-mutated Non-small Cell Lung Cancer After Failure of EGFR TKI Therapy (IZABRIGHT-Lung01)",
+    "source": "ClinicalTrials.gov · NCT07100080 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07100080"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study of Izalontamab Brengitecan (BMS-986507) in Combination With Osimertinib Versus Osimertinib Monotherapy or Osimertinib in Combination With Platinum-based Chemotherapy for EGFRmt Non-small Cell Lung Cancer (IZABRIGHT-Lung02)",
+    "source": "ClinicalTrials.gov · NCT07680790 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07680790"
+   },
+   {
+    "kind": "ensayo",
     "title": "Long-Term Safety Study of Deucravacitinib Versus Ustekinumab in Participants With Psoriasis (PRAGMATYK)",
     "source": "ClinicalTrials.gov · NCT07116967 · recruiting",
     "date": "2026-12-17",
@@ -2463,10 +2575,10 @@
   "gilead": [
    {
     "kind": "ensayo",
-    "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy (ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63)",
-    "source": "ClinicalTrials.gov · NCT05633654 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT05633654"
+    "title": "Study of Lenacapavir, Teropavimab, and Zinlirvimab in Virologically Suppressed Adults With HIV-1 on Stable Oral Treatment Regimens",
+    "source": "ClinicalTrials.gov · NCT07683000 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07683000"
    },
    {
     "kind": "ensayo",
@@ -2474,6 +2586,13 @@
     "source": "ClinicalTrials.gov · NCT07682961 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT07682961"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy (ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63)",
+    "source": "ClinicalTrials.gov · NCT05633654 · recruiting",
+    "date": "2026-12-15",
+    "url": "https://clinicaltrials.gov/study/NCT05633654"
    },
    {
     "kind": "ensayo",
@@ -2709,6 +2828,13 @@
   "astellas": [
    {
     "kind": "ensayo",
+    "title": "Enfortumab Vedotin and Pembrolizumab vs. Chemotherapy Alone in Untreated Locally Advanced or Metastatic Urothelial Cancer",
+    "source": "ClinicalTrials.gov · NCT04223856 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT04223856"
+   },
+   {
+    "kind": "ensayo",
     "title": "A Study of Gilteritinib in Adults With Advanced ALK-positive Non-small Cell Lung Cancer (NSCLC)",
     "source": "ClinicalTrials.gov · NCT07140016 · recruiting",
     "date": "2026-12-17",
@@ -2739,10 +2865,10 @@
    },
    {
     "kind": "ensayo",
-    "title": "A Study Evaluating Disease Characteristics and Outcomes in Participants With Asthma in Routine Clinical Practice",
-    "source": "ClinicalTrials.gov · NCT07556159 · recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT07556159"
+    "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
+    "source": "ClinicalTrials.gov · NCT07325292 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07325292"
    },
    {
     "kind": "ensayo",
@@ -2750,6 +2876,13 @@
     "source": "ClinicalTrials.gov · NCT04458051 · completed",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT04458051"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study Evaluating Disease Characteristics and Outcomes in Participants With Asthma in Routine Clinical Practice",
+    "source": "ClinicalTrials.gov · NCT07556159 · recruiting",
+    "date": "2026-12-17",
+    "url": "https://clinicaltrials.gov/study/NCT07556159"
    },
    {
     "kind": "ensayo",
@@ -4248,6 +4381,13 @@
   ],
   "uc3m": [
    {
+    "kind": "innovacion",
+    "title": "La Comunidad de Madrid entrega los IX Premios Fermina Orduña a la innovación tecnológica",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-18T12:32:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2tGYUN1eElrUk12SkhhOWdZenZfdnJiZVMycGtPSW1ZcjB0ZGd4VUtRSG9LRUR2WnZfZDBFVURfTU5kSFlScEY1WmRtQS1kX25VNThXQWU1XzZaZGxVcUFTRHhIMXFUZFM2Qk80c3o1V3BRVlhqR19uOFZmZVlRNDVGcXpBLXRHNFRBaVB0RDliTEQ0SjEtVnJUWXJIMExVVmNhZXZFYm1WRjJjTUFEVUJWOHBFNzRtX0hwWXRGS2JhaWo5dzNTS2k2RnFrUQ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Ceremonia de entrega de los diplomas de la VIII Convocatoria Impulsa Visión RTVE",
     "source": "RTVE.es",
@@ -4351,13 +4491,6 @@
     "source": "Getafe Central -",
     "date": "2026-08-29T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2VzTmlmUWVnZTZoQWUzaUM3LW1HOXJnVWNaV1N1VWxYbzNoXzVxRWlkSnRRZEt0R1dzTDVYTkZtX2FLd0RFdVdQMEtRckhrTXlsNHRseV8zLTM4ZmMzQUxlX0RMZlFxNldoRndRREVrYjIyZkhMN2VuaXdpWEd2aFB6ODlRc1BPb3ROZURmZlFOWVVaMHZucGw2eG1SUFJTN2pVa2ExLTFmMXVybF9zVGtlVVFzMzJFNlpCR1pyWmtzcHBCZUNpMkV5d2pNUUhoVGc?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid crean el primer Grado Dual en Ingeniería en Tecnologías Cuánticas de España para formar a los ingenieros del futuro",
-    "source": "Indra Group",
-    "date": "2026-06-26T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
    }
   ],
   "urjc": [
@@ -4819,6 +4952,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Un cómic visibilizará el cáncer de próstata a través de historias de pacientes y especialistas",
+    "source": "ABC",
+    "date": "2026-12-18T12:27:58.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWtlcG1oczdzS1NrMml1UjdDT0NYdWN5bF9PbUZWc01ITDRjTXdBVGw5ZDVrcmxMcGRIZDM2dmp1X3NkdTFka3RtUjRDYmtGYWJCbUgzYzNFSHhnRFJHUHU5RTZZWVRjU1hqS3I1clU2ZWlGNmRScTdRVGJnMWVJUWw5V3JBc0c0anFTSlhXOHVvWGhDbExiNncwLVBycVlRUm9SRXlMZlk4WjB0NW55N2FR0gG3AUFVX3lxTFBlbmxjOTFPRkhKS0FFR3ByR1cyd3g2bk9QcTM0SjBIZ1ZfbHpreTk5R1lheDFhRHJ2UUpTcks0WlVndGllcWJOV1UyZmNCdTlyTUcwRkZ0M2FtUi01aHlFZWNjbU9oZnRfMTAySGNqbG8xNGxKQU0xaWVXMXFnaUJmRGpaaHNjWU5IekFRT3ppMzNvSzJkem5DWTZhNFkwcVRKMlNCOXRwTVZZQjVHcllkWE9kN0w3bw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Irene Villa pasará la Nochebuena en el hospital junto a su marido: el pacto que han hecho frente al cáncer",
     "source": "ABC",
     "date": "2026-12-18T11:31:03.000Z",
@@ -4921,13 +5061,6 @@
     "source": "ABC",
     "date": "2026-12-17T08:45:44.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSldJS0d2MW5HSGZZOUxMTnJHQThmMU5yenB6a0dqRVc5aV9iS1owYUJjVk93NU1pZUMxM05DeGxkV0ZadGJkRDY1RWVLeFcyZXJmeGVZd1AwYnp0VDdFYm1xR1NJYUpXT21QUFRhV2NNT0ZvQkN6UThoazkzTktSLVk1c0RrdFI5UnVKMzBPZTlibWdpZkJZc0Nmbm44RUNONm5Td2R1WmFrMXJyTGhhY9IBtgFBVV95cUxQX0Q4UDVpclZfaFcyQ0o4U21DNERGZmlFbXFEWmpYcTluT2JGaWRETndyeGtmSHk3elg3WWdoV1Q3TFV0TkRmdnR4N01fWFl0RzVSUmc0dGYwbmtpZTNGSXVEWlJyaTNONUxFMVprRFdpc3I3T3FvdGl3LS11ZlJqM2pYSDBfMG04Q3dqLTVvaFZxbTlKd3BERFZKdnA1eHRYR3dKUDZXRlgwVUNKeXJoZmpGeGJBQQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Hospital Ruber Internacional incorpora el primer robot AXIS de España para cirugía de columna",
-    "source": "ABC",
-    "date": "2026-12-16T23:11:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObHFCZXBPWG11LUhwaEVBZEVTWTFqYUh0NW5wNGtQbTZwLW14d2diRHdreUJoQ0NOeTVvYklPNkptTWFUVEd4ZDNmc3dkODFZV3UxejBxUl9pN0lVMnpUNFk2N09PdF9mWGV4eTdqTE9uTm1VOWtNeDh1SnFNMkYzU3djSVBNOWlsMkRLR2lNTHpjTkNBeTh4YmdleHZSYmhVUDlJNXVpRFRKZXo4WEIzNEhrcTY2MXdS0gG-AUFVX3lxTE5NclktSW1KSkRCQTVVWDRvaTI3OE1CUjVQQ0dWVTFiRjZaTDlRVzEwc3h6Y2E5M20wOFBNMEJSb21CbGtQTUotaXRONTZDZGlaQjZyMWIyYURuazRtU2dwc1pLTkNhWTRabmlWdGZSUVBHNXZLbFN3dmRGODVhVXh1M2lPNnVTWnZ2cl9maW1adHdnMWFrZnNrRFNCWjFvNktIcUFyMU8xNmlkRXludzdNaXU4R0F2NmJJVVlWTnc?oc=5"
    }
   ],
   "rtve": [
@@ -4936,7 +5069,7 @@
     "title": "Un proyecto para desarrollar vacunas de ARN contra el cáncer",
     "source": "RTVE.es",
     "date": "2026-12-18T10:01:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2FkN3lLSFBNTmkzcVo2NV9SVHIwT29Idk91LXRGcEkzbFRVcDJYbVFDNy1hay1oams0T2tOVjFiNS0ydGJWM1lHYkhSYndaVW5pQkFwWFhrelJsQUltUmhzUjd6QVpRcEQxRnIyQlY0c0xsWndUM3c0TlNHd2hxREUxZ0x1N1pCWlpzYkh5MnVLQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbnlhWm1ZSnprSDU1QjhmcDFicWJDaXdGMlVyZmFZeEFOYmhHLVVxZ19PV2QyRVhLWlZENkxFLWd6a1VUTFJHQTQxM0tsQWh6Umo0Wi01Y1FweUpzdWM0U25qOWNMNWVUVlhGdmtFcDVKdFJBOGdwUmFwUTRvbkV0b0hlbTd6SVU0SUs0ZllsMUNHVWJEdS1wNFZ3?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4949,7 +5082,7 @@
     "kind": "noticia",
     "title": "África Hoy - Guerra y migración en Etiopía, Senegal y salud global - 17/12/26",
     "source": "RTVE.es",
-    "date": "2026-12-17T17:45:07.000Z",
+    "date": "2026-12-17T17:10:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHN5TVBtVUl0NFlReXkwNmUyRk53YUZhY1l5TlVTUUpkd29EN2htR1JvV1M1WXYxOXRDdDVCZmttam4tQlJETW1lUldzRGtBd2UwU25IdzlUTzk5ZjdDMlNkd1JwbVpHWFBQZTdUYldrRGtMdE1HYmJlQjBQaFhpZTJ3ZEx6anZ1cWpLaXBFZ0lWQThZU3dsemFWTjVHMWpIRGZvanFlbWtNTzdMbGllWnI2RU1XNjlaeUE?oc=5"
    },
    {
@@ -5291,14 +5424,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La receta del éxito en el MIR puede estar en la universidad: estas son las facultades con los aspirantes mejor preparados",
-   "source": "Redacción Médica",
-   "date": "2026-12-18T04:05:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPeXRKNVZlTkU0cVJLNUw2am9XRkhOcTRMaE9mekpGU1ltM25Ud00tZzlvWGZTZ1BxY0xKZkgwUjU2VUhJcS1nc09xdGFiMDBoWm9ZVGNWLUZQaDRDNkRCU3Z4RllGcDJGbi1JVEQ2Q1p4SmJTU2pnRTIyRV9UUVRBb05iN05aa212eE1OWlAtVUw0NzlOZVBxMW5nOEg0ZVAzU1UzVE1RaWJ2OTBmMEZ5SHlMTVFLbkRZN3BlLWNQTVJCY0ZQaDZoLU1OM01yREUybWZaUmhVa1lpX2JMZlF1c3pjV183Q0FQd2h2VWw4eFBxUWx2SzZnWUF3V0s3U0YwMk1DREE4YTRxbko5Tkw2Mm45UVXSAZoCQVVfeXFMTmpDajhVRFBxSGZpNDhTci1mS1prSmdtejBfcnp4RUxvYkkzR0NmbVZUX3hsYkFVWGwwMmU5emtwTmJycktfemZ6VGhuN294VnZnelg5NlpYRnlUMHVRLU1kTkZwbnpmZ2NtajZOWUUwd3hBM25MVGN1TXg3Y1dHTnhxX1RtaUdpOTFiRzlUb2RXUjdJcFJNTENYNEJnUXZXaVNDWThXRVJtY3JHQWtmRlVUZGZ0Y0ZlbWRQejE0T1FOOXd3Z1NlZ1BtV3NqdkN5bDlHc0Q2Nk1rd0V3UGlPdkVzbmo3U0tzNi1UY3AzSlA2NFpRSnFYOERTd2lZTHl6aG1KVGRHbVBWY204dkk2R1RoeG11dWMxeFVR?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Myriam Pallarés se despide de Muface y de su Consejo General con un traspaso de poderes tranquilo",
    "source": "Redacción Médica",
    "date": "2026-12-18T04:00:00.000Z",
@@ -5312,6 +5437,22 @@
    "date": "2026-12-18T04:00:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeW1jSjE1Z1hybGtXbU1PcVB0TTY5NzFLVUN2bHF4QWR0cXdndG5LeXhHMWRBMG1ReV95Qmw1dmU3Mm96TTZINW4xYmJrX21Kb202YWJPWHBrYXdhMmN6bG9nNEtwRnBlT1lfdExxYno1dTRRT3JMemRpNU05ZHNjQWh5ajFiajNPM3paNDkwcWV4dDE1M0V2SHdiUWVSVmdxZ3NDMGpHUmZUbFdPWFBGVWdOXzJHdHFiLXJvMThFMGlfeWhOZy15MWYzZW40NE9sdmN3c0RVX3YxaE5XT2FubVJ2MC16bFpETXpCVjFTY191a3FRRUtjNlI3OGtDUdIBgwJBVV95cUxNUkRiUk95NEx3VkZOems4cmtqcFI4YUtmNzdPVi1iMFEwOVBxUS16VTZqRHdjWTlYWURLZTZHdU90TFIzNzktd0tadE1ZeFVGNnRzdlM3MWVGNkVpcmpHUGdaS1ZVZUkxOGJkbHU3Vy1vdWlVR3VaTXYtYklFNTJmVUoza1RtMjI0S3pNRXVCMExDZzFBZVdaY2Q4NkNWaUV2T2pQWElxOFJiVnpIa3o4ZzZ3R0NQamw4VmlkLWY0QVptXzJrbjNBamRfRU1qdUJOTUZMR0E2S3FwV1dJWW9ERHdaNnN1SmhTSDQ3ckVKY1VlNzVCeXRhUS1nT3Z1TmZ2bTlz?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Las UCI españolas rebajan la media europea de infecciones intrahospitalarias",
+   "source": "Redacción Médica",
+   "date": "2026-12-18T04:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb1VoMXE1eHlmcHlWQ2puMktYU0FUUGxpWlczYm1jRXdDRlZUelduN3g1U3NWb2FQeW9LWFlvYUdnYlcwT0pfWXotbHdtX3dGTDBkYVlXbUVEVmUxb29vYm14eXNsaVVrMEdfdVFvdlhNRFZsQnpEU1g5cmxmamNjaS13V2Q5Ti0yREJsTXUwd2RENUpwU1ViaHczSVhPbVBCek9BaHNIalA5S2ZaUnVKbENORFhvVEhvSl9GR2ZRUGViUUlBbkZ6SnVrZm5sdl8zOGpaaVJPMWlkelFieWZ4X1EwZ01fMUXSAewBQVVfeXFMTm1MS0I3SzA3YUJlaVJ0NjZCbDRhZDBYWW5IbE1yM3AzNXV6Z0pmcm9PelZBbkV2aG5Kb04xR2ZxMHo3MXlSSVV3a21aNTNIdjZKZy1uWlFvd1FRZ1UwNFBoVE12WlA2djVRbHJWMElndXg2Z2NndmFUV25QaThwN21MMG1vaEFyWGgzdkoxcTZ1ZWxkSFpRV0ItTnhMZFVIQ0dHc0xiSlNoRmJESXBJZEFmVThlTHlHNlJVX1k5bjkwMWNRczJUaXZvZXk2Rms2TXlQNlRWU2R1TFg3eThGMFAyYjBNZXRQS2RydXk?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "\"Cuando se piensa en cáncer en la mujer se asocia al de mama, y eso obvia realidades muy peligrosas\"",
+   "source": "iSanidad",
+   "date": "2026-12-17T22:13:23.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdndMUU94MmRYekZQU0plZDVXLVJnTEladXhqX2tCRk9pRXYwbnJIR1Y2a1RrQlIyZ1V6aWtCYTQ0VGIwejJuOVNib2FTS3NzSHlNdGR0OWxQa1NCMl9WUmF6Q2hYcjFFa2owYVJ2eEQ1aUFLQUMwTVZVcmROdm1uN09IOFA2LTU0RmlmdnlDV2psZ05jSkVkZzEtNnl2ZzVWU3hlOGt0X0V3RFZNbVZaUV9fUHR4WFBLaDdHQWNSWXVQMHgt?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5455,14 +5596,6 @@
    "source": "ConSalud",
    "date": "2026-12-16T15:26:16.000Z",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORDZrNHh2TUdrSGVDTEF3QVVJWWcxY01GODFYZWRVRFhkRzMtZm9KcFRSX1hOcVFSd1ZMVGRYYk5pTFN1SjR5Z095ODAyRmhyM0ZoaVRQdzk4S0tRamdaMWI2NC1WUzhQMkZ4dU81UU9lZ1ZiM0NXVV9BMjhsWWpFUHUxNmdsaUJYOFgwVjkybzlkUmVoVjZQZUFRZUhka0NiMVpiZVk2RjE1WWp5R25TNDVxTjhDVnA2XzZOWlhvNXpYNzRsQ01ueVlPOFlJSXdvbFZfZmZoZ1I?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Osakidetza ofrecerá asistencia dental gratuita a 185.000 niños vascos en 2027",
-   "source": "ConSalud",
-   "date": "2026-12-16T14:40:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeUNFZ1IwbENwUWpfR1dOb0p2S080ZHdoU3RHZHdJTmpLbXhsbC1ITk5HTVltQWRxUWloaW1zZTZEZTB4OTZmd2c5WjZERzNoU2gwM0o2VUktcURWU3BaYmtaTTVUejA1YnpVVjZOa0wxZzNXX09ad25fNnlkUGVIRnNYTmZiUEwxbFplVDU5Y1VheHdNenIyZ2dtYjhUUEtnTDBiM1NzZFVuQ01sOHA0VHlYTzBYRF94V0VUdzdHZ2NmZnRPTXc?oc=5",
    "outlet": "ConSalud"
   }
  ]
