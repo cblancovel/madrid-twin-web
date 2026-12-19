@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:37:48.901Z",
+ "generated": "2026-12-19T11:03:12.860Z",
  "since": "2026-12-12",
  "until": "2026-12-19",
  "sedes": {
@@ -3339,11 +3339,11 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2tpTXBEUGJDbEZ5cFl4QWNxcU9XUXdIeld1WHNXUmZ4SkdLS0RKcTVWaTZuZE5BRTd0OERRdk9DY3RWSnhNTGVxZWxvbkNxYXlUSWI3QnpSQXF1TkFfOWpfa1ZTWERlTWFUQmdrRmpybFJVOS01emh3UlBlUk55YkIyMmtaX0lhOHkzWnhZYnNKWlBBbHfSAZsBQVVfeXFMTzM0dGdtZkxuMExuM2EyS1RaY016by1RWUxxZ1h1aldHZUhIRHJfTE1ZV2syR3VwTS10VFVIUlBwWEFoMzRXajdEaXdremlmUDk3YkplOUIwUDMzdVF4d3ZXTXBCekZLVU55cnBxRHNiU2RFbm1VOXNIcHlhTTZYSmtRR0JxT2o0QzJmZ2pSRmFxdGRnRmJCWjFDWVE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El CSIC otorga 400.000 euros a dos proyectos sobre cáncer tras donación ciudadana",
-    "source": "Diario en Positivo",
-    "date": "2026-12-01T15:46:36.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcFlnLURfLTNhb2pxX0RjOHJGSGpTT0hTS01CakZHT1o2enB5NDJRRVgtVDFnT2MxRm5WVTdPUEttMExxMXk0ejZ2MDd0a1Bfa1NTT2ozT2NtZTRqZkFnYVFEUlBnbHJOWkxQUUdmRmNwZ2NTOXBxSE5CUGhXZlpfREh3bjYtTEdxblVpODB4azExbTBxei1BR1dXNHFqZTdVanpHTW9xNlhHeDVnN1ROcjZmTjViVE1HRjQzQl85STU1YVlUaC13dXp3V053RlZOV0JVUHFjVjY5WndEZUE3MVp5c21TS2V3NHI40gHwAUFVX3lxTFBmek9CQUd4MEFrX1E5dzdINHVwblA4S3pPSUx4Z3h5dXBfMGNleFhpRld0NUFuTEdWdkZzSm5vcG43VXlwcXptcWxEVUlVclp0QkxxcVlPQ25sZzVrVENkbjhfdWFfalFWM3U0NXhSWWo4TnUyZEFrbWFOdGVLaHBWTUdVbTlSb0pfUl9OWVdUX3hFX205bk5Gbjl2VzJBSHFNSEt3N0xzbERxSXEyVHA5MHotZ0hDVTlRc01Kc1E0eTRHZGFtdjItVUFtbUNjR0VZWDhEQ2NtS3ZEbWRaa3JrTzVJRXZQV2JnUkJsVzNyYQ?oc=5"
+    "kind": "innovacion",
+    "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
+    "source": "Europa Press",
+    "date": "2026-12-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHdtcFJsRnY2UWg4TTVuVVUya01rcFdlTW52bmVlR0dKTTRJS1JPRUVSaW5janlFTXkzUHRwN1ZlcG81MEhDbUt1N1l4ZHRGTEV3aFYyWE1qdW1wa0p2UDZITjlJMEMxcUNFWVlPMTgtM0xzX3k1Z3VDX21tejlOVEEzeXZrTnplV2hpS0RxNThaMGx1dHFCMlVaYmFuTFM2d2pBejBuQjZVMk10Y2NXRnhDMDFtcVQzME5XU2U4X0x3V2ZFLWtaX0E4UmNoQjNrRGYzcGVXckFyUThZMkhSaXg2VXVudy1DVzhmcy1IUERrQXh1?oc=5"
    }
   ],
   "sanidad": [
@@ -3804,6 +3804,13 @@
   ],
   "farmaindustria": [
    {
+    "kind": "noticia",
+    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
+    "source": "Revista Pharma Market",
+    "date": "2026-12-19T09:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Farmaindustria plantea reformular la compra pública de medicamentos para primar el valor",
     "source": "Diariofarma",
@@ -3872,13 +3879,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-15T11:16:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVV94dGZNaGIydkNnNUhCakxKMHJiZ2VUQ1hmaXZWeTlGY05ZY0pQQkUtbG0zS2VDa29kNFE5M3EzajNWUjVmNUVwQkxJQ2NPRUtWRXl3bkFETC1YMWxWWTEzZG1PbVg4VDE0VlFqUXE3alBaZDBMaVdfNlpFWFppNVJ2WUZxbTJRWlJGQjJhNXpJQkdnQTl5cnlFbEJ4dw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la Medicina de Precisión en España",
-    "source": "Redacción Médica",
-    "date": "2026-12-15T11:11:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTTEyV1JVYm5ucWZVWVpPRlkwbmlxcGVsSmVGbWMyNlBTZFdvdmhLZ1FWak1hYlJYV09BSDJDQV9obHV5WVh0djR2U1I4TUdnYW51VHBUS2cwM1hJcFV0OTJoUVpVbHl4Z1dscGczU04wQzBMNTd3TTMtbk15WmFrVy1pNi1SRnZNNHFqQnZsZUhJYVBaQ2xIZGVIT0xaSWRqeDBRZzVqNXVPN1FvWmpGX0t0SHlURjRYX2RnVVpCRGxDVEdWSkFibmxmVWNSTURoYTVFS205RmJOQVlSbnAtWU5NUmtrR2tVMG1xa2hyRFkxS18xQnQyWlBTQS1DcEhjZG5iWXhwTjNrb3k4b1pxNHhB0gGXAkFVX3lxTE1rR1JTZ0ZscWUtcHhhNGRQa0p4ck1BZ211MjBEWDJSc2hwb21BTEh3aDlzM292cVQtVE5pdFlJeUtmN01SbmRYWV9JNVpjU3RWSUpzd1NwclRZck9CZFBkRHFCREo1bWxOYm5fSnpYM2tUVnlxaWlDQlRvSktEcl9FY29uMkl4SHlMT1QtRmgxQ0pGR0JMR2pDQXJRX00xNnpPaWlaUGtVNHJodE5xNThUUk9aX0lxRklCRnRrTWdDcklPMkVnbFA3US0zeXk5VWlDVmx1ZFhBWTdXTmpJdTlIRjgwRkQ5dENDMTFIemZtdWxyRWtVel8tcklrVFktRlVjek11NFRKZ2dCYmtEX3IzczBGa2h0QQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -3983,13 +3983,6 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0tKVVFwcHVaM2hVa1NDLWxGVnQzVUh5eDFuMEw0djVNT0dhNTVnN0p5S1M1TU5CS1gzd3U1V0NUYUw0WGhUVHlQREY5TG9ReE5FVDhRQ2RWb3NWNE5SUWptN2tjbjdxWHRwUUpBWnRVaFZBSXladlVOc29CZVU4emsydzFtbjNRTUJlX25LbEtWRkR6Q2tuMUxxYTZPNS0wUk1YNFdYcGljWnZHRzVtYnJNNlIwUWFQc3Qxa3puQXNjRjAweTR5T1h3MnE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Tribuna Complutense",
-    "source": "Tribuna Complutense",
-    "date": "2026-12-16T09:53:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVJHRFR1dFNIenNnQUVPM0lLR3ZQRS1BQUt5dHJoME1EWTk3Q2Nzc09IczNmSXhVWm5RcmJxRTBPb25HSC1zMzkwOTRVS3FTR1psd2J1OVBpVk4wNHZjZ3l1RVd3OVI1UFB0UHhHSGxUTEFOdDQ4M0JWZktScURIei1UbC1ldFZVVFN3b056b3ByRUlTQWNWb0phUW9tNE1OUEh3eFBCN2ExbnlLdnBZRXZ1ZFlDdzVhMzVGM0ZaRU5wN3VQRFBlRkU2Q1BkUGJzT2N5amI5bEUyaXBq?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "Unas diminutas estrellas de oro para imitar el cerebro humano: la investigación española que explora el futuro de la computación",
     "source": "Elplural.com",
@@ -4051,6 +4044,13 @@
     "source": "Angew Chem Int Ed Engl",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1002/anie-26-23009"
+   },
+   {
+    "kind": "noticia",
+    "title": "Rector de la Universidad Complutense de Madrid: Ni el cambio climático ni las pandemias ni la transformación digital entienden de fronteras",
+    "source": "Universidad de Chile",
+    "date": "2026-12-10T18:01:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2ZTdEhSUDNET1hxbDJMZHdfQURLWGJGZGR6aDUxS3RKZk1pYUJSWmQwX2hCMkpNMEZnVWMtZ3BLcl9XSE5yam9YZFAxRUNfaHFRNHVuRVdnR0hFZXNoaTVIVEo0eGFWZmNCUFNYVTRqWTBlRHhvZG5FZW1OejhpRmtnZ2tmSlVZZEVrdmJQOA?oc=5"
    }
   ],
   "uam": [
@@ -4520,7 +4520,7 @@
    {
     "kind": "noticia",
     "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
-    "source": "Universidad de Alcalá (UAH)",
+    "source": "Portal de Comunicación UAH",
     "date": "2026-12-17T12:30:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOFpQUERkVUZxNjZfem1aampfcWhHdExDSmxXUFhJcnRtQ0pxVG9EbGdINXlPVzBWTlNXbE1PV09hQ2N6ZzZtMHFqaEJjUkcySi1BUWhQUGx3UVl0LVNkVjJyRW1YNUt2aFlBQWxMZ0dVX0hRNHViSk5DSWdlLTk3S3E2M3Zmb25qR0R4dGtwYkxURGhkazdoR1pMbGJPWV9LWWE1R0JCUzRVejVjTmNUQ3h0YmNsQ01iNmhOTUNIR3d1dkNHNWNwaTdKZWFmTFEtd0hTMVI1T1d5RUdhbmNIQlRERVhsSzhGUWNoSVpDNUVMUHlUUUJydXlBdDJHUUVIY1lPbkwzdk4?oc=5"
    },
@@ -5363,11 +5363,27 @@
    "outlet": "Redacción Médica"
   },
   {
+   "kind": "noticia",
+   "title": "Medicina de Familia estrecha lazos institucionales en Sevilla para impulsar la transformación del sistema sanitario",
+   "source": "Redacción Médica",
+   "date": "2026-12-18T15:21:30.000Z",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNblNZYk5iMWdWcUtoQnZCUW95blpNNU5McFYwNmRhM0RDbTBhd3JweVlwb3NkMWVhRTROODBaVXVVMXNESVpxQ09taDl6dENvQjBfeVZLZ25WRU5Qd3lfRDZpUHdiUnZOQ2NBejczMHl5empZdjNVVVNHTG1GZjZhcHNMOWZGMmgxQTNMTEx3Mlp5T0dTSkZCbFhFeFJ4dXFTUDA4TFo4ZXZsZF8zNFdfdnNtMVlEdjJpczBQcm1XR0YtTmt5UkFMcEpJc2dsemotaU9ZWTR3MllLcEppU0hxZElMU180eXJ0RDVxSlAxZDctT1JoR2hPYnBzV3FpRVdJWmRIQk1iZjFxTkRreE4tRU1lemg3NlMwNFI5ZUtwUHh5dG1JakxKLU9Md2tkWTBm0gG2AkFVX3lxTE94QnB6ZE8zNUFFdGZJWk5VMllpNkk3SXRkVWlraFJCenctUUFrWVlaQWRTVktyaUZpZjJsR1UtUnQzQklDZVVfYkpHdXg2NzU4Sks5TnVXWEVlMGVBSzJtQUQ4NkI1Ml9GaUo3dlo1UHNRaFVYV0ltOU5XMjRsc1BkT1QzaWFoRldYZTdJekpad1J5QllwMGQyVWlWaXR2OVNuZnBHQnlhemloN1g3YkZZV1lhY0RKcGNoYzZNLW5qY0lPTHJ0ekg4Qm1aaUF6ck9NcU5KZU84VE5tU1ZtNGY0T0tmbnRzdDc5Rkx0ZmN4ajlucFItZHdLaWhrWHNvVkNUX2xJUF9JLTlvY21GVGRwNHJvWklDU291bXB4OEtJdi1yLWtBS2c0aTNsay11QWhxWkI0WlE?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "La AEMPS actualiza la Herramienta de Información Farmacogenómica",
    "source": "ConSalud",
    "date": "2026-12-18T13:55:52.000Z",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU2hDNnNhYU1zLXRpY0lCWHlYTkVSOVMwQ0hITmtBVmVXN0w3bUVkcUk2MDhZWmFqbEJsY2xNMXlIQVNHQTZDVnRQNGRlSWpUV1ZoakY5dzFHMUpOZXY4QTVyanp0ZUhYb1RLSlZPNFNTZFNKSFdLc09hd3FPc2kzeVBFZTFReWtQaVZNcTVsaTQzSzFoOWdDQllOSUNyRzVLdzFPclF3?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "La Asociación ELA Región de Murcia recibirá 397.200 euros para atender a personas con enfermedades complejas",
+   "source": "ConSalud",
+   "date": "2026-12-18T13:18:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNnFEQlhGZWZfUFpYUmlOdElLQl9SMG0zZjAzY2E3S1BRZlVPdE5ONEI2c05GbG9lcnZHdnQ1NFVSWm1La2J0QTZQUWNiLVJWSllNSFNyUjZCSGFBYkxCU1ZZLVpMM2ZlbHhiMmxpdl9CS2p6MjRsbmxVWFk3a1ZOWWdOV0dQMUZXRlNYNkYxMEhkYTBybDRVUmRUZDVPaU44cTRSbUFlOFJ0R3pzT0MycWJ0WG1TZnItQk1WbjctamRhT004eWFxTmI5LTE2c21lamNiMG52VEtETEdIdlo1MU53MnQ2Q3R1Ymc?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5436,14 +5452,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Myriam Pallarés se despide de Muface y de su Consejo General con un traspaso de poderes tranquilo",
-   "source": "Redacción Médica",
-   "date": "2026-12-18T04:00:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVDk5emJXSl9mMGdsVS1sbWNxQ2tRMWlXaUNRd08xaXQ2X1RUZ3RodWNnQ0YtTW1XVERSNFhVdUMwZDFEd0dCckdRUUlKNlVOa2hmV0U4dkpJSmNvSTFmLXBZaE01V1Y5MmxlWXp6TWwxbmZCQTZBZlA0Nkw3LS0zZXM5MTBlSG1uR2p6OW5BMURqWVVFRUxLSXNIWXhYMjluWXJTam5tcjFld1B1WWxZY1djNUxGdlcxNFpHdUNOVVNZQk9pZzVXMm5PZWRvX2tTTlJ6WEo1NFQ2LXBnQ04xM0RYUlYtNUszekJZcF9ubnJLUdIB9wFBVV95cUxQZHdmdVRtX3gyS214MFNUZU1NaXprTzNmSlRPMVYxSmJ0X0puOTUtbGZubktGNzlLbmVMbVV0TEF2aHRFSVFaUG0wamdHSHlPbWFlQ3A4aGpVcHVyTmtSaEhJQmRlTHJiLXJXeEk0SzRBdnBuaDNCU3FMTjh3am9ma05vVVhUenQ4RDFmTndPUklic1RIRTBmQ0NIZkZKT3dtVEVRd09UT0hOdGlGUkdVcmFiYVZqUzY2RGl6a0t0WTBPT2VuaXc0LVY5aHptZUJVUTFxTHhyYWNvYmFVTm1MMkFQUUNCTG03cUV4X1RWak9jZFJTX3dZ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "\"Cuando se piensa en cáncer en la mujer se asocia al de mama, y eso obvia realidades muy peligrosas\"",
    "source": "iSanidad",
    "date": "2026-12-17T22:13:23.000Z",
@@ -5505,14 +5513,6 @@
    "date": "2026-12-17T12:39:20.000Z",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUotT182T0I3U0hyaV92WTV4RUlfSlZUaFJIMjB5RnhzcHFZbmRiOGhCanFQMUNsOTVBMGNUWUNWMTZMeC00d1V0UlpKYnBxRlN5NWJ2Qm50Y1FDdGtVbDNSYzNfaHI5Y0loWVlsbkpXZGNkSndfRTZ1VnRfNFl3X0ZDUW9CZ3dES3k0Y3NxcjlJRy1xakJzOG1VN045cURPVVh1WmNaYzgxZkM4ek5EUWZVQ0dsN3k1MlE?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "UMYF pide al PP y Vox un Estatuto Médico y una mesa propia",
-   "source": "iSanidad",
-   "date": "2026-12-17T11:21:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fMEdQeTl0MkhaTVQwMEZxc19IMUQ4SHl4aXJ4UkFNWmJwTTZaTzM0UndfME9JY1BReVZ6RW9TWXNYaEE2QWp6TXZURHU5b0xGVXAxWUxPOG9ZdURPZUhtS1NJN21pc3hDZWk2ck9WMlljMVpZVXNkRlo5dlpHQQ?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
