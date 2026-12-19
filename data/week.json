@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:07:54.866Z",
+ "generated": "2026-12-19T17:56:56.525Z",
  "since": "2026-12-12",
  "until": "2026-12-19",
  "sedes": {
@@ -4555,7 +4555,7 @@
    {
     "kind": "noticia",
     "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
-    "source": "Portal de Comunicación UAH",
+    "source": "Universidad de Alcalá (UAH)",
     "date": "2026-12-17T12:30:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOFpQUERkVUZxNjZfem1aampfcWhHdExDSmxXUFhJcnRtQ0pxVG9EbGdINXlPVzBWTlNXbE1PV09hQ2N6ZzZtMHFqaEJjUkcySi1BUWhQUGx3UVl0LVNkVjJyRW1YNUt2aFlBQWxMZ0dVX0hRNHViSk5DSWdlLTk3S3E2M3Zmb25qR0R4dGtwYkxURGhkazdoR1pMbGJPWV9LWWE1R0JCUzRVejVjTmNUQ3h0YmNsQ01iNmhOTUNIR3d1dkNHNWNwaTdKZWFmTFEtd0hTMVI1T1d5RUdhbmNIQlRERVhsSzhGUWNoSVpDNUVMUHlUUUJydXlBdDJHUUVIY1lPbkwzdk4?oc=5"
    },
@@ -4775,6 +4775,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Enrique Ruiz Escudero: \"El programa del PP propone un capítulo de financiación exclusiva para Sanidad dentro del presupuesto que se transfiere a las CCAA\"",
+    "source": "El Mundo",
+    "date": "2026-12-19T17:03:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tQzVYRmJ3RUJvT0R1VldTWWxwZDhEZ2pKdVU3Yk5ORTNtWVBLTEVENTJJTW0tTVdtbmpKSzRzRHh6NDVXSDBWNFA2YlhqTEVnc1ZER2xBU1lwN2pwS2FxT0FtODhHNGZ5S0ZIM3ZZdGZ0ZE43U3doZtIBeEFVX3lxTE5Yc184c3pMRjFyNW9SbTZqVjNabzJyaDdZNVFWZmcyaG4tM0VEUXlpZXhPUkl1VDE0YUtvalJDRUZ3bDhlRTBmalZXaWxFUjZmMndDZFlCbFZmNzhHZDFsY1VxN0ZXcnJlRTRCVVZDRGhmcERQOWZzbg?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El asterisco que destapó el grave trastorno de Claudia: \"Puede abrir la puerta a diagnósticos más certeros de la enfermedad de los niños burbuja\"",
     "source": "El Mundo",
     "date": "2026-12-19T13:50:02.000Z",
@@ -4877,13 +4884,6 @@
     "source": "El Mundo",
     "date": "2026-12-16T17:00:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qckRGUml1RkRYd21JVVBmNGI3RTJndFhxamM0VDU2Y1hwSHpLNWNzcWZvYjNFdGM1bzJnRWdzU1ZkUWV0bkllZ29aSVR6eUZHWUlRSDFkWklrMTV6WXpDMmZ3VWR3NWR5VkVCa09Yek1YVGxUdGVlTtIBeEFVX3lxTE12TEJOalFqcnMyNUhaOFBrTzF4VXlqd0VTX0JZckpXQ0ZvUGNXU2h2RGlJYm8tRGsxZU5SQzRNSjAwb2ZWOVI0VjNBU1BKNVJRYV9YOEc2ZGxqUUd0U3k0MXpzYURDTFYtN0lEbUp2RE90STNteFcycw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento",
-    "source": "El Mundo",
-    "date": "2026-12-16T12:30:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83VFZvWjlpeGNLNzRhUEI3S3lmM1E0MHZzS0tRX2x3QUFyNFpnb201VXBDbDA2Rk1CaUlNN09wek1QRUFkS1ZTOVVIVnBfbmRoTmFHd3BMdFkzUTc2blp2TEJtaEZabkJYa01zbGpuQ3M1TmVMaHN0QtIBeEFVX3lxTFB3bzVjZk1tNU1iZTNGYngzOERrNXRrelZfeWEyM3p4WVdGVU9CNFJuUUFKdS1mWkpQd0hGbWRVX3N0QTA5YUMyZ2JCYzB6X09palBMSFpxdXBScjNldi1ZejlENER6WmQxSjhLLXFELXNSeTdKb1l3dg?oc=5"
    }
   ],
   "abc": [
@@ -5314,7 +5314,7 @@
    "title": "Europa abrirá en enero de 2027 una nueva vía veterinaria con su primera vacuna terapéutica",
    "source": "Redacción Médica",
    "date": "2026-12-19T15:24:42.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTXdRZURVcFNvSERXbFZOWHdUNElQTTFHQjBZN0Q3cktwY0NYV1JBaTdybk5QbW5McTRCdFJ5NWNiVTUxdHVJQ3p5QzBuMEh1X2t2TU5PYzZjU1VHU3ItcV9HQWRGOW5fTjB0UUl4YjR2Nm5SblBrdDlCbERuRkNyYVEwWXhwYWVFSy03cE1keHU0bF9TVzJzeWdYTm41Y1NsRlBzeEFmNjhIbTh0YjRfN0tWOGRmRjd2NUgzSWpGSm11MTFYSE80WVZjaGMwTWtaTFduSnJKWG44N0EwX1l0dDNuU2NCRmFsakczRG5NM01sdEdZVmfSAfsBQVVfeXFMTUYwa21XWWNuQ1ZMYnNrc2w0ZkpGVVE4UzVTVXNuWmVHZ0I3a1E2b2padjBoQ1NKOHlSLUJUXzFsNHI4YkV2WFFnaUtFNFZlLVpNTDdRSFROWlBoY01taTlwbmx2MFl0YnJsNlJLZlZQTGQ1Y3d0MVdVa3A0UlRQTXpRZU1vNHpYbWJuUEU1U1BIbE0wSEVwajJ5dFp4eFgxZ1ZCbVhOWWU4QjQxY2RJYWlyaXp3RENDQVZRc2FKRkIzZlUzMlFFb1lzc1ZadFVBMEtPbUs0U095TVhYTDVXUW9nMzN3X1JQOVNNWWlNWTY3MEoxbXJzSy1haWs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTXdRZURVcFNvSERXbFZOWHdUNElQTTFHQjBZN0Q3cktwY0NYV1JBaTdybk5QbW5McTRCdFJ5NWNiVTUxdHVJQ3p5QzBuMEh1X2t2TU5PYzZjU1VHU3ItcV9HQWRGOW5fTjB0UUl4YjR2Nm5SblBrdDlCbERuRkNyYVEwWXhwYWVFSy03cE1keHU0bF9TVzJzeWdYTm41Y1NsRlBzeEFmNjhIbTh0YjRfN0tWOGRmRjd2NUgzSWpGSm11MTFYSE80WVZjaGMwTWtaTFduSnJKWG44N0EwX1l0dDNuU2NCRmFsakczRG5NM01sdEdZVmc?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5324,6 +5324,14 @@
    "date": "2026-12-19T13:55:57.000Z",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaGQ0NUlsbEtFS05jOXZwd0xVbkhnZ1E4WUtoUDVOZlAxT2M3dEpBSFI3S1RISGpYaXFrOU9xM291YjNtNEs1NHNxWjQzWV91WWFLbmtJd0hUeUN5WDA1UXd6WkpLM0kwWmlvQVVBemg3eVFVQ3UydU1aQUNPcFVtOUdjalF3UGNLWnRHNEJsd3daTG1idUg3ZXhhTHpCaGlQVzQtMWRmUTN1XzJWcmstbUp4YW41WFVLQUtvQkItbU9pcTdlclZOSklHNUMtWi1BS0oxejF1aUJVVS1kS2Juazl2a3Z1bGtfbkM5VElIYTk3UzgxUnI00gH8AUFVX3lxTE5LMllFc0p5Y2ZGVFlnVHFZRjFiUVp0NXpoUzdFYmVJVEZJMndEbjRlaTR3SE4tUUJ0UHcyeW9ScDdGUWxCdmd2clg4Z3pRUlp4SkNoRTl3WWhFdHZxMVhQX2IzY2NTdVhLSUFDX3FCQlpNMC1mNFo5TG5rQ3A3eWEzS3VfX0hxeGJFOENlbTVIaGczeGVLT3FWN1RTSl9mX0VuQ2NYSE5LdERzV0dFMERTem0zeDFuMng1NGVvWXROaEtHaHdkSVVta2dzT0stVmhsak1ETzJsNFg1cVJKZEdpUzFCX1hFOWRMc2NzN3RkdFZ2Zlp4a082MFQ0WQ?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Todas las noticias de ConSalud",
+   "source": "consalud.es",
+   "date": "2026-12-19T13:47:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RXBrVlZIeE15V3lJRk5PQ0NEV1JMUnJZR1loRlE5ZUpSc1RZb0VWOXFfZnZzS1J6T0U2QnZMbFFWbktGS0NRSlVvTmRNaXVlS0Q4Q0loMXY?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5356,6 +5364,14 @@
    "date": "2026-12-19T10:52:47.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSmxFZUhvOVpGRXFLWm9IcGw0QTRPV3lWZm5HdnhucFpaRjVzcHQwcXBLQnRxbTgxODJKQVFLTWtBUVVaSjdWM1E1UklvcVo1VnNaWkx3dHA4Z0lIRENYa1ZENWRNZ1MtMVpTTl9fby1MZ3pzU3NCdjJpME81SnlrNmt0T21pSnJudW11a2xQNDN6MWE3X2VXNkJNRUIwb1AydUxCc1BqUWdQREYxYWZGMzJiZ3k4S0Z0emN1MEQ0UktMaHRFaXdjVmFYVXdsTU1jVjdkZ1pocTlkMmVhREZ1blp0M2cwdXhyR1dDb0xkR0Q5NElSZmpMelRneTFsV1BMM0MxZmlDRzRwNHF2VlRoV2hoZjk1QmJGaVHSAZ8CQVVfeXFMTjUyM2ticjk0M3ZfYjVLNk95d1pCQ0xwOXhmZkFzYkg5VzdKSE9aVzd4NXdPYk9PWFhDR3lDVVBPVFUxand1TzVQeVlkSVp1R1YteDBCbmJSRFAyRTRUeXFlRUJvZnJ3SktCbF9GVHM3U1JBbkQ1RXVzTFQ4Q2Y5VXZINGVsME5zanE5MWN2amljbDFxS2hqektQT1NsWDNQU0ZWeVhTdnhva18zclN3aU5Ybzg4TkNrQjJFSHlNd3NyNVdhUEpHRVEzaWJ1bTQzVFZkM0FVamRUaDB0bGYyaEdpcGV6c2ZDS2lXWWsxYW1kdnU3WXIyTDR5d2lpbnVVTjdkWENyNUNPZHc2ekVVVDluUVJaV2YyTDJGSWZlSDg?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "La atención integral de los pacientes con cáncer, una asignatura pendiente: la mitad carece de un plan de cuidados",
+   "source": "consalud.es",
+   "date": "2026-12-19T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOREVRdGpkS0RVQjZQdEowU2dENFItZ2hkZVBnN0VFVDhSRmNSeS1aMlplRFNwbWZYQmNrMXhMQ3RxTlFtb1pMa0hrRm5GZE1POXAzSXhBd3hGOERfa05rQmNtT01jYjUwa28yeUFXWGtVUWM0SDlScUlveldxTl9JUXdud3RuYnpoRVVIajRXNzRqN18zOExOQnROUUQyeDNfOEZLME8weWc1TUpwb2dRZmplS3RPbmIwS29UR3JMTkxYRzhTVV9LZk56WHg5Q1Q3VG82bUxlR1JITUFGX1p4VUpxOEFyUQ?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "innovacion",
@@ -5406,6 +5422,30 @@
    "outlet": "Gaceta Médica"
   },
   {
+   "kind": "noticia",
+   "title": "Un alegato a favor de la sensatez y la calma",
+   "source": "ConSalud",
+   "date": "2026-12-18T18:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkJKSGNUenBuU2YzQ2lCNlp4S09COFFObUM5MEM5WUN3SmJTV1BlejJaeEtIOWJncW0zbnBwdTlPRVdYWnJ2S25ieE9wTkFXTXA4dkhhT2h6VjBfUEVwYVgtMS01Sm1rVXUxazUzYkdWNnVONzJBT21mbjRNcmxZRUF3Uzh5blNi?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La AEMPS actualiza la Herramienta de Información Farmacogenómica",
+   "source": "ConSalud",
+   "date": "2026-12-18T13:55:52.000Z",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU2hDNnNhYU1zLXRpY0lCWHlYTkVSOVMwQ0hITmtBVmVXN0w3bUVkcUk2MDhZWmFqbEJsY2xNMXlIQVNHQTZDVnRQNGRlSWpUV1ZoakY5dzFHMUpOZXY4QTVyanp0ZUhYb1RLSlZPNFNTZFNKSFdLc09hd3FPc2kzeVBFZTFReWtQaVZNcTVsaTQzSzFoOWdDQllOSUNyRzVLdzFPclF3?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "La Asociación ELA Región de Murcia recibirá 397.200 euros para atender a personas con enfermedades complejas",
+   "source": "ConSalud",
+   "date": "2026-12-18T13:18:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNnFEQlhGZWZfUFpYUmlOdElLQl9SMG0zZjAzY2E3S1BRZlVPdE5ONEI2c05GbG9lcnZHdnQ1NFVSWm1La2J0QTZQUWNiLVJWSllNSFNyUjZCSGFBYkxCU1ZZLVpMM2ZlbHhiMmxpdl9CS2p6MjRsbmxVWFk3a1ZOWWdOV0dQMUZXRlNYNkYxMEhkYTBybDRVUmRUZDVPaU44cTRSbUFlOFJ0R3pzT0MycWJ0WG1TZnItQk1WbjctamRhT004eWFxTmI5LTE2c21lamNiMG52VEtETEdIdlo1MU53MnQ2Q3R1Ymc?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "innovacion",
    "title": "Madrid aprueba sus Presupuestos para 2027 con 1.169 millones de euros adicionales para Sanidad",
    "source": "Gaceta Médica",
@@ -5420,6 +5460,22 @@
    "date": "2026-12-18T11:55:52.000Z",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5URkVjQk1vRmtHT0lHci1sejVFdUk4TDcxdG9lb1NreVRVUktLcnRhM0stUVBoNVVnY2FvcmZHeFJsbEhtM3Y0c0piT05yQ0pGa0t4a3dPTms1MElHRWo0?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Más de 22.000 dosis de fármacos, criptomonedas y un caimán: así cae una red que distribuía droga y medicamentos en lockers",
+   "source": "ConSalud",
+   "date": "2026-12-18T11:44:30.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS0trT3hBLUg3ZE9pZ0NfcWJzNk5GN3BBZVFaNF91V1ZfQVl5Q1ZoSzMzWlVNaDExSE9TU3BYcUJ1M0dJMDBuZy13YWVGRDNHdk9yRTMyYWxlMVdXcl83TjVOUVBEUUs2RUZGc1FfMzNnNERDMURKRDhLQ2xjbGxPbUt5cmxhMlNzT3VDTzBHbEhiRzYwYnFXUFo1WnFKdWEweFRPQWpBZm15c2VabVBBWXFxeVo0cUJFWTU3am1xZXdQd1Bfb1ZXNUdQdzFRY2l2MlpTd1Bfb2xPNXd6UV9zV2lXamp0Qzg3WVVBVE45Yw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Investigadores españoles identifican un posible nuevo abordaje neuroprotector contra el glaucoma",
+   "source": "ConSalud",
+   "date": "2026-12-18T11:43:57.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEpxUkVOZE9vRnRwR2xja0RRTHk5WkR3RGx4WlFSN0VwaWZGQlh2NFlQUkt5bUx6eUZjaUpRRDU1dkpZdlhFLUVwajdxNnpybThXODZlamF0elMwaDJMWUpYUHZxbmhJcDFnY3lObDFnZnBXbXhYOWFpRnNkT1VRUWVzVldRRWRXdUxNekNrQjBWOFFjOHNQWF9MVWdUcnlDMkdZZEJyQmdaN0FIanhlUWpPSjFnQV9TYVp4eUlZOFZLNElCUi1HWE5wcGV3ZmJveGltbnRUNDU4T0Foa2c?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5444,6 +5500,14 @@
    "date": "2026-12-18T09:09:07.000Z",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdzFCeEtUMjVGbHFOVEQ1YUR0N0RiRzNqa2lBa3JBR3RsQXF5bFRYTVdIM0tWMVVZcFpxZTZrZktBcHNwVGlmSUV6ZF9wVjBHNXdpQ3NDQ1NfUEM0OHIxSWdHeTg5YlY1NjBOU28ySlVPeWF4OGdZM0Y5em13b0JMYnRnc2I0X01FdkhZdVA3MmlIMTNxLVl1ZjBORFRHd0pTZ0UwNE9ETGdxRjdZMTEwa2dkNWdCd2x5d0dj?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Las CC.AA. aceleran sus OPE sanitarias para reforzar las plantillas de cara a 2027",
+   "source": "ConSalud",
+   "date": "2026-12-18T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUhMVzlzbjJLNnBHbkpJYlJOckgzc29RUkF1TWttVkcwX0QzV1JrOVhYWU8tWDYwRUpzWTU5Z2F4TjR3Nm96WlZJb0ZHNGdfVHA3TDZnNHlKUEFlZU1Ba0h5RUZkYV9MR0dfTUczR2toMVUtVmpWcW1lSW1SaWRIekxXZTNoQW9QemF1RWp6cXBBdmxHLVVXLUR2aEZzZTdvUF9UbThxcUp0V3lHS0VSS19XRFVGUUJLb19Lbl9Fc3gtTVdybFpEbGFXc1VYU1JXVjJv?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5484,22 +5548,6 @@
    "date": "2026-12-17T18:17:44.000Z",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPVm9QTW5oeXZBalN6ZVFfWHRXaXNDdUVNOXhoWXZvaUdTaUhObGQxeWIwWUpaUHRiZ21pbVJndW9kRWdBb01PbE1IVWRSc01XenFvYzdaOFdobHFJeFVSOXptTW9VRFV5c2xzVHUyeGVwcnpvelpz?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "\"Lo interesante de los tratamientos asistidos con psicodélicos es que pueden ser potencialmente curativos\"",
-   "source": "iSanidad",
-   "date": "2026-12-17T17:42:43.000Z",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVdnYV93OVJydlBDdGdhZUQwVXBpaU5vTzNXTkpNZ0lzdmVaakJoWW9OSmd6RGRVVzkxdWhQdTgyeXVBaU1LN0lGNm95RHlHa2UyUDJGUllqbFRkRzlVMmo4UmJSYWh5YkhPVTgxZGpBQkRrSXhBZ25vaFY5NGQ0b210M1p3aGVWR1VzVWpKZkZpWnlRanlSRDRNeDBnbG5RcVVmU2pSSFVjOWxtMGJ6MEpuRjc1MDViRnV4b0o1VkdoZ2tlWUlzeTFVeDVMQQ?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Profesión",
-   "source": "Gaceta Médica",
-   "date": "2026-12-11T13:15:37.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8weElJb3pSVnlaWUtOSXdJREJpODNnYnBKTzZjcVRYRFdUTEx0bmRRazBBU1duY3Rtck5HdXdJS3ZlSC1BWXM4ZVVJLXFnb2NWb2lGWVZtamJzWGVBeEZSU3d3?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
