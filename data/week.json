@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:59:55.960Z",
+ "generated": "2026-12-19T09:37:55.479Z",
  "since": "2026-12-12",
  "until": "2026-12-19",
  "sedes": {
@@ -700,7 +700,7 @@
     "title": "Once profesionales del Hospital público Puerta de Hierro, entre los mejores médicos de España",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-18T11:18:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LWHJldjFYa2owXzNyaVJ5VTZRM1hpLVlrQlBTYW80bWM2bUpBSE9nd2dVRExDN3poNXpVTTVVa0FOVUtrSmxuUHRuQl9pUVhHbHEtNHlNTTdwcTh1cW1KQkVDWWJLTzhHczhNX3licjM3Rmg1X3c?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FKajdtX0xIVjBwWk45NXhuNWVjYXJZVnJWR0p1Rzl5dnlDdm5hbUc5OU03OXgxb3c4U2x1ZDBIOERmcE9hS3h5SW5sNHhRNDMwVUppX011amRYSk5PeXJlOVlPOF9tbVREX2lWdVRZZ1RWMDQtdXZVdGhyVXp5amdNNXlOUlZGNmFJOU1tM1JOSlpzNmxBMXBHb3JDaGpGdzI3YW9WQk1KdzY0NXhPRFBHREdTSWdjdTY1S2txb3VuTGoycTZUVVh4M2pUQQ?oc=5"
    },
    {
     "kind": "ensayo",
@@ -1408,7 +1408,7 @@
     "kind": "noticia",
     "title": "FUNDAL reparte ilusión en el Hospital Universitario La Paz",
     "source": "Diario de Alcobendas",
-    "date": "2026-12-17T09:04:43.000Z",
+    "date": "2026-12-17T08:59:18.000Z",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbFRvMWQtNm1pZG1ScGVILVp5NDVSV3R1UGtwX3dCMkdicVRsdmF0aHpCNkR6eC1lNmgzUW4zSUR2UDNzR0RDNmJPbVdmaGtPeUdPdDU2cldaME5aNUwwRWREVGVoMlJGazhJbTJkUDVzYWR5Ynprc1FZZ01iRkVlOWxxSjJTTm1Ed3NPM3VGY05jZWxpMlVhNF9FbUFGcWg2ckk3ZU1B?oc=5"
    },
    {
@@ -2913,6 +2913,13 @@
   "abbott": [],
   "isciii": [
    {
+    "kind": "noticia",
+    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
+    "source": "Revista Pharma Market",
+    "date": "2026-12-19T09:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Opinión positiva para mRNA-1010, una nueva vacuna frente a la gripe",
     "source": "Farmacosalud",
@@ -3016,13 +3023,6 @@
     "source": "El Mundo",
     "date": "2026-12-16T01:20:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3hlN3RlS2hCQXlpZzNRZEdwZHloVHZ2X2M4MUlSSWdIbHdKLWVkOG1HMXJ2aHhrbTlYSjNTVTl6bHRxUkxqblV5SnE5d0oxN2kzYTNObzJ6dTV2Tzc5STVicGkyM1A3cm5IM01heGEyQTREbHRFbjRYRS1SSy01OS1RN3RLQQ?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Rapid detection of CTX-M-producing Enterobacterales directly from positive blood cultures: evaluation of a modified immunochromatographic protocol.",
-    "source": "Rev Esp Quimioter",
-    "date": "2026-12-16",
-    "url": "https://doi.org/10.37201/req/269.2027"
    }
   ],
   "cnio": [
@@ -3039,6 +3039,13 @@
     "source": "La Razón",
     "date": "2026-12-18T10:44:13.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUkMxU3lkOXh6UVZWd1Z1MFRHMzdxMnpjQURRWmI3NEpSNVpNOVNrb3JFS3VJUlljdFdlV2NSRGszSGxMdHk4WVpQUElyU2VoQzROZkg4RUZ6MHowUzRrTVRmX1VtTlZJUzBydUd6MXFGTzBOYWlGX1RrUVBxSGhGSW1pQ2QwVXJzemxJSkVkTXB5bEpxNl9xSmNRMExVa1JOdzR3T2JReEp2TllFYS1nOEtvVmtpLVVWRzBDUGVSN25sN1dpVS0wMVc3QVB2bjRPR1Rpa3pYWDhDdGVnYy02VtIB9AFBVV95cUxOUFFyUjlMcU5uNGNvSjBLTDBzTkJKd1dxaWNTUW9NOXBLaXVHVjkxZF8yMXUwaEIzWWZUdnk5S3JyRzhHRk90QUxka1lNaExBSFh5OVFaaVBGbDFyRFE3N01EbDF5MFMycU0xVlF3dGNENVRPZm1BNldITWV2LV92Mm5OSHpha2FNUlJDNVB1ajNVMGEzcldvZUhYQXd6cjhJTFoxN2d4WEpzaHZza29zb2EwdFZYeEthWExuS1R4bUFCN1FuUG16QldpMDI4MWhUdXVkVmxHT3pUUWNPQWVPWWNZTWNMenhLdmlSMWZONkMxeXB1?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El universo celular del cáncer como nunca se había visto: las imágenes del CNIO que buscan los puntos débiles de los tumores",
+    "source": "La Voz de Galicia",
+    "date": "2026-12-17T16:20:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcHBaZnJmXzV2eUNEQ21KaGFOX194VHlNQmNORzR1R0lsOXJlWm8wYXkxZjZpejZGUWNMRmZ0RUdibTFhQ2JNQkNaWXFXQi1jSDJGUERKQ0ZKWmFKcDVyQTc4aENTOXRvQmxHYTZCZWxZdWx5UWMxWnU4bTk4S1pJMngxanl3ek1Sb182dnNESktOankxTGpaNkI5b1dxeWtxWW1qa3ZqMWpVSWFPYk5DWUFUN1BYdngwZV9LSFhfRjY0LVFCV1JQd0ZiSmE5V0Zha2Z5cFlaaUM2STNKc2NDRG1XSFN0SF9TTE41NXBLRm13b2xZOEl4M21DMFNDb1hp?oc=5"
    },
    {
     "kind": "noticia",
@@ -3332,11 +3339,11 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2tpTXBEUGJDbEZ5cFl4QWNxcU9XUXdIeld1WHNXUmZ4SkdLS0RKcTVWaTZuZE5BRTd0OERRdk9DY3RWSnhNTGVxZWxvbkNxYXlUSWI3QnpSQXF1TkFfOWpfa1ZTWERlTWFUQmdrRmpybFJVOS01emh3UlBlUk55YkIyMmtaX0lhOHkzWnhZYnNKWlBBbHfSAZsBQVVfeXFMTzM0dGdtZkxuMExuM2EyS1RaY016by1RWUxxZ1h1aldHZUhIRHJfTE1ZV2syR3VwTS10VFVIUlBwWEFoMzRXajdEaXdremlmUDk3YkplOUIwUDMzdVF4d3ZXTXBCekZLVU55cnBxRHNiU2RFbm1VOXNIcHlhTTZYSmtRR0JxT2o0QzJmZ2pSRmFxdGRnRmJCWjFDWVE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El CSIC otorga 400.000 euros a dos proyectos sobre cáncer tras donación ciudadana",
-    "source": "Diario en Positivo",
-    "date": "2026-12-01T15:46:36.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcFlnLURfLTNhb2pxX0RjOHJGSGpTT0hTS01CakZHT1o2enB5NDJRRVgtVDFnT2MxRm5WVTdPUEttMExxMXk0ejZ2MDd0a1Bfa1NTT2ozT2NtZTRqZkFnYVFEUlBnbHJOWkxQUUdmRmNwZ2NTOXBxSE5CUGhXZlpfREh3bjYtTEdxblVpODB4azExbTBxei1BR1dXNHFqZTdVanpHTW9xNlhHeDVnN1ROcjZmTjViVE1HRjQzQl85STU1YVlUaC13dXp3V053RlZOV0JVUHFjVjY5WndEZUE3MVp5c21TS2V3NHI40gHwAUFVX3lxTFBmek9CQUd4MEFrX1E5dzdINHVwblA4S3pPSUx4Z3h5dXBfMGNleFhpRld0NUFuTEdWdkZzSm5vcG43VXlwcXptcWxEVUlVclp0QkxxcVlPQ25sZzVrVENkbjhfdWFfalFWM3U0NXhSWWo4TnUyZEFrbWFOdGVLaHBWTUdVbTlSb0pfUl9OWVdUX3hFX205bk5Gbjl2VzJBSHFNSEt3N0xzbERxSXEyVHA5MHotZ0hDVTlRc01Kc1E0eTRHZGFtdjItVUFtbUNjR0VZWDhEQ2NtS3ZEbWRaa3JrTzVJRXZQV2JnUkJsVzNyYQ?oc=5"
+    "kind": "innovacion",
+    "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
+    "source": "Europa Press",
+    "date": "2026-12-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHdtcFJsRnY2UWg4TTVuVVUya01rcFdlTW52bmVlR0dKTTRJS1JPRUVSaW5janlFTXkzUHRwN1ZlcG81MEhDbUt1N1l4ZHRGTEV3aFYyWE1qdW1wa0p2UDZITjlJMEMxcUNFWVlPMTgtM0xzX3k1Z3VDX21tejlOVEEzeXZrTnplV2hpS0RxNThaMGx1dHFCMlVaYmFuTFM2d2pBejBuQjZVMk10Y2NXRnhDMDFtcVQzME5XU2U4X0x3V2ZFLWtaX0E4UmNoQjNrRGYzcGVXckFyUThZMkhSaXg2VXVudy1DVzhmcy1IUERrQXh1?oc=5"
    }
   ],
   "sanidad": [
@@ -3344,7 +3351,7 @@
     "kind": "innovacion",
     "title": "La OMC critica la aprobación del nuevo documento de Sanidad",
     "source": "Univadis",
-    "date": "2026-12-18T14:43:10.000Z",
+    "date": "2026-12-18T16:59:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcVhNRWg5aUFOcFdJN1ltVTJSWHFwQk1NdmFqVkR1WmNxNVZDN1FGdWxXVTRDTG5tVjVsOGIwVGFqT1BnLWlsQ2FUeG53T0Z5bEx0RUFGZEphd0tlRHNPRFFpSzVKRWRUa0lHaUVmTnFIYlVYdl9lTXFxY0JKbEZSRHdjTWFQMzJyY2U4Yk8xZXRlb21hUWc?oc=5"
    },
    {
@@ -3637,6 +3644,48 @@
     "source": "Amyts",
     "date": "2026-12-12T12:50:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUkFTNHd2NGR0UGFSWG9nX1RKa0NPUkxXSUpQdnAwdGVhbDRQdFdETW85WEVfdjJaSjdudWREUExQVzF0dFdjYTZnMXFfWk5UUS1MRU9GNGstVGZneTNrNmNVT2xKYm9yb3c0S0Q5QUFqTWhuNlBpZkFTOThkQllvVjltNUtvSDhWUHZYOVBpUDVzVlF6WFNkZVFqMmJtNkxIYTlfTUFNNl9aeUl5eTJMZ2RKbU5QMGhDYmRnTDlidDlYajA3UW1vSjN3YXljS0hyUDZtSkFBRnJrbktBNy1zNzFNeHd1ek54d3B0TjdIR0VMOFYyVXVuUUlybDFXWGpxQVlseTJhaV9QenM?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La sanidad madrileña obtiene el reconocimiento al mejor proyecto autonómico de transformación digital",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-02T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
+    "source": "Madridiario",
+    "date": "2026-11-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
+    "source": "Diario Público",
+    "date": "2026-11-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Sanidad madrileña se digitaliza: IA para detectar dolencias y trámites médicos en menos de un minuto",
+    "source": "Telemadrid",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
+    "source": "MiraCorredor",
+    "date": "2026-09-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
    }
   ],
   "aemps": [
@@ -4471,7 +4520,7 @@
    {
     "kind": "noticia",
     "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
-    "source": "Universidad de Alcalá (UAH)",
+    "source": "Portal de Comunicación UAH",
     "date": "2026-12-17T12:30:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOFpQUERkVUZxNjZfem1aampfcWhHdExDSmxXUFhJcnRtQ0pxVG9EbGdINXlPVzBWTlNXbE1PV09hQ2N6ZzZtMHFqaEJjUkcySi1BUWhQUGx3UVl0LVNkVjJyRW1YNUt2aFlBQWxMZ0dVX0hRNHViSk5DSWdlLTk3S3E2M3Zmb25qR0R4dGtwYkxURGhkazdoR1pMbGJPWV9LWWE1R0JCUzRVejVjTmNUQ3h0YmNsQ01iNmhOTUNIR3d1dkNHNWNwaTdKZWFmTFEtd0hTMVI1T1d5RUdhbmNIQlRERVhsSzhGUWNoSVpDNUVMUHlUUUJydXlBdDJHUUVIY1lPbkwzdk4?oc=5"
    },
@@ -4590,13 +4639,6 @@
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNblhOU3F6SXVwdF85N2g0ODF5SHJHSXpISzAteDdEZ1I0NXkxQzFQZWs4QmFXTFpBS1EwZ1NXQjFGOE1lejlLMDFtRTFnSFhCWXQ3RGNlSXNOcF8yeUV3TmV6Qk96dW9YNVlpNXNGOGJPREptZjZJODF1RFA4TGRSYUJqUE54RmJzSlU1Yld3dkdwSzVwRHpNUExPVDlwT2tCaHZ4ak5aNTIyM0Y5a08wNDhPVzJid05jQ0pZY0dOaVEwMURQVVh5c0J4Mi1WZV9KWU45Z2hjTGU0QkJKekduWng3OGnSAfgBQVVfeXFMTTBxd0ZFYzZNN1JIM29BY3dzdWNyYlZSOFE3d2xBTlV6a1Jva2ZiNVh1b1M4S2FhLVVIMEFKaUNaaHdqZlo4dnJOYy05Q09Lb3lzNzRpS1dpNjI2UmZLbzF5VXlyMWJSWlZDTmN1TGNUM2cxRWgyTThTSmlSMFNnb3o1aG9PczRxdURsVXBnR3MzcFl6WURxX05VS3pLUDNoLWRDX0dEWnhhRzlMdHNubmZmQk5WNU0yWHlBLXpaNl9hLUpYTW42SzF4REtDN1JuRm93UkhqTW1TZmFUUjNGZE56VDNxa2RJUHUwMTc1ZWZwT3RndlNoVTI?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Déjalo para mañana: a veces procrastinar es una opción racional",
-    "source": "EL PAÍS",
-    "date": "2026-12-19T02:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTjRERVhkakhLZXZCN0FUNEM3cWF6N2pQeERQRG9MRXk1MG91LWx1OW1NVXBKZGw1eVJJcFQzZ1R2ZWJwbzZwTnQ2aFIwZml2MkVGTVdPbmI0VWpKdHlKN3lHSVpWSEdhZ3FIRDFRbkdHWVpEQVpBNGlFUXFWQ1lSOTRKdkw5WnhjYml6b2FJWW1GMXVtcHdmUUp2SC1ERW5lVjBtSzFnaHBRbzdMeWJ0LWRKcWwtQdIBygFBVV95cUxNVUE4TFNOOFc4NndwNzdOVUxTdjVPMTl0eXV1bE1Yb2VRazBrd28tbmJWSDRHUDI5el9VejNMeS1udjZMQ09IaVF6enB2MjNWQlFlNk85ZWJZSmdtYmU1REhBZm9Qd05SbWs2Szdzb0YtQXdvLW5HNGkta3JqWV9xVTZETHc1WWJPNzVOTU5FQlFtYy1ZOFRLVWdUcWZGWXhUUFVhNU1lZk5HbTVOYkRzMDJ3Z3pRUzhNWkNWWGY3ZmhfY2NjX3AxLUVB?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "Un juez español suspende temporalmente la investigación contra Alejandro Betancourt",
     "source": "EL PAÍS",
@@ -4644,6 +4686,13 @@
     "source": "EL PAÍS",
     "date": "2026-12-18T04:30:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmIxclFucXBVaUM2UXhzX1VBX3dQZ1FGM2lnOUlMbUNzWmZ4anBBeG04WHdLMlE3bGVHYWlzUm9vejhPMi1qRnBHTVVWRVN4UXRiaXZLX01peUllR3F3UGVpQ080STRaUEh6a2Y1Q3k0eE1nR3lFeVVCZGJyY1FMRXA3Um1oc3I4Mi1uTnJuWlpvLWgtUXdCQk1XcU9WMXU4OTJhRUNJd1dGNVliSkp0RFlR0gHGAUFVX3lxTE5OazdvZG1IVWw1MHpfQVBWNTRJcS1xRGFHcW9SSjg4SktDVGVLRkU2bm8tNS1CeXYtRzlocmdCNFhacVVhc1lIeG5sY0EteVo2VDhyS1pYMVNSSGJNMHVjb2xqRjhubGRkRUVySVNnNWtBT2xFbEVEWjVkaWpZZXFNYWJ1U19uQmFjMVNTOWF2SndQY3VVQUpaeS12cV80WlhVdHc3QlFlbDA1V2ZkWmszWjVhRFk3WXZkTi1MbWI1VWowbnRKdw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Déjalo para mañana: a veces procrastinar es una opción racional",
+    "source": "EL PAÍS",
+    "date": "2026-12-18T04:30:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTjRERVhkakhLZXZCN0FUNEM3cWF6N2pQeERQRG9MRXk1MG91LWx1OW1NVXBKZGw1eVJJcFQzZ1R2ZWJwbzZwTnQ2aFIwZml2MkVGTVdPbmI0VWpKdHlKN3lHSVpWSEdhZ3FIRDFRbkdHWVpEQVpBNGlFUXFWQ1lSOTRKdkw5WnhjYml6b2FJWW1GMXVtcHdmUUp2SC1ERW5lVjBtSzFnaHBRbzdMeWJ0LWRKcWwtQdIBygFBVV95cUxNVUE4TFNOOFc4NndwNzdOVUxTdjVPMTl0eXV1bE1Yb2VRazBrd28tbmJWSDRHUDI5el9VejNMeS1udjZMQ09IaVF6enB2MjNWQlFlNk85ZWJZSmdtYmU1REhBZm9Qd05SbWs2Szdzb0YtQXdvLW5HNGkta3JqWV9xVTZETHc1WWJPNzVOTU5FQlFtYy1ZOFRLVWdUcWZGWXhUUFVhNU1lZk5HbTVOYkRzMDJ3Z3pRUzhNWkNWWGY3ZmhfY2NjX3AxLUVB?oc=5"
    },
    {
     "kind": "noticia",
@@ -4918,6 +4967,13 @@
   ],
   "rtve": [
    {
+    "kind": "innovacion",
+    "title": "El Partido Popular no altera su negociación con Vox pese a la investigación a Buxadé",
+    "source": "RTVE.es",
+    "date": "2026-12-19T06:00:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNek1IbDRwNG1ZVUgzMnYwYnpSVEpYSVlISzlsUXY0TENtMk9KWmN4RWI5eGpUcXJlN0l1VzFrSF9tdldIWU9nRlVMYjEtUFprdVp1c0FKb19uYksyZ1Njb0VlWlN5VXozMmxPMmN1d3RIMWhxUlJKeGhhVWlmdmtuVF9LWFNzSjI1V0JsSDNqM29FQXhmNlRVWklwSllzb2xkZkx4cmxKWVIwOWItQklFNWlvVFRBVDVxNnRXM0pUUkVCVzZwR0dfNmdxbw?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Todas las noticias y actualidad sobre Salud",
     "source": "RTVE.es",
@@ -5021,13 +5077,6 @@
     "source": "RTVE.es",
     "date": "2026-12-17T05:05:59.000Z",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EMFNab2ZfS3JHQm9zVmlneXU0MVlFSlVjbnhBck5MZXBlRk4zZVJ6RlRFU3hnU2EtckhNMDE4LWZJNGkwMlJhbGROU0FLQ2VuZ1JqVUxsajRycUl3a3pOdWNIRjQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Sanidad observa un escape inmunitario parcial en personas con solo una dosis inoculada",
-    "source": "RTVE.es",
-    "date": "2026-12-17T00:37:41.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ycFNXNzNtVzREU0NpZEZwd2xpdXliamlMRkxsNXBydHdMXzJ2RzFqMmJtMV95M1dxMjhXVExDSUU3a0h0aEp5Z2YzUHVCamFmM0NtQlZKcm5XMmMwZWt6WVMtbnA?oc=5"
    }
   ],
   "efe": [
@@ -5227,6 +5276,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Alemania, a la desesperada: elimina trabas a la homologación de médicos extracomunitarios",
+   "source": "Redacción Médica",
+   "date": "2026-12-19T09:02:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONE9oSGp4RnF6Ny10TU1JTVpmeVNDanMyM3dpMkRWbnhWWDI0elhvRmg4ZEhleElSTHNyYzg3eERXcG9DYXFNUzFkZjlqbmVzNmJ2VlQzMHVqai01MUtTdndKV20tbzNjQ0FZSXlVUy1LbUswbTRwRVVtVDltNGdFNnltRTBUNUhUN0p0QTRkdHVadkdwa2VMS1hYWUdPOWE0cUVGX1FNREJaLVFsWUkyMjJJOHcyTTR4Z0NaaUR5bzRWREtvZkRiNi02UFRwSEZJbmVvQURGRVhtNEJXMEREOS04NlpFWkF3Q0RtcXV0ONIB9AFBVV95cUxPV2JsbGhMc0ZrT3FOc2JLcUtNdWx2ZnZzTTRYSnZpdEpFN1pOQ21LNEVYQ0FJUzUtN2Jadi16ajdqbXZST2tfQmlCR3VINXYycUd4Y01aVTFpclhpTEdLRDR1bi1uUDcwRmtNTEFZbDRadU5QelU2XzhaYjlZXzFfa3JEU2pMaHJOaE1TWTJBYmlOUWMyX0VvTnVDR3g0amlIa2poTGMzNDBtbHFBQzdZeHliM29aa0pqWnRMWFpaamFIb0JYMXJXM2NVQXFKa20wZDQ1TmlwNW5wM2xHNEl6UjFteWNwSWxrUURoNTN3WmNBMTgx?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "infección pulmonar Archives",
    "source": "Gaceta Médica",
    "date": "2026-12-18T19:07:45.000Z",
@@ -5314,14 +5371,6 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "noticia",
-   "title": "Los médicos andaluces reivindican ante la Consejería de Sanidad el reconocimiento profesional y retributivo",
-   "source": "Redacción Médica",
-   "date": "2026-12-18T13:36:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORHFWYU9xX1gxV3BvT3JleUQ5U1JuV2tqekZxVUpvSkFVdUY2OGo5T3NmVW5PODg0UjRSa0RoZ01uVjQyUDhHN1N5R0RweFdyc2otd05QYXdUeHhvUjRDNDcwSElyX3pQcWhGNkE4VUNlM0dzVGF3LTI0TkJQTTFCNXVSRGl0Tm54M3lzSWVjanZKS2FPNWRlOXlqakpBaVNvbFc4b214eEswbTNkZWNnTnJmbXVaM1BIOE9RWVIwaDlSSjAtdk1JQlVyYjlZcWhlRERKQ1RvaWNDVlU2Y280U2FRYkRxRWUxQ1VIZkZmSUdzZTFBR2NHblgzeDZsTHU2NVctaWF6dkhzWm1MenfSAZMCQVVfeXFMTkxGaE9YU1BBRWktNWItSWFuNzVobmdJc2JkcWpKSGV4OXNwM3F3VkhyM1pDdkhsdUltb2c5UmJ5VExIUmtMcU84RF8yWDNJNG1NS0YzdENtQzhVNTl5SWxDS0pwME1XY056Uy1mSmFMSGN1ak5FR2dCWm05dXRkRnozeWYySHZIckZmeTBVNFVjMEUyM2dNeUpGSnd0V191MDV4WkVoeUt1Q0lZVzhrQnpWNGJfVnVnQ1QySlUyaE5WVmVwSE9fUVdpU21PVEU3NkxMVm8zeGxwYzF4VzBtVGxob0xRVDZoS1g0T1o3ODR4WTdJQzVScnhzd3dBLXFNU0JXby1YTGFNd3AyZFhUR0VXRmM?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "Madrid aprueba sus Presupuestos para 2027 con 1.169 millones de euros adicionales para Sanidad",
    "source": "Gaceta Médica",
@@ -5376,6 +5425,14 @@
    "date": "2026-12-18T09:09:07.000Z",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdzFCeEtUMjVGbHFOVEQ1YUR0N0RiRzNqa2lBa3JBR3RsQXF5bFRYTVdIM0tWMVVZcFpxZTZrZktBcHNwVGlmSUV6ZF9wVjBHNXdpQ3NDQ1NfUEM0OHIxSWdHeTg5YlY1NjBOU28ySlVPeWF4OGdZM0Y5em13b0JMYnRnc2I0X01FdkhZdVA3MmlIMTNxLVl1ZjBORFRHd0pTZ0UwNE9ETGdxRjdZMTEwa2dkNWdCd2x5d0dj?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Las CC.AA. aceleran sus OPE sanitarias para reforzar las plantillas de cara a 2027",
+   "source": "ConSalud",
+   "date": "2026-12-18T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUhMVzlzbjJLNnBHbkpJYlJOckgzc29RUkF1TWttVkcwX0QzV1JrOVhYWU8tWDYwRUpzWTU5Z2F4TjR3Nm96WlZJb0ZHNGdfVHA3TDZnNHlKUEFlZU1Ba0h5RUZkYV9MR0dfTUczR2toMVUtVmpWcW1lSW1SaWRIekxXZTNoQW9QemF1RWp6cXBBdmxHLVVXLUR2aEZzZTdvUF9UbThxcUp0V3lHS0VSS19XRFVGUUJLb19Lbl9Fc3gtTVdybFpEbGFXc1VYU1JXVjJv?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5456,14 +5513,6 @@
    "date": "2026-12-17T11:21:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fMEdQeTl0MkhaTVQwMEZxc19IMUQ4SHl4aXJ4UkFNWmJwTTZaTzM0UndfME9JY1BReVZ6RW9TWXNYaEE2QWp6TXZURHU5b0xGVXAxWUxPOG9ZdURPZUhtS1NJN21pc3hDZWk2ck9WMlljMVpZVXNkRlo5dlpHQQ?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La inteligencia artificial podría anticipar los dolores de cabeza hasta 24 horas antes de que aparezcan",
-   "source": "ConSalud",
-   "date": "2026-12-17T10:49:56.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdDhqRGc3UnVIQ1haVkZObU1Xb0thdjlEQlhxdkNkLU13RXNMR0VZdzg2bGFuQV9kdXJRS0hTQk4zMThMRUhuamo5M2F1dTI5dGt2YktIc0dIVXB2ZkUyajBySVduXzcwNnNiOFNVNll4SDluN2tEX2xyVHphZnFQZnp1TmozdGwxci1nSEljMHR5WERCQnFGaUNDZEJESWNaM3psRHF4QXlhbTE1UkpjbnZFQm9IaGFqRVZ3N3dzbHR1TElhSlE4UmRUaFE2ZTViLUV3bjFYaHhtZw?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
