@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:45:22.600Z",
+ "generated": "2026-12-19T06:33:51.202Z",
  "since": "2026-12-12",
  "until": "2026-12-19",
  "sedes": {
@@ -2643,6 +2643,13 @@
   ],
   "pharmamar": [
    {
+    "kind": "noticia",
+    "title": "Alemania reconoce el beneficio clínico de Zepzelca de PharmaMar tras el revés en Francia",
+    "source": "El Economista",
+    "date": "2026-12-19T05:00:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMW1CQm1mSDFMQWdJYlRaRlhNY2t5cllZZkVlWmRFNXRhMDZxcmJ6LUFnSW1VZmZveTR1TVMtaDhKc2FHbms2SWZXbl9rTWVvRlRzajREM05oUGw3cENPaDM1Rm12eUh4aGRyYXpIS1d3QWc0STFhTGtNdUVxbGNzTXpjcXVEUkEwSDdTVkVrU1hSUUVjVF9TblpxNWxTNDlGamRJa1p3OV9wdHBxX2pMYXE3U3l6Z0daQm9XMHJwQnlnZ25SVjQ0X0k3cGNyQ0VFSHBpakhfNy1HTjZuaHfSAd4BQVVfeXFMUDFtQkJtZkgxTEFnSWJUWkZYTWNreXJZWWZFZVpkRTV0YTA2cXJiei1BZ0ltVWZmb3k0dU1TLWg4SnNhR25rNklmV25fa01lb0ZUc2o0RDNOaFBsN3BDT2gzNUZtdnlIeGhkcmF6SEtXd0FnNEkxYUxrTXVFcWxjc016Y3F1RFJBMEg3U1ZFa1NYUlFFY1RfU25acTVsUzQ5RmpkSWtadzlfcHRwcV9qTGFxN1N5emdHWkJvVzBycEJ5Z2duUlY0NF9JN3BjckNFRUhwaWpIXzctR042bmh3?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "PharmaMar pone en marcha UNIQO, una red con IA para analizar datos clínicos de once tipos de tumor",
     "source": "Revista Pharma Market",
@@ -3300,7 +3307,7 @@
     "kind": "noticia",
     "title": "Una herencia de 400.000 euros permitirá al CSIC investigar nuevas vías contra el cáncer",
     "source": "Telemadrid",
-    "date": "2026-12-02T08:20:00.000Z",
+    "date": "2026-12-02T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2tpTXBEUGJDbEZ5cFl4QWNxcU9XUXdIeld1WHNXUmZ4SkdLS0RKcTVWaTZuZE5BRTd0OERRdk9DY3RWSnhNTGVxZWxvbkNxYXlUSWI3QnpSQXF1TkFfOWpfa1ZTWERlTWFUQmdrRmpybFJVOS01emh3UlBlUk55YkIyMmtaX0lhOHkzWnhZYnNKWlBBbHfSAZsBQVVfeXFMTzM0dGdtZkxuMExuM2EyS1RaY016by1RWUxxZ1h1aldHZUhIRHJfTE1ZV2syR3VwTS10VFVIUlBwWEFoMzRXajdEaXdremlmUDk3YkplOUIwUDMzdVF4d3ZXTXBCekZLVU55cnBxRHNiU2RFbm1VOXNIcHlhTTZYSmtRR0JxT2o0QzJmZ2pSRmFxdGRnRmJCWjFDWVE?oc=5"
    },
    {
@@ -3633,13 +3640,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3672,6 +3672,13 @@
     "source": "MiraCorredor",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
    }
   ],
   "aemps": [
@@ -4612,6 +4619,13 @@
   "elpais": [
    {
     "kind": "noticia",
+    "title": "Antonis Antoniou, epidemiólogo: “La pregunta fundamental es si la gente quiere conocer su riesgo de cáncer”",
+    "source": "EL PAÍS",
+    "date": "2026-12-19T04:30:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmVQcm9ubnZkbVFIMEMtWlZBZ1JzaTBtRVFDdXl1ODRyTkZidjNvSVJOS1F6YmJfc3d2aXFycDJ3LWRJQllVZUk0Y2s0X3RtYjhQZm9XZlJkZ0lCZ2cwX2d5b0l2RmZDWWtScktLSWNNcnA4S0NWOGJ0OWRHRllBdnItUjB3bnRnTjMzNHM0eEFJQUt6NWNKWjRtc0hFZnNyRUJxWE5RX093bjV5dXdkLXRSTjZqeFFieVFGQXNONGxYSGY0SDFIV1hJSGphc0VkMEY2RC0zb1FGX0lEVEZF0gHzAUFVX3lxTE5xZVFnRGJqTWtfM3VRU1NXbWloN09KXzlRNDZad2I4U25adW42ZExPOWJCVXgtbUl4ZDFzZk9LSVdiRTRaZ1pvWmF1Z3hfY1VEb25laGZJNy1HTEVMMHhIaUhRbS1RdmcwMXVWZEx2MnlVY3J0TnZaZ2llLVY5c0lxaVBpdXItdXdaSk5nenM1dC1NWlVUTFFjTlNtV3VGcUt6NEgwekhhQWx2YkFwbzd6WUJzNXZoQTJkTXZ1c1hDTU5RQlY4YlEtbExCQW16MzJaTWhYb3RiTjNqckZFSFozalByb1gxVU1Hd1pQRXp4Z0FFZw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La cena de empresa es un termómetro de la salud laboral: si hay poca asistencia saltan las alarmas",
     "source": "EL PAÍS",
     "date": "2026-12-19T04:30:00.000Z",
@@ -4714,13 +4728,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-17T08:44:51.000Z",
     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSGF0VE43VUE4RnVJdFdUcmJCYTJMWDJ0d010RjhraXlrM1I2OEtJb2RVc0tUUWFEellXVjU0ejZYdVpsQjRITkt5Q0RHakNaVjR5V3BXamQ2WXd3bldDTW5zSkZPUnhLTkQ0aW5UWXduTXVWd0Y5a3lvVWo4Nm03NGRpWUhEbF9SQTJnQTlha0FRYWhXZEtsSkVEU0FHTHFiMl9wR1Y3VFU3WWxUSm1yVTQ3UmhTLVc5MnkyU2dwT2R0cVIzZFBwLVJqZHRPQ29acEp4cnZFVkFDeTlfZm5RLTZHR1BsX01WM3c1bEVNMHE0eXVQRl80M0RicnpRakZG0gGUAkFVX3lxTE1yQjloYmRYd0hBaUZvdVd2VVYzeHkyN3BXbGFXSTBWTnB5NE1zS25nMDU0RGtJWkxmM0t3N3VVbERqck9YVjFLbXhtSjFTZy1GTm8zU0ZmalRKNmtBbXBiVXVKRDFncThBdDFTVkhMSUVnY1JKTHlWYXZ3RXFJRDBjNjJlOVZxeFZ6aU1GeEtMVkVsUDZrLW5veUJHclhLcmwwN3NBcGN4TDRQNnphV1NhVnJBNE9ma3BxdUs5amNHeFYtQVVKWlVmMGNOM0dWa01reFVWdWNybTdMX0tSX2VYREpXalZtWklrb1loa3NHNXBUOGRDVm96SnVkZUNiakNLUVlyV25XVjdrd2ZITVBfN2RNdg?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Qué puede detectar (y qué no) el test de sangre del cáncer que avala Estados Unidos",
-    "source": "EL PAÍS",
-    "date": "2026-12-17T05:55:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5"
    }
   ],
   "elmundo": [
@@ -5345,6 +5352,14 @@
   },
   {
    "kind": "innovacion",
+   "title": "Más de 22.000 dosis de fármacos, criptomonedas y un caimán: así cae una red que distribuía droga y medicamentos en lockers",
+   "source": "ConSalud",
+   "date": "2026-12-18T11:44:30.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS0trT3hBLUg3ZE9pZ0NfcWJzNk5GN3BBZVFaNF91V1ZfQVl5Q1ZoSzMzWlVNaDExSE9TU3BYcUJ1M0dJMDBuZy13YWVGRDNHdk9yRTMyYWxlMVdXcl83TjVOUVBEUUs2RUZGc1FfMzNnNERDMURKRDhLQ2xjbGxPbUt5cmxhMlNzT3VDTzBHbEhiRzYwYnFXUFo1WnFKdWEweFRPQWpBZm15c2VabVBBWXFxeVo0cUJFWTU3am1xZXdQd1Bfb1ZXNUdQdzFRY2l2MlpTd1Bfb2xPNXd6UV9zV2lXamp0Qzg3WVVBVE45Yw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
    "title": "Investigadores españoles identifican un posible nuevo abordaje neuroprotector contra el glaucoma",
    "source": "ConSalud",
    "date": "2026-12-18T11:43:57.000Z",
@@ -5470,14 +5485,6 @@
    "date": "2026-12-17T10:05:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU5xZGMyNXhjcnJqWVRja0F4Z3pWbkg0MjB1QjNvOFFuYTlacnVnVkJDbHVvRU04VlJBRzhPa3ZUbmJOU2Y4VU9MaGpRbkVKdnpNeUlqTGV0ZTNxamZRd2Roc2tsNW1JdHdQbEVfLWhuU0Jra1F4dWlyZ2x6M1ROdEpKb3F4TWtOX2FVVnpR?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "UMYF pide reunirse con Feijóo y Abascal para impulsar un ámbito de negociación y un estatuto propio para los médicos",
-   "source": "ConSalud",
-   "date": "2026-12-17T09:29:53.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU1hOQi1fR2V3OURNMlJoNEY5WF9uekdVLUc1TzBCU1QwOV9KZ2s4ZG9pd0hjWlJoUEpuRTlDZnJOTUNHOV9mUFNtMmpsUS1IVkplR25BR1Q4YWU5YkgxSnRQdGdRdTlncWlpWUxkb3FJUDAya0dwV2VUMnM1VENIX3ZCZkNyQkpldEFTTmM4TnB5ZThmVDlmYkljVXA3V1VzbHhjazM0VHZ3SVRGY3k2MUg4N1g0WlpQWGVnNDJDR29xLWJaejZ4dWhVYk8zUjlPNklleDlzbllOS2ZYcHJBd1NQNE00ZGdQWUdtYlpvU2I?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
