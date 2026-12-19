@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:56:56.525Z",
+ "generated": "2026-12-19T18:45:51.750Z",
  "since": "2026-12-12",
  "until": "2026-12-19",
  "sedes": {
@@ -576,6 +576,13 @@
   "fjd": [
    {
     "kind": "noticia",
+    "title": "Fundación Jiménez Díaz renueva la acreditación Joint Commission International y consolida su excelencia en seguridad del paciente",
+    "source": "InfoNegocios Madrid",
+    "date": "2026-12-19T17:18:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORllVWUd6WFRxcGs1UUxBOWZGcVdBbmw2T0otWDF3b2gyNGZtQW8tUHVEYW9ycHJNNVVSUmkxTXVPRjAzdXZaMkQxa3c4OW1VZnE4VWxja1I3R3RsR3pjb056LWc3dE5fQ2hyNTI1WWZBdzM4RHhpV09wUTNQM21XNnBRNExmNW1HQVoxRGdEcVh1d3BrMGpqNmR3ZVp0anJQUkRjUlBYMGtKdHdydUpuQzkzLVFKX3lDUC1mSE9GQ0lGT3FPdFVLRUZJU2pZV1J6Q0hGQTFXX2RLTEtWWk9XekdGYThjRHc3Q1piZTFlallKWE52ejNoNXpaLXJLQjE5bVE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital Universitario Fundación Jiménez Díaz participa en un proyecto europeo para mejorar la atención nutricional de pacientes mayores con cáncer",
     "source": "Diario de Sevilla",
     "date": "2026-12-18T12:31:51.000Z",
@@ -678,13 +685,6 @@
     "source": "ClinicalTrials.gov · NCT07962188 · recruiting",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT07962188"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Azacytidine, Venetoclax Plus Minus Quizartinib for First Line Older/Unfit AML Patients (VENP-A-QUI)",
-    "source": "ClinicalTrials.gov · NCT07478991 · recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT07478991"
    }
   ],
   "phierro": [
@@ -4917,6 +4917,13 @@
    },
    {
     "kind": "noticia",
+    "title": "salud, últimas noticias - ABC - Página 976",
+    "source": "ABC",
+    "date": "2026-12-18T17:40:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Jb0VrV1JfT3J4OUR6d1FZTWk1TXBHWmJJa2VNaVB1NDlWaENoNURsaFh1TzV2ZXk5SVBXTkZjQUZsekdsdTNTcTBJcmJ0NzMwR25DMEpSQWluQUVBcEE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 975",
     "source": "ABC",
     "date": "2026-12-18T17:14:16.000Z",
@@ -4991,13 +4998,6 @@
     "source": "ABC",
     "date": "2026-12-18T08:26:06.000Z",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02a2lvdUdsVmdKRFVfQXVYeG9Dd0dSVmZEQlhCOFFmVG1rMUxRVGpvOTRTeXV2NlZtZHpZZzcwQjE3VUJBT0E3VXVYTkt3aXNSRnF2NktvSlY2Z1loVWc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 970",
-    "source": "ABC",
-    "date": "2026-12-18T08:07:03.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GZ3p2YWRVVHhMeThCV0JIcUdHd1UwdHBkb1JVUC1wdWh2QnBZNDVjMkJZMS1qSXZDR0xOd2VmY1ZqSXhWTmE5ZmtEdVgzWjg1X1h0N1hXS0luV0szVnc?oc=5"
    }
   ],
   "rtve": [
@@ -5310,11 +5310,19 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "El \"tiempo de las máquinas\" hace vulnerable a una sanidad pública a merced de los hackers: \"Tenemos que acelerar la contratación\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-19T17:07:57.000Z",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQOEptckdjT25ibWxLa0J0REVWUEEweGVwc1hVQzdneUNVQjcxRm13bi1oYTFpakdlQkl1QzNjOFRvM01OSTVfeGgwbHZGR0t2bGxxUHRBLUdBLUhtN1hWWVoyTlBqQmxpN1U3VmNKS1NoQ19VSmFIV0pnZUVlM0J3US1UT0dxaXRNcklJYzBrQTVHQkdGUy1iNnZ6MFZtdlJqR010cmswMWxkdlY0QWdKY0VCdks4YW91M01JWHZQM245WHpaT2xOZzdqTWYta3cxSlVIWExXMHBwZkRFNHNxemkzbjJTclZua3ZuNjd0ZVpXYVlPUm9XQ2dPWmhwLWcwTk5UNVY2cEtrbmw3MnVsdmswc3BTWHJJckk1VmwyUU9iMHphY1HSAasCQVVfeXFMUGJwTWstWE1RNFFVRzVGVzZWUUs2V0VDUmtyU2txaGlDb3lkQnQtbThybTU1THZSWmR4OWF5b09YSGRVN0dPZ1JEMTdvandtZGRyV2lOakg0ZXBvaXJJOFZ4RjZ3c1hLRUJpQ2NzaHY4T192Y3EwSU00Rm5vcjNYNGlHYnVraHNyTWhCRGc0YXVJYjRGODdESXBsdTNuTUh5QXJhemdmTUM5RHVobk94VnpsWGk1SnNrdnJfYjRQTkhOVTN6LWFxYUpwYmNNMTZhcjFoYWpJVnZUV0pUQVpXNy14N2NCYVZ5NVFzbU1haUh6ZVJfekozekN4MnFVMEJyMVVPcGRSdG9VME9rZW1paU9LTkVyQzNlemJBeGJPTE9yMm9BX2RyT1NSU1E?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "Europa abrirá en enero de 2027 una nueva vía veterinaria con su primera vacuna terapéutica",
    "source": "Redacción Médica",
    "date": "2026-12-19T15:24:42.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTXdRZURVcFNvSERXbFZOWHdUNElQTTFHQjBZN0Q3cktwY0NYV1JBaTdybk5QbW5McTRCdFJ5NWNiVTUxdHVJQ3p5QzBuMEh1X2t2TU5PYzZjU1VHU3ItcV9HQWRGOW5fTjB0UUl4YjR2Nm5SblBrdDlCbERuRkNyYVEwWXhwYWVFSy03cE1keHU0bF9TVzJzeWdYTm41Y1NsRlBzeEFmNjhIbTh0YjRfN0tWOGRmRjd2NUgzSWpGSm11MTFYSE80WVZjaGMwTWtaTFduSnJKWG44N0EwX1l0dDNuU2NCRmFsakczRG5NM01sdEdZVmc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTXdRZURVcFNvSERXbFZOWHdUNElQTTFHQjBZN0Q3cktwY0NYV1JBaTdybk5QbW5McTRCdFJ5NWNiVTUxdHVJQ3p5QzBuMEh1X2t2TU5PYzZjU1VHU3ItcV9HQWRGOW5fTjB0UUl4YjR2Nm5SblBrdDlCbERuRkNyYVEwWXhwYWVFSy03cE1keHU0bF9TVzJzeWdYTm41Y1NsRlBzeEFmNjhIbTh0YjRfN0tWOGRmRjd2NUgzSWpGSm11MTFYSE80WVZjaGMwTWtaTFduSnJKWG44N0EwX1l0dDNuU2NCRmFsakczRG5NM01sdEdZVmfSAfsBQVVfeXFMTUYwa21XWWNuQ1ZMYnNrc2w0ZkpGVVE4UzVTVXNuWmVHZ0I3a1E2b2padjBoQ1NKOHlSLUJUXzFsNHI4YkV2WFFnaUtFNFZlLVpNTDdRSFROWlBoY01taTlwbmx2MFl0YnJsNlJLZlZQTGQ1Y3d0MVdVa3A0UlRQTXpRZU1vNHpYbWJuUEU1U1BIbE0wSEVwajJ5dFp4eFgxZ1ZCbVhOWWU4QjQxY2RJYWlyaXp3RENDQVZRc2FKRkIzZlUzMlFFb1lzc1ZadFVBMEtPbUs0U095TVhYTDVXUW9nMzN3X1JQOVNNWWlNWTY3MEoxbXJzSy1haWs?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5383,11 +5391,19 @@
   },
   {
    "kind": "noticia",
-   "title": "Alemania, a la desesperada: elimina trabas a la homologación de médicos extracomunitarios",
-   "source": "Redacción Médica",
-   "date": "2026-12-19T09:02:34.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONE9oSGp4RnF6Ny10TU1JTVpmeVNDanMyM3dpMkRWbnhWWDI0elhvRmg4ZEhleElSTHNyYzg3eERXcG9DYXFNUzFkZjlqbmVzNmJ2VlQzMHVqai01MUtTdndKV20tbzNjQ0FZSXlVUy1LbUswbTRwRVVtVDltNGdFNnltRTBUNUhUN0p0QTRkdHVadkdwa2VMS1hYWUdPOWE0cUVGX1FNREJaLVFsWUkyMjJJOHcyTTR4Z0NaaUR5bzRWREtvZkRiNi02UFRwSEZJbmVvQURGRVhtNEJXMEREOS04NlpFWkF3Q0RtcXV0ONIB9AFBVV95cUxPV2JsbGhMc0ZrT3FOc2JLcUtNdWx2ZnZzTTRYSnZpdEpFN1pOQ21LNEVYQ0FJUzUtN2Jadi16ajdqbXZST2tfQmlCR3VINXYycUd4Y01aVTFpclhpTEdLRDR1bi1uUDcwRmtNTEFZbDRadU5QelU2XzhaYjlZXzFfa3JEU2pMaHJOaE1TWTJBYmlOUWMyX0VvTnVDR3g0amlIa2poTGMzNDBtbHFBQzdZeHliM29aa0pqWnRMWFpaamFIb0JYMXJXM2NVQXFKa20wZDQ1TmlwNW5wM2xHNEl6UjFteWNwSWxrUURoNTN3WmNBMTgx?oc=5",
-   "outlet": "Redacción Médica"
+   "title": "«Tras un ictus, es el tratamiento el que se adapta al tipo de paciente y lesión y no al revés»",
+   "source": "iSanidad",
+   "date": "2026-12-18T19:09:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUxELU9oYXFpbW0ydmVRaWxtdzRyaEZPRUFqMkVHNzF3TTN5TElCYzRUNHZLR3ZPOURPaUtSdlMtY0ZGWXNNSWxvZXZ5bEs3WHdPUXUycF93dzJSWWVuTjkxUkltZ0xvYlAwOWlrbnI2V0ZTT09sdnNpZXJ5R3BkN0x2SmN6eXJXc1N5QVNSS081bEVDRTF3OS1wMW45S1NnN1o1QXh1WlpHU0xCOW9oSEgtX3g3bXJaV0R6bQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "«La soledad es uno de los grandes enemigos de la recuperación de una adicción»",
+   "source": "iSanidad",
+   "date": "2026-12-18T19:09:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDZpMzdYU3QtVDcyQ0dDdnVnN1ZxQXlyazh4Sm16V1F0d2RRUkVlTmc3SVNmbVR5My0yYVpvZVczZG5LWDlQcGpWa2xseUc5eFNYdFdZT25qY19sNTkxRWtTbnZYVUVqWVFENGxOYzRhS0F5QWpJTzAwSGJJdzJpQzQyWng4enRpcVpVbVZvVGJUXzJFNUtJaFpIb1h1Uk5pVWhUTjBTVmc?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5531,22 +5547,6 @@
    "source": "iSanidad",
    "date": "2026-12-17T19:35:23.000Z",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoVE5pUFdCb0dPVUU1akhtSjg5S29IVDdzeGFVMkdSZk04a2RSVE5zUWNxMjNkVmw5Z00zcEd3QThDM0kxTDV5N2VHLXI0WFBuUkNVZnB0TE1iUEdlQ19FQ1FSRmlyNTUyRURWUEZOOElOdVk?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Actualidad para la innovación farmacéutica",
-   "source": "iSanidad",
-   "date": "2026-12-17T19:35:22.000Z",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdGhyenhHNEtZaExWbE4zRm1kZ1VyU202SHhaZldWYUNPT0hnWTFnTTJoNGhrRm1ycktxUnlzYkl2LXpUWEs0TXJEdEhKZS0xWDhmR05DUkJhZmlPZVpYU1JLbG5SS20tUGg3ZDRHeFlYV3p1elRBRkpWM1F3Sk0?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Noticias breves. 17 de diciembre de 2029",
-   "source": "iSanidad",
-   "date": "2026-12-17T18:17:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPVm9QTW5oeXZBalN6ZVFfWHRXaXNDdUVNOXhoWXZvaUdTaUhObGQxeWIwWUpaUHRiZ21pbVJndW9kRWdBb01PbE1IVWRSc01XenFvYzdaOFdobHFJeFVSOXptTW9VRFV5c2xzVHUyeGVwcnpvelpz?oc=5",
    "outlet": "iSanidad"
   }
  ]
