@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:41:20.310Z",
+ "generated": "2026-12-19T15:11:18.108Z",
  "since": "2026-12-12",
  "until": "2026-12-19",
  "sedes": {
@@ -24,6 +24,13 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-12-17T14:47:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOW5zNEUxV3o3S1p5bEYxdWEyeXg0THNLVFNxcXJDQ1NnREFkQzdOZzFiMU5PdERoZDJPdkloNkVPTWI0Rm9HOUptM1NfX3p0aU9KSHJ3ZFpMX3RwVXJ0U1BKUi1IRzFtTnhfX2NHeTRFSVdhR3Z6d2ZvQUdEWkQ4OQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "\"Nos despedimos de ella porque pensábamos que se moría\": la bebé española salvada gracias a unos diminutos pulmones de una donante",
+    "source": "BBC",
+    "date": "2026-12-17T10:43:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tNkFJcXNVZXJ2U1lHQThoblRNX0xaSjFjNFRQTnRNck53aC1hNWpYMzBCdjdUcmxvZFdrcXlWaENKMWIzRE9KbG9qSENBWUlzRzIxX0s1cGc4UjBFaGRmOW130gFiQVVfeXFMTW02QUlxc1VlcnZTWUdBOGhuVE1fTFpKMWM0VFBOdE1yTndoLWE1algzMEJ2N1RybG9kV2txeVZoQ0oxYjNET0psb2pIQ0FZSXNHMjFfSzVwZzhSMEVoZGY5bXc?oc=5"
    },
    {
     "kind": "publicacion",
@@ -108,13 +115,6 @@
     "source": "Rheumatology (Oxford)",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1093/rheumatology/keag698"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Time to Recurrent Iron Deficiency After Documented Repletion: A Candidate Outcome in von Willebrand Disease.",
-    "source": "Haemophilia",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/hae.70467"
    }
   ],
   "doce": [
@@ -4548,7 +4548,7 @@
    {
     "kind": "noticia",
     "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
-    "source": "Universidad de Alcalá (UAH)",
+    "source": "Portal de Comunicación UAH",
     "date": "2026-12-17T12:30:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOFpQUERkVUZxNjZfem1aampfcWhHdExDSmxXUFhJcnRtQ0pxVG9EbGdINXlPVzBWTlNXbE1PV09hQ2N6ZzZtMHFqaEJjUkcySi1BUWhQUGx3UVl0LVNkVjJyRW1YNUt2aFlBQWxMZ0dVX0hRNHViSk5DSWdlLTk3S3E2M3Zmb25qR0R4dGtwYkxURGhkazdoR1pMbGJPWV9LWWE1R0JCUzRVejVjTmNUQ3h0YmNsQ01iNmhOTUNIR3d1dkNHNWNwaTdKZWFmTFEtd0hTMVI1T1d5RUdhbmNIQlRERVhsSzhGUWNoSVpDNUVMUHlUUUJydXlBdDJHUUVIY1lPbkwzdk4?oc=5"
    },
@@ -5320,14 +5320,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión",
-   "source": "Redacción Médica",
-   "date": "2026-12-19T11:43:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Madrid destinará cerca de 42 millones de euros al mantenimiento de equipos de electromedicina y a la compra de ropa hospitalaria",
    "source": "Redacción Médica",
    "date": "2026-12-19T11:21:53.000Z",
@@ -5396,6 +5388,14 @@
    "source": "Redacción Médica",
    "date": "2026-12-18T17:01:16.000Z",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZjJtTkUzT1pERW9JTFlsOE85OWhlQ2h0bXphTFdpQWJIOVA2QVVEU1U1aUYxcWh0enE4VzZuLUlhY3M5dWZNSUpUeWt2Q3ZBY2MyUHNMOTR0aTFnWUh4aUNQeXI4aWU2YTBXX2ZpTzhjdDlmTHFCc2RfV1FlWTBJOWYzNHFmODRUY3RRcm44XzRLdGRhQmtuYVk4U2I3Zmx2SG9GQ3NjbTMtNEltaEJsTTE1VmtIcG1LVHVEMVZ5bXNyOHBmMkF4SUdDV19FOGhiaFc1RkRudXJSLWF4bWV4Qm4tLU9JTER3LU4zUGVPMXVRLVhOR1NnS3JhOVdVM0d5RnhGRNIBigJBVV95cUxQclFyOFNsd251VFJMemF5VUxLa1VsSlp2cHFqcHNKS29vZ19RWVVXOXpaaUo0YWg1Skc5dFBicS1rQ0RiblZUM25NcS1aWmZCZUNIX3AwMDZiYnB0NUw3WlVVSTc4NU5QWW5NNzB0TGJ5czlfaGZOQ0xtYTliZlFicXFXZ2s2S3FlMGUyWE9PMTB5eXNheGtRbXVuRzJ0ak56MzB1OTF6VEhkcUkxZkdWUzZlSy1QSUNjbnR5cmRTVlQ2S3YzMkZWeFBhMU1kdjNwaUt4RjdyUU1nUzJIallOOVUyT09OYXNFTDZuNFFyb2tyMGEzcEphazM4bUhlM1ptbXZldXljNThqUQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Nature: la IA puede descubrir dónde mirar, pero el científico decide qué prueba valida mejor el resultado",
+   "source": "Redacción Médica",
+   "date": "2026-12-18T16:10:42.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZ0gwVTRMT2hmblVaSkR6Ml9haGw0alFxUjNNaVdMMHZpTzBXTU5xcmx6U1M1OVpVOThCRHRLaFJObk8tWG5UdnIzcjhNUVNkdDRwcmZYYkhTT25JdXRPNTdaSmRJVzFpaTcycUthRi01ckIxbXZuc205SXVpQkZDN1lMY2E1OGVTREg3LUJnLTRJN29OSml3S0JNMjRVY2ZXWXJwS0tTV282SVNfWHlwZm9zN3Q5dHcwN2FKX3RPRFNwRGpBNmJ3Qm9mbjZxYjFIdHpCSksybHMySFNvUVRSdlJOM0NIRUdCU1FxMUM3WDhtV2ZsLTdOc0dmVDFFTURkS1lIc3lFTVdTWjhObktJ0gGUAkFVX3lxTFBWRjY0RzFsbnBoYkF0YVBhQ096TldJUE55akJuY0hEY3EtWDN0bkEydkFxUy1pb25iam9sZGVxOGdmMEpoSEtsYnAxSnF0eUVha05jZzZ0b3lmcTh6cDBGOFVlOE1VWkk0Y21yT2J5d25uc0NnYW9GSzVOV3BrVGVkeTJzdTFnY25wY0wzdU1TVGE1VjRLLUdBcjhVSFdVMFNjMVhxTmZmbldzTFFrYVV2bkcydU9vWTY3Um9sakEtYUhQa0JNdVd4R2k0X3hfcDgxWnRtblFwbzNYYTExZFZTcnhnNXZGQVFfb1dhYXQwQ1JRMzFRWWVTUlNod2RFbzJUMzdZSnlCWUV2eDJGMW0weFVjQg?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5536,11 +5536,11 @@
   },
   {
    "kind": "innovacion",
-   "title": "Proyecto UNIQO, IA para predecir la progresión tumoral, optimizar el diseño de ensayos clínicos y apoyar la toma de decisiones",
-   "source": "Gaceta Médica",
-   "date": "2026-12-17T15:33:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObE9PSUxFckR2SFJtSWpDUEZQMWF3bGZWREZ2MWJvTFR6Vk02bk9DR21pOUJvREg1TmYyV2tiMlBsRGNFbllmMl94ZXRJbXVINlZWZFpsRWpibTdaUU1fOVp0aTJMZktkanRIa3h0RDZOMGZZLU1BYjg2WjNxNHpxU3pUb1loLXFYUW41aG9VdHpLRE5sekFRQ3Z0MWJzQkFmR2tFcEJfYjRYdkxvVHdRYXR6OG9ZcFlPNzJCWmpEbjIwaHBrVG9QQQ?oc=5",
-   "outlet": "Gaceta Médica"
+   "title": "El Consejo General de Farmacéuticos aprueba sus presupuestos de 2027 con una apuesta por la estabilidad",
+   "source": "ConSalud",
+   "date": "2026-12-17T16:04:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeGhrcnhwV2dKV1JXUy0yX0Ztd1BiQTBPU252ZTFYSWJwTHRZTldlU2FORXY4UVdVZVRJdnVyQjZBWlpYaDJaX0U1dEtDdjQ0SFpQQmZQcjJNOUtKbUR4YU5uZmZlVTRYcHh1N1NnNlZJT3hPV1hSN3hnS3pLN1hsYWluaTUyQXgyQUJmdTF2ejFKNHBBc1pGWHo2RS01Y0EzdV9PZFNHZ3Jvd0JoWWdKNjNXTWdnTnh1eDJwTThHdVk?oc=5",
+   "outlet": "ConSalud"
   }
  ]
 }
