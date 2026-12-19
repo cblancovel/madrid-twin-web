@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:49:00.619Z",
+ "generated": "2026-12-19T23:37:39.505Z",
  "since": "2026-12-12",
  "until": "2026-12-19",
  "sedes": {
@@ -652,6 +652,13 @@
     "url": "https://doi.org/10.1093/joneph/aajag194"
    },
    {
+    "kind": "noticia",
+    "title": "El hospital Fundación Jiménez Díaz suspende operaciones no urgentes ante el repunte de gripe y covid",
+    "source": "Confidencial Digital",
+    "date": "2026-12-17T18:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdWNYVVpKSnV4RTFubzc1NWpyRl9oNGZHVTJBSERMYU1HdWMyRFlPejRxMTNDZ3pTaFlEQjUwSTFmREhfajZFaXlGc3UyTjVnR1loUU9lTmVzc3hsaUxuZmFhRHd1cUxBMTlfY3JybUpTSEVWaDFnMFRYQTBydkZxV29GdXVfRHpnN2xKSW1PR25fRFdaQW5VZUlmU0JWR2xDRm9DQ2p1YTlzcEN4NjZRSmNKRm1hNUpUU2RPZEp6U3Y1bTQwZHRVaF9CLWRaRXVwRG13LU5GOXBVNnB4X2JET2ZlcTJaZzDSAewBQVVfeXFMTTJzempsTHZ6TzVaMFFNT0FndkdHMldyVFgwMDdyTUQtaXI5VmR6X3BCdmE4YVppRlV4RmZBUkhjRWVsN3Z2WFJpNUtjbTdmdVNMRDlLQ2NVa2JzaElZQmVPZFdCRy1YZEEtd0w4elFwcDN0SXJNSElNalpadUpxYUZCQ3VrNWRhOTNuRFNsMWlIZ05FS1l0bHN6VjFoc2Vsc0VUek1uX0YycHNMeVFmWlFLd3E1TWRvZWs1UmRzdGhXdk1jdVFMVmdaSnBvcmMwdkFUcVMxYkUyOEtzNjllVGZfUmNDU21VN2NtUHk?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Oral Decitabine Plus Ivosidenib as First Line for Older/Unfit Adult AML Patients",
     "source": "ClinicalTrials.gov · NCT07507760 · recruiting",
@@ -678,13 +685,6 @@
     "source": "J ISAKOS",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.jisako.2026.101269"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Multiplex8+ Tumor Signatures in Early-Stage Triple-Negative or ER-Low/HER2-Negative Breast Cancer Treated With Neoadjuvant Therapy.",
-    "source": "ClinicalTrials.gov · NCT07962188 · recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT07962188"
    }
   ],
   "phierro": [
@@ -3682,13 +3682,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3714,6 +3707,13 @@
     "source": "Telemadrid",
     "date": "2026-10-05T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
+    "source": "MiraCorredor",
+    "date": "2026-09-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
    }
   ],
   "aemps": [
@@ -3832,6 +3832,13 @@
   ],
   "farmaindustria": [
    {
+    "kind": "noticia",
+    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
+    "source": "Revista Pharma Market",
+    "date": "2026-12-19T09:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Farmaindustria plantea reformular la compra pública de medicamentos para primar el valor",
     "source": "Diariofarma",
@@ -3900,13 +3907,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-15T11:16:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVV94dGZNaGIydkNnNUhCakxKMHJiZ2VUQ1hmaXZWeTlGY05ZY0pQQkUtbG0zS2VDa29kNFE5M3EzajNWUjVmNUVwQkxJQ2NPRUtWRXl3bkFETC1YMWxWWTEzZG1PbVg4VDE0VlFqUXE3alBaZDBMaVdfNlpFWFppNVJ2WUZxbTJRWlJGQjJhNXpJQkdnQTl5cnlFbEJ4dw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la Medicina de Precisión en España",
-    "source": "Redacción Médica",
-    "date": "2026-12-15T11:11:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTTEyV1JVYm5ucWZVWVpPRlkwbmlxcGVsSmVGbWMyNlBTZFdvdmhLZ1FWak1hYlJYV09BSDJDQV9obHV5WVh0djR2U1I4TUdnYW51VHBUS2cwM1hJcFV0OTJoUVpVbHl4Z1dscGczU04wQzBMNTd3TTMtbk15WmFrVy1pNi1SRnZNNHFqQnZsZUhJYVBaQ2xIZGVIT0xaSWRqeDBRZzVqNXVPN1FvWmpGX0t0SHlURjRYX2RnVVpCRGxDVEdWSkFibmxmVWNSTURoYTVFS205RmJOQVlSbnAtWU5NUmtrR2tVMG1xa2hyRFkxS18xQnQyWlBTQS1DcEhjZG5iWXhwTjNrb3k4b1pxNHhB0gGXAkFVX3lxTE1rR1JTZ0ZscWUtcHhhNGRQa0p4ck1BZ211MjBEWDJSc2hwb21BTEh3aDlzM292cVQtVE5pdFlJeUtmN01SbmRYWV9JNVpjU3RWSUpzd1NwclRZck9CZFBkRHFCREo1bWxOYm5fSnpYM2tUVnlxaWlDQlRvSktEcl9FY29uMkl4SHlMT1QtRmgxQ0pGR0JMR2pDQXJRX00xNnpPaWlaUGtVNHJodE5xNThUUk9aX0lxRklCRnRrTWdDcklPMkVnbFA3US0zeXk5VWlDVmx1ZFhBWTdXTmpJdTlIRjgwRkQ5dENDMTFIemZtdWxyRWtVel8tcklrVFktRlVjek11NFRKZ2dCYmtEX3IzczBGa2h0QQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5431,18 +5431,10 @@
   },
   {
    "kind": "noticia",
-   "title": "Cepa HUT-02 Archives",
+   "title": "Almería Archives",
    "source": "Gaceta Médica",
-   "date": "2026-12-18T19:07:35.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91cXM4WmN6bmF4YU9yTUNwbkluRHlWSlFaRXNLX05TWjRNQ1UxTzM2VmNLMXNEUmtQQ2Z6cXJhZnp6RUItcmZrZzdrQW9EZFF5WHRj?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Barbate Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-18T19:07:35.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iUnNOLUVKZEdtazRfSldaZHdVYXlkdkVnb0hhZGxnNEt3ZndqZ3dtRU9pS2xuUmlhY2hNZjF6T1N4TG5ZWExlNVEwVGNwQQ?oc=5",
+   "date": "2026-12-18T19:07:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CWFRhemJhN3h2RDdsLUdhWUNuNjNZU0ZyTVlQMnNsUk1HQkhVbzBJN1pIa1hVQkZDbWF4UkpkZmphYzI3bWhoZzhKWkZVZw?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -5523,6 +5515,14 @@
    "source": "Gaceta Médica",
    "date": "2026-12-18T11:37:29.000Z",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR2pCdFRZTEpFTFFIX3pfSFo0UE16RVU3UjZ1dGlySGpIeEtwZTVWUy0tWFI2Ym5IdWhJejZfVGZhOXJHdXMtSU9oR0hkRzZlSXJya1MtSGZSQlExbF9PVnkwcUp5UXNHQUJVcG55SEhRVGhhNnRXUmNSUVhpcmFrenhtU2JjTTVSYWt0NGU5Y2hHSk9HODdHSEJQNnhiUGpxcURHbUx2RmhTSVBvUUlOTFNNSWI?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Cepa HUT-02 Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-18T11:22:47.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91cXM4WmN6bmF4YU9yTUNwbkluRHlWSlFaRXNLX05TWjRNQ1UxTzM2VmNLMXNEUmtQQ2Z6cXJhZnp6RUItcmZrZzdrQW9EZFF5WHRj?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
