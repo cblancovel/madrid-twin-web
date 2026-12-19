@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:03:40.698Z",
+ "generated": "2026-12-19T13:52:24.663Z",
  "since": "2026-12-12",
  "until": "2026-12-19",
  "sedes": {
@@ -17,6 +17,13 @@
     "source": "ClinicalTrials.gov · NCT04658862 · active not recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT04658862"
+   },
+   {
+    "kind": "noticia",
+    "title": "Referencia europea en trasplante pediátrico",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-17T14:47:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOW5zNEUxV3o3S1p5bEYxdWEyeXg0THNLVFNxcXJDQ1NnREFkQzdOZzFiMU5PdERoZDJPdkloNkVPTWI0Rm9HOUptM1NfX3p0aU9KSHJ3ZFpMX3RwVXJ0U1BKUi1IRzFtTnhfX2NHeTRFSVdhR3Z6d2ZvQUdEWkQ4OQ?oc=5"
    },
    {
     "kind": "publicacion",
@@ -108,13 +115,6 @@
     "source": "Haemophilia",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1111/hae.70467"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    }
   ],
   "doce": [
@@ -1277,9 +1277,9 @@
    {
     "kind": "noticia",
     "title": "Presidenta Delcy Rodríguez lideró despliegue de salud en Caracas y otros estados desde el Hospital Pérez Carreño",
-    "source": "Radio Nacional de Venezuela - RNV",
-    "date": "2026-12-18T19:40:56.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONEFGa0o3MU9FaTdpRE5rMGZ2V00xN3NsZGZaMDVWWFc2NDVyUURVM0llRFdMVldfQUFtUGptc2N4VFMweWxZVVl6Ukd3SkZMZExoWUs2b2IxaXZpYjZxYnpYdnp1MmZvbFNjYk1Ua0hGR2FTdno0ckxtR2NEeDJhag?oc=5"
+    "source": "Ministerio del Poder Popular para la Cultura",
+    "date": "2026-12-19T01:58:07.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONUplRm9LVEpUNDRVRnIzRzRKNmZvTkY1X011UWVnNTJQc1AzSDJjSkFxTGRuWEpXMDIxcmYtSXQwaEs2S1JOS3ZjWGlhVGZaOTFiU1ZFMlotcEdHQzVqaVVURGl6b3ExMGo3em84ajlWckx4UWx2Zk1lazBNTDV1QVc2X2ZpcTNldlZ1R0NNZlFzUmxtaDFGaWZIRC1wRTBIYjNQSllkOUF6X2U1WUdKNVZxcDlvQjUwWXhMMzhON3ZFaGtWYWx1X1hsVk9qYzFORVY5SzZfb1JDblJiSUwxclZubGtMcTA?oc=5"
    },
    {
     "kind": "noticia",
@@ -2572,6 +2572,13 @@
    },
    {
     "kind": "noticia",
+    "title": "La farmacéutica Rovi nombra a Soraya Sáenz de Santamaría como nueva consejera para cubrir la vacante de Fátima Báñez",
+    "source": "Diario de Sevilla",
+    "date": "2026-12-16T18:42:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVN5MXh0WGd1TFlIS0NHMWJRQml3b25EM2c1ZmJaTWFfd0RLVWtpZjRET1RZR1B5TXlBNEtnOF9ZZVpJRlJuQ1dSOGU2RV9iTzhXeXljSTc4UUFZTmdFLW9qSFctNHBONzhaV1JxN2NURW05YXI4Tk9yZE54Ym5rU29XU25MTEhseGZZeFVyNmpVMFlQc0p4Q9IBngFBVV95cUxOdGpfV29SQTdfdExGYVQ3VndCV2xQY2xadFdFX1d0Z0JFc2J5ZFlla1BFQ09XRG5JeTlldTJxOW9BZW91bWpJNVFNd1cwNXR3RldTQVZGVWFGVGViRmZ0U3BwTzFIVDI5ckJ1Rkp4b3NUSWpzYk5RN3A1QnVBV0diUG0tYmlFZkJQNWFRSmdySHNfWmthMDBxTmFmcVVIUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Rovi nombra consejera a la ex vicepresidenta Soraya Sáenz de Santamaría para reemplazar a Fátima Báñez",
     "source": "El Mundo",
     "date": "2026-12-16T18:05:00.000Z",
@@ -2653,13 +2660,6 @@
     "source": "Valencia Plaza",
     "date": "2026-12-16T05:01:08.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV05TbGdSZkgzUzVMQ2s0bjJSeFM3THY3YzZJNGlpRFI3eExWMTUtWnBUTUVHZXlNR3dtc21zNk5MdjRmYzl0MmZMX3NUa3hLVEJkRFg5d3gtMGV5TUtMWE96RVE0aG4zRHBLMWJTXzNCc2RLU0NhNnQ0ZS1CakxJOENETWs5elVfS0NLRVhzSHBHY1N4QzRMRDBOVWJmRV96VG5WYTk1U29XZ1dqNG03WURTSkpXb3BBSnFicXdsNmRDSjhxMC1hU2VEaUctN0ZBZFk3NU8wdG1MdG43SEdVellNbVFOYlZjemFJTkVvSXlpdw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Boluda cumple un año sin autorización a su alianza con Marruecos: Sánchez lo deja en manos de Feijóo",
-    "source": "Valencia Plaza",
-    "date": "2026-12-16T05:01:08.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZEh6Mk5pTEtaLXRGVjU0S25vQlRXMXpLcXB2dlNHSWREdjdTeWRFMTlNZzZuMWNlenZXLWtONUZ4ZXdGWXJyaEhtUDlZVXJHWHhPZGxSQUlpOW1GMkhVUDQyeHNlMW1yNUVFQU1FYW8wQksxYnlRZ3I0ejZOd3k1VzEwakhXSUVKUy1sUTlpdjByeVotMlRsMmJHMlpVcDJOODJyT193dTBBUEVZVnpvaDVBLTlYVHM3VXU3X2JMS3FrYXBxMVd1dFlQQ3l5MjB3WXd4c2xRSkphaXZaTG80cmRFdw?oc=5"
    }
   ],
   "pharmamar": [
@@ -3781,6 +3781,13 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazg1NWxzOWJDVzhUYW41OUdiTzE4dWJ5eTNDcGNDZjZiQ29VcVZqeUFUQWJQMGNaaXBfLTY0WTdRRXVCZDNRR25YQ2ZNNDRrMkdBNDZyc01qRjlBSUxYaF9WbUdUUV9LNktmNGNaMmliTTNYT2h0VUx1MjhNeDY4aWtNNEZYM0EwSjRQLUxVamk5UWIzaUxJc05hV3lmMkhnekNZTEZIX1ZFd1pNUlBHQjgzQQ?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "La Agencia Europea de Medicamentos nomina a la española María Jesús Lamas como nueva directora ejecutiva",
+    "source": "RTVE.es",
+    "date": "2026-12-16T17:52:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWxKSkVGTXBIUnRwcThlMkJ0dXdLUFA0RHd2dHVzM2lCUVJLNUhfSXZVQWVJT1BUTXlMNzdtSzV3T29uYlZPRkgtNjRTbld5Y243OGtMeGpBOHJMYjZwYks4a2JILTRLbjg1RTFnYTU2MWo1RXBsa1o2b0pzMDNFT3RKYzJwOUZuNmdCckQzZllJMEdKUUtCVE9QSG9qMk1TdnlLNm5lTkQ1ZVVwcTNUZ1UxdXdlMXZVNW9sSnFjdE1KMjNZLXpqbE1pSXg3QXZQUi05MnVsRlRjVl90ZzQyMUJB?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La EMA elige a la directora de la AEMPS como candidata a su dirección ejecutiva",
     "source": "Interempresas Media",
@@ -3814,13 +3821,6 @@
     "source": "Servimedia",
     "date": "2026-12-16T12:12:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVzBUbXdPLWx5eFVqOWpnUnNKNHpBcmdOdUVPTUg1MGFWNFphQzBMR3NSVDZMSmxwd01CdlBLOFVzYnVoeVZDbS1XZHpRWUh3dEhVU0szLVJabUxXZjJuWXZLQ2FaODlqSDVXN19adEM2dU11QkYyclhUSW5tWTBFTEx5M2tYc0ZnZnk1Q0xWZHhYM1Z6aW9EVEt3VnJ0VmRRdUxGQVpCQmdoMWNEUk5NdWV4VWRwMXJobThxSHVaUkJ0bGZlVFM0?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La española María Jesús Lamas se juega este miércoles ser elegida como directora de la Agencia Europea del Medicamento",
-    "source": "EL PAÍS",
-    "date": "2026-12-16T04:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd2kwcS1qc2xsUEw3Z0RGT09FMGVtblA1ZHdqZWsxM0xwNFNCNlpVMnNjeEIwVnJ5VUE2SVhhVEVCU3d0WnhlT3BDejI4Wk5kSzkzVGE0TmxiWEFCOVFkQ1MtN19NY3JDV0pNRHdpeWd0RTloem9IVmlNTDdiZGR2WkhRdVNWNmFkUkJ0X3FqaGNiWXFEQUdQMVcxaWh5djkwYjVVdmNNdG9MMllxOGxqY3JxZEpRYkEzaFJjOXNwN0RFN25sUFc1TEh6ZFZRa2FqWm4wZE1CODNNaHhiT1FJajNONU9FU3lyb3hWTUk5NktjSFJh0gGIAkFVX3lxTFBSWmJmVm9CdFRxcEhPRmttT0tvQnNFTEhoblcxOFlfNzltY3BtTnNiS2dLSWptWXVzUy1OMF9jODZ1S2FHM3hzbG9TT2ZvOGdSemtoczlTUDlFdmRKVS1kWkhMazc4anAxSWp6LTI2dUd3QUU4UFgtU2FSTG1CMVQxV0RGcFk3UG9rMVF0VzdFTFJjN3JrOEhZSkdrczJRUDl6dEhEOEttSnNzN21xMHJfMXY0RlNHbVNTcGNSYVk4dHp6SnBUY25NVEV1NGl6cEtVUXE5SUQyZ3dfMTJhVjZTVWxFVHpFUGdlVzlIS2tzdkoxV2E4Ql93MWgzWlBkZ1RMSTh5UVpYVg?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4653,6 +4653,13 @@
   ],
   "elpais": [
    {
+    "kind": "innovacion",
+    "title": "Diez horas, nóminas y los correos de dos asistentes: así fue la investigación de la UDEF en Vox",
+    "source": "EL PAÍS",
+    "date": "2026-12-19T05:55:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0NqRk1YVkJpZlpwV0I3eE05TE1jSUE1ZHgycXc5bVBGZTFkV3hPUGU5SU5GMnQtcWMwTmdZQmhKelRzVThHVDBNbG1DQy1TNTluNjJNSG1RYkFONGRGaVFLcElDdW1fMi1xcFVEVkxaZENZcTdqZHgwUGpwb3lVNVVObUw2N1dKZEV4Q0EtaHNUNWxNWXNfWWpWTncxeGVQTTRiMWpHSGlnd2ljNEpCVzd1RFNxSVR1NWUxMTJvbzd3Q0w2TDg0Uk1yQTNkQ3ho?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Antonis Antoniou, epidemiólogo: “La pregunta fundamental es si la gente quiere conocer su riesgo de cáncer”",
     "source": "EL PAÍS",
@@ -4709,18 +4716,18 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTdkdWtTXzZkTmM2UmpGdXZUaUNYNnFWbkJrRUVpNUJaT0NPaTlNeERxaGg1LVFVMWx2MXFqejVHWlNpbGozMXFxamV3N1JCazBBOHF3Q1V5UUcta3hISjktbUEzN1lCOVV1Q3E5TnFXY0FMdklvaEx0ZW5pQTZRRVd1T3BjQnUwRDNEbWhrVTEwTG9OV2tkeDE1V2g0cG4wU0stSjI2SU40SkpuZXRzWTVvU3g0UFHSAcsBQVVfeXFMTV9mLXpUMU9BSmJLek5sSGllNk5sOWpUUzNSSG0yelFVLUduRXZXbnRMUV9TOGpmYkRTZFlYUWh4Ym9BZlVrUzhkN2F0LVZlZVhKWDZKQ1p5ZVVTRkZ0QVRockVZdlhscGVla0p4ZW14cXBTZEh3ZzM0Q2xjeUUwZzVCTUdRbFVLLWdNRmVsQTFPeUkxMEhXdGlueXpIbGdJSEVET2RhWUVVd0l6UnJUeFRJcVBySk9HUTVxTnZvNFM0VVdQSm5RcU9JY2c?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Déjalo para mañana: a veces procrastinar es una opción racional",
-    "source": "EL PAÍS",
-    "date": "2026-12-18T04:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTjRERVhkakhLZXZCN0FUNEM3cWF6N2pQeERQRG9MRXk1MG91LWx1OW1NVXBKZGw1eVJJcFQzZ1R2ZWJwbzZwTnQ2aFIwZml2MkVGTVdPbmI0VWpKdHlKN3lHSVpWSEdhZ3FIRDFRbkdHWVpEQVpBNGlFUXFWQ1lSOTRKdkw5WnhjYml6b2FJWW1GMXVtcHdmUUp2SC1ERW5lVjBtSzFnaHBRbzdMeWJ0LWRKcWwtQdIBygFBVV95cUxNVUE4TFNOOFc4NndwNzdOVUxTdjVPMTl0eXV1bE1Yb2VRazBrd28tbmJWSDRHUDI5el9VejNMeS1udjZMQ09IaVF6enB2MjNWQlFlNk85ZWJZSmdtYmU1REhBZm9Qd05SbWs2Szdzb0YtQXdvLW5HNGkta3JqWV9xVTZETHc1WWJPNzVOTU5FQlFtYy1ZOFRLVWdUcWZGWXhUUFVhNU1lZk5HbTVOYkRzMDJ3Z3pRUzhNWkNWWGY3ZmhfY2NjX3AxLUVB?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "El PP aísla su negociación con Vox de la investigación del ‘caso Buxadé’",
     "source": "EL PAÍS",
     "date": "2026-12-18T04:30:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmIxclFucXBVaUM2UXhzX1VBX3dQZ1FGM2lnOUlMbUNzWmZ4anBBeG04WHdLMlE3bGVHYWlzUm9vejhPMi1qRnBHTVVWRVN4UXRiaXZLX01peUllR3F3UGVpQ080STRaUEh6a2Y1Q3k0eE1nR3lFeVVCZGJyY1FMRXA3Um1oc3I4Mi1uTnJuWlpvLWgtUXdCQk1XcU9WMXU4OTJhRUNJd1dGNVliSkp0RFlR0gHGAUFVX3lxTE5OazdvZG1IVWw1MHpfQVBWNTRJcS1xRGFHcW9SSjg4SktDVGVLRkU2bm8tNS1CeXYtRzlocmdCNFhacVVhc1lIeG5sY0EteVo2VDhyS1pYMVNSSGJNMHVjb2xqRjhubGRkRUVySVNnNWtBT2xFbEVEWjVkaWpZZXFNYWJ1U19uQmFjMVNTOWF2SndQY3VVQUpaeS12cV80WlhVdHc3QlFlbDA1V2ZkWmszWjVhRFk3WXZkTi1MbWI1VWowbnRKdw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Déjalo para mañana: a veces procrastinar es una opción racional",
+    "source": "EL PAÍS",
+    "date": "2026-12-18T04:30:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTjRERVhkakhLZXZCN0FUNEM3cWF6N2pQeERQRG9MRXk1MG91LWx1OW1NVXBKZGw1eVJJcFQzZ1R2ZWJwbzZwTnQ2aFIwZml2MkVGTVdPbmI0VWpKdHlKN3lHSVpWSEdhZ3FIRDFRbkdHWVpEQVpBNGlFUXFWQ1lSOTRKdkw5WnhjYml6b2FJWW1GMXVtcHdmUUp2SC1ERW5lVjBtSzFnaHBRbzdMeWJ0LWRKcWwtQdIBygFBVV95cUxNVUE4TFNOOFc4NndwNzdOVUxTdjVPMTl0eXV1bE1Yb2VRazBrd28tbmJWSDRHUDI5el9VejNMeS1udjZMQ09IaVF6enB2MjNWQlFlNk85ZWJZSmdtYmU1REhBZm9Qd05SbWs2Szdzb0YtQXdvLW5HNGkta3JqWV9xVTZETHc1WWJPNzVOTU5FQlFtYy1ZOFRLVWdUcWZGWXhUUFVhNU1lZk5HbTVOYkRzMDJ3Z3pRUzhNWkNWWGY3ZmhfY2NjX3AxLUVB?oc=5"
    },
    {
     "kind": "noticia",
@@ -4756,13 +4763,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-17T10:00:17.000Z",
     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMW5WMkpFaHVuSHFZY0wtbHBlOTVoVC1jNWJhajBPNmVGNVRrdDRETlpZbURkVEtuUTFRWk52dnJoSElGSnBxX1hzUzIzcmhBek1XWnlTTHUxUFl0dGNvajJuUHpNOGJ5aHI4TVVhVm9oblVLTkp3VU0xNmFPRFgtVWlYSERXQVpReUxqN0hIUTdTZTZIN0JIZW9vRGFENWlFUHFXVm5EWXk4Z2RfR05YYlB2UnlSNmdCdmFPYTJIV2k2QzJvTWhTbUk5U04yQnZWcm41RENJUk9IdERMUmZzVUlsUFV5Q0xteTlzSFpRc28xOXNZa1k0bUJJdkR2LXgw0gGUAkFVX3lxTE9ZOTBVZXVJcVR0TVZsa29uUWthN0FBdm44cDlMcFhObno1bEU5aXA4cUNDcnZiWUZhbFBrbWVkT3RjVS1EeWczdmlPbWlEbU92RG1ob0NOcEE1dDZNM0hDM2lfRzFzUXpRVURRcDZ0MjZvTGNTdjJvVkxaeF9maG5fZWsxc3NJT2RvcUpYUTVpY1YzdHR2Y3VEMHUzMmtWTVFSXzlFQjdzcmRoRUJjVHNxRkRxeUpON1lqSHJlVkZ6RWpYNzVybjJxUjZBdDg5YWVDa0syMUZlYV84M0dnSmYyYndTODdWODItRFdFdDVRRHN3eFA0QS1KWURrQkpCLUprVWVJMUtUX1BnZk9iVWUtZnhUQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
-    "source": "EL PAÍS",
-    "date": "2026-12-17T08:44:51.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSGF0VE43VUE4RnVJdFdUcmJCYTJMWDJ0d010RjhraXlrM1I2OEtJb2RVc0tUUWFEellXVjU0ejZYdVpsQjRITkt5Q0RHakNaVjR5V3BXamQ2WXd3bldDTW5zSkZPUnhLTkQ0aW5UWXduTXVWd0Y5a3lvVWo4Nm03NGRpWUhEbF9SQTJnQTlha0FRYWhXZEtsSkVEU0FHTHFiMl9wR1Y3VFU3WWxUSm1yVTQ3UmhTLVc5MnkyU2dwT2R0cVIzZFBwLVJqZHRPQ29acEp4cnZFVkFDeTlfZm5RLTZHR1BsX01WM3c1bEVNMHE0eXVQRl80M0RicnpRakZG0gGUAkFVX3lxTE1yQjloYmRYd0hBaUZvdVd2VVYzeHkyN3BXbGFXSTBWTnB5NE1zS25nMDU0RGtJWkxmM0t3N3VVbERqck9YVjFLbXhtSjFTZy1GTm8zU0ZmalRKNmtBbXBiVXVKRDFncThBdDFTVkhMSUVnY1JKTHlWYXZ3RXFJRDBjNjJlOVZxeFZ6aU1GeEtMVkVsUDZrLW5veUJHclhLcmwwN3NBcGN4TDRQNnphV1NhVnJBNE9ma3BxdUs5amNHeFYtQVVKWlVmMGNOM0dWa01reFVWdWNybTdMX0tSX2VYREpXalZtWklrb1loa3NHNXBUOGRDVm96SnVkZUNiakNLUVlyV25XVjdrd2ZITVBfN2RNdg?oc=5"
    }
   ],
   "elmundo": [
@@ -5027,7 +5027,7 @@
     "title": "🔸La investigación del accidente ferroviario de Adamuz avanza con nuevos requerimientos a Adif.",
     "source": "RTVE Stories",
     "date": "2026-12-18T15:03:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU093TjFVRkwwRUdWT3BXcmItZDRkR1pWLW9jT3QwdE5nX29UcGtrUTBLUXJILWxKWTRKM1FOeG5XQ29PZ25aN0FLX3g5S2JvbE91NXZoTDQtaFViNnRoOC04dm45UXBrdXhUblJ5dDVSbXZCamlsVE1TNTItbUxNQWoxdzFPOGpqNE1hQmcxY0xIejBHVkhhYjFfeDFfUVVVcm1RaHpfZFZjVUdYTk1tZXZlTGtEaDloVkdtVWptSjhFeFJjOExVcnE1Z29zNWJ0WDRUd2kwU2pXUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUExFWUNGMUt2NlFoSHRJOEFwWkw2a0hSMWphMWhTVk95TE1IWG5udHI2SFYwaW9FSDdKanBwWXFEY3gxNEdJSDBzQlYxUXhaMl9XOUZER2h5SFJPRXNzenB6YTlWQUdBdlhGVzdURFRLTnI0RFBlWW5WRy0xaThOQjl3YVNqeWw3aUxzVkdITDZKT19Dd3RLdGQxcU9TTmZVMEtXdVhsM0J4WENDMzRpQ0lZTnV6eFNnd2VWOWhPbmg1bXd1NUlCcDJMb3MyLTJvQzB5S25yNnNPN0RFb2VCYUFLSkN2QQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5066,14 +5066,14 @@
    },
    {
     "kind": "noticia",
-    "title": "El Hospital Universitario de Melilla cumple su primer año con más de 100 mil consultas y servicios aún pendientes",
+    "title": "El HUME supera las 100 mil consultas en su primer año",
     "source": "RTVE.es",
     "date": "2026-12-17T23:01:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelRtdV9PRTRiM1lUY1llazJ3a3VERVNoaGo4T1JWMEZJdXlwSXJGb3lWd1dSSlpQOUN2UUROSGhNdDgwQ01fMGlERVJKUklxZzRtM3UwU1c3WjZ4b3RDX0Z3czBMY25KR0VPbXJhMi1aZUZPXzlScS1MdjlKcDZNYzBySGd2LTlRNUdGdHpjNmo3WVR2b0REVkVmVGhJbDlZX1F5S1VmREZFT3J1Y21MNS02NXJMNlNQVzgxdG9vLS15R2FJYVlkSkl3TQ?oc=5"
    },
    {
     "kind": "noticia",
-    "title": "El HUME supera las 100 mil consultas en su primer año",
+    "title": "El Hospital Universitario de Melilla cumple su primer año con más de 100 mil consultas y servicios aún pendientes",
     "source": "RTVE.es",
     "date": "2026-12-17T23:01:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelRtdV9PRTRiM1lUY1llazJ3a3VERVNoaGo4T1JWMEZJdXlwSXJGb3lWd1dSSlpQOUN2UUROSGhNdDgwQ01fMGlERVJKUklxZzRtM3UwU1c3WjZ4b3RDX0Z3czBMY25KR0VPbXJhMi1aZUZPXzlScS1MdjlKcDZNYzBySGd2LTlRNUdGdHpjNmo3WVR2b0REVkVmVGhJbDlZX1F5S1VmREZFT3J1Y21MNS02NXJMNlNQVzgxdG9vLS15R2FJYVlkSkl3TQ?oc=5"
@@ -5231,6 +5231,13 @@
    },
    {
     "kind": "noticia",
+    "title": "'Ceguera' familiar ante la patología crónica más prevalente de la infancia",
+    "source": "Diario Médico",
+    "date": "2026-12-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVM1STVmNkF1VkJVSHU4QnZwbG00T3ljOXEtQm82SW1WX2N0OS13VnNicm1QVjBlUWVGQmQ2eFktazdZX0Z5aVRtb3djZXhQU3lvWERrS0wydUtaeUVwSzhHUU9MWk5SU0tnem1lZ3dlbG9xT1NWMnhOTWNZQ2hDaU4wQ0V3ODRrRXVWbWFsWjExUmJQdXpfSllnOUpCS19GR2w4RG9EeGp1MWdlajdseE9RdEZ3VzF6NVBfMXpn?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La advertencia de los oncólogos sobre el nuevo test que detecta más de 50 tipos de cáncer",
     "source": "Diario Médico",
     "date": "2026-12-19T07:00:00.000Z",
@@ -5266,13 +5273,6 @@
    },
    {
     "kind": "noticia",
-    "title": "'Ceguera' familiar ante la patología crónica más prevalente de la infancia",
-    "source": "Diario Médico",
-    "date": "2026-12-15T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVM1STVmNkF1VkJVSHU4QnZwbG00T3ljOXEtQm82SW1WX2N0OS13VnNicm1QVjBlUWVGQmQ2eFktazdZX0Z5aVRtb3djZXhQU3lvWERrS0wydUtaeUVwSzhHUU9MWk5SU0tnem1lZ3dlbG9xT1NWMnhOTWNZQ2hDaU4wQ0V3ODRrRXVWbWFsWjExUmJQdXpfSllnOUpCS19GR2w4RG9EeGp1MWdlajdseE9RdEZ3VzF6NVBfMXpn?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Edición 2026 del ‘Diccionario de la lengua española’ (y III)",
     "source": "Diario Médico",
     "date": "2026-12-15T07:37:00.000Z",
@@ -5302,6 +5302,14 @@
   ]
  },
  "prensa": [
+  {
+   "kind": "noticia",
+   "title": "Todas las noticias de ConSalud",
+   "source": "consalud.es",
+   "date": "2026-12-19T13:47:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RXBrVlZIeE15V3lJRk5PQ0NEV1JMUnJZR1loRlE5ZUpSc1RZb0VWOXFfZnZzS1J6T0U2QnZMbFFWbktGS0NRSlVvTmRNaXVlS0Q4Q0loMXY?oc=5",
+   "outlet": "ConSalud"
+  },
   {
    "kind": "noticia",
    "title": "Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión",
@@ -5525,14 +5533,6 @@
    "date": "2026-12-17T17:42:43.000Z",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVdnYV93OVJydlBDdGdhZUQwVXBpaU5vTzNXTkpNZ0lzdmVaakJoWW9OSmd6RGRVVzkxdWhQdTgyeXVBaU1LN0lGNm95RHlHa2UyUDJGUllqbFRkRzlVMmo4UmJSYWh5YkhPVTgxZGpBQkRrSXhBZ25vaFY5NGQ0b210M1p3aGVWR1VzVWpKZkZpWnlRanlSRDRNeDBnbG5RcVVmU2pSSFVjOWxtMGJ6MEpuRjc1MDViRnV4b0o1VkdoZ2tlWUlzeTFVeDVMQQ?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Todas las noticias de ConSalud",
-   "source": "consalud.es",
-   "date": "2026-12-17T16:39:24.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYRUJBMHZ5V0ZMZTFnX3RETFFlUWZQSEtYb1d0OEN4ZGpoLXlveEJuNG9DS1ppbm04X2FnQkFMVk9nU3JxWVVRbC1jUkREcURyV1hYQzRhaHI?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "innovacion",
