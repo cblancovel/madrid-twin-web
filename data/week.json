@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:56:26.097Z",
+ "generated": "2026-12-20T07:45:04.448Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -803,20 +803,6 @@
   ],
   "princesa": [
    {
-    "kind": "publicacion",
-    "title": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
-    "source": "Joint Bone Spine",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.jbspin.2026.106183"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Failure of tocilizumab treatment in giant cell arteritis: in whom?",
-    "source": "Joint Bone Spine",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.jbspin.2026.106184"
-   },
-   {
     "kind": "ensayo",
     "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
     "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
@@ -829,6 +815,20 @@
     "source": "ClinicalTrials.gov · NCT05754957 · completed",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT05754957"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
+    "source": "Joint Bone Spine",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.jbspin.2026.106183"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Failure of tocilizumab treatment in giant cell arteritis: in whom?",
+    "source": "Joint Bone Spine",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.jbspin.2026.106184"
    },
    {
     "kind": "publicacion",
@@ -2093,20 +2093,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2NRRkFSSGRvTHV3TlJ5SFJxWFVGWXBnT2FWUkZuWWNEZlU4bFJTQzVONFJxRVVLa1B1dWdOMlRWVlN5cjRwTkI3YnFGWTQwRjhnY3NXbXNXcWRfYW1HeWd6b1p6TXh5azRfQUJ6dWFsejdhbmxMeGVrR2RRYzhmVkIxVlkwSVVfcXR2OEZGaG1Xd0VGQllzYzBLdzdzSkczbkRRWV82d3DSAa4BQVVfeXFMUGpoRmIwWXVibDh5SjgzRVpwUnA4Zy1iT2ZaN25sb1NjV3l4RmxvT3dqVmZaV090SnZlLWNCa1V0MEk5bXl3WExvbmpUODNlanRFV09GZklKTkhvMGtXbTJ6SzdaRWVWelRuNTV2OFBUeUp5SFdxRnhCLWZucE4zdDFLSUZHS1hOVE9HOUVOc0pTMExNVlI3bGFCQmxwd0VqdHYwN2hNTVZqSXl4UnFB?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Efficacy and safety of efzimfotase alfa enzyme replacement therapy in treatment-naive children with hypophosphatasia: a randomized, double-blind, placebo-controlled phase 3 trial (MULBERRY).",
-    "source": "J Bone Miner Res",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1093/jbmr/zjag182"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Proceedings from the multistakeholder EURO-NMD workshop on multisystemic ATTRv treatments, Paris, 8-9 December 2025.",
-    "source": "J Neuromuscul Dis",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1177/22143602261506141"
-   },
-   {
     "kind": "ensayo",
     "title": "Durvalumab and Platinum Chemotherapy Then Durvalumab and Olaparib in Advanced or Recurrent Endometrial Cancer in Spain",
     "source": "ClinicalTrials.gov · NCT06746116 · active not recruiting",
@@ -2119,6 +2105,20 @@
     "source": "ClinicalTrials.gov · NCT03682068 · active not recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT03682068"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Efficacy and safety of efzimfotase alfa enzyme replacement therapy in treatment-naive children with hypophosphatasia: a randomized, double-blind, placebo-controlled phase 3 trial (MULBERRY).",
+    "source": "J Bone Miner Res",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1093/jbmr/zjag182"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Proceedings from the multistakeholder EURO-NMD workshop on multisystemic ATTRv treatments, Paris, 8-9 December 2025.",
+    "source": "J Neuromuscul Dis",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1177/22143602261506141"
    },
    {
     "kind": "noticia",
@@ -3668,13 +3668,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3707,6 +3700,13 @@
     "source": "MiraCorredor",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
    }
   ],
   "aemps": [
@@ -5034,7 +5034,7 @@
     "title": "🔸La investigación del accidente ferroviario de Adamuz avanza con nuevos requerimientos a Adif.",
     "source": "RTVE Stories",
     "date": "2026-12-18T15:03:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUExFWUNGMUt2NlFoSHRJOEFwWkw2a0hSMWphMWhTVk95TE1IWG5udHI2SFYwaW9FSDdKanBwWXFEY3gxNEdJSDBzQlYxUXhaMl9XOUZER2h5SFJPRXNzenB6YTlWQUdBdlhGVzdURFRLTnI0RFBlWW5WRy0xaThOQjl3YVNqeWw3aUxzVkdITDZKT19Dd3RLdGQxcU9TTmZVMEtXdVhsM0J4WENDMzRpQ0lZTnV6eFNnd2VWOWhPbmg1bXd1NUlCcDJMb3MyLTJvQzB5S25yNnNPN0RFb2VCYUFLSkN2QQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU093TjFVRkwwRUdWT3BXcmItZDRkR1pWLW9jT3QwdE5nX29UcGtrUTBLUXJILWxKWTRKM1FOeG5XQ29PZ25aN0FLX3g5S2JvbE91NXZoTDQtaFViNnRoOC04dm45UXBrdXhUblJ5dDVSbXZCamlsVE1TNTItbUxNQWoxdzFPOGpqNE1hQmcxY0xIejBHVkhhYjFfeDFfUVVVcm1RaHpfZFZjVUdYTk1tZXZlTGtEaDloVkdtVWptSjhFeFJjOExVcnE1Z29zNWJ0WDRUd2kwU2pXUQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5226,7 +5226,7 @@
     "kind": "noticia",
     "title": "Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas",
     "source": "Diario Médico",
-    "date": "2026-12-20T07:05:46.000Z",
+    "date": "2026-12-20T07:05:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUI5SGlBckRsanJob1ZIZG1XcFNHczZvV2tjV3ExUUFGOU0zU0J0RGNIbGxINDVxWVYwNl9YVWxtejZEekMyQWZ0UXZwUjNHSFRJcHJCVGczWERkaWUwcGRyVXl3VFl0cVNwT0wxdHAxcEx5SUl0TVdsdmZnTzZGYTBEOFc2T2xUTkRzcXJIV1NKMGV1cnNwSVU0ekxmd2FkTE5tTHVtMWZWLXMxTjJvTXhwZ0RwR011RW9RaFlJa0tkS0FGd0JB?oc=5"
    },
    {
