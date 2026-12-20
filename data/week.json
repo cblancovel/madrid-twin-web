@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:07:44.782Z",
+ "generated": "2026-12-20T06:56:26.097Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -240,20 +240,6 @@
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS3R2YlMtUnBmeTZfLUN5endLNk9YR2tlNHZ5cm9Ra213bDZ3THNVY1B4YlJVeDhkaFRBQVdQcWFPVDRVV2FUbGtNYVhtLXpvT0F0ZWpMRlpDdFZraUVHN2RyMjVHdHVMbDRYUmxmZGtoQlZXQzVZX1NzbE83YmRJQ2ZyY1NfTXQ2eFBBWVJtZEZ3dkJYQ1E2dTZ0LUk3Y3Vxcy1SNU1Vd0IwNHhNZndiYU1NQU4wQkFfLXBaZVpWTk1yWUhTX0cyczhxaWdDQ0tpcFJiT1Jqc2RFQmJPZjZOa2x1NU9MYVEwd08yOXROcHNKMkRoOUdGYkU1QUjSAZACQVVfeXFMUGc1cGtpWEpKckl6LXgybTR2V21oQU4xdG9sMTkxTjJ1aVlYbU9IblQtYlJHV2xZbFZzbFFySkRlMWhCWVFBLUs1SU16ZTMwUFJ1QUhEakEzeWtkTkprRkd2ZHFaSm5GRm1JbmsydEdjYWczbXRwRTFqMmRaNjB2Z0VMWFYzLUZKRW0wQS1QWGZPR0t4bkt1b3hZR3dQWjV4OHRTSUhqVlR4OUxES1BrS1p2ZE44YUFrajNwdDJ0VVBnMDNDeHAxUDZNallLS1JnX0JyU1Z6b216c0F2eVpsYW81OE9wY0h5OXUwUnQwdzZ3Unh3YV9UUElYakd1UjZoSEJBeWlkUVlrdGtNNVJHMWI?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "DPYD*6 allele and fluoropyrimidine toxicity: A systematic review and meta-analysis protocol.",
-    "source": "Farm Hosp",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.farma.2026.10.019"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Lessons from a CSUR referral center in the multidisciplinary management of sarcomas and mesenchymal tumors: The role of oncological surgery in abdominal and pelvic tumors.",
-    "source": "Cir Esp (Engl Ed)",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.cireng.2026.800446"
-   },
-   {
     "kind": "ensayo",
     "title": "A First-in-Human Study of MEN2501 in Participants With Platinum-Resistant Ovarian Cancer",
     "source": "ClinicalTrials.gov · NCT07226427 · recruiting",
@@ -266,6 +252,20 @@
     "source": "ClinicalTrials.gov · NCT07709000 · recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT07709000"
+   },
+   {
+    "kind": "publicacion",
+    "title": "DPYD*6 allele and fluoropyrimidine toxicity: A systematic review and meta-analysis protocol.",
+    "source": "Farm Hosp",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.farma.2026.10.019"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Lessons from a CSUR referral center in the multidisciplinary management of sarcomas and mesenchymal tumors: The role of oncological surgery in abdominal and pelvic tumors.",
+    "source": "Cir Esp (Engl Ed)",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.cireng.2026.800446"
    },
    {
     "kind": "publicacion",
@@ -1015,18 +1015,18 @@
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR1JpbTJLN0d6aFFkcEhOVXM0NXZBYVJVUXV1QjdVTmphZkgwd1BtelNIQXFmdW85QUoybHQ5YUNFd0xLMXJsNi1DZlVIdk9JdEdCSjBpMmdVNGhZZzluamNvYnJNS2xJYzlMR1BZRVJJbjg5emVjdGJMOWU2YU5XSDBGN09PamRlSGotOXBCWVgzSkdWOEhxdXVmakI1eUljdDNvUXo3cWdzcnVIa293UHNyT2RyLW1Kd01CdnplWkZHMG9oSnF5T2dTSFFPTEFpYjAyc3NMUWxQbWM?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Clinical and biological determinants of extended survival in multiple myeloma.",
-    "source": "Blood Adv",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1182/bloodadvances.2026021297"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05452941"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical and biological determinants of extended survival in multiple myeloma.",
+    "source": "Blood Adv",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1182/bloodadvances.2026021297"
    }
   ],
   "pasturias": [
@@ -1168,13 +1168,6 @@
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRS0zVklWUWVLOVp5TzJ4Z3FwYmVMVjhON3dzdEkzUl84NW1NN3hTN2RaMkl5OFZEU3M2ZU51ZE91ZGJ2ejY1Y1FDTTBtZ0d1QXNLb0duem9yYXdVRlV1VXRsZ3hQOTN0R3NXdTJscXo0amR0akNiSUJIQWc0QmY4ZXJWenR2bVFJUFNaR2JETlIyZUdJU25wVTlrMEh2d1RIZlBKaVlwdEdvclZwNEFoSTBRV3JCX3ZaVGxudFo2dEdQUWh3TndoZzhZMkpHZHdEZlZ2bkFvUk5Sd1M3MUNza05CQmdGblBkV2J6cTVjeGFoLWFibnVCemphcEhaeHg0M3JoRUFyNHNnRkYtSUJDZFBtdDQ2Zw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Drug-associated hyponatremia in patients admitted to Internal Medicine: A retrospective observational study.",
-    "source": "Nefrologia (Engl Ed)",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.nefroe.2026.501628"
-   },
-   {
     "kind": "ensayo",
     "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
     "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
@@ -1187,6 +1180,13 @@
     "source": "ClinicalTrials.gov · NCT06679140 · active not recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT06679140"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Drug-associated hyponatremia in patients admitted to Internal Medicine: A retrospective observational study.",
+    "source": "Nefrologia (Engl Ed)",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.nefroe.2026.501628"
    },
    {
     "kind": "publicacion",
@@ -1498,6 +1498,13 @@
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RbzE5VmNSckp2dzRLQXMtSHdkMUtHVEhubGdUWEpZQ3ZFQjFTcnJRMmw4ZXZFaUJzZmF0MGsxd19EODRSNXRsUWpBblJyQjhqWXFPdkdJb2lnV3JqZzF6U1ZuaUtxQU9heGdaYVRkRGs?oc=5"
    },
    {
+    "kind": "ensayo",
+    "title": "Study of Sacituzumab Govitecan With Atropine to Improve Tolerability in Advanced TNBC and HR+/HER2- Breast Cancer",
+    "source": "ClinicalTrials.gov · NCT07367178 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07367178"
+   },
+   {
     "kind": "publicacion",
     "title": "Effectiveness of Upadacitinib for Paradoxical Psoriasis in Hidradenitis Suppurativa: A Multicenter Ambispective Study.",
     "source": "Int J Dermatol",
@@ -1510,13 +1517,6 @@
     "source": "Cureus",
     "date": "2026-12-18",
     "url": "https://europepmc.org/article/PMC/PMC13880145"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study of Sacituzumab Govitecan With Atropine to Improve Tolerability in Advanced TNBC and HR+/HER2- Breast Cancer",
-    "source": "ClinicalTrials.gov · NCT07367178 · recruiting",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT07367178"
    },
    {
     "kind": "publicacion",
@@ -1570,18 +1570,18 @@
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaEI4LWF3bHBpR25PbE9oeEp5b1ZyUEtBMWxWSWVVUmpJeFd6dW1Ycm5vdEUyOGtzNUVaX2FuOE5NRVA4UnBSR2FCN3NhZGV5a0VRS1AwazcxcmdUcGFRNzI2ZkRMaWZjSHhZMkc0SDhrc0JOY2UtNnhNRTdNdzByc2hpLVdqVnFYVGwxeTI2SHV1anNib0pSMlY1bHlsUnVtVWp2UktUeVRRUEFOSEpib2pkd1JjN01PZFRnWlJLYTRPSUdCRVN3MXpRZTZ1UzJHQkZ3MDdRWFUycGZaR0pDb1lZNlVLZTFmQVFVVXo2WkU4OTIzQ0FkOERRRWdwRTBhVk9v0gGIAkFVX3lxTE1RYksxSjJ6VEJwM25sTFd1Z2U4Mnd6TWZkMV8yb0ZkRGxSWUppSUtLM282dFdYZTVUNmItV2NhLVZuMHd1amY2SERwQ0E5dGFlLTEzSEhtd01BTE9NdU80bDhoR1NDZWpyQVgzaDV4QUJuRllLX1JhTGpwOFNRaUd0ejBUR0MwX0NiSXNydVZvM18yQTJxMVRaeG14YmJCYmR5SXRIWkRiMm5MVXY1Y084TGFaN2o5NUh2bC1JUlJMUjdRbVk1MXRETG1vSGtuTEFhR1NCa0c3UEdkNmxadS0yclFQeHBkS0liQjNKTk9HOWd6ZXdFQkw0S1FRR09KLTdCeDZxdFMxUg?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Breaking the silence: barriers to communication about sexuality in the care of women with gynecological cancer.",
-    "source": "Support Care Cancer",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1007/s00520-026-11594-x"
-   },
-   {
     "kind": "ensayo",
     "title": "Azacytidine, Venetoclax Plus Minus Quizartinib for First Line Older/Unfit AML Patients (VENP-A-QUI)",
     "source": "ClinicalTrials.gov · NCT07478991 · recruiting",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT07478991"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Breaking the silence: barriers to communication about sexuality in the care of women with gynecological cancer.",
+    "source": "Support Care Cancer",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1007/s00520-026-11594-x"
    }
   ],
   "hmsanchinarro": [
@@ -2794,18 +2794,18 @@
   ],
   "sanofi": [
    {
-    "kind": "publicacion",
-    "title": "Plain language summary of IRAKLIA phase 3 study: subcutaneous isatuximab by on-body injector for relapsed/refractory multiple myeloma.",
-    "source": "Future Oncol",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1080/14796694.2026.2771751"
-   },
-   {
     "kind": "ensayo",
     "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
     "source": "ClinicalTrials.gov · NCT07325292 · active not recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT07325292"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Plain language summary of IRAKLIA phase 3 study: subcutaneous isatuximab by on-body injector for relapsed/refractory multiple myeloma.",
+    "source": "Future Oncol",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1080/14796694.2026.2771751"
    },
    {
     "kind": "ensayo",
@@ -3668,6 +3668,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
+    "source": "Madridiario",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3700,13 +3707,6 @@
     "source": "MiraCorredor",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
-    "source": "Telemadrid",
-    "date": "2026-07-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
    }
   ],
   "aemps": [
@@ -4882,6 +4882,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Los niños con cáncer que cambiarán el hospital por la Cabalgata de Sevilla: «Yo a los Reyes Magos solo les pido salud»",
+    "source": "ABC",
+    "date": "2026-12-20T06:16:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFZsTEtrM0NOaGVyd3BaYUdubzM1dWVrM3dxSFJXa3duMFJmWEoyQ2lVQlFORDdNRTdCWmFOZ2FwRGRXVEJoZUgydC1KQndya0hWTHpOTWM2alVRaFVoNFVQblRINHBXM3U0aUZpMVlUUFUzOU1qWmNnNWtTb0FNZngxN0d2V3Btd2V6RUFEQTZELWFOajN6NkVHS0Iwb0tOMkdhQ1VyejIwMWt0c3lEYUJRVdIBuAFBVV95cUxQU1duYUxyeFl5WlBSWU1uaTV1Rks1Zmo1Ylp4NDNlRmdVZVRMLW9WZ0Y5M0lYQ3BQaVdDNEI0dmpRRVg3cjFCQmk5NFdQeWc2Tm1xWExQRHgydmpWY1dzbm5tbkJ6bUlJZnVvMlpZS0tvTXhOTXg5eUxPNmhNSk9fN0taLVRnT2ZvQkFVV3RjTGozT09ROVVuN0t3d19JVXZieE1LZlYtVjJxWmxEamZsNlZ3bTJNUC1m?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Simeone: \"A los Reyes les pido siempre salud y algún título\"",
     "source": "ABC",
     "date": "2026-12-19T13:48:37.000Z",
@@ -4984,13 +4991,6 @@
     "source": "ABC",
     "date": "2026-12-18T10:28:24.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3hkS21nQTJqQUdIdEdyMVpXM1JDRUEwM1JXdHVETDRncjJhOHhGRmN1UEZIMlNEZVdKVGlncjZjU1Q5X1Jvbi1YblBjY2ZrMmpCQnFMNDc1cUtzUTVJbjBBRWZGZ2tHdDhCY3AtWnBBY0lST1pqMGp4dVNFblc1YThqbXFhS3VaYkFmQnRLekxtSDBsaC1WRzlhSW5iczYwZmpER1ZxSmhFeHhocU9VNHR30gG3AUFVX3lxTE5MWjFXakVuSUJWUm80WlpjMFpSMEFkRS1lTnBLdkNFUlRPVmZjOENKR0FySEc4ZjJfQ1BlM3FBbVkyT0dPT3N1RDhSb1lCUDRsZGJuNUlpRndnWVFCR2RiOUxYNG1yS2tEclBEZUg1dFc2NzFlWjFXVW9kdWpTVTdxWm53Rk1CUHNfU2ZYUFpBZlRJbjZJdlM1NXFCN2ZybG9KZTU0bzAtMm5NazRXZ29pVlpSRXFSQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 971",
-    "source": "ABC",
-    "date": "2026-12-18T08:26:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02a2lvdUdsVmdKRFVfQXVYeG9Dd0dSVmZEQlhCOFFmVG1rMUxRVGpvOTRTeXV2NlZtZHpZZzcwQjE3VUJBT0E3VXVYTkt3aXNSRnF2NktvSlY2Z1loVWc?oc=5"
    }
   ],
   "rtve": [
@@ -5222,6 +5222,20 @@
    }
   ],
   "diariomedico": [
+   {
+    "kind": "noticia",
+    "title": "Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas",
+    "source": "Diario Médico",
+    "date": "2026-12-20T07:05:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUI5SGlBckRsanJob1ZIZG1XcFNHczZvV2tjV3ExUUFGOU0zU0J0RGNIbGxINDVxWVYwNl9YVWxtejZEekMyQWZ0UXZwUjNHSFRJcHJCVGczWERkaWUwcGRyVXl3VFl0cVNwT0wxdHAxcEx5SUl0TVdsdmZnTzZGYTBEOFc2T2xUTkRzcXJIV1NKMGV1cnNwSVU0ekxmd2FkTE5tTHVtMWZWLXMxTjJvTXhwZ0RwR011RW9RaFlJa0tkS0FGd0JB?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
+    "source": "Diario Médico",
+    "date": "2026-12-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm1xb3RXdWdrZGhMTzdSNGh0MDZSaVcxbFZhRDkyZjJYYXBDXzdkNVc0WmNhUnBaQWMydW1uWWZnWWNFcDh1MUx6SnpFSDJfRWNhU3phZ0tRLTFPdENNUUt1VVF4TE9SWndaSlNyTUY0bzB0OTBVY2RTLU5zeUoyQ3dVZ3dvTzYtaTVHemNsQ3A1N0I2aXhXN3FSNVRYU1J1NDVqc0hWTnZMTVJDSEVSSw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Incomunicación entre médico y paciente",
