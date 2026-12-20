@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T03:41:38.154Z",
+ "generated": "2026-12-20T04:30:21.026Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -1562,6 +1562,13 @@
    }
   ],
   "hla": [
+   {
+    "kind": "noticia",
+    "title": "La sanidad privada redefine su mapa de especialidades ante la falta de médicos y el envejecimiento",
+    "source": "Redacción Médica",
+    "date": "2026-12-20T04:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaEI4LWF3bHBpR25PbE9oeEp5b1ZyUEtBMWxWSWVVUmpJeFd6dW1Ycm5vdEUyOGtzNUVaX2FuOE5NRVA4UnBSR2FCN3NhZGV5a0VRS1AwazcxcmdUcGFRNzI2ZkRMaWZjSHhZMkc0SDhrc0JOY2UtNnhNRTdNdzByc2hpLVdqVnFYVGwxeTI2SHV1anNib0pSMlY1bHlsUnVtVWp2UktUeVRRUEFOSEpib2pkd1JjN01PZFRnWlJLYTRPSUdCRVN3MXpRZTZ1UzJHQkZ3MDdRWFUycGZaR0pDb1lZNlVLZTFmQVFVVXo2WkU4OTIzQ0FkOERRRWdwRTBhVk9v0gGIAkFVX3lxTE1RYksxSjJ6VEJwM25sTFd1Z2U4Mnd6TWZkMV8yb0ZkRGxSWUppSUtLM282dFdYZTVUNmItV2NhLVZuMHd1amY2SERwQ0E5dGFlLTEzSEhtd01BTE9NdU80bDhoR1NDZWpyQVgzaDV4QUJuRllLX1JhTGpwOFNRaUd0ejBUR0MwX0NiSXNydVZvM18yQTJxMVRaeG14YmJCYmR5SXRIWkRiMm5MVXY1Y084TGFaN2o5NUh2bC1JUlJMUjdRbVk1MXRETG1vSGtuTEFhR1NCa0c3UEdkNmxadS0yclFQeHBkS0liQjNKTk9HOWd6ZXdFQkw0S1FRR09KLTdCeDZxdFMxUg?oc=5"
+   },
    {
     "kind": "publicacion",
     "title": "Breaking the silence: barriers to communication about sexuality in the care of women with gynecological cancer.",
@@ -4532,6 +4539,20 @@
   ],
   "uah": [
    {
+    "kind": "innovacion",
+    "title": "Más años, pero también más salud: “El ejercicio físico debería recetarse, como los fármacos”",
+    "source": "elDiario.es",
+    "date": "2026-12-18T13:34:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWUN0VUM1OS03ckFaQXFqcl9LczNLTXhFaV8tSjVkQUhMN29EYXZYRlZmTGZfWUFjYlU1MktUS1J3WEs1Q0l3VGpHNFg3bXdaUGdaaHdtaVhBVGtLMTc4dGFWdnlNcnZBNG1sclRhMlBJd0F5MENTRW5JdkhXdzc0Qm1lU1lRQmhLZjJUNGtKR2pIWDZoSGlIeFZYamRMRVRUYl9fR3dqSnRJcmJvRTIzaVV2bXNVYVl6czM2Zmx6Xy1wRy1v0gHKAUFVX3lxTE9NNlN5UEVFVWx3WXo2MlhabkFZNkxQNkpJRWgtekZ6TlB2VzQwYlhtTTBNa25DeWlCdmtGZXdIRmtsbVpYSXUxczNMWUI3eTZFLWpYTDRkUDIzeXV1WlVtUS1SSHQyRHUzVERaN0hPRjByc3A0Tmt6bWJJajc1VnZTWjNRZjRCaFhqUWd3a0RGdTVjaWxwZDExcjVMVldidHpha2ZTNnB4QlNCeHlDNlVWRDV1MGQ0SmZoVVdiMk91eDgtc0ZpWXB6V2c?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La UAH destina 7,9 millones de euros al futuro campus de Guadalajara en sus presupuestos de 2027",
+    "source": "EL DECANO DE GUADALAJARA",
+    "date": "2026-12-18T12:30:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa1lOU1hCS3o1TGVFdzRXX1dSS1AzaTBvYkYzYzYwWjV0WFU0V0t3NDVhUXFPb1FKcVVscTJRaWlwaVg1YjRaSWl1bkNvdlJrd1U3ZlYwVWJiVTVhaWdfb283SUZyU1owSVRYREo0bFhIQldDZnVrdnJnRTYzZjVhRHppYjhVcGc4aUNxenpUSl83YjcyZ0ZrcUo1QlV4NGUtcWc3VDdYZnAwQS00dDVVcllZeUJzeE9fRHE5YkUycWtfa2Z1TnAzZjFCUHVnZ2pxQTMyR0pZZzNCOXZIVlVMLW5qRXgwNG8?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Memantine-Decorated Carbosilane Dendrimers as Dual-Function Modulators of Amyloid-β Aggregation with Neuroprotective Effects.",
     "source": "Biomacromolecules",
@@ -4628,20 +4649,6 @@
     "source": "Gobierno de Castilla-La Mancha",
     "date": "2026-12-15T13:01:57.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ09XNzM5bklybzkyUHFFRms0WmFkUF82ZDdTeUQtOFVzMm5McFNOZEtXYWVsMW1RRnhjcGwzOWZucHpiOS1aUmQ0aDlBXzgzanN6cjNiR2o4eTZLdDdBWE9tbnVBbEUxX3BRdktvODNqYnRDTkJieWR1bktSQ2E0UW9QMjQtM1pzLVJjV1VnNWU4QURLZ0pwenpDYU9DWVhKTUJabnFJYjJYN0U2alZVS2tfR2ppMl9NZGphRG0zQ1BkMk81aGhTSzRlMWZOMWhXcWIwelVNbmx3T2ZhMW1RekI4RGdRNVo4YUFoak93?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El profesor de VIU Dr. Pablo Gálvez-Ruiz, premiado por su investigación sobre el impacto de los eventos deportivos en las ciudades",
-    "source": "Universidad Internacional Valenciana (VIU)",
-    "date": "2026-12-14T23:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUEljVGxHU3JfbmZfQUxWTi04QzBldlhGRWQwdnIzbWtkUV9ZdnR6ZHBnZkw4MjgwSTN3eHhrYkNHN2ZvZDVTNjh5eXBzWEMwRG5zNWFUZWNURElxMTRPU1lzYzFIQ1RVb0xCSThGMW9Hb1B0RVF6TzRsZ00yZ0xXUXJYei1CQ0NYUlZfZ2Q0azVYN1R3ejBIYWl6LV9SLUlfZmw1NjZ3?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La UAH reconoce la excelencia investigadora y la transferencia del conocimiento en una nueva edición de sus premios",
-    "source": "Portal de Comunicación UAH",
-    "date": "2026-12-14T09:13:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbXFQeVpsM0ItMnFqQjF2RDRDVlNvbGxBVkhKMlNKRDhBemdBTlZSVTVtaEJCck41dE10VkNTWDVZSHRteEFmSnhYMVdFUzk3R0lBTXQ3Q25qbkNpYnVyajlOQUZIanlLU2VaVUdaTDR5cTR5VkZRZkNWYTA4SHAyMDZZaU9obVFBR0IwbHB0aktVZ0wyMG9Jbm1fc2dZS1c4Y3YyRjVpc2hoZHNxM2FvYWxMTkx3WUoxaGRONC15MjRxbklsNnYtaGw2TWxpaEpLeE1qWEppOWgwV3drTnBZQ3gzTHNKa3NSdjl6Rlk1T2pSUHA3WGNCZ09CVEN1YTg3U3ViYmln?oc=5"
    }
   ],
   "elpais": [
@@ -5361,6 +5368,14 @@
    "outlet": "Redacción Médica"
   },
   {
+   "kind": "noticia",
+   "title": "clasificación Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-19T04:16:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLd2YzaTR5b1UwajdvSzZCaDQ2Qlh1LVBjWlJva2cya3M3aVVLcU9JYmVCWmMwNDdoOVVYZzlhd3VGQlFYWXJwVzJPUnJrU1pxZ1JaNVFR?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "El Consejo de Dentistas aprueba por \"abrumadora mayoría\" los presupuestos y da luz verde a los nuevos estatutos",
    "source": "iSanidad",
@@ -5399,14 +5414,6 @@
    "date": "2026-12-18T19:09:48.000Z",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDZpMzdYU3QtVDcyQ0dDdnVnN1ZxQXlyazh4Sm16V1F0d2RRUkVlTmc3SVNmbVR5My0yYVpvZVczZG5LWDlQcGpWa2xseUc5eFNYdFdZT25qY19sNTkxRWtTbnZYVUVqWVFENGxOYzRhS0F5QWpJTzAwSGJJdzJpQzQyWng4enRpcVpVbVZvVGJUXzJFNUtJaFpIb1h1Uk5pVWhUTjBTVmc?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Luis Buzón Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-18T19:07:36.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNZmdobldxOWczb3dDMTlRYnA2bnl2UjJ5eUVPd0lnZlVZWFJLVVdRam1JZTR2eFdLeHhUU0RLYndzdjhfclp1NmFyaUNkZGZMNUE?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
