@@ -233,6 +233,13 @@
   ],
   "gmaranon": [
    {
+    "kind": "noticia",
+    "title": "El Hospital Gregorio Marañón acoge un encuentro sobre el impacto de la gripe en la salud cardiovascular",
+    "source": "Espacio Diario",
+    "date": "2026-12-18T10:12:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTVnUklmel9XNjZEZ3dpSEQyNnZrc250NGZnSzlaeUxmX0R4R3dqb1pYUE45SEVuTHFsNVpCZnc4UVlVOW9jelh2RFExX2NJQVI1aW12SmZzblJWWXlKX0RjUE9GcE5VZk13T3E0aGlWQ2NYM2U5Wi0ydmxHeEhCTHBabzRoU21SSDZxejBvUmJCdUZRRlRJUk9HLWJydXMwUUthSzE3N3g0SFZJbVV2dDdDUU10S1BHTkJVYjlBYldNNVhlUFQxOEhR?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El premio Nobel de Química Hartmut Michel inspira a 400 estudiantes e investigadores en el Hospital Gregorio Marañón",
     "source": "La Razón",
@@ -273,6 +280,13 @@
     "source": "Pulmonology",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1080/25310429.2026.2765587"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Hospital Gregorio Marañón pone marcha un Comité de Terapias Avanzadas que trabajará en líneas específicas de áreas terapéuticas",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-17T21:37:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdmprb0ZKVXdQTEgtYXJFbGI4QmRaams1OUF1enJWYVltbXo0V2JQcjhzNG5Ra2VfeGNVcmxCYXRtbjd5dmxiVWt5Zkx0Tnpqem1nU09rcUh0RExEbjhqQndvQWVlUTlZTHAtT0R0QUdETk5Nc01YaTFzNm05RWJpWnpMZ3VyaHlnaTNYVGZZY3hSbVpvR2t0dC00Q3JFOG10TV85dm1idGlWeUNyblU0Y2VIZDZEXy10ck1DZlN6cTB4aF9RUW1TMXZyaEpyNlV6eXF6Z1pHVjc5SFhjc1dJeTN2Qmg?oc=5"
    },
    {
     "kind": "noticia",
@@ -329,20 +343,6 @@
     "source": "ClinicalTrials.gov · NCT03394365 · recruiting",
     "date": "2026-12-16",
     "url": "https://clinicaltrials.gov/study/NCT03394365"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Gregorio Marañón acoge una exposición para acercar la realidad de las personas ostomizadas",
-    "source": "ConSalud",
-    "date": "2026-12-15T12:12:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVFlhQnlha0ptbGcyQ2pLc1RxdkdFYlZXNTlZM2JDS2RKdjgtWkJIWWcwZFpraU5RY3JvTmVQWGlKSHdESUJYb3V3UU4wc3RFMTQ2QVNMd1Q3b2Zsa2tQdE1SR2o1M08xNUxjejloN0NJdS11blhrcWJYUGNrLWtkRGxRWnVtaW14NTF4MmVDOFMzczVMWkFxN200Yk9TU0FvdGZXTUV0OFYwMGE5cTFsb2dsMWNhWlYwY0t6WVEyM29sM1R2WWNGVFhrUzc0aWVvME4xNVZCSXdoZ2RwQXhxTG1YVXUxZXhOVlk2OFIzY0JPdw?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Bimekizumab in refractory uveitis associated with axial spondyloarthritis: a multicentre real-world study.",
-    "source": "Rheumatology (Oxford)",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1093/rheumatology/keag698"
    }
   ],
   "rycajal": [
@@ -932,6 +932,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "El Hospital de Getafe entrega sus ‘Premios de Investigación’",
+    "source": "Espacio Diario",
+    "date": "2026-12-18T12:03:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWHV5b3dOQ3RuamV2bHVlckdhMlBIWmhOa1VxaFlGNTlhVmJQV0I5X010SXRtaFVJVjI3MmRvODZkcHpoelo4OWNmaWd3V0RnbW9jUlB3ZzNGaDFoN1lwd3F5Z1NzcEtUNWpxRUtiT0pUaXBfZzZ6d1ZJZDhjUDk2bFk2ZlBBRFI1SGpSOW1n?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El Hospital público de Getafe entrega sus 'Premios de Investigación'",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-18T10:25:58.000Z",
@@ -1020,13 +1027,6 @@
     "source": "Blood Adv",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1182/bloodadvances.2026021297"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
-    "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT05452941"
    }
   ],
   "pasturias": [
@@ -3025,6 +3025,13 @@
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa080ZnBkM0FiRk9YeTFLenJtTmNqX1JuY0t2aUNnVmZXdmFXeTNNSzJjZTJRU2d3WERnZFRUeU1Ba29NR2JzNjVpcWxrQWRDTGExdDlRNnM0ekhIc0JLazNfWDZacjNWOS1HZUVLNVJCeDJtbWQ0elNoYWtXWGtnU1lESjJZSVNPRk45clVfNXU4Um4xb0hmREdLV2NERmc1S1doUDhSUmlPaHl1S1YxNllHdUYyVXlKUXZ3MjNmUzdMd01JZTZ1eHNoTzFpOTBQYjdoc1RrWXQ0UWhpdEhDUHlyVV9fcWRheTM2dQ?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "El ISCIII ha destinado 218 millones a ayudas para impulsar la investigación en salud en 2026, un 13% más que en 2025",
+    "source": "Instituto de Salud Carlos III.",
+    "date": "2026-12-17T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WOTFGNzFEeG52ZUdZQ0xveUtTZkdaRGNlM0dCN3pZOFdHOEQtUVJZNzgzRWh3RXh4Q09KcDFwajhPMGhVQUwydnktUGhJcnlu?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial.",
     "source": "Nat Commun",
@@ -3051,13 +3058,6 @@
     "source": "Anesthesiology",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1097/aln.0000000000006547"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Hospital Universitario de Cuenca reconoce a 13 referentes de la sanidad y la investigación como sus nuevos embajadores",
-    "source": "El Digital de Cuenca",
-    "date": "2026-12-16T16:22:48.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVVpaWVV2aXNyNldIY2hrX3VpR3RVZmFqX0RTdUI0RFB0ZTdEM1dRNDZINUJMT3g1bk5qWVlQRS0xZW5ncThKb2I2eE5UZC1STXpqZWxBZmhHWmdMTjlhaUV2VEtiNzgtWTM2emxRSWhhY2lnR3BaNmRzR1dMRVVyWThaaXlKTlZQakl1Yld3V0VaM0VVTTBtR0Q2alc2dUJKNFhTN3NZZW5OS2t2V2ItTk4td3RTbkJkUDUtcEdDT1BXbDMwbTRCZ0xRcUNZUXFsZnR2ckFxWTN0cTk4TFk2YzgxNGhlTlN4MFZIVnRySjJCRWpPaXc?oc=5"
    }
   ],
   "cnio": [
@@ -3369,9 +3369,9 @@
    {
     "kind": "innovacion",
     "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
-    "source": "Europa Press",
+    "source": "Infosalus",
     "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHdtcFJsRnY2UWg4TTVuVVUya01rcFdlTW52bmVlR0dKTTRJS1JPRUVSaW5janlFTXkzUHRwN1ZlcG81MEhDbUt1N1l4ZHRGTEV3aFYyWE1qdW1wa0p2UDZITjlJMEMxcUNFWVlPMTgtM0xzX3k1Z3VDX21tejlOVEEzeXZrTnplV2hpS0RxNThaMGx1dHFCMlVaYmFuTFM2d2pBejBuQjZVMk10Y2NXRnhDMDFtcVQzME5XU2U4X0x3V2ZFLWtaX0E4UmNoQjNrRGYzcGVXckFyUThZMkhSaXg2VXVudy1DVzhmcy1IUERrQXh1?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeUJiemxXU3B1VFJSUHd3dmpPTi1FR0lWSmRhSkw1WXRDRTNTbU9abjUwX3duRXZpeXdlcFJERzdWTnVjbTlhdHc1a1NJVndobGhEWmk0WGNBMC16N01xU2VRTmZEMmZ4RkFHdlRSTDRxU3NwUVMxQ2VLbll3RHRTSzBuaUY1cWptaGNzTUdxdjloTlM2V3BGcThrRDFBbVY2QU04emF6cHdkaDFJX1JEUFVGbElRUUVRdEI0a3pLbGNaaFJYRzRFakFZMVhOaE5NMzd4ci1sLVBIRGVWeFdNTThLc2Qtak1wcWhkMjRMLXVuSVE?oc=5"
    },
    {
     "kind": "noticia",
