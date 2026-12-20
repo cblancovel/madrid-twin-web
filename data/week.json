@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:50:38.464Z",
+ "generated": "2026-12-20T18:18:20.058Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -5366,6 +5366,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Un sensor de aliento distingue dos gases para mejorar la detección de posibles afecciones hepáticas",
+   "source": "ConSalud",
+   "date": "2026-12-20T11:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNWdxRElwSXp3OHFxdnF4VFp2QUtsblFGR0ptc1JXNzJtbmlqU2VENHVSb3YwVFpaLVA0SF96MzEyczNfenFRUUdfRkFxTnpiWkl1bmE5R0ZhZ0Uwd01RMlYtSUFuazYwXzBqa1VZOUg2YlloQXVVT1hWLWwtMlZKSkE2Y1ZXWHNCbFFHbUd4WmRjb1cwb1N4SWRZNnpfMXBhSkdpZ1hkZWtxUUEtc0VQV1JCWkUtTlU5SUR4UUNhbkNTTnBxWWxKbzRZYlMtRlJfRFUtOC02VzBMWUhzS3RaOVF2c0pwM2psVGRjdA?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Ciberataques en salud: un nuevo rol para la Agencia de Protección de Datos",
    "source": "Redacción Médica",
    "date": "2026-12-20T10:26:37.000Z",
@@ -5478,18 +5486,18 @@
   },
   {
    "kind": "noticia",
-   "title": "«Tras un ictus, es el tratamiento el que se adapta al tipo de paciente y lesión y no al revés»",
+   "title": "«La atención al niño alérgico debe entenderse como un proceso continuo y compartido»",
    "source": "iSanidad",
-   "date": "2026-12-18T19:09:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUxELU9oYXFpbW0ydmVRaWxtdzRyaEZPRUFqMkVHNzF3TTN5TElCYzRUNHZLR3ZPOURPaUtSdlMtY0ZGWXNNSWxvZXZ5bEs3WHdPUXUycF93dzJSWWVuTjkxUkltZ0xvYlAwOWlrbnI2V0ZTT09sdnNpZXJ5R3BkN0x2SmN6eXJXc1N5QVNSS081bEVDRTF3OS1wMW45S1NnN1o1QXh1WlpHU0xCOW9oSEgtX3g3bXJaV0R6bQ?oc=5",
+   "date": "2026-12-18T19:46:05.000Z",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc05aS0lmajlwSU5ZSUJsQ1hCWTR1Vmg2dUhfRXpHbEdKbWJEMk1aZDV4cDR0ZUlPQ29NRXR5LUNhcEl3V2FtcHBva1Zjd1ZlYjhQV1p6NUxGRjJKWDVabWdYcFBvQ2Vza05CWjJuN29JdEpGM1NSNjQ0dGxQWWhyVlVqR1ZIMWJ1bXl1U2RqdGZEWWFmUkFkNkFJQlBkTVdOblNjMk9KZTFMY0VSR0F6dg?oc=5",
    "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
-   "title": "«La soledad es uno de los grandes enemigos de la recuperación de una adicción»",
+   "title": "«Tras un ictus, es el tratamiento el que se adapta al tipo de paciente y lesión y no al revés»",
    "source": "iSanidad",
    "date": "2026-12-18T19:09:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDZpMzdYU3QtVDcyQ0dDdnVnN1ZxQXlyazh4Sm16V1F0d2RRUkVlTmc3SVNmbVR5My0yYVpvZVczZG5LWDlQcGpWa2xseUc5eFNYdFdZT25qY19sNTkxRWtTbnZYVUVqWVFENGxOYzRhS0F5QWpJTzAwSGJJdzJpQzQyWng4enRpcVpVbVZvVGJUXzJFNUtJaFpIb1h1Uk5pVWhUTjBTVmc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUxELU9oYXFpbW0ydmVRaWxtdzRyaEZPRUFqMkVHNzF3TTN5TElCYzRUNHZLR3ZPOURPaUtSdlMtY0ZGWXNNSWxvZXZ5bEs3WHdPUXUycF93dzJSWWVuTjkxUkltZ0xvYlAwOWlrbnI2V0ZTT09sdnNpZXJ5R3BkN0x2SmN6eXJXc1N5QVNSS081bEVDRTF3OS1wMW45S1NnN1o1QXh1WlpHU0xCOW9oSEgtX3g3bXJaV0R6bQ?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5515,14 +5523,6 @@
    "date": "2026-12-18T19:07:38.000Z",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBWlhTYWEzSC1BaUNxYU9vUG54MHM3c09FR204aE8zSF9ZbTZ4TTFUeFkwaXpSNVo4TmptRWxOeVJjY2dOT0JrLWNkVjNoMXR3ekE?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Un alegato a favor de la sensatez y la calma",
-   "source": "ConSalud",
-   "date": "2026-12-18T18:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkJKSGNUenBuU2YzQ2lCNlp4S09COFFObUM5MEM5WUN3SmJTV1BlejJaeEtIOWJncW0zbnBwdTlPRVdYWnJ2S25ieE9wTkFXTXA4dkhhT2h6VjBfUEVwYVgtMS01Sm1rVXUxazUzYkdWNnVONzJBT21mbjRNcmxZRUF3Uzh5blNi?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
