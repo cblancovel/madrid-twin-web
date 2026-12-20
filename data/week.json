@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:11:08.484Z",
+ "generated": "2026-12-20T10:59:50.035Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -240,20 +240,6 @@
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS3R2YlMtUnBmeTZfLUN5endLNk9YR2tlNHZ5cm9Ra213bDZ3THNVY1B4YlJVeDhkaFRBQVdQcWFPVDRVV2FUbGtNYVhtLXpvT0F0ZWpMRlpDdFZraUVHN2RyMjVHdHVMbDRYUmxmZGtoQlZXQzVZX1NzbE83YmRJQ2ZyY1NfTXQ2eFBBWVJtZEZ3dkJYQ1E2dTZ0LUk3Y3Vxcy1SNU1Vd0IwNHhNZndiYU1NQU4wQkFfLXBaZVpWTk1yWUhTX0cyczhxaWdDQ0tpcFJiT1Jqc2RFQmJPZjZOa2x1NU9MYVEwd08yOXROcHNKMkRoOUdGYkU1QUjSAZACQVVfeXFMUGc1cGtpWEpKckl6LXgybTR2V21oQU4xdG9sMTkxTjJ1aVlYbU9IblQtYlJHV2xZbFZzbFFySkRlMWhCWVFBLUs1SU16ZTMwUFJ1QUhEakEzeWtkTkprRkd2ZHFaSm5GRm1JbmsydEdjYWczbXRwRTFqMmRaNjB2Z0VMWFYzLUZKRW0wQS1QWGZPR0t4bkt1b3hZR3dQWjV4OHRTSUhqVlR4OUxES1BrS1p2ZE44YUFrajNwdDJ0VVBnMDNDeHAxUDZNallLS1JnX0JyU1Z6b216c0F2eVpsYW81OE9wY0h5OXUwUnQwdzZ3Unh3YV9UUElYakd1UjZoSEJBeWlkUVlrdGtNNVJHMWI?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "DPYD*6 allele and fluoropyrimidine toxicity: A systematic review and meta-analysis protocol.",
-    "source": "Farm Hosp",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.farma.2026.10.019"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Lessons from a CSUR referral center in the multidisciplinary management of sarcomas and mesenchymal tumors: The role of oncological surgery in abdominal and pelvic tumors.",
-    "source": "Cir Esp (Engl Ed)",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.cireng.2026.800446"
-   },
-   {
     "kind": "ensayo",
     "title": "A First-in-Human Study of MEN2501 in Participants With Platinum-Resistant Ovarian Cancer",
     "source": "ClinicalTrials.gov · NCT07226427 · recruiting",
@@ -266,6 +252,20 @@
     "source": "ClinicalTrials.gov · NCT07709000 · recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT07709000"
+   },
+   {
+    "kind": "publicacion",
+    "title": "DPYD*6 allele and fluoropyrimidine toxicity: A systematic review and meta-analysis protocol.",
+    "source": "Farm Hosp",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.farma.2026.10.019"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Lessons from a CSUR referral center in the multidisciplinary management of sarcomas and mesenchymal tumors: The role of oncological surgery in abdominal and pelvic tumors.",
+    "source": "Cir Esp (Engl Ed)",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.cireng.2026.800446"
    },
    {
     "kind": "publicacion",
@@ -803,20 +803,6 @@
   ],
   "princesa": [
    {
-    "kind": "publicacion",
-    "title": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
-    "source": "Joint Bone Spine",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.jbspin.2026.106183"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Failure of tocilizumab treatment in giant cell arteritis: in whom?",
-    "source": "Joint Bone Spine",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.jbspin.2026.106184"
-   },
-   {
     "kind": "ensayo",
     "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
     "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
@@ -829,6 +815,20 @@
     "source": "ClinicalTrials.gov · NCT05754957 · completed",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT05754957"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
+    "source": "Joint Bone Spine",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.jbspin.2026.106183"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Failure of tocilizumab treatment in giant cell arteritis: in whom?",
+    "source": "Joint Bone Spine",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.jbspin.2026.106184"
    },
    {
     "kind": "publicacion",
@@ -1015,18 +1015,18 @@
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR1JpbTJLN0d6aFFkcEhOVXM0NXZBYVJVUXV1QjdVTmphZkgwd1BtelNIQXFmdW85QUoybHQ5YUNFd0xLMXJsNi1DZlVIdk9JdEdCSjBpMmdVNGhZZzluamNvYnJNS2xJYzlMR1BZRVJJbjg5emVjdGJMOWU2YU5XSDBGN09PamRlSGotOXBCWVgzSkdWOEhxdXVmakI1eUljdDNvUXo3cWdzcnVIa293UHNyT2RyLW1Kd01CdnplWkZHMG9oSnF5T2dTSFFPTEFpYjAyc3NMUWxQbWM?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Clinical and biological determinants of extended survival in multiple myeloma.",
-    "source": "Blood Adv",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1182/bloodadvances.2026021297"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study to Learn About How 20-Valent Pneumococcal Conjugate Vaccine Works in a Real-world Setting",
     "source": "ClinicalTrials.gov · NCT05452941 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05452941"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Clinical and biological determinants of extended survival in multiple myeloma.",
+    "source": "Blood Adv",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1182/bloodadvances.2026021297"
    }
   ],
   "pasturias": [
@@ -1278,7 +1278,7 @@
     "kind": "noticia",
     "title": "La dura historia del niño ovetense Mateo, cuya vida sufrió un vuelco a los seis años a causa de un virus: la sonrisa que resistió diez años de batallas",
     "source": "La Nueva España",
-    "date": "2026-12-20T09:01:15.000Z",
+    "date": "2026-12-20T03:00:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2VwQk1yNldGZjR1X0g5Z1drdzllLWFmZVY0Tm92N29lZkFhazRrcjBqZHg4RTBCZ2JtTDktN2tjNzdkaUQ2ZmI4TmRIb3ktS0xxQ1RzX240Rk9lUEJvaHU1SGMzQkRwd2dPdHFZdXd1WkRweWE3eUlzbE5kTjg2ZXdKMThJbWUxVnNhVXM3a1nSAZYBQVVfeXFMUFNiYWRab1M5OUpqYWREbHp5WVVWbmxzNmF6enBacjNqMGlHeUhxRzh0U1R5aVJCeER4SXdpMnRnUmtUMFBJVHpPWGxJcEl4Rk1DRWk2OVB1Qm9tSDVueDJ0bng1MXZDMUNYb21JY2xhcnpxcXNZSEs3QnJwMEJfbl9SaV9zVUNHRnU5bHBZVkx1b2NyYWR3?oc=5"
    },
    {
@@ -3225,13 +3225,6 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El CNIC y la Fundación AstraZeneca reúnen en Madrid a jóvenes científicos y líderes europeos para impulsar la estrategia cardiovascular “SAFE HEARTS PLAN”",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-11T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHdUN2ItT3RTZTAxNGtjN1o2QldwbUpPTWM3YWpOTnU1TkxqaTh3YzlNQ1hjdzdXSk1iV2RYb1VVbE9iZ2Q5dEUzOVE2T0ZnQVZlWGFhTFNOQy1IVDVpaHVFXzdZVDdiN2g4Z0hveUt2MTl5RFQ0UW1YQld0eXROM1h5NkNvem1RaUtjbWNrNmFEQzhvU2FhNmVBbjFXNjBkTzM1NUN2RWNxZFFRRk5NNEg1MDJVOWZSWXVkRDRvVWk?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
     "source": "cnic.es",
@@ -3244,6 +3237,13 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "CNIC PULSE #21. Número 21 de la publicación del CNIC",
+    "source": "cnic.es",
+    "date": "2026-05-26T16:13:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV0tGZTRvZTNjRlFKRzZ4SHp5SUZ6Z2N2SUc2QUlpVDlwZkhrc2RZWEVJSkV2SDI4S2NKVU01SXNwdERLVGdoSi10MA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3825,6 +3825,13 @@
   ],
   "farmaindustria": [
    {
+    "kind": "noticia",
+    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
+    "source": "Revista Pharma Market",
+    "date": "2026-12-19T09:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Farmaindustria plantea reformular la compra pública de medicamentos para primar el valor",
     "source": "Diariofarma",
@@ -3893,13 +3900,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-15T11:16:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVV94dGZNaGIydkNnNUhCakxKMHJiZ2VUQ1hmaXZWeTlGY05ZY0pQQkUtbG0zS2VDa29kNFE5M3EzajNWUjVmNUVwQkxJQ2NPRUtWRXl3bkFETC1YMWxWWTEzZG1PbVg4VDE0VlFqUXE3alBaZDBMaVdfNlpFWFppNVJ2WUZxbTJRWlJGQjJhNXpJQkdnQTl5cnlFbEJ4dw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la Medicina de Precisión en España",
-    "source": "Redacción Médica",
-    "date": "2026-12-15T11:11:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTTEyV1JVYm5ucWZVWVpPRlkwbmlxcGVsSmVGbWMyNlBTZFdvdmhLZ1FWak1hYlJYV09BSDJDQV9obHV5WVh0djR2U1I4TUdnYW51VHBUS2cwM1hJcFV0OTJoUVpVbHl4Z1dscGczU04wQzBMNTd3TTMtbk15WmFrVy1pNi1SRnZNNHFqQnZsZUhJYVBaQ2xIZGVIT0xaSWRqeDBRZzVqNXVPN1FvWmpGX0t0SHlURjRYX2RnVVpCRGxDVEdWSkFibmxmVWNSTURoYTVFS205RmJOQVlSbnAtWU5NUmtrR2tVMG1xa2hyRFkxS18xQnQyWlBTQS1DcEhjZG5iWXhwTjNrb3k4b1pxNHhB0gGXAkFVX3lxTE1rR1JTZ0ZscWUtcHhhNGRQa0p4ck1BZ211MjBEWDJSc2hwb21BTEh3aDlzM292cVQtVE5pdFlJeUtmN01SbmRYWV9JNVpjU3RWSUpzd1NwclRZck9CZFBkRHFCREo1bWxOYm5fSnpYM2tUVnlxaWlDQlRvSktEcl9FY29uMkl4SHlMT1QtRmgxQ0pGR0JMR2pDQXJRX00xNnpPaWlaUGtVNHJodE5xNThUUk9aX0lxRklCRnRrTWdDcklPMkVnbFA3US0zeXk5VWlDVmx1ZFhBWTdXTmpJdTlIRjgwRkQ5dENDMTFIemZtdWxyRWtVel8tcklrVFktRlVjek11NFRKZ2dCYmtEX3IzczBGa2h0QQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5311,6 +5311,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Cuando el fracaso tiene nombre y apellidos: una conversación pendiente en medicina",
+   "source": "Redacción Médica",
+   "date": "2026-12-20T04:15:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVGJwbFpzb0o2bURUdEtyd2RPVW5CNFdRTlh2ZEVkR29Ca2pfSE1wN2lNNEtfdllHTG1yWHZWX3h6bHVtT1NCWVN6MXYxZGxYcVM2Q2N2cnZmb1hJNjhBQ0xXWmhUSkJaNFRuLTRYM25ZXzFYSjBleVBwaTlzODBGaGpkSVI0RU5PY0N3emNuNW1pY1Jpb19aM2lra3lISHpCdTBmYWhCTGVzeVNpY0JGMTZCOWNjN0hyQ29DbXc2VkF6ZXFUX1cxMXBzQWsyeGxjMFVmdjZLb1UtaWfSAeABQVVfeXFMTVZnWHBlM3FidGpHODNTOGVQNG5VN19qSFRRTHcyYVZObVQ0MzdZSE16UnhUSFFaUTRuckJOY05YYXdsdUpWMUkxdDVfQ2VkRGxMcHRYVS1FRTdGejkxWEhKOGVHYnZEYkVsWExYelpLdWNaei1lTVBVUmF0VEFUOW5CQ0hfR0xFQVQyeVVMV0JieEJ4Y3ZqUEQ1SlBuaWtvdmRaNFdmYk1HdXc0dEZfeFJqc01oN1BxWEhYRlhpSDB5ajhOUThqY29oYXhIVG83N1M3cXRLYUhYSnBtZDIzOXY?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Los pacientes confían más en su médico de Familia que en el sistema, pero el desgaste lo paga el profesional",
    "source": "Redacción Médica",
    "date": "2026-12-20T04:10:00.000Z",
@@ -5371,14 +5379,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-19T11:21:53.000Z",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWVNpMnVreUoxa2RZWHc1Y3FvNWtGSzZJblZocWZabnM2eEZLQjNXVVdndTE3RnJxY25oWVJ5Z2x3RzJIWFY5TGZDM0tUSThBY25sSmJObU45SWRwbGE4blRlWkVXWFFpclNCeURKTFExQWZQUVNRNWRHOTE1SFpjLWVEcW5XM2MzUG1EdGtjZE80OVFiQ0J1cXVDX1YybmhIbEUwRzZFX085c1VNX2luUVJiMlRpaUhuZHVBS3k3dTdZdG5PRkNqeTA0MXdZMWxocDlfRGVNeFlrVEM3aTRmUDRycmVWWkRGM1Z6amlVTjJ4VkVMb05DOGowVkc0NGxCMUpSd3BUaThJN2dBMUdZ0gGUAkFVX3lxTE1kaF9kZnYyekxrV09xUUY0WVpFSTVpel9vbmxmaEFjWmlsNjlYNWZWUVVFbk1iQUcxZ3BrdWl5Z1BfaVVoTGh2STQzeXpPbkFrSmM3TjdvYWM5eml0TnRFbzhZQm5FTHlsSENGb1hiOVhuTnE3M2d3MG14Y2hQZlBQaDBrVmxCWHoyZEY4b1doQ1Z6MjNWN0ZERjZKUldCdzVheFNXc043aEdWRXdrbl9rOEVlcjFpcVYzQ25WT3FidnZZM2FjQmhDRm41c2x3Qmt5cHppdTE5OG9wLVkxbGNGS3NLY0E5YXNrNlQ4QWNCZnJGMVF2bVVqUENYQno3U0lwVm5hdHhueDJ6amRWanlLRi1sWQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "María, la veterinaria rural que combate la falta de relevo generacional: \"Estoy testeando si es viable ser autónoma\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-19T10:52:47.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSmxFZUhvOVpGRXFLWm9IcGw0QTRPV3lWZm5HdnhucFpaRjVzcHQwcXBLQnRxbTgxODJKQVFLTWtBUVVaSjdWM1E1UklvcVo1VnNaWkx3dHA4Z0lIRENYa1ZENWRNZ1MtMVpTTl9fby1MZ3pzU3NCdjJpME81SnlrNmt0T21pSnJudW11a2xQNDN6MWE3X2VXNkJNRUIwb1AydUxCc1BqUWdQREYxYWZGMzJiZ3k4S0Z0emN1MEQ0UktMaHRFaXdjVmFYVXdsTU1jVjdkZ1pocTlkMmVhREZ1blp0M2cwdXhyR1dDb0xkR0Q5NElSZmpMelRneTFsV1BMM0MxZmlDRzRwNHF2VlRoV2hoZjk1QmJGaVHSAZ8CQVVfeXFMTjUyM2ticjk0M3ZfYjVLNk95d1pCQ0xwOXhmZkFzYkg5VzdKSE9aVzd4NXdPYk9PWFhDR3lDVVBPVFUxand1TzVQeVlkSVp1R1YteDBCbmJSRFAyRTRUeXFlRUJvZnJ3SktCbF9GVHM3U1JBbkQ1RXVzTFQ4Q2Y5VXZINGVsME5zanE5MWN2amljbDFxS2hqektQT1NsWDNQU0ZWeVhTdnhva18zclN3aU5Ybzg4TkNrQjJFSHlNd3NyNVdhUEpHRVEzaWJ1bTQzVFZkM0FVamRUaDB0bGYyaEdpcGV6c2ZDS2lXWWsxYW1kdnU3WXIyTDR5d2lpbnVVTjdkWENyNUNPZHc2ekVVVDluUVJaV2YyTDJGSWZlSDg?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5470,6 +5470,14 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "innovacion",
+   "title": "La Comunidad Valenciana aprueba una OPE con 5.744 plazas tras el acuerdo unánime con los sindicatos",
+   "source": "Gaceta Médica",
+   "date": "2026-12-18T12:48:11.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2pHLUN0SXE4TGw5c0xwUUtkSFl5cVNZcFkxWkZ3UE9XMmZZcHUzdU1DbzJoVlExMEpvZFZEU0tQaFlsLWtleDRINVRWZUlTa0Z1NW9VSUFQbkVrakJuQ3h0NVlLUTgxWlR5MXNMRzhZZGpsYk9Qak5jUnZ1UzRCTjhxY3Y2OUxWSXhGTFVXV3ozRGJ6YlE?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
    "kind": "noticia",
    "title": "Aragón crea una nueva zona básica de salud en Zaragoza para adaptar la Atención Primaria al crecimiento poblacional",
    "source": "ConSalud",
@@ -5539,14 +5547,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-18T11:22:47.000Z",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91cXM4WmN6bmF4YU9yTUNwbkluRHlWSlFaRXNLX05TWjRNQ1UxTzM2VmNLMXNEUmtQQ2Z6cXJhZnp6RUItcmZrZzdrQW9EZFF5WHRj?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Cádiz encara el 2027 con 32,5 millones para un nuevo hospital y el impulso de sus centros de salud",
-   "source": "Gaceta Médica",
-   "date": "2026-12-18T11:04:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzQtTUNBWENRMXZhZG9XNzhrcmtEeUV2VU9Dakx2MlkzX3NDOUowektydEFaS1ZfRjVxNEMyMlJveE1DMWwzRl9JS0JSd043d1ZlZUwtb2Y3aHE3N3FGRFRzaWR0ZFJNQ1J4cU9senN1dU5hcmZ3ZWZ1dGVYYm9UaWFmM3VXSTVZM3F0T2dBZURZZjE3azM4d3NxM0I?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
