@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:48:31.653Z",
+ "generated": "2026-12-20T12:37:18.864Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -3711,6 +3711,13 @@
   ],
   "aemps": [
    {
+    "kind": "innovacion",
+    "title": "María Jesús Lamas: del trabajo silencioso de la AEMPS a liderar la agencia del medicamento europea",
+    "source": "GranadaDigital",
+    "date": "2026-12-20T09:55:58.000Z",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MWUlSV1V4bE9fQkdmWkZnclhZYW1tSG4zVy1qV1VPWVduRm5QQ2FJbGl6VnZPQlpWc3J4eWl4QWMyZXF2WFhpeTNLazhNRERha1BaMFJmenBaMS1yU0RDQ0dnMFF0M2tya09tcjlqRQ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
     "source": "Diariofarma",
@@ -3814,13 +3821,6 @@
     "source": "Agencia Española de Medicamentos y Productos Sanitarios",
     "date": "2026-12-16T12:15:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVEZpRHdaY0tSNGloWnRxaUVRSlpLVHh4TlVLTlFNYjY2bWZzUzBNaHBQeXFUVWxjRDl3RlBDeFFzaTJZVTIwZHJDSXlBNUo1aDdIZkExQ2xpVHlhQS00QjF0eDRGTnFRQ3BlVjNyNXdIOW5NX044eXVwaEpiTW5MLW9YSFVveXk3Wl9uaXVrdmRjbHUtTlBROXZzZGoteUhxTXlJVTVIU1J5QQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Agencia Europea de Medicamentos elige a la española María Jesús Lamas como nueva directora",
-    "source": "Servimedia",
-    "date": "2026-12-16T12:12:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVzBUbXdPLWx5eFVqOWpnUnNKNHpBcmdOdUVPTUg1MGFWNFphQzBMR3NSVDZMSmxwd01CdlBLOFVzYnVoeVZDbS1XZHpRWUh3dEhVU0szLVJabUxXZjJuWXZLQ2FaODlqSDVXN19adEM2dU11QkYyclhUSW5tWTBFTEx5M2tYc0ZnZnk1Q0xWZHhYM1Z6aW9EVEt3VnJ0VmRRdUxGQVpCQmdoMWNEUk5NdWV4VWRwMXJobThxSHVaUkJ0bGZlVFM0?oc=5"
    }
   ],
   "farmaindustria": [
@@ -5311,6 +5311,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Diana Morant agradece la labor de la sanidad pública tras su ingreso por problemas digestivos: \"Es un tesoro\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-20T12:01:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORUctcDhUcDBRdDJYVWZ4RFdMZTdaOEdtX2JVSElQOWU0YWx3WHJkdkdHT1Q1bjFqdXN3c25hZDRlckEzdGxKVHRUcFFaTjdDRldVYnpCX2lqNEQ3TVQxSXJuWDNxWTF2TWNZcHVsOGpMLWd3ekh1ZUhydjRNaVB3aURFYkU5YVpvRGZjQkZ3bW5JMm9zMjZ5RkNxV1lLbEpVYi1Fd2lXcXotNDBOQnZ3QklnUnBKdFY1TUdadVV2SGM5UnE4RlctaUo3N2RMSVI1RUpGSFdiTDJtN1NaajQ4a2QweERGRnVRRDNyMktWWUxQeDM4QXd6TUhtOVoxNV84LS13M284ZkFFNVXSAZACQVVfeXFMT0JUSmFqVEpuQjh2VWpaQzVUNXhXX2JtQ2J2eVRaODNXLUdhRjFxd05Da2ZNSHlxX1hkNi1QbWg3R1hlVUFNdnJCR3hzTXlBRi1zRUNRd3dqbk9ZUE9fRlJVaWh2MHhXdkQ2UnlCWnlrTFZ0dmtvZzZyTDl2WUR3MTBxZV9OZkhNWVo5c0FnTWZ3bU83UU93WU5OT1hvdlhOdER2eThiQ3BSdC1sbUlBNVhfb0M1V1BBdzJ5Nkw1ekpuVnR4N282UmdUcjZZdzB4aFpmTVVZQVgyVEk0amE0MGE4TXpZVnVDUjYyVnB3VmZXWmdtNGFoeG15dUV0QTZFMEZ5Z3VvVWMzV3RjQnJKREs?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Juanfran, el MIR que humaniza Pediatría a través de su piano: \"Son cosas pequeñas las que hacen un sistema más amable\"",
    "source": "Redacción Médica",
    "date": "2026-12-20T10:11:00.000Z",
@@ -5324,14 +5332,6 @@
    "date": "2026-12-20T10:03:59.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTUhrZzNnUk1lLUlEemRpa3hFR1RKSjZDSUJLQ3R6ZWZpOU1td0VlNWZUcU42bFYtbGRZZVRNaXFOY09lY3UzSmVzNUU3OGFJOTZCYWEwODVvcnctWE0wU3ZLWGZsUXcwUEw0SVVVTlFyM1Q3TEV1WEhLQ3pTU0hMR3NsVUVGVXhLVkNFMjN6M0VBaHE2RC1NSDBTVDJNYVBnWXpJZEF1UWVFcjhMZWZYVlRuY3MwTVBVVzVWSU5lTnBHZVlyUkYwcGdSd0NiNW1sRDNmX1NndzNYUmVkRVV2Q1JxeWTSAeoBQVVfeXFMTlBvT2ZiTGhhMTRUcmFxME9ianFZc0lpa2kwczZPa0g5SFVoWXFDSnY3TWVTd19YbGV3Y0c5VDlscXRiU01qTjFrQkNyR1pyUDBzd1N4dEZmeFROMDlyamotUlFMU2RWRkN1UVZhMzRzYm8zNEhvS3MyT19CNUkwYVBOdlZPUXNpcWRyMU9sM1RVNFFXTjF5YjFRa0VyeWNPeEp3TVFmUl9NMC1hODFxN1dQdXRLYWZQTTJVQTVuY2EtMjJITURmQUFKclVubVVybEMxdnltSW1TR21EWENJd3JkRFg5UW9wMXR3?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "¿Cómo han evolucionado las cifras del cáncer en las últimas décadas? Incidencia, nuevos perfiles y retos de futuro",
-   "source": "ConSalud",
-   "date": "2026-12-20T10:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnExZjdDV1g4eVdGVkZkYWNhVV9MaXNMUWl5WWhNY0w5clhycTgxdkdPX1FaWWlEREpwbm5VMm1QZHJOMnFBQkhFWUd4RUltTkRYMFhvTjV1OWlVZG5wdzE5S3c0cGk1RW0yN2R5aF9UWldDbG5ZZFVodjFzaGJodTUxaDQ3aXFUWDJ0YmpiUGozR2MyR09yNy1YcUtxWHhOM2UzUFM2ZHBaMHdwNjIxcjU3R1Bsd1A1OGQzdEZqU1FrY2ItWWl4UEZuR1lVM2JWYWc?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5379,22 +5379,6 @@
    "source": "consalud.es",
    "date": "2026-12-19T13:47:55.000Z",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RXBrVlZIeE15V3lJRk5PQ0NEV1JMUnJZR1loRlE5ZUpSc1RZb0VWOXFfZnZzS1J6T0U2QnZMbFFWbktGS0NRSlVvTmRNaXVlS0Q4Q0loMXY?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión",
-   "source": "Redacción Médica",
-   "date": "2026-12-19T11:43:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2xkYjh1U0FxRFhrV0YtUWJXRFJ2SFhSMVBnS1ZaZGdnZnRGOTExNUVyRV9xSkctU0I3bjlBTEtBZERrTUlqREIwSnpvVS1KN19KZlpyN09sck9kWVJLY05YOGQ2czI5dzZrRFJLUV9MTjBSNWRtS0ptWE90RnNHa1JoLTlnWGdZUmt2bERTM0p5WVo1MVhFVUYtVWtQdDB6NmRSMnhPT0tCTFNqQ1U4RkthaEhEVjlTdFdETjJsTVI3cWVVMXM4V05RYU9zWDNNZjdvLWJhQkRVdDlIVWVqS0NlamJmQ1ZzaWdjbE1DZ25MS3hGRVRudXpFQTNTTmFMMUt0eTN1d195bEowYVRaWFA5Z9IBmAJBVV95cUxQTGZVaDB2bTVWMmd3Y083b3c2ckdjc2dkZTFTVUZhdjltZm5vUmtfdW8zWHpCNFNhSzR0UWg5aFRCLWVZSXNxOUhYZzNQU0drdG9aR2J6T29VTE9CT19IMUk2QXY1X2JJMi01b2hLUUhIRkRiZmZqZDJNNk1KYmxGaVBoZ2MzbjhJd3lNUS0zZ3Uwel9lM0tvemM0OFo4T2F3c3VTQzIyQlg4em9oNWZxdXNlcTNtTlZ3bGFXcHRVc2dKSTI3NGJoSUdSdUlFLWlfdnU1MHItZXVCSFpyUnR1RFhGQVZ4ZkFPZS1oTDhPSFhSQzZiQWdNYkwtSjVYTEFqSHFjRWJ2WXk3SlM5ZVlYWDhkNlF4MG5a?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Identifican el circuito cerebral que vincula la adversidad infantil con una mayor vulnerabilidad al dolor",
-   "source": "ConSalud",
-   "date": "2026-12-19T07:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGZYT0l0RHFVUEJ4dm5nZDhaQ3F0ZElNY0MtRW80WVkySDBuMDk0T0ZSR3JXVXYzQ01JQUh6NHhIV3ZCT2NYM1BxZkt1cFBfenFILTl1cUJmNndYM2xRR1U2QzJLR3h4WFJwV2RNS1hFcEQteVRrSGpYRTZZRVM2cFZnazgzcE9QdlVyZDAzeTI2YzRYREdSN0wwa1NuVHBGaDdxdi1RSzByUXp1VFhmWGxaUTRxVTF2RFc1cGJYNDFEVDVqdi1BVFBEVExsd3VjM2NiN3dLRmxtczlo?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5463,6 +5447,22 @@
   },
   {
    "kind": "noticia",
+   "title": "Antibiograma Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-18T19:07:40.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vUmdmSEhZTVBlZjd3ZWo2ZlVlNWlzR3FNaXJURGpRU3VyOW4tT1NtclhZRHNpUFcwb1kydTNnanlaREljbnczNXlHRjMyclZxX041dw?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Serotipo 3 Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-18T19:07:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBWlhTYWEzSC1BaUNxYU9vUG54MHM3c09FR204aE8zSF9ZbTZ4TTFUeFkwaXpSNVo4TmptRWxOeVJjY2dOT0JrLWNkVjNoMXR3ekE?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Un alegato a favor de la sensatez y la calma",
    "source": "ConSalud",
    "date": "2026-12-18T18:00:02.000Z",
@@ -5483,6 +5483,22 @@
    "source": "ConSalud",
    "date": "2026-12-18T13:48:53.000Z",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSTc3V0c0OGtEMlBLelVFR2hTV2FjVFF3MWlKT2dXem8tek9OX2ZQNVgzZXdXc25YQTlOUEJiX1BPcTROY0xKbE1KN3pzNHNhbjdWQnpZM1lyOUFFX1V5WGV3WDcyQk5zME5IU1pEWVJGb1VaaUhydzRqXzJNZ1o2WnhwaVBxRUktNkxDeTd0VHpHZGhrTUpfbmZ2Tk9mVnptenU0blhtbHVYdWtKb2QxeVNkc0pabHFLalZfLVc0eU94T0NUOElpTy1HQU9VTE1wd2h0eHd5UDFlWHlsMnZaZjNXeHhMOGpOVmpycA?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "La Asociación ELA Región de Murcia recibirá 397.200 euros para atender a personas con enfermedades complejas",
+   "source": "ConSalud",
+   "date": "2026-12-18T13:18:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNnFEQlhGZWZfUFpYUmlOdElLQl9SMG0zZjAzY2E3S1BRZlVPdE5ONEI2c05GbG9lcnZHdnQ1NFVSWm1La2J0QTZQUWNiLVJWSllNSFNyUjZCSGFBYkxCU1ZZLVpMM2ZlbHhiMmxpdl9CS2p6MjRsbmxVWFk3a1ZOWWdOV0dQMUZXRlNYNkYxMEhkYTBybDRVUmRUZDVPaU44cTRSbUFlOFJ0R3pzT0MycWJ0WG1TZnItQk1WbjctamRhT004eWFxTmI5LTE2c21lamNiMG52VEtETEdIdlo1MU53MnQ2Q3R1Ymc?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Los médicos andaluces piden a Antonio Sanz más liderazgo clínico y mejoras en Atención Primaria",
+   "source": "ConSalud",
+   "date": "2026-12-18T13:16:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd1BMY0lXbm5Vd0pZMG10VkxoNEE5di1vR0hLbThfd0lzU3hsdjd3Szh0Und1d1ZxdUpncVJOc1dDemJmTTRIVVdYaXVrSGRhVnQ0MktVa0VkaEVTbjlyTXJwTHM3OVVqNjRJOWpfTTB4cWZqMDdoUVNNVnpJaEthQW1uUENqUzJKQTg0Uk03aHQyWkVsLUdXakliNjFDbW1BaEVZc093eFpJRkEzUWcwazBkRHJQMDhFV204eEJfT1FPT08zYkNMY0s4bThaMHV1dHNBcmtUUWFaVEpUa3c?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5518,35 +5534,19 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "innovacion",
-   "title": "Madrid aprueba sus Presupuestos para 2027 con 1.169 millones de euros adicionales para Sanidad",
+   "kind": "noticia",
+   "title": "Profesión",
    "source": "Gaceta Médica",
-   "date": "2026-12-18T12:18:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUxwSnZBZDMzQnpqX2VsUE05bkFWNUtCdXRwNXZYcF91VFBKVHBMZXpPcUhXZlpCYV9yLW1ERUdkbTJwNjNrcWdKYTV1RlEwZmlNWVpVT2ZUbHVldG96VWlCYmJrcnBWcWp2cnFlaXlqMGN5UE9McU1BRGxqNURfZTlWenc?oc=5",
+   "date": "2026-12-11T13:15:37.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8weElJb3pSVnlaWUtOSXdJREJpODNnYnBKTzZjcVRYRFdUTEx0bmRRazBBU1duY3Rtck5HdXdJS3ZlSC1BWXM4ZVVJLXFnb2NWb2lGWVZtamJzWGVBeEZSU3d3?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
-   "title": "Retorno de sanitarios Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-18T12:10:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SUDlWOS1feHdBUXFsS1ZuMGMzTDhEUElsNjYyWXVDSWE5dTI5QmFkdWNaM1hWUjY1SGotaVM4S0tobHhXYXZfR2diNjhtek9iWHJhdmRrT0FpcXROQm5Hcw?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Andalucía perfila la estrategia 'Talento SAS' para estructurar el retorno y la fidelización de sanitarios",
-   "source": "Gaceta Médica",
-   "date": "2026-12-18T12:10:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnU0M0k0Z09JeUVTZGRoN2lOdjV2cW1VUDFLZjJjZ3NQc0FEU1N6eWN2YWd1d1hnWVZzeUtQaGFScS1GT2pyUW5GLVlReEpORldEblJxUUlDYWJYektPaHJSWXF6d1p4OC1kVnVJTktUenRHZDNSbU43bjRJZEprc3pCMW40RWNuWDVOWmNraGNyX0ZuZXBvVW1yemZvanJFZEE?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La Otra Mitad 2026 archivos",
+   "title": "Entrevistas archivos",
    "source": "iSanidad",
-   "date": "2026-12-18T11:55:52.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5URkVjQk1vRmtHT0lHci1sejVFdUk4TDcxdG9lb1NreVRVUktLcnRhM0stUVBoNVVnY2FvcmZHeFJsbEhtM3Y0c0piT05yQ0pGa0t4a3dPTms1MElHRWo0?oc=5",
+   "date": "2017-10-16T02:50:50.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92RVBKNnVVSXAxakhrNGRVYkxUeXNJYUZKUWVBVEVUMXdLeGo1MEVoU2ZfRHpiZmI0SWpYNGk0YkxnNkhSV3R1TU55V3BteUdxRnNuem4tUQ?oc=5",
    "outlet": "iSanidad"
   }
  ]
