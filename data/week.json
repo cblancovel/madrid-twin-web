@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:03:48.582Z",
+ "generated": "2026-12-20T02:52:46.966Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -1751,9 +1751,9 @@
    {
     "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
-    "source": "chamberi30dias.es",
-    "date": "2026-12-16T15:03:37.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEtVeTltRDZVeFlsYmlqcV9KSnl1OC1reWJCdkJXMTgyVW5QUVRXOFR5aUpnM0ljMXVuRXRleWZIZXlzczEyeXlnd3hGQkx1NFNPOXdUREVSTFFDSnYtS2xfUWdGVFRqaU1lM0lmbVoxWXJWNlBKTHpleC1Ycms5Wm95TnBDb3Z3ZmVPbGxMVGNJYnVPT3MtUHF6eTlMVGJYN0hV?oc=5"
+    "source": "Vithas",
+    "date": "2026-12-16T14:50:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1pzOU9CX21TaGxQWHNlUThWZjYtYlIycGtLZHY5bnltLXdRSXd2M05PMzZuZWVWUEsyS0FaZXZVRFZTTFNKUndMMHowT3VDbjNwLXA1YkZrX3dpeTRaSURGUjZ0QW96WXlJdjBwWXdBd2hHUF9uWDd1amhiTDVUeVJMQ2xRNXhweWlWb1RSdGx2UmE1c0FSNjJiZHBYY1QweE9YSXp3SFl6WG02dGdpcGhCeDAxMlpPb1hOczRUdGdwRklaU0Z4Qjg3OA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3204,6 +3204,13 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "El CNIC y la Fundación AstraZeneca reúnen en Madrid a jóvenes científicos y líderes europeos para impulsar la estrategia cardiovascular “SAFE HEARTS PLAN”",
+    "source": "https://www.cnic.es/",
+    "date": "2026-06-11T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHdUN2ItT3RTZTAxNGtjN1o2QldwbUpPTWM3YWpOTnU1TkxqaTh3YzlNQ1hjdzdXSk1iV2RYb1VVbE9iZ2Q5dEUzOVE2T0ZnQVZlWGFhTFNOQy1IVDVpaHVFXzdZVDdiN2g4Z0hveUt2MTl5RFQ0UW1YQld0eXROM1h5NkNvem1RaUtjbWNrNmFEQzhvU2FhNmVBbjFXNjBkTzM1NUN2RWNxZFFRRk5NNEg1MDJVOWZSWXVkRDRvVWk?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
     "source": "cnic.es",
@@ -3216,13 +3223,6 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "CNIC PULSE #21. Número 21 de la publicación del CNIC",
-    "source": "cnic.es",
-    "date": "2026-05-26T16:13:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV0tGZTRvZTNjRlFKRzZ4SHp5SUZ6Z2N2SUc2QUlpVDlwZkhrc2RZWEVJSkV2SDI4S2NKVU01SXNwdERLVGdoSi10MA?oc=5"
    },
    {
     "kind": "noticia",
@@ -5241,7 +5241,7 @@
     "title": "La hoja de ruta de la longevidad saludable",
     "source": "Diario Médico",
     "date": "2026-12-15T13:22:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWRfUDZuSGRKOG1md1gzNng0OVVHY180aFhKR0t3a08zaThLZ1NjZEpGUzV3NFhoaWJZLVBoclRsTDNMSzBUcXpFUkt2TTZHcW1jR3M2Vm1NMGgtYVdNYW14ZFRDa1cwODdza0xXTXpTaGpXTWtLQjk2Q2pSdWxzbXRtNFJGLUhOMVNOZjNfWUtHMUtQcEo5aw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1VZaFJ4dm84b0dTT2IxNkMxWHNCcFZnNGxDZlpVOUFONUZJanFuY0xDNWtBUWhraDg3ak9HZVRuXzJQSkFaRldma2V0ZHNHSjViQ1paSWdHckxKczFFd2QxaGdPZzBveTR5ckRuZFBHWDNETXZic0xIZkZxZWNSMUlaSF9wNFV2dmJn?oc=5"
    },
    {
     "kind": "noticia",
