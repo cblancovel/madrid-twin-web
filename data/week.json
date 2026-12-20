@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:34:26.586Z",
+ "generated": "2026-12-20T19:55:48.481Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -1772,9 +1772,9 @@
    {
     "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
-    "source": "chamberi30dias.es",
-    "date": "2026-12-16T15:03:37.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEtVeTltRDZVeFlsYmlqcV9KSnl1OC1reWJCdkJXMTgyVW5QUVRXOFR5aUpnM0ljMXVuRXRleWZIZXlzczEyeXlnd3hGQkx1NFNPOXdUREVSTFFDSnYtS2xfUWdGVFRqaU1lM0lmbVoxWXJWNlBKTHpleC1Ycms5Wm95TnBDb3Z3ZmVPbGxMVGNJYnVPT3MtUHF6eTlMVGJYN0hV?oc=5"
+    "source": "Vithas",
+    "date": "2026-12-16T14:50:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1pzOU9CX21TaGxQWHNlUThWZjYtYlIycGtLZHY5bnltLXdRSXd2M05PMzZuZWVWUEsyS0FaZXZVRFZTTFNKUndMMHowT3VDbjNwLXA1YkZrX3dpeTRaSURGUjZ0QW96WXlJdjBwWXdBd2hHUF9uWDd1amhiTDVUeVJMQ2xRNXhweWlWb1RSdGx2UmE1c0FSNjJiZHBYY1QweE9YSXp3SFl6WG02dGdpcGhCeDAxMlpPb1hOczRUdGdwRklaU0Z4Qjg3OA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3369,9 +3369,9 @@
    {
     "kind": "innovacion",
     "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
-    "source": "Infosalus",
+    "source": "Europa Press",
     "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeUJiemxXU3B1VFJSUHd3dmpPTi1FR0lWSmRhSkw1WXRDRTNTbU9abjUwX3duRXZpeXdlcFJERzdWTnVjbTlhdHc1a1NJVndobGhEWmk0WGNBMC16N01xU2VRTmZEMmZ4RkFHdlRSTDRxU3NwUVMxQ2VLbll3RHRTSzBuaUY1cWptaGNzTUdxdjloTlM2V3BGcThrRDFBbVY2QU04emF6cHdkaDFJX1JEUFVGbElRUUVRdEI0a3pLbGNaaFJYRzRFakFZMVhOaE5NMzd4ci1sLVBIRGVWeFdNTThLc2Qtak1wcWhkMjRMLXVuSVE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHdtcFJsRnY2UWg4TTVuVVUya01rcFdlTW52bmVlR0dKTTRJS1JPRUVSaW5janlFTXkzUHRwN1ZlcG81MEhDbUt1N1l4ZHRGTEV3aFYyWE1qdW1wa0p2UDZITjlJMEMxcUNFWVlPMTgtM0xzX3k1Z3VDX21tejlOVEEzeXZrTnplV2hpS0RxNThaMGx1dHFCMlVaYmFuTFM2d2pBejBuQjZVMk10Y2NXRnhDMDFtcVQzME5XU2U4X0x3V2ZFLWtaX0E4UmNoQjNrRGYzcGVXckFyUThZMkhSaXg2VXVudy1DVzhmcy1IUERrQXh1?oc=5"
    },
    {
     "kind": "noticia",
@@ -3682,6 +3682,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
+    "source": "Madridiario",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3714,13 +3721,6 @@
     "source": "MiraCorredor",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
-    "source": "Telemadrid",
-    "date": "2026-07-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
    }
   ],
   "aemps": [
@@ -4910,6 +4910,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Raphael vuelve a los escenarios a lo grande tras el susto de salud que interrumpió su gira",
+    "source": "ABC",
+    "date": "2026-12-20T11:36:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaks5b0JmbUZZMFRySlVvZnl5UXpmekpWSWF2ZWFKdTJpRWZZeFJyN3hGM3dxZW9mMUlmdmEzcXZScXJvLVBwUUZ1XzBpSWNMZktuaTFWaFdadmlubVFYS0JBMVVhNzJrU2xuRjZyUjRZeG8tRW85QlJ3VklYUUJsUGtIYlpLaW94dW1YN1A4SUVJcWs0aHd1a3R1ci1ZbVFs0gGmAUFVX3lxTE05YVEzdmg2dHc2WDdabHl2ZzA5OHU4NlRiMzVZZkhzRUd2MDcxcjJmQVZrYVZBQVpvX1ktZmFqaUVGUlVweEtFdTdYZVdEVTB0Y3ZHUDIxNUNNREtJVEZMSWVqc1dQN2YzcDFxQVVnVjh4clliSkNKb3NoYTFJS3ZLRFV0eUZaY2lVX0JSRV82YTQtaXR5b1BnNl9KMVpUcFJkM3QtUnc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 978",
     "source": "ABC",
     "date": "2026-12-20T09:36:49.000Z",
@@ -4998,13 +5005,6 @@
     "source": "ABC",
     "date": "2026-12-18T12:27:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRWlUZkpMRER4ZzF1eTZoUHEzNWRIYjRSNUFHbzg2aGRxTW50TEtZb0ZaQ09RdG5kZzFPMHhjLVpuUXk0cldJS1BmZEkxNm1fUWg0LVFtdTM1Rm1XblN4eDdjd0xmVU85RW44Uk9EY0RMN2F2eUhKOHpnZFlXR1lpVGY5dVYtWDBiMXBYd3JKN0NLNWRHTjNNbU5kWWtxOGRq0gGmAUFVX3lxTE4zM3NEZ2lMeDhfc1E2bnM1eEZKclM5N1lSZ2R4NURod3NmVzBjUzQyMUk1T1pzMzR4OGVzV0NYMEJONVJScmFjUWpCbTJBcDl6OENzOFB4aktvQW80UGpRMXd3bmpYbXlPeWc3a180SnQ3SGtUYV9sMXcxTWtkemFvV2VFeGktR3ZibHZ2cExOOUVIUXN5aF9TcUN1cWc3WkhRZHBMSFE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Irene Villa pasará la Nochebuena en el hospital junto a su marido: el pacto que han hecho frente al cáncer",
-    "source": "ABC",
-    "date": "2026-12-18T11:31:03.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1NpRTRoUGZQM2tteVE4WHV0Tjl6Qml5WW1yZy1GU2pPdkNKekJoVnRNcndEcHVFZXdINzdKdk1hUTluQkxvRnVlTkIyTWpleGZpYXRvdTF1SW1PQzExeXFxTUFuU2doenFlMXJ0eDZsVS1rbUlnZjVyRWd4c0ZPWmpjaUdoOTZtLVBlUzhsc2pDTEUxUUZ5NVBxSGF5WXBD0gGmAUFVX3lxTFAyTmVCYm9OTGNKRXNxMExUajZ6YUV2N3pxenpab1RZaDRPME03blJRWWpnQzRTZnNKbFZaWUJ6VWZQWGtHcHVkeURySGhSMXlIeWtCejNidTRwUjhhU0ppMm12bFJ5clQwaHZFUFU2dE1CR0lOQ1dDZ0ljUm1wRFRXRThGdVN2S083ZkxSYUhWemdoMnBEZkFOZDllczRmcWVsSlpPV3c?oc=5"
    }
   ],
   "rtve": [
@@ -5325,6 +5325,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "\"CamAPS Liberty, powering myLoop, permite valorar alternativas para personas con diabetes a las que las herramientas disponibles no se adaptaban bien\"",
+   "source": "iSanidad",
+   "date": "2026-12-20T19:33:10.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSDM3U2t0RGZlLUYzVE00M2tPaXQyTlBzNGx5NlV4Y3JzSk1WdlBuRFNUMnJ5QkREcE13ZDJvVDNLanI2UGhhTktSNFdZQTg2QjBXVUpGckllVUo1d1lNcFFPQU5INnByWGVFeU82dU43eG5TS2NHbnE3UHJmYThxRDNHYzJuVko1bzJ4bGVxM1FsTmxEa2JLMHpoZnh4akNVeXZIUFM0SjBGb3RTY2dibWZkaHpHRWpnTnQ5dXVTLUs5SklVc1c5RDMzbW1SU1VOTGN3T205cDg3UWhSbDB3b2ZkRk5SSlk1OXhNMmdpd3hDdWxuSVdvYmdTYTJaUTlRaHl1VVV3?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Siemens Healthineers presenta un nuevo sistema para ampliar el acceso a la tomografía computarizada con recuento de fotones",
    "source": "iSanidad",
    "date": "2026-12-20T19:33:08.000Z",
@@ -5369,6 +5377,14 @@
    "source": "iSanidad",
    "date": "2026-12-20T15:31:55.000Z",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPclR1U1MzM2VqYzlvX0lmMEotbnJUOGNzaHZzOHBwR3VKTGRjT0VqMTNiUUVlV3h1S2VaMjZ2Z0ZOU2RFMlVkemlWZW9zZzh3Zk8wMThwTXRvMkdvLUdaRlliVUllZlQwSmNkWk13TzB0NllIYlN3TmpReTh1ZUl1dXJzMnFVWV81QXhlalhwUmFkSDIxTi1OdDdITl9SVDljRERpdFpWYWVCZnpVVGlSZmVTQVFzVml0aXBaVjdqMWhzYUV5aHRUOWxWekRhdw?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Un ensayo de fase III refleja la diversidad genética y clínica de las encefalopatías epilépticas",
+   "source": "iSanidad",
+   "date": "2026-12-20T15:31:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjdyNTBWUm5vR0ZrcXlVNUEyd25NdXE3QWtrNDJkU0tsQm1RWlBya05Wa3lWR3pQN2tHRTFoTlNWc3RncDFCZEJ3T0RHR3FuSERoUUpzd1huSE11MDVKR2dpSTB2MGJoSzlrSXFXMFZudF9RcTJkTVFReXRfbVQ2SU03TWV1T2dSLWYwY2tFWUhEeF9kV2tub2EwU215SnBWdEVuQzM1U1V4d28?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5492,27 +5508,11 @@
    "outlet": "Gaceta Médica"
   },
   {
-   "kind": "innovacion",
-   "title": "El Consejo de Dentistas aprueba por \"abrumadora mayoría\" los presupuestos y da luz verde a los nuevos estatutos",
-   "source": "iSanidad",
-   "date": "2026-12-18T19:46:30.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXNNOTZMMGdleVZIZm51RU1fQTZ1RjBEbVBxVnpTQVI4MkV0RWxwcHFmTXJaQUlHQ2lOTkFzTEZTZ0pOdm5RYjNKeXQxb284TWREeFk1am1haFlhTFo1d2VudEZnckV3NGdTcERBMVhxb2p4VUZuUjVaT19ZeU9VLUFETkpzNVpFTVYwN2k0amFDeG9jd19TbF9vUWlKRjd5UkM5bE1ZNmstUVctYkw1Q3l3cHhYaFExQzBYRkctOEFLa2FkQlZTUndua0VaMzZwU2M2NQ?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
    "kind": "noticia",
-   "title": "Noticias breves. 18 de diciembre de 2026",
+   "title": "Entrevistas archivos",
    "source": "iSanidad",
-   "date": "2026-12-18T19:46:05.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Sa04tWE12S2dRNGV0TExJbTNqeEtPVjd2c2ZSQUZYcWJJWXpjVTVHX2xrRTBUR3c0MHNwRUJqN0FEU05pc1JjN2NGamJ1T1psd19IWEdyM0x2VkxXRHpCT0Z5MHd2Y1pjMU9CTk5TbVhtUGppeDFV?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La planificación anticipada de cuidados se asocia con un 50% menos de hospitalizaciones en pacientes neurológicos avanzados",
-   "source": "iSanidad",
-   "date": "2026-12-18T19:46:05.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVmV2bGZxWnl0a2tJMVR4c3ltc0c5LUJodmEweXRuMWdJd05DOFJKZ2dVeXgtQ0E5X1lBelZDS1dpT3prR0c1M2VCSWhTRkZMZGVjVExGbGpqc2lwTWdLcC1IT200U3AzRmNZZEJIZDhpcHhlMVVma3Z6dFZ2dThyeFU2U19MTGNNRmlzeVJhMDZzeWMyM0R6a0JxNVJJWGx6RFFoZ0dTZ2R2dWhGVnhfSzZEekJuRHIwUzE5WlNnZEp6UGJjaFdPM252STliV3gtMVgtVHpwN1czQ2wwLXF2WjZnVERLdw?oc=5",
+   "date": "2017-10-16T02:50:50.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92RVBKNnVVSXAxakhrNGRVYkxUeXNJYUZKUWVBVEVUMXdLeGo1MEVoU2ZfRHpiZmI0SWpYNGk0YkxnNkhSV3R1TU55V3BteUdxRnNuem4tUQ?oc=5",
    "outlet": "iSanidad"
   },
   {
