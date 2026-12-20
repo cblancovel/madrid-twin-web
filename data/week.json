@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:22:33.223Z",
+ "generated": "2026-12-20T10:11:08.484Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -240,20 +240,6 @@
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS3R2YlMtUnBmeTZfLUN5endLNk9YR2tlNHZ5cm9Ra213bDZ3THNVY1B4YlJVeDhkaFRBQVdQcWFPVDRVV2FUbGtNYVhtLXpvT0F0ZWpMRlpDdFZraUVHN2RyMjVHdHVMbDRYUmxmZGtoQlZXQzVZX1NzbE83YmRJQ2ZyY1NfTXQ2eFBBWVJtZEZ3dkJYQ1E2dTZ0LUk3Y3Vxcy1SNU1Vd0IwNHhNZndiYU1NQU4wQkFfLXBaZVpWTk1yWUhTX0cyczhxaWdDQ0tpcFJiT1Jqc2RFQmJPZjZOa2x1NU9MYVEwd08yOXROcHNKMkRoOUdGYkU1QUjSAZACQVVfeXFMUGc1cGtpWEpKckl6LXgybTR2V21oQU4xdG9sMTkxTjJ1aVlYbU9IblQtYlJHV2xZbFZzbFFySkRlMWhCWVFBLUs1SU16ZTMwUFJ1QUhEakEzeWtkTkprRkd2ZHFaSm5GRm1JbmsydEdjYWczbXRwRTFqMmRaNjB2Z0VMWFYzLUZKRW0wQS1QWGZPR0t4bkt1b3hZR3dQWjV4OHRTSUhqVlR4OUxES1BrS1p2ZE44YUFrajNwdDJ0VVBnMDNDeHAxUDZNallLS1JnX0JyU1Z6b216c0F2eVpsYW81OE9wY0h5OXUwUnQwdzZ3Unh3YV9UUElYakd1UjZoSEJBeWlkUVlrdGtNNVJHMWI?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "A First-in-Human Study of MEN2501 in Participants With Platinum-Resistant Ovarian Cancer",
-    "source": "ClinicalTrials.gov · NCT07226427 · recruiting",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT07226427"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Clinical Trial of MK-1045 in People With B-cell Cancer (MK-1045-006)",
-    "source": "ClinicalTrials.gov · NCT07709000 · recruiting",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT07709000"
-   },
-   {
     "kind": "publicacion",
     "title": "DPYD*6 allele and fluoropyrimidine toxicity: A systematic review and meta-analysis protocol.",
     "source": "Farm Hosp",
@@ -266,6 +252,20 @@
     "source": "Cir Esp (Engl Ed)",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1016/j.cireng.2026.800446"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A First-in-Human Study of MEN2501 in Participants With Platinum-Resistant Ovarian Cancer",
+    "source": "ClinicalTrials.gov · NCT07226427 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07226427"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Clinical Trial of MK-1045 in People With B-cell Cancer (MK-1045-006)",
+    "source": "ClinicalTrials.gov · NCT07709000 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07709000"
    },
    {
     "kind": "publicacion",
@@ -873,6 +873,13 @@
     "url": "https://clinicaltrials.gov/study/NCT05485961"
    },
    {
+    "kind": "noticia",
+    "title": "Los hospitales 12 de Octubre, Fuenfría, Puerta de Hierro y Santa Cristina llegan a la final del X premio Estrella Princesa",
+    "source": "EntreMayores",
+    "date": "2026-12-15T08:46:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTW5RUDZKbHhvb0N5Q0hVS012allYQjBFbUp3NEg4bFJWbENSZVNTNkZyQmJKTmtHRjgyRVd4VTNwbDZoN0hSdlZqNERlR180N1RzLVVRUEEzQzJQSjhIdDJQeVhsektaTUtuU3JodWRmZ0o3aFlLSDFoVXEzYWJOSXlxR2xXWVJ2OEFSNk1rRnZCc2x2MTExNnpkcGdSb3o3YS1iazRVSWswRDd2Y0cxVkJVRnhzWkJYZjBxa2VpXzF5dHNmeHFyT3IyVG11UlNZTWI4YTBTQVVfeGZXWjlBTlJWV0hYbF9XTWFqaGNNU3BrTWFkS0Fkcw?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Epidemiology and diagnostic approach to pelvic inflammatory disease in Spanish emergency departments.",
     "source": "Rev Esp Quimioter",
@@ -906,13 +913,6 @@
     "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06345729"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Research Study Comparing How Well Different Doses of the Medicine UBT251 Lower Blood Sugar in People With Type 2 Diabetes",
-    "source": "ClinicalTrials.gov · NCT07668388 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT07668388"
    }
   ],
   "getafe": [
@@ -1278,7 +1278,7 @@
     "kind": "noticia",
     "title": "La dura historia del niño ovetense Mateo, cuya vida sufrió un vuelco a los seis años a causa de un virus: la sonrisa que resistió diez años de batallas",
     "source": "La Nueva España",
-    "date": "2026-12-20T03:00:22.000Z",
+    "date": "2026-12-20T09:01:15.000Z",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2VwQk1yNldGZjR1X0g5Z1drdzllLWFmZVY0Tm92N29lZkFhazRrcjBqZHg4RTBCZ2JtTDktN2tjNzdkaUQ2ZmI4TmRIb3ktS0xxQ1RzX240Rk9lUEJvaHU1SGMzQkRwd2dPdHFZdXd1WkRweWE3eUlzbE5kTjg2ZXdKMThJbWUxVnNhVXM3a1nSAZYBQVVfeXFMUFNiYWRab1M5OUpqYWREbHp5WVVWbmxzNmF6enBacjNqMGlHeUhxRzh0U1R5aVJCeER4SXdpMnRnUmtUMFBJVHpPWGxJcEl4Rk1DRWk2OVB1Qm9tSDVueDJ0bng1MXZDMUNYb21JY2xhcnpxcXNZSEs3QnJwMEJfbl9SaV9zVUNHRnU5bHBZVkx1b2NyYWR3?oc=5"
    },
    {
@@ -4995,6 +4995,13 @@
   ],
   "rtve": [
    {
+    "kind": "noticia",
+    "title": "Cómo proteger la salud de quienes cuidan",
+    "source": "RTVE.es",
+    "date": "2026-12-20T09:10:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNUd5REJQaGxtOXJlb1pJYWlGRnlfbVJmVlJCZHd2QmpNcjkzVGc3VFRPbmw0RUtOQ3hORXZtSVdVanhoRGRScTNTY2xNajdxNFh4NjRHZ2dpanRKWEh4NTllV0M4OGtCaHFzaVRZRi1LYWxoT0RTV0dpQ0ZnQnRMNXpFMTN5Zkk2QzBROUtrdEVuZm9TUUdieVUyOS1MMVFINWdWMHFzUTNXN2RpSEhGUUh2Q0tjUQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El Partido Popular no altera su negociación con Vox pese a la investigación a Buxadé",
     "source": "RTVE.es",
@@ -5034,7 +5041,7 @@
     "title": "🔸La investigación del accidente ferroviario de Adamuz avanza con nuevos requerimientos a Adif.",
     "source": "RTVE Stories",
     "date": "2026-12-18T15:03:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUExFWUNGMUt2NlFoSHRJOEFwWkw2a0hSMWphMWhTVk95TE1IWG5udHI2SFYwaW9FSDdKanBwWXFEY3gxNEdJSDBzQlYxUXhaMl9XOUZER2h5SFJPRXNzenB6YTlWQUdBdlhGVzdURFRLTnI0RFBlWW5WRy0xaThOQjl3YVNqeWw3aUxzVkdITDZKT19Dd3RLdGQxcU9TTmZVMEtXdVhsM0J4WENDMzRpQ0lZTnV6eFNnd2VWOWhPbmg1bXd1NUlCcDJMb3MyLTJvQzB5S25yNnNPN0RFb2VCYUFLSkN2QQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU093TjFVRkwwRUdWT3BXcmItZDRkR1pWLW9jT3QwdE5nX29UcGtrUTBLUXJILWxKWTRKM1FOeG5XQ29PZ25aN0FLX3g5S2JvbE91NXZoTDQtaFViNnRoOC04dm45UXBrdXhUblJ5dDVSbXZCamlsVE1TNTItbUxNQWoxdzFPOGpqNE1hQmcxY0xIejBHVkhhYjFfeDFfUVVVcm1RaHpfZFZjVUdYTk1tZXZlTGtEaDloVkdtVWptSjhFeFJjOExVcnE1Z29zNWJ0WDRUd2kwU2pXUQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5098,13 +5105,6 @@
     "source": "RTVE.es",
     "date": "2026-12-17T14:21:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTEJZXzNaZWlwRkNRbktYMHNSR3V4akt1ZHZIXzRMUmtJM19tNnFPbHMtSnlmTy1ESWNJQU05dWpCS2NVM2FITDZadnNjM3BSSzQ4MndObHZ1TWlrLUw5VEtvVUplSXFIc0t0R1E0dHdKaEtFbFhsRGVYdTB0RjFBNlY3dDN6bzI5ck9sSTA1d05FdmE4Y1NiZFZ3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Prevenir el cáncer de páncreas, cada día más cerca",
-    "source": "RTVE.es",
-    "date": "2026-12-17T10:01:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmc4OGZ6ckhDSFNXU3JRT3YzdXJUaElTRExsc1Jkb1NFTmltN2J6R2t1MVRoNS1DZUtkMS1WT18yMndtUC0xR2FmMGU5UFoxQ3o1TDdCWFktd3FlZnN5bWRIdWhZWVRxUnJaOUJVNWhxUU4ybFZCaHBvNGpYd3RjeWU2Rm9nZEZs?oc=5"
    }
   ],
   "efe": [
@@ -5470,6 +5470,14 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "noticia",
+   "title": "Aragón crea una nueva zona básica de salud en Zaragoza para adaptar la Atención Primaria al crecimiento poblacional",
+   "source": "ConSalud",
+   "date": "2026-12-18T12:43:17.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa1JUdV8tUmQwOVFJUzlaTTJ6ZGo3ZTVSckN2cHBOMk1MRjNndHVnRG9haHFNQUppUUl2Y1ZsemI3NVFkNXdGU1VMRnBhZFQwdHNJbHVXbW1SZjJUY3dURmYwd2tyaXE0SEZTYzdJOXljSWtpN1ZjQlRmNjc5elBjalBkYlJwOXFpQnNRYUlpWFJaclIxdnVhMFBHcDlNS01JcFI2X2ExYzNCc19LV1MwMHhlVmE2bXlvWVMtczdlWENrUWxoNGxZZENaYm5ydFNFX1pjeXBoMklnY2ZRamJoTktvRF9vYlJtVDRZUnFqSzJnQ1Nw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "innovacion",
    "title": "Madrid aprueba sus Presupuestos para 2027 con 1.169 millones de euros adicionales para Sanidad",
    "source": "Gaceta Médica",
@@ -5540,14 +5548,6 @@
    "date": "2026-12-18T11:04:18.000Z",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzQtTUNBWENRMXZhZG9XNzhrcmtEeUV2VU9Dakx2MlkzX3NDOUowektydEFaS1ZfRjVxNEMyMlJveE1DMWwzRl9JS0JSd043d1ZlZUwtb2Y3aHE3N3FGRFRzaWR0ZFJNQ1J4cU9senN1dU5hcmZ3ZWZ1dGVYYm9UaWFmM3VXSTVZM3F0T2dBZURZZjE3azM4d3NxM0I?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los ácidos biliares actúan como mensajeros en el eje intestino-cerebro y abren vías de estudio en neurología y psiquiatría",
-   "source": "ConSalud",
-   "date": "2026-12-18T10:00:03.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPREFxZU85VlNtcF9nSVdYUGw4YkNJLUN4eWVuYWVISHhCb053STJkdGxBY2V5d1duQ1VfdzhoWTJZLXd1NXAzSXFoTWpRc256N0VwMUVfbFk2Sy14ZkhMLWpyYnJqT256MlQ4NFZmMEhTdnpnc3ltMjJnTFNoYWRNS0FWbU1PTGw1SzNUNWJ5ZGhDaW5zaG82dUcwN2EwR2pSSmRuTmJoMjFGQWVtdlBvQmNPeGJKS29tU29HbTc5Uy1pZmFIQXAxVXlwTlJfUlUwR0VPU1hFZ2pvTHFadHRWNklfd3ZnTWo2TmNSazJySFVYWW9DQ1hPTQ?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
