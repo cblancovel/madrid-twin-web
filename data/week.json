@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:14:56.824Z",
+ "generated": "2026-12-20T15:03:22.305Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -545,13 +545,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06952504"
    },
    {
-    "kind": "noticia",
-    "title": "Especialistas del Hospital público Clínico San Carlos forman a médicos bolivianos en el diagnóstico y prevención de infecciones de transmisión sexual",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-15T10:46:33.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVkFDYjZqcGF3MkZxWFlRTDNPRmRVM3RVd3ZjN1lJVk1CNi1xZjBBM3d6YU5Cc1Q1a0Z5bzRaVklRdjMxeUJibmFTMEVBV29OV0ZZakdzbmJCbU1qOFVPYWpwbURiUGZWT3FfWGp3eTczbVVCLUNFRklGeUVvSEE0dHJVWHl1OGJXc3Vja0FVaDBtNVJZcC10UlhOMXU2Q2lTRExZT0lFek16MDBaNWhHUlVIM1pLOWJ3WkZGdXlPSDFfbWdsTDVPNGVlZTFtTmY5WVJ2QUItOHR6QWt4d05DRW9kUmY5RVRIOFFTZDlpaEI2RVU?oc=5"
-   },
-   {
     "kind": "publicacion",
     "title": "Epidemiology and diagnostic approach to pelvic inflammatory disease in Spanish emergency departments.",
     "source": "Rev Esp Quimioter",
@@ -571,6 +564,13 @@
     "source": "ClinicalTrials.gov · NCT07850050 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT07850050"
+   },
+   {
+    "kind": "noticia",
+    "title": "Especialistas del Hospital público Clínico San Carlos forman a médicos bolivianos en el diagnóstico y prevención de infecciones de transmisión sexual",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-14T13:35:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGp5SDdnM2YzNzRYY2h0VXk5TmtBSlRWcWE1YXl1WXRKZ1U1Tm5idmI3SDBFTGdGUHVVTzNTXy1INldZR1ZXbThtYUdhVEdUWTJRaUdvTDZaWDFnalNGUW1FSmJtdmJRN2xHWjlTb1JuQk5vQ3dlMWRVVm5nYmIyaXlfZzRKSE4xYzZKWkFfVmJHZ25Wb3ZYVWhBWWZ0a2NYUXhfd2FBUWR0dE5wS0ZndDNId0dZZS1sa0hpNUN4Y1U4dUpnQUQ0ZW9la1ZuVzc0VGU5RGlSWG1TWUtndklEQ1B6TnVTOGF0R295WVRaelhvY0V4Wkg4NlVtVk1JV3JvWHEtNG5kV0xqQQ?oc=5"
    }
   ],
   "fjd": [
@@ -3232,13 +3232,6 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El CNIC y la Fundación AstraZeneca reúnen en Madrid a jóvenes científicos y líderes europeos para impulsar la estrategia cardiovascular “SAFE HEARTS PLAN”",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-11T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHdUN2ItT3RTZTAxNGtjN1o2QldwbUpPTWM3YWpOTnU1TkxqaTh3YzlNQ1hjdzdXSk1iV2RYb1VVbE9iZ2Q5dEUzOVE2T0ZnQVZlWGFhTFNOQy1IVDVpaHVFXzdZVDdiN2g4Z0hveUt2MTl5RFQ0UW1YQld0eXROM1h5NkNvem1RaUtjbWNrNmFEQzhvU2FhNmVBbjFXNjBkTzM1NUN2RWNxZFFRRk5NNEg1MDJVOWZSWXVkRDRvVWk?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
     "source": "cnic.es",
@@ -3251,6 +3244,13 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "CNIC PULSE #21. Número 21 de la publicación del CNIC",
+    "source": "cnic.es",
+    "date": "2026-05-26T16:13:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV0tGZTRvZTNjRlFKRzZ4SHp5SUZ6Z2N2SUc2QUlpVDlwZkhrc2RZWEVJSkV2SDI4S2NKVU01SXNwdERLVGdoSi10MA?oc=5"
    },
    {
     "kind": "noticia",
