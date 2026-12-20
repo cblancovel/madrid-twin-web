@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:37:18.864Z",
+ "generated": "2026-12-20T12:51:21.666Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -4882,6 +4882,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "El Hospital de Cuenca incorpora la ecobroncoscopia para el diagnóstico en Neumología",
+    "source": "ABC",
+    "date": "2026-12-20T12:30:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQanZiNVpPWWhGTXd5V1BTMUZLaTNNcmhTR3ZjVDAwdmFUdGJjbXlxWjhZT2twU1dTZGpqcWlrUHBuVHBuYkFtT293VzNkWXBRcEdVSTFKR1JJbXhiS1kzUmZzWGJBVWlqTVR6N1hKaV96Mk5qMjJ0SW9PZHJxbm9qNkRUWmRVWVlkcThRZDNuQVBYdEs4UGdEcmZyRy1EODc0MlgwbmVaWUhqM05ZUkx6el9oVkJjSHJkTGQ5QUhTVmpTUXFpSF84WC0tOG7SAdIBQVVfeXFMT2RKSlR5Tk5VNTB5Y3NQSVllblRKc1ZwMUpUZzE5SXV3N1FncEVheGJmOVhwQkd2aWNTbTJOOW9hdjJmbUNFQkt3dFQzRG9iMTI5OTFmWE1NdVRNc3FGT0VCamVoSmpod1A3cG56TENiU18yemF6cVhyLVo1NXZqUVJfbmZuZ2YtMjVRT3l4LTRkakhTWWhrMnJWLWRhZUVMNU5oOXloa242Q0Z4QUw0amVNLUZLU19YUFNrSlhhaWVLbVdBajRUbW9IWllQM3V4RjlR?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 978",
     "source": "ABC",
     "date": "2026-12-20T09:36:49.000Z",
@@ -4984,13 +4991,6 @@
     "source": "ABC",
     "date": "2026-12-18T10:51:54.000Z",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2NVNmpHTnp4cmpMWXFrSGxYY0UzQ0UzV1ZkdnVENEc5OGhWc3puanlBTE1NTlhkeGczNDA0MV9HV1M1VTJoMmxJS3dFUWZJOUU2TUduWFFHc01qR1FUU2tlam4tbzZjNnBCdEI2Z1RmYVRESkxwSGdVNnNhMEFlbmVGUW4tazhTTEt4UHI2c0xtaVhWVHhn0gGcAUFVX3lxTFBSRE1nNWkzdk5XUDhiRzBFTng1MG85blFQUWdkWGtrMHRSSFJ1cVNUQzQ2ckpxWWNsWnhPZ3BaNkctdVNMSFdxTDcyTllPS1JWazlwQXJWZEhtTl9TcGZ6Y0ZjNTExY2xJYUZnQXNQMEwzd0FuTWp6di1lMkpqNlVGaGFrbWhXNHlvVkRfX3Z0LWE4LWlpd0g1Wl9zeQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Muñoz Cariñanos de Sevilla cubre ya el 60% de la actividad quirúrgica ambulatoria del Virgen del Rocío",
-    "source": "ABC",
-    "date": "2026-12-18T10:28:24.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3hkS21nQTJqQUdIdEdyMVpXM1JDRUEwM1JXdHVETDRncjJhOHhGRmN1UEZIMlNEZVdKVGlncjZjU1Q5X1Jvbi1YblBjY2ZrMmpCQnFMNDc1cUtzUTVJbjBBRWZGZ2tHdDhCY3AtWnBBY0lST1pqMGp4dVNFblc1YThqbXFhS3VaYkFmQnRLekxtSDBsaC1WRzlhSW5iczYwZmpER1ZxSmhFeHhocU9VNHR30gG3AUFVX3lxTE5MWjFXakVuSUJWUm80WlpjMFpSMEFkRS1lTnBLdkNFUlRPVmZjOENKR0FySEc4ZjJfQ1BlM3FBbVkyT0dPT3N1RDhSb1lCUDRsZGJuNUlpRndnWVFCR2RiOUxYNG1yS2tEclBEZUg1dFc2NzFlWjFXVW9kdWpTVTdxWm53Rk1CUHNfU2ZYUFpBZlRJbjZJdlM1NXFCN2ZybG9KZTU0bzAtMm5NazRXZ29pVlpSRXFSQQ?oc=5"
    }
   ],
   "rtve": [
@@ -5319,6 +5319,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Ciberataques en salud: un nuevo rol para la Agencia de Protección de Datos",
+   "source": "Redacción Médica",
+   "date": "2026-12-20T10:26:37.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUnZjcnJ5X1F4MEJvaHAtRUl6cXh6Yncxci10Q3FpVXAwamloRDg3Qi1TWUtYU1l2d0Q4Xzc1WVhMYkxSQk9xdjdNQ0ZLMzVMTGNvMURnQkg0OE9SZ0ZoYkZmRV9HUDBhVTBKcm5fMjEzV19LSy1QSkhudHVTQ1ZBbVJaVUpKbzlqOVU4cFFHQTAzTFZCYWQ2WWttQnNKdkc3TUFXclJKQjJKUlJOWkRvQ1hYYldCeHBSUkNoOTg1TGV5RG9aY2d4c0RiTUM1cTTSAdQBQVVfeXFMT3ZCZG9IZkgwUk40b0NpZWdMRGlKeXgzSVdKRmZ4d3NENm5XZEVLYVl1c3NrRjlkclJfdXRsUl9hZkx4a2tDOVZod01GdzM2a01oZms1dXdzcUE2ZFFCaWppR3ozTGVHQUw0eUVxNUQ4enZ0Ym9MOTl6Ri1KNXVuZ3hjdm4zYzA4Vmt0VUwybHY5NlhKaWJQclZ5THpBWEZpUVAyREdfZUpTN3hkVXVpckJ5dkFNd2tQLVBILWt2bmwtTEFLZm1NcE55NVFkTy10Y19Dblo?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Juanfran, el MIR que humaniza Pediatría a través de su piano: \"Son cosas pequeñas las que hacen un sistema más amable\"",
    "source": "Redacción Médica",
    "date": "2026-12-20T10:11:00.000Z",
@@ -5367,18 +5375,18 @@
   },
   {
    "kind": "noticia",
-   "title": "Muface mira a su ‘último año’ de concierto con una prioridad para su sanidad: \"Tenemos que acabar con ello\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-19T13:55:57.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaGQ0NUlsbEtFS05jOXZwd0xVbkhnZ1E4WUtoUDVOZlAxT2M3dEpBSFI3S1RISGpYaXFrOU9xM291YjNtNEs1NHNxWjQzWV91WWFLbmtJd0hUeUN5WDA1UXd6WkpLM0kwWmlvQVVBemg3eVFVQ3UydU1aQUNPcFVtOUdjalF3UGNLWnRHNEJsd3daTG1idUg3ZXhhTHpCaGlQVzQtMWRmUTN1XzJWcmstbUp4YW41WFVLQUtvQkItbU9pcTdlclZOSklHNUMtWi1BS0oxejF1aUJVVS1kS2Juazl2a3Z1bGtfbkM5VElIYTk3UzgxUnI00gH8AUFVX3lxTE5LMllFc0p5Y2ZGVFlnVHFZRjFiUVp0NXpoUzdFYmVJVEZJMndEbjRlaTR3SE4tUUJ0UHcyeW9ScDdGUWxCdmd2clg4Z3pRUlp4SkNoRTl3WWhFdHZxMVhQX2IzY2NTdVhLSUFDX3FCQlpNMC1mNFo5TG5rQ3A3eWEzS3VfX0hxeGJFOENlbTVIaGczeGVLT3FWN1RTSl9mX0VuQ2NYSE5LdERzV0dFMERTem0zeDFuMng1NGVvWXROaEtHaHdkSVVta2dzT0stVmhsak1ETzJsNFg1cVJKZEdpUzFCX1hFOWRMc2NzN3RkdFZ2Zlp4a082MFQ0WQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Todas las noticias de ConSalud",
    "source": "consalud.es",
    "date": "2026-12-19T13:47:55.000Z",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RXBrVlZIeE15V3lJRk5PQ0NEV1JMUnJZR1loRlE5ZUpSc1RZb0VWOXFfZnZzS1J6T0U2QnZMbFFWbktGS0NRSlVvTmRNaXVlS0Q4Q0loMXY?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Identifican el circuito cerebral que vincula la adversidad infantil con una mayor vulnerabilidad al dolor",
+   "source": "ConSalud",
+   "date": "2026-12-19T07:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGZYT0l0RHFVUEJ4dm5nZDhaQ3F0ZElNY0MtRW80WVkySDBuMDk0T0ZSR3JXVXYzQ01JQUh6NHhIV3ZCT2NYM1BxZkt1cFBfenFILTl1cUJmNndYM2xRR1U2QzJLR3h4WFJwV2RNS1hFcEQteVRrSGpYRTZZRVM2cFZnazgzcE9QdlVyZDAzeTI2YzRYREdSN0wwa1NuVHBGaDdxdi1RSzByUXp1VFhmWGxaUTRxVTF2RFc1cGJYNDFEVDVqdi1BVFBEVExsd3VjM2NiN3dLRmxtczlo?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5518,22 +5526,6 @@
    "outlet": "Gaceta Médica"
   },
   {
-   "kind": "innovacion",
-   "title": "La Comunidad Valenciana aprueba una OPE con 5.744 plazas tras el acuerdo unánime con los sindicatos",
-   "source": "Gaceta Médica",
-   "date": "2026-12-18T12:48:11.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2pHLUN0SXE4TGw5c0xwUUtkSFl5cVNZcFkxWkZ3UE9XMmZZcHUzdU1DbzJoVlExMEpvZFZEU0tQaFlsLWtleDRINVRWZUlTa0Z1NW9VSUFQbkVrakJuQ3h0NVlLUTgxWlR5MXNMRzhZZGpsYk9Qak5jUnZ1UzRCTjhxY3Y2OUxWSXhGTFVXV3ozRGJ6YlE?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Aragón crea una nueva zona básica de salud en Zaragoza para adaptar la Atención Primaria al crecimiento poblacional",
-   "source": "ConSalud",
-   "date": "2026-12-18T12:43:17.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa1JUdV8tUmQwOVFJUzlaTTJ6ZGo3ZTVSckN2cHBOMk1MRjNndHVnRG9haHFNQUppUUl2Y1ZsemI3NVFkNXdGU1VMRnBhZFQwdHNJbHVXbW1SZjJUY3dURmYwd2tyaXE0SEZTYzdJOXljSWtpN1ZjQlRmNjc5elBjalBkYlJwOXFpQnNRYUlpWFJaclIxdnVhMFBHcDlNS01JcFI2X2ExYzNCc19LV1MwMHhlVmE2bXlvWVMtczdlWENrUWxoNGxZZENaYm5ydFNFX1pjeXBoMklnY2ZRamJoTktvRF9vYlJtVDRZUnFqSzJnQ1Nw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "noticia",
    "title": "Profesión",
    "source": "Gaceta Médica",
@@ -5547,6 +5539,14 @@
    "source": "iSanidad",
    "date": "2017-10-16T02:50:50.000Z",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92RVBKNnVVSXAxakhrNGRVYkxUeXNJYUZKUWVBVEVUMXdLeGo1MEVoU2ZfRHpiZmI0SWpYNGk0YkxnNkhSV3R1TU55V3BteUdxRnNuem4tUQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Opinión archivos",
+   "source": "iSanidad",
+   "date": "2017-09-19T20:05:32.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VVkJJQ1g1el9xS3MzejEzUnlVUDRfNmhQVVJrdzdDQ3hHX3JxQ1A0S1ltd1JQdDMzcHRDUW1zbXJCN2NBaEdqcEFUV1ExSzFlcXc?oc=5",
    "outlet": "iSanidad"
   }
  ]
