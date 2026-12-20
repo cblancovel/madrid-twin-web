@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:07:04.024Z",
+ "generated": "2026-12-20T19:34:26.586Z",
  "since": "2026-12-13",
  "until": "2026-12-20",
  "sedes": {
@@ -1772,9 +1772,9 @@
    {
     "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
-    "source": "Vithas",
-    "date": "2026-12-16T14:50:22.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1pzOU9CX21TaGxQWHNlUThWZjYtYlIycGtLZHY5bnltLXdRSXd2M05PMzZuZWVWUEsyS0FaZXZVRFZTTFNKUndMMHowT3VDbjNwLXA1YkZrX3dpeTRaSURGUjZ0QW96WXlJdjBwWXdBd2hHUF9uWDd1amhiTDVUeVJMQ2xRNXhweWlWb1RSdGx2UmE1c0FSNjJiZHBYY1QweE9YSXp3SFl6WG02dGdpcGhCeDAxMlpPb1hOczRUdGdwRklaU0Z4Qjg3OA?oc=5"
+    "source": "chamberi30dias.es",
+    "date": "2026-12-16T15:03:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEtVeTltRDZVeFlsYmlqcV9KSnl1OC1reWJCdkJXMTgyVW5QUVRXOFR5aUpnM0ljMXVuRXRleWZIZXlzczEyeXlnd3hGQkx1NFNPOXdUREVSTFFDSnYtS2xfUWdGVFRqaU1lM0lmbVoxWXJWNlBKTHpleC1Ycms5Wm95TnBDb3Z3ZmVPbGxMVGNJYnVPT3MtUHF6eTlMVGJYN0hV?oc=5"
    },
    {
     "kind": "noticia",
@@ -2677,6 +2677,13 @@
    }
   ],
   "pharmamar": [
+   {
+    "kind": "innovacion",
+    "title": "PharmaMar desarrollará modelos de inteligencia artificial para predecir la progresión de once tipos de tumores",
+    "source": "iSanidad",
+    "date": "2026-12-20T15:31:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcWg1Q2psV1E2azNpVTFOYlFmamhpcjJBdzVxbDZwQ3RXSjZIeS1mVE41SEp2OXVpUkRnLXU3aV9ZZHBtMzNrMVNRM0FXUTZCSUxKWXhCaE5FT0dzVzlBWlpvb2owMGIzLTFNUFh0Q3dXdkxkeUotbU5UMXZXeVN5ODlCeWZSbDBVTWNITm9rVnlqbFlvX2ZMX21nQmJNZ3QwMHp5ZC1teC14OVl2Vnl0aEFMcGNLdjBQYk5uTEdRMzNCTkdqd0pmQW1hMktrWHUtcTh1ckxn?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Luis Mora: «No podemos permitir que el acceso a un tratamiento dependa de dónde viva el paciente»",
@@ -3675,13 +3682,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
     "source": "Madridiario",
     "date": "2026-11-11T08:00:00.000Z",
@@ -3714,6 +3714,13 @@
     "source": "MiraCorredor",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
    }
   ],
   "aemps": [
@@ -3832,13 +3839,6 @@
   ],
   "farmaindustria": [
    {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
-    "source": "isciii",
-    "date": "2026-12-20T13:09:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13R1NTWUt5azhSSHF0TXRMd0JUbFhVdmNxLTNrdmtTcTRrQkxtTEVBTXFYMXdEc1VtQXlxTVBJc1VzM2Y4cG03cVU2VzJhN3BVSTlJa1VEZmh0QUxDWkRVTi1PTGZjQ2Y5ZW84TQ?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "Farmaindustria plantea reformular la compra pública de medicamentos para primar el valor",
     "source": "Diariofarma",
@@ -3907,6 +3907,13 @@
     "source": "El Globalfarma",
     "date": "2026-12-15T11:16:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVV94dGZNaGIydkNnNUhCakxKMHJiZ2VUQ1hmaXZWeTlGY05ZY0pQQkUtbG0zS2VDa29kNFE5M3EzajNWUjVmNUVwQkxJQ2NPRUtWRXl3bkFETC1YMWxWWTEzZG1PbVg4VDE0VlFqUXE3alBaZDBMaVdfNlpFWFppNVJ2WUZxbTJRWlJGQjJhNXpJQkdnQTl5cnlFbEJ4dw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la Medicina de Precisión en España",
+    "source": "Redacción Médica",
+    "date": "2026-12-15T11:11:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTTEyV1JVYm5ucWZVWVpPRlkwbmlxcGVsSmVGbWMyNlBTZFdvdmhLZ1FWak1hYlJYV09BSDJDQV9obHV5WVh0djR2U1I4TUdnYW51VHBUS2cwM1hJcFV0OTJoUVpVbHl4Z1dscGczU04wQzBMNTd3TTMtbk15WmFrVy1pNi1SRnZNNHFqQnZsZUhJYVBaQ2xIZGVIT0xaSWRqeDBRZzVqNXVPN1FvWmpGX0t0SHlURjRYX2RnVVpCRGxDVEdWSkFibmxmVWNSTURoYTVFS205RmJOQVlSbnAtWU5NUmtrR2tVMG1xa2hyRFkxS18xQnQyWlBTQS1DcEhjZG5iWXhwTjNrb3k4b1pxNHhB0gGXAkFVX3lxTE1rR1JTZ0ZscWUtcHhhNGRQa0p4ck1BZ211MjBEWDJSc2hwb21BTEh3aDlzM292cVQtVE5pdFlJeUtmN01SbmRYWV9JNVpjU3RWSUpzd1NwclRZck9CZFBkRHFCREo1bWxOYm5fSnpYM2tUVnlxaWlDQlRvSktEcl9FY29uMkl4SHlMT1QtRmgxQ0pGR0JMR2pDQXJRX00xNnpPaWlaUGtVNHJodE5xNThUUk9aX0lxRklCRnRrTWdDcklPMkVnbFA3US0zeXk5VWlDVmx1ZFhBWTdXTmpJdTlIRjgwRkQ5dENDMTFIemZtdWxyRWtVel8tcklrVFktRlVjek11NFRKZ2dCYmtEX3IzczBGa2h0QQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5317,6 +5324,30 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "Siemens Healthineers presenta un nuevo sistema para ampliar el acceso a la tomografía computarizada con recuento de fotones",
+   "source": "iSanidad",
+   "date": "2026-12-20T19:33:08.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaUh1Z0xzcGtHVDREN1c2MmdweDdsaGw0MXlPWjVnN0VrMm1ralNlT1FvT240Nkl2RmdyZFpOR0RaZWRpV0ljQU9Ma1lZelBsbE9UT0JTd1ZYSnJWak53Q3U0QXA5Rllfd1ZGOWVvcGhYbC02UmMxOFdEYjBIUnlTZVJDbnUyLVZBUmo3Tk1iWTN1U3MtUFBzaG5vOS1LSmp6MGRwRmJUYUNkUEh5a0xCVHp5UGFYUlNZcWVQMUpXaDlBQkZETGJFc0tJWE9rNmF2Qk5kcWhoSWU5bldvQzZQSnFPYXZ6Ymc?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La desnutrición afecta hasta al 70% de determinados pacientes con cáncer: una herramienta de IA busca mejorar su detección",
+   "source": "iSanidad",
+   "date": "2026-12-20T19:33:05.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGdMVWRSdkRWU3lTV1BYRTFES1FhY3NkRzZqNXNGSlBFeGNzUjk0TEJkc1hZU2g3Q2J0RUVDRmVkd2FKUFJkbkNfY3p2cEFJdHE2ZnBrcnJfZEVHc1U2b2k2NnVJNUFnMnBmVFBNNlptTkUxU1FBYUI5T1JSNGtIWnNnUzdIZ05MV2FwUC1iMFdFWkhNTFhqaWtibU5FcE5tblBGc2xDaElDWmZKRTVNd1l3c01TOUVfRGtZVGllT3NSRk8x?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Noticias breves. 20 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-20T16:02:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10Zkc0aGJYLW00aW9JdUZNTm5QOFpJaVVfcllseVdtaHRYVkNfU2FlY0R6SlIzMmxBUVc3Z2o2d0hmV1JkenVqUEsyakoydm1zUFdtdXJnSVhsVVF5RTBjeXpYMm1TbHg4d2pUdUlhMmJBdXd6SmdV?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "innovacion",
    "title": "La Ley Europea de Biotecnología 'enfrenta' a PSOE y PP por la protección de patentes y la llegada de biosimilares",
    "source": "Redacción Médica",
@@ -5331,6 +5362,14 @@
    "date": "2026-12-20T15:33:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNellCUG9sR0xybVVtcllKeFJrMnd5cTlGUFJqdHdhUzJJRHE1VEplWDcxa1F5MElpVU04amhRVWdEcWlQTnpVMHl1ZTRkMGZ4Vy1FbldmRkZHZUlqOVN6ZG1ISWVOVkkyZkxOLXpvTENmbU1LVUNhNnBfaFlRYWZmRXphTm9NQm5hNmFhRlM4MFBxZzhENkI1WEE4WkktZFVOdzR6X3hnVnBIaFM2ekZGb2RwbEhCMElVUTA0STZjZ3cySzZNNVFVWXdZY0Q0QWNvdXUw0gHYAUFVX3lxTFBBOE41d1lPd2p1aExtUjVROEwxWUZaTVJybUt4NldlbUxmRzA1MlIzcFhxaWJWVE5VNmFTOG1RU21tUzVMMFk3TkoxR0MxbU9YSlJmYmpHTFRUVFRRdWcwelVJUlhKOWhCNVU2TXFzT2RyRXUtQTFhV25yYW5ocUlVYVFLbnNqTUx4azctNG45dVN6Q21TY09QWENqenBQdlpSaFNMMVZDQVQyWk9xV2FaeUR2UGQxbm8zaHZvOGQtMjZONFMtZjh1UkpaNVNZU2N1N2xiajR6Yg?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Zanubrutinib más rituximab reduce un 43% el riesgo de progresión o muerte en linfoma de células del manto",
+   "source": "iSanidad",
+   "date": "2026-12-20T15:31:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPclR1U1MzM2VqYzlvX0lmMEotbnJUOGNzaHZzOHBwR3VKTGRjT0VqMTNiUUVlV3h1S2VaMjZ2Z0ZOU2RFMlVkemlWZW9zZzh3Zk8wMThwTXRvMkdvLUdaRlliVUllZlQwSmNkWk13TzB0NllIYlN3TmpReTh1ZUl1dXJzMnFVWV81QXhlalhwUmFkSDIxTi1OdDdITl9SVDljRERpdFpWYWVCZnpVVGlSZmVTQVFzVml0aXBaVjdqMWhzYUV5aHRUOWxWekRhdw?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5462,14 +5501,6 @@
   },
   {
    "kind": "noticia",
-   "title": "“Que tezepelumab demuestre beneficio en síntomas, inflamación y endoscopia es contundente porque refleja una mejoría integral de la esofagitis eosinofílica”",
-   "source": "iSanidad",
-   "date": "2026-12-18T19:46:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbnYzOVR4M0RGT2Y4anE3aV9HeXhWMWx2YjVWLXJ1X2NFY3F3cTByNm4zOTJzVXNyNzBna003TUpLQ180Q1JxUFZXaXFSS3ZNV2RiWHhNbzFwZ3BONzdHSU45N0JiUWNmNVdwYThBRktPSHdiQWFMQUFSS0NxQ1Qtb3FZOXlWQkZIUE1BVHNZU0tNeV9iME5uVkNIY2M1eU01eHNNNUMxeWtteURNYXJlVzNXSHVxdkF0bXVIVEE5UzEtX2hObHZDQzBpLTNjYVoyQUgtWUZua25WS3pwZ0RRcGxZSWtBalZ4YTBac0dOMGxLaFpEMVdzdzBCajVOcEkwSzJ4ZWxzVjMzdXBYNkNr?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "Noticias breves. 18 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-18T19:46:05.000Z",
@@ -5482,30 +5513,6 @@
    "source": "iSanidad",
    "date": "2026-12-18T19:46:05.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVmV2bGZxWnl0a2tJMVR4c3ltc0c5LUJodmEweXRuMWdJd05DOFJKZ2dVeXgtQ0E5X1lBelZDS1dpT3prR0c1M2VCSWhTRkZMZGVjVExGbGpqc2lwTWdLcC1IT200U3AzRmNZZEJIZDhpcHhlMVVma3Z6dFZ2dThyeFU2U19MTGNNRmlzeVJhMDZzeWMyM0R6a0JxNVJJWGx6RFFoZ0dTZ2R2dWhGVnhfSzZEekJuRHIwUzE5WlNnZEp6UGJjaFdPM252STliV3gtMVgtVHpwN1czQ2wwLXF2WjZnVERLdw?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "«La atención al niño alérgico debe entenderse como un proceso continuo y compartido»",
-   "source": "iSanidad",
-   "date": "2026-12-18T19:46:05.000Z",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc05aS0lmajlwSU5ZSUJsQ1hCWTR1Vmg2dUhfRXpHbEdKbWJEMk1aZDV4cDR0ZUlPQ29NRXR5LUNhcEl3V2FtcHBva1Zjd1ZlYjhQV1p6NUxGRjJKWDVabWdYcFBvQ2Vza05CWjJuN29JdEpGM1NSNjQ0dGxQWWhyVlVqR1ZIMWJ1bXl1U2RqdGZEWWFmUkFkNkFJQlBkTVdOblNjMk9KZTFMY0VSR0F6dg?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "«Tras un ictus, es el tratamiento el que se adapta al tipo de paciente y lesión y no al revés»",
-   "source": "iSanidad",
-   "date": "2026-12-18T19:09:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUxELU9oYXFpbW0ydmVRaWxtdzRyaEZPRUFqMkVHNzF3TTN5TElCYzRUNHZLR3ZPOURPaUtSdlMtY0ZGWXNNSWxvZXZ5bEs3WHdPUXUycF93dzJSWWVuTjkxUkltZ0xvYlAwOWlrbnI2V0ZTT09sdnNpZXJ5R3BkN0x2SmN6eXJXc1N5QVNSS081bEVDRTF3OS1wMW45S1NnN1o1QXh1WlpHU0xCOW9oSEgtX3g3bXJaV0R6bQ?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Entrevistas archivos",
-   "source": "iSanidad",
-   "date": "2017-10-16T02:50:50.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92RVBKNnVVSXAxakhrNGRVYkxUeXNJYUZKUWVBVEVUMXdLeGo1MEVoU2ZfRHpiZmI0SWpYNGk0YkxnNkhSV3R1TU55V3BteUdxRnNuem4tUQ?oc=5",
    "outlet": "iSanidad"
   },
   {
