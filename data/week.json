@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:17:07.391Z",
+ "generated": "2026-12-21T21:52:04.702Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -262,6 +262,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Satse denuncia saturación y colapso en las Urgencias del Marañón: La situación será crítica durante el fin de semana",
+    "source": "Madridiario",
+    "date": "2026-12-18T13:41:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb3JLME12ejViQkJlOU5NRlltVkQwamRjWlRicUU3NGxjQ2h6d3lZMmF5V0pHN2J5LTgxWVRTWTZTU1hQSHp0d3dGT1hYdllxajh5U0pUUlhYSnN6aFMyaWptOUNaZjlfSGVUeVRNWWRoMGh1VFgtdXVUaFFFTWdiNUFrNW5FQTdGQXlJQ2dxeHlVWkNYODFQakhnNXFZY21GenNXYkNMVDNVanBhUW1JVHNESnBqb1ZsZ1NSY3A2RDQzNy1IMUhJZWhmUzRHQXZRTllFNGttRGZZU1E?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital Gregorio Marañón acoge un encuentro sobre el impacto de la gripe en la salud cardiovascular",
     "source": "Espacio Diario",
     "date": "2026-12-18T10:12:34.000Z",
@@ -336,13 +343,6 @@
     "source": "Rehabilitacion (Madr)",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.rh.2026.101033"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study Of Ivonescimab In Neoadjuvant Treatment For Non-small Cell Lung Cancer Patients",
-    "source": "ClinicalTrials.gov · NCT07999797 · not yet recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT07999797"
    }
   ],
   "rycajal": [
@@ -4099,10 +4099,10 @@
    },
    {
     "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria analizan marcos de colaboración con IMPaCT para la I+D en salud",
-    "source": "Diariofarma",
-    "date": "2026-12-15T10:46:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzBQazFnSXJWQmczdldTUWR6VHl0UkpFdmtJSnNzOF9sNm50U0E3MTJVVWVncjYzV2NyRFRFWEtyU1dvNS1uYTZYZzExRFN1SEJrM0dsMWdPZUJsSlA3TFh1WGxRZFNZcld4REdKcEEwekdoZ0V0dXBheGdjd3Zmb3V3RHBiVVlPdXFuXzdqWjRudmFXZEJnNVJTSG1tdXhnakhIcjNiYWVCZl9zV1p1THI3YXRhVDBXLTFLOUdCYnJqZw?oc=5"
+    "title": "La industria farmacéutica genera una huella fiscal de 10.100 millones de euros anuales en España",
+    "source": "Forbes España",
+    "date": "2026-12-15T11:04:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGhaM0RTemdEd3V1blJ3N2w1c0FseV9RcUV1cTdTV0lZbEtwVTVTZXVhdGVGc1l3S2pzcXNrVlNrc1NiMUJibUNGSmpHQzIxSlpObXdmOXpydDhITnJ4NzJBWHp6Wm1vXzdrM2JKTHVGQW5DVFpNS3lKY1M2MkNhSHRYc29nQQ?oc=5"
    }
   ],
   "ranm": [
@@ -5413,17 +5413,17 @@
    },
    {
     "kind": "noticia",
-    "title": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
-    "source": "Diario Médico",
-    "date": "2026-12-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm1xb3RXdWdrZGhMTzdSNGh0MDZSaVcxbFZhRDkyZjJYYXBDXzdkNVc0WmNhUnBaQWMydW1uWWZnWWNFcDh1MUx6SnpFSDJfRWNhU3phZ0tRLTFPdENNUUt1VVF4TE9SWndaSlNyTUY0bzB0OTBVY2RTLU5zeUoyQ3dVZ3dvTzYtaTVHemNsQ3A1N0I2aXhXN3FSNVRYU1J1NDVqc0hWTnZMTVJDSEVSSw?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas",
     "source": "Diario Médico",
     "date": "2026-12-20T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUI5SGlBckRsanJob1ZIZG1XcFNHczZvV2tjV3ExUUFGOU0zU0J0RGNIbGxINDVxWVYwNl9YVWxtejZEekMyQWZ0UXZwUjNHSFRJcHJCVGczWERkaWUwcGRyVXl3VFl0cVNwT0wxdHAxcEx5SUl0TVdsdmZnTzZGYTBEOFc2T2xUTkRzcXJIV1NKMGV1cnNwSVU0ekxmd2FkTE5tTHVtMWZWLXMxTjJvTXhwZ0RwR011RW9RaFlJa0tkS0FGd0JB?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
+    "source": "Diario Médico",
+    "date": "2026-12-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm1xb3RXdWdrZGhMTzdSNGh0MDZSaVcxbFZhRDkyZjJYYXBDXzdkNVc0WmNhUnBaQWMydW1uWWZnWWNFcDh1MUx6SnpFSDJfRWNhU3phZ0tRLTFPdENNUUt1VVF4TE9SWndaSlNyTUY0bzB0OTBVY2RTLU5zeUoyQ3dVZ3dvTzYtaTVHemNsQ3A1N0I2aXhXN3FSNVRYU1J1NDVqc0hWTnZMTVJDSEVSSw?oc=5"
    },
    {
     "kind": "noticia",
@@ -5512,6 +5512,14 @@
    "date": "2026-12-21T19:57:18.000Z",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hQVdkdTlGS0pGVlJ6OEJqTXNhUXhxVWNJMEdKZzNTZ3E4MjBYd3pqaWlYN2V3bzlhQkpHdWtFVTFSSXN2RlBRbHpLY0lFRW5EZEVfbURUUFAyT0JCeUlUdmhqMm5vNWpCbk9HTGtFb3pFWUlSUmFj?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Cataluña da un paso más para regular por ley la sanidad concertada",
+   "source": "Redacción Médica",
+   "date": "2026-12-21T17:19:58.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORFlrLUM2QUdyWVZPZndmMk4wbnlTbHUzWkFKdGhkQjhxdkdpOEpGSjdIVGtDMTdYaWkxZHRSQmI3UXRVeDFBb2pvaTljR3lZUVRTTFBGUE1WLWd6bGpraWQybGV2YXZTUXZ6VlowMExBaXE3Q2xhWDhGcmg2YnZTVnlxS1NjZ2lJcDlrWmlaRjFqbk9PY2RYOE9VQ1dwaVVheGhIMUswVGUxWkp2UUxyTlhiYTc2U1VKMURTNFkyNjFfN1JTTXRGMEpUZ2RWTjFtQ0hmWDBvejBJUdIB3wFBVV95cUxPel84UFdVVTF1N0Jxbk9rbFFLc09OdmFkdUlNeTZCclEwUk5nZ19IQXprYjlxVHVNVDRYNTY4V0NhRkFKYkljM0ZpenAwa0hheGY3X2RWd0d1Y1Q2eWFaanUyQkc4bENQSnozV1Vyb1pLZmVPU05zWkVPTTBIaXZxZWRGS2Y1cG14WFVyQVpucWMxeENyT1dOVW9yM3hYRmhEd3pQM00ydUc5MGstYkRCeXFHdGhrektFMGwyamtjMGNsVGYzRjU1LXJzTkNCbjBob0J4Mlo5UG9XbmNvTXlZ?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5664,14 +5672,6 @@
    "date": "2026-12-21T09:25:15.000Z",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeTFxQU4wejBDZ09OalhhVUJMeEtrVko1bzVqQV9sUDV6TnktZXJjRzZ5T0hHcFlNX2xoWV9QVjliNVNQd2pYYkYtRkdFQU1OVENnQVFVWHFOb0syN3dIQmhTMHd3ZmZCSjhjWVo2cnh4X1ZtbEQ4U1JfMmFyZFRjMHNqSEc3YWNTaVlWQ3ZIQXZQSDVzcE5ZZnFiWmZDUWhlZnJRWkdRTUk1M0RLeld4NWp0OVBoa1U5X2g3Wnp3?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sanidad convoca 190 plazas para médicos, farmacéuticos, enfermeros y técnicos: así serán los exámenes de la OPE",
-   "source": "Redacción Médica",
-   "date": "2026-12-21T08:49:38.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOOFFRZ011Slp5ZzRYSVpQUHZaZ1RicTVtUDRpYlNfTUEwc3JHUzhJR25raFpNeTlJQm5IZkJ2UUZab0NOYmRQN3ZmamRsbXRZbFlRbktrVDdrdmdkUXJmSHlfYllmTjRsR1I4QmxvR3o1dnVoUmtiRzVZTnNWelpkYTk0U09kSVdIbUQxMWpMRER2aXE1OE9vai1ZZl94cEdhYXd5T1hXSzJETk1RaUFxVXM2cGpDaFdMUVo4UE9ndHJyc1Z6T3pDNlVvTlppY3NKX0dPZUduOWNHTjVIOEUxOFVxc1g3cXA4N0xyWlNadjdDMGRxQ1NQTm1WMTNVSy0tNFZLbWV1QV9BT0x4YW5nUG9Ud9IBmAJBVV95cUxPX3dTczFwLTVwSTQ3T0VhNGpWRnZxUEFLN1dQeXdxZFE3dDd1YUdKcVRadERsVjVJalRZM0J3TjdNVFUyYV9McHJ0NUE1QXVqeWdydzlyU2RmS3ZVanNvX3lDeG9EUk5DMENHNzd3WnlOV0kwblZsTGx3OGI3cE1fbWo4cUxNRy0ySkk4Z3NVd0p5UlByOGRlY1ZhMzJWOW5GYUhxdmQ2NG1xb251MFZGWGRuVXNaaXVaZEg0QmxOdlFabXZCUWswdTRMTnFEM0VTX3djWEJOQlNlY3FraHh3M09XYVJmZUwyclVVWGwzWFhQOEpIREhfSDFOVEtBX2liV3hpQ1dZbEdwNE1NM3J0eXB5WEtUV2xm?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
