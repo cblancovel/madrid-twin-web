@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:47:14.858Z",
+ "generated": "2026-12-21T23:29:43.513Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -576,6 +576,13 @@
   "fjd": [
    {
     "kind": "innovacion",
+    "title": "Las primeras broncoscopias robóticas de la Jiménez Díaz logran un 90% de éxito al diagnosticar nódulos pulmonares pequeños",
+    "source": "iSanidad",
+    "date": "2026-12-21T21:28:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa19XVDdzQUNBVGphVElFYl9KaVVoMGk1a25DelpfaDREQkRiUTRfWklKMDNfY0xrbjdDQTJIeG9iWElYTERFcFVxRVhaTkh6THRjRGs3dTBGVEVYcGE1TG1Gb0M5cVFIZFB6T0lFalBacFhfSUFwYTNXcFZkbWlieUE5MzlMTWtjc3I2ZVRfU1I3ZmlVcmlva0x4VUtRV0c1QWNuQ0cwM1R5YzZuQkhKSHl4UDF6TVRzN0Njb0hrSGdCY0ZJVHdTLXRncnpvRnpHTEw2ZURWQTc1UQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La Fundación Jiménez Díaz logra un diagnóstico en el 90% de sus primeras broncoscopias robóticas",
     "source": "ConSalud",
     "date": "2026-12-21T15:40:39.000Z",
@@ -678,13 +685,6 @@
     "source": "ClinicalTrials.gov · NCT07507760 · recruiting",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT07507760"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Azacytidine, Venetoclax Plus Minus Quizartinib for First Line Older/Unfit AML Patients (VENP-A-QUI)",
-    "source": "ClinicalTrials.gov · NCT07478991 · recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT07478991"
    }
   ],
   "phierro": [
@@ -1111,6 +1111,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Fuenlabrada constituye el Observatorio Local contra la soledad no deseada",
+    "source": "Fuenlabrada Noticias",
+    "date": "2026-12-18T14:44:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdUdfX0IzcFJxUTdmNG1kck56bDNvM1FudWxtYVVhUVFMdTBpX2RSVnNTUGJYZkNSNjloWE1hQjRWT2JVRGtVcEtxRHQ4OUh5X0tIQ3llTGIyZzB5d0VkeHdwLVJyS1J4eGI1RzlyZ0tlSmlsYXhQNV8wNjk1eGxacVdNSUtiUDlpcjY3eVNxbGxFX1p6UW00cHI2ZDhSU2VWcURIbXhmMWFaWDh4RDNpd1JkdTRVVDJhZ1lOVVc0RTA2bzZsWHBuelFOa9IB0AFBVV95cUxNajkzR0U2SlBWS1JULUdjRXZ2amltS0ZRNWZMTHRCTHVSZWU5Wkx6WGdhNUxIdTg0MlRzN3U4NVl4OHFRcXJFcm1aNEF1V0RVZ0Fkc3ZNM2dpNFBzS19Dc24wam5BODgxY2tlTjFVVEJ6YVdXMEplaUtYMm9jbjgwazlJNGRBR0xpSEV0anhXcGVua3lGSXBfQUUxaW9EdklXWUFqVTJJeUgxUlV5Q1ppVkdtQjZLRUtNOUpRNWhkeExDYUFJak8zOXRvX244WlRP?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "FUENLABRADA | Basilio López presenta un libro para humanizar la atención sanitaria",
     "source": "Soy de Madrid",
     "date": "2026-12-18T08:15:00.000Z",
@@ -1194,6 +1201,13 @@
     "source": "ClinicalTrials.gov · NCT03462719 · active not recruiting",
     "date": "2026-12-21",
     "url": "https://clinicaltrials.gov/study/NCT03462719"
+   },
+   {
+    "kind": "noticia",
+    "title": "«La soledad es uno de los grandes enemigos de la recuperación de una adicción»",
+    "source": "iSanidad",
+    "date": "2026-12-18T19:09:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDZpMzdYU3QtVDcyQ0dDdnVnN1ZxQXlyazh4Sm16V1F0d2RRUkVlTmc3SVNmbVR5My0yYVpvZVczZG5LWDlQcGpWa2xseUc5eFNYdFdZT25qY19sNTkxRWtTbnZYVUVqWVFENGxOYzRhS0F5QWpJTzAwSGJJdzJpQzQyWng4enRpcVpVbVZvVGJUXzJFNUtJaFpIb1h1Uk5pVWhUTjBTVmc?oc=5"
    },
    {
     "kind": "noticia",
@@ -1285,13 +1299,6 @@
     "source": "Aliment Pharmacol Ther",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1111/apt.71141"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
-    "source": "ClinicalTrials.gov · NCT06667700 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT06667700"
    }
   ],
   "ninojesus": [
@@ -2005,6 +2012,13 @@
   ],
   "msd": [
    {
+    "kind": "noticia",
+    "title": "La excesiva rotación de médicos en Atención Primaria aumenta la\nmortalidad cardiovascular",
+    "source": "IM Médico",
+    "date": "2026-12-21T17:42:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlBHVDJWUl91eXFMSTdQbWxNTWJ3allxMURYRkJ2ekNQN29OeG5Fcl84NlRyZ3BwZmtDWVlNQ05iWlFaWm1iSEx1VHdGeFpoN1doQl9SSVBDNDA3bGdjQlBhSGFYUnJhN2NJZVpuSEVRODh4TGFON0IweGhrS0xqb0J4NDdSenBBLWJ0VDBtN09OdkNoVHpscV9YYUF2SERleEZnNXV5cGxCQzhlclRXMGhkTHNRalQxYnJERNIBtwFBVV95cUxQM1ktMjlPcHE5MGhHaG4zTGZQOFVHQ29MWVI1U2lJSHVxeWxON3ItTDZwQTdUYTZfVjhKZExpT2o0bU55UDMtWkNjMVl2LUhyeEF4V3NVZGtEWFF4YS1WT0d6R1YxWmhMMnVFLWhicTV3aEVhb1FXc0RaemlrVjcwUldJNWpyLW5pS1V3SzVGMFd0aFVZUXJEcUZQclphdzhWODg4eWg5NVJXczdSRW5UZjJ4QklTaGM?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "CITRE: 15 años impulsando desde España la I+D para acelerar el descubrimiento de nuevas terapias",
     "source": "PMFarma",
@@ -2104,6 +2118,13 @@
    }
   ],
   "gsk": [
+   {
+    "kind": "noticia",
+    "title": "La excesiva rotación de médicos en Atención Primaria aumenta la\nmortalidad cardiovascular",
+    "source": "IM Médico",
+    "date": "2026-12-21T17:42:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlBHVDJWUl91eXFMSTdQbWxNTWJ3allxMURYRkJ2ekNQN29OeG5Fcl84NlRyZ3BwZmtDWVlNQ05iWlFaWm1iSEx1VHdGeFpoN1doQl9SSVBDNDA3bGdjQlBhSGFYUnJhN2NJZVpuSEVRODh4TGFON0IweGhrS0xqb0J4NDdSenBBLWJ0VDBtN09OdkNoVHpscV9YYUF2SERleEZnNXV5cGxCQzhlclRXMGhkTHNRalQxYnJERNIBtwFBVV95cUxQM1ktMjlPcHE5MGhHaG4zTGZQOFVHQ29MWVI1U2lJSHVxeWxON3ItTDZwQTdUYTZfVjhKZExpT2o0bU55UDMtWkNjMVl2LUhyeEF4V3NVZGtEWFF4YS1WT0d6R1YxWmhMMnVFLWhicTV3aEVhb1FXc0RaemlrVjcwUldJNWpyLW5pS1V3SzVGMFd0aFVZUXJEcUZQclphdzhWODg4eWg5NVJXczdSRW5UZjJ4QklTaGM?oc=5"
+   },
    {
     "kind": "ensayo",
     "title": "A Study of Dostarlimab vs Placebo After Chemoradiation in Adult Participants With Locally Advanced Unresected Head and Neck Squamous Cell Carcinoma",
@@ -2538,7 +2559,7 @@
     "kind": "noticia",
     "title": "El Servicio de Farmacia del Hospital Universitario de Navarra obtiene la certificación Q-PEX que acredita la calidad de su atención a pacientes externos",
     "source": "navarra.es",
-    "date": "2026-12-21T14:20:08.000Z",
+    "date": "2026-12-21T14:15:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPRUtoblVQc08zNGc5UE82eFB6ZGQ4ZU9RMU9lNEJTcm9wVlh2Z0w2YXVhSlg2c0tfUXJLX1F1UFFlWmN6ZmhuVEl2bHpaX3hrckdUQmZvZEFrUEZVRDBycmhOUTZSVWJ2ZWNQeHhJOHZ2QmtGdkVPa2tRZFl0LU9ia3k4Y2taVVhMZjBpU252U3JLUzFMUV9FOFVNbldsUW5FakR5OXQ0dWxYWTc2QktQZ3JzaFgzdEhiV3o1bU0zV05HQmxnU3kzOUc1d2RlaGJQWGFmUTNORVp1Uk85RlhRZTcyREprVHJyQVRkd2xUblotT2FkamlocGVPRnJrSk5fM1dzQjRIUy1zaFZrU2x3VTNsOURiTFA3X0lXcQ?oc=5"
    },
    {
