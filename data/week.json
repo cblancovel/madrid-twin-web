@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T00:43:30.366Z",
+ "generated": "2026-12-21T01:27:11.676Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -1772,9 +1772,9 @@
    {
     "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
-    "source": "chamberi30dias.es",
-    "date": "2026-12-16T15:03:37.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEtVeTltRDZVeFlsYmlqcV9KSnl1OC1reWJCdkJXMTgyVW5QUVRXOFR5aUpnM0ljMXVuRXRleWZIZXlzczEyeXlnd3hGQkx1NFNPOXdUREVSTFFDSnYtS2xfUWdGVFRqaU1lM0lmbVoxWXJWNlBKTHpleC1Ycms5Wm95TnBDb3Z3ZmVPbGxMVGNJYnVPT3MtUHF6eTlMVGJYN0hV?oc=5"
+    "source": "Vithas",
+    "date": "2026-12-16T14:50:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1pzOU9CX21TaGxQWHNlUThWZjYtYlIycGtLZHY5bnltLXdRSXd2M05PMzZuZWVWUEsyS0FaZXZVRFZTTFNKUndMMHowT3VDbjNwLXA1YkZrX3dpeTRaSURGUjZ0QW96WXlJdjBwWXdBd2hHUF9uWDd1amhiTDVUeVJMQ2xRNXhweWlWb1RSdGx2UmE1c0FSNjJiZHBYY1QweE9YSXp3SFl6WG02dGdpcGhCeDAxMlpPb1hOczRUdGdwRklaU0Z4Qjg3OA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3790,6 +3790,13 @@
   ],
   "farmaindustria": [
    {
+    "kind": "noticia",
+    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
+    "source": "isciii",
+    "date": "2026-12-20T13:09:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13R1NTWUt5azhSSHF0TXRMd0JUbFhVdmNxLTNrdmtTcTRrQkxtTEVBTXFYMXdEc1VtQXlxTVBJc1VzM2Y4cG03cVU2VzJhN3BVSTlJa1VEZmh0QUxDWkRVTi1PTGZjQ2Y5ZW84TQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Farmaindustria propone una compra pública de medicamentos que valore la innovación, garantice el acceso de los pacientes y contribuya a la sostenibilidad",
     "source": "PMFarma",
@@ -3865,13 +3872,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-15T11:16:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVV94dGZNaGIydkNnNUhCakxKMHJiZ2VUQ1hmaXZWeTlGY05ZY0pQQkUtbG0zS2VDa29kNFE5M3EzajNWUjVmNUVwQkxJQ2NPRUtWRXl3bkFETC1YMWxWWTEzZG1PbVg4VDE0VlFqUXE3alBaZDBMaVdfNlpFWFppNVJ2WUZxbTJRWlJGQjJhNXpJQkdnQTl5cnlFbEJ4dw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la Medicina de Precisión en España",
-    "source": "Redacción Médica",
-    "date": "2026-12-15T11:11:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTTEyV1JVYm5ucWZVWVpPRlkwbmlxcGVsSmVGbWMyNlBTZFdvdmhLZ1FWak1hYlJYV09BSDJDQV9obHV5WVh0djR2U1I4TUdnYW51VHBUS2cwM1hJcFV0OTJoUVpVbHl4Z1dscGczU04wQzBMNTd3TTMtbk15WmFrVy1pNi1SRnZNNHFqQnZsZUhJYVBaQ2xIZGVIT0xaSWRqeDBRZzVqNXVPN1FvWmpGX0t0SHlURjRYX2RnVVpCRGxDVEdWSkFibmxmVWNSTURoYTVFS205RmJOQVlSbnAtWU5NUmtrR2tVMG1xa2hyRFkxS18xQnQyWlBTQS1DcEhjZG5iWXhwTjNrb3k4b1pxNHhB0gGXAkFVX3lxTE1rR1JTZ0ZscWUtcHhhNGRQa0p4ck1BZ211MjBEWDJSc2hwb21BTEh3aDlzM292cVQtVE5pdFlJeUtmN01SbmRYWV9JNVpjU3RWSUpzd1NwclRZck9CZFBkRHFCREo1bWxOYm5fSnpYM2tUVnlxaWlDQlRvSktEcl9FY29uMkl4SHlMT1QtRmgxQ0pGR0JMR2pDQXJRX00xNnpPaWlaUGtVNHJodE5xNThUUk9aX0lxRklCRnRrTWdDcklPMkVnbFA3US0zeXk5VWlDVmx1ZFhBWTdXTmpJdTlIRjgwRkQ5dENDMTFIemZtdWxyRWtVel8tcklrVFktRlVjek11NFRKZ2dCYmtEX3IzczBGa2h0QQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -4861,6 +4861,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "¿Daño cerebral o problemas de salud mental?: la misteriosa espantada que sacude a la NFL",
+    "source": "ABC",
+    "date": "2026-12-21T00:58:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDBEeTFkXzFReXFyNkZlQlk5WDRnMEVfWFdUSFIteUkweVFhS0hWYjIzSmtaRlNmVlVJUVdMbjhiQ1laTmNpY3hmTHJYMTR1MHF0NDRnVWYzcWc1Rnl3S0h2R2xlY2UyM01HMzZkSkQ5Q0ZuYUtMcHlkU3E2Y0c1aFlfRldybkp6d28xYUlaaVV4cHV3U2VMcThzRWk2YWpJQXRZZC00N3NtUktx0gGyAUFVX3lxTE9XT1BGWEhWYWtDNkZSSlRKdFRrLUNWa2NYRmZsQnk4bWI0MXo1ZU9QY2xUMm15elFzWFJjQThNb1kxZnlTWElnN0kyaGkxTDRKTTRHMWhOVHZnRzNvZUtvZC1FQkk4WmF1aURiVUowWndpdVY2SFRwQTFrZmF2X2lhNE1fc25FVnlCOVMzRVItaFdXaHVUSUJOVnd0NW1MMTdCRkltaVB4Qi1lMHBfQzdyZnc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Bolivia celebra el solsticio de verano con pedidos de abundancia y salud",
     "source": "ABC",
     "date": "2026-12-20T21:33:15.000Z",
@@ -4963,13 +4970,6 @@
     "source": "ABC",
     "date": "2026-12-18T13:37:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM3dSWHQwMnB6NVdVbXZnY19jYzNGTHJDdFVxNXRpTjFRSEhTd0p3VHpRRlp6YVRmZnpZN2thMWxGd1dFWEhTXzVrR3J0ZGtRLUpMWG5DcmVJbzhOQWt1VlBSUnhFdU9ZNndXQl84cDg1YmxCNVV2Z2VCbEFjNmVXYk5mRmdKb2d1M1FIcnE0bXlCYzQyZnNrQjBYeGx2dkhKU1pzVDVvaTE3MDBkT1RFcTV30gG3AUFVX3lxTE1EbUJDMlBVbEF6Y2lfRWo4NV9iX1gwRVVOTkNyYzlvYm0tS1lNeDRWTm9DYTVWSDhEZW5OME4zY2NlbEFobFFkVm52M3gtdGNtd2ZqS2JISXZSMk5fSFlOZkdEMEZ3MGFyOFpHVWRMVkhEOFJrZFNtWnQ1QlZ3Z3I0SmJ2aTh3eFRfaHpEVTdibkVnSE9JVEI0NTlxRDNIWUFQVFNMSjdKcmhVWUx4YllGa21ndDZKaw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Un cómic visibilizará el cáncer de próstata a través de historias de pacientes y especialistas",
-    "source": "ABC",
-    "date": "2026-12-18T12:27:58.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWtlcG1oczdzS1NrMml1UjdDT0NYdWN5bF9PbUZWc01ITDRjTXdBVGw5ZDVrcmxMcGRIZDM2dmp1X3NkdTFka3RtUjRDYmtGYWJCbUgzYzNFSHhnRFJHUHU5RTZZWVRjU1hqS3I1clU2ZWlGNmRScTdRVGJnMWVJUWw5V3JBc0c0anFTSlhXOHVvWGhDbExiNncwLVBycVlRUm9SRXlMZlk4WjB0NW55N2FR0gG3AUFVX3lxTFBlbmxjOTFPRkhKS0FFR3ByR1cyd3g2bk9QcTM0SjBIZ1ZfbHpreTk5R1lheDFhRHJ2UUpTcks0WlVndGllcWJOV1UyZmNCdTlyTUcwRkZ0M2FtUi01aHlFZWNjbU9oZnRfMTAySGNqbG8xNGxKQU0xaWVXMXFnaUJmRGpaaHNjWU5IekFRT3ppMzNvSzJkem5DWTZhNFkwcVRKMlNCOXRwTVZZQjVHcllkWE9kN0w3bw?oc=5"
    }
   ],
   "rtve": [
