@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:11:20.551Z",
+ "generated": "2026-12-21T12:03:48.870Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -524,6 +524,13 @@
     "url": "https://clinicaltrials.gov/study/NCT07478991"
    },
    {
+    "kind": "noticia",
+    "title": "El Clínico San Carlos impulsa la detección precoz de la desnutrición clínica para mejorar la recuperación de los pacientes",
+    "source": "ConSalud",
+    "date": "2026-12-16T13:19:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORkVGYXV0OXV1djNKVzVmSWFBMjZ4WXRZcXlRYXVDUV9DZzFscTBpWjdteWN4NFdZVUJaU003WUdBR3F2MHhNV3k4bldBMmVkM0I3RTNDNWdBRy1WbkNyZERzVk9sVW0zVThNLTBTUGNYdUIzN1ZXMEJPNWwtOTg1SHFpM2lTNGM4VXBJNlYwMXlvTHJqMUNuVW1iZ3g0WHNqQTlpLU5jX29rZHdPMS1aZUF4cUZnaFpnZEEyLVgwamZZZW9LRm9mdjdLcHhWYVpLZnVlZkRHWWRJMVNZZDF6cVBJdmpUc2RpUHhPUV9xczVnaW9adm1Xd2JZOUVLQU93?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Fernando Marco Martínez mejor médico de Cirugía Ortopédica y Traumatología en España",
     "source": "El Mundo",
@@ -564,13 +571,6 @@
     "source": "BMJ Open",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1136/bmjopen-2026-127020"
-   },
-   {
-    "kind": "ensayo",
-    "title": "SYNCHRONIZE®-HERA: A Study to Test Whether Survodutide Helps Women Who Are Living With Overweight or Obesity and Are Going Through or Have Finished Menopause, to Lose Weight",
-    "source": "ClinicalTrials.gov · NCT07850050 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT07850050"
    }
   ],
   "fjd": [
@@ -810,20 +810,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzVPRmhEUUljaFhrdHJQYnBSenBNWjQ0RUpDaGFCNF9UWGdmTVE0OC1VVlN4NkgwZE1NNjhrTTA2SUZ1WS1Pam1nUUlGMGJkZm44am90YWNYSjZKWEIyZnZwRl8yemVzTGd5Zk1hM0ZrTzgyTWNxQllCQkhjaUdGbW54UktsMzlSTFdKcVA2U09xcFM2ZEZLWlRLN3UxV1k1bzJFNVZPSFBVdw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
-    "source": "Joint Bone Spine",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.jbspin.2026.106183"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Failure of tocilizumab treatment in giant cell arteritis: in whom?",
-    "source": "Joint Bone Spine",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/j.jbspin.2026.106184"
-   },
-   {
     "kind": "ensayo",
     "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
     "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
@@ -836,6 +822,20 @@
     "source": "ClinicalTrials.gov · NCT05754957 · completed",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT05754957"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
+    "source": "Joint Bone Spine",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.jbspin.2026.106183"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Failure of tocilizumab treatment in giant cell arteritis: in whom?",
+    "source": "Joint Bone Spine",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/j.jbspin.2026.106184"
    },
    {
     "kind": "publicacion",
@@ -1735,6 +1735,13 @@
   ],
   "vithas": [
    {
+    "kind": "noticia",
+    "title": "Diecisiete médicos de Vithas, entre los más reputados de España en nueve especialidades según el MRS de Merco",
+    "source": "chamberi30dias.es",
+    "date": "2026-12-18T13:08:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGxpaTNxR3d0YUJfN3ZLSENGMHRGV1djdjdJUHBWbnhpaFNHRzZaX0IwZVdadlpzQWh5Z3RYTVVyV3NGRnhWVmhFOTFTaUJsSHI2ejlmRWlFLVlESmVpeFhVbjJ1eVY5LUlOcDFjY1c2dkpVcHp5YVd5YUNMSHpOcm45NjFvaFNxNER4SERENHh5c3NUQUdBNEE1ZTRrT2NpN3c?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Learn About a Study Medicine Called Ibuzatrelvir in Adult and Adolescent Patients With COVID-19 Who Are Not Hospitalized But Are at Risk For Severe Disease",
     "source": "ClinicalTrials.gov · NCT06679140 · active not recruiting",
@@ -1754,13 +1761,6 @@
     "source": "Telemariñas",
     "date": "2026-12-17T17:02:21.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQVRrMWRrRERyN0ZMZ1VjZGFXTG5ZUlJybVRLR2JnOVBKUXpweGhFQTZfdENoTDNqaVZraDV1X0tfbnNFc0ROWEZtSzJzZ3pXTmEtem1RS216ejZqeVNYMVNPdVNDeWV2RVhLUFAzanl1dnhJajhBdXhRWDZWT0l0WDd5blF3QUlZandjdmNEYmpzSTQyTllva1ZISjNxMWVVeUliRTg1bnM?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Diecisiete médicos de Vithas, entre los más reputados de España en nueve especialidades según el MRS de Merco",
-    "source": "Vithas",
-    "date": "2026-12-17T16:23:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeUl2MlF5VUthQmM1T0Y4VHJ4NkhCVFdpQXhRWjhxYUxjZXV5QjNldUo5WXkxT0lzN3F4dElCT3hLemU0RTBOeTlwY0wxbnZmNWh0SU1Qd2RBUGs4VjJzR21RdEkzRW1iWkdwdl8taXVxeEZ6T0pTanVndXFYc3JPdDRyVzE2dUlFc0NGQUFsOUVGbVZscVQ5TFBINXhrV3RRUUtUMmREZmZNOGtLMW9weVdEanRxQkFaWXBBUE8tc3RDd21KWnRwcW5FQVdjdWxTcGNBV2M5X3dUMnB0ZU9oTWdRT3dNZw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3226,13 +3226,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El proyecto TROPOSplice, coordinado por el investigador William Joyce en el CNIC, obtiene una ERC Starting Grant",
-    "source": "https://www.cnic.es/",
-    "date": "2026-09-03T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSU9CNnBLcml1QUxKZ2R0Q2FsVzR6VnQ4UFhiUmktN0NjX2Z3bUpMWXhwM1hvN2I5MURaWWQ2dVhfdGtTSGQ0ZlN5Z1puQjJHZERkT2FITWQxNzBFdnUxUng2YlA3T0ZmZW9ZNE1uWkowQjFURUtzXzZlQ2luS2REWFBidGJ1SFBfNEIzU1ZKMkUxN0lIR2RldU5aZkNsYjVORno3cXJHMjVQeUYxaVlJbGhjbTRxbWFMLVk2Mg?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "El CNIC obtiene por cuarta vez la acreditación Centro de excelencia Severo Ochoa, del Ministerio de Ciencia, Innovación y Universidades",
     "source": "https://www.cnic.es/",
     "date": "2026-07-13T07:00:00.000Z",
@@ -3258,6 +3251,13 @@
     "source": "cnic.es",
     "date": "2026-05-26T16:13:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV0tGZTRvZTNjRlFKRzZ4SHp5SUZ6Z2N2SUc2QUlpVDlwZkhrc2RZWEVJSkV2SDI4S2NKVU01SXNwdERLVGdoSi10MA?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "CNIC en el Congreso Europeo de Cardiología",
+    "source": "www.cnic.es",
+    "date": "2026-05-25T13:31:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJLcGtRMXNOUDNhbHdPS0FKOXBvc1FfOE5ILXc5NzVET01BOV9LMjVpNDJ6d1BIbGJIb1VhdGlONHp5QURxNXhHRUhTNklYOU8zWjg1MlZmVUoxZVppeUl6WnhGaWVsSWRVMG90UXB4QW9pWDNPb1VkMk5aclBYS3hIeVRRTVNEbUdVXy1YbldPVWpSU19r?oc=5"
    }
   ],
   "csic": [
@@ -3369,9 +3369,9 @@
    {
     "kind": "innovacion",
     "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
-    "source": "Europa Press",
+    "source": "Infosalus",
     "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHdtcFJsRnY2UWg4TTVuVVUya01rcFdlTW52bmVlR0dKTTRJS1JPRUVSaW5janlFTXkzUHRwN1ZlcG81MEhDbUt1N1l4ZHRGTEV3aFYyWE1qdW1wa0p2UDZITjlJMEMxcUNFWVlPMTgtM0xzX3k1Z3VDX21tejlOVEEzeXZrTnplV2hpS0RxNThaMGx1dHFCMlVaYmFuTFM2d2pBejBuQjZVMk10Y2NXRnhDMDFtcVQzME5XU2U4X0x3V2ZFLWtaX0E4UmNoQjNrRGYzcGVXckFyUThZMkhSaXg2VXVudy1DVzhmcy1IUERrQXh1?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeUJiemxXU3B1VFJSUHd3dmpPTi1FR0lWSmRhSkw1WXRDRTNTbU9abjUwX3duRXZpeXdlcFJERzdWTnVjbTlhdHc1a1NJVndobGhEWmk0WGNBMC16N01xU2VRTmZEMmZ4RkFHdlRSTDRxU3NwUVMxQ2VLbll3RHRTSzBuaUY1cWptaGNzTUdxdjloTlM2V3BGcThrRDFBbVY2QU04emF6cHdkaDFJX1JEUFVGbElRUUVRdEI0a3pLbGNaaFJYRzRFakFZMVhOaE5NMzd4ci1sLVBIRGVWeFdNTThLc2Qtak1wcWhkMjRMLXVuSVE?oc=5"
    }
   ],
   "sanidad": [
@@ -4074,6 +4074,13 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0tKVVFwcHVaM2hVa1NDLWxGVnQzVUh5eDFuMEw0djVNT0dhNTVnN0p5S1M1TU5CS1gzd3U1V0NUYUw0WGhUVHlQREY5TG9ReE5FVDhRQ2RWb3NWNE5SUWptN2tjbjdxWHRwUUpBWnRVaFZBSXladlVOc29CZVU4emsydzFtbjNRTUJlX25LbEtWRkR6Q2tuMUxxYTZPNS0wUk1YNFdYcGljWnZHRzVtYnJNNlIwUWFQc3Qxa3puQXNjRjAweTR5T1h3MnE?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Tribuna Complutense",
+    "source": "Tribuna Complutense",
+    "date": "2026-12-16T09:53:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVJHRFR1dFNIenNnQUVPM0lLR3ZQRS1BQUt5dHJoME1EWTk3Q2Nzc09IczNmSXhVWm5RcmJxRTBPb25HSC1zMzkwOTRVS3FTR1psd2J1OVBpVk4wNHZjZ3l1RVd3OVI1UFB0UHhHSGxUTEFOdDQ4M0JWZktScURIei1UbC1ldFZVVFN3b056b3ByRUlTQWNWb0phUW9tNE1OUEh3eFBCN2ExbnlLdnBZRXZ1ZFlDdzVhMzVGM0ZaRU5wN3VQRFBlRkU2Q1BkUGJzT2N5amI5bEUyaXBq?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Unas diminutas estrellas de oro para imitar el cerebro humano: la investigación española que explora el futuro de la computación",
     "source": "Elplural.com",
@@ -4093,13 +4100,6 @@
     "source": "El Mundo",
     "date": "2026-12-16T01:20:44.000Z",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41LU1mWUtseEJqMVd4V1ZHZERnTTI1SzNPcDFBdDdfZjQzM3E1QWdxRk1SUG9MNnc2UVBtSW1OOXM4T0JlLUd5SGxOMElody12X3NBLVljWHZUakY3c1FGV1U2aVBlZFY0MXJKRHZ2VmlMWGJrYk1JdE9vdXVrZw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Ricardo Díez Valle mejor médico de Neurocirugía en España",
-    "source": "El Mundo",
-    "date": "2026-12-16T01:16:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BV19UTXpDWTB1S3d4TGktQ01JTUg3VkZpQXBnNHppc29HSzVRSU1Nd1RfWFRzLVBWTDFWTk1WeWRsaTREQ0lyVE9zRHdSVHN6aElEblRmbko0eXYyTW04dExZNzlYRGtyaDlEaUt4NXlXMkNvYVMw?oc=5"
    }
   ],
   "uam": [
@@ -4549,6 +4549,13 @@
     "source": "J Clin Periodontol",
     "date": "2026-12-14",
     "url": "https://doi.org/10.1111/jcpe.70222"
+   },
+   {
+    "kind": "noticia",
+    "title": "Comillas y la Universidad Rey Juan Carlos investigan el uso de las redes sociales y el bienestar de los adolescentes en colegios de la Compañía de Jesús",
+    "source": "Universidad Pontificia Comillas",
+    "date": "2026-12-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
    }
   ],
   "uah": [
@@ -4895,6 +4902,20 @@
   ],
   "abc": [
    {
+    "kind": "noticia",
+    "title": "El Hospital La Fe de Valencia invierte 920.000 euros en la adquisición de 27 ecógrafos",
+    "source": "ABC",
+    "date": "2026-12-21T11:40:24.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQnlnaU9uSl8yLUI2SUhkRlZSNnJuUzVCQmhtZ040Y3RyMmU2VmlqN3h4WXhZaUJWeHRzei1xblp0d2tGNjB3U19oSWw5N1dLYnIzZmlma2pWUEdHWXpMalIxeERQem8xMEhUQ3oxQzBZVDZGU3BBRzhVeFdsLThtU0pwMnF0X3ZKSWFqd2taM29CTE9RR1VGU0taMThhMThjdWd3NWZPMU4yREUtb3o4Z0RuYzJmeFRyaWZRcnhnSnRac3dVRW9KVmJOVdIB0AFBVV95cUxNVFVKN25YaHA5YmdaeFBfM01vVmVJbU5lSTYzV3VtbWRaOFlMajQ5SEdUaFRjQlR1b0libWZuM1NKd3BrcWlmTWpYOXhjZWozYUZqQ1YyRmNCeDR0QkNSNmhvQllQTDRsanJGNmZiTk5iQTRJdzdwNllsZHdGOHU1cGFkRFRNbldHNlJCczVKTF82c0dmdXdtZnljLUdmbTh6RkluOHhmVjA5d0VVd0tXeVFIaTF6UzU4RFVuRTRDSlFWU3hYbGMtTGRTZWtUTkE0?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Universitario Santa Cristina distingue a Raquel Murillo con su Premio a la Excelencia en protección de los profesionales sanitarios",
+    "source": "ABC",
+    "date": "2026-12-21T11:36:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzU3N1R4U3V1Rml4eEJNMFpfRW5DVzBCRHgxSk9OaVROVFpGYUU5ZmFUTXhvcTcyeWVaZkZvZUtVTjZqMi1TUFo0TVhlZm1Ib3UteWo0LXBCZi1NTE1DQ2VDZDNkT2lhbE0yM3hKNS1YQnhtU0pMcmVyel9qcHJ1WTcyYjhCaDRwc3U4bENKeVZFaGZ2WlF2OXd0TmswWU1pZ0t4bGotOVY2Z05QU3RV0gG0AUFVX3lxTFBPQ3ZLWm9aWk1TT01iVkQzWkVsVGRGc0JkMV9qU3l5VW1RWkg0NUdMQUtia1RCTElVcUwxWGxMem5ZRUt1VERyWTlxcjdyTkU2QVdSX2dwQ2FCLURTTWE3TmxFMm1aSjJCSnpPOUU3aFJyYm9sRjVMWG41UDZlbWlJcExsU0NVVkZuR19Mb3Q2MlZGMlVUdlhXcWlGaFZtWEcyNmJON3YzNTBWWlIyZnpYRjl5NQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Vall d'Hebron elabora un mapa de puntos débiles del cáncer para avanzar nuevas terapias",
     "source": "ABC",
@@ -4991,20 +5012,6 @@
     "source": "ABC",
     "date": "2026-12-20T11:36:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaks5b0JmbUZZMFRySlVvZnl5UXpmekpWSWF2ZWFKdTJpRWZZeFJyN3hGM3dxZW9mMUlmdmEzcXZScXJvLVBwUUZ1XzBpSWNMZktuaTFWaFdadmlubVFYS0JBMVVhNzJrU2xuRjZyUjRZeG8tRW85QlJ3VklYUUJsUGtIYlpLaW94dW1YN1A4SUVJcWs0aHd1a3R1ci1ZbVFs0gGmAUFVX3lxTE05YVEzdmg2dHc2WDdabHl2ZzA5OHU4NlRiMzVZZkhzRUd2MDcxcjJmQVZrYVZBQVpvX1ktZmFqaUVGUlVweEtFdTdYZVdEVTB0Y3ZHUDIxNUNNREtJVEZMSWVqc1dQN2YzcDFxQVVnVjh4clliSkNKb3NoYTFJS3ZLRFV0eUZaY2lVX0JSRV82YTQtaXR5b1BnNl9KMVpUcFJkM3QtUnc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 978",
-    "source": "ABC",
-    "date": "2026-12-20T09:36:49.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xajJSb0ptRFpCS2tJb0R3b1B5Z0NTZmRCWTQ5TGhQXzdyS0JBNDA3U2RyWU84eGZIT2Jla0VGTFNSMUwwUVpIMHk5VzdoMWRDMWM4MGtEVGZZZGlKVnc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Los niños con cáncer que cambiarán el hospital por la Cabalgata de Sevilla: «Yo a los Reyes Magos solo les pido salud»",
-    "source": "ABC",
-    "date": "2026-12-20T06:16:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFZsTEtrM0NOaGVyd3BaYUdubzM1dWVrM3dxSFJXa3duMFJmWEoyQ2lVQlFORDdNRTdCWmFOZ2FwRGRXVEJoZUgydC1KQndya0hWTHpOTWM2alVRaFVoNFVQblRINHBXM3U0aUZpMVlUUFUzOU1qWmNnNWtTb0FNZngxN0d2V3Btd2V6RUFEQTZELWFOajN6NkVHS0Iwb0tOMkdhQ1VyejIwMWt0c3lEYUJRVdIBuAFBVV95cUxQU1duYUxyeFl5WlBSWU1uaTV1Rks1Zmo1Ylp4NDNlRmdVZVRMLW9WZ0Y5M0lYQ3BQaVdDNEI0dmpRRVg3cjFCQmk5NFdQeWc2Tm1xWExQRHgydmpWY1dzbm5tbkJ6bUlJZnVvMlpZS0tvTXhOTXg5eUxPNmhNSk9fN0taLVRnT2ZvQkFVV3RjTGozT09ROVVuN0t3d19JVXZieE1LZlYtVjJxWmxEamZsNlZ3bTJNUC1m?oc=5"
    }
   ],
   "rtve": [
@@ -5325,6 +5332,22 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "La Fe destina más de 920.000 euros a incorporar 27 nuevos ecógrafos",
+   "source": "Gaceta Médica",
+   "date": "2026-12-21T11:51:07.000Z",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03bzBxM2FyQUFhSFpEUmFmQy1wRXM1ZUd3V3JtbDBVVzkxRTdQaUMxU2NxR1RQZkhjcHVSSWdvSzlJV2RyQ0YtOWdrQkVFWkM0bk1JNXdWd2RXR0hUVjMxNlN4aDdWTWN5WkN0ZDEzdDVwZ1Ut?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Sanidad publica dos guías para abordar las autolesiones en jóvenes y facilitar el acompañamiento desde su entorno",
+   "source": "Gaceta Médica",
+   "date": "2026-12-21T11:41:01.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFgwVlg4LWJTcDg4TDRBdUZXWXhfcUdtMjJhSVhFNS1DaFh4Rm9BNVBnakRrNkpzLU5XT2pMNEdmMHNyTF9pYTBrd3VvbEp6SFdBNWJVbG5MZWRmVko0YW9oVHdYWWM2OGNkMXVBZFlLa3dETWNkdkpSVVcyUWNXOVVFZjRhUVpjdUpfQQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "ministra Archives",
    "source": "Gaceta Médica",
    "date": "2026-12-21T11:18:16.000Z",
@@ -5372,22 +5395,6 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "innovacion",
-   "title": "Desarrollan una vacuna experimental \"cuatro en uno\" frente a una de las bacterias más resistentes a los antibióticos",
-   "source": "ConSalud",
-   "date": "2026-12-21T09:42:32.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX19fZ2FRLTRGOWdHblN6WF9BMm5DYlNZdDgtRTZhNWJRcHJMOUZ0LTVLeDNsVVFOQ3pBY05DdlhMSmNwLV9EYl9EUVEtTl9UTDZuZ0dTYUFibGtjZ1VhSDdRUUZYZWVhOUhrdzhaaVhONG1weF85Z1RvOE03bkNIeU43dEdpOWlsX1lnejhOQXpDdmtEMVpMQlNoNEpQeFhocmRrMDJyaUFwcFJsZUhVMzR1MkdpSlBTSGhEaUQ2SFZkOERpX0NEY2hJQmxGZ1Y0WEpQSTlTdHlhRVctRnlkQnQtUXh0eEVpdnc?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "AME IMPULSO continuará al frente de la Asociación MIR España durante 2027",
-   "source": "Gaceta Médica",
-   "date": "2026-12-21T09:38:56.000Z",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rWjE0YWphMUtYV2MwelBYZXpLbTI4OWVhdnVHRkhFSzBGZjNTRGVPMEduaVNEX2JnOE1RR3E0TTMtX3oyODBJM0xKY0JLNkk5UU1SelZuaW4wMk8zbTVNVlZuYUNmT21ENGRFVzdkVkdCdWYtTWhaV1hrVU5iZVk?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
    "kind": "noticia",
    "title": "AME exigirá a Sanidad auditorías anuales de las unidades MI",
    "source": "iSanidad",
@@ -5429,11 +5436,19 @@
   },
   {
    "kind": "noticia",
-   "title": "Quintana: «Vamos a extender CardiologIA Madrid 365 a toda la Comunidad de Madrid en 2027",
-   "source": "Gaceta Médica",
-   "date": "2026-12-21T08:09:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmJSOXZ1NW43MzBqYm83c0hEWFhSRl9MQ3BRcW1yMHJsVzJEZG5pUXptNV9YbFlrajRJeW1obWNGb0RHa2NJSzRkOXc3bWtjMEJVXzF3N3h3WXEzLWRGcEdXbFhGZW5udVk2ZFRESmVmc2hQMFI2Y2pfUEx0ZjV2WXBuMG0tMkF0X2RXdDZB?oc=5",
-   "outlet": "Gaceta Médica"
+   "title": "La obsesión por ganar músculo aumenta en adolescentes: “Casi nunca es por una sola causa, y rara vez es solo vanidad”",
+   "source": "ConSalud",
+   "date": "2026-12-21T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTjJydVdYbDhvQkMtTFE3bnJnc1U5VTlSczB0R01VTTQtWkkxM3gtbWJYbUpaWVl3dl9ZZnlOcm11aDZqWHpaZ2ZpdHNUUkI5NHA0VnNjZnh6VExvZGl3OXBkWnNDbHAxTFNWcG0zTDNXeTRhMTJLRU82Z2x2WHVQQ2d6bEdJLWpVQTBpSnEzX3BhcGY4NHJtOURMbG5fVGwwUGN2a3BnWFVOOXExZmExNHRHQkNsa1VaaGZEV1ZjVlZPNGMxQlotbUUyNk9nR0NhUTRPNEM2TUt1eTVrZEdtWVJUbW9HNDQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Descubren un nuevo mecanismo por el que los tumores consiguen escapar de la inmunoterapia",
+   "source": "ConSalud",
+   "date": "2026-12-21T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNGgxU3U0V3VfOENvOUVld21fTmQ3QXQzMzRXdjNoeWlQaTFwckxjVUo2TVQ4UGFWcllialIxSkdsUUhIRmppY3FMZU9PUU1pcl9fT284VGxRRHVmTm01ZDlTajdwczRSTEp2X21sRXRLQU1UVGxNc3hldDZwaVJPNzc0dFp1YkRJZEhfTFU1OG5MVXhQTDlab2hSdmpOVlduNVVGc09xTnF5Nm9UbTFzb3ItcmRuUl9VdW9FUzlhXzkwWVZUODRqX1huVEVpb3ZLRXJSS0lRajdkMndBVHFLdjRqNm4yLUtnOTViUmJSYm1pZXdTVHZqcTdhemhoSmp2enJkWmhkZDk2R3Q3TElnVFdvRUM?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5554,14 +5569,6 @@
    "date": "2026-12-20T07:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNE9Ickt3WmhIeGVXUWxnRmp5aUVZNjlqa1pEZUxuUHk1UnZGSE1LT281SDBROWFjVHNuYlNOMGpjVHpJRWcyaWExR0cwVkMzaWFBa0FHcGpTY3EzNWhuNkU2bmo1UFYtU0V3clR3T0xlRV9MZGJtdmRJeTRRMm13VGpFSG03LW9vUzZjMnNzRTYtUmU1S3JHcV9SWGZGd3kzOFBZbzBlNThZckdHSEg0Zy10cGNLcnlndzFrbG5mMmMtTDBtVmtUSHYta082dW5ZRzhta1ZFVWZXbTBvS3JIR19jdWUtN0lLSzZF?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los pacientes confían más en su médico de Familia que en el sistema, pero el desgaste lo paga el profesional",
-   "source": "Redacción Médica",
-   "date": "2026-12-20T04:10:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNX29UbzVoNVgyWFJKU0ZSeXJWWlhHUzh2OXM0Y3NaU3lGdEwwaTJtN3AtYkd0UzVTbThSNGNqUFE5Q2NRdjBHYjFNdWd1ZGJtUnhDVnVja3FJX3JmZkNwbVF6R0UxLXcwcjFsaklIdGxadjRISGl0YU9jNzVEempPcXR5cWtQS2thNGJUTVFCTDM3LUlYQ0h0b2dGT2ZjWXVLR0U5ZlpPUktPUHd6dmhLWXF2bERlQk5IcV81d0RDRHhkWEpRaTYxTkItNVlkQ09ZMzZKMHJuTEVyTEtrYTZFQTVWX2FUQmx4R0NUQklLbFU4V1g1N25tLTV6N19xbG9QRW5wYdIBigJBVV95cUxNRFdEN3ZjelpfR0FFeTY2Q1hxS09rLTYtVDN3Q2JUUFhIM19jNmt2SXRhMHdMbUE4S1ItZmxIYnI4OWpFeW8yMEpfWXN0c0N6aC1fTFc3RkZXeTlRSzVZallqWnUzcmdybTFoa2FhZlI1S0lLaUhDaF83RkRMUjFtWDlQN1VSQmZYS08ycVJzMDBob3dwT2ZVMi04eVlyQWJmQmpaanpMVmlSSG1JNVpKYnhKOGZMZmZRRUZQdy1KcTh4REZTdDNDTGY1SlQtQzg1LWRONC03eU1ncURyV2V1TzdSbFRJa0RZSmotSko1bWNrYV9ILVNZdGJVNUIyLWZkdUdwX3dQQ2JSZw?oc=5",
-   "outlet": "Redacción Médica"
   }
  ]
 }
