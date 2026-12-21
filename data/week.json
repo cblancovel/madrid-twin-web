@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:41:44.067Z",
+ "generated": "2026-12-21T14:30:59.812Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -120,6 +120,13 @@
   "doce": [
    {
     "kind": "noticia",
+    "title": "Dieciséis profesionales del Hospital 12 de Octubre, entre los mejores médicos de España",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-21T13:37:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORG44S044MkQ3cnpxTGNoN1ZBOEU5TFEwZXhNMDdiWWlmb3liZzdCeHJIeHBYSFdHaFpFNFlvcHJvOEhDT2RBWmtoOGhGYnE3a1NaUG5XWmpGUW1kRkdmcEY2ZWhHQWpvV2lHQjVrSmhCdTNlNzBGNlBHT1lxZ2xrREl1ZmJmQnhHWEhrTElSN0V4eWtJT0JYTFpFalpBd0xkUkFJSWRsWXA1RHBDX3JvQ2ZOdjZ5QXVicUl2MF9CNFNkMVF0ajdNUHh3cw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Irene Villa pasará la Nochebuena en el Hospital 12 de Octubre junto a su marido, David Serrato, en tratamiento contra el cáncer: «Nos vamos a curar»",
     "source": "Vibras en corte",
     "date": "2026-12-18T10:22:13.000Z",
@@ -222,13 +229,6 @@
     "source": "ClinicalTrials.gov · NCT07194850 · recruiting",
     "date": "2026-12-16",
     "url": "https://clinicaltrials.gov/study/NCT07194850"
-   },
-   {
-    "kind": "ensayo",
-    "title": "First-In-Human Study of STX-721/PFL-721 in Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer Harboring EGFR or HER2 Exon 20 Insertion Mutations",
-    "source": "ClinicalTrials.gov · NCT06043817 · recruiting",
-    "date": "2026-12-16",
-    "url": "https://clinicaltrials.gov/study/NCT06043817"
    }
   ],
   "gmaranon": [
@@ -1289,6 +1289,20 @@
   ],
   "ninojesus": [
    {
+    "kind": "innovacion",
+    "title": "Quimioterapia en casa: el Niño Jesús reduce los ingresos hospitalarios infantiles",
+    "source": "Madridiario",
+    "date": "2026-12-21T13:46:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdXRpbGV4a2xxUW9vaXUxYjBMUzd1QW1IeklmUGNkV0ZSTGNpdnB3ZmZiQXZqSUdpOEdqSXdVSXJ6YW95eWJ4SEpuaXBGM0JZSEZPRzBtTTlLMXdENVhmOGtMME5heDlSUHVLa0hzRGlUOVFiUU5jQ3hlRzlGV28wd0paMnotcnlmR1prdVpFTEFHTXk0VkJQMmJOV29OZw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La quimioterapia a domicilio en el Hospital Niño Jesús alcanza 100 servicios en sus primeros seis meses",
+    "source": "Telemadrid",
+    "date": "2026-12-21T11:37:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG50ekQ3UVFyX2RIWDhMZ0JoWjdpVnNwM3M4bmVJaVZMYkRNa0R0M0padC02U1VieHpXZXE3YlktelNUeGlJNGxIMzU5XzVqb3VRZEQ5ZGhuMGp3UUUweVpUbDhLMnV1ODZEWGV1NGNWb1Q1V0VvNjdlOTNjdEJ2VFdQVG9tNnhCN2dnZzdZYTFLRWRUVFhfSTcwQU0tWWFIc1HSAacBQVVfeXFMUER0bTRsYXRhY2tYeFZCXzh0bHdIQkdIQ2hfNmNLanFoeDZCWG9wNTJXUkh2U1I3cEJOVkhTNWp6dHhnaEg1T1FCWTlpSE1qSG44bTFYeTcxZUROcFVFbHVtU1g2NDJLcHpiOTBWWlNwZ3lYUlZUVG5WQ2I5Y0ZnaHpDSWZ0TS1oNTBHaUlPQUFxZmkwUk1odF96UGYzZTk4bENpb3FjNGs?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Hospital Niño Jesús: 100 atenciones de oncohematología a domicilio para 31 menores en sus primeros seis meses",
     "source": "El Diario de Madrid",
@@ -1385,20 +1399,6 @@
     "source": "ClinicalTrials.gov · NCT06395103 · recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT06395103"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Assess the Long-Term Safety and Efficacy of Lebrikizumab (LY3650150) in Participants 6 Months to <18 Years of Age With Moderate-to-Severe Atopic Dermatitis",
-    "source": "ClinicalTrials.gov · NCT05735483 · active not recruiting",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT05735483"
-   },
-   {
-    "kind": "noticia",
-    "title": "Resonant Surfaces – From Matter to Sound by NEOLITH",
-    "source": "www.madridcitytourism.com",
-    "date": "2026-12-17T16:24:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGtodW9pN2I5M216UzhvNWMyWk16ejhrNTRSOXZnZzVhQ0RnSklaNGF0Q3hoQ1k3QlZMa1RzeEJlOFhQTmpQaFBHNDRneTY2YVBVWTFGUXQzVTVVN1dNcG9wV1p3VlJKdkNDaUxOdlNBUzNpTkFqdmFXVk5UX3VDYlhBQ0RMRUJtWVdBU3Z0Y24wTEdwT2FnLWZ5dk9ybkFxYVVSS2Q5TG1mSFZPYlE0cg?oc=5"
    }
   ],
   "alcorcon": [
@@ -1459,6 +1459,13 @@
     "source": "ClinicalTrials.gov · NCT06679140 · active not recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT06679140"
+   },
+   {
+    "kind": "noticia",
+    "title": "La Comunidad inicia la redacción del proyecto constructivo para llevar la Línea 11 de Metro a Poza del Agua en Leganés",
+    "source": "Ultima Hora",
+    "date": "2026-12-17T11:24:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZ1BZQ0I5dnNKbDBheWRXa1g0MWd1ZGgxRHpmd0lZR185SFBFdWhGc3cyQURTbmVxLW45OEhIOVhCNG4tc2RNWmdicC1HaXREYTVPZFJIbmRiMzVZbXBxemlzbGhNVnFHNzBNcXN1eExRdjgzZ0FrRHBIX2J2ZjQteS1uMFROamUyUUJ4Y29FZVNORVJLNG1YMDhmNmZaS0d5MVpfLVJCcVUyOXN5X0hQaXZjY2s5YkhnWEJsSkY0cm9MdUt2TXRDQVpWSU9abm1QSWdXOWVUVVZlR2FsUGhPWDFQV0FtZlRlcEZCaFh4UE51cXFYeTJDVjJjX01aUQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -1525,6 +1532,20 @@
    }
   ],
   "severo": [
+   {
+    "kind": "noticia",
+    "title": "Leganés representado por varios jugadores del Balonmano Leganés en el próximo #CESABalonmano2027",
+    "source": "Leganews Comunicación",
+    "date": "2026-12-21T14:02:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZk1MN2RfbEYzLWE2LVgxcjNzVHhHeW9pc2ZET3JTdGtQWUh1TkRSRVZPeDhQdTREUHNHWGJ4RUNGTndBY1htQ2F3MWl2TVJoNTZzZnBMcHFNUmZQd3poRzFlWnJYUGdvdDRXSm5jcDlTMDRGYVFpV1FjSkRrbHZtV2hRMlY2RnFVVUt5RU1WbFNVenhfTmd6TDBtYS1GUW9UTEEtSXhBRFdoQTZWZkU0dklid2NOTzFpOUNqdQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Contratos sanitarios en Madrid: 15 millones para tecnología",
+    "source": "boletinbien.com",
+    "date": "2026-12-21T12:21:33.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDFnZEU4MHQxSmd1eVNIM3BscGZtYlBkbTNyOHE1VzIzemFUWW1EV2pLZjlVcWQ3c0RWd3JpWXRHWnRhZWhaamxqaTlVSVpmTFB2QlFacjUzbF9EeG9zQlpULXcxV2dXNkNjRDBSLUxxQ29PSG5JVGV6c2VlSk4xUnlQTU5pUnFhQjl6MzE5cmV5NW51aUliNURINHNDc3l2cFhj?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Izquierda Unida Leganés comienza a trabajar para las municipales de 2027",
@@ -1751,9 +1772,9 @@
    {
     "kind": "noticia",
     "title": "Diecisiete médicos de Vithas, entre los más reputados de España en nueve especialidades según el MRS de Merco",
-    "source": "chamberi30dias.es",
-    "date": "2026-12-18T13:08:41.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGxpaTNxR3d0YUJfN3ZLSENGMHRGV1djdjdJUHBWbnhpaFNHRzZaX0IwZVdadlpzQWh5Z3RYTVVyV3NGRnhWVmhFOTFTaUJsSHI2ejlmRWlFLVlESmVpeFhVbjJ1eVY5LUlOcDFjY1c2dkpVcHp5YVd5YUNMSHpOcm45NjFvaFNxNER4SERENHh5c3NUQUdBNEE1ZTRrT2NpN3c?oc=5"
+    "source": "Valencia Capital Radio",
+    "date": "2026-12-19T12:41:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLTZiQjhzUjJLcjRkLVRmRDJJZXpHMEdJZ1JBRU1pd2l4R3FUNlI3czdHWEU5QkJDT2tfZUoxZ3c2WWx2QWpWNU45dWkzSGFDdzlBVkxtWEFNT3hlRnIxSU52dHZwc1hwT3VPQTdWMFkyUkJ4WDgySk1rNnlJMGtEd1FkcUhDQ2RmY1hfeFBQcWo3eTI2c1R0bDQ3aUVZY1RRa21rM25mNHdKZmFHenl1eUxKZFQta1BQMm8zZHFQUXV2dEpfZkpfZXdNUlBsb01ZVkE?oc=5"
    },
    {
     "kind": "ensayo",
@@ -1814,9 +1835,9 @@
    {
     "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
-    "source": "Vithas",
-    "date": "2026-12-16T14:50:22.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1pzOU9CX21TaGxQWHNlUThWZjYtYlIycGtLZHY5bnltLXdRSXd2M05PMzZuZWVWUEsyS0FaZXZVRFZTTFNKUndMMHowT3VDbjNwLXA1YkZrX3dpeTRaSURGUjZ0QW96WXlJdjBwWXdBd2hHUF9uWDd1amhiTDVUeVJMQ2xRNXhweWlWb1RSdGx2UmE1c0FSNjJiZHBYY1QweE9YSXp3SFl6WG02dGdpcGhCeDAxMlpPb1hOczRUdGdwRklaU0Z4Qjg3OA?oc=5"
+    "source": "chamberi30dias.es",
+    "date": "2026-12-16T15:03:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEtVeTltRDZVeFlsYmlqcV9KSnl1OC1reWJCdkJXMTgyVW5QUVRXOFR5aUpnM0ljMXVuRXRleWZIZXlzczEyeXlnd3hGQkx1NFNPOXdUREVSTFFDSnYtS2xfUWdGVFRqaU1lM0lmbVoxWXJWNlBKTHpleC1Ycms5Wm95TnBDb3Z3ZmVPbGxMVGNJYnVPT3MtUHF6eTlMVGJYN0hV?oc=5"
    },
    {
     "kind": "noticia",
@@ -2963,6 +2984,20 @@
   "isciii": [
    {
     "kind": "innovacion",
+    "title": "Instituto de Salud Carlos III cumple 40 años de investigación",
+    "source": "vivirEdiciones",
+    "date": "2026-12-21T14:12:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFlsUUVaWmJxUEFkYXRRY1hvR0djWGlvNE9fT0U2UXdYRi1PR1RMVTlucVNWV1dqaGhpbUt3ZDBYRUlsWXlkX0tFYTVJNVNaOVpQa21XeU45ekdQV0M5dmdWa0RUVG9pSExqZ1cySExBM2FGZExRQ3hNMkw1azVyVQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "ISABIAL consigue más de 800.000 euros del Instituto de Salud Carlos III para reforzar tres plataformas de investigación sanitaria",
+    "source": "ConSalud",
+    "date": "2026-12-21T13:59:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZ214bnRSUlhxUVhSQXl6anhrYWV6M3RjaFpOaFFNemVIMkh0SHlfcy1fdnhXR2NzdlZjWlJqVUZvM0F0Z19MWWtGcUtNMTg3eTliUkVXVGczVWJtUzAyWE8tSTVaWHZiWlU1ckk4cldmNnRzYjVoRWFQcndlQTh3aHVlcndKSGFCNjQ2ZDRhNnR6cmZhLXJjRFRsR0xpZEdLbGZhcC0xR0UtWEwyM09jMVdsc1hQQVVYNGhzaHNmcGhiRmNBSUkxQnlyalJYS0NfWnktOWx0Y2U5RVJmaDZCLXNOd0o5UzhWVmJvMkY5MEZoZEhlTUJBanJCZ2l1YldiS2pId21oeHlHVUd2Qmc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "ISABIAL recibe 807.070 euros para reforzar tres áreas de investigación",
     "source": "Diario de Alicante",
     "date": "2026-12-21T12:01:18.000Z",
@@ -3058,20 +3093,6 @@
     "source": "J Investig Allergol Clin Immunol",
     "date": "2026-12-18",
     "url": "https://doi.org/10.18176/jiaci.1212"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El ISCIII financia la investigación en salud con 218 millones de euros en 2026, un 13% más que el año pasado",
-    "source": "iSanidad",
-    "date": "2026-12-17T19:34:57.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmZmb2hidHdJMEh4SHFtNnlPREc5RFd1dFd2Z0Fqb0taaVFXOU84UmZMNUIxS1B6R3ZZVjhIdmhKeTNZNDdOdzRub3dKdHMyNmlDQl9tSzh3OVR6Y0xNQXktNHZPUnAtbTcwcXhqdjJLMURxTVJ4eXprYzRubWJlOWZqUDJFMTJTVGh4WGpuR0Q1ajZ0SURBWUh1UWxOcUVKcUtocWh6bHFPUlhWVDVlb0dSS1NpMmZpeHhjVzUxTmJ0MUVWc1hQUnRZUTEzMnVa?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El ISCIII eleva a 218 millones las ayudas a la investigación sanitaria en 2026, un 13% más",
-    "source": "Demócrata",
-    "date": "2026-12-17T16:22:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1RJYVB4by1LTnF2eUdXaVdTczVMWU5HMUFUaVE1Ti1ubUNBeThYb3ZSUXJCVWZBd3pBUXRoNkdDX2ZZTlhNQ0k2eTlBNW5QRm81eWpfQWRoUkJnS25YemlUcWlkWU9nb1Q4NzA2QS1EQ29FY2NrT2tOZlhDTFBLTEJ1eExINVhmbjNHdTBTbHFYWWRJLWkxWlVneDhTZDBvTUZHTjJuUHRXTFFfQU9hSWhYajNGeERqTkVvdUxuONIBxAFBVV95cUxPZW1WNEw2cnVGazk5WmMtVUhlZzl4LVFLQUdLOXpoWThCZV9IamtYQWtueGNtOFJlOHNENjA0RkVfczMtLUM3d1ZTYlpST1FOSTlZaEM5X193eXpEaWlDSW5NTUxEXzltVExYbnFKZ1pFRlVUMmxzTXhlYzNyeVpGUkxkNFhkNGppS0FuMXdlNWl6Y0d4TWJyeUx3SExXdmRkdnk1b1ZZcFFsLU9DQ2RTcFdsUFJ1NS1rNnhHQ3RucF9xbHZ5?oc=5"
    }
   ],
   "cnio": [
@@ -3519,6 +3540,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El Ministerio de Universidades otorga el Premio Nacional de Fin de Carrera a cuatro graduados de la Universidad de Córdoba",
+    "source": "ABC",
+    "date": "2026-12-21T10:13:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS0JqSTR1eU9pZjVVaWN6Y0Y3dzZISlRHTjV0NW1VVEI5NmgxV3pvY1dsS2FrTWYta3dFVjRwNWpUdXgyS0JPdi1qSkFvckx6aHpwSDZTQlhQOFc4TVdFb1lsX2hmNHQzaUpHZXNMQVhzYjNWTXdzREg0OFFjUDRRLUZleXl4b1Y3eWM4ZWdESlZHc1FQX3F6ZWZTUHBaYzBtd3R0QTB3bmNxN1d3eHUwZHRXN1ROeElJamRvb2Itb0FKZG0tSkHSAcsBQVVfeXFMT1d0M0pnV3hWLTB6QmpnVXdqOGhDb2pwQTlSb0hURllMQTZWNFRlc1hVcmZWNlhLbjcwdi15c1dJV0FhTFlyeWlSNTNLUFItcGxRYVJGdjEtNGZCM3gtRVhyYnFPdUh1TE9VUkRhekp6LWMzUHRwTXM3Q1VmNWhjeVlUZlJzSnY2YllCSDVoUW5aZnNPOXZSVkFlOFVWcEhsYkNfMEs2UU5EWnZ4bUZIVks3Vm0yLXZ0T0tOMXJhTkpUWGM2OUR5WXo5dGc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Coseba 1986, reconocida por el Ministerio de Ciencia por su desarrollo tecnológico propio",
     "source": "Grupo Aseguranza",
     "date": "2026-12-21T09:15:53.000Z",
@@ -3614,13 +3642,6 @@
     "source": "Europa Press",
     "date": "2026-12-14T17:19:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONWZodFk5Qll6emNTdEtKdUVBOE82RU0wc2xUQ0dfNFBDOE5zaVliT0lYYWRadFBQZkVZd0VXanNGaXhoZHZpOXhfMnh1WDZNX2w2Umw5VGx3SGhRZ3AzMVZtNl9KUE5faFgzZ1h5ZTYzbFZwN09VcHNkeUJJd3JsM1dRU0hRUWpXdVo3LThBMnhUZGdYU0tLRkExUl9PRWtmY1RIaU9MUWhsVG43Nmt1ZHJuV0FIcTZDUTJEZUs4VnV2ZkFKTGhEMUVxeXY0d3BpMzFtOTlTVnRfMGhaNmtwWU5yRWVMMWhMRV9BSFV3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Científicos reclaman un Ministerio de Ciencia con capacidad política y presupuestaria",
-    "source": "EcoAvant.com",
-    "date": "2026-12-14T16:38:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaTRjbkdDWkE2MGpNU2lXWEtQZlAxZnhfNkVmYzQ2eXNkbUlvaDF3eldSeE4xOVVDTmVTaTNXeFhmaDRLWjA2V2w1Mk03c1RMcHlleUdaN3dYQUp6MWFqYW5OeHQtSS1XbFdsbG5wOHdWQkdEcExxM3lVTmFUdHVWUm5UbXVmNG5QdHRZaFlXZzJQMjZwYlV5MkoyR1NyTWRka2lZNUdyTmhjSHBoOFJIM2stVW5zUkdTZDladE1YbW1LZktm0gHKAUFVX3lxTE1Ba3ROUDFCQmprU01XR3lfZ0hyLU9vdFBfU3dwUEw4dmlFV0NXMnhfcUI3UVNBaV8yLXJ0Mjk3a2Z2bktueVdiZm9DN05oRUV0YTl1Rk8wcUlzeHYwZVZYODNvbHFESnI3NFpRcXNERy1vejMwQ3NKLUNiQmtpbVVYRzZkdVZnQ0cxNzJ3TVZ1OUlTd2dCNjVsc1FwUmRjejZrOWZaYm5GdEN5SzM4VEd4VEpmUVpLX19KcGZ2bGhaTEZHd3R5ZFZ4Vnc?oc=5"
    }
   ],
   "consejeria": [
@@ -3740,6 +3761,13 @@
   "aemps": [
    {
     "kind": "innovacion",
+    "title": "La AEMPS alerta de problemas de suministro de una conocida pomada para las irritaciones de la piel autorizada en España desde 1960",
+    "source": "La Vanguardia",
+    "date": "2026-12-21T13:44:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUkzUW9BYUJRcURsSThQazBRdG1iRU4yYnR0NHdZMGJ0a1l3OVFvaXVyU3RiY1ZRVnBNRmRYY1l6dGc3VWtWS0xJSXFMeXZRNEhsWTN4b0dYYnNycVpxYVpTdkFfQy1FX3k2ajRJaUFKMU1US25oUHNKTFhfQVI0Nm9GcWhvRlRRcWdNOVFGOUdqbUpBY05VWFBNYmNTUmtGbngwT1lWQzlrSlljdk1YVU5MeGhCdko4ZERVMWdLb1RLaUdaaFFYeV9BNkxuTTZGbU5QeGxjTmNOTkk3dXB1T9IB5gFBVV95cUxOMlc1dGNZTnJPbGkxbXlGUHRWa0J1cENTLTFzbEIybUUtUmxvbXUtclFrS3kxQnh4by1TZ0xpMFhuWDU5alRWMHBzeFY5ZlNGQ0ljV2duLUQ2b1JqR1YycE9qdnIxdWZ5R1VUeHdwdWx0ZHhDMVZ2cFRSRVFfSWhqUGRpdmp3c2ZfUVZ0aGhtWDBTQllUOE9PSUQwN0dKS01qUmVSTmtjeUFPU1pFTXdCSE9kTW4tZEFNUjMyc0xLQUpBYm5PdGFfSEEzRGtBQ1dTR2JxZ05PVmZqMjBsb0NCdjdtY0w0dw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La AEMPS incorpora a HIGEA cuatro niveles de recomendación para las pruebas farmacogenéticas",
     "source": "Interempresas Media",
     "date": "2026-12-21T11:48:38.000Z",
@@ -3842,22 +3870,15 @@
     "source": "Interempresas Media",
     "date": "2026-12-16T16:25:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeHZfcWg3dGJidldPV1ZnZVJpd0ZMbnhyb2ZvU2otLTdITE5HRHY0SlA5R3NtY0JndkhURzBvNm0tYTNxc2p5dEdjb2h2NlE1WWtrYXc5S3BrZWRIOUlNVzlxSHk5YjUtbS00SDdjVDMxOXYxaEtUbVF1VWViNmhkaGRRZ3NKN09aamVTNDVkck9GZVIwZEFvUm11bkFJaGszVk1BQmhzbTFRTFNYLXFKeFp3VVVjdF9nOEV2VUE4VURBWGZiY1dIdV9B?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Siete cosas que debes saber de María Jesús Lamas, la española que dirigirá la Agencia Europea del Medicamento",
-    "source": "Redacción Médica",
-    "date": "2026-12-16T13:06:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONjNVd29ZVEFTUXJWeXI0eUEtVlk2aEFpSzBHSDE4d085QS1EV3BVclBzY2RTYzg2QVJ4X0dyUkcwT1BjWkNuRVMxNnk4Sjl1Rk8zeGxaZG9xTmtuMldVcFpfR3pSRXZvemRmbWQySS1qQnEzR3FEaFNmenVuMEIzdEF0dkpzMW80ZUNLT21wc1R1ZG9yMmgybWxFZDhuUVRTRVM3d1FfYlMyajlHcHQ5SHRBeHZiSWRSM2Rpel93dzdUSFpEejR5MXVPRDBtdV9PR0dnUW5aM1hQb3AtbzFzdkhUdHhXWV84Y0VRNlRvVUdQMlV2dFo0aE54WmJBLUgwTGhuNmdCaVFXX3BQTC1xQ3NR0gGXAkFVX3lxTFB3MnFKWUJOWWs2Tmhsc3hhTjVkbFBwckhrb3NRM3pJbFBsa2RScm9JcXEtSjdWY2U1c3N0WmtJRnROQ0ViZGtab2ZyOUlWVlF0YWxsVmVSa3Rza1N5UWMzMERwcnBYREZYMzdkQkVFV3FoYUtMdDUxYlJSaklCNktqWnd4ZG8wRTdldWl1MVB4c1UzX0YxNmZXNC10T1ppWmtZNlRlTGtkNVR4UngwdXgyY2VicXlPc3lPeWFhSmQzWnlpaUxxa1RMN2U3MjR1aVVmZ0doS19GeVlqQmdDSWkyakwzY3djN2VhYndOSnhRMTRPMzRxaHZyZjBfTGJzczVBcS15RS1tTGhMU3NSNW00NTdidDVOcw?oc=5"
    }
   ],
   "farmaindustria": [
    {
     "kind": "noticia",
     "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
-    "source": "isciii",
-    "date": "2026-12-20T13:09:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13R1NTWUt5azhSSHF0TXRMd0JUbFhVdmNxLTNrdmtTcTRrQkxtTEVBTXFYMXdEc1VtQXlxTVBJc1VzM2Y4cG03cVU2VzJhN3BVSTlJa1VEZmh0QUxDWkRVTi1PTGZjQ2Y5ZW84TQ?oc=5"
+    "source": "Revista Pharma Market",
+    "date": "2026-12-19T09:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4589,6 +4610,13 @@
    },
    {
     "kind": "noticia",
+    "title": "De Ciencia",
+    "source": "elDiario.es",
+    "date": "2026-12-18T13:34:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmckZYOHhONUtjUURSTXRVbzAtUXVSdC1BcnhEMkZrdXZZTXhFazg1aDNnY2hVM20xNjhfb2doODU5UGNkNU02dkFrbXUzT0pmSU9UMHFSM3U0Znk4WFpsLVgwQ3E?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La UAH destina 7,9 millones de euros al futuro campus de Guadalajara en sus presupuestos de 2027",
     "source": "EL DECANO DE GUADALAJARA",
     "date": "2026-12-18T12:30:12.000Z",
@@ -4645,6 +4673,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Luis Ley Urzaiz mejor médico de Neurocirugía en España",
+    "source": "El Mundo",
+    "date": "2026-12-16T01:20:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzS1pJeW1jYUlLQzNFUVRZaW5hLUM2TGZIOUYxQTFiZk5GejlRemRsaGNQNTdWalA3c2V5RlQ1QTdCQmtpV0FmbUpuNkhWaC0tdkZmR2xLSE92VEZ6Vkg3QmlDOExZdWlpZkhURVJxUXlfTkU?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Julio Acero Sanz mejor médico de Cirugía Oral y Maxilofacial en España",
     "source": "El Mundo",
     "date": "2026-12-16T01:16:51.000Z",
@@ -4677,20 +4712,6 @@
     "source": "La Tribuna de Talavera",
     "date": "2026-12-15T19:13:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWWU3bzJnbTlNMTh6SE40ZUxUOEdHRF9aOVFmMEExQUdSelEzWkhGa3BudzRQbGN1c2NuV2xTU0tCNTI2eWtiLVFJekdFOGt6SFZOQUxyc0JIT201aTVuUFUxQXJRWTNBOC1jZ2tPRUJwVjhCcU9jWjRxUW1qVG1FUzNRdU9KeGdjaHFTQ184bjlQaGJURDR6cVlmQXVUem5fSXFVVEtXNnNIalFiVGZ3THZ6YzY2b291dUdLQTVCRWRQMm4wLUFkd0U3aWZDTVZ1alVNN090N043RGpFaEJZQUNNUQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Más de uno Alcalá 15/12/2026",
-    "source": "Onda Cero",
-    "date": "2026-12-15T13:52:12.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWlVqUHo5Qzh6R2JwQ2M5aUl2a0FfZkNVbWhDV2hhaFdWRVFHeFlYQ2lqcjMxUUZIZl9TTFNVWFRTQXhsQjlxX3IzU0tlcmdUbFRzazVpMndkb0JRUzJEcEtta0gyUFFLZWk4OEh0eUx1SmRlQjlGdkM4VVF1Ykw1eDNMMnVURk9tMmRESUlBREJjeUdQZVM1a2NsTXdGblVRUS1aVGRwMV9US0JGajA1MUZ6eHVyX2s0aDZYZExsTFdmWm1sRWtyNlNidzJLZWMw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Las novedades en las titulaciones de la UCLM y de la Universidad de Alcalá: estos son los nuevos estudios hasta 2031",
-    "source": "Cadena SER",
-    "date": "2026-12-15T13:02:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZjVlQ3NaWjBGZ3YySExoMDNVRXZQbWpjYmlaeWtMdnBtZGV6bTgwOThFeHBsaFZBX2pnS1VySnpmVDMxQnJNRnFsWUpFY2dBLXpEbWRESW8zUkRSV2cwa2Q2WmlIeTZnZVN4UE4yallWU3B3QXFBaTc0REx3aUhrbThqaklZNFR0VHdVVmppQzdWU0tYekNGWnE2RzZFbVc5VTE1UXR2MHVUUlA0UW5Xa0hBUjhQVUplYmtqdkF3WG9PWnNfMGI0LUdzRHBUMTBsMTFoaUFHMXFWU2RSNmhsWW44Q09LUWVLWml5T0FRNkxYajhNQzViRVFFc2p5LUpmTE1DMGI2aEnSAZwCQVVfeXFMUHJ1V3RXOGh4dGdGdzh4OVJCRVRfaVpCZ0N3WXNsT0xidWNzc3BCTFdzeUxIRm5QSVkzandiVkRWSkkxRUk4dXpVNFV3aFpRSTBpOGZLX2swUlIzQ18yNFFWbGRNNHN1a3hhQXRWZnp3bVRWZHBWS3FkekZBbDlVVWt3ampBSTkyZzRnTmpiSlBSYmw3VXp1MW1FSTdfZ3dHdHlDejhYYlp1X3Q3V2hadDdUa3FwNWhBU01vb29iVXY2X0JSRE5xUU5BWlZ1emxzTVNveURFMjdUUmNRWG0wcG5aVzlIekw4YTVSN2djTllFUXRFUHZNRUJ2UUUzSGVPRDJJOFdHekcwSDZZaTJQRGVSa0ZqS0NNaVVfeWs?oc=5"
    }
   ],
   "elpais": [
@@ -4924,6 +4945,20 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "La visita inesperada de Papa Noel y sus elfos en el hospital Vall d'Hebron",
+    "source": "ABC",
+    "date": "2026-12-21T14:12:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2tfLWJfQzdnMWlPV0czR2ZvdmNrc2lfRC01Rnk0Q3JZdXJma2RIQzFLT1E5TjR6WTBGZ01ucFBCUlFXejZoMlltNGFPRHpmZGVrVjRhZlRhQnlMLWhTZkU5RWo5M2RCMUIwZF9LTURoVUZWUTAtMjFpX1Q4VjdoNDdDblVoM1lQZndEdFR5YmUtZ0ROa2RQaGprVkpmMG_SAaQBQVVfeXFMTkVUQUFXRjI3aHAwajZaUDc4VmpFckF4YmExc0lIWFZLVGlISk4ydGt2S3RzbU1nQ0dJNWNEUVJCYUhqbk5VUUxnTGttcVAzMDc0RGJOVFNfanB5QVp6eVVyLWM4dGozQ2NYYkZ4SS1HRjNkV3JMYUVJX3dSM2lwSFRqcHdNcFBXbnJpT3hCRHVMMlJiZ25LMDBUQjlaSDVOY3FKRko?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "salud, últimas noticias - ABC - Página 988",
+    "source": "ABC",
+    "date": "2026-12-21T12:27:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLcHc0cl9ZQmRSU2V2ZjVTZEp3bTltM1c3VUZYN21UdFlFMHZ0MnIzVjI5cncyQkJrTkFLWTVDTWlXNlZUR3NySFR3M3hiNU54OEdRX0VrMmphaDNLS0E?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 987",
     "source": "ABC",
     "date": "2026-12-21T11:42:40.000Z",
@@ -5019,20 +5054,6 @@
     "source": "ABC",
     "date": "2026-12-20T21:33:15.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJQeV8xbGtOUC1BaFRfRkJYTDNVOXpCZ3JoOEVqR1dxOGEzdE9RMEs1aHNQN3JOV20ycUdxRUhEbWtscTlObTF3LXY2cGxMNWhlUWVIeV9KbElwbDJnbWJTazZRemV3QXZya2hQYUlvNk4zdmt6Wm1HVk5qNUNTX3RyZU0xcGJGTkNqU2haUnZLMTVkVk16Wkk4bzhXNUVrbjh1ZThoSWY1WlHSAbABQVVfeXFMTThjWEQ5c1ZmdTJLa1QxRVUzYWctUE1wbE5vV0lSN0syaGx2ZVhCWWY0VnR1c2dCdHdnY2hDenc5T25XTjVFcjQ1X3hkVWpXZHdrbDBySlh0SndvZGp5MmFRS2kta0VfUDFaa2Q0LUNaeFpjR3gta213LWpBS2ZyOEtHc2tNYjJxTm50anNCNDBzRURVUkI2LS04aTJFLWxmWG05UGJzbl9UbUdaUTkzRGE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La salud y el Gordo",
-    "source": "ABC",
-    "date": "2026-12-20T18:11:22.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTFFqdGw5ZEhzQlhYZHdVWVA4Rlh1cndCY0pxMUtmOHdQalQwU3hxVmNqVWw2bXJQZFRMMnc1RnZJVm1BMjE3NlZleWp0WHNKOHVSbUYybjQ4MVJmZ1JHeUVwM1B5aEpSLWpUSkxnTXRKbzBVUGVDOTl3WXRaUDdHdHRzNUJfZ9IBiwFBVV95cUxQeTR1RzlJOWUzYmRza3VPcEdiTkxmZ3JnMmNCdEo4WElrd2JUMkNja3AxbVJKdW15QjlPVHc4cElCczM3VUUzZEpOSV9GQ0xpbTl3bFA4RFdsUHpRRXRRdXd1U2NfZUROM0duX0xuekJ3aDNPLTZqaTFFMXlRXzh0M01WcnlRTWpKd1FJ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital de Cuenca incorpora la ecobroncoscopia para el diagnóstico en Neumología",
-    "source": "ABC",
-    "date": "2026-12-20T12:30:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQanZiNVpPWWhGTXd5V1BTMUZLaTNNcmhTR3ZjVDAwdmFUdGJjbXlxWjhZT2twU1dTZGpqcWlrUHBuVHBuYkFtT293VzNkWXBRcEdVSTFKR1JJbXhiS1kzUmZzWGJBVWlqTVR6N1hKaV96Mk5qMjJ0SW9PZHJxbm9qNkRUWmRVWVlkcThRZDNuQVBYdEs4UGdEcmZyRy1EODc0MlgwbmVaWUhqM05ZUkx6el9oVkJjSHJkTGQ5QUhTVmpTUXFpSF84WC0tOG7SAdIBQVVfeXFMT2RKSlR5Tk5VNTB5Y3NQSVllblRKc1ZwMUpUZzE5SXV3N1FncEVheGJmOVhwQkd2aWNTbTJOOW9hdjJmbUNFQkt3dFQzRG9iMTI5OTFmWE1NdVRNc3FGT0VCamVoSmpod1A3cG56TENiU18yemF6cVhyLVo1NXZqUVJfbmZuZ2YtMjVRT3l4LTRkakhTWWhrMnJWLWRhZUVMNU5oOXloa242Q0Z4QUw0amVNLUZLU19YUFNrSlhhaWVLbVdBajRUbW9IWllQM3V4RjlR?oc=5"
    }
   ],
   "rtve": [
@@ -5352,6 +5373,22 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "La nueva legislación europea abre la puerta a agilizar el acceso a los radiofármacos",
+   "source": "ConSalud",
+   "date": "2026-12-21T14:08:45.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ3pNT0RRMU5fQklfbVRZTmdsSWtDbV9vU21RMFpZRkhVb1lSOHlmMi12OGRlX0ZicVJDOXNJSWdqbDRnei1JV3FkUFJFSHd4aDVYa3NScjR1UVBpRU9zckFzcUwyajhCZk5VYjkxeUF0dWtjU0dvVG03VHA0R1V5STZkR3drRFNWSU96b0RlaDFHVFMwbWRwSHQ2MVJCQUFTNk15cF8zTUttRjBpU2xJYk1ESUlHOXM3NmpDSDZQdl96VldrR0E?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Cirujanos y Down España se unen para mejorar la comunicación y la inclusión en las operaciones",
+   "source": "www.consalud.es",
+   "date": "2026-12-21T14:08:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHZIdjVwaTlwXy1xRjQxX0FYSll1LW5lcVRzY21hc0FIU1c2Q3RVTExFNTJUT2ZEMlNNd2RZWXZ1dDItekNkdVR1QUZmcVcwa0RnaGhibmo1TUdIN3lsMjNGTThuSml6dFhLMDdNbEtOMWJocWhlY1dHS1VFcDFUYTcxSmtTc3JPeXhjdTk4NnlCQmRzTWoxVEVfaUJDZTVKNzJmTjUwb3dVNG5IZ1JjVmRCWHZtcTZnNnBGNFp2MVJHTG9rX1RlOHZqQnhaQQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "noticia",
    "title": "Elena Dacal: “Queremos que las enfermedades tropicales desatendidas no sean olvidadas en nuestro país”",
    "source": "ConSalud",
@@ -5366,6 +5403,14 @@
    "date": "2026-12-21T11:51:07.000Z",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03bzBxM2FyQUFhSFpEUmFmQy1wRXM1ZUd3V3JtbDBVVzkxRTdQaUMxU2NxR1RQZkhjcHVSSWdvSzlJV2RyQ0YtOWdrQkVFWkM0bk1JNXdWd2RXR0hUVjMxNlN4aDdWTWN5WkN0ZDEzdDVwZ1Ut?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Todas las noticias de ConSalud",
+   "source": "consalud.es",
+   "date": "2026-12-21T11:41:42.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBURHUyY2lYbUd1YTFyUmlNY3AxMGw2V2hHUzBYellPTERxajZUUnYzYTFlZE1xTDRYTURqcHBqbThfc0FOaC1RS0hmMUNnNmEwLXl2RVF1R1E?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5561,35 +5606,11 @@
   },
   {
    "kind": "noticia",
-   "title": "Consumo moderado de alcohol o abstinencia total: un estudio analiza sus efectos sobre la mortalidad",
-   "source": "ConSalud",
-   "date": "2026-12-20T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaTJQc2xldHdLNlBwWnFzd1JncVRBQ1pySjFfTnVRUnhUNHMxWWhHQUJPbk40b3JIM0h2QUlZQlpNSndVZXo4ekJqRTlCZFJmZmJUVVROZ3M0YmxqX3pCNFhybHdQZDdMT0YwUS12RTA4SEw3cnIxZjJSeTJ1dWJNQXhxeUZWUW5VQ01HSDRYX2ZGRUhWNHNWWXdZeGwxaFktVE15dENtazFZVkRsOXdyWnpVeGpmamdBanNsT3lDUUZMNFBhdHlpTzNQdnpKaC0tVWRR?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Los futuros farmacéuticos no escapan del sexismo: derivan 3 veces más a las mujeres al médico por posible depresión",
    "source": "Redacción Médica",
    "date": "2026-12-20T13:00:13.000Z",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWUl3clpLNW1GSUlJMm1lQUFCV3hrUFl3TlQxejdRVFFFZDhuN0JzTHNxOFpmYklKQTJvLTZNZjJhdUhDOWFycmlqdXl4R2hjdzlpSjkyUEQwY0xwanYtbjhnZFlpdTBaSTVlcThNal94Qlp1R1Z3ZWZnb1B6NklEdWVZOWpHV0E4T0tiNGJzYUJPOUk1OHdSWWkwWW9WYTNVMmVEVnE4WjZiclBERWdvN3ZXZUZLdHFnR0hiN0pRaHVVcGpTUXltWE5EOFBMWTJjb3Qyb3lxUjNFU1FFM3U3S3o0N1FMTTZIbjR3X1RVUVN0WndlV3pKYVZoOTZjdWRmVGhZYjdQOERpNmJpR2pqQVJzVklfWWfSAZwCQVVfeXFMT2dyR1BUWlNxV2RSdjFITk5BOGpPV2lWelhWcDVnLTZyRjZHM1lhSV90RGVIdUNubFdNNDY1QURKWXVXdmJLaTZEaDYxLUwtdHFpaGRMcVBKenlTX0FvZUFrV0lWMmZiM2JQS0RZNGlkNHg1eEJkbWNyZzFIS0p4cjBHVDFoTG41NmROeXk4Wkt2VldfRmZabmlvSzBWcnlENDIxVzBQSkt3dU9rMXNDM05pdFZja0tvMU1Lam5RVXV3S0VXYmFrZk9GSkNUZTcyTzdDb1pNZXJ4UWIyZ2tHZ3JIbWFmUnhCZUxUTG5EODIyTlI0NlMyWmI1OVRsZ2xLWFJWbHhUdlpzUTRNS0FSOEprVWMwRzFrbVU5Xzg?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Diana Morant agradece la labor de la sanidad pública tras su ingreso por problemas digestivos: \"Es un tesoro\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-20T12:01:46.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORUctcDhUcDBRdDJYVWZ4RFdMZTdaOEdtX2JVSElQOWU0YWx3WHJkdkdHT1Q1bjFqdXN3c25hZDRlckEzdGxKVHRUcFFaTjdDRldVYnpCX2lqNEQ3TVQxSXJuWDNxWTF2TWNZcHVsOGpMLWd3ekh1ZUhydjRNaVB3aURFYkU5YVpvRGZjQkZ3bW5JMm9zMjZ5RkNxV1lLbEpVYi1Fd2lXcXotNDBOQnZ3QklnUnBKdFY1TUdadVV2SGM5UnE4RlctaUo3N2RMSVI1RUpGSFdiTDJtN1NaajQ4a2QweERGRnVRRDNyMktWWUxQeDM4QXd6TUhtOVoxNV84LS13M284ZkFFNVXSAZACQVVfeXFMT0JUSmFqVEpuQjh2VWpaQzVUNXhXX2JtQ2J2eVRaODNXLUdhRjFxd05Da2ZNSHlxX1hkNi1QbWg3R1hlVUFNdnJCR3hzTXlBRi1zRUNRd3dqbk9ZUE9fRlJVaWh2MHhXdkQ2UnlCWnlrTFZ0dmtvZzZyTDl2WUR3MTBxZV9OZkhNWVo5c0FnTWZ3bU83UU93WU5OT1hvdlhOdER2eThiQ3BSdC1sbUlBNVhfb0M1V1BBdzJ5Nkw1ekpuVnR4N282UmdUcjZZdzB4aFpmTVVZQVgyVEk0amE0MGE4TXpZVnVDUjYyVnB3VmZXWmdtNGFoeG15dUV0QTZFMEZ5Z3VvVWMzV3RjQnJKREs?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "¿Cómo han evolucionado las cifras del cáncer en las últimas décadas? Incidencia, nuevos perfiles y retos de futuro",
-   "source": "ConSalud",
-   "date": "2026-12-20T10:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnExZjdDV1g4eVdGVkZkYWNhVV9MaXNMUWl5WWhNY0w5clhycTgxdkdPX1FaWWlEREpwbm5VMm1QZHJOMnFBQkhFWUd4RUltTkRYMFhvTjV1OWlVZG5wdzE5S3c0cGk1RW0yN2R5aF9UWldDbG5ZZFVodjFzaGJodTUxaDQ3aXFUWDJ0YmpiUGozR2MyR09yNy1YcUtxWHhOM2UzUFM2ZHBaMHdwNjIxcjU3R1Bsd1A1OGQzdEZqU1FrY2ItWWl4UEZuR1lVM2JWYWc?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
