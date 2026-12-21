@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T06:20:35.150Z",
+ "generated": "2026-12-21T07:09:24.178Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -803,6 +803,13 @@
   ],
   "princesa": [
    {
+    "kind": "noticia",
+    "title": "Meco: dos trabajadores heridos graves tras caer diez metros",
+    "source": "Madrid Actual",
+    "date": "2026-12-18T11:46:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzVPRmhEUUljaFhrdHJQYnBSenBNWjQ0RUpDaGFCNF9UWGdmTVE0OC1VVlN4NkgwZE1NNjhrTTA2SUZ1WS1Pam1nUUlGMGJkZm44am90YWNYSjZKWEIyZnZwRl8yemVzTGd5Zk1hM0ZrTzgyTWNxQllCQkhjaUdGbW54UktsMzlSTFdKcVA2U09xcFM2ZEZLWlRLN3UxV1k1bzJFNVZPSFBVdw?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
     "source": "Joint Bone Spine",
@@ -906,13 +913,6 @@
     "source": "Blood Adv",
     "date": "2026-12-15",
     "url": "https://doi.org/10.1182/bloodadvances.2026021297"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
-    "source": "ClinicalTrials.gov · NCT06345729 · recruiting",
-    "date": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT06345729"
    }
   ],
   "getafe": [
@@ -3334,9 +3334,9 @@
    {
     "kind": "innovacion",
     "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
-    "source": "Infosalus",
+    "source": "Europa Press",
     "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeUJiemxXU3B1VFJSUHd3dmpPTi1FR0lWSmRhSkw1WXRDRTNTbU9abjUwX3duRXZpeXdlcFJERzdWTnVjbTlhdHc1a1NJVndobGhEWmk0WGNBMC16N01xU2VRTmZEMmZ4RkFHdlRSTDRxU3NwUVMxQ2VLbll3RHRTSzBuaUY1cWptaGNzTUdxdjloTlM2V3BGcThrRDFBbVY2QU04emF6cHdkaDFJX1JEUFVGbElRUUVRdEI0a3pLbGNaaFJYRzRFakFZMVhOaE5NMzd4ci1sLVBIRGVWeFdNTThLc2Qtak1wcWhkMjRMLXVuSVE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHdtcFJsRnY2UWg4TTVuVVUya01rcFdlTW52bmVlR0dKTTRJS1JPRUVSaW5janlFTXkzUHRwN1ZlcG81MEhDbUt1N1l4ZHRGTEV3aFYyWE1qdW1wa0p2UDZITjlJMEMxcUNFWVlPMTgtM0xzX3k1Z3VDX21tejlOVEEzeXZrTnplV2hpS0RxNThaMGx1dHFCMlVaYmFuTFM2d2pBejBuQjZVMk10Y2NXRnhDMDFtcVQzME5XU2U4X0x3V2ZFLWtaX0E4UmNoQjNrRGYzcGVXckFyUThZMkhSaXg2VXVudy1DVzhmcy1IUERrQXh1?oc=5"
    },
    {
     "kind": "noticia",
@@ -4874,6 +4874,13 @@
   ],
   "abc": [
    {
+    "kind": "noticia",
+    "title": "salud, últimas noticias - ABC - Página 984",
+    "source": "ABC",
+    "date": "2026-12-21T06:11:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GU29lZEt5U1RqWWhKSUVtN1d2MXg4TGlxWnF1MVNja1BQNC13UVduRkdELTRESVdua2JBam1ZTkRILVJGWWhyRGJxNnhWcmFKbmY2MHd2T2JHZGVFVFE?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Audiencia Nacional declara secreta la investigación a los dos presuntos terroristas de Jardun",
     "source": "ABC",
@@ -4977,13 +4984,6 @@
     "source": "ABC",
     "date": "2026-12-19T00:21:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV01wUnhUVHk2Ujh1b3NiQWlMZGdCSnQyMTd0dWxCczZBZHE3Tm85X21PaW5RcWpmSHUzTlIxdkRnYkUtbFdLMjdydmZwYjdZX2lIVEE0alNuSWNkSU1iMVpIRjVfUUlSdnBEcEZLbzltRjB5YUZhRm1wOWtUVHJjNGU3QkFmYkhwZzZDSGFpclBNXzVObWNkUGszVEgwdTg4WHFHRGwzVVJXcW_SAbABQVVfeXFMUGdVV08wamY4aWltNE9XektLOWgxa1hrV0ZfeWtBSVB4SzRTMWdmelE2ZTRBRUdhMkNDV2ZOUkxpSm5UZVJVbWZFaWt3b3k3WEZ1WTJoM2pkTXg3SC10UjBzaElsNlRYVjJQemlaM1B3WUptTVRRMjZZZzZIUUVtbkY3Y1FKN0lwckZrV1BtR0o2dl8xRDRFeXRLb19oS1RkQ01YUjAxUF9UU3FUM2gyTng?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Más de 1.200 estudiantes se han formado en 2026 en el Hospital Universitario de Cuenca",
-    "source": "ABC",
-    "date": "2026-12-18T18:18:42.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjY4THk3N0twQ2JDSlhUOTdsSHU2YXBnbVhpWVI0dGRZLUVKSmE2emR5RHJDb2xkRlhNQ1ZXSUdCMFVGd0h6VFVDVXZHQkJSWTJLUGpoM3g0dnZMbkRGMUEyUFJhb0xEdGR3M1ktc0NsVVYwc1poWXdyNVlYOGZoRnU1THJpeFBHZThqTGFBcEUxV1hJNW45RVl0SkxZcGhkUzJ2TEU3TzV2anNMcGFlTy01OXZFQmlMbV95czZCQk1BQUZ4enfSAcsBQVVfeXFMTzUxUVNqREJvd204NTktZjhnVEhVMjJwcVFtQTBIcFk2dVpwVVNaQjlXb3JXVFkzbjRCa1dIc29vR2ZON0Vlek93V1ZiX2JfZUxtZ0lYVXVadE1ydUx4cWZONmxXdExyNU51NVJkNGFUbzlxWXFaTXV3RUdhamZ2V2otVjZQRkJtVG9VRV8tOE9ManV5Y1BSejN5LWZUVjJGa3d6eks4ZnhyWE44WkRWeGd6clJVNVlIOTUtSGR1R3k4YUM1T3l0cGQ0YzA?oc=5"
    }
   ],
   "rtve": [
@@ -5369,14 +5369,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Consumo moderado de alcohol o abstinencia total: un estudio analiza sus efectos sobre la mortalidad",
-   "source": "ConSalud",
-   "date": "2026-12-20T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaTJQc2xldHdLNlBwWnFzd1JncVRBQ1pySjFfTnVRUnhUNHMxWWhHQUJPbk40b3JIM0h2QUlZQlpNSndVZXo4ekJqRTlCZFJmZmJUVVROZ3M0YmxqX3pCNFhybHdQZDdMT0YwUS12RTA4SEw3cnIxZjJSeTJ1dWJNQXhxeUZWUW5VQ01HSDRYX2ZGRUhWNHNWWXdZeGwxaFktVE15dENtazFZVkRsOXdyWnpVeGpmamdBanNsT3lDUUZMNFBhdHlpTzNQdnpKaC0tVWRR?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Los futuros farmacéuticos no escapan del sexismo: derivan 3 veces más a las mujeres al médico por posible depresión",
    "source": "Redacción Médica",
    "date": "2026-12-20T13:00:13.000Z",
@@ -5401,14 +5393,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Un sensor de aliento distingue dos gases para mejorar la detección de posibles afecciones hepáticas",
-   "source": "ConSalud",
-   "date": "2026-12-20T11:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNWdxRElwSXp3OHFxdnF4VFp2QUtsblFGR0ptc1JXNzJtbmlqU2VENHVSb3YwVFpaLVA0SF96MzEyczNfenFRUUdfRkFxTnpiWkl1bmE5R0ZhZ0Uwd01RMlYtSUFuazYwXzBqa1VZOUg2YlloQXVVT1hWLWwtMlZKSkE2Y1ZXWHNCbFFHbUd4WmRjb1cwb1N4SWRZNnpfMXBhSkdpZ1hkZWtxUUEtc0VQV1JCWkUtTlU5SUR4UUNhbkNTTnBxWWxKbzRZYlMtRlJfRFUtOC02VzBMWUhzS3RaOVF2c0pwM2psVGRjdA?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Ciberataques en salud: un nuevo rol para la Agencia de Protección de Datos",
    "source": "Redacción Médica",
    "date": "2026-12-20T10:26:37.000Z",
@@ -5425,59 +5409,11 @@
   },
   {
    "kind": "noticia",
-   "title": "¿Cómo han evolucionado las cifras del cáncer en las últimas décadas? Incidencia, nuevos perfiles y retos de futuro",
-   "source": "ConSalud",
-   "date": "2026-12-20T10:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnExZjdDV1g4eVdGVkZkYWNhVV9MaXNMUWl5WWhNY0w5clhycTgxdkdPX1FaWWlEREpwbm5VMm1QZHJOMnFBQkhFWUd4RUltTkRYMFhvTjV1OWlVZG5wdzE5S3c0cGk1RW0yN2R5aF9UWldDbG5ZZFVodjFzaGJodTUxaDQ3aXFUWDJ0YmpiUGozR2MyR09yNy1YcUtxWHhOM2UzUFM2ZHBaMHdwNjIxcjU3R1Bsd1A1OGQzdEZqU1FrY2ItWWl4UEZuR1lVM2JWYWc?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El aumento progresivo de la glucosa desde la juventud se asocia con un peor rendimiento cognitivo en la mediana edad",
-   "source": "ConSalud",
-   "date": "2026-12-20T07:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNE9Ickt3WmhIeGVXUWxnRmp5aUVZNjlqa1pEZUxuUHk1UnZGSE1LT281SDBROWFjVHNuYlNOMGpjVHpJRWcyaWExR0cwVkMzaWFBa0FHcGpTY3EzNWhuNkU2bmo1UFYtU0V3clR3T0xlRV9MZGJtdmRJeTRRMm13VGpFSG03LW9vUzZjMnNzRTYtUmU1S3JHcV9SWGZGd3kzOFBZbzBlNThZckdHSEg0Zy10cGNLcnlndzFrbG5mMmMtTDBtVmtUSHYta082dW5ZRzhta1ZFVWZXbTBvS3JIR19jdWUtN0lLSzZF?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El ejercicio físico logra mejoras medibles en los pulmones de pacientes con EPOC que las pruebas tradicionales no detectaban",
-   "source": "ConSalud",
-   "date": "2026-12-19T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY2JEMTJOWXNhNU5lODZWOTBpMG1NZjVtd0lsaFQtWmF3amFoeXh2VVhER245aGU0dllUUHNmRFItREJrMzh2RmFvMVU2QzMyNk0xRG9jMVFYUmJJVzFRanZxWkZJYmFMSUxNLWpJSzhROV9xOEgzbmU1OVU2OWJaelNnR3d0cUllYmE2eFBKMVFJaFAySHBRRGNsbkpRWkVEOFRmb21XYTdhdUUyWXBQX3hxZXRnSi1HRERZMU1MWVNScWxwMzlUd05FaVBtcFdCX1VLdXpQV25mMS1HSjdBLUZIaF9WdXlxQWNBNjhaWHhiYXdCSHc?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Todas las noticias de ConSalud",
-   "source": "consalud.es",
-   "date": "2026-12-19T13:47:55.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RXBrVlZIeE15V3lJRk5PQ0NEV1JMUnJZR1loRlE5ZUpSc1RZb0VWOXFfZnZzS1J6T0U2QnZMbFFWbktGS0NRSlVvTmRNaXVlS0Q4Q0loMXY?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "María, la veterinaria rural que combate la falta de relevo generacional: \"Estoy testeando si es viable ser autónoma\"",
+   "title": "El inesperado hábito de los estudiantes de Medicina con una enfermedad grave",
    "source": "Redacción Médica",
-   "date": "2026-12-19T10:52:47.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSmxFZUhvOVpGRXFLWm9IcGw0QTRPV3lWZm5HdnhucFpaRjVzcHQwcXBLQnRxbTgxODJKQVFLTWtBUVVaSjdWM1E1UklvcVo1VnNaWkx3dHA4Z0lIRENYa1ZENWRNZ1MtMVpTTl9fby1MZ3pzU3NCdjJpME81SnlrNmt0T21pSnJudW11a2xQNDN6MWE3X2VXNkJNRUIwb1AydUxCc1BqUWdQREYxYWZGMzJiZ3k4S0Z0emN1MEQ0UktMaHRFaXdjVmFYVXdsTU1jVjdkZ1pocTlkMmVhREZ1blp0M2cwdXhyR1dDb0xkR0Q5NElSZmpMelRneTFsV1BMM0MxZmlDRzRwNHF2VlRoV2hoZjk1QmJGaVHSAZ8CQVVfeXFMTjUyM2ticjk0M3ZfYjVLNk95d1pCQ0xwOXhmZkFzYkg5VzdKSE9aVzd4NXdPYk9PWFhDR3lDVVBPVFUxand1TzVQeVlkSVp1R1YteDBCbmJSRFAyRTRUeXFlRUJvZnJ3SktCbF9GVHM3U1JBbkQ1RXVzTFQ4Q2Y5VXZINGVsME5zanE5MWN2amljbDFxS2hqektQT1NsWDNQU0ZWeVhTdnhva18zclN3aU5Ybzg4TkNrQjJFSHlNd3NyNVdhUEpHRVEzaWJ1bTQzVFZkM0FVamRUaDB0bGYyaEdpcGV6c2ZDS2lXWWsxYW1kdnU3WXIyTDR5d2lpbnVVTjdkWENyNUNPZHc2ekVVVDluUVJaV2YyTDJGSWZlSDg?oc=5",
+   "date": "2026-12-20T10:03:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTUhrZzNnUk1lLUlEemRpa3hFR1RKSjZDSUJLQ3R6ZWZpOU1td0VlNWZUcU42bFYtbGRZZVRNaXFOY09lY3UzSmVzNUU3OGFJOTZCYWEwODVvcnctWE0wU3ZLWGZsUXcwUEw0SVVVTlFyM1Q3TEV1WEhLQ3pTU0hMR3NsVUVGVXhLVkNFMjN6M0VBaHE2RC1NSDBTVDJNYVBnWXpJZEF1UWVFcjhMZWZYVlRuY3MwTVBVVzVWSU5lTnBHZVlyUkYwcGdSd0NiNW1sRDNmX1NndzNYUmVkRVV2Q1JxeWTSAeoBQVVfeXFMTlBvT2ZiTGhhMTRUcmFxME9ianFZc0lpa2kwczZPa0g5SFVoWXFDSnY3TWVTd19YbGV3Y0c5VDlscXRiU01qTjFrQkNyR1pyUDBzd1N4dEZmeFROMDlyamotUlFMU2RWRkN1UVZhMzRzYm8zNEhvS3MyT19CNUkwYVBOdlZPUXNpcWRyMU9sM1RVNFFXTjF5YjFRa0VyeWNPeEp3TVFmUl9NMC1hODFxN1dQdXRLYWZQTTJVQTVuY2EtMjJITURmQUFKclVubVVybEMxdnltSW1TR21EWENJd3JkRFg5UW9wMXR3?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Identifican una proteína que frena la respuesta inmunitaria frente al cáncer y abren una nueva vía en inmunoterapia",
-   "source": "ConSalud",
-   "date": "2026-12-19T10:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSThaSWk2Rk11ekM0NERHVFQzbWJGMVlxZ1BWaHNiUy1qLWFwR29MZ21mN0N3VTl6dllfVjROQ3JWM2pFRDBRcE1KUk9XMmJuWGlDdEhMMVZjYk8ydDZUeUxFYmpVRWtfTFROaExBdkZ1ODg0LXI0LVJLM1NMWVlBekg2RWwxTURFVFM1UW9QLXcyZVNuU0hxWG1udmxoU2ZiV2IwQ1hCVEVDNmM1NWJoVjRxU2Ewd2djTTdWQms4a3VPUk53ODh4b3Z2bEJZQTZOMk5YVnZjcmhZX3llUlVmWGE4RTJJNFVndkkzZElsckFWWUR3ZmpIVkNtb0pRUzljNXc?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Identifican el circuito cerebral que vincula la adversidad infantil con una mayor vulnerabilidad al dolor",
-   "source": "ConSalud",
-   "date": "2026-12-19T07:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGZYT0l0RHFVUEJ4dm5nZDhaQ3F0ZElNY0MtRW80WVkySDBuMDk0T0ZSR3JXVXYzQ01JQUh6NHhIV3ZCT2NYM1BxZkt1cFBfenFILTl1cUJmNndYM2xRR1U2QzJLR3h4WFJwV2RNS1hFcEQteVRrSGpYRTZZRVM2cFZnazgzcE9QdlVyZDAzeTI2YzRYREdSN0wwa1NuVHBGaDdxdi1RSzByUXp1VFhmWGxaUTRxVTF2RFc1cGJYNDFEVDVqdi1BVFBEVExsd3VjM2NiN3dLRmxtczlo?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
