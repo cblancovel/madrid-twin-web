@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T03:04:54.057Z",
+ "generated": "2026-12-21T03:53:55.809Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -1772,9 +1772,9 @@
    {
     "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
-    "source": "chamberi30dias.es",
-    "date": "2026-12-16T15:03:37.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEtVeTltRDZVeFlsYmlqcV9KSnl1OC1reWJCdkJXMTgyVW5QUVRXOFR5aUpnM0ljMXVuRXRleWZIZXlzczEyeXlnd3hGQkx1NFNPOXdUREVSTFFDSnYtS2xfUWdGVFRqaU1lM0lmbVoxWXJWNlBKTHpleC1Ycms5Wm95TnBDb3Z3ZmVPbGxMVGNJYnVPT3MtUHF6eTlMVGJYN0hV?oc=5"
+    "source": "Vithas",
+    "date": "2026-12-16T14:50:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1pzOU9CX21TaGxQWHNlUThWZjYtYlIycGtLZHY5bnltLXdRSXd2M05PMzZuZWVWUEsyS0FaZXZVRFZTTFNKUndMMHowT3VDbjNwLXA1YkZrX3dpeTRaSURGUjZ0QW96WXlJdjBwWXdBd2hHUF9uWDd1amhiTDVUeVJMQ2xRNXhweWlWb1RSdGx2UmE1c0FSNjJiZHBYY1QweE9YSXp3SFl6WG02dGdpcGhCeDAxMlpPb1hOczRUdGdwRklaU0Z4Qjg3OA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3790,6 +3790,13 @@
   ],
   "farmaindustria": [
    {
+    "kind": "noticia",
+    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
+    "source": "isciii",
+    "date": "2026-12-20T13:09:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13R1NTWUt5azhSSHF0TXRMd0JUbFhVdmNxLTNrdmtTcTRrQkxtTEVBTXFYMXdEc1VtQXlxTVBJc1VzM2Y4cG03cVU2VzJhN3BVSTlJa1VEZmh0QUxDWkRVTi1PTGZjQ2Y5ZW84TQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Farmaindustria propone una compra pública de medicamentos que valore la innovación, garantice el acceso de los pacientes y contribuya a la sostenibilidad",
     "source": "PMFarma",
@@ -3865,13 +3872,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-15T11:16:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVV94dGZNaGIydkNnNUhCakxKMHJiZ2VUQ1hmaXZWeTlGY05ZY0pQQkUtbG0zS2VDa29kNFE5M3EzajNWUjVmNUVwQkxJQ2NPRUtWRXl3bkFETC1YMWxWWTEzZG1PbVg4VDE0VlFqUXE3alBaZDBMaVdfNlpFWFppNVJ2WUZxbTJRWlJGQjJhNXpJQkdnQTl5cnlFbEJ4dw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la Medicina de Precisión en España",
-    "source": "Redacción Médica",
-    "date": "2026-12-15T11:11:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTTEyV1JVYm5ucWZVWVpPRlkwbmlxcGVsSmVGbWMyNlBTZFdvdmhLZ1FWak1hYlJYV09BSDJDQV9obHV5WVh0djR2U1I4TUdnYW51VHBUS2cwM1hJcFV0OTJoUVpVbHl4Z1dscGczU04wQzBMNTd3TTMtbk15WmFrVy1pNi1SRnZNNHFqQnZsZUhJYVBaQ2xIZGVIT0xaSWRqeDBRZzVqNXVPN1FvWmpGX0t0SHlURjRYX2RnVVpCRGxDVEdWSkFibmxmVWNSTURoYTVFS205RmJOQVlSbnAtWU5NUmtrR2tVMG1xa2hyRFkxS18xQnQyWlBTQS1DcEhjZG5iWXhwTjNrb3k4b1pxNHhB0gGXAkFVX3lxTE1rR1JTZ0ZscWUtcHhhNGRQa0p4ck1BZ211MjBEWDJSc2hwb21BTEh3aDlzM292cVQtVE5pdFlJeUtmN01SbmRYWV9JNVpjU3RWSUpzd1NwclRZck9CZFBkRHFCREo1bWxOYm5fSnpYM2tUVnlxaWlDQlRvSktEcl9FY29uMkl4SHlMT1QtRmgxQ0pGR0JMR2pDQXJRX00xNnpPaWlaUGtVNHJodE5xNThUUk9aX0lxRklCRnRrTWdDcklPMkVnbFA3US0zeXk5VWlDVmx1ZFhBWTdXTmpJdTlIRjgwRkQ5dENDMTFIemZtdWxyRWtVel8tcklrVFktRlVjek11NFRKZ2dCYmtEX3IzczBGa2h0QQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -4018,13 +4018,6 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0tKVVFwcHVaM2hVa1NDLWxGVnQzVUh5eDFuMEw0djVNT0dhNTVnN0p5S1M1TU5CS1gzd3U1V0NUYUw0WGhUVHlQREY5TG9ReE5FVDhRQ2RWb3NWNE5SUWptN2tjbjdxWHRwUUpBWnRVaFZBSXladlVOc29CZVU4emsydzFtbjNRTUJlX25LbEtWRkR6Q2tuMUxxYTZPNS0wUk1YNFdYcGljWnZHRzVtYnJNNlIwUWFQc3Qxa3puQXNjRjAweTR5T1h3MnE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Tribuna Complutense",
-    "source": "Tribuna Complutense",
-    "date": "2026-12-16T09:53:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVJHRFR1dFNIenNnQUVPM0lLR3ZQRS1BQUt5dHJoME1EWTk3Q2Nzc09IczNmSXhVWm5RcmJxRTBPb25HSC1zMzkwOTRVS3FTR1psd2J1OVBpVk4wNHZjZ3l1RVd3OVI1UFB0UHhHSGxUTEFOdDQ4M0JWZktScURIei1UbC1ldFZVVFN3b056b3ByRUlTQWNWb0phUW9tNE1OUEh3eFBCN2ExbnlLdnBZRXZ1ZFlDdzVhMzVGM0ZaRU5wN3VQRFBlRkU2Q1BkUGJzT2N5amI5bEUyaXBq?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "Unas diminutas estrellas de oro para imitar el cerebro humano: la investigación española que explora el futuro de la computación",
     "source": "Elplural.com",
@@ -4058,6 +4051,13 @@
     "source": "El Mundo",
     "date": "2026-12-16T01:15:05.000Z",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uaDZxeERvZ2hWSDhORGdyNzItVFZPRHpXMlVwQm5fWTNib1NGYXpralFJVWRwZjBTUEhmdHZHVmx1cW96X0FreGtrZ0c4Zk9lUEZsQVNJZUJ5REdZeVFneGwxazgxS29YM1ZkTHREbDd4X2Nfd083Tko4RHdLaTQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La Complutense es la universidad con más Premios Nacionales de Fin de Carrera: logra 29 y lidera en Madrid",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-15T12:07:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMlVoY2hnd012dGdPSkRwR0VvQXJkQ29EUkwzRkxUTi05ZFN1Mms0VTZ6UG41a3NsYzhhOTdsSE1LZV84UjMya1pfbW9BMFpyNDVhNDNLb04zUHp6Z1VqbGVsSmxXSDZvZ0pIVW12NTQyY2dPWEkybEtsSzBzR1lTeVJtWGFsell6Q2JGc0xPUVAzeVpIX25WN1p0clotUnJFNGtSaklQSlRESHFtNHJKc3lTSzlRUUVmQ1NFZlpRbVQ1M0Q1OXlPMkpfdmtveGFnOHJ5ZzFRaVBZMzIxQWJkY19zWlBwNFhHOXfSAe8BQVVfeXFMT1hmTVBXdlpNQTNrNUpMSTljRGppOW4xdWtFaDJPb2dQbTVxQkJCZk5UQ0xNbmhVZU5vQm9wVFZmS21pZXY0YlByREJ0WXZZTGtMaWQzX1l5VFh6QkszamFOSDJhNjZrQ21vR1BDYUNfS0Q2cGo4QjRQNTBFVmZuc21ZU0hydjdqX2tGU2pNa2pJdV9ZRUxJT180cG8xY2ZnbEVIVTdxMUcySmdwd09pc3RkLS1tb05xVjZQd0MzSDFHblhvVVd5RFhHdExwRGYyZ1lVUDBLV0xnTnE1Q241TFY3d0RPTGc3MWtYekxMaXM?oc=5"
    }
   ],
   "uam": [
@@ -4875,6 +4875,13 @@
    },
    {
     "kind": "noticia",
+    "title": "salud, últimas noticias - ABC - Página 982",
+    "source": "ABC",
+    "date": "2026-12-21T01:02:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tdkF1WmZmbTNYT3U5bWJ2YVJQYzFjUDY2LU9UNTRGSVBhOUlUVmdWMG91V2h1cC1QRVZWYXFDanlZN3hmenBZY1NQXzlGLUpISXZYQnVaamlNMnphU1E?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "¿Daño cerebral o problemas de salud mental?: la misteriosa espantada que sacude a la NFL",
     "source": "ABC",
     "date": "2026-12-21T00:58:14.000Z",
@@ -4963,13 +4970,6 @@
     "source": "ABC",
     "date": "2026-12-18T18:18:42.000Z",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjY4THk3N0twQ2JDSlhUOTdsSHU2YXBnbVhpWVI0dGRZLUVKSmE2emR5RHJDb2xkRlhNQ1ZXSUdCMFVGd0h6VFVDVXZHQkJSWTJLUGpoM3g0dnZMbkRGMUEyUFJhb0xEdGR3M1ktc0NsVVYwc1poWXdyNVlYOGZoRnU1THJpeFBHZThqTGFBcEUxV1hJNW45RVl0SkxZcGhkUzJ2TEU3TzV2anNMcGFlTy01OXZFQmlMbV95czZCQk1BQUZ4enfSAcsBQVVfeXFMTzUxUVNqREJvd204NTktZjhnVEhVMjJwcVFtQTBIcFk2dVpwVVNaQjlXb3JXVFkzbjRCa1dIc29vR2ZON0Vlek93V1ZiX2JfZUxtZ0lYVXVadE1ydUx4cWZONmxXdExyNU51NVJkNGFUbzlxWXFaTXV3RUdhamZ2V2otVjZQRkJtVG9VRV8tOE9ManV5Y1BSejN5LWZUVjJGa3d6eks4ZnhyWE44WkRWeGd6clJVNVlIOTUtSGR1R3k4YUM1T3l0cGQ0YzA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 976",
-    "source": "ABC",
-    "date": "2026-12-18T17:40:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Jb0VrV1JfT3J4OUR6d1FZTWk1TXBHWmJJa2VNaVB1NDlWaENoNURsaFh1TzV2ZXk5SVBXTkZjQUZsekdsdTNTcTBJcmJ0NzMwR25DMEpSQWluQUVBcEE?oc=5"
    }
   ],
   "rtve": [
@@ -5403,14 +5403,6 @@
   },
   {
    "kind": "noticia",
-   "title": "El inesperado hábito de los estudiantes de Medicina con una enfermedad grave",
-   "source": "Redacción Médica",
-   "date": "2026-12-20T10:03:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTUhrZzNnUk1lLUlEemRpa3hFR1RKSjZDSUJLQ3R6ZWZpOU1td0VlNWZUcU42bFYtbGRZZVRNaXFOY09lY3UzSmVzNUU3OGFJOTZCYWEwODVvcnctWE0wU3ZLWGZsUXcwUEw0SVVVTlFyM1Q3TEV1WEhLQ3pTU0hMR3NsVUVGVXhLVkNFMjN6M0VBaHE2RC1NSDBTVDJNYVBnWXpJZEF1UWVFcjhMZWZYVlRuY3MwTVBVVzVWSU5lTnBHZVlyUkYwcGdSd0NiNW1sRDNmX1NndzNYUmVkRVV2Q1JxeWTSAeoBQVVfeXFMTlBvT2ZiTGhhMTRUcmFxME9ianFZc0lpa2kwczZPa0g5SFVoWXFDSnY3TWVTd19YbGV3Y0c5VDlscXRiU01qTjFrQkNyR1pyUDBzd1N4dEZmeFROMDlyamotUlFMU2RWRkN1UVZhMzRzYm8zNEhvS3MyT19CNUkwYVBOdlZPUXNpcWRyMU9sM1RVNFFXTjF5YjFRa0VyeWNPeEp3TVFmUl9NMC1hODFxN1dQdXRLYWZQTTJVQTVuY2EtMjJITURmQUFKclVubVVybEMxdnltSW1TR21EWENJd3JkRFg5UW9wMXR3?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "¿Cómo han evolucionado las cifras del cáncer en las últimas décadas? Incidencia, nuevos perfiles y retos de futuro",
    "source": "ConSalud",
    "date": "2026-12-20T10:00:02.000Z",
@@ -5440,6 +5432,14 @@
    "date": "2026-12-19T13:47:55.000Z",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RXBrVlZIeE15V3lJRk5PQ0NEV1JMUnJZR1loRlE5ZUpSc1RZb0VWOXFfZnZzS1J6T0U2QnZMbFFWbktGS0NRSlVvTmRNaXVlS0Q4Q0loMXY?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "María, la veterinaria rural que combate la falta de relevo generacional: \"Estoy testeando si es viable ser autónoma\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-19T10:52:47.000Z",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSmxFZUhvOVpGRXFLWm9IcGw0QTRPV3lWZm5HdnhucFpaRjVzcHQwcXBLQnRxbTgxODJKQVFLTWtBUVVaSjdWM1E1UklvcVo1VnNaWkx3dHA4Z0lIRENYa1ZENWRNZ1MtMVpTTl9fby1MZ3pzU3NCdjJpME81SnlrNmt0T21pSnJudW11a2xQNDN6MWE3X2VXNkJNRUIwb1AydUxCc1BqUWdQREYxYWZGMzJiZ3k4S0Z0emN1MEQ0UktMaHRFaXdjVmFYVXdsTU1jVjdkZ1pocTlkMmVhREZ1blp0M2cwdXhyR1dDb0xkR0Q5NElSZmpMelRneTFsV1BMM0MxZmlDRzRwNHF2VlRoV2hoZjk1QmJGaVHSAZ8CQVVfeXFMTjUyM2ticjk0M3ZfYjVLNk95d1pCQ0xwOXhmZkFzYkg5VzdKSE9aVzd4NXdPYk9PWFhDR3lDVVBPVFUxand1TzVQeVlkSVp1R1YteDBCbmJSRFAyRTRUeXFlRUJvZnJ3SktCbF9GVHM3U1JBbkQ1RXVzTFQ4Q2Y5VXZINGVsME5zanE5MWN2amljbDFxS2hqektQT1NsWDNQU0ZWeVhTdnhva18zclN3aU5Ybzg4TkNrQjJFSHlNd3NyNVdhUEpHRVEzaWJ1bTQzVFZkM0FVamRUaDB0bGYyaEdpcGV6c2ZDS2lXWWsxYW1kdnU3WXIyTDR5d2lpbnVVTjdkWENyNUNPZHc2ekVVVDluUVJaV2YyTDJGSWZlSDg?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
