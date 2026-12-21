@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T07:09:24.178Z",
+ "generated": "2026-12-21T07:58:05.113Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -699,8 +699,8 @@
     "kind": "noticia",
     "title": "Once profesionales del Hospital público Puerta de Hierro, entre los mejores médicos de España",
     "source": "Comunidad de Madrid |",
-    "date": "2026-12-18T11:18:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FKajdtX0xIVjBwWk45NXhuNWVjYXJZVnJWR0p1Rzl5dnlDdm5hbUc5OU03OXgxb3c4U2x1ZDBIOERmcE9hS3h5SW5sNHhRNDMwVUppX011amRYSk5PeXJlOVlPOF9tbVREX2lWdVRZZ1RWMDQtdXZVdGhyVXp5amdNNXlOUlZGNmFJOU1tM1JOSlpzNmxBMXBHb3JDaGpGdzI3YW9WQk1KdzY0NXhPRFBHREdTSWdjdTY1S2txb3VuTGoycTZUVVh4M2pUQQ?oc=5"
+    "date": "2026-12-18T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlc5Y0I3UDN4TzVsM290ZmwzamxnRmcyQktQcWRSRTVwX1lkVFNEaWI5dlpSRU0wRXhIYXU2ZmhUTDlGczljX01LV054eVVBNF9BbW9VR3k5X2ZvdDk0TWJ5eldMQzhicFVheml2MzByLXZ2TDVFUTF3R0NuM1VadEN2QXhJeDd4ajNMMEVkVDdaaWRQc0dPV1NaQWhkMUJBNHY0WXNRd3NnUXNrZWRvSkpDTkVPVENLX0dyVVdB?oc=5"
    },
    {
     "kind": "ensayo",
@@ -1269,10 +1269,24 @@
   "ninojesus": [
    {
     "kind": "noticia",
+    "title": "Hospital Niño Jesús: 100 atenciones de oncohematología a domicilio para 31 menores en sus primeros seis meses",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-21T07:47:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWC1ZZ2cxNUxPczh0bDM1d1hIZFlScTlhbmJ4YnVsYW1kR015aldGWFVCMmxHNVBvemFMRGxJUThZbkYyUXVuNnJPU2dsNWpwZzNWR3BZamhoWF8wWkxDNkhBRFIwd0JONGhtZFZMYUhVdFg0aW5zUXE5cmx0OEp0YjJfa0JVUTBLS1RnbXFzN09KcXg3enEyVW44ZnljeE1WRDNjWkt0RUNia2FXT2U3TlpmZ0wtbXVRcHNZT1gtSEZKc2tKUnR3akdVVkE3WGN1NU8yVjBGc3VvYWFDa2fSAeMBQVVfeXFMT2tkLXU5LUdrSlQxT3U2dlJKSmpMMGs2cWJDWkVGdGRaYmNKX1JPSU1KWlNBbmhTRDNwNWdON0hucmhYclh6NUMtNGZPSUVueE5aQ1l1cVRodUVuYzZjZ3ZvTGdPNmh1S185N0JTbWpIa01nUlp5cmNIVGJUdFJ3Rjl0bHp3bUdKdmxUR1JLU3ZjQWE3ZkZJQkZSTjBGQ0RSa0ZQR3I2Y2ZYUXV6UFBlRDBZOHBoVE1fdy03ZkliQk1aR2tfd050Q1c0cW10V090OWEweEVsS2tZRnNGTlpnZUJGWlk?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La Unidad de Hospitalización Oncohematológica en Domicilio del Niño Jesús alcanza 100 servicios y 31 pacientes",
     "source": "Europa Press",
     "date": "2026-12-21T04:59:52.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYmlXNG9paXFnQVhzYjBXSk5Oa0ZoekM3VGxYdldjZlJvelJQLXptWUZraG9VcE9rZUxiUGVVRVRmbG5tT3lnaGk1eVpsSFBLSk9veDdjZjkyLWxnd1ZIMm9GMlM4UDd1dzk4TE9TNW9kWmZpMGREY0FXaS1sWU1TbUp0WEQxNllTa2ZJM05qUXIwUy1rR0g0VGpEcEdVVFhHTkI4cHRKRXU5Q2lLV0lhWDhVc0h3TlNYbi16U0dqdHRtSzVOcWVpQ2hGRVZkWWFvRlNEb1ZuWmZKaFFZZ2tSX1RvQWtvN0tXSFJHbFV3?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Los niños con cáncer ya pueden recibir quimioterapia en casa en Madrid: así funciona el programa del Niño Jesús",
+    "source": "Libertad Digital",
+    "date": "2026-12-21T04:35:23.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUdobnBlTFhnV05OUUhyN3ZhVWRkcHBoR1ZoOTdyS0l6QzNwSXQ1QUc5MzNnZEE1MGFEUjhvVHEzSnJLUVJrbEU5a2lBT1F1UHJPemVxR0dBcWFxSFVYZndiSlFHUkVUX2FNV2dwUUFpRmZnOEd6OUIwc3lSbjFCNGlSTG1QZnZFWWJLcTQtTzZRM2tvM3gyY1R0R3FZUzFqLTQyRV9jWHRraGlPQWdKOHFJeTJlcEVDcEQ4T0NUalZqQTdrdDVXbWVuMUMzbUotYjg5RkZDSTZGTWNaRl9qWllub0hiZ9IB8AFBVV95cUxNaTZMQ1d3ZHEybTdCYzdVM3Fja1poUVdyUE1sRlQyRk8yc1ZrRV96M0kzeVFSQVVJNE9EdmhPVWo4R3l1WGpMbWtyYmdna29jQV80TTR3MUx3aWNheHJZbHBnTEJRZVRJTHFOMGg1dUExRjhTTXEtVDNEcF9HRFhRRFpEVHpGWk5pbkJlcUtLLVF4SVZQa0RabG5BdjNZQV9xbDgtbzZNZ1luWFgtdUJmUk5sbUh4WlFrVWlnNjR4Vm1PWHdYdHgtSERwS3pQUUlEQ0lnNzJWWmlRZjdlVDN6T2trQk55amIzeXc1Wi16ZE0?oc=5"
    },
    {
     "kind": "innovacion",
@@ -1364,20 +1378,6 @@
     "source": "ClinicalTrials.gov · NCT07218523 · completed",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT07218523"
-   },
-   {
-    "kind": "noticia",
-    "title": "Los niños con cáncer siguen siendo 'huérfanos terapéuticos' ante los ensayos clínicos: \"Curamos 84 de cada 100 niños, pero no son suficientes\"",
-    "source": "20 Minutos",
-    "date": "2026-12-15T10:49:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3Rzay1pNU9XdXJYQ0NneUxOVUd4TnROMWNNaE1VOUJSZWNxTGJJTGNpUHpneTNZN0dMUHRtaXBGTjNUYlJLSUV6X0VEMkc0OXk0ZndYR0JreDhOWVBhNTM5MF90TjdDMTRuWEJiYmRkbzlUbHlSbWxQOG5tM044QlVFTHFVZlhQWTVpbVFybEZsdHYwWkNyXzZUWkhGTEU?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Practical care coordination document of the Spanish Working Group on Inflammatory Bowel Disease (GETECCU), the Spanish Society of Gynecology and Obstetrics (SEGO), and the Spanish Association of Pediatrics (AEP) for the management of pregnancy and breastfeeding in inflammatory bowel disease.",
-    "source": "Gastroenterol Hepatol",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1016/j.gastrohep.2026.502933"
    }
   ],
   "alcorcon": [
@@ -3804,13 +3804,6 @@
   ],
   "farmaindustria": [
    {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
-    "source": "isciii",
-    "date": "2026-12-20T13:09:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13R1NTWUt5azhSSHF0TXRMd0JUbFhVdmNxLTNrdmtTcTRrQkxtTEVBTXFYMXdEc1VtQXlxTVBJc1VzM2Y4cG03cVU2VzJhN3BVSTlJa1VEZmh0QUxDWkRVTi1PTGZjQ2Y5ZW84TQ?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "Farmaindustria propone una compra pública de medicamentos que valore la innovación, garantice el acceso de los pacientes y contribuya a la sostenibilidad",
     "source": "PMFarma",
@@ -3886,6 +3879,13 @@
     "source": "El Globalfarma",
     "date": "2026-12-15T11:16:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVV94dGZNaGIydkNnNUhCakxKMHJiZ2VUQ1hmaXZWeTlGY05ZY0pQQkUtbG0zS2VDa29kNFE5M3EzajNWUjVmNUVwQkxJQ2NPRUtWRXl3bkFETC1YMWxWWTEzZG1PbVg4VDE0VlFqUXE3alBaZDBMaVdfNlpFWFppNVJ2WUZxbTJRWlJGQjJhNXpJQkdnQTl5cnlFbEJ4dw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la Medicina de Precisión en España",
+    "source": "Redacción Médica",
+    "date": "2026-12-15T11:11:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTTEyV1JVYm5ucWZVWVpPRlkwbmlxcGVsSmVGbWMyNlBTZFdvdmhLZ1FWak1hYlJYV09BSDJDQV9obHV5WVh0djR2U1I4TUdnYW51VHBUS2cwM1hJcFV0OTJoUVpVbHl4Z1dscGczU04wQzBMNTd3TTMtbk15WmFrVy1pNi1SRnZNNHFqQnZsZUhJYVBaQ2xIZGVIT0xaSWRqeDBRZzVqNXVPN1FvWmpGX0t0SHlURjRYX2RnVVpCRGxDVEdWSkFibmxmVWNSTURoYTVFS205RmJOQVlSbnAtWU5NUmtrR2tVMG1xa2hyRFkxS18xQnQyWlBTQS1DcEhjZG5iWXhwTjNrb3k4b1pxNHhB0gGXAkFVX3lxTE1rR1JTZ0ZscWUtcHhhNGRQa0p4ck1BZ211MjBEWDJSc2hwb21BTEh3aDlzM292cVQtVE5pdFlJeUtmN01SbmRYWV9JNVpjU3RWSUpzd1NwclRZck9CZFBkRHFCREo1bWxOYm5fSnpYM2tUVnlxaWlDQlRvSktEcl9FY29uMkl4SHlMT1QtRmgxQ0pGR0JMR2pDQXJRX00xNnpPaWlaUGtVNHJodE5xNThUUk9aX0lxRklCRnRrTWdDcklPMkVnbFA3US0zeXk5VWlDVmx1ZFhBWTdXTmpJdTlIRjgwRkQ5dENDMTFIemZtdWxyRWtVel8tcklrVFktRlVjek11NFRKZ2dCYmtEX3IzczBGa2h0QQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5296,54 +5296,6 @@
  },
  "prensa": [
   {
-   "kind": "noticia",
-   "title": "HM Hospitales suma reconocimientos en reputación médica y capacidad para atraer talento en los rankings de Merco 2026",
-   "source": "iSanidad",
-   "date": "2026-12-20T21:11:28.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV25pVWE4M1l1cXhpVDRWSUtGTE8wY2hGYWlYZFNocnF1cWhVWkMwZmJSemRNLXFJSzZUR0U1VVhOazhreTFIT1hDbGxkanJQeEpZUjJDS29pTmdlRVNXck8yRUVIZ3NqSmxCa2twUnlYNmRaYUprTDJDRGxURUZ5TGlPcEdvOUw3aTBEUlp0Y1VLMEs5S080ME9TTklkR3ZCQ2FJM0ZjSjZCWENFS2FFU1hQem1PRkllWDZMcGl5TzM5Si1M?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Siemens Healthineers presenta un nuevo sistema para ampliar el acceso a la tomografía computarizada con recuento de fotones",
-   "source": "iSanidad",
-   "date": "2026-12-20T19:47:43.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaUh1Z0xzcGtHVDREN1c2MmdweDdsaGw0MXlPWjVnN0VrMm1ralNlT1FvT240Nkl2RmdyZFpOR0RaZWRpV0ljQU9Ma1lZelBsbE9UT0JTd1ZYSnJWak53Q3U0QXA5Rllfd1ZGOWVvcGhYbC02UmMxOFdEYjBIUnlTZVJDbnUyLVZBUmo3Tk1iWTN1U3MtUFBzaG5vOS1LSmp6MGRwRmJUYUNkUEh5a0xCVHp5UGFYUlNZcWVQMUpXaDlBQkZETGJFc0tJWE9rNmF2Qk5kcWhoSWU5bldvQzZQSnFPYXZ6Ymc?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La Dra. Marina Díaz asume la presidencia de la Fundación Española de Psiquiatría y Salud Mental",
-   "source": "iSanidad",
-   "date": "2026-12-20T19:45:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObTRwdE5hWmdRY1NfVThrSF9kQnpoYzJhNGNlcFlWMmw1VFhDZGtPcVkwcnJwQjA1Q2VLS211dVcyd0hOT1VFLTg4cU1zRzQ2Wk95NGxaZldjSnVBc1BNSWpZOXZpVC1Oa0pzcjI2ZmtkR0FDMnBxT0V5UXZic0ZsVklPYUVCbTZJYVNmX0o1NnUxTWdWU3BhMTJTbm9zMFdhQXlXMWh3eWJMdlpZRTVyZnNvTmx6cWJCZmFDRmR4dUs?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La UAX integra un laboratorio dental propio en sus clínicas de odontología para un control completo del proceso de elaboración de las prótesis",
-   "source": "iSanidad",
-   "date": "2026-12-20T19:45:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQb29xS1RMZ3RDOTF6Y0I5VkR0OFVPQklpNjNQYk81Rjc4bUZoZm1IRFBaSk5RQUpEb1E5cEVRdVVpS0gwVVpaa1dXTWhFUHlUck56LTFlOTlLaHJqM0g3ZUhnUWRYV3ZWaXNxRFpiNDJveWRYZ2ZmTU1KZzdVR0M4Y2dmRmFaMDVZUW9MM1Z4cVgwdWNva0lDZjRBa2RBUE5WLVpKeHBlWXZuTnFTN1hraXJzUU40a1FHZHpJRDh6SHVpTlRoQkczZk1LNE9VNGszRy1JMVVFbWxXMnpWcGUyZjNxQ1hXLThhdUtWLXRyZFNZb1VKMFVSZzhQTzlBM2da?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La desnutrición afecta hasta al 70% de determinados pacientes con cáncer: una herramienta de IA busca mejorar su detección",
-   "source": "iSanidad",
-   "date": "2026-12-20T19:44:55.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGdMVWRSdkRWU3lTV1BYRTFES1FhY3NkRzZqNXNGSlBFeGNzUjk0TEJkc1hZU2g3Q2J0RUVDRmVkd2FKUFJkbkNfY3p2cEFJdHE2ZnBrcnJfZEVHc1U2b2k2NnVJNUFnMnBmVFBNNlptTkUxU1FBYUI5T1JSNGtIWnNnUzdIZ05MV2FwUC1iMFdFWkhNTFhqaWtibU5FcE5tblBGc2xDaElDWmZKRTVNd1l3c01TOUVfRGtZVGllT3NSRk8x?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Noticias breves. 20 de diciembre de 2026",
-   "source": "iSanidad",
-   "date": "2026-12-20T16:02:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10Zkc0aGJYLW00aW9JdUZNTm5QOFpJaVVfcllseVdtaHRYVkNfU2FlY0R6SlIzMmxBUVc3Z2o2d0hmV1JkenVqUEsyakoydm1zUFdtdXJnSVhsVVF5RTBjeXpYMm1TbHg4d2pUdUlhMmJBdXd6SmdV?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
    "kind": "innovacion",
    "title": "La Ley Europea de Biotecnología 'enfrenta' a PSOE y PP por la protección de patentes y la llegada de biosimilares",
    "source": "Redacción Médica",
@@ -5361,11 +5313,11 @@
   },
   {
    "kind": "noticia",
-   "title": "Zanubrutinib más rituximab reduce un 43% el riesgo de progresión o muerte en linfoma de células del manto",
-   "source": "iSanidad",
-   "date": "2026-12-20T15:31:55.000Z",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPclR1U1MzM2VqYzlvX0lmMEotbnJUOGNzaHZzOHBwR3VKTGRjT0VqMTNiUUVlV3h1S2VaMjZ2Z0ZOU2RFMlVkemlWZW9zZzh3Zk8wMThwTXRvMkdvLUdaRlliVUllZlQwSmNkWk13TzB0NllIYlN3TmpReTh1ZUl1dXJzMnFVWV81QXhlalhwUmFkSDIxTi1OdDdITl9SVDljRERpdFpWYWVCZnpVVGlSZmVTQVFzVml0aXBaVjdqMWhzYUV5aHRUOWxWekRhdw?oc=5",
-   "outlet": "iSanidad"
+   "title": "Consumo moderado de alcohol o abstinencia total: un estudio analiza sus efectos sobre la mortalidad",
+   "source": "ConSalud",
+   "date": "2026-12-20T15:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaTJQc2xldHdLNlBwWnFzd1JncVRBQ1pySjFfTnVRUnhUNHMxWWhHQUJPbk40b3JIM0h2QUlZQlpNSndVZXo4ekJqRTlCZFJmZmJUVVROZ3M0YmxqX3pCNFhybHdQZDdMT0YwUS12RTA4SEw3cnIxZjJSeTJ1dWJNQXhxeUZWUW5VQ01HSDRYX2ZGRUhWNHNWWXdZeGwxaFktVE15dENtazFZVkRsOXdyWnpVeGpmamdBanNsT3lDUUZMNFBhdHlpTzNQdnpKaC0tVWRR?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5393,6 +5345,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Un sensor de aliento distingue dos gases para mejorar la detección de posibles afecciones hepáticas",
+   "source": "ConSalud",
+   "date": "2026-12-20T11:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNWdxRElwSXp3OHFxdnF4VFp2QUtsblFGR0ptc1JXNzJtbmlqU2VENHVSb3YwVFpaLVA0SF96MzEyczNfenFRUUdfRkFxTnpiWkl1bmE5R0ZhZ0Uwd01RMlYtSUFuazYwXzBqa1VZOUg2YlloQXVVT1hWLWwtMlZKSkE2Y1ZXWHNCbFFHbUd4WmRjb1cwb1N4SWRZNnpfMXBhSkdpZ1hkZWtxUUEtc0VQV1JCWkUtTlU5SUR4UUNhbkNTTnBxWWxKbzRZYlMtRlJfRFUtOC02VzBMWUhzS3RaOVF2c0pwM2psVGRjdA?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Ciberataques en salud: un nuevo rol para la Agencia de Protección de Datos",
    "source": "Redacción Médica",
    "date": "2026-12-20T10:26:37.000Z",
@@ -5417,19 +5377,51 @@
   },
   {
    "kind": "noticia",
-   "title": "MIR Archives",
-   "source": "Gaceta Médica",
-   "date": "2020-03-18T17:09:37.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zbi1HOFhIZkJMSGRXZmczbUF5Vl9RMW45TDBUTDVnVG1pak5Dd25IcThxaS12THFBN0FwZl96bmR4Rlg3OEVrRw?oc=5",
-   "outlet": "Gaceta Médica"
+   "title": "¿Cómo han evolucionado las cifras del cáncer en las últimas décadas? Incidencia, nuevos perfiles y retos de futuro",
+   "source": "ConSalud",
+   "date": "2026-12-20T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnExZjdDV1g4eVdGVkZkYWNhVV9MaXNMUWl5WWhNY0w5clhycTgxdkdPX1FaWWlEREpwbm5VMm1QZHJOMnFBQkhFWUd4RUltTkRYMFhvTjV1OWlVZG5wdzE5S3c0cGk1RW0yN2R5aF9UWldDbG5ZZFVodjFzaGJodTUxaDQ3aXFUWDJ0YmpiUGozR2MyR09yNy1YcUtxWHhOM2UzUFM2ZHBaMHdwNjIxcjU3R1Bsd1A1OGQzdEZqU1FrY2ItWWl4UEZuR1lVM2JWYWc?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
-   "title": "Opinión archivos",
-   "source": "iSanidad",
-   "date": "2017-09-19T20:05:32.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VVkJJQ1g1el9xS3MzejEzUnlVUDRfNmhQVVJrdzdDQ3hHX3JxQ1A0S1ltd1JQdDMzcHRDUW1zbXJCN2NBaEdqcEFUV1ExSzFlcXc?oc=5",
-   "outlet": "iSanidad"
+   "title": "E. coli, una bacteria común que pone a prueba la eficacia de los antibióticos",
+   "source": "consalud.es",
+   "date": "2026-12-20T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPODh5NnU1R3dnTWlrQlV2QWdPbWdBdW5xVXB6NjNFQWRxc3F1UjdaVnpXeDhpVWtlRlpNTjc4VHRzTjdpYjVpc1E3c0UtQlJna0F2c3ZuN25sTWtLOTFVdTRHcHY2Wi1ncVdwbi10S0J1aV95ZE84RUNPSUU2RnVhaF8tcEVnWUNHb0REOUU2Qmd5djhPRlF0WTh6R2xsMmRIWEJMMkNEb19aeFBVd1hlNWRCeVhNUWpXQ1RocHBtT3c2eGFZYnZHaUtPOHY?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "El aumento progresivo de la glucosa desde la juventud se asocia con un peor rendimiento cognitivo en la mediana edad",
+   "source": "ConSalud",
+   "date": "2026-12-20T07:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNE9Ickt3WmhIeGVXUWxnRmp5aUVZNjlqa1pEZUxuUHk1UnZGSE1LT281SDBROWFjVHNuYlNOMGpjVHpJRWcyaWExR0cwVkMzaWFBa0FHcGpTY3EzNWhuNkU2bmo1UFYtU0V3clR3T0xlRV9MZGJtdmRJeTRRMm13VGpFSG03LW9vUzZjMnNzRTYtUmU1S3JHcV9SWGZGd3kzOFBZbzBlNThZckdHSEg0Zy10cGNLcnlndzFrbG5mMmMtTDBtVmtUSHYta082dW5ZRzhta1ZFVWZXbTBvS3JIR19jdWUtN0lLSzZF?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "El ejercicio físico logra mejoras medibles en los pulmones de pacientes con EPOC que las pruebas tradicionales no detectaban",
+   "source": "ConSalud",
+   "date": "2026-12-19T15:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY2JEMTJOWXNhNU5lODZWOTBpMG1NZjVtd0lsaFQtWmF3amFoeXh2VVhER245aGU0dllUUHNmRFItREJrMzh2RmFvMVU2QzMyNk0xRG9jMVFYUmJJVzFRanZxWkZJYmFMSUxNLWpJSzhROV9xOEgzbmU1OVU2OWJaelNnR3d0cUllYmE2eFBKMVFJaFAySHBRRGNsbkpRWkVEOFRmb21XYTdhdUUyWXBQX3hxZXRnSi1HRERZMU1MWVNScWxwMzlUd05FaVBtcFdCX1VLdXpQV25mMS1HSjdBLUZIaF9WdXlxQWNBNjhaWHhiYXdCSHc?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Todas las noticias de ConSalud",
+   "source": "consalud.es",
+   "date": "2026-12-19T13:47:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RXBrVlZIeE15V3lJRk5PQ0NEV1JMUnJZR1loRlE5ZUpSc1RZb0VWOXFfZnZzS1J6T0U2QnZMbFFWbktGS0NRSlVvTmRNaXVlS0Q4Q0loMXY?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Identifican una proteína que frena la respuesta inmunitaria frente al cáncer y abren una nueva vía en inmunoterapia",
+   "source": "ConSalud",
+   "date": "2026-12-19T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSThaSWk2Rk11ekM0NERHVFQzbWJGMVlxZ1BWaHNiUy1qLWFwR29MZ21mN0N3VTl6dllfVjROQ3JWM2pFRDBRcE1KUk9XMmJuWGlDdEhMMVZjYk8ydDZUeUxFYmpVRWtfTFROaExBdkZ1ODg0LXI0LVJLM1NMWVlBekg2RWwxTURFVFM1UW9QLXcyZVNuU0hxWG1udmxoU2ZiV2IwQ1hCVEVDNmM1NWJoVjRxU2Ewd2djTTdWQms4a3VPUk53ODh4b3Z2bEJZQTZOMk5YVnZjcmhZX3llUlVmWGE4RTJJNFVndkkzZElsckFWWUR3ZmpIVkNtb0pRUzljNXc?oc=5",
+   "outlet": "ConSalud"
   }
  ]
 }
