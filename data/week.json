@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:03:48.870Z",
+ "generated": "2026-12-21T12:52:49.498Z",
  "since": "2026-12-14",
  "until": "2026-12-21",
  "sedes": {
@@ -810,20 +810,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzVPRmhEUUljaFhrdHJQYnBSenBNWjQ0RUpDaGFCNF9UWGdmTVE0OC1VVlN4NkgwZE1NNjhrTTA2SUZ1WS1Pam1nUUlGMGJkZm44am90YWNYSjZKWEIyZnZwRl8yemVzTGd5Zk1hM0ZrTzgyTWNxQllCQkhjaUdGbW54UktsMzlSTFdKcVA2U09xcFM2ZEZLWlRLN3UxV1k1bzJFNVZPSFBVdw?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
-    "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT07196748"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Milvexian in Participants After a Recent Acute Coronary Syndrome",
-    "source": "ClinicalTrials.gov · NCT05754957 · completed",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT05754957"
-   },
-   {
     "kind": "publicacion",
     "title": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
     "source": "Joint Bone Spine",
@@ -836,6 +822,20 @@
     "source": "Joint Bone Spine",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1016/j.jbspin.2026.106184"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
+    "source": "ClinicalTrials.gov · NCT07196748 · active not recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07196748"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of Milvexian in Participants After a Recent Acute Coronary Syndrome",
+    "source": "ClinicalTrials.gov · NCT05754957 · completed",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT05754957"
    },
    {
     "kind": "publicacion",
@@ -1440,6 +1440,13 @@
   ],
   "isofia": [
    {
+    "kind": "noticia",
+    "title": "Retraso en la Línea 10: Sanse seguirá sin metro directo al centro hasta el 11 de enero",
+    "source": "diariodesanse.com",
+    "date": "2026-12-18T07:55:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTl9BcS0wdTB2WUp2MmltMzBXbHlOUFdVcjdIRGRzRXdfMWk4aU1yZVFXUk45M2Y2SURfWDlrT1pla2NJQWljMzdDdXlhdWI2NlBqVkFhQlFHbGNzZmc0blIweVI3VDZHN0hRSE5Qb0RfQWdDSUJBLVloUUNTQ192cE02bnBCbmZfQlhYaXBOODVPS2tjdmQ5UDhkcVg5N2JYWXE4bUdoYWUyMGZCSWdtSjJfMGdoUjJLdXFXQm1tNnZMdVVybWc?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Nipocalimab in Moderate to Severe Sjogren's Disease",
     "source": "ClinicalTrials.gov · NCT06741969 · active not recruiting",
@@ -1597,6 +1604,13 @@
    }
   ],
   "hla": [
+   {
+    "kind": "innovacion",
+    "title": "Cirugía de cáncer de amígdalas y de la base de la lengua sin incisiones con el da Vinci 5 en HLA Moncloa",
+    "source": "Gente Digital",
+    "date": "2026-12-21T12:23:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNamNraUN2OTJwMmZwLVlJYVJBQWZlRmw4NzBweG4tSE5hUmFsblBRd1oyRDE3aGZUd3JYbXNZT0JWUi1OVi0zTEI4LUxZNjY3WnVtalBuWjFDTXpTZ1p1U1pBTWJwUnhFTzFuSUN3NENweGg2QTZDbEVNcmNtZGgyNHI4eF9nZXlZUzZWYzBvQTgzQWZRSnQ1NlowQlFEbDh6RWw5V1h0eWRDeDZhOGY2Mk5DOTRZbFlqaWFYdjdES3ZHQWt5QThiM3d0eTFmQ2o4SE1rRzR6MmZxYVd5QWo4YjhlVWxscUhDTzBKMA?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La sanidad privada redefine su mapa de especialidades ante la falta de médicos y el envejecimiento",
@@ -2424,6 +2438,13 @@
   "abbvie": [
    {
     "kind": "noticia",
+    "title": "El Hospital Universitario de Navarra logra el sello Q-PEX en Farmacia a pacientes externos",
+    "source": "Diariofarma",
+    "date": "2026-12-21T12:16:57.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ3hsVEM4aC12TUNKODlrZ1Aya0YtWGNwdjdlZllHeFhhZzZ0VjZwTzhEdnYyQlVFbWI1NUxMWUVydW5FQUdpU3BzcTVNUDZOTk5raFBEOW45YzdrYVRCbEdYNWlNc1E4ZXJ3N1Q3WTNaZFd3ZlYzNTNwZVBqMGlXV085YkVCTGFpM2hzZ2Q5MzEtOFdpcWVrUW5pM1VVdHdGeFBIM0dPenFHUkRvNzh4SGVLSkpGem5OdjVIMGoxcXg1NkU?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Comillas reúne a representantes diplomáticos europeos para debatir sobre el futuro estratégico de la Unión Europea",
     "source": "Universidad Pontificia Comillas",
     "date": "2026-12-17T10:26:07.000Z",
@@ -2942,6 +2963,20 @@
   "isciii": [
    {
     "kind": "innovacion",
+    "title": "ISABIAL recibe 807.070 euros para reforzar tres áreas de investigación",
+    "source": "Diario de Alicante",
+    "date": "2026-12-21T12:01:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SOWx2Y01WVmFWTkNNYXFMTW9wU3NtS2xWVnVBaVV0YUgyQ1hBT09FZVdJZlJNZ05SY2V6bTAwMnRQb0ZrQS12aldBYTFqVWhlS0NQUDd6VHBSY29MYXEtcWpsYWExemFUdks2N0tjVU8tZDdKd19GUFJjRWRZVWM?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Instituto de Salud Carlos III concede 2,1 millones de euros a ISPA-FINBA para investigación",
+    "source": "El Búscolu",
+    "date": "2026-12-21T10:51:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRTR3MXVKN0ZWVUZYVGZLQkZNaTcwRG1Veko5ekZWOVhkajF6MU91bGlXeVN6SlB5N3VBT3dIN2hLZkFVMTJ5bjY0YllsREtFcVNtYkNpUGZfcDlDVnFDcGRJWUw0bDVhZG5ZUUZ4dlpPRXNjU3I1MXF4QVZZb1lCYm93eGQ2SGsyNEpEUkRJLUdNZ1hTcVZnUmlUVXJIOFJjaGZHOG9Ja2ZrdTM5LThpbDB6Tm1PN1V4ZWtUWlpERHpzdEFud2tyMHBTa0JrWFlEWWZyOWIxNE9RZ2ptY0hlWFpUR29GOGc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Alicante Isabial consigue más de 800.000 euros del Carlos III para reforzar tres plataformas de investigación",
     "source": "Onda Cero",
     "date": "2026-12-21T10:48:33.000Z",
@@ -3037,20 +3072,6 @@
     "source": "Demócrata",
     "date": "2026-12-17T16:22:29.000Z",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1RJYVB4by1LTnF2eUdXaVdTczVMWU5HMUFUaVE1Ti1ubUNBeThYb3ZSUXJCVWZBd3pBUXRoNkdDX2ZZTlhNQ0k2eTlBNW5QRm81eWpfQWRoUkJnS25YemlUcWlkWU9nb1Q4NzA2QS1EQ29FY2NrT2tOZlhDTFBLTEJ1eExINVhmbjNHdTBTbHFYWWRJLWkxWlVneDhTZDBvTUZHTjJuUHRXTFFfQU9hSWhYajNGeERqTkVvdUxuONIBxAFBVV95cUxPZW1WNEw2cnVGazk5WmMtVUhlZzl4LVFLQUdLOXpoWThCZV9IamtYQWtueGNtOFJlOHNENjA0RkVfczMtLUM3d1ZTYlpST1FOSTlZaEM5X193eXpEaWlDSW5NTUxEXzltVExYbnFKZ1pFRlVUMmxzTXhlYzNyeVpGUkxkNFhkNGppS0FuMXdlNWl6Y0d4TWJyeUx3SExXdmRkdnk1b1ZZcFFsLU9DQ2RTcFdsUFJ1NS1rNnhHQ3RucF9xbHZ5?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El ISCIII destina 218 millones de euros a financiar la investigación en 2026, un 13% más que el año anterior",
-    "source": "Infosalus",
-    "date": "2026-12-17T16:21:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa080ZnBkM0FiRk9YeTFLenJtTmNqX1JuY0t2aUNnVmZXdmFXeTNNSzJjZTJRU2d3WERnZFRUeU1Ba29NR2JzNjVpcWxrQWRDTGExdDlRNnM0ekhIc0JLazNfWDZacjNWOS1HZUVLNVJCeDJtbWQ0elNoYWtXWGtnU1lESjJZSVNPRk45clVfNXU4Um4xb0hmREdLV2NERmc1S1doUDhSUmlPaHl1S1YxNllHdUYyVXlKUXZ3MjNmUzdMd01JZTZ1eHNoTzFpOTBQYjdoc1RrWXQ0UWhpdEhDUHlyVV9fcWRheTM2dQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El ISCIII ha destinado 218 millones a ayudas para impulsar la investigación en salud en 2026, un 13% más que en 2025",
-    "source": "Instituto de Salud Carlos III.",
-    "date": "2026-12-17T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WOTFGNzFEeG52ZUdZQ0xveUtTZkdaRGNlM0dCN3pZOFdHOEQtUVJZNzgzRWh3RXh4Q09KcDFwajhPMGhVQUwydnktUGhJcnlu?oc=5"
    }
   ],
   "cnio": [
@@ -3225,6 +3246,13 @@
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWE4QlpRYlZyMEJxYzJKN2owYlFhc2tjTk9YcnJSLXh0OHBBV1RiOExrbG40aE1tczJXMFBQYVEwQ1JNMVM3ZjMxZVZPQzdCX0FCUzRfdDBRR1dPTW9XSG8wMXU5SHVNbVdEZkpnbVhzTXNqNER2ZlpsRExSVmhVeTJIblFURXU5RU5Oc1c4TVZGZzNnRmtLYXV4dkRtNFZsZXdRazZoN196QXEyU2tV?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "El CNIC incorpora una plataforma automatizada para aislar y expandir células pluripotentes modificadas con CRISPR/Cas9",
+    "source": "https://www.cnic.es/",
+    "date": "2026-09-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWktRYi01c1d5VERKWF96Z05vQmNaUzBiYkpaS3lJdGRFaTVqT05LOHhMa3VKbGdxSng4S2sydG9XWFVWVjZ3ZHRwOWJ4cUx3MVR4X3RFUW9lS2hNVzlmUmIwSjdSaE14TXJEbjJCSDU1YWt1SXdCT25IdzRra0llbEpVdWtnNXRrSWEtLWVRVjNlZU50UjYzSE1oNFJ5SXVPelZaYjAtbXlsNVFFUENSeU53VQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El CNIC obtiene por cuarta vez la acreditación Centro de excelencia Severo Ochoa, del Ministerio de Ciencia, Innovación y Universidades",
     "source": "https://www.cnic.es/",
@@ -3244,13 +3272,6 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "CNIC PULSE #21. Número 21 de la publicación del CNIC",
-    "source": "cnic.es",
-    "date": "2026-05-26T16:13:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV0tGZTRvZTNjRlFKRzZ4SHp5SUZ6Z2N2SUc2QUlpVDlwZkhrc2RZWEVJSkV2SDI4S2NKVU01SXNwdERLVGdoSi10MA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3719,6 +3740,13 @@
   "aemps": [
    {
     "kind": "innovacion",
+    "title": "La AEMPS incorpora a HIGEA cuatro niveles de recomendación para las pruebas farmacogenéticas",
+    "source": "Interempresas Media",
+    "date": "2026-12-21T11:48:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONlljS0xSTzlvbnJEX1ltZDJEUTdKbUVBQ2s4X1JLWFdoaE5nTE0wd1FGZkhTUzZNWnQ0ZzVSdFRpaG1Pd29nOW1sRjRnNEpmbXV4Vnk5OHZ3NTRhUlhIZ0k0dE43Q0NaRHNFVXpBUjhtWGdLcm1tQ08xbl9nS2prcEpFSUktbk50VTBhMHdLU0tlVXliVTdmSGQ5TlE3VTR5dThtV25ycGIyNW9McUlRTFhGOU85OW9DaXRwVzNLZk9ZUll5dWROUW5ONDlrOE1LSnc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La AEMPS actualiza Herramienta de Información Farmacogenómica",
     "source": "El Globalfarma",
     "date": "2026-12-21T09:31:10.000Z",
@@ -3821,13 +3849,6 @@
     "source": "Redacción Médica",
     "date": "2026-12-16T13:06:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONjNVd29ZVEFTUXJWeXI0eUEtVlk2aEFpSzBHSDE4d085QS1EV3BVclBzY2RTYzg2QVJ4X0dyUkcwT1BjWkNuRVMxNnk4Sjl1Rk8zeGxaZG9xTmtuMldVcFpfR3pSRXZvemRmbWQySS1qQnEzR3FEaFNmenVuMEIzdEF0dkpzMW80ZUNLT21wc1R1ZG9yMmgybWxFZDhuUVRTRVM3d1FfYlMyajlHcHQ5SHRBeHZiSWRSM2Rpel93dzdUSFpEejR5MXVPRDBtdV9PR0dnUW5aM1hQb3AtbzFzdkhUdHhXWV84Y0VRNlRvVUdQMlV2dFo0aE54WmJBLUgwTGhuNmdCaVFXX3BQTC1xQ3NR0gGXAkFVX3lxTFB3MnFKWUJOWWs2Tmhsc3hhTjVkbFBwckhrb3NRM3pJbFBsa2RScm9JcXEtSjdWY2U1c3N0WmtJRnROQ0ViZGtab2ZyOUlWVlF0YWxsVmVSa3Rza1N5UWMzMERwcnBYREZYMzdkQkVFV3FoYUtMdDUxYlJSaklCNktqWnd4ZG8wRTdldWl1MVB4c1UzX0YxNmZXNC10T1ppWmtZNlRlTGtkNVR4UngwdXgyY2VicXlPc3lPeWFhSmQzWnlpaUxxa1RMN2U3MjR1aVVmZ0doS19GeVlqQmdDSWkyakwzY3djN2VhYndOSnhRMTRPMzRxaHZyZjBfTGJzczVBcS15RS1tTGhMU3NSNW00NTdidDVOcw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La española María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento",
-    "source": "EL PAÍS",
-    "date": "2026-12-16T12:19:43.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcDE2S0kwbTFZTjN4cXRjNVNHTEVJQk5PUVNNMnB3VlJZUXN1eWhRUElCUUk1TDlueG1BRWxsbVB5c1hPeDF1M3FkbU14QndrMUdxaVRndUV0N2lDc2xJbldualZpYXM2S0dqZDE1dnlreExvWTQtS2ZpZkg4X0s1aE9vYXRoc2s4UnJzRktkeVc5Q0M3R3BkbkhKdTJqY3RnZFFvc3NxcFc5QVRXVmYwWWhBVWR5SmRZaUhiLVlVQjcyakl6YU1KMnVWY0pNNWo5YTdhZnRDQk9RNmktQnfSAfIBQVVfeXFMTmlONUZnSEliVnFGNTRROGVKV09FSzF0ZmNiNFZwTHVndzBFOWkzZnFwbF85LXo5NzRicnpsQ2Q0VFJVLTRvX3pDVjdGdWgwMGcxNlBWdkJFRm9wVHFTeC1mclhlYS15X3F2OVpIYkN3VGVLTXFZek9uU3hIdUNVZU5PeGR3YzYwOHdfbWxqY05oNms1dzhGc1lUbmVsamJFRkVSRkdVRUVnMjV0Vk5WSkxUM2FGZ1JNeGZZR1o4SXJIdzR0cnU1TVdSME1EcFVFa3c0OFNMaDc0SDVJdHh1dGpmWXo0NTZfWGt2dmxCWEVhWUE?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4074,13 +4095,6 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0tKVVFwcHVaM2hVa1NDLWxGVnQzVUh5eDFuMEw0djVNT0dhNTVnN0p5S1M1TU5CS1gzd3U1V0NUYUw0WGhUVHlQREY5TG9ReE5FVDhRQ2RWb3NWNE5SUWptN2tjbjdxWHRwUUpBWnRVaFZBSXladlVOc29CZVU4emsydzFtbjNRTUJlX25LbEtWRkR6Q2tuMUxxYTZPNS0wUk1YNFdYcGljWnZHRzVtYnJNNlIwUWFQc3Qxa3puQXNjRjAweTR5T1h3MnE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Tribuna Complutense",
-    "source": "Tribuna Complutense",
-    "date": "2026-12-16T09:53:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVJHRFR1dFNIenNnQUVPM0lLR3ZQRS1BQUt5dHJoME1EWTk3Q2Nzc09IczNmSXhVWm5RcmJxRTBPb25HSC1zMzkwOTRVS3FTR1psd2J1OVBpVk4wNHZjZ3l1RVd3OVI1UFB0UHhHSGxUTEFOdDQ4M0JWZktScURIei1UbC1ldFZVVFN3b056b3ByRUlTQWNWb0phUW9tNE1OUEh3eFBCN2ExbnlLdnBZRXZ1ZFlDdzVhMzVGM0ZaRU5wN3VQRFBlRkU2Q1BkUGJzT2N5amI5bEUyaXBq?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "Unas diminutas estrellas de oro para imitar el cerebro humano: la investigación española que explora el futuro de la computación",
     "source": "Elplural.com",
@@ -4100,6 +4114,13 @@
     "source": "El Mundo",
     "date": "2026-12-16T01:20:44.000Z",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41LU1mWUtseEJqMVd4V1ZHZERnTTI1SzNPcDFBdDdfZjQzM3E1QWdxRk1SUG9MNnc2UVBtSW1OOXM4T0JlLUd5SGxOMElody12X3NBLVljWHZUakY3c1FGV1U2aVBlZFY0MXJKRHZ2VmlMWGJrYk1JdE9vdXVrZw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La Complutense es la universidad con más Premios Nacionales de Fin de Carrera: logra 29 y lidera en Madrid",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-15T12:07:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMlVoY2hnd012dGdPSkRwR0VvQXJkQ29EUkwzRkxUTi05ZFN1Mms0VTZ6UG41a3NsYzhhOTdsSE1LZV84UjMya1pfbW9BMFpyNDVhNDNLb04zUHp6Z1VqbGVsSmxXSDZvZ0pIVW12NTQyY2dPWEkybEtsSzBzR1lTeVJtWGFsell6Q2JGc0xPUVAzeVpIX25WN1p0clotUnJFNGtSaklQSlRESHFtNHJKc3lTSzlRUUVmQ1NFZlpRbVQ1M0Q1OXlPMkpfdmtveGFnOHJ5ZzFRaVBZMzIxQWJkY19zWlBwNFhHOXfSAe8BQVVfeXFMT1hmTVBXdlpNQTNrNUpMSTljRGppOW4xdWtFaDJPb2dQbTVxQkJCZk5UQ0xNbmhVZU5vQm9wVFZmS21pZXY0YlByREJ0WXZZTGtMaWQzX1l5VFh6QkszamFOSDJhNjZrQ21vR1BDYUNfS0Q2cGo4QjRQNTBFVmZuc21ZU0hydjdqX2tGU2pNa2pJdV9ZRUxJT180cG8xY2ZnbEVIVTdxMUcySmdwd09pc3RkLS1tb05xVjZQd0MzSDFHblhvVVd5RFhHdExwRGYyZ1lVUDBLV0xnTnE1Q241TFY3d0RPTGc3MWtYekxMaXM?oc=5"
    }
   ],
   "uam": [
@@ -5131,6 +5152,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "Claves del coronavirus MERS, primo del virus de la covid-19, al reaparecer en China",
+    "source": "EFE Salud",
+    "date": "2026-12-21T11:08:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EWW0tN1p6QWxLejdSbW9RbnpkT2RvTDlBRHFCbE9QSk5qUjRjTTVLRFN4Y04xYnFfUXN1Wlh6UUVaQ2REbkNtZi1UXy1Jc1hpd0VMM3c5WWhRWTVKQW5YOQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Bolivia celebra el solsticio de verano con pedidos de abundancia y salud a la tierra",
     "source": "EFE - Agencia de noticias",
     "date": "2026-12-20T22:19:12.000Z",
@@ -5233,13 +5261,6 @@
     "source": "EFE - Agencia de noticias",
     "date": "2026-12-15T22:07:39.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObTE5cDNZbzRBN3lnUE94ZFZMTGFQUjlGVWY4RExQV2kyZ1NxY3EwRGVpRVYyZjFmOXZMN3J5RlRFaFhEOTFpSU9vQ2c3bzNoT3JqbWRCaVB3bzVsMVNZUjJhTUFoQlZ5Tmo0OGFSc083RWNqZzRCM3EyZnZtaWtydHMxdDVxZXFFSnc?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Barómetro de Confianza en las Vacunas: el 75 % cree que son seguras y que los beneficios superan los riesgos",
-    "source": "EFE Salud",
-    "date": "2026-12-15T12:43:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SQzAwbnJMMy1XVEJ3bHNWVFdCb3lXTWZ0WTdsMFBmMVZBUlZZMGk2am5NMzJVX09xWUJWQV9uUmpXOXhjaVFNV1BycWV5a1VDX3R0d2kteUdmaElVcmg2bTNaSkZkWkds?oc=5"
    }
   ],
   "diariomedico": [
