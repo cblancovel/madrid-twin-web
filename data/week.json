@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:57:07.193Z",
+ "generated": "2026-12-22T02:45:53.988Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -1176,6 +1176,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Accesos al Hospital Infanta Leonor: obras y antecedentes",
+    "source": "Madridiario",
+    "date": "2026-12-18T12:44:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRS0zVklWUWVLOVp5TzJ4Z3FwYmVMVjhON3dzdEkzUl84NW1NN3hTN2RaMkl5OFZEU3M2ZU51ZE91ZGJ2ejY1Y1FDTTBtZ0d1QXNLb0duem9yYXdVRlV1VXRsZ3hQOTN0R3NXdTJscXo0amR0akNiSUJIQWc0QmY4ZXJWenR2bVFJUFNaR2JETlIyZUdJU25wVTlrMEh2d1RIZlBKaVlwdEdvclZwNEFoSTBRV3JCX3ZaVGxudFo2dEdQUWh3TndoZzhZMkpHZHdEZlZ2bkFvUk5Sd1M3MUNza05CQmdGblBkV2J6cTVjeGFoLWFibnVCemphcEhaeHg0M3JoRUFyNHNnRkYtSUJDZFBtdDQ2Zw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Accesos al Hospital Infanta Leonor y conexión con Santa Eugenia",
     "source": "Madridiario",
     "date": "2026-12-18T12:44:40.000Z",
@@ -1257,13 +1264,6 @@
     "source": "ClinicalTrials.gov · NCT06091865 · recruiting",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT06091865"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Anti-TNF-Associated Drug-Induced Autoimmune-Like Hepatitis in Inflammatory Bowel Disease: A Nationwide Matched Case-Control Study.",
-    "source": "Aliment Pharmacol Ther",
-    "date": "2026-12-15",
-    "url": "https://doi.org/10.1111/apt.71141"
    }
   ],
   "ninojesus": [
@@ -5431,14 +5431,6 @@
    "outlet": "Redacción Médica"
   },
   {
-   "kind": "innovacion",
-   "title": "La nueva legislación europea abre la puerta a agilizar el acceso a los radiofármacos",
-   "source": "ConSalud",
-   "date": "2026-12-21T14:08:45.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ3pNT0RRMU5fQklfbVRZTmdsSWtDbV9vU21RMFpZRkhVb1lSOHlmMi12OGRlX0ZicVJDOXNJSWdqbDRnei1JV3FkUFJFSHd4aDVYa3NScjR1UVBpRU9zckFzcUwyajhCZk5VYjkxeUF0dWtjU0dvVG03VHA0R1V5STZkR3drRFNWSU96b0RlaDFHVFMwbWRwSHQ2MVJCQUFTNk15cF8zTUttRjBpU2xJYk1ESUlHOXM3NmpDSDZQdl96VldrR0E?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "noticia",
    "title": "El Congreso vota el 'plus' para médicos jubilados y nuevos permisos por eutanasia o cuidados paliativos en 2027",
    "source": "Redacción Médica",
@@ -5511,12 +5503,12 @@
    "outlet": "Gaceta Médica"
   },
   {
-   "kind": "noticia",
-   "title": "AME exigirá a Sanidad auditorías anuales de las unidades MI",
-   "source": "iSanidad",
-   "date": "2026-12-21T09:25:15.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeTFxQU4wejBDZ09OalhhVUJMeEtrVko1bzVqQV9sUDV6TnktZXJjRzZ5T0hHcFlNX2xoWV9QVjliNVNQd2pYYkYtRkdFQU1OVENnQVFVWHFOb0syN3dIQmhTMHd3ZmZCSjhjWVo2cnh4X1ZtbEQ4U1JfMmFyZFRjMHNqSEc3YWNTaVlWQ3ZIQXZQSDVzcE5ZZnFiWmZDUWhlZnJRWkdRTUk1M0RLeld4NWp0OVBoa1U5X2g3Wnp3?oc=5",
-   "outlet": "iSanidad"
+   "kind": "innovacion",
+   "title": "Unas células cerebrales cultivadas en laboratorio revelan una nueva pista sobre la epilepsia genética",
+   "source": "ConSalud",
+   "date": "2026-12-21T09:43:58.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSkU2WVRnMDhQbVQ2Z0xSMkwwR3lvTmZBdnd4SFBYeENtU1AyRklET3JrRlpZb1k3ZjJ0NzVLTmxtUmVQdmtuVVNEbUJ0eUVnbXFpNlFFeTROQ21tbmJENHVCLW1KZ19iOWEyMWhSM1diVm93ZGtFUGlpakVvT2J4RXNlTUI1MERQaW9JQmY5MVZ5bGtoUndmcTJBNXhJTEJtZDAtdkZNRDFQOGlTRG1kY0lZS0ZhR0h6NG9oY21SbkNRdS1WdFIyN3NndDl4a19iZmx0MkNYOA?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5580,6 +5572,14 @@
    "source": "iSanidad",
    "date": "2026-12-20T17:17:14.000Z",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0pXZmY5UlhETVVPWm9HS2dYeHVZeDZUd0VvcDJUUFN0bXVKZ2NNdGRQZnlMTFA3QVJTWEJ0bXN0cHQzMEp6UzZYdllsSlFzX3IwczhKblRkX1R0UnZKTVhGRGtlZm43dy1vVndsYTE3VjVaS3ZzSjl4TFcwTW9JS25aMDh5dw?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Las diferencias salariales entre los médicos de atención primaria alcanzan el 57% según la comunidad autónoma",
+   "source": "iSanidad",
+   "date": "2026-12-20T16:02:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWFPYWx4VXdoUEpfbkRSR21xQW9xMmswTnZfYXJvcVBmcnlrUTVVNU1nbWFzZVVSRGhYNC15eW42Sy1Ic3ItanJjaGlyUzJIODk4a0p4RnlRWTlCakxyTjZ3RnctY29HWGFrY0VlSFNkXzBDQlRfdHFUd0gzSmlrZmFSZXBXY2o1cXF4Wl9yemNKcU5mNWNBTVQyLUZsQTREMWJweldQVHpTXzN2eTd4UEtNMjJqZDdtQjZjMw?oc=5",
    "outlet": "iSanidad"
   },
   {
