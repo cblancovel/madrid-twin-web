@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:37:30.450Z",
+ "generated": "2026-12-22T19:55:35.430Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -1656,6 +1656,13 @@
   ],
   "hmsanchinarro": [
    {
+    "kind": "noticia",
+    "title": "El Hospital HM Santísima Trinidad y la Asociación Española Contra el Cáncer se unen para apoyar a pacientes oncológicos y sus familias – HM Hospitales",
+    "source": "HM Hospitales",
+    "date": "2026-12-22T14:05:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd0VJcDdGVnhUaUFsVDR6Q1ZnVTl0aDRZdWU2Y2JSWmpKWnlaSnJMVll0eTVrcGNZQ0toa2N5M0pKOFl1ZWtxVFFyenpjcmtkZk9uVnBiS0Z1WnJ4UF9VS0RXVFh6X3NuSEl4MkRGNjRIRTVEbmVycXRkM05lemJGRDEydk81djJBblIyVTVYTm5mWlRpLV93amloUDF1b1FEcEJQbVR6WjdSOWRiZ2w0dmM0Ym9XQ180OWxBeWJmLTB6M1dfVVJMRW84ajFZRUdpaFNRbnZLQmpOdVM1V2hrUU1aV19sV05ocFRRWTRHVkp0Z0xNU3pZTFhFQzBNTU5IZkE?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study of DZD9008 Versus Platinum-Based Doublet Chemotherapy in Local Advanced or Metastatic Non-small Cell Lung Cancer (WU-KONG28)",
     "source": "ClinicalTrials.gov · NCT05668988 · active not recruiting",
@@ -1759,13 +1766,6 @@
     "source": "HM Hospitales",
     "date": "2026-12-16T19:27:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSlowNDd2V3FwTmxZU24zaU9YSDVzQk00bFZkMURIUkwtTU5Ed05KUU5Ld0hUZUtmMEY4cUpQd2wxLWtZWDBxNGh2cjRQMDIzc1pjbDJoZEJjN3VEX0lZY1NZdmNyTk55cnY3X1NCSWE5dzhwYlR4eEQwdDZERl9wblZZd1pyazRHVHB2N3hCNmlJaE5MMDQ4NXRNX3pFWldPclk1cXpJZklObFNXT0tHWnRjVHVtMnF2dVp3OG1zUWkxQnc0c1VsMzc3eGtyWlp5em5icnVZYlhJeWxLY0ZEdWgzdw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Carmen Rubio Rodríguez mejor médico de Oncología Radioterápica en España",
-    "source": "El Mundo",
-    "date": "2026-12-16T01:20:47.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91Wl8yQWYwQkhJaXN4eWY0WnZNUkQ5ZFhuYVNmd2NvSHpxcUo0UlJyLWIxellkQUpvcGxhRnVzRkY4ZURoSlRoNDJuVEFGWDdnV0czUWg0SjV1eEZaTGI4UENiS3BtZ0FSdVdkRVpUajY2QzZ4Q0pSRHpVazU?oc=5"
    }
   ],
   "vithas": [
@@ -4091,17 +4091,17 @@
    },
    {
     "kind": "noticia",
+    "title": "La EMA elige a María Jesús Lamas como su próxima directora ejecutiva",
+    "source": "iSanidad",
+    "date": "2026-12-16T13:11:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHFsNTFXUWpOV052RXVGVGhZSXFWOFBRdUdYQjdNaVBWVUJwSnFRMjFuNkFCU3pZU0ExSU9fQkxsV1hwQVBUaTlTTjBSV1RwcGphZkxqcWpoWm5xVkxuN1VzWW1aVGJoV2t2dUVXZDNPUHRFNGpUOUdGZUxIUG15ajBqOUlXN0UwZ1lrdnBWd1FUcV9jd1EtSDRKMy1Ndw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El ISCIII y Farmaindustria exploran nuevas vías de colaboración para impulsar la medicina de precisión",
     "source": "IM Médico",
     "date": "2026-12-15T12:45:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWxybHYwTk1yQXdLbU5hYUZ2c0d5Vi04NzE3LUVyOFJwUnczeXk2M0loTGFRTENBVFpnRXREWGIxRkIwTEtyN0lVQVVtbEpEcXBHQ1JYcnNUMzdmbDdPd1hOM0RCOFlYQm9SVTZOYU9FUDFZdmdiYzMtOXlLNDhsbGhKZXFXVDlBNlNBQnpQc01BXzhlRlluNUJkaS0xSTNnR1l5ZzFwUllqNjV2VGVhU3d4WEs4UWRUN1RqQ3dBTnPSAbsBQVVfeXFMUHlORWhNZXF4cDFFVTZmTXdtd21GRGU2VWhnVE9oLThKZ3FEb0dYRjYyekNtT0JPbXJvZVhwU0NjaHVNTjFNb2Q2Wk5Vd1FfRnBmMWljbjBkM2VTQmFvLTNnZnZyUlBlVE5aRGVxZ0Y2eHV2eG9CSFBRcHV0RlN6c3JBVG16SWM2LV83MS1mLWJ0dGZzOVNwRlJvV0ptZTNpQ3dfbXNIYS1hUUZPVjduV0lMS3F2bkluN0JaOA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria analizan en una jornada los avances de la medicina de precisión en España",
-    "source": "Servimedia",
-    "date": "2026-12-15T12:12:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTnlNZjRQTlJDR25uV2t6RXoyMmlEazQ3YkFjOVkzOXJ3eWlMclVQZUVOR0Q5ajlMRDBaN0lxejFzc1YyX2lGNVlkSHY3LU9ndWhGcVY4OFZOWFNXYnlZTjIzZlBHb3N3bEdMTlBiMDBkYi1QT0tXODdnWXRuSHJWRXluWmJIdW1KYTVyeEhERzdvdlNEbUM0N3EyVVp4YVc1ZWZzX0g4a0gybVJNLXRnRUY5MkthRWNoZERNR3BRUQ?oc=5"
    }
   ],
   "ranm": [
@@ -4394,9 +4394,9 @@
    {
     "kind": "innovacion",
     "title": "El innovador radar infalible",
-    "source": "Diario de Valladolid",
-    "date": "2026-12-22T07:20:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUNhajItN0ViWVFJZDFYekFTSGhQTzJSMDJFMjBMcXZwWUdqMFdzeUpqUUVkZnVXc3VyVGdzUGhTaHVVdWlrUmtRYlU0MFkwTURXZEVLS2JLQkRTbWRCUHc2MlJmU25yeGNKMkExQ0VsZmlvNm9USGNUbHpFelFuTjVHa0t1ZGsxelVIQXVETldMTXpf0gGaAUFVX3lxTE83Z1NDNlo4YmVmRFhTNXdic0tvSWRnMVVwazYwd2FUQTlZOHBWY2Z5VVNrQ1dDVGFQZWI2SDB6NDZKVzJhSDNiMDV1LVctbS1Td3hYdS1PeDRvYnIyVER5dzg0Y0JUWThIOExrQWhadzBpVnFkUzdEeE44OUdFRkRwT3lFYkctM01MYTN6aDhiWGZXUmhGallmREE?oc=5"
+    "source": "Heraldo-Diario de Soria",
+    "date": "2026-12-22T19:25:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHJ3OHZFN0ZlUFBWck5USzF1S0dWQ2w1V2JYTVVIS21uWXdmakJIT1lXNl9DWTFwM3NvaDZMMkc1cEdLN0ZTNXVlU0FXN3V2b0lOWVZmbkl3RDJqVzFyNGpDenlJX1AzWEVuNmtaTXVQWW5FY3pTRk1NX2I1bDJJeHM5TDRNakluRXhQV2J6X3BQVld5aGJN0gGcAUFVX3lxTE91cTdmS0JIdGZ1RWhaaC1lLW1lbzh0TjdjaVdwZnM4Z2hLb3BuYnlTeVlremJXY2daY1lwUHhwNUNwR1BSSDNBczVGaElBUEt2QXphMHdTNjVUZXFuODlnQ0doLUl3TXZmUklGVV9Yam9ac0p5MHdKQ09vYVNfOHdLQUZ2OHpTSEtZQm8wb0M2aWNRdlk5NkZLTmNqaw?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5568,14 +5568,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Los bomberos de la Comunidad de Madrid sorprenden a los niños del Hospital Gregorio Marañón con regalos y un descenso en rápel",
-   "source": "Gaceta Médica",
-   "date": "2026-12-22T15:01:24.000Z",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXpOejJ0QkpVMkVweFh1c2xsdVI3bFJLTEpqekNlbGpLZzdJdkllYzZhMWN5aTVLY1l6eE9QSWMwZjBNSG9OSzAzM0MyMV9DRzNmanIzSTJnNDhlSzZHaVAwNjRBeEtWOHItVHRVTTlYSDJvQUZPSE1TVk1CbFF1SFFPOGpiRlFqRVNhZ0c3bjVWRk5DbzVSblotYWtZWi14VmlWcHUxdEdRWGNLZTZvRFZ5anVFZlU?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Las farmacias cierran dos años de conflicto con la firma de su nuevo convenio: \"Vigilaremos que se cumpla\"",
    "source": "Redacción Médica",
    "date": "2026-12-22T13:59:03.000Z",
@@ -5596,6 +5588,14 @@
    "source": "Gaceta Médica",
    "date": "2026-12-22T11:26:11.000Z",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tenpZNzhUN25rMmpBUVgweEF1WEpDbEV1OVh5SjJaVkllMHNOZ3NoTlBGLVdDaEhqcEVReEtHNkIxY0pqR3A0dE4xbkZmVXpKQVRXWkVoWVdqR0NMam8wcnRCZlRUTFRIODA0OE9iSQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La OMS actualiza sus recomendaciones sobre las vacunas frente a la COVID-19: sus conclusiones",
+   "source": "Gaceta Médica",
+   "date": "2026-12-22T11:03:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYThMemFlZHB6YTBOclpJT0NpQUZ4a2pId1lobm9nZmdfWkhiT3hWbHFjZDdHMWVzM0dsVGcycGFSR3VMS01POUJ3aWRjUTNfMGV1bGZoMEVlTjRuTmVSSHNtZmtIQ0E1RlVTUFJnczByWGI1TmFKb3lCN1YzbmtDUW9iZlk0UmU3Q0w3amhRaTRWWTQwcEtvRDVR?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -5656,18 +5656,18 @@
   },
   {
    "kind": "noticia",
+   "title": "Los médicos españoles especializados en Estados Unidos denuncian obstáculos para homologar sus títulos y ejercer en España",
+   "source": "iSanidad",
+   "date": "2026-12-21T19:57:17.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR3FWaHhQWnJQTGtMNmhLWDFfejFpdExmWkk3c2oySWwwVnEwdzVtOEFpeVE5cjFnZTB3Z3NENzBuTmpUWWR2NXdoQ2Y5TWRNbGdUUDZDWVVhODlmQ01zcWNwSFByU2Vva19NRWpHOWNMUW1EUXl6YjZyalNZMHVhdEVNU2NmSy1qVmM1ZGRjZHNhbkhnQkVZX0t4dnhTM1dBWnQ3emp2Wk1qdXlPMDFzcFFmZ0lkQktSZm00U1AzQjZtOG1YbUhHS2lB?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Así es la nueva Junta Directiva de Facme que lidera el cardiólogo Andrés Íñiguez",
    "source": "Redacción Médica",
    "date": "2026-12-21T17:28:49.000Z",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdlBfamxGeERRc0ZzV1d2U2p2YzUxeHp3MlhrUExwMWpYVExlQ0hzdWQ5OUowSnd3dnFnSncxcWVvYTB5VVo1a1A0M3EzbTU3cVQ0b2NvLVdpNC15MjB3SjdQS2ozTGJPQXA3dWNaSjJMRUpMZWxhLWpja3NNaW1NTmI5YlA3SEo3Y3pfNXlCcThLRVhqcUYzU1NNNnBYbDU4Tlh6M3RFMTFhR0lTTDhNckRmaEZSamNBaTdhTlpSMzdfdGwzY051OXBMV0xVN2pYeWhsajVxSVdDUFNrTDA3Rkdqc3RROUFKemtYNzM4SdIB9AFBVV95cUxOcXJzQkNhTzhqbjNwSWQ0ZkdVaDc4Q1RuRU9kZEt5Yzhuc28zQWlOcDdKdVRXUXk2STluTlBmSHYxa3BfcmtOOVFFZmRBNXhvS09sSjRJVVI2MmQ2NGpZTnk0V2cwWTU4bGgzVHhhRHNsQ0RpM0FQZ0hZLS1LbnFKSndteXRtSWYwM2JUU2FQNlNuZ01OTEJxT0FCeGtYZHRKWmt5WFB1ZlRRWFk4Z1pua0VOVXVNbkxIajU4VzdVVnpNUU82TS1sRUl3elFLb3FVZVJRLWYxWXVXZjJ5Y3hTTy1CUGQ2cm9XMGFQMDkwVXBfV3lB?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Cataluña da un paso más para regular por ley la sanidad concertada",
-   "source": "Redacción Médica",
-   "date": "2026-12-21T17:19:58.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORFlrLUM2QUdyWVZPZndmMk4wbnlTbHUzWkFKdGhkQjhxdkdpOEpGSjdIVGtDMTdYaWkxZHRSQmI3UXRVeDFBb2pvaTljR3lZUVRTTFBGUE1WLWd6bGpraWQybGV2YXZTUXZ6VlowMExBaXE3Q2xhWDhGcmg2YnZTVnlxS1NjZ2lJcDlrWmlaRjFqbk9PY2RYOE9VQ1dwaVVheGhIMUswVGUxWkp2UUxyTlhiYTc2U1VKMURTNFkyNjFfN1JTTXRGMEpUZ2RWTjFtQ0hmWDBvejBJUdIB3wFBVV95cUxPel84UFdVVTF1N0Jxbk9rbFFLc09OdmFkdUlNeTZCclEwUk5nZ19IQXprYjlxVHVNVDRYNTY4V0NhRkFKYkljM0ZpenAwa0hheGY3X2RWd0d1Y1Q2eWFaanUyQkc4bENQSnozV1Vyb1pLZmVPU05zWkVPTTBIaXZxZWRGS2Y1cG14WFVyQVpucWMxeENyT1dOVW9yM3hYRmhEd3pQM00ydUc5MGstYkRCeXFHdGhrektFMGwyamtjMGNsVGYzRjU1LXJzTkNCbjBob0J4Mlo5UG9XbmNvTXlZ?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5677,6 +5677,14 @@
    "date": "2026-12-21T17:16:05.000Z",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS08wa1pCZGgzTHpfaGJuTVZSeDljcGdhOFRvN2dLYl9Ya2NQMW9CdTQyUEswSWY1NTlqMklWVjdtT3d1TkVTd2NoN1B4Wmpscnd6aU91dFctZGRrNUtPRHFnZ2RHVkszMlh2dllxSWh1d1Bqa3p3cnRBVm5iemktSjlnWnZ2SjhmVTBkS0htNjRWM05pX3kwbWpESVgxekJjVUticnZWLWx6enZibDlhZGRaSQ?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Mercadona iguala el sueldo de Enfermería en la sanidad pública al subir un 6,5% más IPC los salarios",
+   "source": "Redacción Médica",
+   "date": "2026-12-21T16:43:41.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSWx1R3ptRTdhcl9GdnJGd2hRbDFPd0k2eVdsWm5jOVBDTmZ1Ty1SN19oblN3LTBldHEzUlJ6WG9GMzNTbFNILURENWUzTGh1WlZSVzF4MVh5STF2UW42YmhxYWVNeFo5YkFOWnA1Y3BXcThHbTF5WGRPUW1HaEh1cGlva2lTV00yQ1hFVHNrSjFQWnhpaDAxOGxrd0dfbDB6cE9HdU1LMTJXZ0I4YUVjRDdweGx3Qk5obGQybXV3eHd2d1A4ajM0MTZ3WF9TT2YtVDF3M25DS2Y3NjFSb3piaDFOcTVTMEgzMFBBd0NfTDVuRGNYUTZoN1BB0gH_AUFVX3lxTE1UdFFhYUFxV21rZE8wT1BrX3dsRHNDd09pdGtDNjlwX2NBc19kUEVlRWFPY2g5WlAwUzNYcTdFSm1LNWo3RDNtcnhHcjNtTFNiRC03N0tRMFpGbVhiU1dJZ0lVLVJycG5ySnllY2tHWmN0am9OTF9EVTk2ZExUMGNqYUxLUWhZbnhST1ZQYkpUUnJQcEtnbHoxM0I0b0NHdHpqQ3BXSWJOWWtYWlZhWGJhc1AxcGI5NDNvVzFCQWlaTlF6bUR1REpET0QwMU56Z1BXNjNKb3I0TUtkUElmb0Y5ZkswQVVHdDVnZm50ZHFSN2Q1Q3JCTkxES2VGandYcw?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5748,14 +5756,6 @@
    "source": "iSanidad",
    "date": "2026-12-21T03:44:51.000Z",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalhFWWlVcmRLSzBPbXM4MzlDSEpaN0E3bXluNWxER3oyb0hQY2ZIUURLQ3NmLVkyd2xkOVdSdjZRbkVpVUotSEh1NUVYR3JGR2tMQk95bldGYTJDSFpmSzhsTG15emc1WWpYYTdSRkFVVllBRW1xamIxYWQ3R1JiWGRmbnBoSEstc1hmWmp0Z19ockVGQjJYUnRFQlB2UXJk?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sueldo de los sanitarios en Madrid: lo que cambia en 2027",
-   "source": "iSanidad",
-   "date": "2026-12-21T03:34:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMXJTTll6Mk1EaWlkNTRLSjdPemY4dFZPRHNnMWZ1bUhKTmlEQmNOUEFhdFNmbW9ZU1VnVloteGJUUk1lZVJXbjhvZ184eWtqSmdBVEt3elZrdUNaclF1aVluaW1BWUFGc1dsY3ZYYWp3Z3NqVXF0VHp1QU5EdExkckltWTNTTTVmMTQ5ekctNm5Cbm5sU2FJaHotLU1rckh3QjZMZmVsZVdoVmdUVGhReVlfOVFpbTVYZ1JDbHB2TG5McFBESmRz?oc=5",
    "outlet": "iSanidad"
   }
  ]
