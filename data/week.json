@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:55:35.430Z",
+ "generated": "2026-12-22T20:44:35.737Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -247,6 +247,13 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXpOejJ0QkpVMkVweFh1c2xsdVI3bFJLTEpqekNlbGpLZzdJdkllYzZhMWN5aTVLY1l6eE9QSWMwZjBNSG9OSzAzM0MyMV9DRzNmanIzSTJnNDhlSzZHaVAwNjRBeEtWOHItVHRVTTlYSDJvQUZPSE1TVk1CbFF1SFFPOGpiRlFqRVNhZ0c3bjVWRk5DbzVSblotYWtZWi14VmlWcHUxdEdRWGNLZTZvRFZ5anVFZlU?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Los bomberos sorprenden a los niños del Hospital Gregorio Marañón con regalos y un descenso en rápel",
+    "source": "Gacetín Madrid",
+    "date": "2026-12-22T13:53:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnVqQ2VnNzdPSlhwQ0hNc0g3MmVjMkVHaE9pc1lhOFNDRlUtMFFXeXdBX1JDRXVmdFRfd1U0X3c4XzJ4QXVnVnkxRURxRmZZOE1VcXdldENKRG9pTDdhRmpwRHBwWkZpSV92ZGtqUmE3OElmZmdCc3V2bnkxUW1ON04xdkdBRFdOUnBxdzVUOXJJSVVXU3RZ?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "VE303 for Prevention of Recurrent Clostridioides Difficile Infection",
     "source": "ClinicalTrials.gov · NCT06237452 · recruiting",
@@ -336,13 +343,6 @@
     "source": "La Razón",
     "date": "2026-12-18T08:11:26.000Z",
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS3R2YlMtUnBmeTZfLUN5endLNk9YR2tlNHZ5cm9Ra213bDZ3THNVY1B4YlJVeDhkaFRBQVdQcWFPVDRVV2FUbGtNYVhtLXpvT0F0ZWpMRlpDdFZraUVHN2RyMjVHdHVMbDRYUmxmZGtoQlZXQzVZX1NzbE83YmRJQ2ZyY1NfTXQ2eFBBWVJtZEZ3dkJYQ1E2dTZ0LUk3Y3Vxcy1SNU1Vd0IwNHhNZndiYU1NQU4wQkFfLXBaZVpWTk1yWUhTX0cyczhxaWdDQ0tpcFJiT1Jqc2RFQmJPZjZOa2x1NU9MYVEwd08yOXROcHNKMkRoOUdGYkU1QUjSAZACQVVfeXFMUGc1cGtpWEpKckl6LXgybTR2V21oQU4xdG9sMTkxTjJ1aVlYbU9IblQtYlJHV2xZbFZzbFFySkRlMWhCWVFBLUs1SU16ZTMwUFJ1QUhEakEzeWtkTkprRkd2ZHFaSm5GRm1JbmsydEdjYWczbXRwRTFqMmRaNjB2Z0VMWFYzLUZKRW0wQS1QWGZPR0t4bkt1b3hZR3dQWjV4OHRTSUhqVlR4OUxES1BrS1p2ZE44YUFrajNwdDJ0VVBnMDNDeHAxUDZNallLS1JnX0JyU1Z6b216c0F2eVpsYW81OE9wY0h5OXUwUnQwdzZ3Unh3YV9UUElYakd1UjZoSEJBeWlkUVlrdGtNNVJHMWI?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A First-in-Human Study of MEN2501 in Participants With Platinum-Resistant Ovarian Cancer",
-    "source": "ClinicalTrials.gov · NCT07226427 · recruiting",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT07226427"
    }
   ],
   "rycajal": [
@@ -2854,6 +2854,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "PharmaMar pone un marcha un proyecto basado en IA para analizar datos clínicos de pacientes con once tipos de tumores",
+    "source": "El Globalfarma",
+    "date": "2026-12-17T16:59:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm04aVNVWkMxOTVyUTgwUmt5X2dhc094cnR2V2Z5am52TGJuTXdUZFhSWHFGanFyNHFpaE5Fb1BGT19XcklUSWVzNVJRTmJZc2lWWXNTUVV3RkVBcnFHWFo5aENGSVVDejJZdkx5U1E3VnhzWTR6bFdPdkRWU1BrU0J1RUU1MXNVUDVFODF4NWRzbGJsVVRCUG0weHdJVGYwOXUzbHh3aUFHdnhNNFc1aA?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "PharmaMar emplea UNIQO, una IA para predecir la progresión tumoral, optimizar los ensayos clínicos y apoyar la toma de decisiones",
     "source": "The Objective",
     "date": "2026-12-17T16:34:56.000Z",
@@ -2886,13 +2893,6 @@
     "source": "Gaceta Médica",
     "date": "2026-12-17T15:33:13.000Z",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObE9PSUxFckR2SFJtSWpDUEZQMWF3bGZWREZ2MWJvTFR6Vk02bk9DR21pOUJvREg1TmYyV2tiMlBsRGNFbllmMl94ZXRJbXVINlZWZFpsRWpibTdaUU1fOVp0aTJMZktkanRIa3h0RDZOMGZZLU1BYjg2WjNxNHpxU3pUb1loLXFYUW41aG9VdHpLRE5sekFRQ3Z0MWJzQkFmR2tFcEJfYjRYdkxvVHdRYXR6OG9ZcFlPNzJCWmpEbjIwaHBrVG9QQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Globant Bets on AI Agents and Outcome-Based Pricing to Transform Services",
-    "source": "TradingView",
-    "date": "2026-12-16T15:12:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTdreF9QTmZ6d1hLam5JS3p4a20xRnAtWmVDQkZDSGl0ZmNuS012VFdBMUxpd05JT3otU1drcFpmV0plVUVybVhULWRidGFhazhtN2xSbi13TG9mOXFsbGhzcUsyaUpUemlPTmhaZElOZTZIT2dlZjJINzR1TDBjOUx3RDZPNjgyM09aNFVzell2dEZuenlmQ3dxU3ZMN0d0TzVlSnZMc0tWZ2V4Z1Fsc1h1aW1iQjg5ZTBqS21QaENkeG91em1GOHRKc25TZw?oc=5"
    }
   ],
   "astellas": [
@@ -4894,7 +4894,7 @@
     "title": "Una investigación que arranca en Madrid y acaba en Guatemala: el crimen de Kevin apunta a su mejor amigo",
     "source": "EL PAÍS",
     "date": "2026-12-21T04:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMm4yTTEyYlRlRTZ1YngwWGMtT013UnY0M3ozY0lRa1VZMVhVRnJZdUJKRDMwQWszV1VmRDljTHFkMzFEbDJHd24zV1RDY3FtWTVhXzhOWGpUQ3RsTC1Vb2dKbXBnaVFESGlBZ3ZsUzEwTzE2b1B3ZjRXZ0FJLXkzZGZ6UW1iVVZ0bUNhdy14alJVa3FuVUVxVEpVakVhMEROOTJ1a29QX1RvZXVwNTVqdEh2V2FIMXRpRHA1aGs5NVh2UHJDTGZIcUNvOEw5a2s4N1lyV3k2RnNCSWx5dnBSQlM2TG5adFHSAfsBQVVfeXFMTXpPQTh1bTJJRkdzaFFURmhfQVpWYjdOcFZiOW4zSW1sRFJYSWJYRWVyUTlzOW44SG5fTkM0ZUxRVHBGbG9JTDlFV3RPSzA5emlBUldiNFlLdlRYZDA5Q0ZGS3pyNFY3S1hJQ3lZYlJ3akRiWm9TSl9TWER4aFlZUEtuN1lUNXVVUWVWVTJJZkIwaG9rUVp4TV80SU5QNDdQTXRwb2ZIUUNJRnBDMGdBTlNmWEI4MUdQUWFfTHBRb1o5OEpZWUZaSHZSNko0Z3R4Y0ZPazUtMFJsRlpxZGwxLVJpWjdqZEFmaE5TUGNSTDlabTRoMUY4dVFyYnc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMm4yTTEyYlRlRTZ1YngwWGMtT013UnY0M3ozY0lRa1VZMVhVRnJZdUJKRDMwQWszV1VmRDljTHFkMzFEbDJHd24zV1RDY3FtWTVhXzhOWGpUQ3RsTC1Vb2dKbXBnaVFESGlBZ3ZsUzEwTzE2b1B3ZjRXZ0FJLXkzZGZ6UW1iVVZ0bUNhdy14alJVa3FuVUVxVEpVakVhMEROOTJ1a29QX1RvZXVwNTVqdEh2V2FIMXRpRHA1aGs5NVh2UHJDTGZIcUNvOEw5a2s4N1lyV3k2RnNCSWx5dnBSQlM2TG5adFE?oc=5"
    },
    {
     "kind": "noticia",
@@ -5077,6 +5077,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "El Servicio Catalán de Salud investiga la extirpación de pechos, ovarios y trompas a una mujer de Reus",
+    "source": "ABC",
+    "date": "2026-12-22T19:46:04.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHE5WExLNW5FRGEwczBmcmZEcjlqcTZITS02X2tzOHlKZndYUHlTblNlQkhuNFZjNUZlX2wxMEN1aWE5OW5COGgzN05DV2FiUnl3OEhNa21SbWM1SFR0NXg1U1lWUTNsNExkdkdPSXBBUUdSeWNIekxWc1lhcHlSandBTWIwdC1IV0hLbTk2OGpSaGpDMVFueUs4V19taVVtQlZ4UU03RFlqQklQOHRTdDlsSUJ5OVR0T0HSAb8BQVVfeXFMUFRTUjZ5cEZ0U2ZVTTZacWxTTGVzZU9VWU5Jb3p1UXptRXdkR2Zrb0txR0NEbmVoRFJNaWpLenNIeTBaUjNnQnNTbGxZWTNyN1pCWXlhOUNsNUs5bVN1RFFlakcxTEFlQVNHU2ppT25FeTVtdEo5ZUdZc3lYWHNncjdqR3dnc3FkTnVhTDYxdlNTZU1rYXZFVmNnbW5jRzdxemsyOXVtNjFsdW1iZkJma25aZ2t4ZXcxeDYwa1c1OEU?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Pepe Mel abandona el hospital y vuelve a su casa",
     "source": "ABC",
     "date": "2026-12-22T18:30:13.000Z",
@@ -5179,16 +5186,16 @@
     "source": "ABC",
     "date": "2026-12-21T12:27:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLcHc0cl9ZQmRSU2V2ZjVTZEp3bTltM1c3VUZYN21UdFlFMHZ0MnIzVjI5cncyQkJrTkFLWTVDTWlXNlZUR3NySFR3M3hiNU54OEdRX0VrMmphaDNLS0E?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 987",
-    "source": "ABC",
-    "date": "2026-12-21T11:42:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ySUxub1R1MG5xdDF1eHRzcEViYWktcmhpMnNOS3hVb2xpTnJMYS1hbjFXU0o3d1ZrLW5WdUFzTG1ZX1NWQWJTSWxYUzNMNDRkUHBNWFZjVE56S3laREE?oc=5"
    }
   ],
   "rtve": [
+   {
+    "kind": "noticia",
+    "title": "Sukha",
+    "source": "RTVE.es",
+    "date": "2026-12-22T18:50:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZk5xVk9hd0p2YW96YjJ5cGdjeW5Ea2lBWTdIbGxNTUVCaXM0Rll1dzhyRk14ejhTOEdaZmdTaU5XNHA0a2hhZXgyMmxiSnNPcWRCUDhybXpzWExMQU5BSjc5SlNwWGNCT2F0LU9HanJUWDJvTnVfTWdORVNDeXlXY1kyLTNCRVlJcjZFZkQ5LUt5NTVFWTdkWVFRYw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "¿Sanidad universal o turismo sanitario?: explicamos a qué asistencia tienen derecho los extranjeros en España",
@@ -5293,13 +5300,6 @@
     "source": "RTVE.es",
     "date": "2026-12-17T23:05:54.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZDl3TmlGVVp3ZjJINGlYOXNVMUpjZjJjVXBNbzROV0hyX0JZTnIwZG4zVjI3ZERwSFFxdGwwbU9JalJzUHVyMFRoY2x3MndfWVlya2FOaUZpU0lTOG1rT0VaeEphQmpuVE1HUDJsMW8yRTFvcUNxTmhxUWcxYXZreTBFNXJkazF4X28tWFFtejZ0dE5HMWFLLXV0bi1HSFVkNzBjb1o4bHpGcWQ2aHJ5YV9ZN2s1eHpVMXVsT1VBN04?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Crisis de salud mental en Cuba: la asistencia psiquiátrica se ha derrumbado en los últimos años",
-    "source": "RTVE.es",
-    "date": "2026-12-17T23:01:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUE9kdkR0T0diZFlycUt0LWpNd2Q1YWU5MWg4aF9MOGZZVEw3UUZlblF4aW5qb00wRHAyNkNCbC1YU1JJek5NQV9TMUJheEx5TmplX1ZsQS1OZ0sxXzVvSjYtZzRDTExJdEJWSU9nUl84c21YcXB0X3Y0UmJ3ZjR6eFhQZ2RLaHBUb1R3TnFzZk42eTUyTDhtZENhMW9Na1Q3MGx6YkQtV3NnMnBRWnZ2SnFIdDN0dGR2Um9pZ3pfWmFJZ0xvZXJVTTBn?oc=5"
    }
   ],
   "efe": [
