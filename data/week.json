@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-22T22:22:09.375Z",
+ "generated": "2026-12-22T23:10:49.896Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "noticia",
+    "title": "Julieta, la bebé trasplantada con los pulmones más pequeños del mundo, sale del hospital La Paz",
+    "source": "Telemadrid",
+    "date": "2026-12-22T20:35:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEZVU255NEdTRVczdVN3ZVJUQTc4dUtsbG1Ya0kwcHBZOFZlSi11VnE3ZXhKQ2RjcDhCaWFReWpDYnE2ZkZ1UzNyM0pucnFndl9TNlhSMExMUHpjazV3NzJiRTBlUTc1eWZnVWdheVByWWVxTVJDWUczbXIyZWVJTlVRSXRZLVRjdnYzMUxyd01ndGhwTzNMNFJFZ0lHY1BLNmfSAacBQVVfeXFMUGFkeGRlRkZOU1FFVzY5TUNnU0g4eUlKVHJhc2ZQczZNUXhFX2tlS3h6ZVFmWU85MVdUelN4anVKdklFN0VidWlCZVhPZ2JUdFVCTXBDM2xnNDM4Zk0xMnBGVnRNMFpjeWxGQ3NKZ0JlQ2NwMXpEbXByV3p5WUdJbnVQU3hVX1BuVkMzbjVDM2kwNEZzYVRJajhsVlpxTExqZ1plWUxDTlU?oc=5"
+   },
    {
     "kind": "ensayo",
     "title": "A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer",
@@ -108,13 +115,6 @@
     "source": "Support Care Cancer",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1007/s00520-026-11594-x"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study of Trastuzumab Deruxtecan, Pembrolizumab, and Platinum-based Chemotherapy in First-line HER2 Overexpressing Non-small Cell Lung Cancer",
-    "source": "ClinicalTrials.gov · NCT06899126 · recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT06899126"
    }
   ],
   "doce": [
@@ -1269,10 +1269,10 @@
   "ninojesus": [
    {
     "kind": "noticia",
-    "title": "El Hospital Niño Jesús de la Comunidad de Madrid alcanza 100 servicios en su Unidad de Hospitalización Oncohematológica en Domicilio",
-    "source": "Gaceta Médica",
-    "date": "2026-12-22T10:02:37.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONzhMMXl2dGRxOG5qamtMbjhHa3UxLU8yZ3BhUVAxbG4wQWpzc3JnSE9TTWxfTWk1Tmc1UFhEdWt0WmJLRktGdWVFdUtGMVpZSGJicEw5WktuZldfazAtX2UySlg2b3ZmNm42cDl6RE50ZTcyR0h5XzRSY2U2SUQ2Q29IaFRoWUU1elVna0JnTnVWYXNlT1pXOTc3VmRWckZEZGpBMFFzSVBhU05uRl9INVA3MllENk1Lei1SZ1JJZGlUd3ly?oc=5"
+    "title": "El Hospital Niño Jesús hace balance de su unidad de hospitalización a domicilio: \"El mejor sitio para que un niño se recupere es su entorno\" - Entrevistas de La Brújula - La Brújula",
+    "source": "Onda Cero",
+    "date": "2026-12-22T20:18:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQWWs2ZDVCS08tTVRtZmItb3phTHIzdlNjQlRlZlNlSWo2U0FCdkFtTmg4T0s4czNQck1ueGVOM09YNVl0Nm5YSlYwWnZCNFRQUHFNYjNXVFBXUldKNXJqdl9TZ1gxRE81X3VXUTktaXhHeDdzc3VWZGIwU2x3S3RHWnJCZWt0T0Nnb1poaXdpanZDamg5M0tOdndySU1FYXdJOHRZRWdjMUNHanZaUk1jaEpyMEp2STB5dFlqOGk1VlpfLXhUNDVic1lJOGduSFlJcUFVYjJDUXd4emJXbUtiZVdCWG5GY2FCMzgwLUwzaklJcmM5WFpaYXZka0lxMnptaGxHRDBSVklWM2lzVGJFY1JWLXFQMGVaN3Zta29FY2l6c1hia0dUaTJDSHpNVVcwQTlLZmVKYTRTUQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -1315,6 +1315,13 @@
     "source": "Telemadrid",
     "date": "2026-12-21T11:37:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG50ekQ3UVFyX2RIWDhMZ0JoWjdpVnNwM3M4bmVJaVZMYkRNa0R0M0padC02U1VieHpXZXE3YlktelNUeGlJNGxIMzU5XzVqb3VRZEQ5ZGhuMGp3UUUweVpUbDhLMnV1ODZEWGV1NGNWb1Q1V0VvNjdlOTNjdEJ2VFdQVG9tNnhCN2dnZzdZYTFLRWRUVFhfSTcwQU0tWWFIc1HSAacBQVVfeXFMUER0bTRsYXRhY2tYeFZCXzh0bHdIQkdIQ2hfNmNLanFoeDZCWG9wNTJXUkh2U1I3cEJOVkhTNWp6dHhnaEg1T1FCWTlpSE1qSG44bTFYeTcxZUROcFVFbHVtU1g2NDJLcHpiOTBWWlNwZ3lYUlZUVG5WQ2I5Y0ZnaHpDSWZ0TS1oNTBHaUlPQUFxZmkwUk1odF96UGYzZTk4bENpb3FjNGs?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Niño Jesús de la Comunidad de Madrid alcanza 100 servicios en su Unidad de Hospitalización Oncohematológica en Domicilio",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-21T08:48:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNlRRVXRmQnAzRmJDdmJTTGJFUUc2WHVldXJVdFQ4UlVBUHNOeHVhTDFfc0NCaFdLallCbnJLbjhQTWZOUmpqbVExUlN1VkZ5SVVTdjZOVEdpYktPZVVRSFdsd2ZtZmw2QlpGR3BKa29MVXVNdWhldzNVMmRUb2IzdWRxWDBIc0NsZWg0WVVPRWRubzdrWXFtR1FWaEo2NFB1QmlpNjdFZVBTQjdTa3QyUDNqWFBlamhvZTByUlhteGVVM2RIUDVfVEZyaUZJeVVzWGRyNzUzSFlpMUdNQ0RnaFYwU1BiY1NDLUZzT1NUR1RXUQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -1371,13 +1378,6 @@
     "source": "La Nueva España",
     "date": "2026-12-20T03:00:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2VwQk1yNldGZjR1X0g5Z1drdzllLWFmZVY0Tm92N29lZkFhazRrcjBqZHg4RTBCZ2JtTDktN2tjNzdkaUQ2ZmI4TmRIb3ktS0xxQ1RzX240Rk9lUEJvaHU1SGMzQkRwd2dPdHFZdXd1WkRweWE3eUlzbE5kTjg2ZXdKMThJbWUxVnNhVXM3a1nSAZYBQVVfeXFMUFNiYWRab1M5OUpqYWREbHp5WVVWbmxzNmF6enBacjNqMGlHeUhxRzh0U1R5aVJCeER4SXdpMnRnUmtUMFBJVHpPWGxJcEl4Rk1DRWk2OVB1Qm9tSDVueDJ0bng1MXZDMUNYb21JY2xhcnpxcXNZSEs3QnJwMEJfbl9SaV9zVUNHRnU5bHBZVkx1b2NyYWR3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "#Resumen || Presidenta Delcy Rodríguez lideró despliegue de salud en Caracas y otros estados desde el Hospital Pérez Carreño",
-    "source": "Instagram",
-    "date": "2026-12-19T17:01:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UaEJvQVp1bTMtamFiMzEyZERHN0tIdWJHOUNOTXVQUkUzTkFVOXdPZnJUTXBxZEJ2R0Y1SnItTTZkRHhyMUxVOVhBWnNEUHVIZ1dUMFZB?oc=5"
    }
   ],
   "alcorcon": [
@@ -5527,6 +5527,14 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "noticia",
+   "title": "Pané: \"El sistema sanitario catalán es un modelo de referencia más allá de nuestras fronteras\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-22T19:36:07.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZE80Y2dFWUNGNFNweFg0a1UwYld2RTgzWGJaWHZGV0FLaWtTRTdHNVdsaFFzWVRQcmdOcUtMNTlDZngyZ2MweTB5eDVock9yYlNaZlhHRGFEOGgzbFRTd2ZhVXpsaE1NTWlaZXdZV3R5MzhfNEdRMmdTUnUxNjJDczBiZmJSX0pSaVNMOVYxRHRfZndTTFJ0WjBYOEE5Qng2QlJOTm9kWE5FVnJnWEFmQm9Rcy1vRUZfVy12S1pabkQ0OHdCM0hVMGg3UWR5SHV1VFlsOC1POFdXeFNjX2NxTE81bWNsZy1raWJ0Qml1RG5JbVFNeGtz0gH8AUFVX3lxTFBXVkE2TEh5Uzd0aG1HOE8yalFHME5jdUFVRlp4ZzhRSmJFbl9RVzR2VnBiLXJydTVSY3FfMmlXcE53N3dxZnVCUWM0THdLU0t3NUU3YXY1THBWeFRDN0lGdDNRTEFaYzFtd18yamxScjRRdTA1R3RtZl8yclFJb3JMR01xSkNhdm02UU9GVmFaam5kWUh3cXN1dTJXb3I5ZUFzQmJ4azFPWHFSQ2o4SW0xUVQ0SUhHdWdZalVwUk5uSkRZRF9pMUM2NjFLUzVac01YU19JSzBBNjlnZ1AxM2ZkRG5pamt6SDNvcklyMU5KQktBUzQ1VmxkSFFIMQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "El IIS La Fe aprueba un presupuesto de 44,46 millones de euros para 2027 y un nuevo Plan Estratégico para impulsar la investigación biomédica",
    "source": "Gaceta Médica",
@@ -5556,6 +5564,14 @@
    "source": "Redacción Médica",
    "date": "2026-12-22T15:09:30.000Z",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZFRYN1ExYU1fZXljM2sxWTBTdU9aVU5KM1FBd0JVMmxJeFl0N0hNLWRmVnRyZ1MxNERYU1FrcVFjUHBRRU51MHo0WHJMMl9vbkdLSWpZYjZQTENENnF6SFlsX1Zyb0J2Qm5BajM2TElpbWhwd1pQLXMyODI2Y3Q4TDZUZTBoTDFmaTNCRVRRcFJnMmlhVVVHX2lSNlZCT2t1MV9ZT21LOW80eVJfRkZpMmNPbzl1VHJhLU96ZjJnWmRtWUZzcGNjRU5aWF9Ta2FhZVRRay1zMmszVzZvYVFMa1hieVQtamFtSEozM2Y5ZDJJcW_SAfgBQVVfeXFMTzlLZkZYLV9URWZQSS0yWldBeUdpNlVvZXlVUlVjQVNvckZUOXBtVGdhUUt4S194RjVEZ2FHM1lwRHpkU1hRUFdnRl92ZGdoZkxzYnRpMXE1UmtKZnpzMkM4bFRRWHFJakZqYnpWdG45NGJ0NkUtMUhvWk9kNlFVR3F6N21ndHlYbXktbWNTMk50TlZFSThhYk0taExreEFrRHNFXzYxNHRueE0zQXBGVVkwNVUyUHUzSm80NTVJU2s4NjJxU1lVZXQwNzhGYjVTSDlWUmdtYlpLd3U5aXBXQmRsNVc5b1p0aGQ4WVB3eEtBUjRYeEtadno?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Marina Varela Durán, secretaria general de SEDAR, nueva vicepresidenta de FACME",
+   "source": "Redacción Médica",
+   "date": "2026-12-22T14:42:41.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGlDbUhfeWJWVVZGWThtYkRiTkNadFk3cFN0ZzNBSElsVWZ0dmpHTjk5cXZZQWgxNjVXeHZwcENGY1R4SnozNmxaTXdzOHFVSklXY1J1QXdzU0FZb3dueGdBLTlSYXM0b2ZBdV9RTGRQeTBEaE8zVElpX3VpcjljLUotLWw4dVFzbWEyQ09ZYkdQTklLdjBheHA2LTZEZGpldVk5cGtnN3NsNG9Uek9Ec3htelJzbGh5WGY3ajZfYkduRDRXX2hlUGtMdzZGeUQ3OXRZUzZXV1JueUJUSEpGbjd0QVJCb0HSAewBQVVfeXFMTnhBS0lvai03NWtqam9YVktyeURCaUExN2NteWZrZmd1VnFSREFHUm5NWGRjY0RtdUZrNWVBMnVwVTFMNTJhVXF3Tmk5YzJFN2pjWnV1eVJCb19ONXNvaVhpUjk0VUw3UnV6dkZmYXBzaUt1WlZUZDZydnc0aGM5VDc5RnU2YTh4blUxY3pHNGo2dUhpWTZtUGpvejQ2U1B4ZzlacHJaZy1Jd1hhMHpuVkZoUTB6RDRfMVc2ckVVelN5Q2dRU3RGTGttUmg0R1hlcW9tVGI1ZjZjX0RudlU2VVJsbGtrUXJLSG5aNUk?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -5661,22 +5677,6 @@
    "date": "2026-12-21T19:57:18.000Z",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hQVdkdTlGS0pGVlJ6OEJqTXNhUXhxVWNJMEdKZzNTZ3E4MjBYd3pqaWlYN2V3bzlhQkpHdWtFVTFSSXN2RlBRbHpLY0lFRW5EZEVfbURUUFAyT0JCeUlUdmhqMm5vNWpCbk9HTGtFb3pFWUlSUmFj?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Así es la nueva Junta Directiva de Facme que lidera el cardiólogo Andrés Íñiguez",
-   "source": "Redacción Médica",
-   "date": "2026-12-21T17:28:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdlBfamxGeERRc0ZzV1d2U2p2YzUxeHp3MlhrUExwMWpYVExlQ0hzdWQ5OUowSnd3dnFnSncxcWVvYTB5VVo1a1A0M3EzbTU3cVQ0b2NvLVdpNC15MjB3SjdQS2ozTGJPQXA3dWNaSjJMRUpMZWxhLWpja3NNaW1NTmI5YlA3SEo3Y3pfNXlCcThLRVhqcUYzU1NNNnBYbDU4Tlh6M3RFMTFhR0lTTDhNckRmaEZSamNBaTdhTlpSMzdfdGwzY051OXBMV0xVN2pYeWhsajVxSVdDUFNrTDA3Rkdqc3RROUFKemtYNzM4SdIB9AFBVV95cUxOcXJzQkNhTzhqbjNwSWQ0ZkdVaDc4Q1RuRU9kZEt5Yzhuc28zQWlOcDdKdVRXUXk2STluTlBmSHYxa3BfcmtOOVFFZmRBNXhvS09sSjRJVVI2MmQ2NGpZTnk0V2cwWTU4bGgzVHhhRHNsQ0RpM0FQZ0hZLS1LbnFKSndteXRtSWYwM2JUU2FQNlNuZ01OTEJxT0FCeGtYZHRKWmt5WFB1ZlRRWFk4Z1pua0VOVXVNbkxIajU4VzdVVnpNUU82TS1sRUl3elFLb3FVZVJRLWYxWXVXZjJ5Y3hTTy1CUGQ2cm9XMGFQMDkwVXBfV3lB?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Cataluña da un paso más para regular por ley la sanidad concertada",
-   "source": "Redacción Médica",
-   "date": "2026-12-21T17:19:58.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORFlrLUM2QUdyWVZPZndmMk4wbnlTbHUzWkFKdGhkQjhxdkdpOEpGSjdIVGtDMTdYaWkxZHRSQmI3UXRVeDFBb2pvaTljR3lZUVRTTFBGUE1WLWd6bGpraWQybGV2YXZTUXZ6VlowMExBaXE3Q2xhWDhGcmg2YnZTVnlxS1NjZ2lJcDlrWmlaRjFqbk9PY2RYOE9VQ1dwaVVheGhIMUswVGUxWkp2UUxyTlhiYTc2U1VKMURTNFkyNjFfN1JTTXRGMEpUZ2RWTjFtQ0hmWDBvejBJUdIB3wFBVV95cUxPel84UFdVVTF1N0Jxbk9rbFFLc09OdmFkdUlNeTZCclEwUk5nZ19IQXprYjlxVHVNVDRYNTY4V0NhRkFKYkljM0ZpenAwa0hheGY3X2RWd0d1Y1Q2eWFaanUyQkc4bENQSnozV1Vyb1pLZmVPU05zWkVPTTBIaXZxZWRGS2Y1cG14WFVyQVpucWMxeENyT1dOVW9yM3hYRmhEd3pQM00ydUc5MGstYkRCeXFHdGhrektFMGwyamtjMGNsVGYzRjU1LXJzTkNCbjBob0J4Mlo5UG9XbmNvTXlZ?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
