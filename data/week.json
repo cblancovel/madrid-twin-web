@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:33:34.860Z",
+ "generated": "2026-12-22T13:01:20.336Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -262,6 +262,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Urgencias del Gregorio Marañón, en situación insostenible",
+    "source": "Madrid Actual",
+    "date": "2026-12-18T14:55:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSzl4YnA0cXBjS0RkSENIZGhzVEQ2OXpPM1RCRVVqZkZhZEhiQmNnVU4tcmJqRi1CUlpjcHhmalRtMHExZlNCMjFQMmI5YmZwcmQzMW9NMVEzcEZTTHJjTWZsQk5hMFFhTHlwaXlhU01mTUNLNVFwR05pS05USnFmaEZfTVdRRGtKM0RMM0NPVGpwZ2pCaWh1WDg4b0VJSDY5d29NejFUNWd3U2g2Q2ozNTNRVUd4R09naFRMRU5QTVFpYUJXNEpSLUR1dlVQTGM?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Satse denuncia saturación y colapso en las Urgencias del Marañón: La situación será crítica durante el fin de semana",
     "source": "Madridiario",
     "date": "2026-12-18T13:41:48.000Z",
@@ -273,13 +280,6 @@
     "source": "Espacio Diario",
     "date": "2026-12-18T10:12:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTVnUklmel9XNjZEZ3dpSEQyNnZrc250NGZnSzlaeUxmX0R4R3dqb1pYUE45SEVuTHFsNVpCZnc4UVlVOW9jelh2RFExX2NJQVI1aW12SmZzblJWWXlKX0RjUE9GcE5VZk13T3E0aGlWQ2NYM2U5Wi0ydmxHeEhCTHBabzRoU21SSDZxejBvUmJCdUZRRlRJUk9HLWJydXMwUUthSzE3N3g0SFZJbVV2dDdDUU10S1BHTkJVYjlBYldNNVhlUFQxOEhR?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El premio Nobel de Química Hartmut Michel inspira a 400 estudiantes e investigadores en el Hospital Gregorio Marañón",
-    "source": "La Razón",
-    "date": "2026-12-18T08:11:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS3R2YlMtUnBmeTZfLUN5endLNk9YR2tlNHZ5cm9Ra213bDZ3THNVY1B4YlJVeDhkaFRBQVdQcWFPVDRVV2FUbGtNYVhtLXpvT0F0ZWpMRlpDdFZraUVHN2RyMjVHdHVMbDRYUmxmZGtoQlZXQzVZX1NzbE83YmRJQ2ZyY1NfTXQ2eFBBWVJtZEZ3dkJYQ1E2dTZ0LUk3Y3Vxcy1SNU1Vd0IwNHhNZndiYU1NQU4wQkFfLXBaZVpWTk1yWUhTX0cyczhxaWdDQ0tpcFJiT1Jqc2RFQmJPZjZOa2x1NU9MYVEwd08yOXROcHNKMkRoOUdGYkU1QUjSAZACQVVfeXFMUGc1cGtpWEpKckl6LXgybTR2V21oQU4xdG9sMTkxTjJ1aVlYbU9IblQtYlJHV2xZbFZzbFFySkRlMWhCWVFBLUs1SU16ZTMwUFJ1QUhEakEzeWtkTkprRkd2ZHFaSm5GRm1JbmsydEdjYWczbXRwRTFqMmRaNjB2Z0VMWFYzLUZKRW0wQS1QWGZPR0t4bkt1b3hZR3dQWjV4OHRTSUhqVlR4OUxES1BrS1p2ZE44YUFrajNwdDJ0VVBnMDNDeHAxUDZNallLS1JnX0JyU1Z6b216c0F2eVpsYW81OE9wY0h5OXUwUnQwdzZ3Unh3YV9UUElYakd1UjZoSEJBeWlkUVlrdGtNNVJHMWI?oc=5"
    },
    {
     "kind": "ensayo",
@@ -324,11 +324,18 @@
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdmprb0ZKVXdQTEgtYXJFbGI4QmRaams1OUF1enJWYVltbXo0V2JQcjhzNG5Ra2VfeGNVcmxCYXRtbjd5dmxiVWt5Zkx0Tnpqem1nU09rcUh0RExEbjhqQndvQWVlUTlZTHAtT0R0QUdETk5Nc01YaTFzNm05RWJpWnpMZ3VyaHlnaTNYVGZZY3hSbVpvR2t0dC00Q3JFOG10TV85dm1idGlWeUNyblU0Y2VIZDZEXy10ck1DZlN6cTB4aF9RUW1TMXZyaEpyNlV6eXF6Z1pHVjc5SFhjc1dJeTN2Qmg?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "El premio Nobel de Química Hartmut Michel inspira a 400 estudiantes e investigadores en el Hospital Gregorio Marañón",
+    "source": "ConSalud",
+    "date": "2026-12-17T16:01:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcXdqWHFiZGxQNTNIMlJnX1NtblAxYkIwN0lMTmZ1UW5tUVdDdG1qQ2NSaUZBaXJtYlBVbWJ5aWNPY1J1bDR6OEV6S0pHSE9ubGtWVXVla3htZDhlWmtGcmswYzF1aXVCR0FBYlVEdjVkSTFQNDI2VWFUNWhZNDNsUEJpdEVlekdZb2tfRjRGVXdrYmx6b3hQcElCNGl2UGZVVFlMVHViRnJiNTBQc1NMYmk0U0hiVHdxZnRCejB6VFdZTnU1ZlFEWnJXVmk4UU1xeEJJVWJnRWUyRHVDTGVycUE4OVZPZGN0Sk52NVFpcy1ndw?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El Hospital público Gregorio Marañón recibe al premio Nobel de Química Hartmut Michel",
     "source": "Comunidad de Madrid |",
-    "date": "2026-12-17T17:20:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYldwWmxReUROWlVhcU5CeG5JdVRpZ2JseTBfLUNMcDhWR25icXcxcVNiR05kQy1HTFJ6UjU3U1gxUlZaWFk1WHBmUHAta2J6aE1hMmZoQl9xbTg4eFRteHEwODcwc1dHTDZnT09fYnV4MFlmTTZWUDF3VjFPLTNDNEJ4NHhaanU4d1BIUEJ5R2lOWko4UEtPamJLVjVFdk5fdks1U1FhNlAyX2FJNTJnN2swWDhmTTh5Uk5vVmx3eXlaYWtWQnU5VFRJWkoyY2JZME1YcA?oc=5"
+    "date": "2026-12-17T10:33:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmQwRXNwZVlGeHJCS1lBVTNNd1lEYjAxWm05cEdrNnRaZEo2dHNCOEwzM1l0eTBza202Tml6Y0ZIMGFpNVE4ZGNKY0R0V0c1VEY3ZDRQbGNWSlVHQ0RoZmJ2OURzbzQ5T0s0c2c1c2x6MjFTRDJ3bnRUdVZ4ZTlhRGhmNzNaY3dGbTVTRVVIZUFoMzQxcnVGNnl6djlTSFpqMFNzQXF0bWM0ZFltN0hFWFZKODNBMmlEUmxLUTh5bUV5ZEk?oc=5"
    },
    {
     "kind": "innovacion",
@@ -336,13 +343,6 @@
     "source": "Redacción Médica",
     "date": "2026-12-17T04:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdkhldFFNZEVveHlsVWk1RGhzNFcyOVNETTBTb3hqMW5YX3hSNWUzVXBwR19xRWNMX0VxbWFOdUZsVTNfSWwxVUFfanNoQUt1ZmVNam9pS0tINk9xejY4b05kWHN4Qjd0YVVjRGI0YTBibFRTckNYamQtUUNuUV9iN3V3dmZ1SlIxVFdzT3RVWGszeUVEc3F0aDNmNlJVSzJaYXNxTjRhNzlCMjVvcUxvUGMtM285dmxhNUxzaEF5TGVIM21TMFNkSWNsb3AzX2RkVnZiWGYyZ29pajFKSFNLV2dmWDFaNm4wSVdQdzJuWnA3dzQzdUFqQVBsYUdrdm84YU8yM0VfaGZ3c2NZYzAxV2t30gGXAkFVX3lxTFBiTDRTTk5aN0JkZGQzVkZocDRmTTNYZVI0R0N5TTBkVWRYOFB6UnF0UjRZa00yZk5Dc1M4aUFrNHFqZWJZcFptN0JiWUVkanRXdEZtYXlBcm41Uk4tdnpaN19UU05SSnEwRm5JMFhfMGJnTDg1WHhEalNocFVRQVotTmdOV1IwRVdSQWZXbmpQWElDaHh1WjREaTBJNHV2WE5DQ2FwUHpjMkRnaklySUt6c1JqY0IyRVlYRl8zRzgzUmRJN0ZWSzlaTVN3Vi00Qjkyc2ZiQVpQdTMtd2JQZmlrX3NnSTNPZ2h6QjJxOFZtc29JSkhsVE9zM3ZMREtGd2hiNW90VmV0T3lOQVlJdlV4RWZBTEliQQ?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Prevalence of mild cognitive impairment and changes following a cardiac rehabilitation program: a prospective observational study.",
-    "source": "Rehabilitacion (Madr)",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1016/j.rh.2026.101033"
    }
   ],
   "rycajal": [
@@ -1418,6 +1418,13 @@
    }
   ],
   "isofia": [
+   {
+    "kind": "noticia",
+    "title": "Denuncias de residentes: los hospitales señalados por AME",
+    "source": "iSanidad",
+    "date": "2026-12-22T12:30:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdmo5cGNzdnpaeFM4QkN0TTV3c3psZUotZGhDdUw1YzZHU0ZXelRjbU1CM0tiOU41S2xiTm5sQndHV01SNjVWb1RNNmRkM0hOOVpFY1lNV0NkNU5wbnVFcFZNZE5hNUY1cHd2UUZrR0lvTXZJNERKZG9FSE02bW5RS2dmWVJWbEIxU29UbVFjU2xTQmdIUC1kYm13?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "Madrid programa LÁNZATE investigación biomédica hospitales públicos ayudas 2026",
@@ -3273,6 +3280,13 @@
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWE4QlpRYlZyMEJxYzJKN2owYlFhc2tjTk9YcnJSLXh0OHBBV1RiOExrbG40aE1tczJXMFBQYVEwQ1JNMVM3ZjMxZVZPQzdCX0FCUzRfdDBRR1dPTW9XSG8wMXU5SHVNbVdEZkpnbVhzTXNqNER2ZlpsRExSVmhVeTJIblFURXU5RU5Oc1c4TVZGZzNnRmtLYXV4dkRtNFZsZXdRazZoN196QXEyU2tV?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "El CNIC incorpora una plataforma automatizada para aislar y expandir células pluripotentes modificadas con CRISPR/Cas9",
+    "source": "https://www.cnic.es/",
+    "date": "2026-09-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWktRYi01c1d5VERKWF96Z05vQmNaUzBiYkpaS3lJdGRFaTVqT05LOHhMa3VKbGdxSng4S2sydG9XWFVWVjZ3ZHRwOWJ4cUx3MVR4X3RFUW9lS2hNVzlmUmIwSjdSaE14TXJEbjJCSDU1YWt1SXdCT25IdzRra0llbEpVdWtnNXRrSWEtLWVRVjNlZU50UjYzSE1oNFJ5SXVPelZaYjAtbXlsNVFFUENSeU53VQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El CNIC obtiene por cuarta vez la acreditación Centro de excelencia Severo Ochoa, del Ministerio de Ciencia, Innovación y Universidades",
     "source": "https://www.cnic.es/",
@@ -3292,13 +3306,6 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "CNIC PULSE #21. Número 21 de la publicación del CNIC",
-    "source": "cnic.es",
-    "date": "2026-05-26T16:13:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV0tGZTRvZTNjRlFKRzZ4SHp5SUZ6Z2N2SUc2QUlpVDlwZkhrc2RZWEVJSkV2SDI4S2NKVU01SXNwdERLVGdoSi10MA?oc=5"
    },
    {
     "kind": "noticia",
@@ -3780,6 +3787,13 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNzVBckdiYTRqemdtbDBEODVodldJdTJnM0ZSc1dXOGd6Wnl6V0Rvd0RuUlFlNUN4WDlSNkFFaW45bWJMY0daNWZZaXZDQTNKQWJqREJyOUtONDNEdDR3ZUNLMGo5WnpqbHBheGV5Smo3Tjhqb2VjZ0tPM2x6SzNxb0NHYlBhZjJQbmNPc09kVENEOFFlR0Z3NDdQUWZ5eUtubzR1ejlFa05fT0duLUpfRDV0dTNmNnlGYXBqRUZpajIwZ0FPak5HUmhna1Y4TUtIeG5VY3Y2TmhHd21VZ2RoWEJQaXExcmZC?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "La AEMPS registra un 13% más de incidentes graves relacionados con productos sanitarios",
+    "source": "El Globalfarma",
+    "date": "2026-12-21T16:16:58.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDMzZzY2WjBVR0pmd3ZGWFY0bG8xNG1LeFdwbTQ4RWlULXVZaWg3LV8xUXJBeGNiQWc1Sk5nWjdLZWx1SDg4QzhmQW9xTFJZZFdsTG5UT1F3SWRpMHFZOXdTd3pyVmRkbHRLMGdGeEpZX3RabzhFaGUyQWp3OVc1bzFhRVpLX3c?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La directora de la AEMPS, María Jesús Lamas Díaz, será la nueva directora ejecutiva de la Agencia Europea del Medicamento",
     "source": "Farmacosalud",
@@ -3869,13 +3883,6 @@
     "source": "Medscape",
     "date": "2026-12-18T04:27:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGdNSFh4cUlNWllxNTMzX1pDVTFfR1NfQURoZy1pUUZLNUp5ai10bGRVMGxxR25Sa0tvSklXNzl1MDhYdUZjYkpwLUU4Sk1UQ19lMVJxTlQzVW5PZ3piRFVRbDFQQWVoZ2w5MnBhOS1BeHI2V3FWc0x5VzFveVZYN2JuR0JaOE54bEYxUm16N0pHSGc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Aemps comunica un desabastecimiento de casi dos meses que afecta a un conocido tratamiento del colesterol",
-    "source": "Redacción Médica",
-    "date": "2026-12-18T04:01:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPME9wak5oQzVjbmJtTUhmekRlN0FjZzduVTlPbjkxZFFnWndYckdTeVZDYUdvSkNvaDI5VlVBT0duSEFWc0xveTZiTEtZNEtDTGlTcW45TWFRcHFkdml3NTdYN2xKSDlNUFd3TDdOZWVITzVmUG1fbGlLRjFaWm5haEFQaDc0X2ktcncxT3NubFlVTWRKbXRhMHNYbjhESktVVDBuUzF6UVFWUEFHMGxPaGR4ZGxuMGg4Y0JXUzhwSUx5QVRzbWZUVmRLdEJ2bkwzUFA5Tm1yNHVKQmJ6c1NHVVZYUHg1QWvSAewBQVVfeXFMT2hTLWtRTU96aUxEbWhkaXhJdU5zNWVTZ3pKQUtXRWl3ODBJVmhaWnZmZGdyV2hyQzJ5WUVNeWtENlY0b3o3WjJ5TDVhRmpONFZkT1F2N1ZxY0ZvekRWUU1NT1VVME1PRTdUZjBKSldWdG1faDV1SXFMOWxLN0tTd0dYdjJKV05CNy1mUjJka2h6SEpQRGp4eXl5ejIxMDhadkR2WWh3dVg4Q042NTZ5Nkt2aTRzVC1WVVo0dWxYVWhGc0tJT1pSbEtIYkpsU1k4bEpHWmVaT1QzdmdkSW80V0hDUmljMjVSSEtQNkc?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4979,6 +4986,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El plan regional de cáncer marca su hoja de ruta",
+    "source": "ABC",
+    "date": "2026-12-22T09:48:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXB0SWRwcEY5bTFwZTlHSURKWnN5eGtiek1UWm15dUNQS3RacHZudkZuR1Q5REhEVS1oU2J1SXZXblV5cllLZDBabGdsM25mT3Rfc2VOLWNpSllOTUZQY19LSUpQaEpxTV9QN3I4WHF3QWZJa2Z3X0hCYWVnSmYwcUVZRlpYRnpLSGlwZkhXcV_SAZYBQVVfeXFMTkgyMTNTdEVQaGUwZDh0Smp0aWtuRFdPZGtJOXVDYnJvcVBLSUQwZ2hyYkJweGt5M3R0OVBQQ1V1M1dhN0dTc0NvVG8yTHBrV005cmFISTEwRlRlcWtydlhMQW5rRTBHOEZ0VVBSR0RZVnlUUUZvdFZqLTZaQjJYZlVBTzEwVmM3TzZnV0o2NFJfanFrd2JR?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 991",
     "source": "ABC",
     "date": "2026-12-22T08:00:55.000Z",
@@ -5067,13 +5081,6 @@
     "source": "ABC",
     "date": "2026-12-21T09:40:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1UxcmtqU2VVaURUeDR1UUQ2ZEVYZFBpT1o3dWZzWVFaZ0s1LVVGa1VHeWNxcUhhVGtXUEpoQldSenR5VTFkTTdmYmdsdXdyTGRKVFc2RjhEZGFXY3RMM08yNjlKMXE5YUhVMmU5ZldNUmVqajJfOTZuUjBTWl81WnZkQkpKWGtQTE9HbGg1WnFvV0EtSldGSndyZnByY0Z5Qy1seUdwZm5Sem0zOGZzdGNCOFh5d1lZenUteFFQQ1J0MXBr0gHKAUFVX3lxTFA5OHZlUHlyamx0b0Z2MGU3VF95VGpTNFJyTEdYOFJlTDhDVjVvekJwYmR2eExkZ1pvNmdXSkFYMzNiMnUwNmVKZ2VmN3BPX2I3RTB1Wk1mUXdnN1hGbTNfZjV4RUJCVDMwVS1aSGIyMm1uWFBrbFc2THVHWVkwY2ZmLUNJQlJJUXFrci0tWTVmUjBMczVmUXJtaWliUW0xYmJPWXZNLW5NZXVha3YyeEsxNnVZbG9tTWVaeFpRTlNjYjZGUFZ3WUotWlE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Hospital, últimas noticias - ABC - Página 292",
-    "source": "ABC",
-    "date": "2026-12-21T08:13:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vaTZsMmhvY1A1MHJIT01uM1lSSnhaVUVseDJac2pTZF94TnVFN00tNFE1MVJiRHZESlk5LVcydjJ4cllrTXBDd2tPdkZaOGktdWRUMlM2Mk1iOFVLcUFGMUZR?oc=5"
    }
   ],
   "rtve": [
@@ -5512,14 +5519,6 @@
   },
   {
    "kind": "noticia",
-   "title": "España afronta el cribado cardiovascular desde los 35 años sin programa común, personal suficiente ni historia clínica única",
-   "source": "Redacción Médica",
-   "date": "2026-12-21T17:04:04.000Z",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNcnpHM3JQOVpTbHl6a2ZlaXNGejRDdk9LdTA0cUhwT2lsWlpwRWZKUzRjQXhNbkNUUWtkUE0wdVMzdTdSQ3A1ajFFNlJYVHRhQnB5Z2h0dFBIVVpaZ2Zqd2dSaWtoZmhrRG1Idm9aY2JGbDhxN1VvYV90bFZwVUZGUU1fdFNQeGxlOGFIYnhyYUl3Zmt2OHdZXzFTeEtWU084UGlqTDhja3BjTU14N0NDaEhlTDV6WVJwcVp6ckdaS0E4b2tOV2xXQlBrQ3lSZUgwZFB0NjQtYXdzZUhyeUJFcTZKVnJIUjZ5TndKNXVGdFBIZnNpY0JuRERXM1NqMjBfSS1TVVZTbGJTckRMT3NBWXBqTVM1dlpzenpaYnFpWWZtQzkwb0Z2Ull0dWlOZUVDQ3BLcGpGTdIBvAJBVV95cUxPaUNoNHVHZUx5eWRmdWtYQW5vOU4tVW10R0czLXZjclJzRWNHRFMzN0s4NmIzZG5qYjg0b2NvYklaWFFaWC13LTdRZmpacEViQXp6Z0c1X2tJNzYtT0wxU0RQc2w0V3pheU5BdG4yUWZfLVloQTN6XzZEYWVmTTlGSzFvZzBRak51bDNibC12NlFfRWRHa3YxRldXSE9UeEFPcEt1elJ5eHFSSnBncUU1NHJwQk5nT0xEa2NkUnltcW0zTjhpNXNJSFp0S29mWUwyWnNOeVM2TTlmU1RsdllfUW11dFNYenBDR0ZlNkJOeHkzRHIya0xPaTh2aWNVTDVaYUd1WkFGUGNheDNZb3FYUUxHTFFla0FZV0UwVnJTcXZ3S0k5RTJ3MjBhRjFUQWRSM05mQWJJb3g0U01o?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Aragón ofertará su primera plaza de formación en Inmunología en 2028",
    "source": "ConSalud",
    "date": "2026-12-21T16:42:29.000Z",
@@ -5572,6 +5571,14 @@
    "source": "Redacción Médica",
    "date": "2026-12-21T13:23:49.000Z",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNclNZTDY0RHJFazNqbTgwOE1HaFpVWVpJRjB3dmZwZU1RRUp0Y092Qk9pNjZyb0JlXzVJdVhfM1JVQk1fVVlwSjBNZnpXaTZWcVVrSHR1cmpMY3ZzUmY1cDl4NjVWSExnVVhEdzFWdHBLeVRicnRsX0xZd2NIeVBCTWszc1ZVR2FoUnRZYmU0b3B4YW1henRTM0VCWGlEcUdBeW5aZHBfdzhva2lnSzYwaVRiNmYwU1hfMTJ2VENSV0RHSEE0NTZqMjdreWQ1cjFXNTc2NDdudlVJQm4xTzk5aHdva3c2OVVQN2lSUmhmQl9TZHBITTkxQ0VGQjl5d2lF0gGGAkFVX3lxTFBTWmdFb2gtWEhJcjZ0NVctQ1BWNXVPblNIbTNvQ1NCQmcwOUJZTUtNbHNab0NaX3ROb1dhcFdjTGF0OXZ3dHh6VjI1SXpCS0RQOEhZbldVQzFqc1VoLXZEZV9DZUhVSGZQdWI1VjJYS1pmY1RSemMwY2w1bFBmSl9jb1JrX0I4WXM4Q2NMTlBGSlJwSmxBOTRRY0hLR1BPNGd0UFA1YjZidU0xcVNEckxrRXFiZ194N0hwSElJeXl0M3lheVhheWNRM2dHT1hJNFVFeDVBSkp0TGFJZ00ybVluR0FSYWUzZ3JtQmxfSFc1anR1a1RBUDVLSllILXg5T29nQ24xS0E?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Las restricciones europeas que amenazan la fabricación de comida animal en 2027: \"Hay productos insustituibles\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-21T13:11:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSjdjMWtkU3oxTTRLZHhiVk82NXVrc0VMRWM5V2NJay1RYUgtM0tEMkNDRjl0Zlk1dXgzT01rZ3VHMGNRUlRiX1k3RDJzNVdIMGlUVFFTMC1ydm5lZGg3RXJLU2tjODl1dW1lZ1F4VHFKaXJYN1JVV3hES2pPbS1rcTlTRnQ4YzBUbXB6eVdTSGVycjJnbG9Ma0V4M0JaQ0x5Zjltd3hJSy1CVWI0dkUzUlhzSVRrWjhjQXVLcTZMMXI3UVR3bHJjdEpyX1REa2V3NGZzRkhTQzdHUllydE1fX1BRbThUQm4zeDBMTExCWXFBemx6aERSOGU5QUVtbTJW0gGGAkFVX3lxTFBkRWoydEtBTk9ZVGNGMlhMRDZjYnhENW4wUmx2Q1FLa2hmOGI5ZzFrQzdEeExBajY0a0tudXdONGJvTmEzZjJSUkVROUhhZWJPb25qdXIxZmFMdnR4ZENsRS1QUmx4WFRPbm1jTzcxbHhGdjZOQjVLQ2trVzhnQTFjNW1lcWlMQ1duMGl1b2VaVXdmVjQtOFRJM3RoWWl6RzN3cWUzMDlkdzNUMkU4YkJVSGJWeGIyZUhYVDlkVG1POE01bjdhR3U2bUFVZlRxZWg1VkpKSkl4Z2NOVXRrSm5uWlkybDR4a0RUUDVralh2STF3V0ZfbkdzUWM4Y3oxNGpIN1R6SkE?oc=5",
    "outlet": "Redacción Médica"
   },
   {
