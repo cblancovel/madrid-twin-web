@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:16:55.037Z",
+ "generated": "2026-12-22T19:06:16.605Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -4963,6 +4963,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "La alerta por semillas tóxicas se extiende a más marcas de pimienta",
+    "source": "El Mundo",
+    "date": "2026-12-22T18:21:07.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BR05rYVNyWUJHV3pPUjZKYlZIczlZeER0a0Rnc1FDS3dsNV9lak5wZEcxcnhWYzNXcHEyN2kwbjdiV3VzZTdlbldPVFVrLXhONFhFRkp5b0dDSXBUdk5Vd3ItdmdsLW1jaHluVWduVE56Q0Q5anZHUtIBeEFVX3lxTE9aQjN0Tmk1ZXc5WnFBM0pUdjFWS1hmWUpaREdYR0h1bHUxVjdvdEF2eUQtQk5xLXRpMVFZcTJKaVBGbzhSd3RCbGhaZ0Jtb2NDXzlBSGRHYjNKR3RacTVlUjRDVExJS2dsd3pORHRwaGVMNUJzaHBKeQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Sanidad recomienda el uso de mascarillas en los centros sanitarios",
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-22T17:11:00.000Z",
@@ -5065,16 +5072,23 @@
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-18T18:10:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ2UwWGhnUTNWbi0zMjJoOWx6T3pveERvMXVlVF9FWnJpWmFmVzhLeUpIUkhfOXpIdVZMMExQbGNLWjI3NHJBbTRGVUtRXzYxNlZMZjF4Z3VmdVVMSHhDNjkzaUdINTNnZmpSTHZEQ3pST2VkcVZZSXNUd20wckttQXp2Z3RPRHpHOVRoUE90cnpWbHNhbDlrdHJLc3FZUXYzZ1A5WnZ1Umt0Z1RqdzRaQ2xxZkdHeDU1aTBhX0NtYkFMaFRjeE80SExHdFg?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "\"Haré campaña con las manos esposadas\": la investigación que no frenó el fenómeno Le Pen y que ahora alcanza a Vox",
-    "source": "El Mundo",
-    "date": "2026-12-18T00:50:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kWXRMQzJiOVNwNUZQZTFyczEtejBkU3E5Nk40X0JtVXAxejNZT2tLTnVvelVzeGxWWU43S3NhQloyQnFkeFV3c1g4a1VaZFdjYjljXzNScGdPbDFJeDJHR0dtdHJFeUs4aUFrN2dSZ1JIa0YwdXE0U1V30gF6QVVfeXFMT1pwdmd3N3kxRmxodzFmQjBUU01MOGRYMldiUWVINDRFd3UteG52TzNqMzdWNmlnVWxWYWg1VUhXejRLMVU4c0NhcHVhVVhkZTRSMThHOEpoM191Vy1wOU9Gc3UtWmQwNVdUd1dTSjhIQll1Vm15OWFnWXc?oc=5"
    }
   ],
   "abc": [
+   {
+    "kind": "noticia",
+    "title": "Pepe Mel abandona el hospital y vuelve a su casa",
+    "source": "ABC",
+    "date": "2026-12-22T18:30:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR09Db19uNm9zczBTRkdEWk1oRXVrNUxNOGg0Q2lxSmxLM3FJaGVBb3FmUHJ0bG5aUk9MOThEa1d2Ti12QWlNYy00SDZtcG10Qng5T1ZCN2pJWXRNY20zSWNaNllTdTgyZ2NFaERSdTQxcXlLU1VxQnhERV85MDhTSHpGbFdMdnF2Rm5fZkJnd0lJXzRoYVhCN1ZFdi1wYUw5Rm5ETUFqVi1zQTdXRFh0TFpzZE03cDh4N2RNTER3OTh0d9IBxwFBVV95cUxPYWRTSTVfVmZwYkI0RTBOdmdKOWdfamNDWHU4YkQ1emg1bDNWaG9jWXJXQTdfcVQ5QlpISmFpdVYtVVp1NWZYaVVERW5Sa1lOWFQ4ck9zN1FoN1FZWnFBbzlrbzdnQVpQZGlaSEVVbHRodlFWRDBrUG5BUXVXbHVZX2dVUW9XbUpzM0FFbWQ1akg4VFdWX1EtSzhESVFHSjRTYzVPNUcxUlQ2OUJYaVJ0UFNUMEZVVnBSMS1GTlZUTkVSNGViX05F?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Vázquez defiende el nombramiento de Núñez al frente del Hospital de Salamanca por su «formación, experiencia y acreditación sanitaria»",
+    "source": "ABC",
+    "date": "2026-12-22T18:26:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQkJfX2JJemdyU2w4VVAxUjNLUXRaRnU5eHFaTFZISVRhQzdiN0RVdThZeTRPN1Bzakg5Y2ZueTJ1U1BPc21zak9oVndqaGtTVXhST3dNc2FCQTBhbWgySnNsMUpSNzA1ZnJiNG1uTTVGbng3T2wxSlpHTFlFbDVKNWJpNmxST2lia3dGd1Zja2RRVEZ6ZXFtdzdlUTdxWk1qZzh0ZTJsVXR0dG83ZGhsOHVYZ2ZfNjJKQkUxckw3UGtwd9IBxwFBVV95cUxPQkJEZW43R2hTMVJtVUUzLWd0WTZCX0J1dlBtYmRvVFh2S085dFlZSmQwM3BSd0x5OWZzek1jYkdta2otNXgtVGZVc003S0pTTU5oZmVyV0xHbThRWERQX21YY2RWOU5QbHpjWjlvcnZyblA5RjNwdmFtNWRmZEJiRUtCY05ZYmRVQVdITFkzSU11dWwxR3EwMmpXbTE2UjRNNGZabGJRVGRFU3hkeXhQa29HVGxBbDVsN3N6VXJxaVAzNTZ1ZmtB?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Un quinto premio reparte entre los trabajadores del hospital de Cuenca 9,5 millones",
@@ -5172,20 +5186,6 @@
     "source": "ABC",
     "date": "2026-12-21T11:42:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ySUxub1R1MG5xdDF1eHRzcEViYWktcmhpMnNOS3hVb2xpTnJMYS1hbjFXU0o3d1ZrLW5WdUFzTG1ZX1NWQWJTSWxYUzNMNDRkUHBNWFZjVE56S3laREE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital La Fe de Valencia invierte 920.000 euros en la adquisición de 27 ecógrafos",
-    "source": "ABC",
-    "date": "2026-12-21T11:40:24.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQnlnaU9uSl8yLUI2SUhkRlZSNnJuUzVCQmhtZ040Y3RyMmU2VmlqN3h4WXhZaUJWeHRzei1xblp0d2tGNjB3U19oSWw5N1dLYnIzZmlma2pWUEdHWXpMalIxeERQem8xMEhUQ3oxQzBZVDZGU3BBRzhVeFdsLThtU0pwMnF0X3ZKSWFqd2taM29CTE9RR1VGU0taMThhMThjdWd3NWZPMU4yREUtb3o4Z0RuYzJmeFRyaWZRcnhnSnRac3dVRW9KVmJOVdIB0AFBVV95cUxNVFVKN25YaHA5YmdaeFBfM01vVmVJbU5lSTYzV3VtbWRaOFlMajQ5SEdUaFRjQlR1b0libWZuM1NKd3BrcWlmTWpYOXhjZWozYUZqQ1YyRmNCeDR0QkNSNmhvQllQTDRsanJGNmZiTk5iQTRJdzdwNllsZHdGOHU1cGFkRFRNbldHNlJCczVKTF82c0dmdXdtZnljLUdmbTh6RkluOHhmVjA5d0VVd0tXeVFIaTF6UzU4RFVuRTRDSlFWU3hYbGMtTGRTZWtUTkE0?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Universitario Santa Cristina distingue a Raquel Murillo con su Premio a la Excelencia en protección de los profesionales sanitarios",
-    "source": "ABC",
-    "date": "2026-12-21T11:36:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzU3N1R4U3V1Rml4eEJNMFpfRW5DVzBCRHgxSk9OaVROVFpGYUU5ZmFUTXhvcTcyeWVaZkZvZUtVTjZqMi1TUFo0TVhlZm1Ib3UteWo0LXBCZi1NTE1DQ2VDZDNkT2lhbE0yM3hKNS1YQnhtU0pMcmVyel9qcHJ1WTcyYjhCaDRwc3U4bENKeVZFaGZ2WlF2OXd0TmswWU1pZ0t4bGotOVY2Z05QU3RV0gG0AUFVX3lxTFBPQ3ZLWm9aWk1TT01iVkQzWkVsVGRGc0JkMV9qU3l5VW1RWkg0NUdMQUtia1RCTElVcUwxWGxMem5ZRUt1VERyWTlxcjdyTkU2QVdSX2dwQ2FCLURTTWE3TmxFMm1aSjJCSnpPOUU3aFJyYm9sRjVMWG41UDZlbWlJcExsU0NVVkZuR19Mb3Q2MlZGMlVUdlhXcWlGaFZtWEcyNmJON3YzNTBWWlIyZnpYRjl5NQ?oc=5"
    }
   ],
   "rtve": [
@@ -5656,19 +5656,19 @@
   },
   {
    "kind": "noticia",
+   "title": "Cataluña da un paso más para regular por ley la sanidad concertada",
+   "source": "Redacción Médica",
+   "date": "2026-12-21T17:19:58.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORFlrLUM2QUdyWVZPZndmMk4wbnlTbHUzWkFKdGhkQjhxdkdpOEpGSjdIVGtDMTdYaWkxZHRSQmI3UXRVeDFBb2pvaTljR3lZUVRTTFBGUE1WLWd6bGpraWQybGV2YXZTUXZ6VlowMExBaXE3Q2xhWDhGcmg2YnZTVnlxS1NjZ2lJcDlrWmlaRjFqbk9PY2RYOE9VQ1dwaVVheGhIMUswVGUxWkp2UUxyTlhiYTc2U1VKMURTNFkyNjFfN1JTTXRGMEpUZ2RWTjFtQ0hmWDBvejBJUdIB3wFBVV95cUxPel84UFdVVTF1N0Jxbk9rbFFLc09OdmFkdUlNeTZCclEwUk5nZ19IQXprYjlxVHVNVDRYNTY4V0NhRkFKYkljM0ZpenAwa0hheGY3X2RWd0d1Y1Q2eWFaanUyQkc4bENQSnozV1Vyb1pLZmVPU05zWkVPTTBIaXZxZWRGS2Y1cG14WFVyQVpucWMxeENyT1dOVW9yM3hYRmhEd3pQM00ydUc5MGstYkRCeXFHdGhrektFMGwyamtjMGNsVGYzRjU1LXJzTkNCbjBob0J4Mlo5UG9XbmNvTXlZ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Jesús Arzúa seguirá al frente de la Asociación MIR España durante 2027",
    "source": "ConSalud",
    "date": "2026-12-21T17:16:05.000Z",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS08wa1pCZGgzTHpfaGJuTVZSeDljcGdhOFRvN2dLYl9Ya2NQMW9CdTQyUEswSWY1NTlqMklWVjdtT3d1TkVTd2NoN1B4Wmpscnd6aU91dFctZGRrNUtPRHFnZ2RHVkszMlh2dllxSWh1d1Bqa3p3cnRBVm5iemktSjlnWnZ2SjhmVTBkS0htNjRWM05pX3kwbWpESVgxekJjVUticnZWLWx6enZibDlhZGRaSQ?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Mercadona iguala el sueldo de Enfermería en la sanidad pública al subir un 6,5% más IPC los salarios",
-   "source": "Redacción Médica",
-   "date": "2026-12-21T16:43:41.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSWx1R3ptRTdhcl9GdnJGd2hRbDFPd0k2eVdsWm5jOVBDTmZ1Ty1SN19oblN3LTBldHEzUlJ6WG9GMzNTbFNILURENWUzTGh1WlZSVzF4MVh5STF2UW42YmhxYWVNeFo5YkFOWnA1Y3BXcThHbTF5WGRPUW1HaEh1cGlva2lTV00yQ1hFVHNrSjFQWnhpaDAxOGxrd0dfbDB6cE9HdU1LMTJXZ0I4YUVjRDdweGx3Qk5obGQybXV3eHd2d1A4ajM0MTZ3WF9TT2YtVDF3M25DS2Y3NjFSb3piaDFOcTVTMEgzMFBBd0NfTDVuRGNYUTZoN1BB0gH_AUFVX3lxTE1UdFFhYUFxV21rZE8wT1BrX3dsRHNDd09pdGtDNjlwX2NBc19kUEVlRWFPY2g5WlAwUzNYcTdFSm1LNWo3RDNtcnhHcjNtTFNiRC03N0tRMFpGbVhiU1dJZ0lVLVJycG5ySnllY2tHWmN0am9OTF9EVTk2ZExUMGNqYUxLUWhZbnhST1ZQYkpUUnJQcEtnbHoxM0I0b0NHdHpqQ3BXSWJOWWtYWlZhWGJhc1AxcGI5NDNvVzFCQWlaTlF6bUR1REpET0QwMU56Z1BXNjNKb3I0TUtkUElmb0Y5ZkswQVVHdDVnZm50ZHFSN2Q1Q3JCTkxES2VGandYcw?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
