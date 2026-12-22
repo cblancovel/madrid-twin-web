@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:55:29.754Z",
+ "generated": "2026-12-22T11:44:35.580Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -362,6 +362,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Una investigación liderada desde Navarra permite detectar signos de infarto con un reloj",
+    "source": "Diario de Navarra",
+    "date": "2026-12-22T08:59:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQTBvdGJ1cXdoZEJNVGprcEFRQUhwdUI2b0VCd0tEVGhPdVRtYk5Kak52aUR0ak1jZmRXWUdpRGtsN2NpVEhDLW1LeWhpZmU0emZ4TUtxcmNpMWI5WXlQTk5yYkVCYWxJYzZ0aDJETWt2LW4xUXRZQi0zTGhkZWVmWC1XM3haVzFqODVrcGhkR093VjBTVUtYZHo0aUw2SGdnMVM0VGdMYkc1RUFqaWdUWGdDcTdlNzhpakZsZXFEQlVaMWpyaUhCenYwUFRjcmZZWWtnaTlfUzlfQQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Una investigación liderada desde Navarra crea una aplicación para reloj inteligente que detecta signos de infarto",
     "source": "Noticias de Navarra",
     "date": "2026-12-22T08:26:52.000Z",
@@ -450,13 +457,6 @@
     "source": "Universidad de Alcalá (UAH)",
     "date": "2026-12-17T12:30:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOFpQUERkVUZxNjZfem1aampfcWhHdExDSmxXUFhJcnRtQ0pxVG9EbGdINXlPVzBWTlNXbE1PV09hQ2N6ZzZtMHFqaEJjUkcySi1BUWhQUGx3UVl0LVNkVjJyRW1YNUt2aFlBQWxMZ0dVX0hRNHViSk5DSWdlLTk3S3E2M3Zmb25qR0R4dGtwYkxURGhkazdoR1pMbGJPWV9LWWE1R0JCUzRVejVjTmNUQ3h0YmNsQ01iNmhOTUNIR3d1dkNHNWNwaTdKZWFmTFEtd0hTMVI1T1d5RUdhbmNIQlRERVhsSzhGUWNoSVpDNUVMUHlUUUJydXlBdDJHUUVIY1lPbkwzdk4?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Cerca de 400 personas acudieron al 'maratón' de donación de sangre de otoño del Hospital público Ramón y Cajal",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-17T12:17:19.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSVBEbVZjVE1wZXZwUmVNSlN1TGRCUHNBMXpvdnNRLWUxVjh4ajJjal9idmRuU0syZGpkZEwxV3FwQnJnV3dCMGRKc041QTNMYzhkTHFGNGRIQjZYRWV6ajE3Qy10UVhXYk11Y1AydnpDU095N2FiY1JJTkZxR3Ewc2tnVXJYSW51OTExUGgxUWxVTkxWdmQ0ZVcxTkF3T1BmaGNSNnhBSXdVWWM1cEhyOExQcWRJY01yYXR6YTZ5bHBHcllOZENDNGY2MFNrRkpZYnRqLThGTWtIXy1zOVE?oc=5"
    }
   ],
   "clinico": [
@@ -539,6 +539,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El Hospital público Clínico San Carlos impulsa la detección precoz de la desnutrición clínica para mejorar la recuperación de los pacientes",
+    "source": "Actualidad21",
+    "date": "2026-12-16T13:26:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN2FqREM5RURRTk5fYjZEaWJZNGxNdEc1UkY4QlNqVFdzUmhZY25xUHQ4MVJiUnA0cWI1NzA1ZVZ0dDM3S0ZXU1NWaFBYejdGdjN2T1dOd0RTRVBHcXVaUkxDUUhrSU9KLUZWb1otVk9fRUNrV0VTbEduWE9KcnR6T1FJOU5iYnVXOFB6ZnVPSm1vTkFybU56Wi1tcVI4WmpLWFFzTnJkYlpSWVRFMS1kc19NMzUxQUF0dV92bWJuSU5UbEUyOUhsNHJBNnNQX3N1RTFRanBNNVpGTG4xZEVTaDhhc3lRRVpnQlVsLWttMFhzRERBZ2dJYVIwbGJvUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Clínico San Carlos impulsa la detección precoz de la desnutrición clínica para mejorar la recuperación de los pacientes",
     "source": "ConSalud",
     "date": "2026-12-16T13:19:00.000Z",
@@ -564,13 +571,6 @@
     "source": "ClinicalTrials.gov · NCT06952504 · recruiting",
     "date": "2026-12-16",
     "url": "https://clinicaltrials.gov/study/NCT06952504"
-   },
-   {
-    "kind": "noticia",
-    "title": "Bioquímicos del Beni se forman contra las ITS",
-    "source": "Madrid Actual",
-    "date": "2026-12-15T16:57:05.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORVhqX3NzQ3RWWWNEVzBHWGZyREpmbmtiNE5RSl9xRGM4ZFE4QTd1NEplN3cydks5dl83WHVBSG1fT1g5bmxBeW1NOXd1dE1xNUpFYWg4NjFVVnNyamlUVGlxVjdtS0RjR1oxLWYwSklPMUFNbzBva1VySVN6amhrTTBhbndPZ2l1Z3ktZy1TTzVaWkVmQTJESTREeXlWOXBidlBMX3NiSmdxQnd0YWY0TGJVUTFVOHhFM0l0OXd5QmpOdHdYcjY4aHluWlM4QWFJcFIyQ2Jn?oc=5"
    }
   ],
   "fjd": [
@@ -1504,6 +1504,13 @@
    }
   ],
   "severo": [
+   {
+    "kind": "noticia",
+    "title": "Comienza el nuevo contrato de mantenimiento de zonas verdes y reposición de arbolado en Leganés",
+    "source": "Leganews Comunicación",
+    "date": "2026-12-21T14:16:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYW5MTXVNRmFfc0hzMVNLcXdZVGhpT1FWcEpGUWI1REVnX3MweHFXTVJacldrZVh0ZzlUSHVNaG9IRTI0Q1U1WTNsYTkxYm9NbEhENkp5T1ZCV1BJWC1rdk5KYUZyZTl0VVN6Z3FCbDlPN3M4Z3JYZDV4MGNTR0xSM0tuaTJISWo3aWRjU0s3a0I5aXJZYTE4SEJkYVo2R0FVajdOa1FsM3dWQnhreVVXQVRBd1lMRHNYWjMwYg?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Leganés representado por varios jugadores del Balonmano Leganés en el próximo #CESABalonmano2027",
@@ -2678,6 +2685,13 @@
   ],
   "pharmamar": [
    {
+    "kind": "noticia",
+    "title": "El CNIC se suma a un proyecto liderado por PharmaMar para buscar moléculas marinas contra el cáncer",
+    "source": "Demócrata",
+    "date": "2026-12-22T11:06:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONHhtS01OcU9EYnFSemFnb3Ixb2xHTS1hS19Ud0V3OGJia3hlVnRWZmxSLUFZdmhybVhoX0hubmtlR0FlaGlyMGpQYVRJT2lCWlR4VE9XdGtuRkVNZGlJRmF0bk1iTDFGZEJVd1Y5SzlBWFRGcVFlbFF6NXhnNUhDSHNRQ3dST1NuXzVCQXZGQ0N4VjFUWmZHSTNxS2UyOGxrWXlDSUY2a2VSbWc5SFJqZGFXZXFrRVRWNWZGYktfRi1jRDBEbUFzNzdqZm0wZ9IB0wFBVV95cUxQRTBXSmxvYjRGSDZhTjdQNFFmaVdOWU52RGF6RUs4TXg0cmxTdndNWEhkRnhlMUlVS1lEOFZOVHExVFI0ODk0MGVPVF9xLTQtcFJrck9mYkE1ZXhMOFJEQzBBX3psXzh6UjFSbUxRNnBDdGVKV3RSTXAtblVOOEJkeVBmZExTMjU5WExPRGJ1c2lKRHZLb0NDTzlYSzVvRmhOdE9NeGIwVmpUb0tGazRWVnJ4LUJpRTViM2VFMHdlNGwwTGV1TWgxbjBPd1ZFWXhMaUg4?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "PharmaMar inicia UNIQO, inteligencia artificial para predecir la progresión tumoral",
     "source": "El Debate",
@@ -2781,13 +2795,6 @@
     "source": "TradingView",
     "date": "2026-12-16T15:12:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTdreF9QTmZ6d1hLam5JS3p4a20xRnAtWmVDQkZDSGl0ZmNuS012VFdBMUxpd05JT3otU1drcFpmV0plVUVybVhULWRidGFhazhtN2xSbi13TG9mOXFsbGhzcUsyaUpUemlPTmhaZElOZTZIT2dlZjJINzR1TDBjOUx3RDZPNjgyM09aNFVzell2dEZuenlmQ3dxU3ZMN0d0TzVlSnZMc0tWZ2V4Z1Fsc1h1aW1iQjg5ZTBqS21QaENkeG91em1GOHRKc25TZw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Francia frena la gran apuesta oncológica de PharmaMar para crecer en 2027",
-    "source": "El Economista",
-    "date": "2026-12-16T05:00:18.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWG9UeV9DNlgtaFNpQ2tTb2tpZEhTR3lDOFpWN1NqLVAtN0prMHVqR1FJZHlFUDhLajVQZ0hHamRMeEVWMnRlQXBudHlvTlRnUk5XZERRRW1YUFd0ZE8wdGdmaFdCZ3pOZEQwZUxEZlh5NWRMc0RDc3RQRzBaYkVLTnVOcjZjRkNVUkRxR0ZHaVhQVmVlcGJScm9ucXJhMDlWWHpXY2h1T0swSWNBUE9RQlhHRmhvYjJwMTN0bkxUQVhQV1FxazRGOHF3SXNfTnM0Z2lnTUdMeG8teEZ5Z2dF0gHKAUFVX3lxTE1pZGlfd05ZYWlRUjZsVFJYZVlESVhMcjNhV3hlbDc1ZXFNcmNsVVJKSi1ZMENEdEoxY1FsemFjMU5oeVdWYlVLSlktQzNSaC1EZzVVLXFJZDlVOV8tZHZqcXFnMnhONndfZlZyX1V4QzVjYXZMaWJvOFpiLWx0eWpJWmZGdXpjYWJTWUk1MV9BR2ZHTTFXMkw4R1pZYURpMlByelhOTkdNdmR4SVBPXzl5dlRQTkY5bUwzSWstM1JxV1A3bkdfbEFiMUE?oc=5"
    }
   ],
   "astellas": [
@@ -2894,6 +2901,13 @@
   ],
   "merck": [],
   "normon": [
+   {
+    "kind": "noticia",
+    "title": "La Aemps comunica un desabastecimiento de 30 días para un conocido tratamiento de la depresión y la ansiedad",
+    "source": "Redacción Médica",
+    "date": "2026-12-22T10:54:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSDViZDRXcmVKOWNQZlE1MmFwQ2xjZW00bHNROXZEZzZJSU1vb1R5ZlNXZ1haN3Z5N3daLUd5dk8wYTJOUmJwR3dsbC04b3ZpMWh2X2dNYVM4R2JJMFNxN2d6OG0wVDRURTJIaFQ0MjZfVGFYWUltSEpiMlpWYjk1NjhMNmhXaGU1YkFTQ3NBdlFia0hDZFlBVUVMSUoxZGhESGJRa01DMk9fSXY5RjRkSUtFaHFveUhBZDZYZWJCOEJSc0dSOVg4R3RrN0VhbW5yOUJ6SDZpS2RlZHJSRk1iay1YTWJKNU5qVGR0M0hrVlJBN1Q2NDlYbFhLc3NRWmdWS2pPUGpONWtTUVJ0dVHSAZMCQVVfeXFMUHhsWW9iWnNFdTE0RE1UUlJGMS1YWTNoNWF5aHZfcjE0TlB6U3g0YmVIOF8yRFRrVTV6czZUdjVBS0Uwc1FfMElCNU56U3JZaGdTT2F1dEVVR0dtYnZUcmxlRlowU0lPLUVZWmRUcFc3cjBMLVJ5b012U0pzTmVhQlhlejlMenA1TkVzUWFFN3ZLbUxwNWFmVURYYjROWm1EbUxDSkJJdkJTV2NtZjZUYzRIOVRMR08yY2FRLUppcFRrNV91NTJBRlIxRk9PRXFheVN2S0hMSEVnREYwVVc0alREdE1lMW5mRjNGS0hsMEZEdFBhbnE2VjhVQ1pXQWFzZ0RlWmE3Y2RjR181d284RklyMXc?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El Picadillo del 17 de diciembre de 2026",
@@ -3397,6 +3411,13 @@
   "sanidad": [
    {
     "kind": "innovacion",
+    "title": "Sanidad pone cerco al fraude de las terapias falsas ante el auge de los fármacos para adelgazar por internet",
+    "source": "El Economista",
+    "date": "2026-12-22T10:53:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZG5rOHJGNEVoMnduY3NsLXVTV19FcmRoV3otWDBXdkpQTXJ5TWpKMGpIYlI0MTdzZWxGQjBOWHBSZkh2SUxnRTJSUG94QzZLdVhlSFdiTXVYZ19wUVhLVHV6aEM3cjFPYVNmUENCNzkyTHFpdExmRm00OEh1YXRQS0IxSTlzUWYzbXpYT3FiOGY4QmFWWktBMDdUV2J5Vk43RkFiLWNLbkxQWHpBTkpIZVM3M2FYOFV1anUwOTZCd3dHdF9OVlVZb3E3TnMtWVRZT2pNWnc2cHNHbGhIVkZJNDRUVVJiOTBOVVNQUzRzbHZlR3o3WnNfQdIB-AFBVV95cUxNZG5rOHJGNEVoMnduY3NsLXVTV19FcmRoV3otWDBXdkpQTXJ5TWpKMGpIYlI0MTdzZWxGQjBOWHBSZkh2SUxnRTJSUG94QzZLdVhlSFdiTXVYZ19wUVhLVHV6aEM3cjFPYVNmUENCNzkyTHFpdExmRm00OEh1YXRQS0IxSTlzUWYzbXpYT3FiOGY4QmFWWktBMDdUV2J5Vk43RkFiLWNLbkxQWHpBTkpIZVM3M2FYOFV1anUwOTZCd3dHdF9OVlVZb3E3TnMtWVRZT2pNWnc2cHNHbGhIVkZJNDRUVVJiOTBOVVNQUzRzbHZlR3o3WnNfQQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Sanidad valora una reforma legal ante nuevas formas de prescripción de fármacos online",
     "source": "Diariofarma",
     "date": "2026-12-22T08:37:02.000Z",
@@ -3499,13 +3520,6 @@
     "source": "Diariofarma",
     "date": "2026-12-16T10:06:37.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGM0empTWjVlUnBoY3ZUa29scVNoOWVheTNvOUtuYS1FMHlBNmpBVUs3UUZ4N2tqZDlsalBxcWdtM3N1UlpFT0FSaWMza0RxZG02c3ZqLU93cWVrUXhpY3JMQWQ4MDNpYjF5THZLMi0zVXNjeFdjN0l1bEN2VExJbC1CbmtldHBrUF9tYVRjUjlSemM4RUxnVnhSQXlSQ2o2OXNyUlhfODR1c3ctakp6V3FnMA?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Sanidad quiere entrenar a los sanitarios para acompañar las crisis de la vida diaria sin recurrir a fármacos innecesarios",
-    "source": "El Confidencial",
-    "date": "2026-12-16T09:34:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHk1SExiN2xXbzRzVThEUjVwZTJ2eElGWXo0VGc1SUVoSHJBUDUyLTZ4dmFkN1hrTFVpUHQ5ajgwWWd3dU1xN0w5V0FXYl95NV83WFktOGFuQlNRTU5vb0JjQlQ1ZHZYSUZkTnI3dUh4SFFTS2lYc3NHakhzbi1EVWNhLTd6QXliV05vcE9rZW1ZMy1sNnlwXzU3cGZ5R21jVG4yZnlERXVndjF6RkdrOFdkYk80Z01mcV9VOW9jVDZSMEVQa3ZPUXJFWQ?oc=5"
    }
   ],
   "ciencia": [
@@ -3739,6 +3753,13 @@
   "aemps": [
    {
     "kind": "noticia",
+    "title": "La Aemps comunica un desabastecimiento de 30 días para un conocido tratamiento de la depresión y la ansiedad",
+    "source": "Redacción Médica",
+    "date": "2026-12-22T10:54:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSDViZDRXcmVKOWNQZlE1MmFwQ2xjZW00bHNROXZEZzZJSU1vb1R5ZlNXZ1haN3Z5N3daLUd5dk8wYTJOUmJwR3dsbC04b3ZpMWh2X2dNYVM4R2JJMFNxN2d6OG0wVDRURTJIaFQ0MjZfVGFYWUltSEpiMlpWYjk1NjhMNmhXaGU1YkFTQ3NBdlFia0hDZFlBVUVMSUoxZGhESGJRa01DMk9fSXY5RjRkSUtFaHFveUhBZDZYZWJCOEJSc0dSOVg4R3RrN0VhbW5yOUJ6SDZpS2RlZHJSRk1iay1YTWJKNU5qVGR0M0hrVlJBN1Q2NDlYbFhLc3NRWmdWS2pPUGpONWtTUVJ0dVHSAZMCQVVfeXFMUHhsWW9iWnNFdTE0RE1UUlJGMS1YWTNoNWF5aHZfcjE0TlB6U3g0YmVIOF8yRFRrVTV6czZUdjVBS0Uwc1FfMElCNU56U3JZaGdTT2F1dEVVR0dtYnZUcmxlRlowU0lPLUVZWmRUcFc3cjBMLVJ5b012U0pzTmVhQlhlejlMenA1TkVzUWFFN3ZLbUxwNWFmVURYYjROWm1EbUxDSkJJdkJTV2NtZjZUYzRIOVRMR08yY2FRLUppcFRrNV91NTJBRlIxRk9PRXFheVN2S0hMSEVnREYwVVc0alREdE1lMW5mRjNGS0hsMEZEdFBhbnE2VjhVQ1pXQWFzZ0RlWmE3Y2RjR181d284RklyMXc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "AEMPS informa de la retirada de lotes de test 'Multidrog' por comercializarse como producto de autodiagnóstico sin serlo",
     "source": "Infosalus",
     "date": "2026-12-21T16:51:41.000Z",
@@ -3841,13 +3862,6 @@
     "source": "Redacción Médica",
     "date": "2026-12-18T04:01:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPME9wak5oQzVjbmJtTUhmekRlN0FjZzduVTlPbjkxZFFnWndYckdTeVZDYUdvSkNvaDI5VlVBT0duSEFWc0xveTZiTEtZNEtDTGlTcW45TWFRcHFkdml3NTdYN2xKSDlNUFd3TDdOZWVITzVmUG1fbGlLRjFaWm5haEFQaDc0X2ktcncxT3NubFlVTWRKbXRhMHNYbjhESktVVDBuUzF6UVFWUEFHMGxPaGR4ZGxuMGg4Y0JXUzhwSUx5QVRzbWZUVmRLdEJ2bkwzUFA5Tm1yNHVKQmJ6c1NHVVZYUHg1QWvSAewBQVVfeXFMT2hTLWtRTU96aUxEbWhkaXhJdU5zNWVTZ3pKQUtXRWl3ODBJVmhaWnZmZGdyV2hyQzJ5WUVNeWtENlY0b3o3WjJ5TDVhRmpONFZkT1F2N1ZxY0ZvekRWUU1NT1VVME1PRTdUZjBKSldWdG1faDV1SXFMOWxLN0tTd0dYdjJKV05CNy1mUjJka2h6SEpQRGp4eXl5ejIxMDhadkR2WWh3dVg4Q042NTZ5Nkt2aTRzVC1WVVo0dWxYVWhGc0tJT1pSbEtIYkpsU1k4bEpHWmVaT1QzdmdkSW80V0hDUmljMjVSSEtQNkc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La AEMPS prepara mejoras para facilitar la declaración de dispensaciones de antibióticos veterinarios en 2026",
-    "source": "Animal’s Health",
-    "date": "2026-12-17T09:33:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcVhHUWh1cG5obTZCNmpZSEVYQlNaTENVV0JEcDU0TW42cG9zcFVXSjM1TlJSQ0sxTDZFM1RRSC1TMUhudGRIZDR1a1pad1padUJDTmNrek9RdG9XSkxnY0dfTHZNa0NsVGJwcmttTXZ6Rk1iUTgyZDFHS2pTcDFmUzRrSWhUcXNuWjNyY0h2RHF3WHFHdjQxZkdhX1JfdHc3VjZuSzZVVzZid2xNSUp1NTIxZGp5WTJfRlhhVW9zMVlIc25ad05vc3NURUbSAdIBQVVfeXFMTVJzMk9pQ0lBenlLMmJZbnhlaWtJRGIyWmQ4dEoweXVxSG83dEo0Z096S2x2ZV9NN1VaaVVPRU1TVEM3MWRvOHh2OC1vbkU4eFVjNWxnOVN5M0FEa2gwbnd0czFhM2ZDYXcycHhNRWhYalExOTI3dm96S3ZpNFJjY2M5c1lqZlBXekJyRFU2Vk5ObGotUWNEYU5lVk5WbGl0SGo4Ty05eVB0b09jRERoWDNnNW92VnlWRUY0dzdxNEEtN2FQTHdYQUlVckJleHpxSjdn?oc=5"
    }
   ],
   "farmaindustria": [
@@ -3930,6 +3944,20 @@
    },
    {
     "kind": "noticia",
+    "title": "La larga agenda de reformas sanitarias que hereda el nuevo Gobierno",
+    "source": "Cinco Días",
+    "date": "2026-12-17T04:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdGU0aERiR3dDN1RqUC1WdDkwQlFNOGpZSVBMdENJV2ktUGNaYkcwUzh3WHBfUmI3ZjhkRjVFSnQtQTlGMTRnWmxwTGNpcDFwVEk3OXhPM01sNXlKMFRENEY3YlZiSFRXcS1JRG1idHhhVnNHZm5uODVSUmxvMWFoMjhFMEFLeDFpdkRzVXpLMFBKanRPWnVrS1FQRGdxV3BWWXRQUUtCOEFTS2JweXkwMXhvcG5HN19vY05IX3RWMVhRM2tpNXZnQ2cxVGxzQdIB4gFBVV95cUxQU3RrclNGYWpVT01VUlp0cGJrNXRVRnNUWWY0REVOMlVpclcwZm1rRUYtQ2JJckpwRUJjT3pxenVIc2JXTWtwWlNicXdPM2dJZ0wtU3hfRXR3ZEJ4RDJQZVNrMlY2LXpMNFZEVEFoNEwwUTVkWDl0ZUEzX05vc3lyZjBCSFdteFA1VkdsLUlZcVFraVdqRFo2cjFUMS1CR09SODRlZTYyUHdaQ0h1ZmVhQzJ0UHFZV25jak16ZVNKQ0M1X1JPczFXV3pZSGdzbWhTeE5tcHVGSFhJYlhTUnVTTm93?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Yermo, sobre la elección de Lamas al frente de la EMA: «Ha sido clave para el liderazgo de España en ensayos clínicos",
+    "source": "El Globalfarma",
+    "date": "2026-12-16T15:34:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTGlLM3U5VEhIRXJlZlNoZDJQSmhlYW5nSG8zWnlmclNLSlRwZFZOV2kyTDJZS1R1NXJRNG5oMTNTdXNLU19XY1Y4c19KcXlNRFJ3dVB4N3E0MFhNc0N3a29FTjhybjFKblkzaWU1a0gxSmg1SnBqZ3NmOGZqSVg0OXQ5dmxPMjNZeUJwX3Q2VnFhaEdQWEtHeHgzTUdKZjNwRW44?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El ISCIII y Farmaindustria exploran nuevas vías de colaboración para impulsar la medicina de precisión",
     "source": "IM Médico",
     "date": "2026-12-15T12:45:00.000Z",
@@ -3948,23 +3976,16 @@
     "source": "El Globalfarma",
     "date": "2026-12-15T11:31:44.000Z",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDU5d0hjbm9uV01ZcDFuS1VkaXBaSllSMVlibWF0cnlYSU9jZ2lvRG9HVVZSVWJMN1JZaTBCNDM1eUxrME9tdnpySV9KX0Ytb245UmNCYVJGXzVEV0E3elFScldxaTlVaDVYVGI2VXl6NlJjcHRVbG9Gejl2YUROWU00dndNQ0ZKNlBtQzN4UzhBRjdNN1ZnSEFmOExaczJtN21kTk5GVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Farmaindustria y el ISCIII avanzan en su colaboración para impulsar la medicina de precisión en España",
-    "source": "El Globalfarma",
-    "date": "2026-12-15T11:16:34.000Z",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVV94dGZNaGIydkNnNUhCakxKMHJiZ2VUQ1hmaXZWeTlGY05ZY0pQQkUtbG0zS2VDa29kNFE5M3EzajNWUjVmNUVwQkxJQ2NPRUtWRXl3bkFETC1YMWxWWTEzZG1PbVg4VDE0VlFqUXE3alBaZDBMaVdfNlpFWFppNVJ2WUZxbTJRWlJGQjJhNXpJQkdnQTl5cnlFbEJ4dw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La industria farmacéutica genera una huella fiscal de 10.100 millones de euros anuales en España",
-    "source": "Forbes España",
-    "date": "2026-12-15T11:04:18.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGhaM0RTemdEd3V1blJ3N2w1c0FseV9RcUV1cTdTV0lZbEtwVTVTZXVhdGVGc1l3S2pzcXNrVlNrc1NiMUJibUNGSmpHQzIxSlpObXdmOXpydDhITnJ4NzJBWHp6Wm1vXzdrM2JKTHVGQW5DVFpNS3lKY1M2MkNhSHRYc29nQQ?oc=5"
    }
   ],
   "ranm": [
+   {
+    "kind": "noticia",
+    "title": "La medicina, más allá de la medicina",
+    "source": "Real Academia Europea de Doctores",
+    "date": "2026-12-22T11:19:04.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KQVRqOUdFdTdWSXJDeWl5eC14SnhMLWtlV3ptMXpsZno4NFVNek5pZ1RwRUpmanBFVWJwYXNObEJTTkJDMG9TakRidWRXQW5IS2w1cldMYlpFcnpVY0dGZ1RpRERJN2M4?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "Primero el criterio clínico, después la IA",
@@ -5043,6 +5064,13 @@
   ],
   "rtve": [
    {
+    "kind": "noticia",
+    "title": "¿Sanidad universal o turismo sanitario?: explicamos a qué asistencia tienen derecho los extranjeros en España",
+    "source": "RTVE.es",
+    "date": "2026-12-22T11:05:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPblN5bkZFSlpTSHVmZUZZbVBSVjFkVWRBdzdzcUJtdVFyeVpNb3NLUXNNN0JyWVRETmNTb3l1RU1UQUhlUEpGcnpVQXlHVmRCQ3B5T1dKb0lDUDVLaHRyOXJqOTE0dlVCVmwxNTRtcmRUVVd2VUZaQzhaaDRqZFY4RGI4cURTWjhJcVJJakNSRmlEZGdOQW9UV1Rva1JWMVFnUFhmd2VDdk0xVWdnNGhBLXo5d016TnVpdUE?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El Barça, tranquilo ante la investigación de un presunto delito fiscal que apunta a Bartomeu y a un hermano de Messi",
     "source": "RTVE.es",
@@ -5146,13 +5174,6 @@
     "source": "RTVE.es",
     "date": "2026-12-17T23:01:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUE9kdkR0T0diZFlycUt0LWpNd2Q1YWU5MWg4aF9MOGZZVEw3UUZlblF4aW5qb00wRHAyNkNCbC1YU1JJek5NQV9TMUJheEx5TmplX1ZsQS1OZ0sxXzVvSjYtZzRDTExJdEJWSU9nUl84c21YcXB0X3Y0UmJ3ZjR6eFhQZ2RLaHBUb1R3TnFzZk42eTUyTDhtZENhMW9Na1Q3MGx6YkQtV3NnMnBRWnZ2SnFIdDN0dGR2Um9pZ3pfWmFJZ0xvZXJVTTBn?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Sanidad investiga una web que receta fármacos para adelgazar a distancia",
-    "source": "RTVE.es",
-    "date": "2026-12-17T23:01:15.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUNLVWFmY3RhaTdfaU5YRVdROERGZHlxVm1hRGNvZnBmRFZaZUhYLUJaVXBtZXd4cmwzaHNJNTFYLTJzNGJfWVlJN2QyQ283ZUt0UUZwMFcwLW02QWo0UW1CR2t5Vl9qWFUzYmttYUxjbTE0WUlsN2VOdkV3WHcwWGVMN1kybGhpejkwanRtNFNrSzVUX1k3ZDhubGljYzBHUzBmYlJZMnVMOUNITUVqUnJR?oc=5"
    }
   ],
   "efe": [
@@ -5372,6 +5393,22 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "Elena Fernández-Markaida Goitia, nueva decana del Colegio de Psicología de Bizkaia",
+   "source": "Gaceta Médica",
+   "date": "2026-12-22T11:26:11.000Z",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3d2NTloeXVPUDgwenhfSjdjbnAta2tFUGU3OXNEMnZua0s0aDBHRktKVGdFMFVwRXdiTTIyTHg3b3BhMmtxR1l6eGRNVWFIbHkteXRfeG01QkxkaXpTMTFWa2NNSFF6Vk9wT1kxTENyZWgyVkJBRG1DYk1aU1lGa2w2QXcydEo1OG5KcjgwdnNDbTlYUUVQUUpB?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Castilla y León duplicará las ayudas a pacientes que deban desplazarse a otra provincia para recibir atención sanitaria",
+   "source": "Gaceta Médica",
+   "date": "2026-12-22T11:00:09.000Z",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ0NJbkQzLU9LWFN5SS1VaG53dm9MVk1YTHZiQTlhMHBvc1dsQmpYZk84eHBXTU44Y3lEeFJyMTRQVDlGcmxkRlRSNUZHY0U3TDFjSHlvVmMzblBTakpWZmlkNDgzRjBYd0hFdk90MXJEVlZIcXN1WTFwS3JPVE4wbmJ4SUJkOU9mSG1VYUVKbkQyM1hoOTJ3Q3NWMk9ZdmFISlZFZldTb3hMbkRsS1U4UDUyMFJCQ0U?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "Gorka De las Fuentes (Air Liquide Healthcare): \"La tecnología es una herramienta, pero detrás siempre hay sanitarios\"",
    "source": "consalud.es",
@@ -5517,14 +5554,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La Fe destina más de 920.000 euros a incorporar 27 nuevos ecógrafos",
-   "source": "Gaceta Médica",
-   "date": "2026-12-21T11:51:07.000Z",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03bzBxM2FyQUFhSFpEUmFmQy1wRXM1ZUd3V3JtbDBVVzkxRTdQaUMxU2NxR1RQZkhjcHVSSWdvSzlJV2RyQ0YtOWdrQkVFWkM0bk1JNXdWd2RXR0hUVjMxNlN4aDdWTWN5WkN0ZDEzdDVwZ1Ut?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Todas las noticias de ConSalud",
    "source": "consalud.es",
    "date": "2026-12-21T11:41:42.000Z",
@@ -5561,14 +5590,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-21T08:46:35.000Z",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2ZKYlZPUlQ5SmdEZFU0YWVwTThMOUFPaFJWOWM0NUFoZzF3NzhXSmtpYXI5Y2pLQjlrbl9iZjBIUjh4RlJjNFkxTldaaDJNZVZOS2RmdWFOcDgwX04wYktMVTFFdVY1cHJBTTBuTUROcVBXSjdibFNuRUozMzFaa1FqRDdFeUZmZVdsemZUdW93WXpGemc?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "MIR 2027: así será el nuevo protocolo contra el fraude tecnológico durante el examen",
-   "source": "Gaceta Médica",
-   "date": "2026-12-21T08:10:57.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTjMzZ3d5WUhZZVpyeEJtOEc0THQ0eEdKUTJ4NGFMczJyc3NMbVlIVzAta29GSDVNc1ZUZ3FvSHZfSzRKVUh5STZTb3RMUU5KbEttUHNOSnNIUVhUcEVYeklRZFlJMVI4MjBmQ2JsMmxlX2RMbGxGZE00ellwVHYycGZiQXh6cVdlX1lmYlFneWtwaVluQ2VqOA?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
