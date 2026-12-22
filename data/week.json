@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-22T08:28:11.391Z",
+ "generated": "2026-12-22T09:17:06.172Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "noticia",
+    "title": "Eduardo Velay, profesor de niños con cáncer: \"Incluso cuando saben que no hay esperanza, quieren venir a clase\"",
+    "source": "Telecinco",
+    "date": "2026-12-21T05:00:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHhhVTNRc25faERMODlJZXQ4QlZ6Q3pwNUFib3JjZFZzbnZrVm9EeGM4NElVV3J0UE9jRHozLWlVY2J6U3dFSmM1X2VkVDhNTERqY2JlcV9HYUQ4LTdBTnp3M2pQdktveEhwYVBlZ3M2LXQtcTQ1X3RjZFpZVVJ4dmhRREZIV0J1Zmt6d0MtSDhYTG1xZ3ROVzhWWVhmNGc0WUYyeUJmejFoQXFUYzF2WU1jbXJzWWc?oc=5"
+   },
    {
     "kind": "ensayo",
     "title": "A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epidermal Growth Factor Receptor (EGFR)-Mutated Locally Advanced or Metastatic Non- Small Cell Lung Cancer After Osimertinib Failure",
@@ -108,13 +115,6 @@
     "source": "Intern Emerg Med",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1007/s11739-026-04622-5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Safety and Tolerability of Difelikefalin in Adolescents on Haemodialysis With Moderate-to-Severe Pruritus",
-    "source": "ClinicalTrials.gov · NCT06593392 · recruiting",
-    "date": "2026-12-16",
-    "url": "https://clinicaltrials.gov/study/NCT06593392"
    }
   ],
   "doce": [
@@ -348,6 +348,20 @@
   "rycajal": [
    {
     "kind": "innovacion",
+    "title": "Una investigación permite detectar signos asociados al infarto con un reloj inteligente",
+    "source": "Infobae",
+    "date": "2026-12-22T09:01:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGlYT3k1YXlfSGo0WHpUWWExMmNTNG53bE9XcFVTYzhVbzdHWXFKd2NBZ01hZ19LOUdDS0FyWGUyOERydkZYUndGVTZNOHFZNTQ0T1RKWExfR3c5UFp4N21pekE1RmNFc2F6UVZRVHNBeldIWDhjVlFfaFJOcFZDRzJZQTJrQWY2NmhnejhEYllPVERMeWNOQ1FEcTRWVV82UC1pQmw4SUR6QzR4UldmMW9fdkRySVBmbGxERjkxTHRKM2dKQWZzdjN6YUoyU2RHd2tfZ3d30gHwAUFVX3lxTFB3RnVka2dlU21RaTUwbjdlWmlUYU5Zai13RmxUYkRVaDBRcU9SNkNwUGVSZ2V4Y2w3TkN1N2p6VThCdEV3N2RWRVIyZWZUZUJYbnRoSVRablJxUHZzcE5INEhiUnU3dUpqUkI5WW4xRG9oTTYxRmN3dzlPS1FxSmdpUWdiNUpYM0swNjVQSWo1TWtfenI0VXlNVlRTcjhHZndqTktfSkI0YUlWNVZLT0lXTFNzbVd5akUtaHR2QWFidjNBV2tpd0xEbERtRVozQ0ZCVzFkdnhXMkVJRW4xdlJGd1NjOVl4RDIxVzRyV3R4TQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Una investigación liderada desde Navarra crea una aplicación para reloj inteligente que detecta signos de infarto",
+    "source": "Noticias de Navarra",
+    "date": "2026-12-22T08:26:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3RsVDVDVVp0TF8tMDk1QUYxN3FYeGNPZnpjeVo3Nk9VR2ZRQms5MjVFZlZlZ1NJTVk3TXdlRnA4Wk9mTjZzd0otRDlwYXdwdnN2aVZmYjF1N2xnSE90VVVlLTdPbEM2SmdYNW1nVDFDUElndlNpR0ZiTnU2eldfMXE2Ymp3cmJKYXV3ak9rVDhzcjMyZ1JjMFpEejN6LWt2NWNEVXlnbEtWQktXU3VJQmNDb03SAboBQVVfeXFMTy01Vm5OeXZkVzZJTkJQWFd3RW15cmp3bEoxQ1pKdHFXM1RhTC1paWhUaFBsNVBqX0xhSl9GeWV2VWpRd1BYbXJtOEd3bGhBa1hMaWJFakRheWQyVk9POHA4ZnRBdFJxNE11RmVJc01CYjBPU2lONHNhN0g2NnJFZ0czbE5qV2RKTjZreFBTeDZZZ0dqMzVkbDJ5NzdiZzJsU1JFRDV4VEp0R0k0Z25EMDA0RlJBTGZkR0FR?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Una investigación liderada desde Navarra desarrolla una aplicación para relojes inteligentes capaz de detectar alteraciones electrocardiográficas asociadas al infarto de miocardio",
     "source": "navarra.es",
     "date": "2026-12-22T07:35:12.000Z",
@@ -443,20 +457,6 @@
     "source": "Espacio Diario",
     "date": "2026-12-17T11:57:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2RUUk9PR2sycVpyUFM1cWNHbFZuOGFZcHBJSl9GRUVlVndQQVVHaUVaczRwZ2FiLWF1bXMzQWQ2bDNQQUdfaFNwcUlFSDJDZ29lTWFKNlpIempWOTJ5WmhvcXc4cU5ZN2xtSXdFS3o4NFdnRnFPeVJPNFVjcUJsQ1dMR2Y5Zk9zYVhlRnk0VGJWcFZoTUUzMVNZdG5STG1zNzFRZDZVTENtUDhOcVJwb1FRTXpxeU81SEREWkdJTWd1ZTlMdEE?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Therapeutic advances in chronic liver diseases: new evidence and open questions.",
-    "source": "Ann Hepatol",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1016/j.aohep.2026.102505"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Non-Small Cell Lung Cancer",
-    "source": "ClinicalTrials.gov · NCT07659782 · recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT07659782"
    }
   ],
   "clinico": [
@@ -576,17 +576,17 @@
   "fjd": [
    {
     "kind": "innovacion",
+    "title": "La Fundación Jiménez Díaz logra un diagnóstico en el 90% de sus primeras broncoscopias robóticas",
+    "source": "La Vanguardia",
+    "date": "2026-12-22T08:19:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMElIRzhJT0RSS1gwbXk3T09nSEJneXcwMnBVLTFuSTk1VG51dTJ1bG1zamNkQlNGMzZGZXl2N1pUR0NmeGpIWTZSa1gwUmw5b0Z5aktZeXItZXp4WUtrUU5oT0dHcGV2WVZkdGFhOS0xV0NIenpsM2QtSW45R2MwODRqMGlFbkp2SDNreDlPZmFpcmkxenc0VFlYclpGeTZQVG9Lc0s2M2JzZl9LRXNlaE9jaE1SbnlCdUhVLURtNGVNVld3VnUxTXZUc1ZlU25vSWR5VTlMTFYyNWVDanlHSDRJeFJmQ3UycWVZZtIB8gFBVV95cUxOMWpnSm1VeGFFdkRiQUlzbVMtaUFDRXNzVklHdlE2Y1RSZlZLY0xmQ3k0RDI1b2VuU1o3QVo4bzBySWVyMmdrTXBvV2JkNWJERzE5M2FfaE5IN2hJVUJUZzcyOGMydUNVN3c5ZlZCMjlhWW1sZXM1by1QVmJiVXZCOVE1a1FlVUk2RXF0QzM0dmtaTVFfaC1sa3NOMEJjeUg5Wmx2TkcxLWdZaEdETm1pVmN5eDdpSENQMzVMdzF1OGUwQ1ZqdlJuTXVkM1FWVzRGSTdTS0kyRGItT0ZOaHJ1MXZjQVN0dWRXekJidHRjVDJDUQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Las primeras broncoscopias robóticas de la Jiménez Díaz logran un 90% de éxito al diagnosticar nódulos pulmonares pequeños",
     "source": "iSanidad",
     "date": "2026-12-21T21:28:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa19XVDdzQUNBVGphVElFYl9KaVVoMGk1a25DelpfaDREQkRiUTRfWklKMDNfY0xrbjdDQTJIeG9iWElYTERFcFVxRVhaTkh6THRjRGs3dTBGVEVYcGE1TG1Gb0M5cVFIZFB6T0lFalBacFhfSUFwYTNXcFZkbWlieUE5MzlMTWtjc3I2ZVRfU1I3ZmlVcmlva0x4VUtRV0c1QWNuQ0cwM1R5YzZuQkhKSHl4UDF6TVRzN0Njb0hrSGdCY0ZJVHdTLXRncnpvRnpHTEw2ZURWQTc1UQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Fundación Jiménez Díaz logra un diagnóstico en el 90% de sus primeras broncoscopias robóticas",
-    "source": "ConSalud",
-    "date": "2026-12-21T15:40:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTG5oU3VPOEdlNFU1Sm1XYy04RHZiOTNOTFM2a0F6SDVsNkYzZmRvc29Sbk9UNGszVlRNdXkyck9McmtrU2J1VnRuTmtCSERtdDdhVjZGVmt4S3dXcHREOWVjY0gwckxheFZTZk1ubHRXQ0tZREFGMUZQelZaeXhkNmVjLVNWRDAtT1dNRmF2QmRpMjdFTW5FOEdZb3NqWjlEREJnMGE1clVmMkF3THhMazl3WTJIaGRWMjBoSW5KNUtRREdZQ0VIVEdIUmU0QkhLNmdmUndDUGpKVnRDLWZLbG04WTlVdzg?oc=5"
    },
    {
     "kind": "innovacion",
@@ -1268,6 +1268,13 @@
   ],
   "ninojesus": [
    {
+    "kind": "noticia",
+    "title": "El Hospital Niño Jesús evita 30.000 noches de ingreso con la atención en domicilio",
+    "source": "ABC",
+    "date": "2026-12-22T00:08:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnNTZHNzbVpNU0RXWTZBZXd3SkU0MEcxWXRISU5YeTZydDhGR3VHUWZzUHRkdHl5eVZ0Z0ExaFBlZHJoNDh6WHdXYzdNN2NRUlVOQ2ppRmlLczZrbzBLRHhSLU9EUVNvdzVqVUNiNkw4Y3d1cjZPcG9BVlJqaVlpM2V4OTk0TU5SQnlQMFVIZ01OMXhpbXBZczJrLUd4V0c0YWJEZNIBqgFBVV95cUxQVUpSOGQtbm5TNlE0ZjhKRmFCZDJaSXBCMnNlNTJtY0NMQ2Ixck1SUDFkNEdXMWNlc0JJa1ZhQzdDbW9nNmVza3J0Z0lhV1p5d2Vvc29oZTdsN0JSNEg2WlQ3ajVjeUFKQ3RpLXJhWUd3MXYycDctdTdBU1hPdzB6M1RwaVV1Zl9JUUo1Yy0zZndTSUIyWEhjVHRNRmFzRHBOT2ZpSklYLVczZw?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El hospital Niño Jesús refuerza los ingresos pediátricos en casa con una IA que controlará a los pacientes para apoyar a las enfermeras",
     "source": "20 Minutos",
@@ -1371,13 +1378,6 @@
     "source": "Instagram",
     "date": "2026-12-19T17:01:38.000Z",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UaEJvQVp1bTMtamFiMzEyZERHN0tIdWJHOUNOTXVQUkUzTkFVOXdPZnJUTXBxZEJ2R0Y1SnItTTZkRHhyMUxVOVhBWnNEUHVIZ1dUMFZB?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Presidenta Delcy Rodríguez lideró despliegue de salud en Caracas y otros estados desde el Hospital Pérez Carreño",
-    "source": "Ministerio del Poder Popular para la Cultura",
-    "date": "2026-12-19T01:58:07.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONUplRm9LVEpUNDRVRnIzRzRKNmZvTkY1X011UWVnNTJQc1AzSDJjSkFxTGRuWEpXMDIxcmYtSXQwaEs2S1JOS3ZjWGlhVGZaOTFiU1ZFMlotcEdHQzVqaVVURGl6b3ExMGo3em84ajlWckx4UWx2Zk1lazBNTDV1QVc2X2ZpcTNldlZ1R0NNZlFzUmxtaDFGaWZIRC1wRTBIYjNQSllkOUF6X2U1WUdKNVZxcDlvQjUwWXhMMzhON3ZFaGtWYWx1X1hsVk9qYzFORVY5SzZfb1JDblJiSUwxclZubGtMcTA?oc=5"
    }
   ],
   "alcorcon": [
@@ -1805,13 +1805,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07037459"
    },
    {
-    "kind": "innovacion",
-    "title": "Fundación Vithas premia la investigación en detección precoz del cáncer hereditario y seguridad de la reanimación pediátrica",
-    "source": "El Seis Doble",
-    "date": "2026-12-16T23:03:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaXNvcnBFbldndGhmTnNCN2psRDA4enZ0aHJtTm01cUdtazZLcVVHMTJqOENneG1ibmFHbG9tTDVSdHVGaDYtNzV2eE5ZWjdRLVU3TmRvWGNCcFRrREk5NE9RNlJjMXBFNDhXT1Q3aVRxOV95N2lYNHhyOEEtblRGZXNxd0h3Y3laNXJnZUZBQm5sdDJsTFBDSktFamVOLXoydkdrR0NYOEJKMmJTcWJmbkV3ZGxDWmNDSXBmM3lEMmE5S0VCWFVTdUcyX2t4NXNvQUtrRWhqQkNCSW10RFdRVlVtODJpQmtQdXpoMmwwajA2R0lJaDc4UlhYZmdxQQ?oc=5"
-   },
-   {
     "kind": "noticia",
     "title": "Vithas Madrid La Milagrosa se convierte en el servicio médico oficial de Voleibol Madrid",
     "source": "Vithas",
@@ -1838,6 +1831,13 @@
     "source": "ClinicalTrials.gov · NCT07979920 · not yet recruiting",
     "date": "2026-12-16",
     "url": "https://clinicaltrials.gov/study/NCT07979920"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Fundación Vithas premia la investigaciónen detección precoz del cáncer hereditario y seguridad de la reanimación pediátrica",
+    "source": "Interdiario",
+    "date": "2026-12-15T18:42:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZFZaYjJrTDBkM3ZBMTF1SHE4Qk1ZQ1Nsei1iOHlmb2dVQnVSTlhoRGNTWUtwcFFMYXRrZExLS2MzYWZRbnZyS0l3QjlGd2VWTE9ZTDZnc1Y1a3FLWGE4eTNkLVpYd1JUV0E4SXlzQW9uNUdXRi0td2lJZC1USkZfYTlmUDI5YWhqaWlHbHFCN3IzZm1HWm1Fa2FPTWJZMHVGbU1XckdXdkNNVDROMER6WDhlY21pRFhOeDAyUGk3VHN1WlA5dldVVFRYSVBuWVgzZUVNalQ1R2U3UGdELTJLb1lfLUtOV2pYTHZYYzdLUQ?oc=5"
    }
   ],
   "pfizer": [
@@ -3397,10 +3397,24 @@
   "sanidad": [
    {
     "kind": "innovacion",
+    "title": "Sanidad valora una reforma legal ante nuevas formas de prescripción de fármacos online",
+    "source": "Diariofarma",
+    "date": "2026-12-22T08:37:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdS12aWZmRW9YNHVFQkhUakJWQUpkaVQ0UDZ3OWNQR21vcHN6TGlDNVFCZUhJSDlpYWp2UTFMb1lKdGx2R1JPUVFWVGxBTEJRR29QZGxyMkFyemRzMUx5YTRPVXdJUXBxdXFmMF91N0VObk9FOFZBSUdybXUzb0hKaVRHdWZOTHBsUmphbHFqa19IYk5mS3lHQXFwbm44aF90TjBDdS1YalZQUVgxSEJlVnZCXzBnRnpfWVdIU0pB?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Sanidad lanza 'Menuda curiosidad', una web para que los padres acompañen a sus hijos en el descubrimiento de la sexualidad",
     "source": "Heraldo de Aragón",
     "date": "2026-12-21T18:38:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWU9hLVAydXMzclFwV1V3SjJqWW9wcC1RU1V6T1BzVkgxX0RnY2RxMU5nRVRxTklyVGkxN245S3llNXJZVkFRMS01RER5aE4xd05YbkVYd2ttNm11WXY3U1l1ZFRxXzBsdGZlZDYwZ3pMVGRtdEVlb1ZXX0dJTVBZMFJBVWhZRkN3bklabWhkakNTLWVzNWhQeGoxLWNzNGEyR3g4VDh1UmRoLUJaYjdzVWc4U1l5VFByQzVZVnU2Q3pxMDlj0gHKAUFVX3lxTE9zUHljT1AxQ1p4Nk1CanVvQ1l4NHoxVWx0ZXl3OFZVeUZhYW9iMTRyR0FEM01RcEw1TUt4cXppMWVVMmtBWHIwUFltbEdrNW5RTndoRS1udjF5elVWR0d5X256Q1ZJeVhDdDMwZVhMeHhkRXUtNjRCMXZVSWNzbExtSG14TG4ybVMyM3N2bDl4dWR0a3k0bDc4Y2lDYnp3cGV4cURkVlp5SHZKcU02dzI4d3M2ZHUwSHdNc3ZFaGM2Y09lUlJsdzlscmc?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Sanidad publica dos guías para abordar las autolesiones en jóvenes y facilitar el acompañamiento desde su entorno",
+    "source": "Ministerio de Sanidad",
+    "date": "2026-12-21T10:44:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NbEdQWE55OXJaZGNoZF92cmN6RzhEWk9IVlFFalE1VGlkY3dfbDZKanlXNEdxR3pSV2FSai1hUEJweHRvV05PN29Dek42MlZJX2VMaDVmbGptbVgtMUF4MF9XVDdJNDliZHc?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3492,20 +3506,6 @@
     "source": "El Confidencial",
     "date": "2026-12-16T09:34:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHk1SExiN2xXbzRzVThEUjVwZTJ2eElGWXo0VGc1SUVoSHJBUDUyLTZ4dmFkN1hrTFVpUHQ5ajgwWWd3dU1xN0w5V0FXYl95NV83WFktOGFuQlNRTU5vb0JjQlQ1ZHZYSUZkTnI3dUh4SFFTS2lYc3NHakhzbi1EVWNhLTd6QXliV05vcE9rZW1ZMy1sNnlwXzU3cGZ5R21jVG4yZnlERXVndjF6RkdrOFdkYk80Z01mcV9VOW9jVDZSMEVQa3ZPUXJFWQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Censos de electrodependientes y reserva de fármacos: así es el plan de Sanidad ante apagones",
-    "source": "Redacción Médica",
-    "date": "2026-12-15T11:22:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN1dnTXJ0R1VrNEdnNmlQdWNZMTdGem1jQUNhSHEzUXc4V0pDNnlTTURwejZ6M0pzZXJTUXdWVUxZZk1rSXVicGlrUHRSYkpha21LWjdQcnkzV1RvS1R5dFdQa0VSZXVoMDNRY3Z3ejROSUdpdEIwWGlmTk9RWU9hRDJXckVhVGFaSUdZQTFEOTVaNEk3SVZMY3NIUzR5YktLVkMweXJCRlBoRWdyUmRQb29Ha3FHbDlHSWlkVWZVcmF5WDlhTkxlUVJhbzlKcGFYaUhpbGhxUkFXbHRmWnRjeDNkcTZ0alJ5VXo4ckgzOXF2d2hGTVM1RFNB0gH_AUFVX3lxTE1TRnRKaGg0WHQzV2h0b0N1YmFGdnc2NUNqdWdCS1h4T2tTVXRSekdJelB2RUNNZEFYYk1mU1kwSEsxbzlNdERZNExtQlBneDA0WDVZVkxKemJLQzVuYlBvLUMtNl9Vb1BXazZqUW5ibmw0SmMxM19KZVNYSEtkM0RZWnpoTTFKUkZFRVRUcXh5NGNQcTNqbTR2SnU0QVo5WW8zTE9pQnJRcFBzWnRwejJOYTNGRDF5dGFEbEhENEVQTUpNMFU5WTR3aWFlN2dhZmZyNzE0ODVkZG0wTXc5WVVDWklYTFJROWhqUVJ5ZlI5U19XYUFjT1E1NHlweE4wcw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Ministerio de Sanidad publica plan de contingencia ante futuros cortes de suministros esenciales como el apagón previsto para 2025",
-    "source": "Uruguay Al Día",
-    "date": "2026-12-15T11:15:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNczg5TGRaZzdHSFZyZ01OdmowandseTZzZVM3MjhwRUszWWhIT2FDOFk4cG5HZTdnaEJzbEhjVW9FbFhDMDAteGRKVW9ER2FkOHZhekZXajVBVVc3WUFSSU9TeHQ0N1ZUTjdwcEFBRU5kQnRlNUlQZzF0M1c5VmJGb1A2eW1rN01oWHgwdW9SWHNOUlFUNUt4dEtlWEF6NmxXMVNaV0NMOV9hQnk0X1BsT0s1WFoyY2tEUWc1M3IzcUxpRDdhLUh0ZXBkb1FxRHZuRGRQdWV4UlJ4eHI2cEIxYXJveG05a2dmeHBKVl9pODM?oc=5"
    }
   ],
   "ciencia": [
@@ -4259,6 +4259,13 @@
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPek9HdDFPdTlpbFZFenRSd0ZQcEgyd1NfTzZpeVJKOFgtVG44SnM3M1hISEhfa3l0ampIaUIzRWZoSTNKenk1Wl9FcHhGeWxMb0R0eWZUVWc1c0ZWaFpQMEZEdnFpM2R6ZGtUQXdIQzZ3SjExdE5YeEdrVWxkdmZva2VHYmZaeXIzaXpiSHRsQzdpNF93MDY4bVUwV08wSEJaSkZpbG5LajJ6UzV0X1RsZUx0eWd1bEt1WlU0ZnhGZ091R3lNS0E3ZkJSUmxwdXdyMUlFM0pyUnZ2QkEtOGc?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Madrid lleva la movilidad autónoma al transporte de residuos en el nuevo Espacio Urbano Inteligente de Valdemingómez",
+    "source": "Diario del Ayuntamiento de Madrid",
+    "date": "2026-12-21T13:07:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMlFfcnh1TFFlY3pFMWNGSjRBMGc0VmR0RGctUDlkRHl3eW5pdzJGb3BkRmFpWGlZbXdONFNVckdrOXF5N1JsMmJNWkQtUnF4cUhCTEN2VjV4bl9KTkRYcnBNd0hXUnpiaTdZcUNZQlJkdE9HYm40cEY0Yl9rQWNLRkx6dTJkWnZmU0ozRVlUZmtpS2hwUjRrYTRlYkdnME9GMWk0TmxRLWRDVEwxS05wQnpLS08ydDJnbXJpemxGWUVWdDBvbXItSGNEdzY0cGZxdzN4MFZhZUp2RWlQdUFUUkhEcXlFeGZuX0VSSmNRTFhwVGZVekE?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Cross-modal completion and robust inference for EMG-IMU/ACC signals in wearable upper-limb rehabilitation: A scoping review and evidence map.",
     "source": "Comput Biol Med",
@@ -4348,13 +4355,6 @@
     "source": "Plant Dis",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1094/pdis-05-26-0962-re"
-   },
-   {
-    "kind": "noticia",
-    "title": "Tres estudiantes de Veterinaria de la Complutense consiguen Premios Nacionales de Fin de Carrera",
-    "source": "Animal’s Health",
-    "date": "2026-12-15T10:38:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdTBRMEMtaGhBOVE1TE9wZjNqMXNFT1RZLW1pWDVrNFhGaTJ2aksxMmprUzVpcDBYWXM5SjEwUnljbmNTeDROYXE2cEZUeFBHMEFWSEtFVi1YWmRDTVJ3ZHVoOTg0dXhmZ1poSkgxZ0VHUG9qYTZSRmN2UGFVV2hQVEpYd1FtNHNBUHp4bkdWVXpWd01PMVljbjgwTHcwb004UElHQ2VDamFPSExwOTd4emd4MGM2YmhTa1AyMHR0aE_SAcYBQVVfeXFMUE41MnJMRzFid3Z3QV8wcHhRZGNZYUJhWG5uYlRqeHcxeE5YWl9SN0dNSEsxSnNvYnBkYm9pN21vYXF6YzBONXV6N0NZLTM5Q09nMUN4TFN0RHd6Mk1lR1RXSnBsTFQxaWIzbmpWTkk3OElkQnRfNU5KRF9mQk1nWU01X1o0OVRIdVNNNWh5T194eFlTbkNkQVQxX0pmelFDM24xU3ZmUlFiN2VwUk1raDFJUTZBVjVDWEZEdF9QQWVhNnFyUzBR?oc=5"
    }
   ],
   "uc3m": [
@@ -5372,6 +5372,14 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "La biopsia líquida detecta resistencias al tratamiento en cáncer de pulmón y mama meses antes que las pruebas de imagen",
+   "source": "ConSalud",
+   "date": "2026-12-22T08:42:20.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRFVTVHhnRk1vTk1sNk8zajhIRUxLZmQxbng0eDBINUM1QjQ2VFE2V1ExZElwR2NpbEZTMHlfVUdWM1VjcGZNZ1JGeGRTdWkxRWE0VkxrTEx1SVpTRnBUOV9xUnlHTy1LeHZ1T0N5V1BrSTh3SVppMDFObmY5am1Db3BoTlBBbFFIRldSemtiT3JQQjI1S2ZTTFFTWTdQUWdFWGQ1ZEV4YmkyUGdrNHRMeDEyeks3OVFzQjFVNjhHb2x5YUVUTGpZTGtSeHY4WUhXWTU1Q1FobXQzWGltV0JLUWpacjZHQWdlTlZjZDB5Rzl5RlJuMnc0VnpVZjVnbk9LRFRSQnpiZw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "innovacion",
    "title": "Aplicaciones de salud mental sí, pero con reservas ante la IA: así se posicionan los psicólogos",
    "source": "ConSalud",
@@ -5561,14 +5569,6 @@
    "source": "ConSalud",
    "date": "2026-12-21T06:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTjJydVdYbDhvQkMtTFE3bnJnc1U5VTlSczB0R01VTTQtWkkxM3gtbWJYbUpaWVl3dl9ZZnlOcm11aDZqWHpaZ2ZpdHNUUkI5NHA0VnNjZnh6VExvZGl3OXBkWnNDbHAxTFNWcG0zTDNXeTRhMTJLRU82Z2x2WHVQQ2d6bEdJLWpVQTBpSnEzX3BhcGY4NHJtOURMbG5fVGwwUGN2a3BnWFVOOXExZmExNHRHQkNsa1VaaGZEV1ZjVlZPNGMxQlotbUUyNk9nR0NhUTRPNEM2TUt1eTVrZEdtWVJUbW9HNDQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Descubren un nuevo mecanismo por el que los tumores consiguen escapar de la inmunoterapia",
-   "source": "ConSalud",
-   "date": "2026-12-21T06:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNGgxU3U0V3VfOENvOUVld21fTmQ3QXQzMzRXdjNoeWlQaTFwckxjVUo2TVQ4UGFWcllialIxSkdsUUhIRmppY3FMZU9PUU1pcl9fT284VGxRRHVmTm01ZDlTajdwczRSTEp2X21sRXRLQU1UVGxNc3hldDZwaVJPNzc0dFp1YkRJZEhfTFU1OG5MVXhQTDlab2hSdmpOVlduNVVGc09xTnF5Nm9UbTFzb3ItcmRuUl9VdW9FUzlhXzkwWVZUODRqX1huVEVpb3ZLRXJSS0lRajdkMndBVHFLdjRqNm4yLUtnOTViUmJSYm1pZXdTVHZqcTdhemhoSmp2enJkWmhkZDk2R3Q3TElnVFdvRUM?oc=5",
    "outlet": "ConSalud"
   },
   {
