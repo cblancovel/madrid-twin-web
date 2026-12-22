@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:06:32.041Z",
+ "generated": "2026-12-22T10:45:32.283Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -347,6 +347,13 @@
   ],
   "rycajal": [
    {
+    "kind": "noticia",
+    "title": "El Hospital público Ramón y Cajal logra el 'Sello de Excelencia EFQM 600' para su División de Enfermería en su primera evaluación",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-22T10:39:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQWVZdy1LTk5PNkVCQ2dJb2YwV05XVXgydjFfbS14S1cxU3dLelVCVm1Ia1VIZEMycmRNTVNpSFNVcS1QVjZUS3lxNVRLV3FTM2V3UGg4YmZMZV9pVVUyT0g1Ri1jWU03U3BZd2p0aFI5aGdFZ1JneFBHcWFEazktb25RWEtKdlZQeVZING9kWVplenFqR21rRU54RDFfY0lPUlNYSnlFTmtWaGVMR0lOV0ZjNXVYREVkck9JRnpmamstNWlBSGtwbVVkOVpuejZyU2NQRG1VdVh0aXIwakhSRm9wQ2dZUmswVEE?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Una investigación permite detectar signos asociados al infarto con un reloj inteligente",
     "source": "Heraldo de Aragón",
@@ -450,13 +457,6 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-12-17T12:17:19.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSVBEbVZjVE1wZXZwUmVNSlN1TGRCUHNBMXpvdnNRLWUxVjh4ajJjal9idmRuU0syZGpkZEwxV3FwQnJnV3dCMGRKc041QTNMYzhkTHFGNGRIQjZYRWV6ajE3Qy10UVhXYk11Y1AydnpDU095N2FiY1JJTkZxR3Ewc2tnVXJYSW51OTExUGgxUWxVTkxWdmQ0ZVcxTkF3T1BmaGNSNnhBSXdVWWM1cEhyOExQcWRJY01yYXR6YTZ5bHBHcllOZENDNGY2MFNrRkpZYnRqLThGTWtIXy1zOVE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Cerca de 400 personas acudieron al ‘maratón’ de donación de sangre de otoño del Hospital Ramón y Cajal",
-    "source": "Espacio Diario",
-    "date": "2026-12-17T11:57:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2RUUk9PR2sycVpyUFM1cWNHbFZuOGFZcHBJSl9GRUVlVndQQVVHaUVaczRwZ2FiLWF1bXMzQWQ2bDNQQUdfaFNwcUlFSDJDZ29lTWFKNlpIempWOTJ5WmhvcXc4cU5ZN2xtSXdFS3o4NFdnRnFPeVJPNFVjcUJsQ1dMR2Y5Zk9zYVhlRnk0VGJWcFZoTUUzMVNZdG5STG1zNzFRZDZVTENtUDhOcVJwb1FRTXpxeU81SEREWkdJTWd1ZTlMdEE?oc=5"
    }
   ],
   "clinico": [
@@ -540,7 +540,7 @@
    {
     "kind": "noticia",
     "title": "El Clínico San Carlos impulsa la detección precoz de la desnutrición clínica para mejorar la recuperación de los pacientes",
-    "source": "consalud.es",
+    "source": "ConSalud",
     "date": "2026-12-16T13:19:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORkVGYXV0OXV1djNKVzVmSWFBMjZ4WXRZcXlRYXVDUV9DZzFscTBpWjdteWN4NFdZVUJaU003WUdBR3F2MHhNV3k4bldBMmVkM0I3RTNDNWdBRy1WbkNyZERzVk9sVW0zVThNLTBTUGNYdUIzN1ZXMEJPNWwtOTg1SHFpM2lTNGM4VXBJNlYwMXlvTHJqMUNuVW1iZ3g0WHNqQTlpLU5jX29rZHdPMS1aZUF4cUZnaFpnZEEyLVgwamZZZW9LRm9mdjdLcHhWYVpLZnVlZkRHWWRJMVNZZDF6cVBJdmpUc2RpUHhPUV9xczVnaW9adm1Xd2JZOUVLQU93?oc=5"
    },
@@ -3982,7 +3982,7 @@
    {
     "kind": "noticia",
     "title": "Reunión del Patronato de la Fundación RANME",
-    "source": "Real Academia de Medicina de España",
+    "source": "Real Academia Nacional de Medicina de España",
     "date": "2026-12-18T07:39:27.000Z",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiV3FxaVpYek50T0RXMU5oVTF4TXlqRTFlc003MWVjblo3ZmZFanFubWgzLTBtTmQ1VjlFVlVyTFlkVmJ0d2U2YUd2dXp5SDlxYkgtTU82MVhrcmRDSEF5M094UkVMd1ZGN2hOVXdKV0RtTU1SRlQ0U3V2c3VYdw?oc=5"
    },
