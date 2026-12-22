@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:33:27.399Z",
+ "generated": "2026-12-22T22:22:09.375Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -4963,10 +4963,17 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Fátima Matute, consejera de Sanidad de Madrid sobre la brecha de género sanitaria: \"La medicina del futuro es la que trata al individuo y no a la enfermedad\"",
+    "source": "El Mundo",
+    "date": "2026-12-22T21:09:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEU2ZOS0c5YjVZLTJ5N202X01xU2phVjRkcEtaQWZnSkZ1UzJQYzFJNlFwZUZnbXJrd2NTQ3pSTEV6UFFrV3Jnam9WT1ZHLW42aG16YzFmaEh6NWRaUUdwNUVTTkZOUUVjRHNZdWpyTUhmSllveDhOctIBeEFVX3lxTFAwWnB5TEdMcHJTZ1FuNGNsdlN6YzVHTnBBSTVNMmRZbE5lUzZMWUZqUUlzWFFPNHllVWphLWJlTWc1ZFBaZkVvRS0tVU9GbnY3bFR1Z3hOcmgtUko0dDh4Q0Z3SUFsUk9DRXk0WEFWLWVEMmVxY0hRRA?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Duras condenas a los médicos que cuidaron de forma deficiente a Maradona en las semanas previas a su muerte",
     "source": "El Mundo",
     "date": "2026-12-22T18:50:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVWDliTUJvUEF0WXBMVklLaWgtMXUzLXFkQTB0WjJRQ2hUQVVZQ0xWbk1TTUxMcDNITFdoUHp6d1pzSkZQNDZBY1p0ZVpxNGxBUndCZUtsdXFrVTdZZFpwby1QOVpKV3Z1QUlBcHpYRWNXQkt3STVYeXZhcHfSAXxBVV95cUxNalEzaG50aWxENXhWSjVHWlVFeHZPTC1VTFNRdkx6ckIxWGZTTUFLLXh1QmlWRE9XV0J0M2RMNDhpd0ZzUlROQkx6UWVOZ0tYdktma0xfRjhiNFJBbC1kclRrcEU1WDdwM0VTMVlFaHJ3Z1Z2cmZFRUpSRDZo?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVWDliTUJvUEF0WXBMVklLaWgtMXUzLXFkQTB0WjJRQ2hUQVVZQ0xWbk1TTUxMcDNITFdoUHp6d1pzSkZQNDZBY1p0ZVpxNGxBUndCZUtsdXFrVTdZZFpwby1QOVpKV3Z1QUlBcHpYRWNXQkt3STVYeXZhcHc?oc=5"
    },
    {
     "kind": "noticia",
@@ -5065,13 +5072,6 @@
     "source": "El Mundo",
     "date": "2026-12-19T13:50:02.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kNU1DZUhtek9wcFRhWE1Ia3BxenZoeWtfV0E3TjFJZHZFa3dMbUk3R3ZieFZkSUJTWl9tX2VOZkxvbExlYlRSOURWamx4UTZPSTVqSDdzMll2dWhuZm5ITnl4VW4xQ1ZYSGNUbDBFVVJWRTkzRG5VS9IBeEFVX3lxTE55QmVpc0xkd0F0cFRIcWZ6NnFhTXpka19IcHdmUlB0R2cwUDYyZ1RETEwwZ1BqNERlQWFMTlJFeVQ0VklsT3Z6VzVKcnozMENUX3g4UnhjaTM4b3MxZ3kzM3R2RHk1WGdNSGtWVXoxV1p5c3p3Q0NZTw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
-    "source": "El Mundo",
-    "date": "2026-12-18T21:53:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDbjhZRGNnazZyQy12NUlXQllSUmoxankzOTJnV2RmQ0o5TWJzTnFHWk4wZk1GazI2bU5sdzl6WU13UzRfQkdyVlBYVU9HVlFEX2oycjREZkFGM1NHdzg2cURCM2dVV3pCWkpHT1dmd2dYWGJCaEZYa3pR0gF6QVVfeXFMTWZoN295dlFkN3RGNUx6MElibDFXZFlOdlFweDdoblA2VjhwVF9SQ2F2TUJnTFZXTzNfdHgxRzRHalFSLVhQR0NRRkREMnVpSVFoYWprLVl6bGstTmlaWWFVdm44cmtsZDNrSDNIVFBybjVnVDNlRmRPeEE?oc=5"
    }
   ],
   "abc": [
@@ -5520,6 +5520,14 @@
  "prensa": [
   {
    "kind": "innovacion",
+   "title": "Los análisis multicáncer ganan terreno sin aprobación de la FDA y con evidencia limitada",
+   "source": "ConSalud",
+   "date": "2026-12-22T21:30:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1JURGpmeGh2SGhXcVB4bWlFSUlzQ3Etdkl3ai13dHpnYmtrRGFqRVdxUklqeXg2OWdXRHhjR25Xc2ZnbUVVV014TnJRU3RhY09rRE52RjV3eE5TY3l2cTZFVmc3Uk9qSFpObm5NWm9aRUxLc2l5N3lIZGI3WW10RmE5cVo2SE1xcTdNLXh5WmJWMkNpbHFsMktLVFhGMWYwbEItNVdrSF9FYWVFUGVOOTlfQjJkWml2NE5ma0xHaVY0YWRIamVlMEx6UnZVMlBTQUpZRS0tVklFeXdSY1E?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
    "title": "El IIS La Fe aprueba un presupuesto de 44,46 millones de euros para 2027 y un nuevo Plan Estratégico para impulsar la investigación biomédica",
    "source": "Gaceta Médica",
    "date": "2026-12-22T17:25:25.000Z",
@@ -5536,14 +5544,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Noticias breves. 22 de diciembre de 2026",
-   "source": "iSanidad",
-   "date": "2026-12-22T17:12:36.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FX1JGQmZ2VmpERkpEVEExUkNsNXdTYUVFY0E3Y0dLUjR1cXJ4Ml9SOVVUbExCNU5iYnFNdk9Dd0JFN2NyN1hXenB1Nm9qeXhOelRMbjJ6a2NyajZNSG5ieVhNTVVFZzFPV2JCT3Z2RlBXN0NtaGlV?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "La pediatra María Chiné, nueva presidenta del Col·legi de Metges de Lleida",
    "source": "Redacción Médica",
    "date": "2026-12-22T16:51:41.000Z",
@@ -5552,19 +5552,19 @@
   },
   {
    "kind": "innovacion",
-   "title": "El País Vasco compra 96.000 vacunas contra el herpes zóster para 2027",
-   "source": "ConSalud",
-   "date": "2026-12-22T15:31:30.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXMzRm9vSlhPa2llbUlrUWthX1lLUGppMlNucTIxbXNpMHdMMWhLYi1nS1pTd1AxSVE1ZXU5S1U1Z2FrOUtQQXQ4eGkwX2RlU2FqRWpvRTZPcVAyWnRwVldfZW5obnZEZi1DMWNmSmI3SFhBR0tTS2VvWjBYS2VPandfaFNqOV94ZGp4YVFqOWZ6dDN6bHM1VFcza1BnZ1NQM2xlZjk0MnFoa2hrM2ItMkpZUTBYZHE4UExN?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
    "title": "Illa reconoce excesivas esperas en sanidad y aprueba 16 millones para proyectos sanitarios",
    "source": "Redacción Médica",
    "date": "2026-12-22T15:09:30.000Z",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZFRYN1ExYU1fZXljM2sxWTBTdU9aVU5KM1FBd0JVMmxJeFl0N0hNLWRmVnRyZ1MxNERYU1FrcVFjUHBRRU51MHo0WHJMMl9vbkdLSWpZYjZQTENENnF6SFlsX1Zyb0J2Qm5BajM2TElpbWhwd1pQLXMyODI2Y3Q4TDZUZTBoTDFmaTNCRVRRcFJnMmlhVVVHX2lSNlZCT2t1MV9ZT21LOW80eVJfRkZpMmNPbzl1VHJhLU96ZjJnWmRtWUZzcGNjRU5aWF9Ta2FhZVRRay1zMmszVzZvYVFMa1hieVQtamFtSEozM2Y5ZDJJcW_SAfgBQVVfeXFMTzlLZkZYLV9URWZQSS0yWldBeUdpNlVvZXlVUlVjQVNvckZUOXBtVGdhUUt4S194RjVEZ2FHM1lwRHpkU1hRUFdnRl92ZGdoZkxzYnRpMXE1UmtKZnpzMkM4bFRRWHFJakZqYnpWdG45NGJ0NkUtMUhvWk9kNlFVR3F6N21ndHlYbXktbWNTMk50TlZFSThhYk0taExreEFrRHNFXzYxNHRueE0zQXBGVVkwNVUyUHUzSm80NTVJU2s4NjJxU1lVZXQwNzhGYjVTSDlWUmdtYlpLd3U5aXBXQmRsNVc5b1p0aGQ4WVB3eEtBUjRYeEtadno?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Noticias breves. 22 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-22T14:01:16.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FX1JGQmZ2VmpERkpEVEExUkNsNXdTYUVFY0E3Y0dLUjR1cXJ4Ml9SOVVUbExCNU5iYnFNdk9Dd0JFN2NyN1hXenB1Nm9qeXhOelRMbjJ6a2NyajZNSG5ieVhNTVVFZzFPV2JCT3Z2RlBXN0NtaGlV?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5648,18 +5648,18 @@
   },
   {
    "kind": "noticia",
-   "title": "Noticias breves. 21 de noviembre de 2026",
+   "title": "Sanidad alerta de las autolesiones en adolescentes",
    "source": "iSanidad",
    "date": "2026-12-21T19:57:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hQVdkdTlGS0pGVlJ6OEJqTXNhUXhxVWNJMEdKZzNTZ3E4MjBYd3pqaWlYN2V3bzlhQkpHdWtFVTFSSXN2RlBRbHpLY0lFRW5EZEVfbURUUFAyT0JCeUlUdmhqMm5vNWpCbk9HTGtFb3pFWUlSUmFj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GSGNIOVlyVlVvNnA0Q0I5eHRfNnV6aWs0UFFLUm42SHcwX2hHbkk5TFZ2M2xRem9LWjE3cERIaUJlNWhLVkNQQnQ2c3BGT3hnLTQtOVJ1ZjdDVVZ3N19kWlNNUlBjbzZGeHVDd3V6bm1UOEVwWVR3S0hQcw?oc=5",
    "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
-   "title": "Los médicos españoles especializados en Estados Unidos denuncian obstáculos para homologar sus títulos y ejercer en España",
+   "title": "Noticias breves. 21 de noviembre de 2026",
    "source": "iSanidad",
-   "date": "2026-12-21T19:57:17.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR3FWaHhQWnJQTGtMNmhLWDFfejFpdExmWkk3c2oySWwwVnEwdzVtOEFpeVE5cjFnZTB3Z3NENzBuTmpUWWR2NXdoQ2Y5TWRNbGdUUDZDWVVhODlmQ01zcWNwSFByU2Vva19NRWpHOWNMUW1EUXl6YjZyalNZMHVhdEVNU2NmSy1qVmM1ZGRjZHNhbkhnQkVZX0t4dnhTM1dBWnQ3emp2Wk1qdXlPMDFzcFFmZ0lkQktSZm00U1AzQjZtOG1YbUhHS2lB?oc=5",
+   "date": "2026-12-21T19:57:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hQVdkdTlGS0pGVlJ6OEJqTXNhUXhxVWNJMEdKZzNTZ3E4MjBYd3pqaWlYN2V3bzlhQkpHdWtFVTFSSXN2RlBRbHpLY0lFRW5EZEVfbURUUFAyT0JCeUlUdmhqMm5vNWpCbk9HTGtFb3pFWUlSUmFj?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5704,10 +5704,10 @@
   },
   {
    "kind": "noticia",
-   "title": "100 servicios y 31 pacientes: el Niño Jesús hace balance de los seis primeros meses de Unidad de Hospitalización Oncohematológica a Domicilio",
+   "title": "Farapulse: una alternativa para reducir las recurrencias de la fibrilación auricular y optimizar los procedimientos",
    "source": "iSanidad",
-   "date": "2026-12-21T14:30:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPR2VVYkloc0ppMDF1UWR1YTczd1NNS055b3R1Tmt2WTZiTzJEZUh5eVU2MFZUZzhfMzg5X0pNNGw0bXlUWW9ya1dScFJST2JYUFgwQVVyMVpwaklRRExXb0RZY1c5WGRiVHA0WUZ0SlZrZEh3YVFhUWNlcHVOekFpTTVEY3RxU283bjk2b2RXUlJsX3hjdEdJN3cwTC1OVjJPSGlBRXU0Y2owOWNnbU5RODU2ZXV0bFNtRUpxZ2plaE5XbXhaVkladzU4dUVpakQwajNVTVVxWjRUS1VuUGlFY05rS0tvc0JRYlJqNEE0Y2hkbmlBSmsyOFZpUV9FTzUydUdoendlU0o0Y1lHa0E?oc=5",
+   "date": "2026-12-21T14:41:10.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcEVlTlV3TEZxOFVDLXhEaUhUeTJxSDZEUmlZNVNtOHZXbzAtU3VWTU1Pcy1oOXU4RlI0WmtVTDZUOUlTMmF3aU1xdXZiRXQ5dVl3Qm5teUFYVDROdXJhaXNfdUx5RURQN2ZycnJHckhPVlJINXltdF9NVFExVXl0eGREcVRKT2tLZ016dmNlZTBFdWk0b1lCN0pmN0xyWFFmd0lXSmJXMkJKbzZFM3o4eGZGcjVKaHhwV1E?oc=5",
    "outlet": "iSanidad"
   },
   {
