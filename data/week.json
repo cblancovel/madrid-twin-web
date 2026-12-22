@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:03:42.789Z",
+ "generated": "2026-12-22T21:33:27.399Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -918,6 +918,13 @@
   "getafe": [
    {
     "kind": "noticia",
+    "title": "El Hospital de Getafe consigue 117 donaciones de sangre en su 30º maratón solidario",
+    "source": "Periodico Al Cabo de la Calle",
+    "date": "2026-12-22T09:19:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEQwdTRXMzAzY2IzbEc1dzF2QnJwSldTVmI5Vkh0THlaZmx0ZnZVbnlKTl9SR2s0Zzl0VlNIaG1qTVpaVnB2Ymd0UEJRYTF3ZEdkbVdhNlVCV0ZvTGM1dTZNWFFSZk0zTFIxdFJDWC1idUxUbTZtN29qUG52RURqUXd1ZWd6ZW9yYjNqdVFjUEY2ZTRyUUdnVWpxZk1lZjRZQUhSdEdpQTFPN0JtZWFFNDhKck9IZXRXalN0YmE4TQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El 'maratón' del Hospital público de Getafe logra 117 donaciones de sangre",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-21T16:22:16.000Z",
@@ -1020,13 +1027,6 @@
     "source": "Cuadernos de Seguridad",
     "date": "2026-12-16T05:08:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kLUptNTM5WktSa0NNS1NCcEJCQ1dQQlRNYW4xbHVkbGRtMHRlWGNGaVQtWm5zU1NvM0V6T1YzY0JpaWxDOFl2M1V0c1FyR1lYRll1N0NRbWdxYUt6UDYzT2toZUtoMW5CM3hob0pQTml3QzBxa2FV?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Ivon Yamileth Rivera Deras mejor médico de Geriatría en España",
-    "source": "El Mundo",
-    "date": "2026-12-16T01:16:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZXZSYk5yRlBfNnRYQkpRZnYtd3dVRXlNQzhkekRiRW9abnR2QXI1NFRyd3JaZlRoTm5IZzMwOFBxTUttb2ZXTjZtUm9yR1RvQVRuMEctY2ZIbmtCZldPc1hsZ2lFcGk4UEM3ZE8xbmkzRlBrTUtiVFpjZnpjTDA1Tkp3?oc=5"
    }
   ],
   "pasturias": [
@@ -5704,6 +5704,14 @@
   },
   {
    "kind": "noticia",
+   "title": "100 servicios y 31 pacientes: el Niño Jesús hace balance de los seis primeros meses de Unidad de Hospitalización Oncohematológica a Domicilio",
+   "source": "iSanidad",
+   "date": "2026-12-21T14:30:06.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPR2VVYkloc0ppMDF1UWR1YTczd1NNS055b3R1Tmt2WTZiTzJEZUh5eVU2MFZUZzhfMzg5X0pNNGw0bXlUWW9ya1dScFJST2JYUFgwQVVyMVpwaklRRExXb0RZY1c5WGRiVHA0WUZ0SlZrZEh3YVFhUWNlcHVOekFpTTVEY3RxU283bjk2b2RXUlJsX3hjdEdJN3cwTC1OVjJPSGlBRXU0Y2owOWNnbU5RODU2ZXV0bFNtRUpxZ2plaE5XbXhaVkladzU4dUVpakQwajNVTVVxWjRUS1VuUGlFY05rS0tvc0JRYlJqNEE0Y2hkbmlBSmsyOFZpUV9FTzUydUdoendlU0o0Y1lHa0E?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Elena Dacal: “Queremos que las enfermedades tropicales desatendidas no sean olvidadas en nuestro país”",
    "source": "ConSalud",
    "date": "2026-12-21T13:30:02.000Z",
@@ -5749,14 +5757,6 @@
    "date": "2026-12-21T08:46:35.000Z",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2ZKYlZPUlQ5SmdEZFU0YWVwTThMOUFPaFJWOWM0NUFoZzF3NzhXSmtpYXI5Y2pLQjlrbl9iZjBIUjh4RlJjNFkxTldaaDJNZVZOS2RmdWFOcDgwX04wYktMVTFFdVY1cHJBTTBuTUROcVBXSjdibFNuRUozMzFaa1FqRDdFeUZmZVdsemZUdW93WXpGemc?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "«Un buen resultado en el MIR no depende de conocer todos los detalles, sino de aplicar correctamente los conocimientos»",
-   "source": "iSanidad",
-   "date": "2026-12-21T03:44:51.000Z",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalhFWWlVcmRLSzBPbXM4MzlDSEpaN0E3bXluNWxER3oyb0hQY2ZIUURLQ3NmLVkyd2xkOVdSdjZRbkVpVUotSEh1NUVYR3JGR2tMQk95bldGYTJDSFpmSzhsTG15emc1WWpYYTdSRkFVVllBRW1xamIxYWQ3R1JiWGRmbnBoSEstc1hmWmp0Z19ockVGQjJYUnRFQlB2UXJk?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
