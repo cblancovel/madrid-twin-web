@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:39:18.388Z",
+ "generated": "2026-12-22T08:28:11.391Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -3861,9 +3861,9 @@
    {
     "kind": "noticia",
     "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
-    "source": "isciii",
-    "date": "2026-12-20T13:09:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13R1NTWUt5azhSSHF0TXRMd0JUbFhVdmNxLTNrdmtTcTRrQkxtTEVBTXFYMXdEc1VtQXlxTVBJc1VzM2Y4cG03cVU2VzJhN3BVSTlJa1VEZmh0QUxDWkRVTi1PTGZjQ2Y5ZW84TQ?oc=5"
+    "source": "Revista Pharma Market",
+    "date": "2026-12-19T09:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4246,6 +4246,13 @@
   "upm": [
    {
     "kind": "innovacion",
+    "title": "El innovador radar infalible",
+    "source": "Diario de Valladolid",
+    "date": "2026-12-22T07:20:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUNhajItN0ViWVFJZDFYekFTSGhQTzJSMDJFMjBMcXZwWUdqMFdzeUpqUUVkZnVXc3VyVGdzUGhTaHVVdWlrUmtRYlU0MFkwTURXZEVLS2JLQkRTbWRCUHc2MlJmU25yeGNKMkExQ0VsZmlvNm9USGNUbHpFelFuTjVHa0t1ZGsxelVIQXVETldMTXpf0gGaAUFVX3lxTE83Z1NDNlo4YmVmRFhTNXdic0tvSWRnMVVwazYwd2FUQTlZOHBWY2Z5VVNrQ1dDVGFQZWI2SDB6NDZKVzJhSDNiMDV1LVctbS1Td3hYdS1PeDRvYnIyVER5dzg0Y0JUWThIOExrQWhadzBpVnFkUzdEeE44OUdFRkRwT3lFYkctM01MYTN6aDhiWGZXUmhGallmREE?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El Dr. Carlos Aguilar recibe el Premio a la Investigación de la RADE por sus implantes biomédicos",
     "source": "La Voz de Madrid",
     "date": "2026-12-22T07:16:57.000Z",
@@ -4348,13 +4355,6 @@
     "source": "Animal’s Health",
     "date": "2026-12-15T10:38:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdTBRMEMtaGhBOVE1TE9wZjNqMXNFT1RZLW1pWDVrNFhGaTJ2aksxMmprUzVpcDBYWXM5SjEwUnljbmNTeDROYXE2cEZUeFBHMEFWSEtFVi1YWmRDTVJ3ZHVoOTg0dXhmZ1poSkgxZ0VHUG9qYTZSRmN2UGFVV2hQVEpYd1FtNHNBUHp4bkdWVXpWd01PMVljbjgwTHcwb004UElHQ2VDamFPSExwOTd4emd4MGM2YmhTa1AyMHR0aE_SAcYBQVVfeXFMUE41MnJMRzFid3Z3QV8wcHhRZGNZYUJhWG5uYlRqeHcxeE5YWl9SN0dNSEsxSnNvYnBkYm9pN21vYXF6YzBONXV6N0NZLTM5Q09nMUN4TFN0RHd6Mk1lR1RXSnBsTFQxaWIzbmpWTkk3OElkQnRfNU5KRF9mQk1nWU01X1o0OVRIdVNNNWh5T194eFlTbkNkQVQxX0pmelFDM24xU3ZmUlFiN2VwUk1raDFJUTZBVjVDWEZEdF9QQWVhNnFyUzBR?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La UCO participa en un capítulo de 'El bosque protector' dedicado a las nuevas tecnologías en ingeniería forestal",
-    "source": "Universidad de Córdoba (UCO)",
-    "date": "2026-12-15T08:24:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWZINnRWdGh3ZUF5WkloQ0FETHZadEVTUGNKTi10ZV9zb1RqcC1FRVFtdFlhUzBmOF8xVGJ1NUxRb0M4TVlUWmlIak9vMkRKYUVaZDV6Ykt2MFpqdERJN2RrNDJudE5NQ0xBdGxHM2Vhb2h1c1E2Ylg4cDlkWjVuQkhpZWZRWUhaNU12WHZn?oc=5"
    }
   ],
   "uc3m": [
@@ -4815,6 +4815,13 @@
   ],
   "elmundo": [
    {
+    "kind": "noticia",
+    "title": "Hospitalizaciones evitables: el reto de ajustar el tratamiento en consultas de siete minutos",
+    "source": "El Mundo",
+    "date": "2026-12-22T07:38:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRjVkMnViUG9ybUNQNVc5cERSY0Qxbzg2Q0IxN0dlNE16b2pnd0JiejFMRnh0UWpwbDdJMkl0eHBPSDk1TEpmM3VVVThfczJnSDVKcnRJNFFUSWRHNFdIQUdKUzFzRlNSZVhGUWRLRDJXM1I3UV9WM9IBeEFVX3lxTE5CSmFfSjZHVWdlOHlUQ3h3eGMwWXhERi0wTHI4Q3BQMHJweE1yelFMTkpUbWdYTHJwRHdsbFdYQk4xeTlwNzE0T015RkVsUlRCT2tqMnFqN29BaEh6R2N4YjkwdEd1R3d0M09XRXdJS0NSbDh6Si1WMw?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Un piloto de Vueling se niega a embarcar a nueve migrantes y la compañía le abre una investigación interna",
     "source": "El Mundo",
@@ -4918,13 +4925,6 @@
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-17T16:25:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORWZnQWJCUUFSOFdKTEpkWVBVLWx0RFRvOUxHNTZxRXg0N0ZxTHM2MF9wdlFuZzdxTjBqM0JOVVZRMV9ELWhrRHZwQnc2QkR6bmFJcTFQeExDc3djR0FKOTZjZ18xMV9FTzFWOVBITXV2QWlPVjZncDRQVmJzaFVXbUJZamFoeUhobjdQeWRDUHZSSlFQQVRnSkdVZHRDQTF0eHBPUDZ2eXhfQQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
-    "source": "El Mundo",
-    "date": "2026-12-17T12:07:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02YjQ4RjU0UTlnQmdnTUVWbmZwQzJObzBid0VycUF0UnlCb0RSY3dqdU9VX2J4NFVSMnhkdDVfcHgtUV9PejJHWG5pSWl4QjhwZVJWZEtNLUpyYk5GX3VLR3R1X3BMNkVLUnZka2twRUhkU2xUazQwMVBn0gF6QVVfeXFMTVFBV2hMQ1MyNnN4LVRBb0RYRFQzMnlXTV9oOWZNclhmd3BFc0lQTDA2TjVnVzU3RW5GbHM3WlZrOWF2SkZuZ3dzT1VUdHNKNFA0a1NaSklBR1dEeVJqMXRlcnF4QXJIOW5iMGxCWFAxMFFrbmVkUHVkVGc?oc=5"
    }
   ],
   "abc": [
@@ -5389,6 +5389,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Noticias breves. 21 de noviembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-21T19:57:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hQVdkdTlGS0pGVlJ6OEJqTXNhUXhxVWNJMEdKZzNTZ3E4MjBYd3pqaWlYN2V3bzlhQkpHdWtFVTFSSXN2RlBRbHpLY0lFRW5EZEVfbURUUFAyT0JCeUlUdmhqMm5vNWpCbk9HTGtFb3pFWUlSUmFj?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Así es la nueva Junta Directiva de Facme que lidera el cardiólogo Andrés Íñiguez",
    "source": "Redacción Médica",
    "date": "2026-12-21T17:28:49.000Z",
@@ -5525,6 +5533,14 @@
   },
   {
    "kind": "noticia",
+   "title": "AME exigirá a Sanidad auditorías anuales de las unidades MI",
+   "source": "iSanidad",
+   "date": "2026-12-21T09:25:15.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeTFxQU4wejBDZ09OalhhVUJMeEtrVko1bzVqQV9sUDV6TnktZXJjRzZ5T0hHcFlNX2xoWV9QVjliNVNQd2pYYkYtRkdFQU1OVENnQVFVWHFOb0syN3dIQmhTMHd3ZmZCSjhjWVo2cnh4X1ZtbEQ4U1JfMmFyZFRjMHNqSEc3YWNTaVlWQ3ZIQXZQSDVzcE5ZZnFiWmZDUWhlZnJRWkdRTUk1M0RLeld4NWp0OVBoa1U5X2g3Wnp3?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "El coronavirus MERS abre nuevas incógnitas tras detectarse tres casos sin origen identificado en China",
    "source": "Gaceta Médica",
    "date": "2026-12-21T08:46:35.000Z",
@@ -5557,11 +5573,43 @@
   },
   {
    "kind": "noticia",
-   "title": "Diana Morant agradece la labor de la sanidad pública tras su ingreso por problemas digestivos: \"Es un tesoro\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-20T12:01:46.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORUctcDhUcDBRdDJYVWZ4RFdMZTdaOEdtX2JVSElQOWU0YWx3WHJkdkdHT1Q1bjFqdXN3c25hZDRlckEzdGxKVHRUcFFaTjdDRldVYnpCX2lqNEQ3TVQxSXJuWDNxWTF2TWNZcHVsOGpMLWd3ekh1ZUhydjRNaVB3aURFYkU5YVpvRGZjQkZ3bW5JMm9zMjZ5RkNxV1lLbEpVYi1Fd2lXcXotNDBOQnZ3QklnUnBKdFY1TUdadVV2SGM5UnE4RlctaUo3N2RMSVI1RUpGSFdiTDJtN1NaajQ4a2QweERGRnVRRDNyMktWWUxQeDM4QXd6TUhtOVoxNV84LS13M284ZkFFNVXSAZACQVVfeXFMT0JUSmFqVEpuQjh2VWpaQzVUNXhXX2JtQ2J2eVRaODNXLUdhRjFxd05Da2ZNSHlxX1hkNi1QbWg3R1hlVUFNdnJCR3hzTXlBRi1zRUNRd3dqbk9ZUE9fRlJVaWh2MHhXdkQ2UnlCWnlrTFZ0dmtvZzZyTDl2WUR3MTBxZV9OZkhNWVo5c0FnTWZ3bU83UU93WU5OT1hvdlhOdER2eThiQ3BSdC1sbUlBNVhfb0M1V1BBdzJ5Nkw1ekpuVnR4N282UmdUcjZZdzB4aFpmTVVZQVgyVEk0amE0MGE4TXpZVnVDUjYyVnB3VmZXWmdtNGFoeG15dUV0QTZFMEZ5Z3VvVWMzV3RjQnJKREs?oc=5",
-   "outlet": "Redacción Médica"
+   "title": "«Un buen resultado en el MIR no depende de conocer todos los detalles, sino de aplicar correctamente los conocimientos»",
+   "source": "iSanidad",
+   "date": "2026-12-21T03:44:51.000Z",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalhFWWlVcmRLSzBPbXM4MzlDSEpaN0E3bXluNWxER3oyb0hQY2ZIUURLQ3NmLVkyd2xkOVdSdjZRbkVpVUotSEh1NUVYR3JGR2tMQk95bldGYTJDSFpmSzhsTG15emc1WWpYYTdSRkFVVllBRW1xamIxYWQ3R1JiWGRmbnBoSEstc1hmWmp0Z19ockVGQjJYUnRFQlB2UXJk?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "HM Hospitales suma reconocimientos en reputación médica y capacidad para atraer talento en los rankings de Merco 2026",
+   "source": "iSanidad",
+   "date": "2026-12-20T21:11:28.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV25pVWE4M1l1cXhpVDRWSUtGTE8wY2hGYWlYZFNocnF1cWhVWkMwZmJSemRNLXFJSzZUR0U1VVhOazhreTFIT1hDbGxkanJQeEpZUjJDS29pTmdlRVNXck8yRUVIZ3NqSmxCa2twUnlYNmRaYUprTDJDRGxURUZ5TGlPcEdvOUw3aTBEUlp0Y1VLMEs5S080ME9TTklkR3ZCQ2FJM0ZjSjZCWENFS2FFU1hQem1PRkllWDZMcGl5TzM5Si1M?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La desnutrición afecta hasta al 70% de determinados pacientes con cáncer: una herramienta de IA busca mejorar su detección",
+   "source": "iSanidad",
+   "date": "2026-12-20T19:44:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGdMVWRSdkRWU3lTV1BYRTFES1FhY3NkRzZqNXNGSlBFeGNzUjk0TEJkc1hZU2g3Q2J0RUVDRmVkd2FKUFJkbkNfY3p2cEFJdHE2ZnBrcnJfZEVHc1U2b2k2NnVJNUFnMnBmVFBNNlptTkUxU1FBYUI5T1JSNGtIWnNnUzdIZ05MV2FwUC1iMFdFWkhNTFhqaWtibU5FcE5tblBGc2xDaElDWmZKRTVNd1l3c01TOUVfRGtZVGllT3NSRk8x?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Un ensayo clínico revela que oseltamivir no mejora la supervivencia de los pacientes críticos con gripe",
+   "source": "iSanidad",
+   "date": "2026-12-20T17:17:14.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0pXZmY5UlhETVVPWm9HS2dYeHVZeDZUd0VvcDJUUFN0bXVKZ2NNdGRQZnlMTFA3QVJTWEJ0bXN0cHQzMEp6UzZYdllsSlFzX3IwczhKblRkX1R0UnZKTVhGRGtlZm43dy1vVndsYTE3VjVaS3ZzSjl4TFcwTW9JS25aMDh5dw?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Las diferencias salariales entre los médicos de atención primaria alcanzan el 57% según la comunidad autónoma",
+   "source": "iSanidad",
+   "date": "2026-12-20T16:02:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWFPYWx4VXdoUEpfbkRSR21xQW9xMmswTnZfYXJvcVBmcnlrUTVVNU1nbWFzZVVSRGhYNC15eW42Sy1Ic3ItanJjaGlyUzJIODk4a0p4RnlRWTlCakxyTjZ3RnctY29HWGFrY0VlSFNkXzBDQlRfdHFUd0gzSmlrZmFSZXBXY2o1cXF4Wl9yemNKcU5mNWNBTVQyLUZsQTREMWJweldQVHpTXzN2eTd4UEtNMjJqZDdtQjZjMw?oc=5",
+   "outlet": "iSanidad"
   }
  ]
 }
