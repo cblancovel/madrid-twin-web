@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:06:16.605Z",
+ "generated": "2026-12-22T19:37:30.450Z",
  "since": "2026-12-15",
  "until": "2026-12-22",
  "sedes": {
@@ -4963,6 +4963,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Duras condenas a los médicos que cuidaron de forma deficiente a Maradona en las semanas previas a su muerte",
+    "source": "El Mundo",
+    "date": "2026-12-22T18:50:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVWDliTUJvUEF0WXBMVklLaWgtMXUzLXFkQTB0WjJRQ2hUQVVZQ0xWbk1TTUxMcDNITFdoUHp6d1pzSkZQNDZBY1p0ZVpxNGxBUndCZUtsdXFrVTdZZFpwby1QOVpKV3Z1QUlBcHpYRWNXQkt3STVYeXZhcHfSAXxBVV95cUxNalEzaG50aWxENXhWSjVHWlVFeHZPTC1VTFNRdkx6ckIxWGZTTUFLLXh1QmlWRE9XV0J0M2RMNDhpd0ZzUlROQkx6UWVOZ0tYdktma0xfRjhiNFJBbC1kclRrcEU1WDdwM0VTMVlFaHJ3Z1Z2cmZFRUpSRDZo?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La alerta por semillas tóxicas se extiende a más marcas de pimienta",
     "source": "El Mundo",
     "date": "2026-12-22T18:21:07.000Z",
@@ -5065,13 +5072,6 @@
     "source": "El Mundo",
     "date": "2026-12-18T21:53:52.000Z",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDbjhZRGNnazZyQy12NUlXQllSUmoxankzOTJnV2RmQ0o5TWJzTnFHWk4wZk1GazI2bU5sdzl6WU13UzRfQkdyVlBYVU9HVlFEX2oycjREZkFGM1NHdzg2cURCM2dVV3pCWkpHT1dmd2dYWGJCaEZYa3pR0gF6QVVfeXFMTWZoN295dlFkN3RGNUx6MElibDFXZFlOdlFweDdoblA2VjhwVF9SQ2F2TUJnTFZXTzNfdHgxRzRHalFSLVhQR0NRRkREMnVpSVFoYWprLVl6bGstTmlaWWFVdm44cmtsZDNrSDNIVFBybjVnVDNlRmRPeEE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Activada la segunda residencia privada de salud mental en un año en Castellón",
-    "source": "castellonaldia.elmundo.es",
-    "date": "2026-12-18T18:10:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ2UwWGhnUTNWbi0zMjJoOWx6T3pveERvMXVlVF9FWnJpWmFmVzhLeUpIUkhfOXpIdVZMMExQbGNLWjI3NHJBbTRGVUtRXzYxNlZMZjF4Z3VmdVVMSHhDNjkzaUdINTNnZmpSTHZEQ3pST2VkcVZZSXNUd20wckttQXp2Z3RPRHpHOVRoUE90cnpWbHNhbDlrdHJLc3FZUXYzZ1A5WnZ1Umt0Z1RqdzRaQ2xxZkdHeDU1aTBhX0NtYkFMaFRjeE80SExHdFg?oc=5"
    }
   ],
   "abc": [
@@ -5639,6 +5639,14 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "innovacion",
+   "title": "Las primeras broncoscopias robóticas de la Jiménez Díaz logran un 90% de éxito al diagnosticar nódulos pulmonares pequeños",
+   "source": "iSanidad",
+   "date": "2026-12-21T21:28:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa19XVDdzQUNBVGphVElFYl9KaVVoMGk1a25DelpfaDREQkRiUTRfWklKMDNfY0xrbjdDQTJIeG9iWElYTERFcFVxRVhaTkh6THRjRGs3dTBGVEVYcGE1TG1Gb0M5cVFIZFB6T0lFalBacFhfSUFwYTNXcFZkbWlieUE5MzlMTWtjc3I2ZVRfU1I3ZmlVcmlva0x4VUtRV0c1QWNuQ0cwM1R5YzZuQkhKSHl4UDF6TVRzN0Njb0hrSGdCY0ZJVHdTLXRncnpvRnpHTEw2ZURWQTc1UQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "Noticias breves. 21 de noviembre de 2026",
    "source": "iSanidad",
@@ -5748,14 +5756,6 @@
    "source": "iSanidad",
    "date": "2026-12-21T03:34:13.000Z",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMXJTTll6Mk1EaWlkNTRLSjdPemY4dFZPRHNnMWZ1bUhKTmlEQmNOUEFhdFNmbW9ZU1VnVloteGJUUk1lZVJXbjhvZ184eWtqSmdBVEt3elZrdUNaclF1aVluaW1BWUFGc1dsY3ZYYWp3Z3NqVXF0VHp1QU5EdExkckltWTNTTTVmMTQ5ekctNm5Cbm5sU2FJaHotLU1rckh3QjZMZmVsZVdoVmdUVGhReVlfOVFpbTVYZ1JDbHB2TG5McFBESmRz?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "HM Hospitales suma reconocimientos en reputación médica y capacidad para atraer talento en los rankings de Merco 2026",
-   "source": "iSanidad",
-   "date": "2026-12-20T21:11:28.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV25pVWE4M1l1cXhpVDRWSUtGTE8wY2hGYWlYZFNocnF1cWhVWkMwZmJSemRNLXFJSzZUR0U1VVhOazhreTFIT1hDbGxkanJQeEpZUjJDS29pTmdlRVNXck8yRUVIZ3NqSmxCa2twUnlYNmRaYUprTDJDRGxURUZ5TGlPcEdvOUw3aTBEUlp0Y1VLMEs5S080ME9TTklkR3ZCQ2FJM0ZjSjZCWENFS2FFU1hQem1PRkllWDZMcGl5TzM5Si1M?oc=5",
    "outlet": "iSanidad"
   }
  ]
