@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:13:48.546Z",
+ "generated": "2026-12-23T22:02:59.463Z",
  "since": "2026-12-16",
  "until": "2026-12-23",
  "sedes": {
@@ -399,8 +399,8 @@
     "kind": "innovacion",
     "title": "Una investigación liderada desde Navarra desarrolla una aplicación para relojes inteligentes capaz de detectar alteraciones electrocardiográficas asociadas al infarto de miocardio",
     "source": "navarra.es",
-    "date": "2026-12-22T07:35:12.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPSmxYd19YVC1KcE1NUzJhaHN5R211N080OEZqZ0JQMV9kRkxiOWNvSTR5VGREVkxyRHlpeG1GMkd2dnh3TzBNVUVBQTVaNmRBOFRTMjVaV2M5RW45dGdzT1NrS0NtNVVUYngyWkdiczJKNXNHVGhMTDZtVU9VbFE3U2dRN29Yb2lVdlkyNDNndFVDRDBNbmdRRFR6YlZ2ck9XN2RCd0prRXMxRzU1SC1lTExtTTRKYnlsb2JTUEY3MjBCdFhNUy1zTDF1NTBRUndjNVQ3WkZqOGd4NzI4WmM3ZzV6V0h3bWt3azRoSXpIbjFLbnBQU2VNTlNJVU1KT09abHU2dXprZTFEZmtYbmI5SE9ZR3M2OS1zaU1yT0FrdFNDRV9uS3hOWlJ4UFBvQUVEU3phYmJEdW9nb2JXMDcyX2RIMjR6bGJFSlFjRkxYRG04NWl6S0VTd3RQR3hTc3c2RXRUMF9B?oc=5"
+    "date": "2026-12-22T07:35:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbnNFYWFzeFR1TVRtdFA3QkZKOFhhSjN4ZDhXaEVTMk1RWXNPc3N0WGFINjQ5UDFETnE3Uzdtck42Tl9IY2oyXzdJTXpQVnk0YmFtRlNhd0xkdUh0dWN1WVJlOTRwUVh5dGhBOGROclZiaGVhLXM3SFVLVHZfeWdVMXdSYjlCNkJYVzFzcUQ4RVNFOUFWWFFkZllFdW1uLXpwYjduZFoyUXBBRXRtX3pGM3lVS0lITXNmOE00c2QzM2h1M1dtWC1iSVlTUWdVOVg0X0dtVm54bGdBVl9WVXJoWjBxbkRfbF9GanQzbXg1UExMU0ljVlNCRlNHNXRjckdRanRTWUtyaVY5OU91ZDROWXJ1NmcxQWpFVFBId00yYmpwNDNaalFQMTFoMWxkalJnRHRTeGNsQ0pfNzRtZFJVWQ?oc=5"
    },
    {
     "kind": "publicacion",
@@ -3911,6 +3911,13 @@
   "ranm": [
    {
     "kind": "noticia",
+    "title": "Reconocimiento de la medicina de familia en las grandes academias nacionales",
+    "source": "Univadis",
+    "date": "2026-12-23T16:07:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZnRUb1ZYSExEa2dERUFWZVFkSFlDYjdSc1BtZDduWHhBTVZmWHZGVVpabVpGWVRza0ZtUXdrQ2Y0Rl93Vmo5OVhvb25ibzBzYkpLV1Jwb1ZaaENuUXQ1ZmRpYzJlVHJoNno1ODU0T2JKLUJUOGI5WFB3UXI1M0twYzJaSHlqMkZLR1ctRThOM1Z3YXhGNFZfLUJIV1NXN3pTeVNBWGVYVE52WXZ4b1E?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La Academia Médico-Quirúrgica Española nombrará a Pedro Tárraga académico de número de medicina de familia",
     "source": "Infosalus",
     "date": "2026-12-23T11:15:16.000Z",
@@ -5436,6 +5443,14 @@
   },
   {
    "kind": "noticia",
+   "title": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
+   "source": "Gaceta Médica",
+   "date": "2026-12-23T09:36:45.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xuZ2N4OXNacXFiM3R0TU8xZHdBV19qUV9CWmxpU3d0emFYVEZEWjdFQnZ1bFRQTUJfSHd5Y0prR2lpSW9SNDg2MUZrVU1YbVJzYllxS09ObjhQTjRUUTRKZjdzM2FsVUxfZkZWNFgtRnlaZ19Wd2tnOW9uRkhUbHVTMERaRmdCZTJzM3ZodDFhNENUdlE2cHg2WWZVNnFKLXpVX1lINXNUc0VIOFRUZnRKeVhQT25KVUMtNQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Andalucía volverá a contratar médicos y enfermeras sin el requisito de nacionalidad ante la escasez de profesionales",
    "source": "Redacción Médica",
    "date": "2026-12-23T09:21:05.000Z",
@@ -5473,14 +5488,6 @@
    "date": "2026-12-22T20:26:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObEVJYnZNa2pNQ3FWM191UFpVRHhKVmhWUXVkTHJWRFhvS3BEN09KTGlqdDItSndMUWo3OXhVM3p5Y3d6RTExZWdNeEJNRkpVc3E4Z2NEbUZPVzVTUzI2ZHZHdXZGZHVfMUp4UUFubEJqRkZKV1phMmk5cGNRZFhxY25OVV9MbXJmTVlxb3MwOTl4U2hTdHQtQkpObzM3cGlmSGo4em8yZmxwbUFtc2pOZGtoVFh4T0FjaGprQnFaYUdJUnlLcVpwallMOGZ6VmhzQWlXd3Vwa1MwaHFaSjdBMnJ6eG82Vm5VMDRIeFFSLWM1R25aRU15NGR5TU5DalhpU1hYSEF3V3F0dXl3eVV3?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El IIS La Fe aprueba un presupuesto de 44,46 millones de euros para 2027 y un nuevo Plan Estratégico para impulsar la investigación biomédica",
-   "source": "Gaceta Médica",
-   "date": "2026-12-22T17:25:25.000Z",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYl9TOHhKUk95c2RULXlWMDk2QmZBam5oN1BZRGpXQV9BY21wTUVqNUFxcTZPcGxpajQwd3UtcVlaYkJzQWhFcDZ6bW1CN0NzUkY3c3h1THNnejFOQnFfNnRJcFJINTVnRmY1cFRPOFBWQ2FuVklYam5yZVItcktvWmctcER5MXVKYUVNbVFTclM4X0dzM1JCdlMxbUtyVTZPaDlldy1HUQ?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
