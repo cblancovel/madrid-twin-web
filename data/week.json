@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:51:37.818Z",
+ "generated": "2026-12-23T23:40:44.945Z",
  "since": "2026-12-16",
  "until": "2026-12-23",
  "sedes": {
@@ -1032,6 +1032,13 @@
   "pasturias": [
    {
     "kind": "noticia",
+    "title": "Un toro escapa y cornea a dos guardias civiles porque los caballistas con lanzas no querían terminar todavía el encierro",
+    "source": "El Mundo",
+    "date": "2026-12-23T23:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BQ1VTczJJRXdYNS00dWJfaUk2NWszXy1QdEhlWk1sa1NSdGZXbE9aVVNBSEstamZFZmNSTXlwYXV3bFpJQ0syRlpqLXNTZnJLdUxrWlZvN3hDTjA4NW0yWTEzdGdzeUVBc3JDT2w0ZmlPeWVwVUg0M3Jn0gF6QVVfeXFMTmdkSThKMkd5OEJ4emFWMkIwRzJfaGRzUk9GbjAybTFSV3hIYWJqa2pGTm9aOW1scWlrdFlZdWJ4ajhWQjlDRzB5YTljUFRYMy0tUFpFaUJFUFE2SGhIWXVqdEhJZk5uei1VZFBGSWY3ZVM3RUw2dHVQcnc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El momento en que un toro escapó antes de cornear a dos guardias civiles: se investigan las causas",
     "source": "El Mundo",
     "date": "2026-12-23T22:00:00.000Z",
@@ -1615,6 +1622,13 @@
   "hmsanchinarro": [
    {
     "kind": "noticia",
+    "title": "Los expertos lo advierten: \"La endoscopia bariátrica es más natural para adelgazar que las inyecciones para bajar de peso\"",
+    "source": "Vía País",
+    "date": "2026-12-23T23:19:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeEdReklPRHA4YlVvS2NZUlg5S2tjbzBYaERra0dUQWMzLWk2bG1KTlZPN2luWkdCMzJIQ1JoQ0FKeDF2UURDbldCOTR5cG4ySDJ1ZWU5WkVxeE5yUHlpV1pRdFNTOW9LS29va3RKSUc0ckZzc19XYnJjd055MGVqUDlvbk1XMlJvQ2pkYWZpMEFYX1R3RnJLTXprR01QT0VEa3p0VkZCMVgtMG1DRFg2Yk41N1FWVlBWQzg3UlV4OXJoQXB0bWc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital HM Santísima Trinidad y la Asociación Española Contra el Cáncer se unen para apoyar a pacientes oncológicos y sus familias – HM Hospitales",
     "source": "HM Hospitales",
     "date": "2026-12-22T14:05:13.000Z",
@@ -1717,13 +1731,6 @@
     "source": "ClinicalTrials.gov · NCT07962188 · recruiting",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT07962188"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
-    "source": "ClinicalTrials.gov · NCT07562152 · recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT07562152"
    }
   ],
   "vithas": [
@@ -2586,6 +2593,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Soraya Sáenz de Santamaría, nueva consejera en Rovi: el relevo más amargo a su amiga Fátima Báñez",
+    "source": "Vanitatis",
+    "date": "2026-12-17T10:35:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORTVPSWdJdHNTWUtBYjIzNGpYdEs4R1ZpTkVnTTVhejdvYmVId3U4Q0J5RVRVZFN6anZycmpkQm0wUHNPVTJUZG1RcHd5dllBWXZQbkpobXhjQy00STFBMXZMbWJCSV9meHMzLVJ0QlVMN2h2NVpvMWNlT1pVRTZqRkVSWndUUGpwVGVBVXVPVmFaZ2w3T2YwT1dIeHJuY19mUzF4Mjh1SWgxUnRtdkVZRVl1a0NVa251c3pfbUptTzFrWngxdjF1SVl3Tk5rQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Rovi incorpora a Soraya Sáenz de Santamaría a su consejo de administración",
     "source": "Business People España",
     "date": "2026-12-17T06:20:37.000Z",
@@ -2653,13 +2667,6 @@
     "source": "Valencia Plaza",
     "date": "2026-12-16T15:45:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVnRFR2h2azBaaEhwS0hfNXB0dmVIOUFJOXg3RUdUY3VQbkozbHdSNFNSZTlaaW4zekcyOUlXUFhmd1F4VmhCX21oWWxMNy15YXhSMUZkNlByaTd3VHp0a2dqelVzSmdVSmtpR05NM0NuZWctLUV3R2xvN0VpODB0S1pBcktXclduTmZzT0VLM3NCeU5JdUpXV0JReWU3eXdQaENpeHN6cjBybkdoalN0WnlZaXZ5Y3hUVGlhdVNsdkE1RUlucWRoaGhIS1kxOFYzQU15ZTlyRUFDTmFIT1VTa0V3SkZxUXgzOWRN?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Qué gana España con María Jesús Lamas al frente de la Agencia Europea de Medicamentos",
-    "source": "Demócrata",
-    "date": "2026-12-16T15:38:34.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWFI1N2VfeGI0Rlp1SnlJdGVWQnRNOTRFR2RqSFFnSEFjSGN2WEV3UExWZ2V6VGJCbEx1Z0dvdnNxWEtHbFVHb3RsRElEVTdRX2JjN0lLcUNCN3hLalhWWVNLa3BueXNnd2g3UXBKQTJLN214bDkxNGdvajJTWkJvV0g2TkI1TnEyR2NKWHVfaEY1UGhLbi1VdUZlSmTSAaIBQVVfeXFMTXZrSlc0WGJsX0hiT2c2d1E4RUxWMVYtTjdaUDdoenBOZTlJSGlqNEdkWHRGN0pqQWxOTTdna0JNT2NVaUdUZEpQWjVRYXgtUk5LeFdWc2hkaWpmT2w5VkRvbm45STRHQmZlclFjS3Aza2hjeFBSbV9FNERWYlNwQml2VFVXTTZSNDFVRUVWSzM3MWloUEdxQ09KSm1yRWVtZEJB?oc=5"
    }
   ],
   "pharmamar": [
@@ -3218,10 +3225,10 @@
    },
    {
     "kind": "noticia",
-    "title": "CNIC PULSE #21. Número 21 de la publicación del CNIC",
-    "source": "cnic.es",
-    "date": "2026-05-26T16:13:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV0tGZTRvZTNjRlFKRzZ4SHp5SUZ6Z2N2SUc2QUlpVDlwZkhrc2RZWEVJSkV2SDI4S2NKVU01SXNwdERLVGdoSi10MA?oc=5"
+    "title": "CNIC en el Congreso Europeo de Cardiología",
+    "source": "www.cnic.es",
+    "date": "2026-05-25T13:31:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJLcGtRMXNOUDNhbHdPS0FKOXBvc1FfOE5ILXc5NzVET01BOV9LMjVpNDJ6d1BIbGJIb1VhdGlONHp5QURxNXhHRUhTNklYOU8zWjg1MlZmVUoxZVppeUl6WnhGaWVsSWRVMG90UXB4QW9pWDNPb1VkMk5aclBYS3hIeVRRTVNEbUdVXy1YbldPVWpSU19r?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5346,19 +5353,19 @@
   },
   {
    "kind": "noticia",
-   "title": "Noticias breves. 23 de diciembre de 2026",
-   "source": "iSanidad",
-   "date": "2026-12-23T17:12:37.000Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1Z2ZWZ1Y0RGNKY1B3U3RDUTVnNVV2RTM2WHJwbGgwc1l4eElaMlhzcnlPNUV5X2hSc2FQNVhvcWctX0JKanFabXkxU3Q0d0tBVU82VEJHN3diR1hneUVWb0x5a1ZaZFY4WWZpLThWdzUtMkxZQnN3?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
    "title": "El 58% de los 'desaparecidos' de la lista de espera quirúrgica catalana renuncia a operarse o acepta un aplazamiento",
    "source": "Redacción Médica",
    "date": "2026-12-23T16:58:57.000Z",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQV3VCY3dpOC1teC1xMkxWM2dKRGtObmtHUnZvbnV2QnhobEdPbWxUWVpvLWtxSEdWZG41M3R3cTJOVDBaVHVsLXlQbDdBR1laNlU1S04zVXRBUERuOG50Y1hhNl9BaUZiZXVXRkxsX1VTYXhmc2ZNaHdlVVlVbi1ibUdSZDdHSmVLa2RNcUp6b0xHTURiQTVyVkJpUU9kWklYbkxuZWI2OVJHYTF4UmE2dXh4TUVFR0paOXdLVE5hNExETjFJaTJad2FJbE1ZWUlNU1BqLWVwTkprUTJ0YTlqZDVfMXJnV2hfMFlsN0Q1OEhmWE9wOV9WRGl5U192ZmU5VmFxaWl5VdIBjAJBVV95cUxPc2d4NmFzVTZEQVpCWmF5dGlsWVB4TENobU9uemJBaUN2Rm9yM0dIOXdmQVRhNUhITE81YWdXUWRnNDhXWThPa2wyM3VsUTBjaHAtZlo3NUNzQl9yM2VGYmhRX2hNTWctQl9UNjBlNUZIV203TG9HaEFBUDR4WndDZGZ2bU5PMXdCWWR4TWgxbnRHTzhMZlBEUm9MUkRmcnFKUjNQYVNKMEJ3aEFPX2JKbTBVUWppRXZFd2tPcDVzRVAwVmllS3NDQWQ4b0szQUYwT2pDNDRFdVZlc3lEdGFwa202azhIYmNMakhPTzl4b0NjSWlPOEpxeEtrUmxtOXBQaENNUTJIcHBvYWFG?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La Comunidad Valenciana incide en la importancia de la vacunación frente a la gripe, COVID-19 y el VRS para prevenir las infecciones respiratorias",
+   "source": "Gaceta Médica",
+   "date": "2026-12-23T16:52:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZfUXFITUNVa2NyZ0ZHYmNTVm9KQTlhd0lodndkZGhSZUNmZk83UlV0Rzlzei14dDUzYzZGd3NGRmFOSzlWalFycUJHSlFubEZtaVpCZVdFREVzWkpWMkg1YWhEUV9YdXhrdl9IZW5YSnNJeGRsal9fWVdheTB6WG9LbUNhcUdjTTVRZ1FUSWJnWjhBMjlKNWpqbnNVNzU5VklTT0lFVXI1b05Ib0NSWQ?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -5530,6 +5537,14 @@
   },
   {
    "kind": "noticia",
+   "title": "\"Las familias valoran mucho el alojamiento o el espacio de descanso, pero sobre todo destacan cómo se han sentido durante su estancia\"",
+   "source": "iSanidad",
+   "date": "2026-12-22T13:56:15.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObzh3Z0NuZEhsX1N4dDQ4OXBIVkxLRVJRWi1HMjh0RzFuMnlObW1NT0xnaE5LR01iSFdaTkNRdWw5a2N2T0VXVVpjRU56MGJWRmJMSlZyR1lDR2VTQXlkeG50X2lfeGNZYU5hbGg2eElSYzNXaTBkbm1YMUNhaksyZHBhaWdHQWp4U2xZTGphS1BMMU9qTDFqWmRNNDdxNkJQYWc?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Impacto de la menopausia en la esclerosis múltiple: “Puede afectar sobre la carga sintomática y la calidad de vida”",
    "source": "ConSalud",
    "date": "2026-12-22T13:30:02.000Z",
@@ -5558,14 +5573,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-22T11:03:38.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYThMemFlZHB6YTBOclpJT0NpQUZ4a2pId1lobm9nZmdfWkhiT3hWbHFjZDdHMWVzM0dsVGcycGFSR3VMS01POUJ3aWRjUTNfMGV1bGZoMEVlTjRuTmVSSHNtZmtIQ0E1RlVTUFJnczByWGI1TmFKb3lCN1YzbmtDUW9iZlk0UmU3Q0w3amhRaTRWWTQwcEtvRDVR?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Castilla y León duplicará las ayudas a pacientes que deban desplazarse a otra provincia para recibir atención sanitaria",
-   "source": "Gaceta Médica",
-   "date": "2026-12-22T11:00:09.000Z",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ0NJbkQzLU9LWFN5SS1VaG53dm9MVk1YTHZiQTlhMHBvc1dsQmpYZk84eHBXTU44Y3lEeFJyMTRQVDlGcmxkRlRSNUZHY0U3TDFjSHlvVmMzblBTakpWZmlkNDgzRjBYd0hFdk90MXJEVlZIcXN1WTFwS3JPVE4wbmJ4SUJkOU9mSG1VYUVKbkQyM1hoOTJ3Q3NWMk9ZdmFISlZFZldTb3hMbkRsS1U4UDUyMFJCQ0U?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
