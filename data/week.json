@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T03:15:19.159Z",
+ "generated": "2026-12-23T04:04:28.143Z",
  "since": "2026-12-16",
  "until": "2026-12-23",
  "sedes": {
@@ -531,6 +531,13 @@
     "url": "https://doi.org/10.1080/25310429.2026.2765587"
    },
    {
+    "kind": "innovacion",
+    "title": "Kairo logra tres premios en el XI Hackathon Salud con una herramienta de IA para pacientes oncológicos",
+    "source": "Revista Pharma Market",
+    "date": "2026-12-17T19:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYVM4ZXJndnYwc2Vhd25uLVI0UlFBWC1LRl95RDUwQUNMaXNSUkxIZWJzWk43anVvSTZHbUNaNHJORmJoUkE1OG93b1FlaWJMc21DRmZ2clRwXzFWSHpMZVBkOGpNT0I1YzN2SDNOeVI3ZGE4eXVFWXJidkE2WFREajNMa1FhMDREemhDdWNZWmRJTzlPb2U2ZFlWWXRsTWpxNmNORVg2OTJLOU53UGRNVG44ZVJob24xT2lNbmswNEdnaVc2Q2w1QzNuV0ZRUQ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El 44% de los médicos más reputados de España en su especialidad trabaja en la sanidad pública madrileña",
     "source": "Comunidad de Madrid |",
@@ -564,13 +571,6 @@
     "source": "ClinicalTrials.gov · NCT07999797 · not yet recruiting",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT07999797"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Left Ventricular Outflow Tract Pseudoaneurysm Presenting as Acute Aortic Syndrome After Aortic Root Surgery.",
-    "source": "JACC Case Rep",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1016/j.jaccas.2026.112028"
    }
   ],
   "fjd": [
@@ -3103,6 +3103,62 @@
     "source": "Circ Res",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1161/circresaha.126.328380"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC y la Fundación Occident celebran un encuentro en el marco del Programa de Investigadores Visitantes con Stephane Heymans",
+    "source": "https://www.cnic.es/",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWUVtYWZLaWtYTldYWlNRYW9BSnlac1hDY2poUEdaWnA3bEFaQjRhREpqaF8tRVBmUkNVN01USmI1Zng4V0ltOVUyTl9XWG9sQ19BT1JSUUpKNGNWNThNanB1WkYxcFFwUFF1Q3FVck9DVVpiUnhOdDEybXRGMUZqUXo5X2c5U1J1bVRrQ2FGTTBJbWF2S0tkalYtM1FwQ0w3ZTYxdXFMdzROTjJueHdaNmVYdy0wV0VxcTM2UGo4Yw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC participa en CHAIN para acelerar el uso de una inteligencia artificial fiable en la atención cardiovascular",
+    "source": "https://www.cnic.es/",
+    "date": "2026-10-13T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWE4QlpRYlZyMEJxYzJKN2owYlFhc2tjTk9YcnJSLXh0OHBBV1RiOExrbG40aE1tczJXMFBQYVEwQ1JNMVM3ZjMxZVZPQzdCX0FCUzRfdDBRR1dPTW9XSG8wMXU5SHVNbVdEZkpnbVhzTXNqNER2ZlpsRExSVmhVeTJIblFURXU5RU5Oc1c4TVZGZzNnRmtLYXV4dkRtNFZsZXdRazZoN196QXEyU2tV?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El CNIC incorpora una plataforma automatizada para aislar y expandir células pluripotentes modificadas con CRISPR/Cas9",
+    "source": "https://www.cnic.es/",
+    "date": "2026-09-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWktRYi01c1d5VERKWF96Z05vQmNaUzBiYkpaS3lJdGRFaTVqT05LOHhMa3VKbGdxSng4S2sydG9XWFVWVjZ3ZHRwOWJ4cUx3MVR4X3RFUW9lS2hNVzlmUmIwSjdSaE14TXJEbjJCSDU1YWt1SXdCT25IdzRra0llbEpVdWtnNXRrSWEtLWVRVjNlZU50UjYzSE1oNFJ5SXVPelZaYjAtbXlsNVFFUENSeU53VQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC obtiene por cuarta vez la acreditación Centro de excelencia Severo Ochoa, del Ministerio de Ciencia, Innovación y Universidades",
+    "source": "https://www.cnic.es/",
+    "date": "2026-07-13T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
+    "source": "cnic.es",
+    "date": "2026-06-08T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Dr. Borja Ibáñez, director científico del CNIC, recibe el Premio Rei Jaume I de Investigación Clínica y Salud Pública 2026",
+    "source": "https://www.cnic.es/",
+    "date": "2026-06-03T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "CNIC en el Congreso Europeo de Cardiología",
+    "source": "www.cnic.es",
+    "date": "2026-05-25T13:31:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJLcGtRMXNOUDNhbHdPS0FKOXBvc1FfOE5ILXc5NzVET01BOV9LMjVpNDJ6d1BIbGJIb1VhdGlONHp5QURxNXhHRUhTNklYOU8zWjg1MlZmVUoxZVppeUl6WnhGaWVsSWRVMG90UXB4QW9pWDNPb1VkMk5aclBYS3hIeVRRTVNEbUdVXy1YbldPVWpSU19r?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "CNIC celebra un encuentro en el marco del Programa de Investigadores Visitantes impulsado por la Fundación Occident",
+    "source": "https://www.cnic.es/",
+    "date": "2026-04-10T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWUzVV9EajB2MjlIa2pSOC1pdF9wLXBEQzNqczRsNGY4WmtTSHJHTnlycTcwaTZwbDd5eXZGQ0stRVM0OHQ0V3lzY1o4dkRPWEhzX2RJOXRxaGhFSHZDNU1iMFlCaHVpUHNQS1BVenRhXzlOZ2JrclRkc0U4cnRYOTk2V0wxc3MyZ05PWFNxV2szRWQxRlBDRUNFSEFyOVBxREZSLU8wcldYdmxiTnJLY1NwWVVqRVV6QkdDMzkzaw?oc=5"
    }
   ],
   "csic": [
@@ -3538,6 +3594,27 @@
     "source": "Redacción Médica",
     "date": "2026-12-16T09:16:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ3UxdVZPRUxxSVpkVFpaeTVJRm82MGNXU05TWGxQTlhhbnZoUm1ad3EtZVRySFNpYVUxTjZyemdpcjNuRzNfZVRNVzdaZmplT3JYeUtlWERqN0I1WFFhemFPWVdDNDExeld3ajg2emU2a1hUYTdYX3pLNzZRb0F6eFE1R0F5N19heEo0RTZ4QnNFcGFNSDQxbG5fVXAtZ25MWWhFamRQSzR0SVF4UEFvYk0wbi1HcV8tc1ctTWt6SHRIeDRJd1FMakl1YnVHOXVOWG9hUGdVTG00dFVQc2F4R010R2tUZVZBQ3ZPb0p6R05rem44b2VV0gH8AUFVX3lxTFBwS3dXZzVZbXd0NHRHWmM3bjZpeEc3UDZISnVIYVptQVNnYkR5R25XNjVILVd6S3NKdVpsYnozTlZ5djFDRDh4VHZZamJJOU5EVkFoY3NodjJrTE40VXZTdkVhaDIzVEZBR2hPWWtXS2NaSFZSNEJBWDh3UV9pdzk3NDRwcTZXdERIbmJvODlsSDJTd0ZoNHBUdEpqUmdGQ21Kbm53Y1BrR3RNaDN5TEFLRUdqWUVreGJGMlFIUFpPdzFoelUzQ3pNQ3hSaFQ1MTZ2WDJkM2h5QU03ak1GdHR0U0U3dUhzX0ViNUdIWDJBUGhyOHotc19QcW85eg?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La sanidad madrileña obtiene el reconocimiento al mejor proyecto autonómico de transformación digital",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-02T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
+    "source": "Madridiario",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
+    "source": "Madridiario",
+    "date": "2026-11-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
    }
   ],
   "aemps": [
@@ -5286,6 +5363,14 @@
   },
   {
    "kind": "noticia",
+   "title": "\"Cartas que acompañan\" nos ha permitido introducir una realidad como la soledad no deseada y hablar sobre qué significa sentirse acompañado",
+   "source": "iSanidad",
+   "date": "2026-12-21T20:07:20.000Z",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RWEp3VFhsYVFLWGdqZ0JzbW1aYlN2ZmNCcEplY2lCRDJRdEg2SXROUDFiYXh6LTh1dEpxM3QtNURsZ3JRTlY3dGF2Z2R2RGtDNDdZbExGcFBZdGVIMkkzYWptdlZ1NzQzMVhiYVJDMnFHNThKR3RiTDFaZ3hZdw?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Sanidad alerta de las autolesiones en adolescentes",
    "source": "iSanidad",
    "date": "2026-12-21T19:57:18.000Z",
@@ -5334,6 +5419,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Farapulse: una alternativa para reducir las recurrencias de la fibrilación auricular y optimizar los procedimientos",
+   "source": "iSanidad",
+   "date": "2026-12-21T14:41:10.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcEVlTlV3TEZxOFVDLXhEaUhUeTJxSDZEUmlZNVNtOHZXbzAtU3VWTU1Pcy1oOXU4RlI0WmtVTDZUOUlTMmF3aU1xdXZiRXQ5dVl3Qm5teUFYVDROdXJhaXNfdUx5RURQN2ZycnJHckhPVlJINXltdF9NVFExVXl0eGREcVRKT2tLZ016dmNlZTBFdWk0b1lCN0pmN0xyWFFmd0lXSmJXMkJKbzZFM3o4eGZGcjVKaHhwV1E?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Elena Dacal: “Queremos que las enfermedades tropicales desatendidas no sean olvidadas en nuestro país”",
    "source": "ConSalud",
    "date": "2026-12-21T13:30:02.000Z",
@@ -5362,22 +5455,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-21T10:12:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU28wem5EWjdkYV9ZRkFiWldLczRFOEdQVG4yZHFRNmZPX2QwMHBFdTdQY1E3eHlQb2pSODVYVlhZckhWajdEazllSVBSaG1oVlltZ1NJcG84UkxweFhSRmdnalQtTElOYmgwY1dmQTRiNTVLSk1qMDR1NThWbDJnOEY1OFBOWTFiRzRDRXBtdXZiX2lkRHNCelFn?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La Asociación MIR España exigirá a Sanidad auditorías anuales de todas las unidades docentes",
-   "source": "iSanidad",
-   "date": "2026-12-21T09:25:15.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeTFxQU4wejBDZ09OalhhVUJMeEtrVko1bzVqQV9sUDV6TnktZXJjRzZ5T0hHcFlNX2xoWV9QVjliNVNQd2pYYkYtRkdFQU1OVENnQVFVWHFOb0syN3dIQmhTMHd3ZmZCSjhjWVo2cnh4X1ZtbEQ4U1JfMmFyZFRjMHNqSEc3YWNTaVlWQ3ZIQXZQSDVzcE5ZZnFiWmZDUWhlZnJRWkdRTUk1M0RLeld4NWp0OVBoa1U5X2g3Wnp3?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El coronavirus MERS abre nuevas incógnitas tras detectarse tres casos sin origen identificado en China",
-   "source": "Gaceta Médica",
-   "date": "2026-12-21T08:46:35.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2ZKYlZPUlQ5SmdEZFU0YWVwTThMOUFPaFJWOWM0NUFoZzF3NzhXSmtpYXI5Y2pLQjlrbl9iZjBIUjh4RlJjNFkxTldaaDJNZVZOS2RmdWFOcDgwX04wYktMVTFFdVY1cHJBTTBuTUROcVBXSjdibFNuRUozMzFaa1FqRDdFeUZmZVdsemZUdW93WXpGemc?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
