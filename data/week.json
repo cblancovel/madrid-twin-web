@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T07:20:38.803Z",
+ "generated": "2026-12-23T08:09:45.156Z",
  "since": "2026-12-16",
  "until": "2026-12-23",
  "sedes": {
@@ -918,6 +918,13 @@
   "getafe": [
    {
     "kind": "noticia",
+    "title": "Podemos y PSOE piden a Ayuso reforzar la sanidad en el Hospital de Getafe ante el repunte de la gripe",
+    "source": "Noticias para Municipios",
+    "date": "2026-12-23T07:30:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXNTbVVDclp3aThMdV90SnZZTVNRUVFGcEg2TXJ5Rmg5N3Q0aVJqcndhQzE4ekREdVNIX2p1eFkxSnBlZU5WeGZyV0VjS0F4bGJhLW5lYWZWQVo2V0dLRE9KU3JnZWEwdWNhQjBOZjZQYmRYMV9nNlRCdXh0a1Q5LXMzYUhkSzJwV1VHTXFRemszSHpDWG5fQ1haX1JiRWNYU3JVZWFhbUx1bVVla3dTa09KVlJ4b0dIX0ZQSg?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital de Getafe consigue 117 donaciones de sangre en su 30º maratón solidario",
     "source": "Periodico Al Cabo de la Calle",
     "date": "2026-12-22T09:19:20.000Z",
@@ -1020,13 +1027,6 @@
     "source": "Noticias para Municipios",
     "date": "2026-12-16T05:45:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOXJkT2hjc3VfcTUzN3U3RmIxQ3B0MEJ5U0VYZDRmREVTWHRGa0hfLW10aTdJRVlhM0oxbG5idU4wczJ2Y3RrRXVrTDhvbERzM1YteU1WSG1JSFRPMzV4cnloVmFNWHF5Yy1BeEZCcjFYN1VhNndBZ0ZpZGhyMGN3R3N1VWZ4MjFHcHZZcTlxNlJkNXRJZHZCc0x4M3pQVnQzbW1VdTlrSFIzU05NeWRR?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Francisco Ángel Fernández, director de Seguridad del H. de Getafe",
-    "source": "Cuadernos de Seguridad",
-    "date": "2026-12-16T05:08:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kLUptNTM5WktSa0NNS1NCcEJCQ1dQQlRNYW4xbHVkbGRtMHRlWGNGaVQtWm5zU1NvM0V6T1YzY0JpaWxDOFl2M1V0c1FyR1lYRll1N0NRbWdxYUt6UDYzT2toZUtoMW5CM3hob0pQTml3QzBxa2FV?oc=5"
    }
   ],
   "pasturias": [
@@ -1730,9 +1730,9 @@
    {
     "kind": "noticia",
     "title": "Diecisiete médicos de Vithas, entre los más reputados de España en nueve especialidades según el MRS de Merco",
-    "source": "Valencia Capital Radio",
-    "date": "2026-12-19T12:41:59.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLTZiQjhzUjJLcjRkLVRmRDJJZXpHMEdJZ1JBRU1pd2l4R3FUNlI3czdHWEU5QkJDT2tfZUoxZ3c2WWx2QWpWNU45dWkzSGFDdzlBVkxtWEFNT3hlRnIxSU52dHZwc1hwT3VPQTdWMFkyUkJ4WDgySk1rNnlJMGtEd1FkcUhDQ2RmY1hfeFBQcWo3eTI2c1R0bDQ3aUVZY1RRa21rM25mNHdKZmFHenl1eUxKZFQta1BQMm8zZHFQUXV2dEpfZkpfZXdNUlBsb01ZVkE?oc=5"
+    "source": "chamberi30dias.es",
+    "date": "2026-12-18T13:08:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGxpaTNxR3d0YUJfN3ZLSENGMHRGV1djdjdJUHBWbnhpaFNHRzZaX0IwZVdadlpzQWh5Z3RYTVVyV3NGRnhWVmhFOTFTaUJsSHI2ejlmRWlFLVlESmVpeFhVbjJ1eVY5LUlOcDFjY1c2dkpVcHp5YVd5YUNMSHpOcm45NjFvaFNxNER4SERENHh5c3NUQUdBNEE1ZTRrT2NpN3c?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2217,6 +2217,13 @@
    },
    {
     "kind": "noticia",
+    "title": "La filial española de Menarini nombra a Juan Carlos Saorín Lozano como su nuevo director de Acceso al Mercado",
+    "source": "EntreMayores",
+    "date": "2026-12-21T10:57:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTU9uNm44eEk1SEkyNXlDcXFlbFRDT0ZJdVF0T2NYWEVkRlp1N3FwdFg0ZzJpMFBJMVZ6bkRvbGRlcmFGYXJQc2JxY3FIb3pNQlpKMENtUzRJVmVvUVBrd3JsUWpZUkh4X1R3cmdPWXhPR01LM0owbUhmM2NYbHFWOTNaN3NIRVlRSDQtdkM3aEtaMUlDb3lxWkhwNkxMdFNxZmJ1NDFNTWNDUFduM1d1ek5QMzZMX0w5akNnWHoyWllERU5jOGMzd1hZN0FBTWJlRFlxWlFIbDZ6Zw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Juan Carlos Saorín, nuevo director de Acceso al Mercado de Menarini Stemline España",
     "source": "Redacción Médica",
     "date": "2026-12-21T10:50:23.000Z",
@@ -2235,6 +2242,13 @@
     "source": "ClinicalTrials.gov · NCT07416526 · recruiting",
     "date": "2026-12-21",
     "url": "https://clinicaltrials.gov/study/NCT07416526"
+   },
+   {
+    "kind": "noticia",
+    "title": "La esclerosis múltiple genera un impacto socioeconómico de más de 1.300 millones de euros anuales en España",
+    "source": "iSanidad",
+    "date": "2026-12-20T15:31:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHcwUlhOSXVRMkJ5R015bDlMbEhtSVJmQU5sWUk2TTV0emUyN2lEd3V6ZjYyTkRKUDNteG9fMjMyTndjNDZXSzZvTTJRX1NycEFkVHlENzBROXZqSDVYNTh3T0kzSks0clZNM0pSZ29maEpBakZVTWxrYjUzMnJHSUV0eV9UVC1seHpxRVBlZWxxN3JISWd1RlZIb3VVYjgwU2l6emJuUEQ0WTBuZ3A4SzI0TUt6UlVkX0E?oc=5"
    },
    {
     "kind": "innovacion",
@@ -2298,20 +2312,6 @@
     "source": "El Mundo",
     "date": "2026-12-16T07:00:13.000Z",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TbWxsMk44VV9BUG05eGFOOWtpYjNfR2E3dlpyc2ZWZ3NyM3VmQmlpNFFPNVdQV2p0NVVlY05EX1QtVjVPeVA4TXpPcVcxejAxMURhS016NHAwMXpyeEhOZVdUeVNDUHd0LVBVZFpYTVppX1VSa3pSOG9fZkfSAXxBVV95cUxQeHVneXdTWVZZdmlYZ1dueVJCdE0wTld0MExoVnAtS3JXTE9KSG8xU3A2ZllYMHBmbFZUYkZ5bEFFa3YtdHRQcmdxUGgyVGlwTS1XQnpiX1k0TUw2eEp6eUN6OUswWE5JMXJiMVVCS3RJQmRvTmllTWpibU1R?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Ocrelizumab in Adult Participants With Primary Progressive Multiple Sclerosis",
-    "source": "ClinicalTrials.gov · NCT04544449 · active not recruiting",
-    "date": "2026-12-16",
-    "url": "https://clinicaltrials.gov/study/NCT04544449"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Teriflunomide in Relapsing Multiple Sclerosis (RMS)",
-    "source": "ClinicalTrials.gov · NCT04586010 · active not recruiting",
-    "date": "2026-12-16",
-    "url": "https://clinicaltrials.gov/study/NCT04586010"
    }
   ],
   "lilly": [
@@ -2849,6 +2849,13 @@
   "abbott": [],
   "isciii": [
    {
+    "kind": "noticia",
+    "title": "El Instituto Acreditado Vall d’Hebron supera los 10 millones de euros de financiación en la convocatoria AES 2026",
+    "source": "Vall d'Hebron Barcelona Hospital Campus",
+    "date": "2026-12-23T08:05:58.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUHU0dlZSc0NyLWN5dE42aHo2U0xaMEpuYXIyTWtoU3lMem9wcXhmc1lKdGtGcmI3NnpIZjFOQzgzQTdLNlJyeDV5dXN0bG9UbWxYZ0RrZXI0UkliSTJzYnFsYUd4ZGRGY3h4Rkd4YWZaejNWU2JHOHQtazB1R3R3aTl2enhIRlBQSXcyamlRR2tTVTFmUWt3akxZVjJQM3pHV2FPZnJpVFdweHJkbm1wTlJaSFFBRHRWc0dYQ2FWeFo5dUJ1VWlGOEgxdmQ3S0hhUWlHSHl6UzFTd0J4YVBXLXJJN3pOLXd6SkJpb0lBX1ZlSHlS?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "IDIBELL obtiene más de 5,1 millones de euros de ISCIII para impulsar la investigación biomédica",
     "source": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
@@ -2952,13 +2959,6 @@
     "source": "Revista Pharma Market",
     "date": "2026-12-19T09:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Prediction of cardiovascular events during pregnancy: utility of current risk scores in a retrospective observational study.",
-    "source": "Eur J Prev Cardiol",
-    "date": "2026-12-19",
-    "url": "https://doi.org/10.1093/eurjpc/zwag633"
    }
   ],
   "cnio": [
@@ -4704,6 +4704,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Juan del Val rompe la escaleta de El Hormiguero tras lo vivido con su padre en el hospital: \"Tú que puedes, cuenta lo que estás viendo\"",
+    "source": "El Mundo",
+    "date": "2026-12-23T07:03:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tNnhGX21iMlJyMkRkd201NFU2enRaS0JhRUFzdER3VjJBZkVMcXdLRVd2SmNhRVJLaWVYVU02MkpEbFZPYU9uVnVXbk9qd3JvaEF0ZmRQemlZeTNER0ppVWpua0FpNEZnbGd2Um9JNmtTLUpralJxdWhTVVJxaDjSAX9BVV95cUxPZ3M2ZVowc09STk5FY0ZWcGdSLVRZSnc5ZXVXTjlWdWtyVU9fLThpTzVnbThhVHNXeEN5UjR6TXZMNUZBWE03Z1Rxb2ctalk1SG9RM3pYaHIyNm1hS1hudDJTNk53dHBTYVpFN2ozN0pmN09zekg5WldxNWhsLV9v?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Dudas más comunes al contratar un seguro de salud familiar",
     "source": "Sapos y Princesas",
     "date": "2026-12-22T22:27:30.000Z",
@@ -4806,13 +4813,6 @@
     "source": "El Mundo",
     "date": "2026-12-20T13:00:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xNHNPVTA2V3pHQjY1QjRwbU8zY1BibmNHS0hpQlBVWEJYaTNPUHh5dVhDajk3ZU5ZX3FNTnpYd1N5MkhlNG9kblhXSFJtbWZQemZHWElOOGNUZ21BcGNCZ0dSMURsM3EzQXZleFhyQ2Jwc19NMFl6MNIBeEFVX3lxTE1Tcmw5aHRVa205dmZGNjJidHpqV2liOFlyTVRjZG5PNTN4Q0M1TGhuNEpMdWM5dUhVdDVKZUVwdWNmb0RVVEkyTTRtMnhoWURoYmRDLWUyVUI4Rm5heWZ4ZzZTYXVIdEY5YXBSLVJtNVh5UzhaVzFoMQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Hígado graso, así es la epidemia silenciosa que afecta a uno de cada cuatro españoles",
-    "source": "El Mundo",
-    "date": "2026-12-19T21:15:59.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15UVBST3AtUHBPZnZnN0ZGQ1NGdUdXaXR4Uk12aXVKUkxKdGYxWXNWNzc3RVdCOUs1bkowaE15Xzh4OElCTmFwZ0pxZmFZcEU4dkE0cTc0V1VfVEk2Z0tLRVRLdjRIckI4cjhqYWRMc2VVeS01NERPONIBeEFVX3lxTFBpTzRyNFpPVWREbTgwbVdlNDVKT1VUdkJMY2JiXy1sU0k3Sl9sWmNNUlhnU19DWFVobW1UX0I4NTFPRWY2dlVRdkZEaTlOdUcwTHdIZi1ZWmFDem9SRktPY29vTUV1TEdULVVBZUcyZEtJUVg5akcxdQ?oc=5"
    }
   ],
   "abc": [
@@ -5158,6 +5158,13 @@
    }
   ],
   "diariomedico": [
+   {
+    "kind": "noticia",
+    "title": "Ratas, ratones, cobayas, conejos y otros roedores",
+    "source": "Diario Médico",
+    "date": "2026-12-23T07:27:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUElJM2tES3lHQmE2S2JERFZQZl9XS0YtSUtGRkJUemw1TWFuRk4tejYyTURYZG96Z1hxWlJhdGFydWZFY3BVRmlFTkQ0bVRvOWVCQWZxWmdoWUJBSl9LdWlqV1M3SmlhMEdVdlBPR1h4RVE2ZW43SnJUTmRUSS13b3hGLUVyOEF2WXp4V0doNGcwYUZoN21Mb3FXWXYzdw?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "Luis Campos, presidente de AMA: \"Por encima de la IA siempre tiene que estar el conocimiento del profesional sanitario\"",
