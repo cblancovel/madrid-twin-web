@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:48:29.131Z",
+ "generated": "2026-12-23T01:37:29.761Z",
  "since": "2026-12-16",
  "until": "2026-12-23",
  "sedes": {
@@ -10,6 +10,20 @@
     "source": "Telemadrid",
     "date": "2026-12-22T20:35:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEZVU255NEdTRVczdVN3ZVJUQTc4dUtsbG1Ya0kwcHBZOFZlSi11VnE3ZXhKQ2RjcDhCaWFReWpDYnE2ZkZ1UzNyM0pucnFndl9TNlhSMExMUHpjazV3NzJiRTBlUTc1eWZnVWdheVByWWVxTVJDWUczbXIyZWVJTlVRSXRZLVRjdnYzMUxyd01ndGhwTzNMNFJFZ0lHY1BLNmfSAacBQVVfeXFMUGFkeGRlRkZOU1FFVzY5TUNnU0g4eUlKVHJhc2ZQczZNUXhFX2tlS3h6ZVFmWU85MVdUelN4anVKdklFN0VidWlCZVhPZ2JUdFVCTXBDM2xnNDM4Zk0xMnBGVnRNMFpjeWxGQ3NKZ0JlQ2NwMXpEbXByV3p5WUdJbnVQU3hVX1BuVkMzbjVDM2kwNEZzYVRJajhsVlpxTExqZ1plWUxDTlU?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Biologics in Near-Fatal Asthma: An Emerging ICU Rescue Strategy?",
+    "source": "J Intensive Care Med",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1177/08850666261517730"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Towards disease modification for hemophilic arthropathy: evalutating therapeutic and surgical options with modification potential.",
+    "source": "Expert Rev Hematol",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1080/17474086.2026.2783882"
    },
    {
     "kind": "ensayo",
@@ -101,20 +115,6 @@
     "source": "BBC",
     "date": "2026-12-17T10:59:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xSG1iQUllMGZYNXJ2Wl9ldXgxbHpNeFFkTjJsU0pCY2pzRDk2VURRTzVDanFrbnFzZ3A0WmtGc0Y0dGFnR0U2aUxkU3RseXdWalIxYVFxWmxCakNo0gFiQVVfeXFMTW02QUlxc1VlcnZTWUdBOGhuVE1fTFpKMWM0VFBOdE1yTndoLWE1algzMEJ2N1RybG9kV2txeVZoQ0oxYjNET0psb2pIQ0FZSXNHMjFfSzVwZzhSMEVoZGY5bXc?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Increase Relative to Which Baseline? Desmopressin Response in Children With von Willebrand Disease.",
-    "source": "Haemophilia",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1111/hae.70480"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Breaking the silence: barriers to communication about sexuality in the care of women with gynecological cancer.",
-    "source": "Support Care Cancer",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1007/s00520-026-11594-x"
    }
   ],
   "doce": [
@@ -389,6 +389,13 @@
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbnNFYWFzeFR1TVRtdFA3QkZKOFhhSjN4ZDhXaEVTMk1RWXNPc3N0WGFINjQ5UDFETnE3Uzdtck42Tl9IY2oyXzdJTXpQVnk0YmFtRlNhd0xkdUh0dWN1WVJlOTRwUVh5dGhBOGROclZiaGVhLXM3SFVLVHZfeWdVMXdSYjlCNkJYVzFzcUQ4RVNFOUFWWFFkZllFdW1uLXpwYjduZFoyUXBBRXRtX3pGM3lVS0lITXNmOE00c2QzM2h1M1dtWC1iSVlTUWdVOVg0X0dtVm54bGdBVl9WVXJoWjBxbkRfbF9GanQzbXg1UExMU0ljVlNCRlNHNXRjckdRanRTWUtyaVY5OU91ZDROWXJ1NmcxQWpFVFBId00yYmpwNDNaalFQMTFoMWxkalJnRHRTeGNsQ0pfNzRtZFJVWQ?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Biologics in Near-Fatal Asthma: An Emerging ICU Rescue Strategy?",
+    "source": "J Intensive Care Med",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1177/08850666261517730"
+   },
+   {
     "kind": "ensayo",
     "title": "Effect of Alcohol Sclerotherapy on Pelvic Pain and Quality of Life in Women With Ovarian Endometriosis",
     "source": "ClinicalTrials.gov · NCT06955221 · recruiting",
@@ -450,13 +457,6 @@
     "source": "El Diario de Madrid",
     "date": "2026-12-18T12:03:41.000Z",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeGs2aGFoVG9UWEtMVlRBTnljLXlhTzBsQU95UEQ1cHU5U01hVXBxSUg5N1NncWgyMGlLOUVwQTlzMUo3MlEyVnpCaFpiSzFMQnNXQlQ1VjBJdnkzc2xXVE4zUGJjMnRXbGlPU3daYXdpZmo3aGFQOE5PY0tpbkozMUdla0J3dmgxNzNFVUV1dDBXYmk4ck9HVTFrLUx3Q2pOaTlYUXg2aWpLSmdTR3lGV3B6Mlk2azlBN2hGN1JGZ9IBxAFBVV95cUxPVE9ZeFpCZy1xMTN2bHBQdDR0RnE0MmJpa3dsZ0pqbFZOU3RpV3AwNXJoSmNkOXpOaFZQNHRpTkhTRmJHMVRjVlEyempuYWFnanJyMlY4eFUxYzdkbnh5X2V1NlZwblBxQkZEeVNQNVhEczV1OG5GRnUyLTFDalZMM2UwOTVTTHV2NjdCWHpTWG12dnJwakdrRnFKclBYWkhDVHpSSG9ONTBIMG9yaVk4bE9iY1VYZWM2U3NJYnpLU3p5TzN2?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Dos hospitales madrileños reciben un reconocimiento por sus innovaciones en la atención al paciente",
-    "source": "ConSalud",
-    "date": "2026-12-18T11:39:28.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcjc5TFY1MG1ZcnMzaE5rV2dEWnRuMnVqZ0Y4WnZPS3ppOVhybHVrcHJlZ0ctQjgyTlN0YVFPRFBWcjZ1OTVuTUtXQnNHc2VMUDhNNTNxNGg0SDA4d3dYLW5WWUpjenAzdHV0dEhPYWtMYmYtb2ZJOU5iVjg2Ulo2dXBTcTNnVUlhal9BWWJGcFpLdndXQ0lHU0pDQWtyMlFLMzI3QVNRTjJYRTd3ZzVTNEtMQmJUOWRRclF5V0ZlcVlsUjduUlIxblFyeHVKdnRQZzVGU1M3Z1dzVEk?oc=5"
    }
   ],
   "clinico": [
@@ -473,6 +473,13 @@
     "source": "ClinicalTrials.gov · NCT07717099 · not yet recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT07717099"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital público Santa Cristina reconoce el trabajo de profesionales en activo y de los que se jubilan este año",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-21T19:39:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYVBwS3NITkd4WTV4VHF5b0JnaHZ2OWdfcVNnRndMZkppdlNLWTc3bVc0U1NuQ3FLWEk0WXE4Y0ZhVmNubUZ2TEtFX0pIWFd1azQyeGhhSW12LTRaWU9iaEo3b0xvaE9GVTYyeGp6YVFNdC05N3JEdV9JWmRzbWhmUkxWQjdSR01VckRYVVNnS1lJbkZuX3lHVUpzSElFSzZla0VPNHh3cmVsNnJFXzloc2ZiQWw0aDdkQzhRNlJ5dUZRdXFsRzBwMDVpSkI0MzRSUU5tbmwtb0c?oc=5"
    },
    {
     "kind": "publicacion",
@@ -531,6 +538,13 @@
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRm8xb2xadE5GcUFNdUR0RS1COHRkWXdTaG5VVnZLcm9rbmlKOTh4bHlhNXFyMlBESjhoenRwMFpxb1ZENkJEMXdBT183RGhQakdmTjFFZUxzT0tlWUtmNVVJODhYWGNqMEJyR2dUdFZVTWw0MUhBNFRTQXFocHY4cVRBSFc2UTRtVDlaMXlQVzg3dmJOenB5NS1FSzlxSUdwTUFySzIzQjh0MXBVMkF6TjVheDFKTElKenRwWjJRM0dUSHJxX05HdF9aaXJ6QmI1aFRCakRJNA?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "BioSim amplía su Comisión Ética para reforzar el análisis bioético de los medicamentos biosimilares",
+    "source": "IM Médico",
+    "date": "2026-12-17T10:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDZyZmF4YWZJSVVYYTVwNGdyQUkwLWdHQWYtMlFYcmJobC1fb0dRZEp4ZlZDbjJGMkVJbllqZFBkekRabHBtbXVrakljelpUeHg5N3R2MWkwS0hocVBiM184RzFGcWVkUk5PcFlKOVFrVmJWV0VBQjhNbDdPUU1mRE5YbVFSLUpPTHVMUHAxdllCbXZVN084QjdWTGlrSlFiZ1doRDFxSU5KTFlLV3U2Zl91bGswQXg3UktVY9IBtwFBVV95cUxObGZKWDloRENFYjlDNUFMY2p4VUJCUHE2TGR1LVd1UGF1N0lPUFhGcUdQQ2ZpZDFNUDBseXdmMnpNczR4SFp2bU94WFoyc1psa1ItVEVsVlNWcUhSVHFXT0JJeG9NOWJRNXNXb2pUWTI0c0ZHa2tiQjFxTlV5QWRueHFLLTlrN1NWblIyTnlxVzNXd0ZUdjJSUkk4d1hzZDdJbm5NMnFZOXRKV2V5NW1fdkE2QjBuLWs?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Azacytidine, Venetoclax Plus Minus Quizartinib for First Line Older/Unfit AML Patients (VENP-A-QUI)",
     "source": "ClinicalTrials.gov · NCT07478991 · recruiting",
@@ -557,20 +571,6 @@
     "source": "JACC Case Rep",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.jaccas.2026.112028"
-   },
-   {
-    "kind": "publicacion",
-    "title": "A Two-level Decision Safety Framework for Evaluating Large Language Models in Lung Cancer Multidisciplinary Tumor Boards.",
-    "source": "Arch Bronconeumol",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1016/j.arbres.2026.11.020"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital público Clínico San Carlos impulsa la detección precoz de la desnutrición clínica para mejorar la recuperación de los pacientes",
-    "source": "Actualidad21",
-    "date": "2026-12-16T13:26:12.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN2FqREM5RURRTk5fYjZEaWJZNGxNdEc1UkY4QlNqVFdzUmhZY25xUHQ4MVJiUnA0cWI1NzA1ZVZ0dDM3S0ZXU1NWaFBYejdGdjN2T1dOd0RTRVBHcXVaUkxDUUhrSU9KLUZWb1otVk9fRUNrV0VTbEduWE9KcnR6T1FJOU5iYnVXOFB6ZnVPSm1vTkFybU56Wi1tcVI4WmpLWFFzTnJkYlpSWVRFMS1kc19NMzUxQUF0dV92bWJuSU5UbEUyOUhsNHJBNnNQX3N1RTFRanBNNVpGTG4xZEVTaDhhc3lRRVpnQlVsLWttMFhzRERBZ2dJYVIwbGJvUQ?oc=5"
    }
   ],
   "fjd": [
@@ -843,6 +843,13 @@
     "source": "Madrid Actual",
     "date": "2026-12-18T11:46:38.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzVPRmhEUUljaFhrdHJQYnBSenBNWjQ0RUpDaGFCNF9UWGdmTVE0OC1VVlN4NkgwZE1NNjhrTTA2SUZ1WS1Pam1nUUlGMGJkZm44am90YWNYSjZKWEIyZnZwRl8yemVzTGd5Zk1hM0ZrTzgyTWNxQllCQkhjaUdGbW54UktsMzlSTFdKcVA2U09xcFM2ZEZLWlRLN3UxV1k1bzJFNVZPSFBVdw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Heridos de gravedad dos trabajadores tras precipitarse desde diez metros en una nave en Meco",
+    "source": "Ultima Hora",
+    "date": "2026-12-18T11:33:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa3JEb1BCa21pcUZSblJnRjFCVGFheDlkcGtKUWxVRnlCQTM1U0g0Z0FOT3g2MjhobUpwZ1dKeEhCNTZXUUlWTmgxVzhIU2s1WDRIQkxzRTlPODFMc1ZNTHdyWngyb0Z4RXZLdGZrM0hob3puRE1ONEpWcFpMNkg0U21qeVVaQTBlNm9FN0tmaDBMUDhRU0hFXy1GQ216a1FYZ3F4X0JDMWhwUDBxeHRCcGU0dTlJdUhUYlltaUZPUU5MbHZwNGprWmhMc3NJLXlsYWhUSHp1clJRM1JPdUF3aDhaWlE?oc=5"
    },
    {
     "kind": "publicacion",
@@ -4005,6 +4012,13 @@
   ],
   "uam": [
    {
+    "kind": "innovacion",
+    "title": "Joaquín Gil se incorpora al área de Investigación de ABC",
+    "source": "ABC",
+    "date": "2026-12-22T00:16:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVN1YXN5bFpWdmNJb2ZFdkpQSXhjcWJhRFV3U1pSbzlYSUU2VnBqUEZMektOalc5M0dSS3J5bUcxLVR2QklqTlFxS1F0ZXZDMXZZbk9nNHpxSjdYOHM0RWNNODJZdHM3N2NRNUttLXpzaEpPRlJsSjJaMm5fU1Ntc29yZktULVdyMzNFVzM0cFZ1dG5qa0xhZ3lrMNIBoAFBVV95cUxPMEcxdG9Ba3g5ZGlTQ2lEd01oLUxhYXhDRDVJOWdzZFI3c0pZejZ1ek03eEVCU1lLQk5VMHc4MjV4M0puamNPTE1xSFRxM1Znd3FBbFpaQXdKWUtzYUFpWTllUXgxVkthakw5T2ZvZFZRamloT19NQXJBTzJtUUJySEw5WVFUc2pyZ003bjhQT25UZjRXVnpQTy0yLW1IaFlB?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Tamoxifen and murine atherosclerosis: a recurrent limitation of inducible Cre-Lox models.",
     "source": "Clin Investig Arterioscler",
@@ -4108,13 +4122,6 @@
     "source": "JACC Case Rep",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.jaccas.2026.112005"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Wine by-products as source of high value-added polysaccharides-an underexploited opportunity for sustainable pectin production.",
-    "source": "Crit Rev Food Sci Nutr",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1080/10408398.2026.2776731"
    }
   ],
   "upm": [
@@ -4462,6 +4469,13 @@
   "uah": [
    {
     "kind": "publicacion",
+    "title": "Biologics in Near-Fatal Asthma: An Emerging ICU Rescue Strategy?",
+    "source": "J Intensive Care Med",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1177/08850666261517730"
+   },
+   {
+    "kind": "publicacion",
     "title": "Structure-Guided Optimization of Protein-Protein Interaction Modulators for Functional Recovery in Fragile X Syndrome.",
     "source": "J Med Chem",
     "date": "2026-12-21",
@@ -4564,13 +4578,6 @@
     "source": "ACS Appl Polym Mater",
     "date": "2026-12-16",
     "url": "https://europepmc.org/article/PMC/PMC13871947"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-26T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
    }
   ],
   "elpais": [
@@ -4707,7 +4714,7 @@
     "title": "Duras condenas a los médicos que cuidaron de forma deficiente a Maradona en las semanas previas a su muerte",
     "source": "El Mundo",
     "date": "2026-12-22T18:50:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVWDliTUJvUEF0WXBMVklLaWgtMXUzLXFkQTB0WjJRQ2hUQVVZQ0xWbk1TTUxMcDNITFdoUHp6d1pzSkZQNDZBY1p0ZVpxNGxBUndCZUtsdXFrVTdZZFpwby1QOVpKV3Z1QUlBcHpYRWNXQkt3STVYeXZhcHc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVWDliTUJvUEF0WXBMVklLaWgtMXUzLXFkQTB0WjJRQ2hUQVVZQ0xWbk1TTUxMcDNITFdoUHp6d1pzSkZQNDZBY1p0ZVpxNGxBUndCZUtsdXFrVTdZZFpwby1QOVpKV3Z1QUlBcHpYRWNXQkt3STVYeXZhcHfSAXxBVV95cUxNalEzaG50aWxENXhWSjVHWlVFeHZPTC1VTFNRdkx6ckIxWGZTTUFLLXh1QmlWRE9XV0J0M2RMNDhpd0ZzUlROQkx6UWVOZ0tYdktma0xfRjhiNFJBbC1kclRrcEU1WDdwM0VTMVlFaHJ3Z1Z2cmZFRUpSRDZo?oc=5"
    },
    {
     "kind": "noticia",
@@ -5292,6 +5299,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Impacto de la menopausia en la esclerosis múltiple: “Puede afectar sobre la carga sintomática y la calidad de vida”",
+   "source": "ConSalud",
+   "date": "2026-12-22T13:30:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR3pBVV8yX25BX3FJcnByR05pWFhOenlJQmtIRlE3UGQyVGNjWFh4UUJoeWYtVXNXSXZZeU9EbzZXQ0xrXzZsNlVUR1Z6NFRhQnJQZ3NjSllvaGp0T2FEQjRHRUNxeXZ0X0lYME40ZFFrVU52TFVDZkZqMy0tUnBhRFlGaFJHTUJwVlliMTJCMUJtTjZkUWhUa1dka3k5dVVnZERrcFFlNTZYRndGNW5pYTNHOHhpMDQ0VGRlX2JlNTdwNU1jZGMzMHQ2WXlvb01VVzh2Z1Y2N2hYb0VyNml3U0F4NlV1QQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Sanidad defiende el despliegue de la enfermera de práctica avanzada: \"No se cita ninguna competencia concreta\"",
    "source": "Redacción Médica",
    "date": "2026-12-22T13:07:10.000Z",
@@ -5324,14 +5339,6 @@
   },
   {
    "kind": "noticia",
-   "title": "La Rioja impulsa la estabilización de 28 plazas de Médico de Urgencias Hospitalarias",
-   "source": "ConSalud",
-   "date": "2026-12-22T09:24:33.000Z",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVGNUMFFyc0pEVnEwcmJoTEZZQ1BnU3IxSnEwckItemRzS1FCMFFsS0w0bHFLTS1rMEk3MlA1ek5qZnhmV2ZLM1lOajRrdFlfN2loN1FwSjNYb3NvMUtFdnI2aUE1RUQ1aGNZeVBzd0xhMVZNcGxyTjJRR09MVnJoTU9ibGotT0Z0ZjcweVBtMWNXYUZyb19pVjdjck5KYmF6VmZ6bUFIR0lnMW5QMGU5N2tQLV94bkNsV3FaYnBBNUhMNnZoZ1IxbjdVTWNEUQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "El Gobierno prorroga hasta 2027 el escudo antiopas sobre empresas sanitarias estratégicas",
    "source": "Redacción Médica",
    "date": "2026-12-22T08:29:59.000Z",
@@ -5345,14 +5352,6 @@
    "date": "2026-12-22T06:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNEZWVGpMRDgxc3d6ZUJnWFc5YV84d1Rqem5QbXVjMURMM0RQTzZ0WXEtdm1uT3JnZFRYNXFRTGFMem9Nams3RVZWZ1drUGRPX3lxbEdTWl9kUmo4LTRNcHpIdFJ5WUtYc2dvMjdCb1Y3dmVwSFB3UHlTVkVueWNFaDVGOGFsLUFOS3drZnR0bXJJMkhmVUlUUHZ2ZVhLNUdkSTZ5eVNrc1NpamlIN2RIdmtab21vVXlmRjhuTFU4blhFVkZKOGdmZWF2MHBqWFlUbUE?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Las primeras broncoscopias robóticas de la Jiménez Díaz logran un 90% de éxito al diagnosticar nódulos pulmonares pequeños",
-   "source": "iSanidad",
-   "date": "2026-12-21T21:28:34.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa19XVDdzQUNBVGphVElFYl9KaVVoMGk1a25DelpfaDREQkRiUTRfWklKMDNfY0xrbjdDQTJIeG9iWElYTERFcFVxRVhaTkh6THRjRGs3dTBGVEVYcGE1TG1Gb0M5cVFIZFB6T0lFalBacFhfSUFwYTNXcFZkbWlieUE5MzlMTWtjc3I2ZVRfU1I3ZmlVcmlva0x4VUtRV0c1QWNuQ0cwM1R5YzZuQkhKSHl4UDF6TVRzN0Njb0hrSGdCY0ZJVHdTLXRncnpvRnpHTEw2ZURWQTc1UQ?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5385,6 +5384,14 @@
    "date": "2026-12-21T16:42:29.000Z",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXMwdENlcElzTEU2QWlBY2t0cHhxdTM1cGYwLW1mbHg4ZnJSSTJTbnBsMW1GcDJOS3FyMHBTdnhFV1ZNcEhqM1pwSEdNenNNX2ItM3J1QW55bXRya0ZrTWZMRkxEVXRuVGZ4aG9yZndyS3pxel9fQ1RJVVNPZW5tQWFJaDZDNzR5cVRkdDRyWFVFYW9nS2o5T0xRLWlyeWpaUDl6ZFluUGloeDZ4cWRDdEctN1Jldw?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "“Nuestro propósito es mejorar la salud integral de las mujeres. Esto va más allá de la propia salud reproductiva”",
+   "source": "iSanidad",
+   "date": "2026-12-21T14:46:12.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdXZTMzdROHlmZTM5RVIyek9mM19WcUFfcjkyTTJ1TXVZQmZoVzZNLVNIVk9wa1BZd2ttNlhPNG9yZVRKeU85UVl6RzQtWmo2ZC1Ya1JlRFMxbVZoNFJBZ2psdktwc3JCQXBMR09rYkc2OENDVVJxWV9IRFhDSHE5N1JuMGRma3NjT05GbElfSWlDdzBuZDBzcC1Vek5xcEtHeHhVVVhxMHFsWDdnN3EwM3RicGxpLTdkRk5fckVZaEY4NU1Fb3JjTlJTYjIzdk01bFBLTFp3?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
