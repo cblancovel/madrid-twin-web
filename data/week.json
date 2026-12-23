@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:58:21.882Z",
+ "generated": "2026-12-23T09:47:20.153Z",
  "since": "2026-12-16",
  "until": "2026-12-23",
  "sedes": {
@@ -119,6 +119,20 @@
   ],
   "doce": [
    {
+    "kind": "innovacion",
+    "title": "Alfonso Lagares Gómez-Abascal mejor médico de Neurocirugía en España",
+    "source": "El Mundo",
+    "date": "2026-12-23T09:38:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVVZOdWEzMUdPbTB3SmJHOUphM2dGUkpNOUU1T3hLSjlpM3lsb0J6NzFDQ2xBZGFyZzB2cDBKSTh6bFlEYXdhWVR4czRFZmF1Z3p6cmtTZWVLVUJWUm1oa2ZyY08yLWgxTi1HVWlFUG5PN2x6b1ZPcWh1VnQ0aUJCQ1BaMW1BZw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital público 12 de Octubre se une al proyecto 'OneHeart' para crear una red europea destinada a ofrecer una atención cardiovascular mejor y más equitativa",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-23T09:25:53.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQREJ6b0tUUkJ1WVJUVS1aX05XZTNmYS1lRkdlTWVVQXh6M0xyRm9yME81b3FDZzR0S1ZzYS1tQjdVQzhmYlRzNzhZUURVQzlTVzUxX0FsR0pRRVBOWUZsZG5VN3lDWWpYTUhpbTc5RVJuVE14S1l4cWc4S3VmcWlnOW13elI1ME5vUkVONjhxdFJzX09KLUgwVlZJUEZWaTJ0X1pjdVVxUVFycEgteUVLeVNXaW5MTklVY3BSYzJWLVBTMUIzU0loM0VOM0pnZHZyUlh6RVpjeWJSMGpTT0VfMnF5TlhBMDBmWXNQY25yd2lsT1FJWlJGTE1WLXA1TnVHbkZPbV9B?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Effect of Alcohol Sclerotherapy on Pelvic Pain and Quality of Life in Women With Ovarian Endometriosis",
     "source": "ClinicalTrials.gov · NCT06955221 · recruiting",
@@ -215,23 +229,16 @@
     "source": "J Thorac Oncol",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.jtho.2026.106327"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Subjects with early (I-II) and advanced (III-IV) colorectal cancer (CRC) show distinct mtDNA instability features in tumor and normal mucosa that can be traced in plasma cfDNA.",
-    "source": "Free Radic Biol Med",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1016/j.freeradbiomed.2026.12.011"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Breaking the silence: barriers to communication about sexuality in the care of women with gynecological cancer.",
-    "source": "Support Care Cancer",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1007/s00520-026-11594-x"
    }
   ],
   "gmaranon": [
+   {
+    "kind": "noticia",
+    "title": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
+    "source": "Gaceta Médica",
+    "date": "2026-12-23T09:36:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xuZ2N4OXNacXFiM3R0TU8xZHdBV19qUV9CWmxpU3d0emFYVEZEWjdFQnZ1bFRQTUJfSHd5Y0prR2lpSW9SNDg2MUZrVU1YbVJzYllxS09ObjhQTjRUUTRKZjdzM2FsVUxfZkZWNFgtRnlaZ19Wd2tnOW9uRkhUbHVTMERaRmdCZTJzM3ZodDFhNENUdlE2cHg2WWZVNnFKLXpVX1lINXNUc0VIOFRUZnRKeVhQT25KVUMtNQ?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Los bomberos de la Comunidad de Madrid sorprenden a los niños del Hospital Gregorio Marañón",
@@ -266,6 +273,13 @@
     "source": "ClinicalTrials.gov · NCT06295731 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT06295731"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Investigadores del Hospital Gregorio Marañón y la Universidad Complutense de Madrid demuestran en un estudio preclínico el efecto neuroprotector de un fármaco frente al glaucoma en ambos sexos",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-21T07:37:58.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVUUyNURhalQ2RnlzbU1tM3JqeUhjTjduUG1HZDV4SHdvLXZ0cDZoT1RXMG5wWmdBWXVwdEFiSjg2TlFkQkhjRUE0TGJaMTlONGxGNVFpcFN3UXJwZ2J2VWhfQi1kNWpocU04S2UyMTAxRXE5SDdrTEtDd0l3THRqSXdOUTFiVWRCd0dDWlFfUEt1eTVWUWMwdGFaUE5BZzk1SmhfaGZ6b1pDOXpWM0VhTXJ3c0RXUWpCM2Fka2dKenJ5MV9PV2JyWXI0MElzY0tYNmZUak50c0tCQnRuR0d4SndTRDdHTlNneEsweXY1UWRGb2w1V2MxZzZTZXItY0lWTXc?oc=5"
    },
    {
     "kind": "publicacion",
@@ -329,20 +343,6 @@
     "source": "Madridiario",
     "date": "2026-12-18T13:41:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb3JLME12ejViQkJlOU5NRlltVkQwamRjWlRicUU3NGxjQ2h6d3lZMmF5V0pHN2J5LTgxWVRTWTZTU1hQSHp0d3dGT1hYdllxajh5U0pUUlhYSnN6aFMyaWptOUNaZjlfSGVUeVRNWWRoMGh1VFgtdXVUaFFFTWdiNUFrNW5FQTdGQXlJQ2dxeHlVWkNYODFQakhnNXFZY21GenNXYkNMVDNVanBhUW1JVHNESnBqb1ZsZ1NSY3A2RDQzNy1IMUhJZWhmUzRHQXZRTllFNGttRGZZU1E?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Gregorio Marañón acoge un encuentro sobre el impacto de la gripe en la salud cardiovascular",
-    "source": "Espacio Diario",
-    "date": "2026-12-18T10:12:34.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTVnUklmel9XNjZEZ3dpSEQyNnZrc250NGZnSzlaeUxmX0R4R3dqb1pYUE45SEVuTHFsNVpCZnc4UVlVOW9jelh2RFExX2NJQVI1aW12SmZzblJWWXlKX0RjUE9GcE5VZk13T3E0aGlWQ2NYM2U5Wi0ydmxHeEhCTHBabzRoU21SSDZxejBvUmJCdUZRRlRJUk9HLWJydXMwUUthSzE3N3g0SFZJbVV2dDdDUU10S1BHTkJVYjlBYldNNVhlUFQxOEhR?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El premio Nobel de Química Hartmut Michel inspira a 400 estudiantes e investigadores en el Hospital Gregorio Marañón",
-    "source": "La Razón",
-    "date": "2026-12-18T08:11:26.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS3R2YlMtUnBmeTZfLUN5endLNk9YR2tlNHZ5cm9Ra213bDZ3THNVY1B4YlJVeDhkaFRBQVdQcWFPVDRVV2FUbGtNYVhtLXpvT0F0ZWpMRlpDdFZraUVHN2RyMjVHdHVMbDRYUmxmZGtoQlZXQzVZX1NzbE83YmRJQ2ZyY1NfTXQ2eFBBWVJtZEZ3dkJYQ1E2dTZ0LUk3Y3Vxcy1SNU1Vd0IwNHhNZndiYU1NQU4wQkFfLXBaZVpWTk1yWUhTX0cyczhxaWdDQ0tpcFJiT1Jqc2RFQmJPZjZOa2x1NU9MYVEwd08yOXROcHNKMkRoOUdGYkU1QUjSAZACQVVfeXFMUGc1cGtpWEpKckl6LXgybTR2V21oQU4xdG9sMTkxTjJ1aVlYbU9IblQtYlJHV2xZbFZzbFFySkRlMWhCWVFBLUs1SU16ZTMwUFJ1QUhEakEzeWtkTkprRkd2ZHFaSm5GRm1JbmsydEdjYWczbXRwRTFqMmRaNjB2Z0VMWFYzLUZKRW0wQS1QWGZPR0t4bkt1b3hZR3dQWjV4OHRTSUhqVlR4OUxES1BrS1p2ZE44YUFrajNwdDJ0VVBnMDNDeHAxUDZNallLS1JnX0JyU1Z6b216c0F2eVpsYW81OE9wY0h5OXUwUnQwdzZ3Unh3YV9UUElYakd1UjZoSEJBeWlkUVlrdGtNNVJHMWI?oc=5"
    }
   ],
   "rycajal": [
@@ -461,6 +461,13 @@
   ],
   "clinico": [
    {
+    "kind": "noticia",
+    "title": "El Hospital público Clínico San Carlos impulsa una consulta de prehabilitación nutricional para mejorar el estado de los pacientes quirúrgicos",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-22T14:37:24.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM0Z2N1BxMk1fLUVPMXgtQ3FqSnJXdTIwR0t6NDNpcTJ5ZjJXMXAycVVXWXNVZDFOQ2hvM0E0aE9FUXV0bGNCU3dXbEh0ZUdwd0h4RndrY0tCcVI3WXRJTVAtaV9LRXUxdVc3RWw0WHlQZ2k0UUtlLWZhRDZhci0tYXUtSXFxc0IyYXpfZkNHcnNPSTlWcGFwVk9DcWhzcXRQXzhjaVlWcXlxVXB0dUNydDNVM194MWhiSS00VFpQTUpHXzF1Nm5MMlNfRzgyX1pqM0w0REFHSjJ1c2gxaURGRXZHTTExU25hZnlSMlVMNXpDVmplTzZSUFln?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Effect of Alcohol Sclerotherapy on Pelvic Pain and Quality of Life in Women With Ovarian Endometriosis",
     "source": "ClinicalTrials.gov · NCT06955221 · recruiting",
@@ -564,13 +571,6 @@
     "source": "ClinicalTrials.gov · NCT06490536 · recruiting",
     "date": "2026-12-17",
     "url": "https://clinicaltrials.gov/study/NCT06490536"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study Of Ivonescimab In Neoadjuvant Treatment For Non-small Cell Lung Cancer Patients",
-    "source": "ClinicalTrials.gov · NCT07999797 · not yet recruiting",
-    "date": "2026-12-17",
-    "url": "https://clinicaltrials.gov/study/NCT07999797"
    }
   ],
   "fjd": [
@@ -2864,6 +2864,13 @@
    },
    {
     "kind": "noticia",
+    "title": "La AES 2027 arranca con 156 millones ampliables en 50 más y extiende los proyectos hasta 4 y 6 años",
+    "source": "Diariofarma",
+    "date": "2026-12-22T09:47:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUmhFQXVtNzV1c19HekxWT0w5cVUzdWZRZEctTWZhX0luYXRhQ3ROZmJYOG9nTVFYZEs1WG83QTZrQ3JjeXl0WFUxbHc0UllYYWNTeV9pZjlKMGZnbDhzS2YwZ0RtY0VFZnFGcV85TDdNZk1oMU4xVHZIMU0yMG13WVMyZkFkTlZpR09QRXdHWGJKVF9Ebmg4VDc3WVNFRG05d0ZITlRZM2pWa1o4cUo2Q0pJMDludw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Publican el balance de salud pública que revela las principales zoonosis notificadas en España",
     "source": "Animal’s Health",
     "date": "2026-12-22T08:36:00.000Z",
@@ -2952,13 +2959,6 @@
     "source": "Europa Press",
     "date": "2026-12-20T11:25:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkktaWpwSHkzXzR2YkdqMmNNVGFKUTYybm9PWFVFeXkteTdicWZEMkZwVC1xMldWeUJZT3k0SWxDajU3eHNzQmhBV3pTVktsQXVZNnhPNDZrVDcxMWJLdzcyUmZlTzlrYWFoM3V1cEsteU5UeFZoMlZ0TWVYV05WTnZZQWZmWWRvRzUzR0xMeFBNTlNHSTZPYklrLVFrV0xDTjN3VnozXzdmRE53OWVZVGdqOXhUcVNyd2hRN2pjUUR2ZUJ1Z296Z1hHakZkOGVBSVlOUk1HTQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España",
-    "source": "Revista Pharma Market",
-    "date": "2026-12-19T09:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
    }
   ],
   "cnio": [
@@ -4020,6 +4020,13 @@
   "uam": [
    {
     "kind": "innovacion",
+    "title": "Juan Carlos López Gutiérrez mejor médico de Cirugía Pediátrica en España",
+    "source": "El Mundo",
+    "date": "2026-12-23T09:38:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEl4MUxMaUF4a1BYZzdRV2NabmJfV3hKRGNibGlOcmtRSDhsOTl6OWVjbWxzSGhxOEdoaVk1Q1FWOTl1aDk4alB5dGFtRE5GVHk3dG5Hc2Q0dlNra1lDdnl6Yk1iU2sxZU9qWDFiRG52b0hxV1MxclE4YUtrTVVySi1kaw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Joaquín Gil se incorpora al área de Investigación de ABC",
     "source": "ABC",
     "date": "2026-12-22T00:16:16.000Z",
@@ -4122,13 +4129,6 @@
     "source": "Rev Esp Anestesiol Reanim (Engl Ed)",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.redare.2026.502210"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Pulsed Field Ablation for Sinus Node Modification in Inappropriate Sinus Tachycardia.",
-    "source": "JACC Case Rep",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1016/j.jaccas.2026.112005"
    }
   ],
   "upm": [
@@ -5254,6 +5254,22 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "innovacion",
+   "title": "Los análisis multicáncer ganan terreno sin aprobación de la FDA y con evidencia limitada",
+   "source": "ConSalud",
+   "date": "2026-12-22T21:30:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1JURGpmeGh2SGhXcVB4bWlFSUlzQ3Etdkl3ai13dHpnYmtrRGFqRVdxUklqeXg2OWdXRHhjR25Xc2ZnbUVVV014TnJRU3RhY09rRE52RjV3eE5TY3l2cTZFVmc3Uk9qSFpObm5NWm9aRUxLc2l5N3lIZGI3WW10RmE5cVo2SE1xcTdNLXh5WmJWMkNpbHFsMktLVFhGMWYwbEItNVdrSF9FYWVFUGVOOTlfQjJkWml2NE5ma0xHaVY0YWRIamVlMEx6UnZVMlBTQUpZRS0tVklFeXdSY1E?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Todas las noticias de ConSalud",
+   "source": "consalud.es",
+   "date": "2026-12-22T21:05:14.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80XzZlRzJQSUJIOS1jNE5NWDdfMmhabzk3cExaaHJkUUpWczFkMWhvcFN4M1dOU2VRQVdIREtfQTFTREkySmdQd2pSOG43S0sxbFViMjgtN20?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "noticia",
    "title": "Pané: \"El sistema sanitario catalán es un modelo de referencia más allá de nuestras fronteras\"",
    "source": "Redacción Médica",
@@ -5407,6 +5423,14 @@
   },
   {
    "kind": "noticia",
+   "title": "\"Cartas que acompañan\" nos ha permitido introducir una realidad como la soledad no deseada y hablar sobre qué significa sentirse acompañado",
+   "source": "iSanidad",
+   "date": "2026-12-21T20:07:20.000Z",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RWEp3VFhsYVFLWGdqZ0JzbW1aYlN2ZmNCcEplY2lCRDJRdEg2SXROUDFiYXh6LTh1dEpxM3QtNURsZ3JRTlY3dGF2Z2R2RGtDNDdZbExGcFBZdGVIMkkzYWptdlZ1NzQzMVhiYVJDMnFHNThKR3RiTDFaZ3hZdw?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Sanidad alerta de las autolesiones en adolescentes",
    "source": "iSanidad",
    "date": "2026-12-21T19:57:18.000Z",
@@ -5420,14 +5444,6 @@
    "date": "2026-12-21T19:57:18.000Z",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hQVdkdTlGS0pGVlJ6OEJqTXNhUXhxVWNJMEdKZzNTZ3E4MjBYd3pqaWlYN2V3bzlhQkpHdWtFVTFSSXN2RlBRbHpLY0lFRW5EZEVfbURUUFAyT0JCeUlUdmhqMm5vNWpCbk9HTGtFb3pFWUlSUmFj?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Jesús Arzúa seguirá al frente de la Asociación MIR España durante 2027",
-   "source": "ConSalud",
-   "date": "2026-12-21T17:16:05.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS08wa1pCZGgzTHpfaGJuTVZSeDljcGdhOFRvN2dLYl9Ya2NQMW9CdTQyUEswSWY1NTlqMklWVjdtT3d1TkVTd2NoN1B4Wmpscnd6aU91dFctZGRrNUtPRHFnZ2RHVkszMlh2dllxSWh1d1Bqa3p3cnRBVm5iemktSjlnWnZ2SjhmVTBkS0htNjRWM05pX3kwbWpESVgxekJjVUticnZWLWx6enZibDlhZGRaSQ?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5463,26 +5479,10 @@
   },
   {
    "kind": "noticia",
-   "title": "Todas las noticias de ConSalud",
-   "source": "consalud.es",
-   "date": "2026-12-21T11:41:42.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBURHUyY2lYbUd1YTFyUmlNY3AxMGw2V2hHUzBYellPTERxajZUUnYzYTFlZE1xTDRYTURqcHBqbThfc0FOaC1RS0hmMUNnNmEwLXl2RVF1R1E?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Sanidad publica dos guías para abordar las autolesiones en jóvenes y facilitar el acompañamiento desde su entorno",
    "source": "Gaceta Médica",
    "date": "2026-12-21T11:41:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFgwVlg4LWJTcDg4TDRBdUZXWXhfcUdtMjJhSVhFNS1DaFh4Rm9BNVBnakRrNkpzLU5XT2pMNEdmMHNyTF9pYTBrd3VvbEp6SFdBNWJVbG5MZWRmVko0YW9oVHdYWWM2OGNkMXVBZFlLa3dETWNkdkpSVVcyUWNXOVVFZjRhUVpjdUpfQQ?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El VHIO traza un mapa de puntos débiles del cáncer para orientar nuevas terapias antitumorales",
-   "source": "Gaceta Médica",
-   "date": "2026-12-21T10:12:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU28wem5EWjdkYV9ZRkFiWldLczRFOEdQVG4yZHFRNmZPX2QwMHBFdTdQY1E3eHlQb2pSODVYVlhZckhWajdEazllSVBSaG1oVlltZ1NJcG84UkxweFhSRmdnalQtTElOYmgwY1dmQTRiNTVLSk1qMDR1NThWbDJnOEY1OFBOWTFiRzRDRXBtdXZiX2lkRHNCelFn?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
