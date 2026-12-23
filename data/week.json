@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:52:42.511Z",
+ "generated": "2026-12-23T11:25:43.834Z",
  "since": "2026-12-16",
  "until": "2026-12-23",
  "sedes": {
@@ -162,17 +162,17 @@
    },
    {
     "kind": "noticia",
-    "title": "Diecinueve profesionales del Hospital público 12 de Octubre, entre los mejores de España en sus especialidades",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-21T08:29:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOFZNMzluRVhXSWhoaWtjel90QTYtdXBTdTVsTmtRbjljSGFpMEs3RFlnaFNGUTBTaFZpWnR6RjZTaklZb0d0RjNuNU1LQk1PdU9WY040UEtxSjFvTHA3eG5pVFU0eEF1NHJSSWJOSjlXaHlhMTVlT29FN2hZQWRsN3dsRmczbEw5TUEycHp2Y1FJNkp6blhJR0VoWjhhVFdtcW5STjdXeVZ0WmpLN0QzbFlBZm40VzNYTkZGZy0zYzlqMHBRazF6QWRYQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Dieciséis profesionales del Hospital público 12 de Octubre, entre los mejores de España en sus especialidades",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-21T08:29:02.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1ducUFmNjJ2ZUdVV2tsQmxKYzNfZXBpaUIzcS1JOUJTOGhXMmVqTm9KNmNRcjdOZWhRVlFaVHFlYUFYTEtfWW1Yc082Smd5TWJRRHQwMERmamxNMHUtUWVhdEFCUHJrOG1Bclo2alBQb202eUN5RnFnRktJUl93MDNWY2VrbUhyeGExRGV2cDRQZTJZVlhmNGFCRzVyNnktNW84RXBxTEs0T1JqczZycGctYUJwbmtDR1dBTWxuYWNBWlBJWVRGMGlB?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Diecinueve profesionales del Hospital público 12 de Octubre, entre los mejores de España en sus especialidades",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-21T08:29:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOFZNMzluRVhXSWhoaWtjel90QTYtdXBTdTVsTmtRbjljSGFpMEs3RFlnaFNGUTBTaFZpWnR6RjZTaklZb0d0RjNuNU1LQk1PdU9WY040UEtxSjFvTHA3eG5pVFU0eEF1NHJSSWJOSjlXaHlhMTVlT29FN2hZQWRsN3dsRmczbEw5TUEycHp2Y1FJNkp6blhJR0VoWjhhVFdtcW5STjdXeVZ0WmpLN0QzbFlBZm40VzNYTkZGZy0zYzlqMHBRazF6QWRYQQ?oc=5"
    },
    {
     "kind": "publicacion",
@@ -348,6 +348,13 @@
   "rycajal": [
    {
     "kind": "innovacion",
+    "title": "Una herramienta de IA para el seguimiento domiciliario de pacientes con cáncer, proyecto más premiado de Hackathon Salud",
+    "source": "Diario Enfermero",
+    "date": "2026-12-23T11:00:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ga2FwS3dBdF96Q1RoRTVPRjkwUE5BcHA4SEhsVGFncUZETFlLRFN4TXI0dFQwSWZiNEpCYUxDMl9KTmNFdUNHMFVIMDdjMzlTYjFyeUVMTFlUXzVPbXc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal, premiado por el mejor artículo publicado en 2025 en la revista 'Cirugía Española'",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-23T09:50:55.000Z",
@@ -450,13 +457,6 @@
     "source": "Farm Hosp",
     "date": "2026-12-19",
     "url": "https://doi.org/10.1016/j.farma.2026.11.012"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Clinical and molecular characterization of gastroenteropancreatic neuroendocrine tumours with and without carcinoid syndrome in the CARCINET study.",
-    "source": "Mol Oncol",
-    "date": "2026-12-19",
-    "url": "https://doi.org/10.1002/1878-0261.70368"
    }
   ],
   "clinico": [
@@ -803,6 +803,13 @@
   ],
   "princesa": [
    {
+    "kind": "noticia",
+    "title": "El Hospital de La Princesa reúne a residentes de toda la Comunidad de Madrid en su primer Concurso de Casos Clínicos",
+    "source": "Espacio Diario",
+    "date": "2026-12-23T09:59:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUWs3U2dMQ1FiU2hjT0k5OFFGUXhvbHlnZVF2aEV1ZWJoMnVxQkRnbGQtXzFzLVdqVFZXSm1UbnAwY3ZfbEstcHZRS25SZV9fOWpKUTg5VzhTcE5mRnlEMVFScHpLaEFtVlpnbUllVGpqV3BxZmVoRzFBZThpSDNmLWVyMlB0eTZXZU1YTXlVRl9qRjI0N2NzZnMzU29ZdFo3ZlFhLU5rcENqa0R5SkN6enJ5ZHo1N282b2xsdWVmWGJ4dTg4MmdoQzcwb1lmdnFCc2dweG5OcjFVLWs?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
     "source": "ClinicalTrials.gov · NCT07789015 · recruiting",
@@ -906,13 +913,6 @@
     "source": "ClinicalTrials.gov · NCT04586010 · active not recruiting",
     "date": "2026-12-16",
     "url": "https://clinicaltrials.gov/study/NCT04586010"
-   },
-   {
-    "kind": "publicacion",
-    "title": "European Guidelines on Eosinophilic Esophagitis: Evidence-Based Statements and Recommendations for Diagnosis and Management in Children and Adults. Part 2: Induction and Maintenance Treatment.",
-    "source": "Allergy",
-    "date": "2026-12-16",
-    "url": "https://doi.org/10.1111/all.70584"
    }
   ],
   "getafe": [
@@ -1803,8 +1803,8 @@
     "kind": "noticia",
     "title": "Fundaciones empresariales: cómo compartir recursos con la matriz sin perder su independencia",
     "source": "Corresponsables",
-    "date": "2026-12-23T09:57:53.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOemhpSkVpRXd5ZV9TRVFGM2UxOFFlX0NEUDJPWEhBSVNGYjJ5Sy1iZmRPaTFlOUd2VWpjRzYtZ1lhZkExWkxYWXcxTnlKdXJaZjl0QzRacTZUTmgzeFFwMkViZVRTc1dza3BYYUVrZTRDWjQxSml0V0w2Y24yZno1U2FxMk1UQjNvcGR3dm5iVlR4dnM4ZERYald6TlpyM2Z2VDB0cE5YbVdENUtCNlNoWHNDem5IVWtXRUVuNDNmd3VvVmI1ZmtjUTliZlJRdVlp?oc=5"
+    "date": "2026-12-23T10:06:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSllFN0Q5SGRWM0hjdC1XWWFab0sxNnNTckYwR2lVTkN4OE0zU0tQVEs0RXFialY3dVp2N0VadjI4eWVKQWZZS2h1NVZkNXlMT1Q0b3QyNnR4dmlDV3VGbjA0NmF5eFBPTjRveVlSc1hBbjUtWHFXT3laRkNVSDFkYzdZM2xKb0hvdUxjTEZ1Z21qTjFBV1BVZkpoNnU0N3VmWGh0X0NLWktseDRvdzNOaHBaR0RNZGJ6TFdkalhyQlFyYWxQQXIwdXhVTVdENGJaSFFaaFdR?oc=5"
    },
    {
     "kind": "publicacion",
@@ -3855,6 +3855,20 @@
   "ranm": [
    {
     "kind": "noticia",
+    "title": "La Academia Médico-Quirúrgica Española nombrará a Pedro Tárraga académico de número de medicina de familia",
+    "source": "Infosalus",
+    "date": "2026-12-23T11:15:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYkVfZ21USlVnRkY3ZldWVGxuWGdiUmhtS2FITFp0LXNfY3lVdkpvaHppTmhSQXNzelhxRnBNY2tid1dVNXRmYWc3eVVWMlYwQmMzT2xfUlo5R0VtVkNyUnUtZmRSNi1ESW95Z3VPMm1lUk5IbGMtcFU0UFo1LWhZUkkyQXBYTC1iTW9iQktaanRJZGNrYnJTMUZ6RlVKcEVpVC1wRjJUX3ozLU4tZUpZSXJ5Y1NTdnJvUmZBU0FHbjN4VXFsZ2FOTEk5Rk1sTldjVUFiWXdNUF9INlZGbW03czUwa09JWkQ1T0JqVmdR?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Pedro J. Tárraga, nuevo académico de número de la Academia Médico-Quirúrgica Española por Medicina de Familia",
+    "source": "Gaceta Médica",
+    "date": "2026-12-23T11:08:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcUtycUpIWF9HUXhoTFZBRlBXRlhBN1JOZzlLUzlWYWJRcGlxNFowX2JLWTloZGVqR1NvYWFuWnFNNFJGUlRzYTVpSWE2cHFRWTU4eVFjRkx3a29sZDRWVFAwclUzM1J0SW9DUkY1aFlhRHQ2V012TGFFSEFwUVBzTVdkTmZrbjJ6aUc2NUZpalJsUlBCZTFKMWFNZjRCQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La medicina, más allá de la medicina",
     "source": "Real Academia Europea de Doctores",
     "date": "2026-12-22T11:18:58.000Z",
@@ -4141,6 +4155,13 @@
   "upm": [
    {
     "kind": "innovacion",
+    "title": "Una herramienta de IA para el seguimiento domiciliario de pacientes con cáncer, proyecto más premiado de Hackathon Salud",
+    "source": "Diario Enfermero",
+    "date": "2026-12-23T11:00:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ga2FwS3dBdF96Q1RoRTVPRjkwUE5BcHA4SEhsVGFncUZETFlLRFN4TXI0dFQwSWZiNEpCYUxDMl9KTmNFdUNHMFVIMDdjMzlTYjFyeUVMTFlUXzVPbXc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El innovador radar infalible",
     "source": "Heraldo-Diario de Soria",
     "date": "2026-12-22T19:25:00.000Z",
@@ -4243,13 +4264,6 @@
     "source": "Int J Biol Macromol",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1016/j.ijbiomac.2026.155688"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Uncovering the basis of human connectome complexity: The role of neuronal morphology.",
-    "source": "Sci Adv",
-    "date": "2026-12-16",
-    "url": "https://doi.org/10.1126/sciadv.aef9853"
    }
   ],
   "uc3m": [
@@ -4453,13 +4467,6 @@
    },
    {
     "kind": "noticia",
-    "title": "El Hospital Rey Juan Carlos de Móstoles, distinguido como el hospital público con mejor gestión de España",
-    "source": "Móstoles Diario",
-    "date": "2026-12-09T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFFPaUhzUGJwX2ZKWDBCUmZVb3BHT2NDanpCSGhXeU5qR2lsRnlnSHFhNWY4QlJqWlBxT01saGJwUjBqd3hqQ3FNZ2FmQjBGMDliRXNJcXZQX3IyVm5UaElFOFd0QXczOVlQN2x1MHAzZnNqNl9mS3hCcGc2Q3YyLUw2OFF0RVNwVDhORXRxSXN2MHNjOTBZZFllUG9YSTY5UFdtdjUxZzlreHY3LTJycG4xMFEtejI0RHU2cVAwODdOUktvMVdrYXNFTXk?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Comillas y la Universidad Rey Juan Carlos investigan el uso de las redes sociales y el bienestar de los adolescentes en colegios de la Compañía de Jesús",
     "source": "Universidad Pontificia Comillas",
     "date": "2026-12-01T08:00:00.000Z",
@@ -4478,6 +4485,13 @@
     "source": "Audiovisual451",
     "date": "2026-11-13T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Universitario Rey Juan Carlos, reconocido con el Premio Best in Class 2026 en “Esterilización y Reprocesamiento”",
+    "source": "Quirónsalud",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
    }
   ],
   "uah": [
@@ -4824,6 +4838,13 @@
   ],
   "abc": [
    {
+    "kind": "noticia",
+    "title": "Completado el primer trasplante autólogo de médula ósea en el Hospital Universitario de Burgos",
+    "source": "ABC",
+    "date": "2026-12-23T10:56:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlpyWlZuMlVYem1BSFRSczYzQ0gtRXl3UDVVZkdJLWFzcmo3RzRlMVcwajhIcFkwbEVhbDB5ZFd1LUYzcmVRSWlYdUdZTDJfbU45cTJUekVyVDNkVWQyWU5BQ3I0RGxHRU5PTkt2N3ZGbkJmdzlVSXRLV1BTeWxMSXZUaHh0TUZscDg3aGRnYjFuNDFLNUZlSEY0NW44Q3NiX3I1SmVEY3dvbkhMb1JqcDJJRzhBMmpydGhneDRB0gHDAUFVX3lxTE0zdDVWYTczdzRZN1hDSzZldTU0bXp1VkVJSlNzeFJLcVFCZGRseTRPWE9jRHpkcDNOV1k3dnZvM3RHS054bXVWbWo3ZTIxaHB1WV9hWU9qVEVsUmtPdFMxYS1pYkxSUkNpUTM5eW9KNmdTRGhMYUY2VUhaLTJ6ZFZQTVpHMUg0NEFlQ0V3RWlDQzRIREpsMFJQVWM5VWhoYzRLdnZ0Y2UzSkszY3pHZmQ0dkk3Y18wc0E5QkZuWHhNVDZjRQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Fiscalía Europea pide al Supremo un juez que supervise la investigación sobre Vox por presunto fraude",
     "source": "ABC",
@@ -4927,13 +4948,6 @@
     "source": "ABC",
     "date": "2026-12-21T15:41:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3lUTzY5Si1vMDJxQVk5RlBMSG15eVlJdk5GMGRDblh3SXBxbmhNZDZ1MmFWeXdGelRTLTJkV0l6ZUM3eHR4TU54MmtDV2NiUjBQU0lXYktWYzJqQl90a0ZRXzNHS0tvRVdnWWJ5YS1ZRGNyb0hxbXBMR0ViRGtKRzhxV2FPbE9kMGZWLThya0hnMnZ0endkcmRWME9WSmJpLUpHVmRkcjd4U1pvdXp0NWZCVnJtUdIBuwFBVV95cUxNWU9NZzctbzBpcWdGR1NNVUVPY3JkT3JZM2xuNGdmT09HRTlxeXFEZDVuVlcwckRmdVh5ZXFJdldpUzFoWUpkTGxxRkE5a1g3TGdLczEyR1BJNlY2Q0lpbnVHZnZ4bzBxTEZJR2xHdXRPbEtXSHBoZFRBTjBQd2lheUpyZG5ONUw4LWpScGF1MDhHZW10Q0RBOHFKUktINV9uSF90anFfWDhMRWhPQTRPTGVxV2hBZXR2UnRz?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La visita inesperada de Papa Noel y sus elfos en el hospital Vall d'Hebron",
-    "source": "ABC",
-    "date": "2026-12-21T14:12:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2tfLWJfQzdnMWlPV0czR2ZvdmNrc2lfRC01Rnk0Q3JZdXJma2RIQzFLT1E5TjR6WTBGZ01ucFBCUlFXejZoMlltNGFPRHpmZGVrVjRhZlRhQnlMLWhTZkU5RWo5M2RCMUIwZF9LTURoVUZWUTAtMjFpX1Q4VjdoNDdDblVoM1lQZndEdFR5YmUtZ0ROa2RQaGprVkpmMG_SAaQBQVVfeXFMTkVUQUFXRjI3aHAwajZaUDc4VmpFckF4YmExc0lIWFZLVGlISk4ydGt2S3RzbU1nQ0dJNWNEUVJCYUhqbk5VUUxnTGttcVAzMDc0RGJOVFNfanB5QVp6eVVyLWM4dGozQ2NYYkZ4SS1HRjNkV3JMYUVJX3dSM2lwSFRqcHdNcFBXbnJpT3hCRHVMMlJiZ25LMDBUQjlaSDVOY3FKRko?oc=5"
    }
   ],
   "rtve": [
@@ -5262,6 +5276,14 @@
   },
   {
    "kind": "noticia",
+   "title": "«El riesgo del coronavirus MERS es bajo para España»",
+   "source": "Gaceta Médica",
+   "date": "2026-12-23T08:14:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVk5Wa2tiWUIxT0R4S2Nzc3ZIOXlBQWdRNjF0SmNsdG44UmdVRVVoVGczQmwtaUFLNmk1Vzh5MnhIOF9MbS1CMGo0SEJTWlg2WHU5V2p1bG96UDBfZTFnVGpIc0VJRllTc1J4TWJOTHBYRHh0enRCRmR3bFV3UWJFMXlQeTg1bmd1?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Lo que tu boca revela sobre tu salud: de la inflamación al envejecimiento",
    "source": "ConSalud",
    "date": "2026-12-23T06:00:02.000Z",
@@ -5358,19 +5380,19 @@
   },
   {
    "kind": "noticia",
-   "title": "Marina Varela Durán, secretaria general de SEDAR, nueva vicepresidenta de FACME",
-   "source": "Redacción Médica",
-   "date": "2026-12-22T14:42:41.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGlDbUhfeWJWVVZGWThtYkRiTkNadFk3cFN0ZzNBSElsVWZ0dmpHTjk5cXZZQWgxNjVXeHZwcENGY1R4SnozNmxaTXdzOHFVSklXY1J1QXdzU0FZb3dueGdBLTlSYXM0b2ZBdV9RTGRQeTBEaE8zVElpX3VpcjljLUotLWw4dVFzbWEyQ09ZYkdQTklLdjBheHA2LTZEZGpldVk5cGtnN3NsNG9Uek9Ec3htelJzbGh5WGY3ajZfYkduRDRXX2hlUGtMdzZGeUQ3OXRZUzZXV1JueUJUSEpGbjd0QVJCb0HSAewBQVVfeXFMTnhBS0lvai03NWtqam9YVktyeURCaUExN2NteWZrZmd1VnFSREFHUm5NWGRjY0RtdUZrNWVBMnVwVTFMNTJhVXF3Tmk5YzJFN2pjWnV1eVJCb19ONXNvaVhpUjk0VUw3UnV6dkZmYXBzaUt1WlZUZDZydnc0aGM5VDc5RnU2YTh4blUxY3pHNGo2dUhpWTZtUGpvejQ2U1B4ZzlacHJaZy1Jd1hhMHpuVkZoUTB6RDRfMVc2ckVVelN5Q2dRU3RGTGttUmg0R1hlcW9tVGI1ZjZjX0RudlU2VVJsbGtrUXJLSG5aNUk?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Noticias breves. 22 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-22T14:01:16.000Z",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FX1JGQmZ2VmpERkpEVEExUkNsNXdTYUVFY0E3Y0dLUjR1cXJ4Ml9SOVVUbExCNU5iYnFNdk9Dd0JFN2NyN1hXenB1Nm9qeXhOelRMbjJ6a2NyajZNSG5ieVhNTVVFZzFPV2JCT3Z2RlBXN0NtaGlV?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Las farmacias cierran dos años de conflicto con la firma de su nuevo convenio: \"Vigilaremos que se cumpla\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-22T13:59:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWWFIX0RhQmZzdFFhLXZybU1QTTg0TVZEdnNTb0lMTVJMWE05QmJFTHFTMklYOUVzdkJiR1A0T2dpVndEZjBPUGY2Y0NtUWZDeGNvZ1A5WXBLVXdTM2dCUnBZZFpTQl9YSFpPTjhyRFBDVGJoWDBtMGt5U29ONnBmVzJfNVlYM3RvUGZpdU5PUWN0SjVCMmZkZ2JYcml6TW5ONEo4cElBQnIydjk0TDBRZGJwSDhyQ1Vha1F6UkZSeUxRZjVIZXRQXy1GbDJUTVB0eExnVVN3VTMySjZsVFVHWThqMkxKV2xORlFPMFBWb1NrS0ozMllfUTR6NWw2WWtYYzdUZTNJSXNid9IBjwJBVV95cUxPcUg3cXg3VUluVnZDUFNKQVFoVE5kNnM2RVB4bjRYNGJzUDRFNW94QUxHZTlSajRDODRBNGkzdFJTODU2QWFLTEk5RU9CaHV2bTlEdXVDY3AwMjZzLWctc0lWQzJkTVZqNzNYVThnZ1JMbThEZFkwMVBFWmxOUDlZaDUtaFFRZ2VxaU1oa0VGUmJOVmctdUt0Ml9nVlZ1cWRhN1dEenZfSk5mWmdNZU5HYVlSV0R5SzhHamtjcWtxUmZYTUpvcGhMSjNxYVktRUM5YzFvM3N5akNDeHlsNkphWmZZZzIwZXFEbnJpVmhQeFpRY3VHWVBXa0NtaWZYRUhRaVpEaDZlcldKemhrdEhZ?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -5387,14 +5409,6 @@
    "date": "2026-12-22T12:30:55.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdmo5cGNzdnpaeFM4QkN0TTV3c3psZUotZGhDdUw1YzZHU0ZXelRjbU1CM0tiOU41S2xiTm5sQndHV01SNjVWb1RNNmRkM0hOOVpFY1lNV0NkNU5wbnVFcFZNZE5hNUY1cHd2UUZrR0lvTXZJNERKZG9FSE02bW5RS2dmWVJWbEIxU29UbVFjU2xTQmdIUC1kYm13?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Elena Fernández-Markaida Goitia, nueva decana del Colegio de Psicología de Bizkaia",
-   "source": "Gaceta Médica",
-   "date": "2026-12-22T11:26:11.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3d2NTloeXVPUDgwenhfSjdjbnAta2tFUGU3OXNEMnZua0s0aDBHRktKVGdFMFVwRXdiTTIyTHg3b3BhMmtxR1l6eGRNVWFIbHkteXRfeG01QkxkaXpTMTFWa2NNSFF6Vk9wT1kxTENyZWgyVkJBRG1DYk1aU1lGa2w2QXcydEo1OG5KcjgwdnNDbTlYUUVQUUpB?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -5438,10 +5452,10 @@
   },
   {
    "kind": "noticia",
-   "title": "\"Cartas que acompañan\" nos ha permitido introducir una realidad como la soledad no deseada y hablar sobre qué significa sentirse acompañado",
+   "title": "Respiro Familiar, un espacio de descanso para las familias y de bienestar para las personas con discapacidad",
    "source": "iSanidad",
-   "date": "2026-12-21T20:07:20.000Z",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RWEp3VFhsYVFLWGdqZ0JzbW1aYlN2ZmNCcEplY2lCRDJRdEg2SXROUDFiYXh6LTh1dEpxM3QtNURsZ3JRTlY3dGF2Z2R2RGtDNDdZbExGcFBZdGVIMkkzYWptdlZ1NzQzMVhiYVJDMnFHNThKR3RiTDFaZ3hZdw?oc=5",
+   "date": "2026-12-21T20:12:42.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFFaTC1rMzRZSGIxM1FMY0NrNDlvTThFVTY4S0hORlUtNGloS3JFTmpVZld3UG9OaXJCZklLNWZaUDBLa19ZSmFXLVZLZnhkT0pxZi1SY1Q5cWtVbnhMZWpCOExPZktHbXVhek1HOUw3OFpNeUpMNEJqMm1TVm55SEN2Tnc?oc=5",
    "outlet": "iSanidad"
   },
   {
