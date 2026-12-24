@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T17:36:59.838Z",
+ "generated": "2026-12-24T18:25:57.417Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -575,6 +575,13 @@
   ],
   "fjd": [
    {
+    "kind": "innovacion",
+    "title": "Ayuso aprueba 426 millones en liquidaciones para Quirón y Ribera Salud",
+    "source": "Demócrata",
+    "date": "2026-12-24T17:17:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSGJyNjg2NzBrU29UYVo5SUZSendjNXAtRkliRjdwNk1uWlN0OS1rX0pvbW1DWWVudXM1YzZnME1fLVFFc0dfQmRtQmRfRG9mWjNwY0hwTzdCSXE0Wm4tYy1FX3poWTdsbWNrbVZQZnR1emthdFM0c3BsQ25NbzVUcEhRTFAwTG80OXfSAY8BQVVfeXFMUEdaQ3RWSkNPS1dxOThDaGN4VVE0X2dHTkhOS1lYRlM0VURqLXFRTnRVYnNJR2EyX040MHdxMkxUcUk3YzZjb1ZyN0xmRXVsMVU1bzR2SkZ3VEZnVlVVdjlpS0J6NGFVbnJ6bms4OGpCbmEtSUlJdVJKQy1oYmhBNEU4TFlqV0tyZzdpLWhNRFE?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La Fundación Jiménez Díaz recibe el aval europeo a la calidad asistencial de su Unidad de Ictus",
     "source": "Libertad Digital",
@@ -678,13 +685,6 @@
     "source": "Clin Investig Arterioscler",
     "date": "2026-12-21",
     "url": "https://doi.org/10.1016/j.arteri.2026.500989"
-   },
-   {
-    "kind": "noticia",
-    "title": "Fundación Jiménez Díaz renueva la acreditación Joint Commission International y consolida su excelencia en seguridad del paciente",
-    "source": "InfoNegocios Madrid",
-    "date": "2026-12-19T17:18:17.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORllVWUd6WFRxcGs1UUxBOWZGcVdBbmw2T0otWDF3b2gyNGZtQW8tUHVEYW9ycHJNNVVSUmkxTXVPRjAzdXZaMkQxa3c4OW1VZnE4VWxja1I3R3RsR3pjb056LWc3dE5fQ2hyNTI1WWZBdzM4RHhpV09wUTNQM21XNnBRNExmNW1HQVoxRGdEcVh1d3BrMGpqNmR3ZVp0anJQUkRjUlBYMGtKdHdydUpuQzkzLVFKX3lDUC1mSE9GQ0lGT3FPdFVLRUZJU2pZV1J6Q0hGQTFXX2RLTEtWWk9XekdGYThjRHc3Q1piZTFlallKWE52ejNoNXpaLXJLQjE5bVE?oc=5"
    }
   ],
   "phierro": [
@@ -5157,6 +5157,14 @@
   },
   {
    "kind": "noticia",
+   "title": "CESM, ante la encuesta de Redacción Médica: un estatuto propio con las condiciones del Estatuto Marco es \"poca solución\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-24T11:18:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdE5tV0tFMjJJbXZEdW82WFFmZ3E5ejlWNDJIZkRyN1JlUi1ESG54c1Z6cDdfYXdVYXpqem9UX3ZNYVNyWnRNWDVvX3YtT29mOU9OOFN2eXAzTnNaQ19PeFJnTENrOEUxUnkxWmM3VWZsSzdZUHlOZlcyMllISDRldzRwN3BfTUJrNUdTZkJyX2tObnJ0b2FEb2dlMHRGczZKaFdTSkpOeElKbGdiUHA3YlVnczk1ZUg0OXFmS2czODM5Y3d3RVZJTXg3R2dWaEoyNWJLajlHUXNRUjNwLTFTeWNVMzFpZmVFZ3hEa3A3T3BlN3J0VEFXLUNTb3NEdjFJWGc0ck5qRFpXMW9D0gGSAkFVX3lxTE9SM2E3QzAyd1RxYkpyUlRjUnVVZE9hVmVLNUxGa2duNUZPZDN4UzVWYkFPLUxYamlUUWhYNVpXdlNqcy1ZR3NCNExYQ1BKeDZqSHdsTUlfRFQwWjJwb3JsQUYxMnVJOXdwbWV5bkJyLXNrNk9fZzM5Sm00NVBXMVR1d2diQ2hGYXVXN3dYNDVxSkpFVFVGaUtmMlJkM29oMkpJU2pPanBFbllZUE1qS2UzT1VkTWpPdFJtOU9jMlF0UF8xdzZ3OHhNeFU4a0xFNl83MU5tcHlaTVRCR0RDVVREMjhUa2Vad3NQbW1WRjBXeHJHYVY3cFlBbmRMc2t4V3dhYVdVdjJ3RzhTR2pHVW5ua2c?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "El miedo a equivocarse en Medicina: ¿hay diferencias entre los futuros médicos y médicas?",
    "source": "Redacción Médica",
    "date": "2026-12-24T11:17:48.000Z",
@@ -5228,6 +5236,14 @@
    "outlet": "iSanidad"
   },
   {
+   "kind": "innovacion",
+   "title": "\"La robótica puede convertirse en una herramienta complementaria de gran valor dentro de la atención temprana\"",
+   "source": "iSanidad",
+   "date": "2026-12-23T17:17:28.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONXBmTGdkOVpEVXVBRFZkQ01zQ1RFdEdTY21KLXhmZnFFZjY2aXpTMHZEalhPcGxqQ2wwcGVScVRfekEzLWJyVDcxTVV0S0dlQmwtMGpXY2JsTmhYTXhSMVlHaXFsd2k2RzBCS3BuN25CbmVSVFBIM2JEcmRuTzNoWXJXeko1N3BxMjc4ZzROaHNRYmp3Yy1QWWtFMHBhcEdnbm4tODJvZkRrYmw5UGhFbHRYdkZQUUFPM282R3pWM0lkNjUybUtMbHozSnU1aUo3UE5r?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "Especial Atención Primaria. Diciembre 2026",
    "source": "iSanidad",
@@ -5276,14 +5292,6 @@
    "outlet": "Gaceta Médica"
   },
   {
-   "kind": "innovacion",
-   "title": "Auditorías, equipos interdisciplinares y mecanismos para \"no eludir responsabilidades\" con la IA sanitaria",
-   "source": "Redacción Médica",
-   "date": "2026-12-23T15:14:23.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPV1NZanRfSkNleDBqMk9Yd1V4c1pMSmt6ODNOajM5SnNabUVrXzJFeHZBQTVGUG02QUR3SzUtVVJUU000dFlaN2hZS3lXX0JTcEVrOFZZbFg3Rm0wS09kTUdZVzlIVlBBOUV4SHAxSWNlSFNfdEFJa2dJelNXT09jZ3VnWHl6cHpQX3duQk5oR09jQ21oUTM2bW84Z2hLLTJWXzJ5MHJDUnhPUTcteDlrelhQQkVZX2pOYjZ3c3V4Vk5JVUFHeUFubW5oMTlyc3ZLcnVwNDBaYU1mNk5mRVY3bkI2c3J4UTluaGdQcWo1R2hkUzg0OC0yQW8yXzgwMVVjMTE0RU94c2JITk9pMGxCT9IBlgJBVV95cUxOdzZkRTViNkdRcy0tTjFneVdsVFFTTVVfc1Z0RXVyMVpaeFV1enVaMHFHTmpOMGhlb2g4ZFRqbk80MkV5ZldDRllQYnMwMHZ4OGhITm45QTR1VVRQTlZKZDA3Y3Ztb0VXbjBOcWgzWFZFSW5taGRjXzU2VHpHLUhhS3ZVNWhUMDN4aUtkVUFDOWk2Y3RxN0dtdW5YM0R4LTJUN1lzWm1ZMDNrcmp2Q3RhSXlPb0hnejdodGtvWFg5Q1g0X2pNZWVNc08zUGc2WkRxMzltVl84djVud2s5Qmh0TE12X0JYY0VoV2Iwc0dzWmEtY3EzbGJNTHNyR3dGU2FRb19GTEl3SjdXZzNHUW9ka01TWm1LZw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
    "kind": "noticia",
    "title": "Esta es la representación de la sanidad en las Mesas del Congreso y el Senado",
    "source": "Gaceta Médica",
@@ -5322,14 +5330,6 @@
    "date": "2026-12-23T11:50:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XazI0cW9DOFlYNDJKbHl2Ynd1SEhES2FkSzdmTl9hOVlrSEx4OWhiQ3E1Z3dFcnREbkg5RDgyaFlpbW9NUVozZ3hZVUNfcWZxWmY5UDRnb2x3a0FHNnc5VmpGX1E5elZVRjJ5cmZHbzlvZkpLZnlkRk53MmtjcFE?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El médico de Maradona, condenado a diez años de prisión por homicidio con dolo eventual",
-   "source": "iSanidad",
-   "date": "2026-12-23T11:39:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON29DbkdyWGVjZjA1M3lYZzRGZ0Ftc2JYa3VOY2E3VkZ3MEoxUXByQ3g1X051QUNzQzVfLXV3Wkl5RWl5NkVMZ0l2TGxjeEVLd0dHM3kyaGlaTWZiMkx0VDNTVXE1WUtGSlFQS3hCR2FRVzdQbmZYZUpQdFRQUE1hOGNTa1Vlb0ZDRGJHWWV5ZzNBSEpCd0s0dEJzNWNJWlJyNVItNF9DTlRZclFmaU43RC14d2RPQQ?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
