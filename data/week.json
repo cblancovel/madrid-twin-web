@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:27:12.291Z",
+ "generated": "2026-12-24T10:16:10.715Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -689,6 +689,13 @@
   ],
   "phierro": [
    {
+    "kind": "noticia",
+    "title": "Madrid ampliará la biopsia líquida a los tumores de próstata y vejiga en sus hospitales públicos",
+    "source": "PozueloIN",
+    "date": "2026-12-23T20:14:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbjNWQXNUZ2FaeFo3U2RMc0Z2OEN0cmJTR0N6UmZzclU4b05IQzVORWhoZ2V4WHpBWmJva2pzRFVCWUN1WEY5VzlBaW0xYjNQcC1rdUI4STJMTHFyTUtlREN0TlhCMmhzRmxKSVFLQlNPZG1KVkZVa2RGTVRhVkh1clE5SDdvMFl0Z1N5STR2eThGMjlCRUpxemlXWE4xNXl0ZnVWeW8ydw?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Biomarcadores predicen respuesta quimio-inmunoterapia cáncer pulmón",
     "source": "La Voz de Madrid",
@@ -792,13 +799,6 @@
     "source": "ClinicalTrials.gov · NCT05548296 · active not recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT05548296"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Puerta de Hierro recibe tres reconocimientos por ofrecer una atención humanizada de excelencia en sus servicios y procesos",
-    "source": "Espacio Diario",
-    "date": "2026-12-17T10:36:57.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY1ZfRXlmU25naWpVb1NWb1E3RGN4eHVjWEtKdmJQcm9zM2hMSjFVUXZVMklmQzk2aTV3a1cxNTJTZHY0ZXhtYUktMTdKYjlIZE5ZQWtHSDFTZHFkbEhxQkkzb0RMZHdHUVBQbVc4d2Z1cjkwUktrQmUzclpDYkxOczBma0g0RG5DSHNJcWJvY2hJN2NzQzdtMFl2cVVuRk1PczRnNG5iVzF5bGRNVU1adE01T3FQeHBhaVdfYkhlWHdvQ052aEhJZG4xXzZTZE13V2pTbFRDU253NTZ6XzhPQkQ2XzNTUXdOT3dGNmhkcDZHU0k?oc=5"
    }
   ],
   "princesa": [
@@ -2915,6 +2915,13 @@
   ],
   "cnic": [
    {
+    "kind": "noticia",
+    "title": "Desarrollan una ‘esponja molecular’ que reduce la inflamación del corazón y protege su función",
+    "source": "Salud a Diario",
+    "date": "2026-12-21T07:59:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSG9EOWlsM2o0Yk43Qi1YM2twcDBfVTUwNGJBenota1o2WHZqY1AyWkQ2ZW9SZV9YbTF1NnhMa1loeWdSUTVPOHNld2FpVXhjTVZIOWhLRHljS1FVSm5nd2E0T3JnTWhCTTNaelFRWk13MEFEVWh2dHU5WXQ2VDcyeHBEbzJxMEZsd1lUS3pCR2ZBRno5eVZCR3E5ZDRwOElJVm5FX0FNd1RMUWxrUHpUZVZ0emwxenJfREl4dUFwOUxmTVpnYk9mMlZqS3p0VUZV?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Timely Regulation of Heart Formation in the Mouse Embryo.",
     "source": "Circulation",
@@ -2955,62 +2962,6 @@
     "source": "Arterioscler Thromb Vasc Biol",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1161/atvbaha.126.324765"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CNIC y la Fundación Occident celebran un encuentro en el marco del Programa de Investigadores Visitantes con Stephane Heymans",
-    "source": "https://www.cnic.es/",
-    "date": "2026-11-12T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWUVtYWZLaWtYTldYWlNRYW9BSnlac1hDY2poUEdaWnA3bEFaQjRhREpqaF8tRVBmUkNVN01USmI1Zng4V0ltOVUyTl9XWG9sQ19BT1JSUUpKNGNWNThNanB1WkYxcFFwUFF1Q3FVck9DVVpiUnhOdDEybXRGMUZqUXo5X2c5U1J1bVRrQ2FGTTBJbWF2S0tkalYtM1FwQ0w3ZTYxdXFMdzROTjJueHdaNmVYdy0wV0VxcTM2UGo4Yw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CNIC participa en CHAIN para acelerar el uso de una inteligencia artificial fiable en la atención cardiovascular",
-    "source": "https://www.cnic.es/",
-    "date": "2026-10-13T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWE4QlpRYlZyMEJxYzJKN2owYlFhc2tjTk9YcnJSLXh0OHBBV1RiOExrbG40aE1tczJXMFBQYVEwQ1JNMVM3ZjMxZVZPQzdCX0FCUzRfdDBRR1dPTW9XSG8wMXU5SHVNbVdEZkpnbVhzTXNqNER2ZlpsRExSVmhVeTJIblFURXU5RU5Oc1c4TVZGZzNnRmtLYXV4dkRtNFZsZXdRazZoN196QXEyU2tV?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El CNIC incorpora una plataforma automatizada para aislar y expandir células pluripotentes modificadas con CRISPR/Cas9",
-    "source": "https://www.cnic.es/",
-    "date": "2026-09-25T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWktRYi01c1d5VERKWF96Z05vQmNaUzBiYkpaS3lJdGRFaTVqT05LOHhMa3VKbGdxSng4S2sydG9XWFVWVjZ3ZHRwOWJ4cUx3MVR4X3RFUW9lS2hNVzlmUmIwSjdSaE14TXJEbjJCSDU1YWt1SXdCT25IdzRra0llbEpVdWtnNXRrSWEtLWVRVjNlZU50UjYzSE1oNFJ5SXVPelZaYjAtbXlsNVFFUENSeU53VQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CNIC obtiene por cuarta vez la acreditación Centro de excelencia Severo Ochoa, del Ministerio de Ciencia, Innovación y Universidades",
-    "source": "https://www.cnic.es/",
-    "date": "2026-07-13T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El CNIC y la Fundación AstraZeneca reúnen en Madrid a jóvenes científicos y líderes europeos para impulsar la estrategia cardiovascular “SAFE HEARTS PLAN”",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-11T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHdUN2ItT3RTZTAxNGtjN1o2QldwbUpPTWM3YWpOTnU1TkxqaTh3YzlNQ1hjdzdXSk1iV2RYb1VVbE9iZ2Q5dEUzOVE2T0ZnQVZlWGFhTFNOQy1IVDVpaHVFXzdZVDdiN2g4Z0hveUt2MTl5RFQ0UW1YQld0eXROM1h5NkNvem1RaUtjbWNrNmFEQzhvU2FhNmVBbjFXNjBkTzM1NUN2RWNxZFFRRk5NNEg1MDJVOWZSWXVkRDRvVWk?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-08T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Dr. Borja Ibáñez, director científico del CNIC, recibe el Premio Rei Jaume I de Investigación Clínica y Salud Pública 2026",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-03T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "CNIC celebra un encuentro en el marco del Programa de Investigadores Visitantes impulsado por la Fundación Occident",
-    "source": "https://www.cnic.es/",
-    "date": "2026-04-10T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWUzVV9EajB2MjlIa2pSOC1pdF9wLXBEQzNqczRsNGY4WmtTSHJHTnlycTcwaTZwbDd5eXZGQ0stRVM0OHQ0V3lzY1o4dkRPWEhzX2RJOXRxaGhFSHZDNU1iMFlCaHVpUHNQS1BVenRhXzlOZ2JrclRkc0U4cnRYOTk2V0wxc3MyZ05PWFNxV2szRWQxRlBDRUNFSEFyOVBxREZSLU8wcldYdmxiTnJLY1NwWVVqRVV6QkdDMzkzaw?oc=5"
    }
   ],
   "csic": [
@@ -3593,6 +3544,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "CITRE: 15 años impulsando desde España la I+D para acelerar el descubrimiento de nuevas terapias",
+    "source": "PMFarma",
+    "date": "2026-12-21T03:06:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaDJ3V0U2SThqX09pNWhjOXpURExBUTVhdmFmaXkxZTlQZE1LM3F6VUVFay1SYmNsRElCNllJVXBDQkpaWV9JLUdfa1dUTzhfRjRhZXc5WkRLdEFyczN1bzZ4NnlWY2RUMjJ4c1hyRkVyU0tOMjd4N2hQeTBpOUV1ODZzR2FORkdpTG1vRHJXcndLUlJKZ0ppQTI4VkRCVVg0dkZJVTk2S29rSkM0NV9ZU2JOSjlLcnlLRDZLN3BqeEVIcVJKeXVaRTBoYnhyZlowOXkzNw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Farmaindustria propone la compra de medicamentos basada en calidad-precio y licitaciones \"más flexibles\" para terapias avanzadas",
     "source": "iSanidad",
     "date": "2026-12-20T15:31:55.000Z",
@@ -3688,13 +3646,6 @@
     "source": "FarmaIndustria",
     "date": "2026-12-17T09:30:09.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTkYxaGZoVnoyU1hlenU4Q3U3VXlIWjAwNzBzQk5WS0VoUzhrSXdxaHpQR3lvRWF5N2RnMXRhbmFHSTQwdUdlZXNrc09fVk90d3d5ZkpTN0xvX180ZnltT18wbFVOemt0SXhjRGlzTXJiR2tfYVNnaFNydUhnb0U3QVMzR2Y3V0l0UTJEMXdIUmwxZWJCWS1DTmJ5U3hmTkZaQ3JoVUpNMDNDLU56ZmlJYzlSXzZ1TXhmZGtlZXNVVkxtb3VjQnpobUFiTzd6Wms1dXRFaWRNTVZUT1RJVGdaRHhnb3RQX252eUV6cnlIVFBaTGVQYXc5d0ViX1V4ODlqTTUwS2JpOG9NZXBSUmNIcmkzNFNsYVFoeDNtQ0k1aWRqMF9uRjRQSlhNdUkxRHZwbTlXWDN6NHBVNVM3NnAwMmpYTQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La larga agenda de reformas sanitarias que hereda el nuevo Gobierno",
-    "source": "Cinco Días",
-    "date": "2026-12-17T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdGU0aERiR3dDN1RqUC1WdDkwQlFNOGpZSVBMdENJV2ktUGNaYkcwUzh3WHBfUmI3ZjhkRjVFSnQtQTlGMTRnWmxwTGNpcDFwVEk3OXhPM01sNXlKMFRENEY3YlZiSFRXcS1JRG1idHhhVnNHZm5uODVSUmxvMWFoMjhFMEFLeDFpdkRzVXpLMFBKanRPWnVrS1FQRGdxV3BWWXRQUUtCOEFTS2JweXkwMXhvcG5HN19vY05IX3RWMVhRM2tpNXZnQ2cxVGxzQdIB4gFBVV95cUxQU3RrclNGYWpVT01VUlp0cGJrNXRVRnNUWWY0REVOMlVpclcwZm1rRUYtQ2JJckpwRUJjT3pxenVIc2JXTWtwWlNicXdPM2dJZ0wtU3hfRXR3ZEJ4RDJQZVNrMlY2LXpMNFZEVEFoNEwwUTVkWDl0ZUEzX05vc3lyZjBCSFdteFA1VkdsLUlZcVFraVdqRFo2cjFUMS1CR09SODRlZTYyUHdaQ0h1ZmVhQzJ0UHFZV25jak16ZVNKQ0M1X1JPczFXV3pZSGdzbWhTeE5tcHVGSFhJYlhTUnVTTm93?oc=5"
    }
   ],
   "ranm": [
@@ -3886,6 +3837,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Primero el criterio clínico, después la IA",
+    "source": "Redacción Médica",
+    "date": "2026-12-22T04:05:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNzFRQ1JNeG10S0h1dFBLUXhtVkUyWWNGUXVaS3l4bk96Yzd0dGhCSFo1ZjZCRng2Nnh3YXEyaFZXLVAxbTRHUm1QRnItZGVQY0Q4ckhSVEN4cmFpZF8wSVZja2Z4czhjU2FoVHE4N0wyX0VWOXlfVnc0MHRJdW0wX1pnT21yaFpwRHBXSUc0TEM4UHpfdkxaa1ZybmZ4XzZTbElyeVNQR2zSAa4BQVVfeXFMUFRNZGFRWFZ3VDFxN2hBdDM3V3RlVFphZl9mc3RiM0V0bUhVZTh0Rm5wUE9MaVN6M2lXbHhwYktKNlJEcW5qTk5tajhiTUotbUNBQ25DSEp2aFg4RjhSRnJ0ODhlLS1kTTZhNjZhT2pfVXR4TXNyZWhEcGFfNnMzbU56djc5ekRpbGVfdXRzbFRlaHNoLUptSUtLWG1ZSVZrbjF6ak1oTU9lTVREYTNB?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Joaquín Gil se incorpora al área de Investigación de ABC",
     "source": "ABC",
     "date": "2026-12-22T00:16:16.000Z",
@@ -3974,13 +3932,6 @@
     "source": "Joint Bone Spine",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1016/j.jbspin.2026.106182"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Inter- and intra-rater reliability of a lumbar wearable inertial sensor for spatiotemporal gait assessment in stroke survivors.",
-    "source": "Expert Rev Med Devices",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1080/17434440.2026.2782230"
    }
   ],
   "upm": [
@@ -3993,17 +3944,17 @@
    },
    {
     "kind": "innovacion",
-    "title": "El innovador radar infalible",
-    "source": "Heraldo-Diario de Soria",
-    "date": "2026-12-22T19:25:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHJ3OHZFN0ZlUFBWck5USzF1S0dWQ2w1V2JYTVVIS21uWXdmakJIT1lXNl9DWTFwM3NvaDZMMkc1cEdLN0ZTNXVlU0FXN3V2b0lOWVZmbkl3RDJqVzFyNGpDenlJX1AzWEVuNmtaTXVQWW5FY3pTRk1NX2I1bDJJeHM5TDRNakluRXhQV2J6X3BQVld5aGJN0gGcAUFVX3lxTE91cTdmS0JIdGZ1RWhaaC1lLW1lbzh0TjdjaVdwZnM4Z2hLb3BuYnlTeVlremJXY2daY1lwUHhwNUNwR1BSSDNBczVGaElBUEt2QXphMHdTNjVUZXFuODlnQ0doLUl3TXZmUklGVV9Yam9ac0p5MHdKQ09vYVNfOHdLQUZ2OHpTSEtZQm8wb0M2aWNRdlk5NkZLTmNqaw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "El Dr. Carlos Aguilar recibe el Premio a la Investigación de la RADE por sus implantes biomédicos",
     "source": "La Voz de Madrid",
     "date": "2026-12-22T07:16:57.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPek9HdDFPdTlpbFZFenRSd0ZQcEgyd1NfTzZpeVJKOFgtVG44SnM3M1hISEhfa3l0ampIaUIzRWZoSTNKenk1Wl9FcHhGeWxMb0R0eWZUVWc1c0ZWaFpQMEZEdnFpM2R6ZGtUQXdIQzZ3SjExdE5YeEdrVWxkdmZva2VHYmZaeXIzaXpiSHRsQzdpNF93MDY4bVUwV08wSEJaSkZpbG5LajJ6UzV0X1RsZUx0eWd1bEt1WlU0ZnhGZ091R3lNS0E3ZkJSUmxwdXdyMUlFM0pyUnZ2QkEtOGc?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El innovador radar infalible",
+    "source": "Diario de Castilla y León",
+    "date": "2026-12-22T07:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWQ1cXJtWWd4Ti1sS1B5NU1ueE9CRlhJc3F6SDMya3k0ZEptcFBUZ3M1Vm5GOWROS2p4RXY3aUlZdkJSdjJzUk5XYUZLRHRlaGhHRkQ4WXZRRjgyNzd4YnFoWmxoMlhfNzFWWHF4WktPT1FNLVhXOWNJNnpPREhycWlhZW9KTkFnUXFobzhSZ2YyWXNLbWFKSdIBngFBVV95cUxPTVp2ZVR3SklMdzVJZ3U2eUdPTERkMUZGck0zWjc1bUVZTG01NjFxQUg3Y2ZWZzRBNl9pQTJRc0dXdVlVd0JQUkJaLXE3cGd0YlBaWmFDNlBrZGlUVnN1UWNSVU5TVHM3LUs1czNfaG9SNFBjck00NlI3a0IyWV85ZWljZVlsOEVYMG1xUkZxOG9yb0RwcGo1ZVROY1prUQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -4420,6 +4371,13 @@
   ],
   "elpais": [
    {
+    "kind": "innovacion",
+    "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+    "source": "EL PAÍS",
+    "date": "2026-12-24T09:39:54.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXI4N2c0LUhMZ0pzSnpZWUM2ZHRCYWNuUWdCdVVXanlXS2V2cTlzeWQ0NFZ4V3hwQ2dIQm95UWlmaThtMnB0U1dpdUMyMHV0eDVuY0NxOTA5VFFKTHFCcFg0VXdmSkwxVG81dUY1SGtMYm00cVIwc2NXRlJVQ2tUNVZTU3pPb19iekkybWZWOHNjMzd0Rkt1eWNULTJEcEZQUi1wak1tZVZLbnZ6cXI1OFQzSUFyYTNYTGhOWWc2NHFKZjV2MHZ5NUxOb2d6bjFPS3pzMmIwaVdHdDhNV0t1Vm5HS0QyOUxUc1NFMTBaLXNpR2NMWGRLV1JTY210WUVpMlgtMnd2eUFmNVZzU1HSAaICQVVfeXFMTzdSdnRlX0JpVUdtamFVT2V6OUM1YkpRZmM5dVp4MzYyaUN1QUlHemh0NU1ZRU1wS2h3bHliUlVxZmpGVlpCRjdRdWxRMEtDQnZ5d2FBaUpqRlVPTDE3VUFHWHdyNWc0eFIzV2x5RExDR011RTZxcmUzT1NCMkk1ME83N3c5RzNKc1l6SUZWSTJvaTFVVFN4SURUUjhnRFRmTFN0VW5Pa3pBdUt3b3lsX21GVnZScmhleUgyenF4R25JdnpaRkFIWUZ0VDFEeHVKZkJ2RkJYa0hFOEx0U1VEX0V0VFQ4VmU2Z25CMmV4VnFKaXd6U1pFSzRmQnYtc0ZhTVNFenpqRE9MWkhFc0RRc05NRzJWT2Q5SDVUSG9VNlc5Rmc?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La Generalitat Valenciana gastó 2.000 millones, la mayoría en sanidad, sin imputarlos al presupuesto, según su auditor",
     "source": "EL PAÍS",
@@ -4523,13 +4481,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-21T04:30:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMm4yTTEyYlRlRTZ1YngwWGMtT013UnY0M3ozY0lRa1VZMVhVRnJZdUJKRDMwQWszV1VmRDljTHFkMzFEbDJHd24zV1RDY3FtWTVhXzhOWGpUQ3RsTC1Vb2dKbXBnaVFESGlBZ3ZsUzEwTzE2b1B3ZjRXZ0FJLXkzZGZ6UW1iVVZ0bUNhdy14alJVa3FuVUVxVEpVakVhMEROOTJ1a29QX1RvZXVwNTVqdEh2V2FIMXRpRHA1aGs5NVh2UHJDTGZIcUNvOEw5a2s4N1lyV3k2RnNCSWx5dnBSQlM2TG5adFE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La UE llama a adelantar la prevención cardiovascular: chequeos a partir de los 18 años y pruebas más completas y continuas a partir de los 35",
-    "source": "EL PAÍS",
-    "date": "2026-12-21T04:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN3NBbWVaX3JsMGF2Q0lCSnpKdTFRRjJxRllsbHZQQXR4U1JtWEttLUZyajNaQlJlNkNMaDdvdjViVzd1aUc5UlB5S3pTZDdEYkJaQVdXUm9ZeGhVLWxPYVowbkREcnduakZrRFd4ZVBUcEVQSVBlTWtTcWJDTUxNNEhoeTNYeGxaR2FTd2NTOGRIVjQ4T24xUlhtVjhrdFlkdkFSMDhmbVdhMnl4a0w5dGh6T05pYnk3TGJzT3lPazAyRjE5ZmFCWVU2d3FFOHJHRlNSYUdMWXI5UXlpS0tIemswVk1zRjE2Q05aSkFyMmg5bDZGbGl5VW96RGluTGpkVXVqUUdmYzRGVlBGamxRTVFaSEhGamVaZ1k2NkJR0gGyAkFVX3lxTE01RjZuUDF5NGxySUJUQVZzOTdGTC1KM3M1UUJ5WkxUSEllT2V5TE1NU3hhekN4NV8wMnczR0locEdhRkVwQmc1OHpGRGVJVzliQjFFR3hybHk5OW9WTzd4MTRzei1OMm9WTDFjSjl3SDFudm5HWm1URHFHOFVKYTJvNm5lMllaTUpfT3RoQWF4a0EtQWt0Tk5EMDF5RmYyVWRRbWthMmRlTHZieEJDd1h6cEhVX2dNNXFac2YxSVNmWWYyTVgwNTc0NGVWNUVEdEx1RXlyak55d1RlOUlwSlg1bzNWTDRBMzlIbjZiWnlDZF8yZ0lfOTJKZ2hRZlgzX3hfMWtQdlpHZldxZ2E0d3BJQk11VmlvUnViLW9yb2FnbzlGQV9ZYmhUUUJ3cDJIQmxUZw?oc=5"
    }
   ],
   "elmundo": [
@@ -5019,17 +4970,17 @@
    },
    {
     "kind": "noticia",
-    "title": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
-    "source": "Diario Médico",
-    "date": "2026-12-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm1xb3RXdWdrZGhMTzdSNGh0MDZSaVcxbFZhRDkyZjJYYXBDXzdkNVc0WmNhUnBaQWMydW1uWWZnWWNFcDh1MUx6SnpFSDJfRWNhU3phZ0tRLTFPdENNUUt1VVF4TE9SWndaSlNyTUY0bzB0OTBVY2RTLU5zeUoyQ3dVZ3dvTzYtaTVHemNsQ3A1N0I2aXhXN3FSNVRYU1J1NDVqc0hWTnZMTVJDSEVSSw?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas",
     "source": "Diario Médico",
     "date": "2026-12-20T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUI5SGlBckRsanJob1ZIZG1XcFNHczZvV2tjV3ExUUFGOU0zU0J0RGNIbGxINDVxWVYwNl9YVWxtejZEekMyQWZ0UXZwUjNHSFRJcHJCVGczWERkaWUwcGRyVXl3VFl0cVNwT0wxdHAxcEx5SUl0TVdsdmZnTzZGYTBEOFc2T2xUTkRzcXJIV1NKMGV1cnNwSVU0ekxmd2FkTE5tTHVtMWZWLXMxTjJvTXhwZ0RwR011RW9RaFlJa0tkS0FGd0JB?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
+    "source": "Diario Médico",
+    "date": "2026-12-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm1xb3RXdWdrZGhMTzdSNGh0MDZSaVcxbFZhRDkyZjJYYXBDXzdkNVc0WmNhUnBaQWMydW1uWWZnWWNFcDh1MUx6SnpFSDJfRWNhU3phZ0tRLTFPdENNUUt1VVF4TE9SWndaSlNyTUY0bzB0OTBVY2RTLU5zeUoyQ3dVZ3dvTzYtaTVHemNsQ3A1N0I2aXhXN3FSNVRYU1J1NDVqc0hWTnZMTVJDSEVSSw?oc=5"
    },
    {
     "kind": "noticia",
@@ -5222,6 +5173,14 @@
   },
   {
    "kind": "noticia",
+   "title": "El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?",
+   "source": "ConSalud",
+   "date": "2026-12-23T09:45:54.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
    "source": "Gaceta Médica",
    "date": "2026-12-23T09:36:45.000Z",
@@ -5306,14 +5265,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-22T11:34:26.000Z",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWYya0txYlFBNUI2Z1pjeWZTTXZ4MFcxT29BcC1WZ3JrTWZxd3pOaU5tbXplNkZBRGhBc29FMGJmMnZCTU85MHBsVkFORWVJS2p6NS1ncDNabk1WWWw5RGN6YlNydFdHZTBaYzBoVWEyYzlLaTNsbldLOGx2M1JCX2syVWJNaVMzNGRsWl9LeHc5UEFMaDdzQjI4VmZ0dw?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La OMS actualiza sus recomendaciones sobre las vacunas frente a la COVID-19: sus conclusiones",
-   "source": "Gaceta Médica",
-   "date": "2026-12-22T11:03:38.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYThMemFlZHB6YTBOclpJT0NpQUZ4a2pId1lobm9nZmdfWkhiT3hWbHFjZDdHMWVzM0dsVGcycGFSR3VMS01POUJ3aWRjUTNfMGV1bGZoMEVlTjRuTmVSSHNtZmtIQ0E1RlVTUFJnczByWGI1TmFKb3lCN1YzbmtDUW9iZlk0UmU3Q0w3amhRaTRWWTQwcEtvRDVR?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
