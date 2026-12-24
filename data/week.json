@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:49:23.801Z",
+ "generated": "2026-12-24T08:38:14.803Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -867,6 +867,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Heridos graves dos trabajadores tras caer desde diez metros de altura en una nave de Meco",
+    "source": "Madridiario",
+    "date": "2026-12-18T11:51:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenB6ZzExeHc1al9KWURmREdIdWdyajE5OGVFbGRLcWxCalN1Y0dJZWZXbXhDQWhfR0VGaGFoXzg1cHRyMW1KbTFYeHpCYzZValdCU2NQaDU3enl3QjN0MzkwZVNDaXdROXdRd2labDM4dmwwemFjTG9leXhQRjBfZUJaUVJfaUliM2VPeEU0WEU0TXdyd2FPM091ZmJpSkwwUUVsSWV3?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Meco: dos trabajadores heridos graves tras caer diez metros",
     "source": "Madrid Actual",
     "date": "2026-12-18T11:46:38.000Z",
@@ -906,13 +913,6 @@
     "source": "ClinicalTrials.gov · NCT05754957 · completed",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT05754957"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Expert opinion-based recommendations promoted by GTIPO-SEDAR to optimize the therapeutic management of severe nosocomial peritonitis caused by multidrug-resistant Gram-negative bacteria.",
-    "source": "Rev Esp Anestesiol Reanim (Engl Ed)",
-    "date": "2026-12-17",
-    "url": "https://doi.org/10.1016/j.redare.2026.502210"
    }
   ],
   "getafe": [
@@ -2750,6 +2750,13 @@
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUHU0dlZSc0NyLWN5dE42aHo2U0xaMEpuYXIyTWtoU3lMem9wcXhmc1lKdGtGcmI3NnpIZjFOQzgzQTdLNlJyeDV5dXN0bG9UbWxYZ0RrZXI0UkliSTJzYnFsYUd4ZGRGY3h4Rkd4YWZaejNWU2JHOHQtazB1R3R3aTl2enhIRlBQSXcyamlRR2tTVTFmUWt3akxZVjJQM3pHV2FPZnJpVFdweHJkbm1wTlJaSFFBRHRWc0dYQ2FWeFo5dUJ1VWlGOEgxdmQ3S0hhUWlHSHl6UzFTd0J4YVBXLXJJN3pOLXd6SkJpb0lBX1ZlSHlS?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "V Foro AseBio-Terav-CIBER: calidad desde la fase preclínica para llegar al paciente",
+    "source": "Instituto de Salud Carlos III.",
+    "date": "2026-12-22T15:51:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BdDlEZkhUNTNRY2x1dVE0aGdrVHhIejFuZGlQcHd1VW9sUUVYWGJyQUxoWUtqRGoxZXcxbFEwNHpKaVdpQzNFNTVxbnU2dGNmNGtWbHJWWG5kT09RR3c?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "IDIBELL obtiene más de 5,1 millones de euros de ISCIII para impulsar la investigación biomédica",
     "source": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
@@ -2825,13 +2832,6 @@
     "source": "Gaceta Médica",
     "date": "2026-12-21T12:59:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTdWaXNNRWcydl9SWml2bGc5cFo3UV93NFh3WDg0VkFBcFFMQjVHWkM3Y1J1enAyaFNtbkNEd1h4c0dNTmhYNnpNSndHR0NkaEJjT01ROGxjT1A0MzRIdm0xTXNPZHU0WnpaY3hoR3Mtd1pLQU5zcnNXWS0zcm1veFRFMzVOQkQ0dFdsRDMzMnN5ekJRY2taZ1E4MA?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "ISABIAL recibe 807.070 euros para reforzar tres áreas de investigación",
-    "source": "Diario de Alicante",
-    "date": "2026-12-21T12:01:18.000Z",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SOWx2Y01WVmFWTkNNYXFMTW9wU3NtS2xWVnVBaVV0YUgyQ1hBT09FZVdJZlJNZ05SY2V6bTAwMnRQb0ZrQS12aldBYTFqVWhlS0NQUDd6VHBSY29MYXEtcWpsYWExemFUdks2N0tjVU8tZDdKd19GUFJjRWRZVWM?oc=5"
    }
   ],
   "cnio": [
@@ -2994,7 +2994,7 @@
    {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "cnic.es",
+    "source": "https://www.cnic.es/",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -3555,6 +3555,13 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONlljS0xSTzlvbnJEX1ltZDJEUTdKbUVBQ2s4X1JLWFdoaE5nTE0wd1FGZkhTUzZNWnQ0ZzVSdFRpaG1Pd29nOW1sRjRnNEpmbXV4Vnk5OHZ3NTRhUlhIZ0k0dE43Q0NaRHNFVXpBUjhtWGdLcm1tQ08xbl9nS2prcEpFSUktbk50VTBhMHdLU0tlVXliVTdmSGQ5TlE3VTR5dThtV25ycGIyNW9McUlRTFhGOU85OW9DaXRwVzNLZk9ZUll5dWROUW5ONDlrOE1LSnc?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Retirada de determinados lotes de pruebas rápidas Multidrog®",
+    "source": "Agencia Española de Medicamentos y Productos Sanitarios",
+    "date": "2026-12-21T11:39:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPeDdXSVZqZnJVSDdabGJnSHI4akFONjlTYkNETTdyODdURGZJeVdrVXR3dzc2VmdMcC1IcmRPVnB3UjRnZHpMODlZVG9rMGNQV2RkQnQwZ0RtQVhpOUtKZ2owNGhacTk4TXl5TmZrSC1SZ0dBcjBZWC1GRDRJbXpZSEF3STdXaDZNSEhWaENvaG43b2gySzRpTDM1THFKUk50WTQ0U1h1b2xvR3p1MTJVWlhMMkY4WDlJNldSUW1ZTVRTNWtqWHQxM251NEFkZE5kTHBRcVgyQlhrTmM3NS1NOE5feVI4TnFTWHFoSWg5RUxEU0t6emJkSDV1b3UyR3JLTEFCNDdZWW96YW8yTThkLUtlQTV6eVlyRWpPSjdZRU81M0QtRkM3czMtcXU0Uy1faGt1NA?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La AEMPS actualiza Herramienta de Información Farmacogenómica",
     "source": "El Globalfarma",
@@ -3574,13 +3581,6 @@
     "source": "Diariofarma",
     "date": "2026-12-18T16:53:38.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeHpaby1MdjBWQThNUDc5cUVDell6NmtRejZNaFMxU3c0Wi1HRmFsVEtLX2VKcjZlWHQ0cEV6QmdLZTN4ay10SmNjR0hkbVVlcmtHa0pKckZROTgwYmR3OGNCckhoWjNvNjNUUHVKSjZVR3J1eFJMT1kwalJ2YXQ1b2JCSko0OEJQWUZmWjdtWTZMdDkyYXFWMzB1c3BrdG9vaUwyTDByNld6YVhlaVQzUXd1Y1JRTExxUFJHMmdsYXVtTEFicjdxVVF5RzlDcjBIV1RvTEpSYnNNMkFk?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La AEMPS actualiza HIGEA con niveles de recomendación para pruebas farmacogenéticas",
-    "source": "Demócrata",
-    "date": "2026-12-18T16:06:59.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS09VeERPa3NWbmZFWm5nYUI3c0tjb1JUQlJWb0R6aDhDdm9Sck42YU5RMTFuYktCYUFSVEszem5RR1BLSHpGbEVuMmtUSW4tdU00U0dibHZJOTl6QVpEWktNY25TeUgwSnk3UlNqS0hoQl9XQ20zbmR3eDN1WUt2WUVYZHZvU2xJQW5jaWoxZ2hZbGFnQmFja3BSemZ1TFFOcFRFRkN4d2cwS213cjAwcERmNTF2aUxL0gG-AUFVX3lxTE9nNUhhN0tOVThBaUFidXRMZTN1MV9WRHhzaUZFTE92blh4NHNjZG9VNUtETVRRMXhvdFVaT3BMTE9tcnFxLURKenhPWUdJQ2dWMHJ4VTBZdTA4OG5FMzZpMWV2RXBoLXd5RlRnU1RqaVdaQjRCcXFCRHF6NHNsbmh0QnBRaWRiWFFjalBBRXZBLVVaQnpyM01WdHQ0R0cxXzNlYnNvTTdpT2M1RFVRYW5GZXRBUjlhcU5wRzlBX1E?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4412,13 +4412,20 @@
    },
    {
     "kind": "noticia",
-    "title": "El Gobierno de Castilla-La Mancha y la Universidad de Alcalá impulsan una cátedra universitaria sobre memoria LGTBI",
-    "source": "Gobierno de Castilla-La Mancha",
-    "date": "2026-12-03T21:25:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVZ5QVpJUXJlTkxjM2JQbElCc2s2QzJCSE9mU0d0WmhCdEJZQ2FQZm4yUlpMX01XQ0hvYlBfWXVvTXlDNXp3UEE0eFp5N1Z3LVNwN2UyUy1EQTJIcXZ5ZDdmU0IyMlFHLXJGWFhVVlc1M1FOWDdJYWtraUV5OUVBa0FVbHBwQUpZQmx2Q01Kb0Q4aEIyeW82dGFKX0RYZVVmVHZZSXh4TnB0R3NXZ25GZWRMSkdFdm1Td0FsWUpFdlk2b3h0UUJ5Q0RTOHNqeXFlekJwTUxqbjNhUW13ZGNhVklZOTNKeXM?oc=5"
+    "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
+    "source": "La Crónica de Guadalajara",
+    "date": "2026-12-04T06:17:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHNER05zRkttdW9qcmF4QTJiTTY4bkFkZzZOeEJZVEd2YVEydVktYmI3WV9CLUJ2V2N1UFM4UVowWkU3eXZ1T0NjYXZtWThOcDZ5RFA3N1R1dmVfU0ozVjhDY1pVNmZ1QnhwMlRQbXpCeWt1cjNyMGk4b1dVQzNYZUFuS0NOODU4dG9MUktYRTU1bmdkRUxB?oc=5"
    }
   ],
   "elpais": [
+   {
+    "kind": "noticia",
+    "title": "La Generalitat Valenciana gastó 2.000 millones, la mayoría en sanidad, sin imputarlos al presupuesto, según su auditor",
+    "source": "EL PAÍS",
+    "date": "2026-12-24T06:55:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNT2RmSDV2cGJWVmd0aldRSmFiSDloUXFlamp3Q09xeVROMzVoTjlza2RIQkFQdkJXYms5dW5FV0tpb3doNE9EZkIxWXB6RnJZQ1loeFJWMTl4eElkVkRuM0hacGhvYVBsTmRwUld1Y01DNzdwbzVNWTh0VFVsVnVRdjBJVHEwWFlvaF9WbW5JNlpmUTFYdGJSeVRfN3NkVkg4bjI5c1paOG9HLTl3cVVZZ2hnV1d3OWJJZzlvVkd0cHF4dG1OSWMwemI4a3hNRkIweFB1c1plbGVzcG5HbkNDWktrNERPNFQzTk8za1JGZm5ackRXQUYzaEJnV3JSUTNHU0dJWdIBmAJBVV95cUxOamJxZzNoM1ZzVHZYR1V3QzB0c3ZqUFRGcVFwT1gtWlpRRlg0N2J2NFQzc0dTTTZOWWZJVUZmZndOb3hFZjBaZzhwcGhleTQ4RUd6N1BPU2NXQTFDeHNKaHdKM3EweTNZOVlyUnltR2lFSWFwX09nYVpNemhsdTZGOEVhZVJpNThLbVV2NVRhR1VQRU9YTy1GQWRGR1A0dWtwNEYxZGkwcFROY0RjR1A2SXVpSTRFSjBZXy1iZFFMLW9Cc09jbEptYW1NVnZ3YTczZGlLbENHa0NQb1RtTHdFclc5dEJnQTdySktaNlQtWVFpdzdXWmJRNy1OeXJyZFFhcUdaUTJOU2pIeUx4bFVDSjh6QWE2QXZ3?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La Generalitat Valenciana gastó 2.000 millones, la mayoría en sanidad, sin imputarlos a su presupuesto, según su auditor",
@@ -4523,16 +4530,16 @@
     "source": "EL PAÍS",
     "date": "2026-12-21T04:30:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN3NBbWVaX3JsMGF2Q0lCSnpKdTFRRjJxRllsbHZQQXR4U1JtWEttLUZyajNaQlJlNkNMaDdvdjViVzd1aUc5UlB5S3pTZDdEYkJaQVdXUm9ZeGhVLWxPYVowbkREcnduakZrRFd4ZVBUcEVQSVBlTWtTcWJDTUxNNEhoeTNYeGxaR2FTd2NTOGRIVjQ4T24xUlhtVjhrdFlkdkFSMDhmbVdhMnl4a0w5dGh6T05pYnk3TGJzT3lPazAyRjE5ZmFCWVU2d3FFOHJHRlNSYUdMWXI5UXlpS0tIemswVk1zRjE2Q05aSkFyMmg5bDZGbGl5VW96RGluTGpkVXVqUUdmYzRGVlBGamxRTVFaSEhGamVaZ1k2NkJR0gGyAkFVX3lxTE01RjZuUDF5NGxySUJUQVZzOTdGTC1KM3M1UUJ5WkxUSEllT2V5TE1NU3hhekN4NV8wMnczR0locEdhRkVwQmc1OHpGRGVJVzliQjFFR3hybHk5OW9WTzd4MTRzei1OMm9WTDFjSjl3SDFudm5HWm1URHFHOFVKYTJvNm5lMllaTUpfT3RoQWF4a0EtQWt0Tk5EMDF5RmYyVWRRbWthMmRlTHZieEJDd1h6cEhVX2dNNXFac2YxSVNmWWYyTVgwNTc0NGVWNUVEdEx1RXlyak55d1RlOUlwSlg1bzNWTDRBMzlIbjZiWnlDZF8yZ0lfOTJKZ2hRZlgzX3hfMWtQdlpHZldxZ2E0d3BJQk11VmlvUnViLW9yb2FnbzlGQV9ZYmhUUUJ3cDJIQmxUZw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Audiencia Nacional confirmó la investigación a la antigua cúpula de Soltec por la dimensión de los afectados",
-    "source": "Cinco Días",
-    "date": "2026-12-21T04:15:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMXc3dVBhcXBhWHdWMWt2X1lUbXFQV0hBWTZlRy1DNy1RSnpaSUNHNnVZbFFDVG05QmdwV2NEYUNmVmdjaDZESGVhRG9zbjNDZXBJd0lrZXAxakxjaWVMMkZWdUFqcEZCSkc1RWRtSVBVLU1VZ2h2alU2Q1Rhd2VwU0JfMm9LQTIyem9qY3NrR1kwb2NVMEhiWVhhMGQ0UnZpN2VKYjZWSl9qOWlPam9naW1mLUNNNnVvYXlYdEE4VjdPNWs3cE1WbmhYZEtRT3RHZkpzUXpNQUFFTUp4ZVBhRlNhdGxBQldVX3NoM0RoQUJOV1loU2gtRW1B0gGOAkFVX3lxTE9PdWtOcmNWUm9sQ2dSTkxWdXU5RmRGekJtSkVnYnJ2SDBKYmx2ZlQtYXZ5bjNRTFNOZ2hoZ2gxa0ZGNGJwdmdicWFjYWw1c2dxUHMydC1QYWZhcFd4WlBkdXNFeGx0UzU2X0Vsc2N4clNFNVBubjhma3ExRnFESnpiT3JGa2wtQTFrNnl2a2xrS080RmN5ZGJhV1d6U2ZwcG1KSWtHS2tXbzRSOWhvQ2taaEZtQlRqdDAyT013LXNhSDhNbUE2UEdDdE54ZF9nOTUxUlJvUDhaUDV5aGx3M04xOWVPY2lIOUdJbm9ETmd1RmNUOUUwNVJrX2pNRlJLWlZHN296cHpPcU1OUEpFQQ?oc=5"
    }
   ],
   "elmundo": [
+   {
+    "kind": "noticia",
+    "title": "Hospital Provincial de Castellón",
+    "source": "castellonaldia.elmundo.es",
+    "date": "2026-12-24T07:19:58.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMllvZzJFWk5scUtsVEE5MWlEX2lIVFNuUXZtX1Y3VVNEdFB3RmpSMHZtcUtubWxDaElEeVI1b3pYWmgxcHU2bDhqczhUUFNHMHdqVHN6dm5XUWdoaGotMEdlOWZ4Qm0xRTludC1tckptX0gzRzgzVDA4aXNIaDdaRnlhV1E2TzlCTGFjNA?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Sindicatos creen «insuficiente» el plan del Hospital Provincial de Castellón para aplicar las 35 horas",
@@ -4637,16 +4644,23 @@
     "source": "El Mundo",
     "date": "2026-12-21T18:56:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWt5NUJWbmRuRERqVWk2ZS1sNHVyTEtXSE5zd3NFb0pjUXJEeUFha3VBeF9wZXRqTDJGVTBOaXhyUUt2M0RjdUNMUkFCYW50R0xmTHdiYjFabE1rRGF6UFo2cjE2X3ZnNjJJT3dWVDY0VlpZalJwbDBSRHdkTWs4TGstclp0Yjlz0gGIAUFVX3lxTE8yNF9KQ1Y0MkpRdlBYUHpkcll4QjlYV1VjeW1LZGRSQUVXLTdhN005R2tpaF93aWpibzFqWm5jeEJFWDlxdmJTRWI4R3pDMVdudEd2cnZ0S1pSUVViZFhUVnNPZGtCcDF6TWk2MlBndG1zZlJvb1RrbTctRnUtVUVmZWQyT2JZQ3o?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "PJ.2.1: la nueva variante del covid ya representa el 60% de los contagios y los expertos piden vigilar su evolución",
-    "source": "El Mundo",
-    "date": "2026-12-21T09:49:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ac2JGc2ZaRzhQZllPdEZNN2FGcXNOQktkZDVGSjlTXzdVVGpORDNZeFRVZDdsZXEyWnFpSVgzbWYtNnFKZURoVWdXcDFWZkpTQTNVTDAzRHNCNThQakdJNHE4VEk2OVl4eDYzdm50bzhlbTBTOFcxMNIBeEFVX3lxTE9Ma0lOMGFsdWszclVpVHdCRzVkTkpIbHpYaDkzWm1Za3hwOEczaUdiRFBxeFRCLWtRODRvM0I1Y3h4LUFoODh6c2tUTHVBZnF4U3JXTWZnY29EYUdCY21qcUJlNHdGdG82TFFUeENXR1RocGR6Wmd0bg?oc=5"
    }
   ],
   "abc": [
+   {
+    "kind": "noticia",
+    "title": "Sanidad pide usar la mascarilla en hospitales y centros de salud de la Comunidad Valenciana",
+    "source": "ABC",
+    "date": "2026-12-24T08:27:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTEc1dURRdmlKQUt2dEtTa1JIX0RUOHhuZjB2Ykc3VjlWWXpkakg4ZTVSS0lTRGI0MXRwM1JuWjJ3Sm90NGlJQ1hrWHpObWxFaU10X29nV0tiQ01lODBzbTN1QmJqNklKMHdUcVNDdUNCY29mb3hfVUVSOWtjY3JRbGw4ell6Y3o5MmVxXzMwUjM5ZHZlbk9vQ01hTXVDRHIwbEdHRHc5TVhyMGljU2lZLThpYTlKMFdLQkZReDFZX3jSAcYBQVVfeXFMTU9VYnkwbUtpckM4OTB0Mk9GeVZfQy1Ha1JaYWxmWDBZUVVpVExJWFUyNEh1SGRfQUQ2Y3JWZUJzRnkyYi1PRUNaQ2MwZnBSS3drclNIdV9NOUllQUtfWTRtaEU1dFh2bmhoRWJYcFF1V2Zva2FhZFkydklEWWFkZ2VjM2xlbEpXR2l1U0UwOHlBMTNMTTZqWEoyZW11UUV3QXF2UFBWLVowdGxyTjM3WklGbW1KSXR2QmpWU1VrazJiZFRrRWdB?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Hospital Virgen de Valme",
+    "source": "ABC",
+    "date": "2026-12-24T05:34:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NR0NvclJRVjRsa2ttbF8xTGFsWUJVNnlGeXU1QnNRaXBWYXRFbnZ0SldkN2ZrS3NjQkZtRFFrWk5qdFVfWWJ1ZHRZcHRkaEF0X2d4TFVhOHgxMmQ0d1BkSlVXNFY3OGkzX3l2ZWVRcWNWZw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Caer en el hoyo de la salud mental y salir a flote",
@@ -4744,20 +4758,6 @@
     "source": "ABC",
     "date": "2026-12-22T13:09:23.000Z",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwNjJFR1JER3Vhc2ptVnlkWDdsTXJRMzk4OUhHMGV0UkNqUzJ0WnhHQUpYRENZcUZDaTlfWFdaMTVQNmZrNTJZZjN0eE5hdGluckpjbzVibkRWYjBtMnc?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El IIS La Fe aprueba 44,46 millones para 2027 y un nuevo Plan Estratégico para la investigación biomédica",
-    "source": "ABC",
-    "date": "2026-12-22T11:48:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjVIaW5lZkkyUEoxNVZFYm44amtkMi05SThJOXdtM25OcGhaMHMtbmpLZDhFcFBJUGlmT0VtNEZUbmxkNmwzV04tWW1zdWFuMC1yM0lZVnBBNnVSQnljQnVnQWw4TDd2TFJQRmY3dlpWOGF5OWlPbThCOW9SZ1RrQlByMm9QUmgxSThkUVp6d1cxWFpWNVBxU3Y1b09XQzNUUnR2ODZQY1YySnFiVjdnUdIBtgFBVV95cUxQeHlxQlhvMXdWMGJpaFpBQ241OWxKZVI3Wkc5Zm45bXZUazVnWDNoZTBEanhaaTA5WmtEQTJUSWJnOWJISTlFNHJTekZNS3V2Ukt4clBldFVpTWNDM20ybXVnREdYaktpNE1hLTJRWkh5b3ZldnA0QWdHNVhORkVNbGU2b2ZlYk1UclQ0OXZhYWszWHpoclNZZjJOazZqZlJ6MTh3MmlPVzN0LVVySTlzamdLMjBZUQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Cómo el miedo a las agujas llevó a crear el fármaco más prometedor contra la depresión",
-    "source": "ABC",
-    "date": "2026-12-22T09:49:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd3g0aDFDOWs3WGxpV044N1otZVpiZjJ6aVlqQlZiR2lhc05sZS11TXNlYU03TjNSWlpxOHBFS21mZGRRQUhfejNPSHMtOWJmZmhuZUdjY1VvaGZWS24wQWd5SnZfQl8zT2RLTTUxd21fR3pib3MtdzN0aFM5YU5JVFphSXpXM1JhWTMxOWhYVUtfZ1JuVkZadlJyN08yVWhUT0R30gGoAUFVX3lxTE8yaHRzQW9XMS0teEU3V0daSHd1Z29GYk50VnBnRVFRczBtM0taVzBrZXdPakQ3dFMyZVJYQ0d1Z24zdXFXX1VMaktZTTBTMFlucVZKU1Byd0pfRjJSMmZGcmtwcDlvVGxMdWhuZzUzVlc0QTlzS3c1dkYtYWVnVjJaRXhsM09wWER6V2lHa0ZJTmRmeEZVNXhMaTRGVEZIVGZVYkN2QlBtZQ?oc=5"
    }
   ],
   "rtve": [
