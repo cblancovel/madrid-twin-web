@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:52:17.185Z",
+ "generated": "2026-12-24T21:40:46.175Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -3035,6 +3035,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "El CNIC en la Semana de la Ciencia y la Innovación de Madrid 2026",
+    "source": "https://www.cnic.es/",
+    "date": "2026-10-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2MUZlcTVCR2lBX3dmX3FnM2UzUzVpR3JxNGNDQTVXaXJnV3FNSXlDSHppdkgtbHZza1BvQmx0YTJIUEx3WU1wbGtERXBNRzAwWEZOTUZjR0JnYnNZRnZiQ2dvcW5SZUJVQU9hRlllbWxZMldDRlV2WEU1THZENnc?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El CNIC participa en CHAIN para acelerar el uso de una inteligencia artificial fiable en la atención cardiovascular",
     "source": "https://www.cnic.es/",
     "date": "2026-10-13T07:00:00.000Z",
@@ -3074,13 +3081,6 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "CNIC celebra un encuentro en el marco del Programa de Investigadores Visitantes impulsado por la Fundación Occident",
-    "source": "https://www.cnic.es/",
-    "date": "2026-04-10T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWUzVV9EajB2MjlIa2pSOC1pdF9wLXBEQzNqczRsNGY4WmtTSHJHTnlycTcwaTZwbDd5eXZGQ0stRVM0OHQ0V3lzY1o4dkRPWEhzX2RJOXRxaGhFSHZDNU1iMFlCaHVpUHNQS1BVenRhXzlOZ2JrclRkc0U4cnRYOTk2V0wxc3MyZ05PWFNxV2szRWQxRlBDRUNFSEFyOVBxREZSLU8wcldYdmxiTnJLY1NwWVVqRVV6QkdDMzkzaw?oc=5"
    }
   ],
   "csic": [
@@ -4490,6 +4490,13 @@
   ],
   "elpais": [
    {
+    "kind": "noticia",
+    "title": "La reforma a los seguros de gastos médicos: las claves de las nuevas disposiciones en México",
+    "source": "EL PAÍS",
+    "date": "2026-12-24T20:26:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2h1THVKdC1HQ3RQOWhZV1hIQUhUeTdvRl80S0Q5WkFkX1pGY3lFLUdlUWxvUnNXMWdNY0xlRVRPaUVVZlU2M2FNV1QzSlltTlFFbWloTml4RlNlOUk0b29PMmdDR0hkQmQ2RGI1cmJUQk5JS0NyLXphRTNtaVE0NVJyYlJxWnc4Szl6VUQ3bHo5aE5xR0kzTWdaTDRZbG5XRmozT0ZaYVhiMWFHeVpYZl9hNWd6M1c3UHFqYVJyZE9iSXZmQmdmSWhHUHhDQdIB4gFBVV95cUxOdTlxX2ZHNjVWWjhZX0g3U29NRnljTkJtNmttS0MzazRrVU51M0J5VjVjVDZCcWwySVhBdTAxbWhqcGVieU9ZYi00Um1EWXFWaFluVnZyNDRtUlR0OERPWWlmVEpsTWhDZDBZTEZVdzRCeFdDOVQxSzlyX0dTcURXbnMzeVQ5dWFvYmpHaWFMemhwcmhTTjlVNVpYdzNoWHBnS1gyaWtRN0c0cnFuSkhxcC04bW9OS1Q5OEVzOE9icEQ0di1DVUJPU3BZWUViMDRiWmVZSGNwMng3M2ZLeEVxd3hR?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
     "source": "EL PAÍS",
@@ -4593,13 +4600,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-21T15:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa2VjU3Y5ZGRHQmtMUEhLeFhzbEdXU2xoOFlwUWo3bVVnUHp0cUNqM28xQktFTTNkTVlQRmdYdlViR1pFQ3lsNFV4NEFmcE0yZFFodVR2RGpZaTR3TEJaZm95VFF1amF0akl2UlRmYTg0R1VHN2VQalpTRzJuT0prV0drWk1Qd2ZZcWpqTjN1ZGR1Z2FSREtoYVFyRGxhN3ptRDRlczBqRjNsby1YZE8wa01qdkN3dDBuUFFhNVRYdS1lVmpmbE9ONFJ0ejRXUVV6VG02MDJjZmFzd2pIcTRzRkVlTzBGeDI40gH8AUFVX3lxTFBDaGlmeDMweDBOV1NUczllcVY0R2t3N3ZyMjlKYklpN1dIYWhZSHpYUWkxYVE2eTF5SUd0b3VPeG9BcWRGQnVLdVEyd21HaDBqRmtOTWZUbUxFV0ZGUzkzUHh4VXZnM01OQTFoT2pGQXFPOHlnbTlkOU5zTHREVUw1T1BfODVfVW9YYTU3RWdyQlpkXzZXYmtiOEg2WWpKWVhWQ3dVZUYxQnVjZ1dMN2Q0VElxRFJQTXlvV2JrOXZwN0ZYd1JTbnhQNlVxdE5PMTlBeFRWQ0lNWDBxRV9XbkdFRnNmVmliSExOUXFmY2tIek1DZzQ1VmF6THpmcQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Las mejores tesis doctorales tienen premio: el talento que impulsa el futuro",
-    "source": "EL PAÍS",
-    "date": "2026-12-21T09:53:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenlKXzEyb1BlV1pfcFJYNDBKbnJsRnNTVkFIa1ZreElxcHYxUFFwWi0tWWh2eW5HX2p0N25TQjRxc1dwYnc2aDFiMDg1X21sbjZYOW9iLVk5NjFpMWstcG1BVF9KeEYwUzZSZm05QTdJaWMzblFJbUp6WmVNRDV3UkQtbnlfMlNMcktZYmhIZ3d2cEFjaVJKZHZSVTdaRVJqTzVmNlpZbEl4VTJiTHVuMVRKSzZSYzV5R05J?oc=5"
    }
   ],
   "elmundo": [
@@ -5202,6 +5202,22 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "noticia",
+   "title": "El visor de historia clínica de Canarias supera los 2,17 millones de accesos de profesionales en 2026",
+   "source": "ConSalud",
+   "date": "2026-12-24T09:19:21.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmZMN3NkeENQM1NrbG5TU1RvUm95VU50X1FnZEJrbnlVclZLUExrR01IWnhwa09KZjNITWwtUkYzRXBTR1BNZ18wVXo4aGMxNHA2OG5SbUhkcEFTRUYxdnB3ZUkwT0hrbk4yVEs3T1N1Wmo2elNVdjNUdlhPanhOdWxqMjVfbFRDM0VCTVBoLVlBS1pQSFczUHB5eTZDZGZWWGtNVGJlUnVNWGxidmktWUc0UzRUNmhZS05GX0QwLTAzYTlJWGdZamtCeWttOTk4RTdHRktmZ1h1Wm5SekFnTUthdw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Investigadores apuntan a que el ejercicio intenso no provoca fibrilación auricular en hombres",
+   "source": "ConSalud",
+   "date": "2026-12-24T09:13:51.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnljblUyMEVtZ2FOYVg5M1E4R2VGajZ2aDU2X0QzZ0xiY1d1SnBncU1LX2JTZjJHcE1nd3F5MGN3NFZ0YVgtOWstcXg5cHl6VENWWF8wZ3Z4bGZlUXN4M2lObVdfZm93b3dzYUk0WFRlaEFibGhGRG9YemtubTBFTzdRMThGVFkyWUVYQVJycVpzaGtaOUV6SV9jUmxzdXFsOXRROUx6dEg5alZsMGxNSjc5MFR5REdXOVI2NEQ1TVMtZ2RuVGZtWjBHSmQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "innovacion",
    "title": "Mara Dierssen, neurobióloga, nueva directora científica del Instituto de Investigación Valdecilla",
    "source": "ConSalud",
@@ -5376,22 +5392,6 @@
    "date": "2026-12-23T10:08:40.000Z",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVRBbnd3QURzT1libHc1TUJOWDdVQ1pQWTNLb1R2eGpmTHpwZXlpUHJOUjVNbmFXenc2QXZVVW9vTGpVN2tNeWRRNVUwS3hlS093MEZBcHRKY0R0VUtFcUZFTkltZlRzNmVqSkJWN1ZidHJPd01ZZXdLa3ZfY1FmWUVYUEVqaktYdXFOSmNKdTJ1WjdOdFNHUzVnSVNxbjBDMHZoUEtZU253TWhaTUdjMUxIRQ?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T09:36:45.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xuZ2N4OXNacXFiM3R0TU8xZHdBV19qUV9CWmxpU3d0emFYVEZEWjdFQnZ1bFRQTUJfSHd5Y0prR2lpSW9SNDg2MUZrVU1YbVJzYllxS09ObjhQTjRUUTRKZjdzM2FsVUxfZkZWNFgtRnlaZ19Wd2tnOW9uRkhUbHVTMERaRmdCZTJzM3ZodDFhNENUdlE2cHg2WWZVNnFKLXpVX1lINXNUc0VIOFRUZnRKeVhQT25KVUMtNQ?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "«El riesgo del coronavirus MERS es bajo para España»",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T08:14:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVk5Wa2tiWUIxT0R4S2Nzc3ZIOXlBQWdRNjF0SmNsdG44UmdVRVVoVGczQmwtaUFLNmk1Vzh5MnhIOF9MbS1CMGo0SEJTWlg2WHU5V2p1bG96UDBfZTFnVGpIc0VJRllTc1J4TWJOTHBYRHh0enRCRmR3bFV3UWJFMXlQeTg1bmd1?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
