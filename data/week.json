@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:54:20.325Z",
+ "generated": "2026-12-24T11:05:09.349Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -1023,6 +1023,13 @@
    }
   ],
   "pasturias": [
+   {
+    "kind": "noticia",
+    "title": "Noticias Alcalá de Henares matinal 24/12/2026",
+    "source": "Onda Cero",
+    "date": "2026-12-24T09:38:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTG9fMldsV3NnbzlvdmpwV1RYZDdTNUxLbFc2OGtIZ3ZybTZQWlBZallaQXNYa2dTb01RWkZNVW9Zay1ES2tjSUJSTWtFcGlIcmpKRmZJdC1sc0lfVWJQOGhrTDF1VVktSDBXZGZZZzJZbmJRQmJyX0lJaUlQZ1EyTmhKUjdWNUxrWm5GdFp4N0V4YzVSdV9Xdko3eF9NWFo3WlFqTDRMcTJoam5iREhERVNHN3VVTzdnNnVqRXlzS3JROHVCbW50SHNYX3BEanZfdFV2Mng3dHpBU09mU1o5N1RST0syYWYtNFE?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Un toro escapa y cornea a dos guardias civiles porque los caballistas con lanzas no querían terminar todavía el encierro",
@@ -3015,7 +3022,7 @@
    {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "cnic.es",
+    "source": "https://www.cnic.es/",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -4014,17 +4021,17 @@
    },
    {
     "kind": "innovacion",
-    "title": "El innovador radar infalible",
-    "source": "Heraldo-Diario de Soria",
-    "date": "2026-12-22T19:25:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHJ3OHZFN0ZlUFBWck5USzF1S0dWQ2w1V2JYTVVIS21uWXdmakJIT1lXNl9DWTFwM3NvaDZMMkc1cEdLN0ZTNXVlU0FXN3V2b0lOWVZmbkl3RDJqVzFyNGpDenlJX1AzWEVuNmtaTXVQWW5FY3pTRk1NX2I1bDJJeHM5TDRNakluRXhQV2J6X3BQVld5aGJN0gGcAUFVX3lxTE91cTdmS0JIdGZ1RWhaaC1lLW1lbzh0TjdjaVdwZnM4Z2hLb3BuYnlTeVlremJXY2daY1lwUHhwNUNwR1BSSDNBczVGaElBUEt2QXphMHdTNjVUZXFuODlnQ0doLUl3TXZmUklGVV9Yam9ac0p5MHdKQ09vYVNfOHdLQUZ2OHpTSEtZQm8wb0M2aWNRdlk5NkZLTmNqaw?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "El Dr. Carlos Aguilar recibe el Premio a la Investigación de la RADE por sus implantes biomédicos",
     "source": "La Voz de Madrid",
     "date": "2026-12-22T07:16:57.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPek9HdDFPdTlpbFZFenRSd0ZQcEgyd1NfTzZpeVJKOFgtVG44SnM3M1hISEhfa3l0ampIaUIzRWZoSTNKenk1Wl9FcHhGeWxMb0R0eWZUVWc1c0ZWaFpQMEZEdnFpM2R6ZGtUQXdIQzZ3SjExdE5YeEdrVWxkdmZva2VHYmZaeXIzaXpiSHRsQzdpNF93MDY4bVUwV08wSEJaSkZpbG5LajJ6UzV0X1RsZUx0eWd1bEt1WlU0ZnhGZ091R3lNS0E3ZkJSUmxwdXdyMUlFM0pyUnZ2QkEtOGc?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El innovador radar infalible",
+    "source": "Diario de Castilla y León",
+    "date": "2026-12-22T07:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWQ1cXJtWWd4Ti1sS1B5NU1ueE9CRlhJc3F6SDMya3k0ZEptcFBUZ3M1Vm5GOWROS2p4RXY3aUlZdkJSdjJzUk5XYUZLRHRlaGhHRkQ4WXZRRjgyNzd4YnFoWmxoMlhfNzFWWHF4WktPT1FNLVhXOWNJNnpPREhycWlhZW9KTkFnUXFobzhSZ2YyWXNLbWFKSdIBngFBVV95cUxPTVp2ZVR3SklMdzVJZ3U2eUdPTERkMUZGck0zWjc1bUVZTG01NjFxQUg3Y2ZWZzRBNl9pQTJRc0dXdVlVd0JQUkJaLXE3cGd0YlBaWmFDNlBrZGlUVnN1UWNSVU5TVHM3LUs1czNfaG9SNFBjck00NlI3a0IyWV85ZWljZVlsOEVYMG1xUkZxOG9yb0RwcGo1ZVROY1prUQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -5040,17 +5047,17 @@
    },
    {
     "kind": "noticia",
-    "title": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
-    "source": "Diario Médico",
-    "date": "2026-12-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm1xb3RXdWdrZGhMTzdSNGh0MDZSaVcxbFZhRDkyZjJYYXBDXzdkNVc0WmNhUnBaQWMydW1uWWZnWWNFcDh1MUx6SnpFSDJfRWNhU3phZ0tRLTFPdENNUUt1VVF4TE9SWndaSlNyTUY0bzB0OTBVY2RTLU5zeUoyQ3dVZ3dvTzYtaTVHemNsQ3A1N0I2aXhXN3FSNVRYU1J1NDVqc0hWTnZMTVJDSEVSSw?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas",
     "source": "Diario Médico",
     "date": "2026-12-20T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUI5SGlBckRsanJob1ZIZG1XcFNHczZvV2tjV3ExUUFGOU0zU0J0RGNIbGxINDVxWVYwNl9YVWxtejZEekMyQWZ0UXZwUjNHSFRJcHJCVGczWERkaWUwcGRyVXl3VFl0cVNwT0wxdHAxcEx5SUl0TVdsdmZnTzZGYTBEOFc2T2xUTkRzcXJIV1NKMGV1cnNwSVU0ekxmd2FkTE5tTHVtMWZWLXMxTjJvTXhwZ0RwR011RW9RaFlJa0tkS0FGd0JB?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
+    "source": "Diario Médico",
+    "date": "2026-12-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm1xb3RXdWdrZGhMTzdSNGh0MDZSaVcxbFZhRDkyZjJYYXBDXzdkNVc0WmNhUnBaQWMydW1uWWZnWWNFcDh1MUx6SnpFSDJfRWNhU3phZ0tRLTFPdENNUUt1VVF4TE9SWndaSlNyTUY0bzB0OTBVY2RTLU5zeUoyQ3dVZ3dvTzYtaTVHemNsQ3A1N0I2aXhXN3FSNVRYU1J1NDVqc0hWTnZMTVJDSEVSSw?oc=5"
    },
    {
     "kind": "noticia",
@@ -5098,22 +5105,6 @@
  },
  "prensa": [
   {
-   "kind": "innovacion",
-   "title": "Mara Dierssen, neurobióloga, nueva directora científica del Instituto de Investigación Valdecilla",
-   "source": "ConSalud",
-   "date": "2026-12-24T09:11:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSHZaVzY4UkxjN19BQTBRRW9vbkhMWF96WjdkMXlPN1ZuMEVLY19oRXM1VTdQbmNCS1dnYTJhRVJYa1NlMzBDeVlNbWlxUC1RQjRkemJuQmFxQUVSdjZrOWNxeV9wd3Y4eGIzY3ZMOUNaWGMxWEpzUktjM3VPcVFHRmxoazZkak1kSWRpQ3d4cnZhN0kzZ1FBZ2x5NzFKXzFXSFUtTjlGUGV5S1htVW5BUFFSend5eEJnVk03czJZNXh0eVB4SjRtd29IZnVYYzViOTlSakxB?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Un TAC abdominal podría revelar señales de riesgo cardiovascular, renal y metabólico sin pruebas adicionales",
-   "source": "ConSalud",
-   "date": "2026-12-23T21:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTDV6blkteUhtN0FMU1pYS2dzTjlQTEt3eXYyLVpOeV9YUjByVktkTjBpWEREOTdVTFFnTF81YjJPNS1COWh1LXhZTnlWUzlqSm9GTTVuVm5vN25jLVZaVk5WTElMa0ZFZ1BCSXk1SGhQbkc1YnlzMkU3Um9oeDFSTnQ1MVBQMzhJYVdIM0RDRVFCRWsyYlBjNFRfNklZOGowR1lqQmxSV2k1dWs3b2oxUlNiRlFqQV9hUmc0eVBSRHlIb29wQjg3TEY2VC1OdzMxbVJXM043UV9ibUFHd0ROaE1GNU84Yl9WdlZxUXR6NFFWQQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "noticia",
    "title": "Especial Atención Primaria. Diciembre 2026",
    "source": "iSanidad",
@@ -5128,14 +5119,6 @@
    "date": "2026-12-23T16:58:57.000Z",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQV3VCY3dpOC1teC1xMkxWM2dKRGtObmtHUnZvbnV2QnhobEdPbWxUWVpvLWtxSEdWZG41M3R3cTJOVDBaVHVsLXlQbDdBR1laNlU1S04zVXRBUERuOG50Y1hhNl9BaUZiZXVXRkxsX1VTYXhmc2ZNaHdlVVlVbi1ibUdSZDdHSmVLa2RNcUp6b0xHTURiQTVyVkJpUU9kWklYbkxuZWI2OVJHYTF4UmE2dXh4TUVFR0paOXdLVE5hNExETjFJaTJad2FJbE1ZWUlNU1BqLWVwTkprUTJ0YTlqZDVfMXJnV2hfMFlsN0Q1OEhmWE9wOV9WRGl5U192ZmU5VmFxaWl5VdIBjAJBVV95cUxPc2d4NmFzVTZEQVpCWmF5dGlsWVB4TENobU9uemJBaUN2Rm9yM0dIOXdmQVRhNUhITE81YWdXUWRnNDhXWThPa2wyM3VsUTBjaHAtZlo3NUNzQl9yM2VGYmhRX2hNTWctQl9UNjBlNUZIV203TG9HaEFBUDR4WndDZGZ2bU5PMXdCWWR4TWgxbnRHTzhMZlBEUm9MUkRmcnFKUjNQYVNKMEJ3aEFPX2JKbTBVUWppRXZFd2tPcDVzRVAwVmllS3NDQWQ4b0szQUYwT2pDNDRFdVZlc3lEdGFwa202azhIYmNMakhPTzl4b0NjSWlPOEpxeEtrUmxtOXBQaENNUTJIcHBvYWFG?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La Comunidad Valenciana incide en la importancia de la vacunación frente a la gripe, COVID-19 y el VRS para prevenir las infecciones respiratorias",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T16:52:55.000Z",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZfUXFITUNVa2NyZ0ZHYmNTVm9KQTlhd0lodndkZGhSZUNmZk83UlV0Rzlzei14dDUzYzZGd3NGRmFOSzlWalFycUJHSlFubEZtaVpCZVdFREVzWkpWMkg1YWhEUV9YdXhrdl9IZW5YSnNJeGRsal9fWVdheTB6WG9LbUNhcUdjTTVRZ1FUSWJnWjhBMjlKNWpqbnNVNzU5VklTT0lFVXI1b05Ib0NSWQ?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -5154,14 +5137,6 @@
    "outlet": "Redacción Médica"
   },
   {
-   "kind": "noticia",
-   "title": "Sin perder de vista la \"diana\": nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T16:01:52.000Z",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "Auditorías, equipos interdisciplinares y mecanismos para \"no eludir responsabilidades\" con la IA sanitaria",
    "source": "Redacción Médica",
@@ -5176,14 +5151,6 @@
    "date": "2026-12-23T15:00:25.000Z",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFcyVG5WWk56b3kzc0dsdUVwbDdHUF9NeU5rRTh6SXFwLV9reXQ0LVI3VmRPN0xFRG13Y2djb29YZ3NnYUx0aDVFMHlXMEJOZzRwN0FfckotbGVkQWs4Y3Vjc2RHVFZFbDNETm5IUV9ldDR0eFpMR1dOTlZzekR0SWF3NXRyMTJyX1V2Uk1YeHMxTzU1ZkluODBKUE9rTUpkQkd4MWZYX2dwdUpRSlQ1NGpOMWtPbVBqMzRia0Y1bExEUWZtNFpXem5YQnU4cUNseEVFQmRIQW1MVG01TEpDbEhDNUxBTnRMRW5YUHl0N3rSAfYBQVVfeXFMTnR1QmNjdDc1Y2xtWWNmWGhxRldQU0Q0b0ZwSXkyYVV0Y0ktWWc2ampuZnM3bEJIZ2NlRGZkLXJJRHVpUDBvb3I2Q3RqMVE0YWZSMm1LeGprLWpGVlJWX0hQUkIzZWpadDI2TEVoU0luNGtUVkg2LTc3NUpTMmNndjhtTUVNRmNtWE83VXEyeFJCNlZzMG1CVWJ3UzlKeDA1NDI4aE5hNko1WXByMk43U1J2Rmx4NFMtdkt4NlA0MFNCNW9rdHVuNnZJSXNvYkhkNjNNNmtFWl9sR2RmRVNnSXgxUXA3Z2VVOVQ5Nk5iQWFtQUpxc0dB?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Esta es la representación de la sanidad en las Mesas del Congreso y el Senado",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T14:31:36.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSEtqWTFSbW5pb0RJXzgyX0lfY2FtekU0bkoxUFotQnh4dVNOWS1EWjFqamxBbXhpRnZCNGttS3kzMXdydFdTZE1YYVlvM0hyUzlMTVRRSTR1aE9PMVZWd29ZYmJwVF9KRlZLTFlzaklkOGltOENrXzN3TnRXOWdJNTQ2MXcwdw?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -5227,67 +5194,11 @@
   },
   {
    "kind": "noticia",
-   "title": "MUGEJU convoca las ayudas de atención sociosanitaria para 2027",
-   "source": "ConSalud",
-   "date": "2026-12-23T11:19:16.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM05pSnVINHBPQ0t1dzdBdWVnYjZyXzVMUDJreXEzY0JoV3M0U2NUZjFZd0w5VWE0U3Z5blFHRUZoS0k3LXk1dGZadnhrdi15OGU2U3RxaUhHOG44bC00MTB4YjFGbFRDZ2U0WVJSdWRadjRtS25kbk9hQTloZlk4LXlpVnZib0NTZjJ1d2xsNkI2cWNrYjFrMUhKY3JsVUpQUm52ZkF5OGE?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "La sanidad española avanza en atención domiciliaria, pero tiene pendiente la transformación digital",
    "source": "iSanidad",
    "date": "2026-12-23T10:08:40.000Z",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVRBbnd3QURzT1libHc1TUJOWDdVQ1pQWTNLb1R2eGpmTHpwZXlpUHJOUjVNbmFXenc2QXZVVW9vTGpVN2tNeWRRNVUwS3hlS093MEZBcHRKY0R0VUtFcUZFTkltZlRzNmVqSkJWN1ZidHJPd01ZZXdLa3ZfY1FmWUVYUEVqaktYdXFOSmNKdTJ1WjdOdFNHUzVnSVNxbjBDMHZoUEtZU253TWhaTUdjMUxIRQ?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?",
-   "source": "ConSalud",
-   "date": "2026-12-23T09:45:54.000Z",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T09:36:45.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xuZ2N4OXNacXFiM3R0TU8xZHdBV19qUV9CWmxpU3d0emFYVEZEWjdFQnZ1bFRQTUJfSHd5Y0prR2lpSW9SNDg2MUZrVU1YbVJzYllxS09ObjhQTjRUUTRKZjdzM2FsVUxfZkZWNFgtRnlaZ19Wd2tnOW9uRkhUbHVTMERaRmdCZTJzM3ZodDFhNENUdlE2cHg2WWZVNnFKLXpVX1lINXNUc0VIOFRUZnRKeVhQT25KVUMtNQ?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "«El riesgo del coronavirus MERS es bajo para España»",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T08:14:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVk5Wa2tiWUIxT0R4S2Nzc3ZIOXlBQWdRNjF0SmNsdG44UmdVRVVoVGczQmwtaUFLNmk1Vzh5MnhIOF9MbS1CMGo0SEJTWlg2WHU5V2p1bG96UDBfZTFnVGpIc0VJRllTc1J4TWJOTHBYRHh0enRCRmR3bFV3UWJFMXlQeTg1bmd1?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Los desafíos de tratar la tuberculosis: ¿qué papel puede tener la IA para alcanzar fármacos eficaces?",
-   "source": "ConSalud",
-   "date": "2026-12-23T06:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNFJXZGJCbkNiRHZBTWNVU29zQnNoVnBuQWV4S2FpQVhLQVdaaTNlSEw3T2o1T3Qya2w1VmhnQXl3VUJuQk5xbEg2NEp4WXpPQi1ROVcyV2VONTh6NmFBRExucWdzdVIxSmdJb1RkaUh2TGtxdjQtOGJLMWdRaTFQQmxOdW16LTZTUTJnazBGWVVCVmNHWllLbHNmUFVYVUZYb2ZOTFVmYktmM2R5aFZXQXU1d1ZldktBLTZVT19EcHpicXROaXk3R1VqVjZOdXVCYWZETzFhcmNUQkhXM1lrX0lmSQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Todas las noticias de ConSalud",
-   "source": "consalud.es",
-   "date": "2026-12-22T21:05:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80XzZlRzJQSUJIOS1jNE5NWDdfMmhabzk3cExaaHJkUUpWczFkMWhvcFN4M1dOU2VRQVdIREtfQTFTREkySmdQd2pSOG43S0sxbFViMjgtN20?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El auge del diagnóstico por imagen y la medicina nuclear: ¿Cómo responde la formación técnica a la falta de especialistas?",
-   "source": "ConSalud",
-   "date": "2026-12-22T20:26:10.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObEVJYnZNa2pNQ3FWM191UFpVRHhKVmhWUXVkTHJWRFhvS3BEN09KTGlqdDItSndMUWo3OXhVM3p5Y3d6RTExZWdNeEJNRkpVc3E4Z2NEbUZPVzVTUzI2ZHZHdXZGZHVfMUp4UUFubEJqRkZKV1phMmk5cGNRZFhxY25OVV9MbXJmTVlxb3MwOTl4U2hTdHQtQkpObzM3cGlmSGo4em8yZmxwbUFtc2pOZGtoVFh4T0FjaGprQnFaYUdJUnlLcVpwallMOGZ6VmhzQWlXd3Vwa1MwaHFaSjdBMnJ6eG82Vm5VMDRIeFFSLWM1R25aRU15NGR5TU5DalhpU1hYSEF3V3F0dXl3eVV3?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -5315,27 +5226,11 @@
   },
   {
    "kind": "noticia",
-   "title": "Impacto de la menopausia en la esclerosis múltiple: “Puede afectar sobre la carga sintomática y la calidad de vida”",
-   "source": "ConSalud",
-   "date": "2026-12-22T13:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR3pBVV8yX25BX3FJcnByR05pWFhOenlJQmtIRlE3UGQyVGNjWFh4UUJoeWYtVXNXSXZZeU9EbzZXQ0xrXzZsNlVUR1Z6NFRhQnJQZ3NjSllvaGp0T2FEQjRHRUNxeXZ0X0lYME40ZFFrVU52TFVDZkZqMy0tUnBhRFlGaFJHTUJwVlliMTJCMUJtTjZkUWhUa1dka3k5dVVnZERrcFFlNTZYRndGNW5pYTNHOHhpMDQ0VGRlX2JlNTdwNU1jZGMzMHQ2WXlvb01VVzh2Z1Y2N2hYb0VyNml3U0F4NlV1QQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Denuncias de residentes: los hospitales señalados por AME",
    "source": "iSanidad",
    "date": "2026-12-22T12:30:55.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdmo5cGNzdnpaeFM4QkN0TTV3c3psZUotZGhDdUw1YzZHU0ZXelRjbU1CM0tiOU41S2xiTm5sQndHV01SNjVWb1RNNmRkM0hOOVpFY1lNV0NkNU5wbnVFcFZNZE5hNUY1cHd2UUZrR0lvTXZJNERKZG9FSE02bW5RS2dmWVJWbEIxU29UbVFjU2xTQmdIUC1kYm13?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Madrid extenderá la biopsia líquida para detectar cáncer de próstata y otros tumores urológicos en 2027",
-   "source": "Gaceta Médica",
-   "date": "2026-12-22T11:34:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWYya0txYlFBNUI2Z1pjeWZTTXZ4MFcxT29BcC1WZ3JrTWZxd3pOaU5tbXplNkZBRGhBc29FMGJmMnZCTU85MHBsVkFORWVJS2p6NS1ncDNabk1WWWw5RGN6YlNydFdHZTBaYzBoVWEyYzlLaTNsbldLOGx2M1JCX2syVWJNaVMzNGRsWl9LeHc5UEFMaDdzQjI4VmZ0dw?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
