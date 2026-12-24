@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:48:06.807Z",
+ "generated": "2026-12-24T17:36:59.838Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -234,6 +234,13 @@
   "gmaranon": [
    {
     "kind": "noticia",
+    "title": "Los bomberos de la Comunidad de Madrid sorprenden a los niños del Hospital público Gregorio Marañón con regalos y un descenso en rápel",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-23T12:15:07.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU0RiWlhtT1BjcmJtenY2X2RiWGg4dFJZOHRQQy1MLWRBOVBFbUNURDg2aWkwNS00ZG1PTl85Mm9hN21VV2Y0eVpiT2d4dXprZWtiUzRNV2k2emI0S3ZNRGFldTF3Y0NoSjR4bkZtN2dmSGZNVkZ0Ulp5by11ekw0dVlkNUtZV29MeGZ1Y3dNMDJmQXhCV1BMZTNBRE1DTXNvT2E4dTM5eGJqdDI1czZHZWZfR2Y3TGxqU29GcnJkSk5lZjRuOGt6OWlKcnBZSlp5R3NRb0NuYjd6VHM0QUF4cHoxVFdRVkJnZ1FwTVBDMnVJUWc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital Gregorio Marañón celebra el primer congreso para pacientes con enfermedades inmunomediadas",
     "source": "La Voz de Madrid",
     "date": "2026-12-23T10:27:03.000Z",
@@ -336,13 +343,6 @@
     "source": "AIDS",
     "date": "2026-12-21",
     "url": "https://doi.org/10.1097/qad.0000000000004681"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD Undergoing Dialysis (POSIBIL6ESKD)",
-    "source": "ClinicalTrials.gov · NCT05485961 · recruiting",
-    "date": "2026-12-21",
-    "url": "https://clinicaltrials.gov/study/NCT05485961"
    }
   ],
   "rycajal": [
@@ -4325,18 +4325,18 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "VisionLab, Acerinox y la Universidad Rey Juan Carlos, finalistas de los AM Awards",
-    "source": "Interempresas Media",
-    "date": "2026-10-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkhxcTZKVlVXZ2t4ZnljbF9hVFdGRGhpX1JxYm83MF9BWmE0MEQtd1NBLWFEY2pFMnVIdWppX2RTdl9GUGJ2dk9uNTdSVXhDOVlkd19uMEpDcjRFU3BqMnkzLVZxeWQwLW5ZYVBHUzFabVZNWV9taWoyQTlFRWVqYmU3aDE5elFmMGFkemZ6OHFsRkpLSDQtMGhEeTFzOF9KbWtWenRjbm1tQUd6UHNPcUpJVWJxeXg5REtBU2hJVmZMb3p1TUJOODJIdnNkeENa?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "EL AYUNTAMIENTO DE ARANJUEZ, LA UNIVERSIDAD REY JUAN CARLOS, INDRA GROUP Y SALESIANOS LOYOLA SUSCRIBEN UN PROTOCOLO PARA IMPULSAR LA COLABORACIÓN EDUCATIVA, TECNOLÓGICA Y DE INNOVACIÓN",
     "source": "Ayuntamiento del Real Sitio y Villa de Aranjuez",
     "date": "2026-09-23T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQYTFGSWw2eUF2OEE3MDdrNUlKSTZWYkdqdUJOdG4tM09tUjl0ZEFsOGFYQS1pRk5ibU1ET3RVa0dMX3V4NkEzamtwSDFrWUQ5ZzhLLWk2UE44YzJZVjVWNjJpdXh0eGh6bm44VXQxTXpYbXVGSDlQaEZsNVdwLVdZQWgwd0hrZ29iblhaaG5CV05GaS13QlBIbEkxalRzQ2ZzSlNWTUp6VnpyUkhOWEUtM295RkRpbTNrbUZsb2VPX1djT1lpSVdiMGtRcmlJV3ZCWEk3TWVGMFVySzBHVFpPQUNIMzJlX21WUEljZEFUUzBHWFFXbXdqVDJwT0R3TmM4ci03MFphckNkSXdna3Fuc3JnUjN2blFzY213ZlJCWEJLcDMycVFwLXRqOXFpaVU?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Universitario Rey Juan Carlos, en el “Top 3” de los mejores hospitales de complejidad media de España en el Ranking de Hospitales Best in Class 2026",
+    "source": "Quirónsalud",
+    "date": "2026-09-08T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMk9WWEd3dDF4bE43WThWMnNEUGY3dFRkcmg3bWJyeUs5bkdWQVR5aHoxWGl2TXE1Ul9UQWZESWFEOTJpOWE3cm03T3k4bmJtVHVnUjNOMzFWUjBqdWJOYlFROVl3UW8xT2p5dTZTX0VZNlhfX0NJWjRvZjBQMmFQODcxaVg2X3E2VG5ySEdJamNUX0VTNXZ0NWZWbmZBckVPcmJiSDdOUWZVS2FNLThuYmdSRmg?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5061,6 +5061,13 @@
    },
    {
     "kind": "noticia",
+    "title": "SOS: no me acuerdo de nada de lo estudiado para el MIR",
+    "source": "Diario Médico",
+    "date": "2026-12-23T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUtEZXZfRWdGcmttbm40RWQzUlZZdDJyVS1ZbVdtY20wcUtteTFyUUtmQmFNOXBIcDNlbVFVcHZpemo0cWNQc0s5dTFCNnUtLVowbW9ERDZ1cl91ajEzQlJ6cHB4Vl9iSnFQQ1YtQnpMTS04TXM3OEpMYk5EVVVWWnFZZjVhM3BxQmY1U1Zn?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Convenio de farmacia: la subida salarial y la reducción de jornada ya están 'sobre el papel'",
     "source": "Diario Médico",
     "date": "2026-12-22T18:10:25.000Z",
@@ -5134,6 +5141,22 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Reacción enfermera a la subida de Mercadona que iguala su sueldo: \"La sanidad debe cobrar lo que se merece\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-24T16:19:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUVd3SHgydlYxckNYZ2IyazdZcDF5QzhKTXRHbjRubDBxZTQyckRfdWJjZzlTY2w0djZkWGpUdWtDY2RJWTZTSWpiRm1UTkxGTGx3anRweTFCZUIySGNrQlhEenJpZHpVYWhLRnA0MHhEOUtwYXlLMWZuLW50TWpJR2lZYUZKZklaUmJnWm5kb0VBZllxV2VOb1VPRmxGQXV2Xy12LVdzbWNkbWZDRDk3Z1FjMHZpaWEzZUFibl9Za0t2aTN0cUJkcmtsSVRjaExJVDVDVUpqMUxvazBFSmxjUHVZc01KZ1lsRGloaVdsSHphd9IB9wFBVV95cUxPck9VOU81bzlBdXIwTE83TkNMMDJHTUw1M01BY1ZHQTdMQVYtLUNDbktWLXZBbnhpaUR4a2tqWmhDcjJIOExjaHVKUDEyaUMwZ2FSSF9FcGwwSGRUMENfVE1xalU3b2tyNE1pQUstUVJEc2xnSGlCVkZ0OW1Ya25WeU5RekVJbGUzQWxHX2VQMWpzN1BWZXM2VUV0QjgzNE9nb1N0a1VNQ2hYeUdUTm5GYTNPNEViMXc0c1FlWXd1R28zQkFPbDFZSTBYZEZwMXA3R080dExBT0Fna1Y0aHpVQXp1Zkt1amtnN0JMX09jc0NLY3p3cFlr?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Los futuros veterinarios exigen derribar los obstáculos a su especialización: \"La sanidad nos tiene recluidos\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-24T13:41:53.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNcW9Id0VIYXBickFoZzBzcnc0WXlPTnk3dk5UekJBdTEyYVVNN3NRdjRGNDFlSG9KazFnY01LTXZGR2hpOTdUdmpjSlFXUnJESmgzN2tvbnh4UmlxQ0FjYWplX2VyLTdEOTlhNjh3RUlnenpHVktfQUw4NnBKLTZWT2E3dXJqOFhxZWRzdTZzNS14cWJXcXI0azFTeENjN1RQbm5CZlZuWjdONDhaRkJjeThSNEVoYmx0dDZUV0gxTlg1Z2ZfMlFBN3c3djVXZndEamtBYzJBR29uTV9FbUt5ZDFxeWRadnNpU1RseFJ2Y2hPRzVwaTNXUnBCNGY3MjFhYjh1eHVZWGs0dy1ZSUFfZ25FR3bSAZoCQVVfeXFMT0ZuTUI4cVBPM0VzamdVR2swSzN6MGJuVmtqaWVhMk1hU2FPOG84MkZvR2U1c09kUlp4OFpTbzhib1ZYbl8xODZWQzlWaXJNbnFWaFNyUzVmbkVHa3RLQW9HOVBVMTRpTjFiODdaNVhWQnp4NVdMYTNZdGxoSk4yOHBUWGxubGRzb3FTb0xpMXhFYV8zbmQzWTFwR2I4UU9vNWtMODF5dzVkY0tJZnlpejJ6anVtOEZEaXNFQllmQUpmWnZyQUZISkc0a0R1V1VYYkdEMkgtblp3SGdwSHNyeE5vWlJreGxOeUdhamJoM0xGWTBTWUJKcXZJdmVTT1pvZ1B0dnJqS3hMNDMtUEVhMTRqVEZsMjF1M0xR?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "El miedo a equivocarse en Medicina: ¿hay diferencias entre los futuros médicos y médicas?",
    "source": "Redacción Médica",
    "date": "2026-12-24T11:17:48.000Z",
@@ -5181,11 +5204,27 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "innovacion",
+   "title": "La primera evaluación clínica conjunta europea con participación de la Aemps analiza un fármaco para cáncer de pulmón",
+   "source": "iSanidad",
+   "date": "2026-12-23T17:59:43.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSUNhLVVpVmtyUXQ2QjJ5QXlFTWlYLXJzWXJ6ZHRjMXN6aXhKcjg1bzJldFFVVUlNQ0N3NGhJbWFxSnhrR1hYUGFCeWc5VnBhZU9ObUVMNEY1dXQyLWxNa1ZtSDZrSjNmTlhhd1l4aU1EbTdPR3haaGl3b2V6TDZHWnVUcWdFOEdGMjhTdm00MkR4anpzWld3dkE3T1RqYTF1Rk9pMjBncDVNNkgxMldXWXBVOHEyMWlIeWlCeEFyeWpERV9NVW1VRE8zMnFhYlNhaVU2a0dVVEsyY25mcGpOaQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "Noticias breves. 23 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-23T17:27:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1Z2ZWZ1Y0RGNKY1B3U3RDUTVnNVV2RTM2WHJwbGgwc1l4eElaMlhzcnlPNUV5X2hSc2FQNVhvcWctX0JKanFabXkxU3Q0d0tBVU82VEJHN3diR1hneUVWb0x5a1ZaZFY4WWZpLThWdzUtMkxZQnN3?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "¿Debe depender del hospital la posibilidad de participar en un ensayo clínico?",
+   "source": "iSanidad",
+   "date": "2026-12-23T17:27:32.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXMtbENMRV9IQUN5cWtRMjlTZ2ljWkZnM3lnMTVjVGVCNDlxblJycmx2cFNnUlVnNVF6aHBJalhYWjAxS3hVaHNEa25lNlJMRUpRWjlhRFo0cFNGTTBpR1dMOFBzajNuU0xjNlZoc0pocXlaVS1ZUWRMRzFBRWJhcXhwQlo3Z3hjUmJkVjd1SjJGZGdxbEdKQUUtQXlwaEd5eFdXdDkzWEE?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5246,14 +5285,6 @@
   },
   {
    "kind": "noticia",
-   "title": "El Hospital del Mar encara su última fase de ampliación, alcanzando 544 camas y 24 quirófanos",
-   "source": "Redacción Médica",
-   "date": "2026-12-23T15:00:25.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFcyVG5WWk56b3kzc0dsdUVwbDdHUF9NeU5rRTh6SXFwLV9reXQ0LVI3VmRPN0xFRG13Y2djb29YZ3NnYUx0aDVFMHlXMEJOZzRwN0FfckotbGVkQWs4Y3Vjc2RHVFZFbDNETm5IUV9ldDR0eFpMR1dOTlZzekR0SWF3NXRyMTJyX1V2Uk1YeHMxTzU1ZkluODBKUE9rTUpkQkd4MWZYX2dwdUpRSlQ1NGpOMWtPbVBqMzRia0Y1bExEUWZtNFpXem5YQnU4cUNseEVFQmRIQW1MVG01TEpDbEhDNUxBTnRMRW5YUHl0N3rSAfYBQVVfeXFMTnR1QmNjdDc1Y2xtWWNmWGhxRldQU0Q0b0ZwSXkyYVV0Y0ktWWc2ampuZnM3bEJIZ2NlRGZkLXJJRHVpUDBvb3I2Q3RqMVE0YWZSMm1LeGprLWpGVlJWX0hQUkIzZWpadDI2TEVoU0luNGtUVkg2LTc3NUpTMmNndjhtTUVNRmNtWE83VXEyeFJCNlZzMG1CVWJ3UzlKeDA1NDI4aE5hNko1WXByMk43U1J2Rmx4NFMtdkt4NlA0MFNCNW9rdHVuNnZJSXNvYkhkNjNNNmtFWl9sR2RmRVNnSXgxUXA3Z2VVOVQ5Nk5iQWFtQUpxc0dB?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Esta es la representación de la sanidad en las Mesas del Congreso y el Senado",
    "source": "Gaceta Médica",
    "date": "2026-12-23T14:31:36.000Z",
@@ -5278,11 +5309,11 @@
   },
   {
    "kind": "noticia",
-   "title": "\"Verdad\", \"belleza\" y \"buena fe\" guiarán al nuevo Congreso de los Diputados con importantes retos sanitarios",
-   "source": "Redacción Médica",
-   "date": "2026-12-23T14:12:22.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNU080MGowRUVrU0MwaE5WZ3FpeVU1MXJBSkp3b2xZWng1b2hvYjV0ZHZmOXFFZ2dRRXcxUjNmNGRFVTRwOXVsSS11WkJEMzV1MlBROERqeDh2Z1k2dGdaRHZuamZxYmRfeWZxUnNlSmdhSWdCMThWM3J6RnVFbUFJcGYyTkx4VWhhelQ5REZFckxvMVg1cm1mbVNhYXUwT1BOcjNJWENrSy1qNnBlVDlnWmNudTB2cTEyMHpvei1neEM5cjdBZTM2U2NWN2tVSHUwWi1LWERyLWI5VW5yTVhwR1JQbURTemJtNHV0NmdCamM0UFVsNVHSAfsBQVVfeXFMTzhzT01MekRqVUhVbUhZeTlWNVJrYkplVVAtT3VhUzU2RkNNUU5WZ1pEbkU1VHdqOHZtYkIzc1NXRTE2eWhrWld2alVwZVpaRGg3c3VBdWlxSmVjUzA4QnR5MHd1bXhLelVjNW9NWWw1X2RnMnNmOEFrcXlKXy1Qdks4c19GT1pfVEpielRiTXRTODZOaTJTS0dNTFpDTndWQk5xNzFDVVZzTWx5ZF9acGNRdTY0Q0VHVjltUDkwVFJBLXByMTZzNE5zcVowZzZIUXB4dk51M0xjdEpXSUdRcDJJWDJ3Ymp0ZWtoMnlZYWNobHljNVRRdVBVOXM?oc=5",
-   "outlet": "Redacción Médica"
+   "title": "CEIMI Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-23T12:45:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aTU03T25aeWduUkpYTG1PTVM3VGVBT3ZNVmZDczRydWdKcEJqY1Q5dDRubDhHLWpldEFCS003S2h5eGhIZ2s1Snhzaw?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -5291,6 +5322,14 @@
    "date": "2026-12-23T11:50:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XazI0cW9DOFlYNDJKbHl2Ynd1SEhES2FkSzdmTl9hOVlrSEx4OWhiQ3E1Z3dFcnREbkg5RDgyaFlpbW9NUVozZ3hZVUNfcWZxWmY5UDRnb2x3a0FHNnc5VmpGX1E5elZVRjJ5cmZHbzlvZkpLZnlkRk53MmtjcFE?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "El médico de Maradona, condenado a diez años de prisión por homicidio con dolo eventual",
+   "source": "iSanidad",
+   "date": "2026-12-23T11:39:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON29DbkdyWGVjZjA1M3lYZzRGZ0Ftc2JYa3VOY2E3VkZ3MEoxUXByQ3g1X051QUNzQzVfLXV3Wkl5RWl5NkVMZ0l2TGxjeEVLd0dHM3kyaGlaTWZiMkx0VDNTVXE1WUtGSlFQS3hCR2FRVzdQbmZYZUpQdFRQUE1hOGNTa1Vlb0ZDRGJHWWV5ZzNBSEpCd0s0dEJzNWNJWlJyNVItNF9DTlRZclFmaU43RC14d2RPQQ?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -5339,38 +5378,6 @@
    "date": "2026-12-22T21:30:03.000Z",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1JURGpmeGh2SGhXcVB4bWlFSUlzQ3Etdkl3ai13dHpnYmtrRGFqRVdxUklqeXg2OWdXRHhjR25Xc2ZnbUVVV014TnJRU3RhY09rRE52RjV3eE5TY3l2cTZFVmc3Uk9qSFpObm5NWm9aRUxLc2l5N3lIZGI3WW10RmE5cVo2SE1xcTdNLXh5WmJWMkNpbHFsMktLVFhGMWYwbEItNVdrSF9FYWVFUGVOOTlfQjJkWml2NE5ma0xHaVY0YWRIamVlMEx6UnZVMlBTQUpZRS0tVklFeXdSY1E?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Todas las noticias de ConSalud",
-   "source": "consalud.es",
-   "date": "2026-12-22T21:05:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80XzZlRzJQSUJIOS1jNE5NWDdfMmhabzk3cExaaHJkUUpWczFkMWhvcFN4M1dOU2VRQVdIREtfQTFTREkySmdQd2pSOG43S0sxbFViMjgtN20?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El auge del diagnóstico por imagen y la medicina nuclear: ¿Cómo responde la formación técnica a la falta de especialistas?",
-   "source": "ConSalud",
-   "date": "2026-12-22T20:26:10.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObEVJYnZNa2pNQ3FWM191UFpVRHhKVmhWUXVkTHJWRFhvS3BEN09KTGlqdDItSndMUWo3OXhVM3p5Y3d6RTExZWdNeEJNRkpVc3E4Z2NEbUZPVzVTUzI2ZHZHdXZGZHVfMUp4UUFubEJqRkZKV1phMmk5cGNRZFhxY25OVV9MbXJmTVlxb3MwOTl4U2hTdHQtQkpObzM3cGlmSGo4em8yZmxwbUFtc2pOZGtoVFh4T0FjaGprQnFaYUdJUnlLcVpwallMOGZ6VmhzQWlXd3Vwa1MwaHFaSjdBMnJ6eG82Vm5VMDRIeFFSLWM1R25aRU15NGR5TU5DalhpU1hYSEF3V3F0dXl3eVV3?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Retos clínicos de la endodoncia y nuevas formas de compartir conocimiento, los temas principales del XVII Simposio AEDE",
-   "source": "iSanidad",
-   "date": "2026-12-22T19:40:40.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWFl2NE55WFlMdlU2cGtJdEswNmlfNkRRQzN2enkxQnBOa3VVaF9HNHJZbHRVZUNsMm5zUmZoMUh0ZUFMdV90X29KZlp1MUlUdmZncXZtMHRRZ3M0ZWVZOEdzQ0JSQnNBNVZ0NVNlRG8wTkd3TmUwczRQMUtDS1Bqd2FMaGIxaDlORFBNdHRYbHpzdWtxeDZRQml2TWRPVmZQQ3IwblRzS1R4VlVQMk9SdFZ5ZklCSmxWQVVGSVF1cTN2X1lfcGJ3?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El IIS La Fe aprueba un presupuesto de 44,46 millones de euros para 2027 y un nuevo Plan Estratégico para impulsar la investigación biomédica",
-   "source": "Gaceta Médica",
-   "date": "2026-12-22T17:25:25.000Z",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYl9TOHhKUk95c2RULXlWMDk2QmZBam5oN1BZRGpXQV9BY21wTUVqNUFxcTZPcGxpajQwd3UtcVlaYkJzQWhFcDZ6bW1CN0NzUkY3c3h1THNnejFOQnFfNnRJcFJINTVnRmY1cFRPOFBWQ2FuVklYam5yZVItcktvWmctcER5MXVKYUVNbVFTclM4X0dzM1JCdlMxbUtyVTZPaDlldy1HUQ?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
