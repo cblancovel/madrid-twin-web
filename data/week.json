@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:56:21.208Z",
+ "generated": "2026-12-24T03:45:17.338Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -2971,16 +2971,9 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El CNIC y la Fundación AstraZeneca reúnen en Madrid a jóvenes científicos y líderes europeos para impulsar la estrategia cardiovascular “SAFE HEARTS PLAN”",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-11T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHdUN2ItT3RTZTAxNGtjN1o2QldwbUpPTWM3YWpOTnU1TkxqaTh3YzlNQ1hjdzdXSk1iV2RYb1VVbE9iZ2Q5dEUzOVE2T0ZnQVZlWGFhTFNOQy1IVDVpaHVFXzdZVDdiN2g4Z0hveUt2MTl5RFQ0UW1YQld0eXROM1h5NkNvem1RaUtjbWNrNmFEQzhvU2FhNmVBbjFXNjBkTzM1NUN2RWNxZFFRRk5NNEg1MDJVOWZSWXVkRDRvVWk?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "cnic.es",
+    "source": "https://www.cnic.es/",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -2992,6 +2985,13 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "CNIC en el Congreso Europeo de Cardiología",
+    "source": "www.cnic.es",
+    "date": "2026-05-25T13:31:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJLcGtRMXNOUDNhbHdPS0FKOXBvc1FfOE5ILXc5NzVET01BOV9LMjVpNDJ6d1BIbGJIb1VhdGlONHp5QURxNXhHRUhTNklYOU8zWjg1MlZmVUoxZVppeUl6WnhGaWVsSWRVMG90UXB4QW9pWDNPb1VkMk5aclBYS3hIeVRRTVNEbUdVXy1YbldPVWpSU19r?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "CNIC celebra un encuentro en el marco del Programa de Investigadores Visitantes impulsado por la Fundación Occident",
     "source": "https://www.cnic.es/",
@@ -3000,6 +3000,41 @@
    }
   ],
   "csic": [
+   {
+    "kind": "innovacion",
+    "title": "Investigación. Lo que se tira del café y el cacao podría tener compuestos beneficiosos para la salud",
+    "source": "La Voz del Interior",
+    "date": "2026-12-23T12:55:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3ltNFRIZFRPR0R0d0xwMk80bVZYMkRCNDN5UTI3T3BpZUtodDhOMFgwbTIwM2NRSXNyTlFkSVBEZ2JWMGV5RDQycF90dk5fdFI0Vy1ZQXBGd3BkaEtuQ2N3QmdVdnczSlFGd2pHYkhQVVV6YnpSbGVkQTJDbjgwY0d6cjRpc0x4U1N4aHhCVUg3RmVvNUdweGlXQ1BneGQtaG0yQmFwRmdMenM?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Investigadores del CSIC logran frenar la replicación de los virus de la gripe y el covid",
+    "source": "Expansión",
+    "date": "2026-12-23T12:18:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVc3bVZ2SzEwVUd1WXNCMkpZUk1iNWdfZnQxMDlURmgtU1RWWDNnUFY1ck9wUHE0UzljVWNmVVhkU2pjWTBOa1Y2aTk1RjZmdi1ib3d4ZVlSZURPYmRIb2NZZ3Y3eDktdWRVbjQ3WmRCOV9aSTBsSlk3dEpDV3NqRXhpdjJtcGJQMEoxODJTWmhSRFFWWjM4TXZma2tXOFVTOTJxRUVxU3YtMkxwWWdaelpqci0wQzNmeUFZNUlPVFrSAcABQVVfeXFMTXFfQ3k1QndfeFdhOTlrZ0NGRDJoOXFGTmVxM2hBZHBIWF9UOFQ0Y3QwOXhhNlZLMWV4bkZWT2M2UzJ5aXF2a3c1MUMyai1VaV9tWjZjbUxNeE1PbnRvcTlmaDR3QUd6OENXSWozMUYwbnNuRk9TTzRfSFRhY21rTVBSREpySDkzRDlTVFVEU3lwd3V6WlVxRlhHZlpLdW1KZ2JoUVE3MllpUFdmRjV3QUI3aWpJby1FNk02YkRQZ3Jh?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Una nueva jornada del Itinerario Cicerón acerca a la sociedad los avances del CSIC frente al reto de las zoonosis",
+    "source": "Centro de Biología Molecular Severo Ochoa",
+    "date": "2026-12-23T09:03:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMm1vTTJMZ1ctQjFmVmN3NFhjdHBPZnZpejZTR290UU91aV9yZU10dTZwVGVWejFRa0hoZkktODZGX0FMM2Nmd3MySDRBaEhGM2hKbUVQaVhIUkFNaU4yd0x6NVk1ZXhxa2VhaHFXLVZKYUVfa1NEU011dExzc21DWjd2aUJXTkRSM3U0NHpNNzlQbEFvbU5mTlVMNUI0Zi1xdUQ5bVA4RXBTeFJjM2xuMTlucEx6cnQtZlNjOHVReEZjMU5XX21FLWNfTzNvRkNtdW9UUW9kaXZGMHQ4ZHVaNTA3R0ttQkhad0dMWVdDOA?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Una sola mutación altera la identidad de algunas células del ovario y genera tumores en ratones",
+    "source": "Consejo Superior de Investigaciones Científicas",
+    "date": "2026-12-21T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVZRV1k5YUlhZmJmdjd0NXRQMWk2a05xVGlONkppdjk1UnljOW94a0hhX3Nmd2IzWDY0d1ZUWERQaTlXeW1DWkxaUTA0LTVoU2Y3S0JTeUU4T3N2ZXZvckROb0JNa1k0MHhmejctcUZ3V0JWTWtZR1F0TkFjWDJJTFplTFd4eU84MXZ2akdjOEc1WGdGNHk1RnZ1U0hMeC1SYkoxNFJ6amNGdjJtd1dkRXpTTVg1bVRuQWxHSDF6Z1RZYmxkc0M4YmZNNDZXMlRkd3lNMw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Los proyectos y líneas de investigación con más potencial del CSIC para la transición energética",
+    "source": "Directivos y Empresas",
+    "date": "2026-12-21T10:38:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdzRCMVpVenVMM09IUWMzSFhRWGNCT0NQd1ZKQ1R6VmhPSjFTbzRMTUZBZ0VLR0llOW5xMXdBX3dfcEItajhNNU4tNzNLbW5Gdk9IcFpJMllYYjlNYk92cVRGRVhYVFVyWUFRcGYtMmd0WFRRQ2NObUwwUUgzR3R6Z29Xamo1RFljT3VqZmY1ZVhJVmtBUTN0WHR6OWk3WG9USnl2a3dOem1fNDBzWUxQcnVSYWg1MDRNUXRySER5dU5OSGhGSmdGVmVGNklTRDM0WDRYTnFaVi1jUVYwUUt5MEpmcnDSAeQBQVVfeXFMTXc0QjFaVXp1TDNPSFFjM0hYUVhjQk9DUHdWSkNUelZoT0oxU280TE1GQWdFS0dJZTlucTF3QV93X3BCLWo4TTVOLTczS21uRnZPSHBaSTJZWGI5TWJPdnFURkVYWFRVcllBUXBmLTJndFhUUUNjTm1MMFFIM0d0emdvV2pqNURZY091amZmNWVYSVZrQVEzdFh0ejlpN1hvVEp5dmt3TnptXzQwc1lMUHJ1UmFoNTA0TVF0ckhEeXVOTkhoRkpnRlZlRjZJU0QzNFg0WE5xWlYtY1FWMFFLeTBKZnJw?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "Un equipo internacional de investigadores, con participación del Instituto de Nanociencia y Materiales de Aragón (INMA), ha desarrollado un gel que abre la puerta a desarrollar tratamientos contra el cáncer más precisos Este innovador gel inyectable incorp",
@@ -3055,62 +3090,6 @@
     "source": "Estrella Digital",
     "date": "2026-12-17T11:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdm4xQ0hwTzA2UVVBSGdwQmNub1d2TkYxTURWUGdLRHMzM01FNS1NNEtGcG0tRW15VlBMT284dWI0dDI5UnU1WTQza3BBZHIxdWkwc1FCZGRwa0tXeV8xZWllNnNvQzVxQUMzZEN1RzNqUUZ5Z1FNOEFmdmllQUYzMm9VeDJNNk9rbnpIa0FudUpFZ3pBUlVxYnBVYnN5N0FVekdkU1M4ZllZd1U0MVMydXB2NU5DV3M5M213a9IBwgFBVV95cUxOWHFUeW4zdTRPVlRwRVU4T3RSMERHdy1peUZUaDlqMlZ0TUFXUW9EMk4zUzNtNHFPVUZzVHdHT18tanNXbnJDV2R6LXZ0ZURyNFVYRmpPQXVBR3hZN3ZCeEFyQVJra2NNWHBvM2xwVGthMHQwSGI2eUtqNkthVDBPWkZrZXp0bDBudlVraHNUVEdJcE1zT0ZkQUVmbEYwRmhYVzJUN2xkb1NTVDJYbmVZOUE4NmJKT1pOZG5PYmRBOTM1dw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Una herencia de 400.000 euros permitirá al CSIC investigar nuevas vías contra el cáncer",
-    "source": "Telemadrid",
-    "date": "2026-12-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2tpTXBEUGJDbEZ5cFl4QWNxcU9XUXdIeld1WHNXUmZ4SkdLS0RKcTVWaTZuZE5BRTd0OERRdk9DY3RWSnhNTGVxZWxvbkNxYXlUSWI3QnpSQXF1TkFfOWpfa1ZTWERlTWFUQmdrRmpybFJVOS01emh3UlBlUk55YkIyMmtaX0lhOHkzWnhZYnNKWlBBbHfSAZsBQVVfeXFMTzM0dGdtZkxuMExuM2EyS1RaY016by1RWUxxZ1h1aldHZUhIRHJfTE1ZV2syR3VwTS10VFVIUlBwWEFoMzRXajdEaXdremlmUDk3YkplOUIwUDMzdVF4d3ZXTXBCekZLVU55cnBxRHNiU2RFbm1VOXNIcHlhTTZYSmtRR0JxT2o0QzJmZ2pSRmFxdGRnRmJCWjFDWVE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
-    "source": "Infosalus",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeUJiemxXU3B1VFJSUHd3dmpPTi1FR0lWSmRhSkw1WXRDRTNTbU9abjUwX3duRXZpeXdlcFJERzdWTnVjbTlhdHc1a1NJVndobGhEWmk0WGNBMC16N01xU2VRTmZEMmZ4RkFHdlRSTDRxU3NwUVMxQ2VLbll3RHRTSzBuaUY1cWptaGNzTUdxdjloTlM2V3BGcThrRDFBbVY2QU04emF6cHdkaDFJX1JEUFVGbElRUUVRdEI0a3pLbGNaaFJYRzRFakFZMVhOaE5NMzd4ci1sLVBIRGVWeFdNTThLc2Qtak1wcWhkMjRMLXVuSVE?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El CSIC otorga 400.000 euros a dos proyectos sobre cáncer tras donación ciudadana",
-    "source": "Diario en Positivo",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcFlnLURfLTNhb2pxX0RjOHJGSGpTT0hTS01CakZHT1o2enB5NDJRRVgtVDFnT2MxRm5WVTdPUEttMExxMXk0ejZ2MDd0a1Bfa1NTT2ozT2NtZTRqZkFnYVFEUlBnbHJOWkxQUUdmRmNwZ2NTOXBxSE5CUGhXZlpfREh3bjYtTEdxblVpODB4azExbTBxei1BR1dXNHFqZTdVanpHTW9xNlhHeDVnN1ROcjZmTjViVE1HRjQzQl85STU1YVlUaC13dXp3V053RlZOV0JVUHFjVjY5WndEZUE3MVp5c21TS2V3NHI40gHwAUFVX3lxTFBmek9CQUd4MEFrX1E5dzdINHVwblA4S3pPSUx4Z3h5dXBfMGNleFhpRld0NUFuTEdWdkZzSm5vcG43VXlwcXptcWxEVUlVclp0QkxxcVlPQ25sZzVrVENkbjhfdWFfalFWM3U0NXhSWWo4TnUyZEFrbWFOdGVLaHBWTUdVbTlSb0pfUl9OWVdUX3hFX205bk5Gbjl2VzJBSHFNSEt3N0xzbERxSXEyVHA5MHotZ0hDVTlRc01Kc1E0eTRHZGFtdjItVUFtbUNjR0VZWDhEQ2NtS3ZEbWRaa3JrTzVJRXZQV2JnUkJsVzNyYQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Mariano Carrión, investigador del CSIC: \"Un fármaco en estudio impediría que un recuerdo con su carga emocional se fije en la memoria de manera permanente, previniendo traumas y estrés postraumático\"",
-    "source": "COPE",
-    "date": "2026-11-24T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSWF1dE1mOFBIdW4wQ2stRnlyZXV6M1JBaWRpZVJHT0huTXJ5NFB4a3pzYlJCQjdwMm12eHdkOUdaSGtmd2U5Z1dHdEwxWjBCbEN6WGZhSEczQ3I1U3UycGZrZXBWS3gtZ0RhR1dmZjRuczVOTnpqUmV3TnNuSlU4VUpCMzBlUGl5MmRvRzQzR3BGZU1xc0VzQi1iSk5ZR1NRRHYycGpjYktMYlRob0VNeUdHZTFFM2UwVkFkSl9yWE82U3piclZTV0hGTW8yY2R4YkI0cVljQ3FEQ1hscndpX1JkalNQMGQ0cmZ4RnBnRjh1Wll3QjJRZk43cEFTSVFEMGdHNGl5LWphYzFKcFFjMnVHMkhNZFFsMk9QTVFCUGtQVkJaOEZPQkNiSFVmWmo4cmRCNVQyUlozaEc3Wk1wSWYyTl96ZWVxZy05T0N6cWJ6Q3dwVTBUbFdlR2psY29WQWRLNlhEWXU0c1FUai1IVFRqOWFxQdIB-wJBVV95cUxQak5Od2IySWZtampvY2d2dVJNWFR4anpDUmx2Qnk3bzBwYkxRdEJGWE5vT2NBWXBVak9iRi16TFlpWTI5eEdoYUV0bzljSDQ0RkFSSGVpQ2N1UmVwdkFHVEs4aUZfT05CMmpTb1ZSbGxuZ3JHclZxckFGa282TTZqTk9MUmdORnFwWUUtTnFSaXU5TWV3T3NzUDNsM1FmWm5TdFVwM2pRYmF4R1pLeUhybElVOXFmQjZBN01OVHRhZmF5Y1NBdXVoUGJud0hiTWpLbXdRanFDcUJyS19GN1ppZWlPcVBNREcyNGE4cHUtMVUzcVA1UzF1ODMzWWxUV0ctNWNuMWJXcWRjdzgyTkotbS10V0JYTzlZN3pKeUJGRlhaT1hqOE9mQmlncUwwVlhRMTM1OG55Q3ZFMXZLMWlPQ29zTzdZSktkRjdmR3VLZUc5d1NnZXZPNXhmcnItQXB3elM0WEtOeDE0QVNyRWItekJ2STMzdFJQUjhV?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Más de cien grupos del CSIC se reúnen en la UNIA de Baeza para impulsar la investigación multidisciplinar contra el cáncer",
-    "source": "Novaciencia",
-    "date": "2026-11-05T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY0JTZ2QyWlZPSy1xYjdNY2dCQzFmMjc2dENPSlFRNGFLejBmaDJIQ3VHX1FMWjZfQnFOc3V0eW8wUnZrVTZNZjJROEQ3SWoyTXplMjVhd2tpMXZLMjZTU1FhS3NkdXdhbjdKZUhSOGRjaWdTWWtxWl9NUkRtQ1pnOVBnZVFsdW5lVHhtOFQyWGpmSHN1d1NoNFNsWldXVzR1Snhtc2M0M25kRlY4SjlLOVNsRkd4RkZNZWxpeHlFeW1HbEFkZGp1SG9SVFNxaHFrVGVHbE9CY3RvLU8tZTJR?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "CSIC impulsa cuatro 'spin-off' para desarrollar soluciones en salud, alimentación, sostenibilidad y agricultura",
-    "source": "Europa Press",
-    "date": "2026-10-09T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ3VTc3VyUzBZTnloQVFmZVdfQ3o2azhEREg2TXB6Q2ExbnRONmJaQWJhUHA3cnhFcm9JSFRTWG5XWElOcndhQUNrR1NxWDZmQ25DU09JUTVBaVpWVlB5Mm9SN0dRSmxURWxkMkdmckJ1TlBvTHpBYXFCNzRpZEpFd0dFT2pSVERGdzE0RTM2YjZiVW9vLXFPVTZqRFhhUWdRM0NQZGFaSFktWllhcEJ6NkMtT2YtczJfVUgzeURmY0JzbEo3bGkzb04tbm11NVJSencyeXh0SGh2TzhPZ0FCdmRXMEF2UElnRHlKWGs5TTdIczVqdENjWHc2UFpOR0FOM1E?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La AEMPS autoriza el ensayo clínico del fármaco contra la ELA del CSIC: comenzará en abril",
-    "source": "madridinforma.es",
-    "date": "2026-09-09T15:11:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHk3Yk1PTElfLWQ4MnBWTjFGMzZxTFUxdkRXdjdnOVE2RVlhV3doVW1qZHpZWDNmbjE1V3ZuLVlGdWd1ZXo0OExyTnhVSjloSFNqNVdIdWVMRjR1YW9Da0c2NHd1VTlraWNSeGpMajZ5NEhrOEE2M0gxVG9oeUVUeDZ1emtPeTVLQm50dDNBMEVPWGlsSkdmSy1JRWZhMllfdGpQRGU5eHQyU1VIRGFETFVBRWJCdw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "ISGlobal y el CSIC firman un acuerdo para impulsar la investigación en salud global",
-    "source": "Instituto de Salud Global de Barcelona",
-    "date": "2026-04-09T15:14:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalFsU2kxSUhjZXd5S1NPYWxtSEp2ZjdZMWxxSjBwWUxCMlVuY3RzVlkycW0xdVdZdlNudXhZWmVNdG1mQzhxLUFHSjNLbUVuX3E0ZGFWeldWcFpEV2JuamI2QS1UbDJ3WEhqQTRCMjI1U1lOZ2FuY0VZVXFKLW1XMw?oc=5"
    }
   ],
   "sanidad": [
@@ -3343,6 +3322,13 @@
   ],
   "consejeria": [
    {
+    "kind": "innovacion",
+    "title": "El autor de la biografía no autorizada de Ayuso explica su maniobra para tener \"información privilegiada\" en el caso González Amador",
+    "source": "Elplural.com",
+    "date": "2026-12-23T06:51:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc3o5VVRLZEZhMDE1eUplcHFFNkUwUFNjRGcwSXFfdTFOZGhCdGRjaTdLQ0dUTURiaDJPbHIwMER4aHBXeXI0enVveTZUamNmMGVQb2hSQnlvR0xpSFp4SmJrZGlHRGFGNEpJZGFjWXlrMUJhVlowZ05vcnNpZmxCdHdDZlU4VHpkaVliamcxeEtUcWYyYUxpQm5XYjlJLS1oWkpHZTFhZF9BXzhlZnpUamVFRkxFbXVPdjJCLXRleDFMN0pJWE0ydjE3WGU2WXZIVTRjNExWR1VTQnlJSUFfOXVxd9IB6AFBVV95cUxQbVRuZFUyNmUyS3QxM3lneGNhX211a3JnUVhQaXdDWUEzU01oVEEwN256T09LQVNvNmthT1Bvc0N1R2U2VzJKa2FQYVlFZ0l6YXpZcWJLNDJRcU1TUEUyME51UXRqaTh5OHZnMjZDMHBQeEhfdVY2X2toN0tUWEZtV1VrbldyLW9fVDVuTWozYnhCTWdPWUUtb2lBWFVsM3UwZDM3dF9qQnZyX1U1Vi1RMVI2MHZPaThmUXRIWVlOMnJSY0UtMTJOQUtxcUpkRmZXN1VQaTRmRF8xMFo0TVB1WXpoOUpGeHNZ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Julieta, la bebé trasplantada con los pulmones más pequeños del mundo, sale del hospital La Paz",
     "source": "Telemadrid",
@@ -3354,7 +3340,7 @@
     "title": "Las farmacias de Madrid impulsan la vacunación contra la gripe entre pacientes con diabetes y enfermedades respiratorias",
     "source": "Libertad Digital",
     "date": "2026-12-22T05:58:57.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNZmFGaXVvTlhKMnVoYTlrcEkzeEhqN3RZdkt1QU5aV1J0aDBqVGVlcUh0Tzd1S2x1OGxQc3QtUnNGemFHVFQtT0p1eGttclRsRXgxaF9OcEQxMldldklOeTFNQmxzTzFGU2k3bXkyMnlaV0hSMnJ4ODB0TF93cjA3dVo5QUxqYXFrRFQ2dGRxRFlERW1xaDVGeGsxcHQ1Y2twWEZRTXdyellicTBrT3FUTW1BekxRSDFqaTNKYXJLOE9jZ2NDQmh0Q3lWYzUxZC1JY0NQdGRObEJlUWRjY2NCc2xqNktxMkNSV2owRldnOHNFNkQ5aGNfUU9NM2sweFVwdzEwcktxMTFNMWtZMHNGUE9nQVRNMGxOMEE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3404,55 +3390,6 @@
     "source": "El Diario de Madrid",
     "date": "2026-12-17T09:17:39.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSDBYclNLMjNnTGV6SXlqMVMyRnpCMnFsUUp2NGl5Snp6cm5CNmpSVFNieVduY0Z4SFZzdm9tVmlVSnlrRk9RMWozTEVhbVZ1U0lFVTdrdWtsVFp1TzE2UjI5RG43SGV0b2lUcFhwR3lHb2pCUzYtdmNCeDExdjJKUEhuNHA4em5SR0psWlBYNVRxZ3kteThwSzFGU2pPenJkZ19kV3pZRE5udmxmbjJ0dUxRU0g3QXdFc0Rr0gHAAUFVX3lxTE9IaVR6bk1jaWx6dGMwMExMdkpzckdTZExoTkNKLVUxQkl2N3dkcHNHWjVyR2tnb3RWd2JOUzBGaG1qLTJMTXNaLVl4YUtSTXc3aldVaFZmVnNDcVQyT0ZpM1FGRU1BWFNwbTh3Yl9CeUF5ZC1VUzJzYjFzeFpmNk9oQmdIaDNqWUtma3V2SFBoc1BGcGJxRW95NFVnUTlodjBpNkdKcjlhX3FzVXVvV2dKUjRRcDJ1WmVUeU42eUFBUg?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La sanidad madrileña obtiene el reconocimiento al mejor proyecto autonómico de transformación digital",
-    "source": "El Diario de Madrid",
-    "date": "2026-12-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
-    "source": "Madridiario",
-    "date": "2026-11-11T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
-    "source": "Diario Público",
-    "date": "2026-11-10T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Sanidad madrileña se digitaliza: IA para detectar dolencias y trámites médicos en menos de un minuto",
-    "source": "Telemadrid",
-    "date": "2026-10-05T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
-    "source": "Noticias del Corredor del Henares",
-    "date": "2026-09-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
    }
   ],
   "aemps": [
@@ -4220,11 +4157,25 @@
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjJQZ3pJZTRkamhPWkczMGNBTHl5R3hkTlNIcXNxRXo5RnpCeTAtalhBMTQ4RTR0MjJmUldzMmlZdWZERkIzblpET1lsalRjczhyM3JLMlVaOVpRVkMxUnhFYzloSFlSQ0EySXo2aDJ2cDdnZXNINlVReHNackVadXM3RlhSVnZzRlpza0NpVHhGRGpSSXc0OVQ1c21nd0daNlczeS1SSXlxR2ZzbTlyYXdfbzF4OExVamZYcHJCbGrSAcYBQVVfeXFMTjR5TzhsV1QwRTVRYkVkeTFTSVJKX0R6SkR4ckZfQUNTSFFLOUhIaURNb1JrRXgzSTAxM2RGR3RJSTI1N3VkT0F6WXp3YjFOdmVrWUNuUG9FQ0I1VHU4Q1RqM2M1c3hsN3hsa3djWWowZUoyY0NvZ0FlYkhzNG94NEEtTWJ0U1M5dEFkaFZiMEpodWZPRFRNVUVrN183TnRBLVpjNnBEcWZMQ2g3NVVQYmx5Wml0cFRfRnctbncxWVdmLWwtVUxn?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "Uso de Inteligencia Artificial en las aulas marca jornada académica con Universidad Rey Juan Carlos de España",
+    "source": "https://noticias.ucentral.cl/",
+    "date": "2026-12-15T14:24:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeENiWkIwaEJXX1dMd1FDSWsweExTUWU1aXMwTXNUTHdVY3l2YW9kaVNnOG9zczBtbFVqZ19ZXzhFT1FiMThpU1AwSFlBbFhRVTJ5QjM0RmhlclVXOVEyamNhVjZlNlZyOGpZcng5SHBVd1hBcjE2QktIWkM1X3dXMXUzOWhpR1dkNHc4M0tGOEs4Qzd2RWx4SDJYNFRYU0x4RmxLaEJlZy10N0RYRUJtSjJmNGpmeTlJX2J5Z0prTnRKNDhUU2xvNHRNRkRfZEhyOVNLbXdobTY3NmdSdG81ay1B?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Comillas y la Universidad Rey Juan Carlos investigan el uso de las redes sociales y el bienestar de los adolescentes en colegios de la Compañía de Jesús",
     "source": "Universidad Pontificia Comillas",
     "date": "2026-12-01T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Universidad Rey Juan Carlos reivindica el legado del cine español en los V Premios a la Investigación Cinematográfica",
+    "source": "El Cierre Digital",
+    "date": "2026-11-25T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaXU2S3UtN1dtZkhjY0tJbUdUeTRCWE5iYmFlSExBeTNxYUF3dVItWGNEc0t0QzhnSVlxbXB4Ui1HYkpfLVlCYUtwNUp6TFpzcE8yZG5OcHlzWDJ0amJMS2pIdHIwZmh4aDA2Skd2ZnBOczdzOXFBalhzN2xLU3N4RWJoeVBUdkVEQzJSSkRUVk8yb1JtVHAwa3B2cWs4TWZMMExCSFlIWjFCOWNybHBSUzA5MTlVbEZULXZ4MlVobW9yMHk3S2VPVVp6SXh0LWJlelJXaGJB?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4260,20 +4211,6 @@
     "source": "lamarea.com",
     "date": "2026-07-29T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oVTRmZkNMdkRIUnlzdmJlWE9FcDhmb2wxem1DY3FkVEswbzBrYVlwZV9OWFNrVF8tZlE4aTRJbjh6VkJ4Mk93NEt2Z3BRbkFub3FsSF8xNDVJcVdRVTk2QWRJdmRZNWNrb0NZS2RodzVkbFJBdFBOQld1Yl9zdw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Universidad Rey Juan Carlos refuerza su liderazgo internacional en investigación sobre Inteligencia Artificial, creatividad y ética",
-    "source": "Universidad Rey Juan Carlos",
-    "date": "2026-06-17T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNOGRuUEY3T1V4UFNheldMU0IzZmEweHBIa0hoY0ZTME9RSTY1T09weWpqWWxVR2dQYUdVcHU3dEREalFCWWdYcERPaFNocm1iYWpCZFNlLTVrN2RoemdobEp4cU5maG90NF80TTF5bjZRUTdEZGFoeGpoZzlfMlJXekduY1RScXZsbW00ZExkWTNMOV9scUVCbXNUMlFDQnl0ZER2dzh1WGFTSEc1blFCNllVanpkVnlSWEZWekxnMjFnNXhUZjNnUEZmYmlUa2h1eUo5akg1ZnZoT3BDczFXbkpQVmpCa05LeTMtT3pTTmZIU3BSaWw5bkZnZlIzLVlTaXE5ZjNlZ29TbkUxNEZuSHl0Z0hJQnlLamVB?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Campus Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra de Cirugía Robótica para fomentar la investigación, docencia y divulgación en este ámbito",
-    "source": "Quirónsalud",
-    "date": "2026-05-14T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEJkQVRUb0U4Q3cyTWtldWNaSjNVVk15T3JDaHMxOGxaMDZFbXRmT2VhaWNNbHg4VDg2ZTlSUTNWZmtRZXpfSUppSTVpaHpMU2F5c0pBazRTUmZkRzM3OVltYmE0UTZyMXFIMU9NWHViVU9ZamhGaHVBUVZtd0padXNhRldhNkF2WDRjMm5oRmtiNl9YU2FIRkdYaFhId2hkd055LWZBYzNFaUY0R21HUGpNbkY?oc=5"
    }
   ],
   "uah": [
@@ -4392,6 +4329,13 @@
   ],
   "elpais": [
    {
+    "kind": "innovacion",
+    "title": "La Fiscalía de Ciudad de México abre una investigación de oficio tras las acusaciones contra Manelick de la Parra Vargas",
+    "source": "EL PAÍS",
+    "date": "2026-12-24T03:37:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORzQ3bHA1Qk80bmRZVEdRcUdhY3lMMkFkd2hjbk84Rm9RN3NDVmlTZ3FBVGx3dlFUTkVqeXFEM1RMclY0SDhfVjBoZ0F5WkN4NU1WcmlzSlQwbThSd2MyYk9TdDNIWndaN0poZk5WODgzUnp6T0dWNUZ4YkI1RlROTmtMUXpxU3c3eXpWb3dwUXNVdC1BRHI3UG9MZ3pCU1BMOTV4emstaVR2X3lhRnBpUlg1dGJ2WFVlcXA4VEtiWWczbURSWGZyNkdmQVoyRzRmUEdRNVQ1QnFDSjNFS19LbXQwU1lLejVsUFAxTTdYc1AyRk9C0gGIAkFVX3lxTE5uNjJ0dkx4dUgyR0M3Qks0UGt5ZkF5eWVQMGJSQklTbWVvZmxmNzJZTEhVNDJtOEN3V2VJbEdVUW9yYm1UNVZxZmRJMWNxeTBRSnF5Uzc4c2wzUlo3bW9qODVrQmpBaFNSU1AzTjR4b1FmX1l5anE2OWdlX2szSnp1TGZxTThBOHJnZEtEV1dicG16a3Z1cFNVQ2NTajAyRXM3Tm9lTXZXWDhrVmxaNk1vTHUwMGcyZmxzbWNJa2lVbm45dGJ4cHBhemRhUExENGJGQ2VTT00wZnlCN0poMzF3RVdUTldjMkllQnZVbDhwNTd4VVllZC1YUlI3NTAzTlhyVWhBZzNDWg?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "En Malaui, cuando una paciente ya no puede viajar, los cuidados paliativos deben llegar hasta su casa",
     "source": "EL PAÍS",
@@ -4495,13 +4439,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-19T04:30:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmVQcm9ubnZkbVFIMEMtWlZBZ1JzaTBtRVFDdXl1ODRyTkZidjNvSVJOS1F6YmJfc3d2aXFycDJ3LWRJQllVZUk0Y2s0X3RtYjhQZm9XZlJkZ0lCZ2cwX2d5b0l2RmZDWWtScktLSWNNcnA4S0NWOGJ0OWRHRllBdnItUjB3bnRnTjMzNHM0eEFJQUt6NWNKWjRtc0hFZnNyRUJxWE5RX093bjV5dXdkLXRSTjZqeFFieVFGQXNONGxYSGY0SDFIV1hJSGphc0VkMEY2RC0zb1FGX0lEVEZF0gHzAUFVX3lxTE5xZVFnRGJqTWtfM3VRU1NXbWloN09KXzlRNDZad2I4U25adW42ZExPOWJCVXgtbUl4ZDFzZk9LSVdiRTRaZ1pvWmF1Z3hfY1VEb25laGZJNy1HTEVMMHhIaUhRbS1RdmcwMXVWZEx2MnlVY3J0TnZaZ2llLVY5c0lxaVBpdXItdXdaSk5nenM1dC1NWlVUTFFjTlNtV3VGcUt6NEgwekhhQWx2YkFwbzd6WUJzNXZoQTJkTXZ1c1hDTU5RQlY4YlEtbExCQW16MzJaTWhYb3RiTjNqckZFSFozalByb1gxVU1Hd1pQRXp4Z0FFZw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La cena de empresa es un termómetro de la salud laboral: si hay poca asistencia saltan las alarmas",
-    "source": "EL PAÍS",
-    "date": "2026-12-19T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNblhOU3F6SXVwdF85N2g0ODF5SHJHSXpISzAteDdEZ1I0NXkxQzFQZWs4QmFXTFpBS1EwZ1NXQjFGOE1lejlLMDFtRTFnSFhCWXQ3RGNlSXNOcF8yeUV3TmV6Qk96dW9YNVlpNXNGOGJPREptZjZJODF1RFA4TGRSYUJqUE54RmJzSlU1Yld3dkdwSzVwRHpNUExPVDlwT2tCaHZ4ak5aNTIyM0Y5a08wNDhPVzJid05jQ0pZY0dOaVEwMURQVVh5c0J4Mi1WZV9KWU45Z2hjTGU0QkJKekduWng3OGnSAfgBQVVfeXFMTTBxd0ZFYzZNN1JIM29BY3dzdWNyYlZSOFE3d2xBTlV6a1Jva2ZiNVh1b1M4S2FhLVVIMEFKaUNaaHdqZlo4dnJOYy05Q09Lb3lzNzRpS1dpNjI2UmZLbzF5VXlyMWJSWlZDTmN1TGNUM2cxRWgyTThTSmlSMFNnb3o1aG9PczRxdURsVXBnR3MzcFl6WURxX05VS3pLUDNoLWRDX0dEWnhhRzlMdHNubmZmQk5WNU0yWHlBLXpaNl9hLUpYTW42SzF4REtDN1JuRm93UkhqTW1TZmFUUjNGZE56VDNxa2RJUHUwMTc1ZWZwT3RndlNoVTI?oc=5"
    }
   ],
   "elmundo": [
@@ -5050,6 +4987,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Un TAC abdominal podría revelar señales de riesgo cardiovascular, renal y metabólico sin pruebas adicionales",
+   "source": "ConSalud",
+   "date": "2026-12-23T21:30:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTDV6blkteUhtN0FMU1pYS2dzTjlQTEt3eXYyLVpOeV9YUjByVktkTjBpWEREOTdVTFFnTF81YjJPNS1COWh1LXhZTnlWUzlqSm9GTTVuVm5vN25jLVZaVk5WTElMa0ZFZ1BCSXk1SGhQbkc1YnlzMkU3Um9oeDFSTnQ1MVBQMzhJYVdIM0RDRVFCRWsyYlBjNFRfNklZOGowR1lqQmxSV2k1dWs3b2oxUlNiRlFqQV9hUmc0eVBSRHlIb29wQjg3TEY2VC1OdzMxbVJXM043UV9ibUFHd0ROaE1GNU84Yl9WdlZxUXR6NFFWQQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Especial Atención Primaria. Diciembre 2026",
    "source": "iSanidad",
    "date": "2026-12-23T17:15:51.000Z",
@@ -5154,6 +5099,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Los absorbentes para la incontinencia de orina suponen la mitad de los envases dispensados en Primaria",
+   "source": "Redacción Médica",
+   "date": "2026-12-23T12:26:07.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV2RmcUtieklIZWxneFhqVEwwajRUeVZnbGFHVkNmMVV0b2Q2RTloN3NIRlBwZVlVcmpib0NsQ01KMjVzR3daLXVIVUdnUTE3bFNxMWUtLUdxX056cEFKbFlKY2lRQll2WDlPakxzR3hhbUpheWl1blBTVWF4SmZCRDlXUUNZQ2Jic24yNzlSWjNlTU1Ua3BFbnN0MHFXRzUzVHFORUNiRDdDcmVBZDV0dm9oeVp1N1doSnFVYnpzOF9helU3bVdyS3BaY2w2aUZ0dGFjekVya0pGUDFjMDRnRkVCNlFyeEpyNGwxcWUwYXZhQ0VISzltRHlYRXdnVTlmdEp2SjhzWGZNT2_SAZACQVVfeXFMTW9LZGZYVW51bjJMOUYxT254YzJWdTFickN1eU9pWU1xNHM3N1RNMWFESm9pZnVDdy1DMHRjMW10NWRtazZZRzZkOEt0ZzZYVkJuQTVtV3BpLXZNRW1YR1RGS0YzcUxQME1qRUFWdlVqODFSUzU0bkc0OEU1TUhlendHUHpzQndUR0piclpidWcyS1dBSFZSWHhTXzhqWGd3VTNJVzI5V20yQ2dBZFozcG12Q2JMaVdpVVR4NU9COEtqbm9SbXhUNmpSMmxtTDhfY0paWk5oYlFXUVR4dVJWY0h4cV9OUk1KdjRxY3VHT3d5aEpaS3VTVGIyREhCdFh6SHVDSXFhZTk1LXl1b3U1X2I?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "MUGEJU convoca las ayudas de atención sociosanitaria para 2027",
    "source": "ConSalud",
    "date": "2026-12-23T11:19:16.000Z",
@@ -5170,27 +5123,11 @@
   },
   {
    "kind": "noticia",
-   "title": "El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?",
-   "source": "ConSalud",
-   "date": "2026-12-23T09:45:54.000Z",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
    "source": "Gaceta Médica",
    "date": "2026-12-23T09:36:45.000Z",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xuZ2N4OXNacXFiM3R0TU8xZHdBV19qUV9CWmxpU3d0emFYVEZEWjdFQnZ1bFRQTUJfSHd5Y0prR2lpSW9SNDg2MUZrVU1YbVJzYllxS09ObjhQTjRUUTRKZjdzM2FsVUxfZkZWNFgtRnlaZ19Wd2tnOW9uRkhUbHVTMERaRmdCZTJzM3ZodDFhNENUdlE2cHg2WWZVNnFKLXpVX1lINXNUc0VIOFRUZnRKeVhQT25KVUMtNQ?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Andalucía volverá a contratar médicos y enfermeras sin el requisito de nacionalidad ante la escasez de profesionales",
-   "source": "Redacción Médica",
-   "date": "2026-12-23T09:21:05.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVVozMzA1Q1B6ZDNyTVR4Q0pPV2trai1DOVAyZ1FNSktzam14dTFnYWZPV1B4enpUTU5yQld6UmhnRVlIQUhldEN5NXRPTDBYeXZ2enM4MDZxVGc1d2llWHpzeXF1OEhpbm9Hb3ZpZGNqTWtwU3lValdxYWVMa2IzQkF5RkxWbzE0Z3ktTWRTUl9VbElub0s3X3FsM0d0LWQ4bkhReXNJcVlQanJCay03aTNFLU1xeEMxSnJGa09oMWlhR3haZ3dsSHNNSUlmQjUxNzhpamRGTkdSN3lmQWxmZU5LM0c0UkZUWHJWSkphZG5JNVRYSnBWU0dYV3pBNG9JWWfSAYcCQVVfeXFMUGdSSFIwbHVaQmYtUXRNSHdYWWMzS0JoWU5qZUoyZENZUmJvNEtJR3BGMDV5RjZtUTJFWWpVZl9uX1lscjdXQ1lPajJFSVRsV2M5UVhQV0NqNzFEY1Y0eTFYSEhCZFFTdmc0cWFLaUZjbDI2WVExdE9IMG9iOWVDeUVEbWZneFd1MWk2aTN0OHFzTkZOZ18xYjdjcHZkNTZzby1EV19RY0gtS0xDMG1zUEctVUZ4cXlkOFBCVVRlNG9lZUQ2WkdrQkIwdzBzUmU0TXkzSFpZSUFMWEVuaEZvWkZYdnlzR25oM1p2RXFTLURmcHNlcEJaZkpxdldJNkVyVlE1RzJPWUU?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
