@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:29:36.070Z",
+ "generated": "2026-12-24T01:18:31.116Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -462,13 +462,6 @@
   "clinico": [
    {
     "kind": "noticia",
-    "title": "El Hospital público Clínico San Carlos impulsa una consulta de prehabilitación nutricional para mejorar el estado de los pacientes quirúrgicos",
-    "source": "Actualidad21",
-    "date": "2026-12-23T17:44:36.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObEN0dTF2U2FTZElSN1dJSGUxMzVrMFI0QkVzbm9QU3hqUGYzOVZKZUdLQVZOc1FaSFUtTE1BbEhBSnJfU3lrRGRqQ2J2YVNHZUpBSDZJSHJ0N2RXR2MxaG1zM3VTTTNVS2M0OXFVd0FtQ3dLWFdZYklnd3hQNE9OZTBMdzZldzBoNWhjTE9zSER3TVFfQ2s2NmZHdDVGXzJwS1NzRHhTT0NqbGNLZ29rSnJyZnRYRWNSUWhYb0tSUnhIZVhoZUVzTWNyaGFsc3pXWlp1dXdwRkk5OVpRbzQzSHBXemxsc2p6VmtRSmprWG1EVjFaXzFfTzNzeFBDbnllSVE?oc=5"
-   },
-   {
-    "kind": "noticia",
     "title": "El Hospital público de La Princesa reúne a residentes de toda la Comunidad de Madrid en su primer Concurso de Casos Clínicos",
     "source": "Comunidad de Madrid |",
     "date": "2026-12-23T17:13:20.000Z",
@@ -480,6 +473,13 @@
     "source": "El Iceberg de Madrid",
     "date": "2026-12-23T16:29:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0FrRVRhLUxqcHpZdVdCZ3NMb1lwV1djYUtIeHFyMERoNGk4RzZiUHp0TWlFejl5TEdET0xoamlpU1M1c2VLcVVfZHJjbmltd3UwTnRiOGNsTW9Hbi1CUDlqS09BMmhHN0REYTVQa0R0SHVtOEpqSl85VmZmdFR0SUZ5cFVqMWVkeVp3Zw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital público Clínico San Carlos impulsa una consulta de prehabilitación nutricional para mejorar el estado de los pacientes quirúrgicos",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-23T16:03:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa2dDRjNDeGJON2NGeTM1dm1xUnBjM2hZVXF3SXFGOVQzTkFzT3hNSzh3N1BEbVFjQWNIeFNsSEJySVVMTEg5dnUtYm8xVnBGamx4WjlnVHpUeFRkVUJtaWFSU2gtbG1pU3Vna0NiQmVOX21VZ0lxQVhMT2NfUmVMZDRZZ2NQSDJoX0FPeUNkc3hCOGoxa2U1M29PVVRXTkhGTGJZV0psSW41dGo0cEZIaDdYc1dYYmVZcW5VemtUemR0NW9iQ2tGcnpkRkFNc1RGSXJBbjlYcFRYamt5bjZ3c2xtRnFJRDUyZm1XTXdySQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -2973,7 +2973,7 @@
    {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "cnic.es",
+    "source": "https://www.cnic.es/",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -3443,7 +3443,7 @@
    {
     "kind": "innovacion",
     "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
-    "source": "Noticias del Corredor del Henares",
+    "source": "MiraCorredor",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
    }
