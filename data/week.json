@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:29:28.191Z",
+ "generated": "2026-12-24T23:18:06.794Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -461,6 +461,13 @@
   ],
   "clinico": [
    {
+    "kind": "innovacion",
+    "title": "Inteligencia artificial en enfermedades reumáticas",
+    "source": "Univadis",
+    "date": "2026-12-24T12:33:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcF9OVkliXzJ1eUNmdHIxNmZHaXJjckk4RUN3b042bEJvZGxSRFFIUDZtV21NOVA4U1VxVGZjV2M5bGVwUzZ3TmNqY3ZYRkhxU2pVNlRnWXNzeFJZNjNvQ0ktUDhOTDdBUkNUQWROODZ4eWdlMzVoTjhHSkphR0lnX0xHUy1oMmlqMmpzQzExbTBiRkpYVFMtMXBFMnNRb1k3bU1ia3RHaXJVN00?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El Hospital Clínico San Carlos impulsa una consulta de prehabilitación nutricional para pacientes quirúrgicos",
     "source": "La Voz de Madrid",
@@ -564,13 +571,6 @@
     "source": "Clin Chim Acta",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1016/j.cca.2026.123038"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Assessing treatment response to benralizumab with quantitative scales. The \"FEOS rate\". A multicentre study in Madrid, Spain.",
-    "source": "Pulmonology",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1080/25310429.2026.2765587"
    }
   ],
   "fjd": [
@@ -1982,8 +1982,8 @@
     "kind": "noticia",
     "title": "El Grupo Menarini nombra a Juan Carlos Saorín Lozano nuevo Director de Acceso en España",
     "source": "PMFarma",
-    "date": "2026-12-22T03:05:34.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ2JVRTJXWnYyWS0xQlJMaG9DU0VQZG0ydGk3aEhFOFN6cmdkYWhuVmwwUG9hTDl6Nmd5MDBQTTU5Tktibm1ndVJKeEVIUmxXTTNMQm1tQmdXRUZJdUozLVJlT2hQSEFTOGhxRjNfY3BBX3ktZnVoeHZmU0VHXzA2ZnhienRaVjl4THZVdkRHZWxmblM1UlV0Z0cxMFpSY1YySkhzOHI4TEZlUlhyRjU1TzB4am9Wd0d2QlBKd0ZlajBJWGN2djZyYTNsdw?oc=5"
+    "date": "2026-12-21T23:04:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ01INHhiOFBxS3NXajEySjFyanc2ZFZOemFQRnRLU01pcGdpTmlRVUlQZlh3eGpBQjJoQlF2T05iNWtWM3FrQ3cycjNha1ZSWWxyRGQtUWRTWUpIZHhwWC02Z0tCbWdCdVZkVnBLREt2QjMxZG1wS3Q2SHduTHNsLU9KSEE5YWwxdkRQTTlOYXBKeEJJTEV4ZldVSk9fcEhGaTZzMVZGT2NqekNuUjNGam5vNkw1X2VITUFGX2gyTmhvWld6SzZWakNB?oc=5"
    },
    {
     "kind": "noticia",
@@ -4470,8 +4470,8 @@
     "kind": "noticia",
     "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
     "source": "Universidad de Alcalá (UAH)",
-    "date": "2026-12-17T12:30:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOFpQUERkVUZxNjZfem1aampfcWhHdExDSmxXUFhJcnRtQ0pxVG9EbGdINXlPVzBWTlNXbE1PV09hQ2N6ZzZtMHFqaEJjUkcySi1BUWhQUGx3UVl0LVNkVjJyRW1YNUt2aFlBQWxMZ0dVX0hRNHViSk5DSWdlLTk3S3E2M3Zmb25qR0R4dGtwYkxURGhkazdoR1pMbGJPWV9LWWE1R0JCUzRVejVjTmNUQ3h0YmNsQ01iNmhOTUNIR3d1dkNHNWNwaTdKZWFmTFEtd0hTMVI1T1d5RUdhbmNIQlRERVhsSzhGUWNoSVpDNUVMUHlUUUJydXlBdDJHUUVIY1lPbkwzdk4?oc=5"
+    "date": "2026-12-17T12:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZ2tSdG04ck9iY2VoSTZNRkhocUt6dDNKa3pVeGpXeHl3aEdFTnh5a1N1VGU4UTZORHFVbVpmNEdQZkRZeHA0d1dQaDZPZUREYmFYcW8yUzNNVlBjRzdmaHRQVENNdDNSZWxUQ0QySm1JWjVOdUhYbWJZTlpZcWxQdWlzcm12alc0Z001VnRNRnNNZDJpMG5xcHlzc3VXSlk4aDZ1OU9ickExNU1oQ2pGLVdsc0xxOEhtNlVMSjlDcks5clg2X3dEc0wtUTVjbjJiZnRINjF3UXVwOF8zSmp2bmFCUFM1WU00a045Ql9OMzRSeFlLdFFMS3YzSVU3b00xb1pzMHBkODExQnZfSUE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -5211,6 +5211,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Castilla y León busca convertir el Centro de Recuperación de Personas con Discapacidad Física de Salamanca en \"referente autonómico\"",
+   "source": "ConSalud",
+   "date": "2026-12-24T10:25:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWE5HNkZQMTZrV2NkN1Z2Nm10dkx6RENtY3hzZ1A1X1FoTzBTNmNIV3d4MXdmalJaTklYbkJVbFRlQ2plY2VJWTQwaEc5QVptRzJWeUZ3cFhsVmg3aER4azF5d1FXMEdzSDNqcEZUVFY1NC1fT3ZkeGx0bzJzSGoxOERqNWlOWnRtSm9Rem9Sdmx1MXdVa3Vnblk1dVRRZEF5OFJtRFJwYmFCU3BwczV6VERiTE1vaU1IbW1JNWlFR3hqNEJBeTRnT25tUnF5NUdlOHBoNThMcjJpRVRUcmNRbGdsRi12Vzg3ellpakEyRXJHZFFrOVJZSjNJZ2tweFpISk83dFRuTF9odlZmT1VHT3Yza1c?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Extremadura eleva un 4,8% su presupuesto sanitario hasta alcanzar los 3.544 millones de euros en 2027",
    "source": "ConSalud",
    "date": "2026-12-24T10:20:37.000Z",
@@ -5223,14 +5231,6 @@
    "source": "ConSalud",
    "date": "2026-12-24T09:19:21.000Z",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmZMN3NkeENQM1NrbG5TU1RvUm95VU50X1FnZEJrbnlVclZLUExrR01IWnhwa09KZjNITWwtUkYzRXBTR1BNZ18wVXo4aGMxNHA2OG5SbUhkcEFTRUYxdnB3ZUkwT0hrbk4yVEs3T1N1Wmo2elNVdjNUdlhPanhOdWxqMjVfbFRDM0VCTVBoLVlBS1pQSFczUHB5eTZDZGZWWGtNVGJlUnVNWGxidmktWUc0UzRUNmhZS05GX0QwLTAzYTlJWGdZamtCeWttOTk4RTdHRktmZ1h1Wm5SekFnTUthdw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Mara Dierssen, neurobióloga, nueva directora científica del Instituto de Investigación Valdecilla",
-   "source": "ConSalud",
-   "date": "2026-12-24T09:11:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSHZaVzY4UkxjN19BQTBRRW9vbkhMWF96WjdkMXlPN1ZuMEVLY19oRXM1VTdQbmNCS1dnYTJhRVJYa1NlMzBDeVlNbWlxUC1RQjRkemJuQmFxQUVSdjZrOWNxeV9wd3Y4eGIzY3ZMOUNaWGMxWEpzUktjM3VPcVFHRmxoazZkak1kSWRpQ3d4cnZhN0kzZ1FBZ2x5NzFKXzFXSFUtTjlGUGV5S1htVW5BUFFSend5eEJnVk03czJZNXh0eVB4SjRtd29IZnVYYzViOTlSakxB?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -5282,11 +5282,11 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "innovacion",
-   "title": "\"La robótica puede convertirse en una herramienta complementaria de gran valor dentro de la atención temprana\"",
+   "kind": "noticia",
+   "title": "\"Aunque la situación es más alentadora que en los últimos años, sigue existiendo un déficit global en cuidado paliativos pediátricos\"",
    "source": "iSanidad",
    "date": "2026-12-23T17:17:28.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONXBmTGdkOVpEVXVBRFZkQ01zQ1RFdEdTY21KLXhmZnFFZjY2aXpTMHZEalhPcGxqQ2wwcGVScVRfekEzLWJyVDcxTVV0S0dlQmwtMGpXY2JsTmhYTXhSMVlHaXFsd2k2RzBCS3BuN25CbmVSVFBIM2JEcmRuTzNoWXJXeko1N3BxMjc4ZzROaHNRYmp3Yy1QWWtFMHBhcEdnbm4tODJvZkRrYmw5UGhFbHRYdkZQUUFPM282R3pWM0lkNjUybUtMbHozSnU1aUo3UE5r?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQjlHUlZyZjdXOWdyNGh2aDRjTks5dFB2WU9zMHFRZDFBamZsNFpLX2VIY2JXanU2MjZFZTVDa1ZZZlBqc2RUWnRjVE1hYVUwejNuUG9WQUVBcElQMGRZOW1DaHNoa2UyeE9CTkV2LUZNVk5tdHFrSVZFamg4YUZjaVZuUl83OGNmbjVVRGNZZzlJS0JuVFZabjdiTmZOSjdBbmxaSWMyRm9jOUVCLTNaZVhGX2s2cHFpRjU4YjFQVmdENjJMVVFjYW56cnRNeDlrclB3cGNqdTBaOGtBM1F4YVV2TFhiQ1VMVFcyVWhVTlo?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -5303,6 +5303,14 @@
    "source": "Gaceta Médica",
    "date": "2026-12-23T16:52:55.000Z",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZfUXFITUNVa2NyZ0ZHYmNTVm9KQTlhd0lodndkZGhSZUNmZk83UlV0Rzlzei14dDUzYzZGd3NGRmFOSzlWalFycUJHSlFubEZtaVpCZVdFREVzWkpWMkg1YWhEUV9YdXhrdl9IZW5YSnNJeGRsal9fWVdheTB6WG9LbUNhcUdjTTVRZ1FUSWJnWjhBMjlKNWpqbnNVNzU5VklTT0lFVXI1b05Ib0NSWQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Política Archives - Página 499 de 499",
+   "source": "Gaceta Médica",
+   "date": "2026-12-23T16:52:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPWkVBTE82UGlBd05kRWxQZW00bl8tbm9keERLelI1VGMwMTZEWGwzekxHZkFiV0FEUTZLWnI4YVdGZG95clYzcmt4TEFpZWhCcGQzVy0zMFh6VGplMXBoY1AzTjJxcGZPMWlvZzJqcExHNHdwMzAtd1JwUlM1N09weDBWbkpJLTJGbWNxc0FudGdITmdKVTZUMm9BX0JlRW1LQnlieENJd1VZYnBrZ1dIMVFKWWJKQldLUjMxX21DSmU1SXZvbTYySW11c3RLZnVUaWVKYk5hUVJMdjVNUFk1SmFZZG1HM1RlaFJpNFF6eTJITTljTENLU1RIWFU0Z0dTYlZpbDhEVldxN2ZDcFBZT1cyZWNFQUVVS2xV?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -5344,14 +5352,6 @@
    "date": "2026-12-23T13:18:21.000Z",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRHR5Y19PcXltNWY1WkZNMktydi15QjlnWFQzZUp6Wi1scUdxSTNKX0t3NG1LY1BvWU1kUDlhSkJFa2E3RmRXQXNJVXNhaU9MRjB3MkpXYkM2dG5DeU5DQ1ZQU1J6NHhrVXRuMTB5LW9hUEw4MVc5Zm9BNmw1Z3ZvYUR4SVBCOEZSck90NVYtZWdEZmhxbzNQcFdVLUdodENJYl9fdmVRdk5zOTVYNXR5eTRpd1RSdVhVb1VORFRUb0VRVHJkdGFOWk5HRC1uMk4yR1FIcFlHOFFYanRlcFFCQUQwSk1DVUZKa2lUMUZaUnZTcmhkVlE?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "CEIMI Archives",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T12:45:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aTU03T25aeWduUkpYTG1PTVM3VGVBT3ZNVmZDczRydWdKcEJqY1Q5dDRubDhHLWpldEFCS003S2h5eGhIZ2s1Snhzaw?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
