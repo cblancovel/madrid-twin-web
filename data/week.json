@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T05:22:53.344Z",
+ "generated": "2026-12-24T06:12:14.417Z",
  "since": "2026-12-17",
  "until": "2026-12-24",
  "sedes": {
@@ -2971,16 +2971,9 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHQzWm9Oc2RRNTJpcnRkQ1ZrTnhIT3hvc01NWjhhVkh0XzNVLUJkOElNWjhVMVlncTNEUmVVUFQ5blE3Y2d6bXZSMTItTE1ObmktbS1FOUkxTUZDZFViYXhiMzdLY2h0QUdvMzlLTmNhWWdnWGxrbkk5dkJmbEFuSXpvdGR6QVRjTFgzMjhnelBhUEY3RmZGSVBsR2pZSTdzWHlwaVEwWnYyV1hJSmxJMHlGZnh1eFE?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El CNIC y la Fundación AstraZeneca reúnen en Madrid a jóvenes científicos y líderes europeos para impulsar la estrategia cardiovascular “SAFE HEARTS PLAN”",
-    "source": "https://www.cnic.es/",
-    "date": "2026-06-11T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHdUN2ItT3RTZTAxNGtjN1o2QldwbUpPTWM3YWpOTnU1TkxqaTh3YzlNQ1hjdzdXSk1iV2RYb1VVbE9iZ2Q5dEUzOVE2T0ZnQVZlWGFhTFNOQy1IVDVpaHVFXzdZVDdiN2g4Z0hveUt2MTl5RFQ0UW1YQld0eXROM1h5NkNvem1RaUtjbWNrNmFEQzhvU2FhNmVBbjFXNjBkTzM1NUN2RWNxZFFRRk5NNEg1MDJVOWZSWXVkRDRvVWk?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "cnic.es",
+    "source": "https://www.cnic.es/",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -2990,6 +2983,13 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "CNIC en el Congreso Europeo de Cardiología",
+    "source": "www.cnic.es",
+    "date": "2026-05-25T13:31:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJLcGtRMXNOUDNhbHdPS0FKOXBvc1FfOE5ILXc5NzVET01BOV9LMjVpNDJ6d1BIbGJIb1VhdGlONHp5QURxNXhHRUhTNklYOU8zWjg1MlZmVUoxZVppeUl6WnhGaWVsSWRVMG90UXB4QW9pWDNPb1VkMk5aclBYS3hIeVRRTVNEbUdVXy1YbldPVWpSU19r?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4407,6 +4407,13 @@
   "elpais": [
    {
     "kind": "innovacion",
+    "title": "¿Qué pasa en las tripas de Anthropic? Una investigación confirma que sus agentes de IA mienten y ocultan trampas a los ingenieros",
+    "source": "EL PAÍS",
+    "date": "2026-12-24T05:55:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVFFKcko0VTRfc0F0RWVVcC1yOTBwVEhreWpaNFdYS3hGQXVEdXpqR082R0NaTElsRVZxUnVJT1JDYVJOWWduUk44bmk4Y0VEZ3R5OVUzemp0TDNJcVpmVDhSYkVJckk4VHBNTTY3akgyMXliSlZLRk4tbmZTZmgycWpYb0pucWk0Qk9LMUpWYWRpRnZ2ZWF2d0RjV0FzUlRoQWZ1YmlUZHpYVHliUFJ1OGV6cTZ6MGhnU2pvUXh6Z0U3QUEyVlZ3Y3VIMk1FeHAxY0Q2cUtfQ2FFdGh1NFVNQ1RpYkNZY1hwZjBGeHo1MjFzQnhoQlRncmhBQlZqQQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La Fiscalía de Ciudad de México abre una investigación de oficio tras las acusaciones contra Manelick de la Parra Vargas",
     "source": "EL PAÍS",
     "date": "2026-12-24T03:37:30.000Z",
@@ -4509,13 +4516,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-19T05:55:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0NqRk1YVkJpZlpwV0I3eE05TE1jSUE1ZHgycXc5bVBGZTFkV3hPUGU5SU5GMnQtcWMwTmdZQmhKelRzVThHVDBNbG1DQy1TNTluNjJNSG1RYkFONGRGaVFLcElDdW1fMi1xcFVEVkxaZENZcTdqZHgwUGpwb3lVNVVObUw2N1dKZEV4Q0EtaHNUNWxNWXNfWWpWTncxeGVQTTRiMWpHSGlnd2ljNEpCVzd1RFNxSVR1NWUxMTJvbzd3Q0w2TDg0Uk1yQTNkQ3ho?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Antonis Antoniou, epidemiólogo: “La pregunta fundamental es si la gente quiere conocer su riesgo de cáncer”",
-    "source": "EL PAÍS",
-    "date": "2026-12-19T04:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmVQcm9ubnZkbVFIMEMtWlZBZ1JzaTBtRVFDdXl1ODRyTkZidjNvSVJOS1F6YmJfc3d2aXFycDJ3LWRJQllVZUk0Y2s0X3RtYjhQZm9XZlJkZ0lCZ2cwX2d5b0l2RmZDWWtScktLSWNNcnA4S0NWOGJ0OWRHRllBdnItUjB3bnRnTjMzNHM0eEFJQUt6NWNKWjRtc0hFZnNyRUJxWE5RX093bjV5dXdkLXRSTjZqeFFieVFGQXNONGxYSGY0SDFIV1hJSGphc0VkMEY2RC0zb1FGX0lEVEZF0gHzAUFVX3lxTE5xZVFnRGJqTWtfM3VRU1NXbWloN09KXzlRNDZad2I4U25adW42ZExPOWJCVXgtbUl4ZDFzZk9LSVdiRTRaZ1pvWmF1Z3hfY1VEb25laGZJNy1HTEVMMHhIaUhRbS1RdmcwMXVWZEx2MnlVY3J0TnZaZ2llLVY5c0lxaVBpdXItdXdaSk5nenM1dC1NWlVUTFFjTlNtV3VGcUt6NEgwekhhQWx2YkFwbzd6WUJzNXZoQTJkTXZ1c1hDTU5RQlY4YlEtbExCQW16MzJaTWhYb3RiTjNqckZFSFozalByb1gxVU1Hd1pQRXp4Z0FFZw?oc=5"
    }
   ],
   "elmundo": [
@@ -5200,6 +5200,14 @@
   },
   {
    "kind": "noticia",
+   "title": "El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?",
+   "source": "ConSalud",
+   "date": "2026-12-23T09:45:54.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
    "source": "Gaceta Médica",
    "date": "2026-12-23T09:36:45.000Z",
@@ -5293,14 +5301,6 @@
    "date": "2026-12-22T11:03:38.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYThMemFlZHB6YTBOclpJT0NpQUZ4a2pId1lobm9nZmdfWkhiT3hWbHFjZDdHMWVzM0dsVGcycGFSR3VMS01POUJ3aWRjUTNfMGV1bGZoMEVlTjRuTmVSSHNtZmtIQ0E1RlVTUFJnczByWGI1TmFKb3lCN1YzbmtDUW9iZlk0UmU3Q0w3amhRaTRWWTQwcEtvRDVR?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Gorka De las Fuentes (Air Liquide Healthcare): \"La tecnología es una herramienta, pero detrás siempre hay sanitarios\"",
-   "source": "consalud.es",
-   "date": "2026-12-22T10:00:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWJoekExaDlFNm5MZ0Nya2k3TEo3dThaTTZOUGpER2x6NFhqSElKV1RhMzRlVTZrUWJ6ejBvUHNTZmVCaGFzMlptR042TmhFQnV0VlFndVNjMW1LS3RvUFlxMmZUUVk3UEFYTzZOTmhXRzJDd0dSRWZROWIwSUk2eTRGVmZRdVRfdTBNbzFtS2JsamQwdGJvb0RoRUl5OWw4S3ZYa0FzQ0J4MGxKVkRUcTZIa1dKS3FPUm5jZlF5UUZsMElscTMwMmFWcTV5eG5lZnYxaWlpZ2NjSHMxYkZRemZINzEzQ3lsdVAxSkU1WmE2dl9MdHc?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
