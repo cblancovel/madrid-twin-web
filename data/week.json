@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-25T13:08:38.184Z",
+ "generated": "2026-12-25T13:57:20.010Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "publicacion",
+    "title": "Diagnostic Value of Laryngeal Endoscopic Signs in Unilateral Vocal Fold Paresis.",
+    "source": "J Voice",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.1016/j.jvoice.2026.11.030"
+   },
    {
     "kind": "publicacion",
     "title": "The CANGUR Project: A Consensus Framework for Including Pediatric Cancer Susceptibility Genes in Routine Newborn Screening.",
@@ -108,13 +115,6 @@
     "source": "ClinicalTrials.gov · NCT05242484 · recruiting",
     "date": "2026-12-21",
     "url": "https://clinicaltrials.gov/study/NCT05242484"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Extracorporeal treatment in lithium poisoning: Why clinical outcomes matter beyond timing.",
-    "source": "Br J Clin Pharmacol",
-    "date": "2026-12-20",
-    "url": "https://doi.org/10.1002/bcp.70950"
    }
   ],
   "doce": [
@@ -154,13 +154,6 @@
     "url": "https://doi.org/10.1007/s00431-026-07749-x"
    },
    {
-    "kind": "publicacion",
-    "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
-    "source": "Ann Oncol",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.annonc.2026.12.006"
-   },
-   {
     "kind": "ensayo",
     "title": "Effect of Alcohol Sclerotherapy on Pelvic Pain and Quality of Life in Women With Ovarian Endometriosis",
     "source": "ClinicalTrials.gov · NCT06955221 · recruiting",
@@ -173,6 +166,13 @@
     "source": "ClinicalTrials.gov · NCT07789015 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT07789015"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
+    "source": "Ann Oncol",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.annonc.2026.12.006"
    },
    {
     "kind": "noticia",
@@ -224,14 +224,28 @@
     "url": "https://clinicaltrials.gov/study/NCT07851103"
    },
    {
-    "kind": "noticia",
-    "title": "Los jardines terapéuticos del Hospital 12 de Octubre, premiados por humanizar la arquitectura sanitaria",
-    "source": "Telemadrid",
-    "date": "2026-12-19T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRnJMbkZCZWtxVndLLVR1T093Zy1aVXNENVVia1FpX2l4RXJHeUF4dkU2d2paNDZqUi1lTUtmblBJQmFUOWdLVU5Nams1QWJIenoxVS1uLVllcm1oQWpNRnBTMHBvaXBaX2k4dUVGUzdMa3cxNmdjazJNc1AzRW1sUDE1VU50QmEyaTZBUXk1Qm4tbm5pc3ZEQWRhZUxnQUnSAaQBQVVfeXFMTUhHbHMxUW1wTzgtMkJYQ2E0LVJxUG4zSUZJQU1SMHoyQUxvRmVZR2trX29oYU9QSUpwRU9NQnpWOElmRld4ekFHeml3UkJUMUhTZDl3VnZUbzVlNER1TWdnUmU2blhCbHhDYXl2VEhPNjFNQ0tubmREY3JiakRjc243R0lWYlJrdWpTR3l3dlZFcF9xMlk3WmNGOG9Oam8tYWJYUzQ?oc=5"
+    "kind": "publicacion",
+    "title": "Outcomes of reduced-intensity conditioning allo-HSCT in AML patients: Real-world evidence from the PETHEMA registry.",
+    "source": "Leuk Res",
+    "date": "2026-12-20",
+    "url": "https://doi.org/10.1016/j.leukres.2026.108384"
    }
   ],
   "gmaranon": [
+   {
+    "kind": "publicacion",
+    "title": "Undifferentiated connective tissue disease versus systemic lupus erythematosus in pregnancy: a multicentre cohort study of maternal and fetal outcomes.",
+    "source": "RMD Open",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.1136/rmdopen-2026-007103"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Antimicrobial resistance in Bacteroides fragilis: International surveillance of invasive clinical isolates, 2024 (ReSuBacfrag 2024).",
+    "source": "Clin Microbiol Infect",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.1016/j.cmi.2026.12.006"
+   },
    {
     "kind": "noticia",
     "title": "Los bomberos de la Comunidad de Madrid sorprenden a los niños del Hospital público Gregorio Marañón con regalos y un descenso en rápel",
@@ -296,20 +310,6 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnVqQ2VnNzdPSlhwQ0hNc0g3MmVjMkVHaE9pc1lhOFNDRlUtMFFXeXdBX1JDRXVmdFRfd1U0X3c4XzJ4QXVnVnkxRURxRmZZOE1VcXdldENKRG9pTDdhRmpwRHBwWkZpSV92ZGtqUmE3OElmZmdCc3V2bnkxUW1ON04xdkdBRFdOUnBxdzVUOXJJSVVXU3RZ?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Net Fluid Balance and Major Adverse Kidney Events in Children and Young Adults Receiving Continuous Renal Replacement Therapy.",
-    "source": "Crit Care Explor",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1097/cce.0000000000001529"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.",
-    "source": "Ann Oncol",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.annonc.2026.12.010"
-   },
-   {
     "kind": "ensayo",
     "title": "VE303 for Prevention of Recurrent Clostridioides Difficile Infection",
     "source": "ClinicalTrials.gov · NCT06237452 · recruiting",
@@ -325,27 +325,34 @@
    },
    {
     "kind": "publicacion",
+    "title": "Net Fluid Balance and Major Adverse Kidney Events in Children and Young Adults Receiving Continuous Renal Replacement Therapy.",
+    "source": "Crit Care Explor",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1097/cce.0000000000001529"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.",
+    "source": "Ann Oncol",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.annonc.2026.12.010"
+   },
+   {
+    "kind": "publicacion",
     "title": "CYSTATIN IS SUPERIOR TO CREATININE FOR ASSESSING PROGNOSIS IN WOMEN WITH ALCOHOL-ASSOCIATED HEPATITIS.",
     "source": "Gastroenterology",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1053/j.gastro.2026.11.028"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Investigadores del Hospital Gregorio Marañón y la Universidad Complutense de Madrid demuestran en un estudio preclínico el efecto neuroprotector de un fármaco frente al glaucoma en ambos sexos",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-21T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSVhfOHBwb1ZZLUYxM21ieExhU0tLdlpwQndpZ3IzdG9ZV3hveUo2dzFWQnlVLWtNd0MzWC1uX1NWUXZDcmExUzB4bEhadFI2NU5xX29Fanh2b1RuTzNCSnFMZXFsNnctN0VUZDVHOVJ1eWpraV9qenFCSXNnaHNfbVlqalQxSEY2TVJHYWw5WFdMTEdKSVlaQmpZblhGQlBkSW9oUnJXQWhjSUhOQl9xb3Z1MThaZ0FXeXNaLWxaUzdkWlNvWF9lc3BDSldQRFRIQlE4V2ZvM0N1aG9Zem0ySFZWcFpzTk0?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Multimodal Diagnostic Agreement, Accuracy and Prognostic Implications of the International Classification of Bicuspid Aortic Valve.",
-    "source": "J Am Soc Echocardiogr",
-    "date": "2026-12-21",
-    "url": "https://doi.org/10.1016/j.echo.2026.12.011"
    }
   ],
   "rycajal": [
+   {
+    "kind": "publicacion",
+    "title": "SARS-CoV-2 community-acquired pneumonia and hospital outcomes: A multicenter study.",
+    "source": "Public Health",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.1016/j.puhe.2026.106602"
+   },
    {
     "kind": "innovacion",
     "title": "El Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal, premiado por el mejor artículo publicado en 2025 en la revista 'Cirugía Española'",
@@ -410,13 +417,6 @@
     "url": "https://doi.org/10.1016/j.jhepr.2026.102136"
    },
    {
-    "kind": "publicacion",
-    "title": "Reply: Does time-lapse imaging of embryos improve reproductive outcomes in IVF/ICSI? Individual participant data meta-analysis.",
-    "source": "Hum Reprod Update",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1093/humupd/dmag043"
-   },
-   {
     "kind": "ensayo",
     "title": "Effect of Alcohol Sclerotherapy on Pelvic Pain and Quality of Life in Women With Ovarian Endometriosis",
     "source": "ClinicalTrials.gov · NCT06955221 · recruiting",
@@ -429,6 +429,13 @@
     "source": "ClinicalTrials.gov · NCT04486378 · terminated",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT04486378"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Reply: Does time-lapse imaging of embryos improve reproductive outcomes in IVF/ICSI? Individual participant data meta-analysis.",
+    "source": "Hum Reprod Update",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1093/humupd/dmag043"
    },
    {
     "kind": "publicacion",
@@ -450,13 +457,6 @@
     "source": "Eur Urol",
     "date": "2026-12-21",
     "url": "https://doi.org/10.1016/j.eururo.2026.12.011"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Reassessing Molecular Group Dissemination Patterns and Survival in Pediatric Medulloblastoma.",
-    "source": "AJNR Am J Neuroradiol",
-    "date": "2026-12-21",
-    "url": "https://doi.org/10.3174/ajnr.a9761"
    }
   ],
   "clinico": [
@@ -631,13 +631,6 @@
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMXM2UkYzTWhOQ0RBaDdYa2JxSTA1WVo0UDRSaTVJSk9DZ0p0NTF0SHY2MzVOVGhpQnNfeURjUDFZejlxTTVDYXNpRkROeTdwRkpMRWJmbFh3VjItcnk5UzR3b3h5VWplSnA5aHM4bFZ3ZWFKT1pqalNudW9NSDIycVpCU1lCUWdESzNLZUtoVTR2VldGeWMtbUVUa0Znci1NV3dnalk2cTFqVEM3eEkwQ2xKd3lQMzN3TFNyeE02b1A5QzdoYUlDZ0xhUnVINU1SajAydVNzSzYwUWFQdk1heFlDS3VNTTZXQ1FDSXI2RTlFYms4dVYyMg?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "National survey on the use of SGLT2i in peritoneal dialysis patients.",
-    "source": "Nefrologia (Engl Ed)",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.nefroe.2026.501629"
-   },
-   {
     "kind": "ensayo",
     "title": "A Phase 1 Study of CTIM-76 in Patients With Recurring Ovarian Cancer and Other Advanced Solid Tumors",
     "source": "ClinicalTrials.gov · NCT06515613 · recruiting",
@@ -650,6 +643,13 @@
     "source": "ClinicalTrials.gov · NCT06619509 · active not recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT06619509"
+   },
+   {
+    "kind": "publicacion",
+    "title": "National survey on the use of SGLT2i in peritoneal dialysis patients.",
+    "source": "Nefrologia (Engl Ed)",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.nefroe.2026.501629"
    },
    {
     "kind": "publicacion",
@@ -780,6 +780,13 @@
     "url": "https://clinicaltrials.gov/study/NCT04728893"
    },
    {
+    "kind": "publicacion",
+    "title": "Outcomes of reduced-intensity conditioning allo-HSCT in AML patients: Real-world evidence from the PETHEMA registry.",
+    "source": "Leuk Res",
+    "date": "2026-12-20",
+    "url": "https://doi.org/10.1016/j.leukres.2026.108384"
+   },
+   {
     "kind": "noticia",
     "title": "El PSOE de Pozuelo lamenta el rechazo del PP a recuperar las urgencias de Emisora y abrir la finca El Maisán",
     "source": "InfoPozuelo.com",
@@ -792,13 +799,6 @@
     "source": "La Voz de Madrid",
     "date": "2026-12-18T12:20:25.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR1d4MVEwTW1YMTlhVE54M0FFcEdoUElmYVFMelhIa2hkc0NnQ05SVEloME1JMjRIQVR3b19aWjVUdTRwWF9rRTAydVhXNld4QkVPeFhhR2xUancxVGN3Nl9WWUJ0WURsUzN5cWhrdk9tTkR2QWl6LTg1US1uVG54eEU3R2JtUElaQV94YURQemlnNmRWR2JPRTJ6Mms2S1VWQXJiYWVYZVNSUS14TEdKdWRnT3c3bFFUMWp0Y25McmtNdGdqOGh2ZUtHMldBRTNWYzBDT29URExtbk0tQ0J6Qmpob0V0ektI?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Once profesionales del Hospital público Puerta de Hierro, entre los mejores médicos de España",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-18T12:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlc5Y0I3UDN4TzVsM290ZmwzamxnRmcyQktQcWRSRTVwX1lkVFNEaWI5dlpSRU0wRXhIYXU2ZmhUTDlGczljX01LV054eVVBNF9BbW9VR3k5X2ZvdDk0TWJ5eldMQzhicFVheml2MzByLXZ2TDVFUTF3R0NuM1VadEN2QXhJeDd4ajNMMEVkVDdaaWRQc0dPV1NaQWhkMUJBNHY0WXNRd3NnUXNrZWRvSkpDTkVPVENLX0dyVVdB?oc=5"
    }
   ],
   "princesa": [
@@ -1032,6 +1032,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "Outcomes of reduced-intensity conditioning allo-HSCT in AML patients: Real-world evidence from the PETHEMA registry.",
+    "source": "Leuk Res",
+    "date": "2026-12-20",
+    "url": "https://doi.org/10.1016/j.leukres.2026.108384"
+   },
+   {
+    "kind": "publicacion",
     "title": "[Translated article] Patient-reported experiences of heart failure patients regarding their pharmacotherapy following emergency department discharge: Red-IC-URG project.",
     "source": "Farm Hosp",
     "date": "2026-12-19",
@@ -1145,6 +1152,13 @@
     "source": "El Economista",
     "date": "2026-12-20T21:17:11.000Z",
     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNazRLTnlydjBXNEdGMDhTUzFVMUVWZDdGMUV0dnNEUFRucGFQYWhlM0pyaURDU1hZMng0SE9KNW1OeDd2Y3dEdFFBbkhubkkyVlF1a1RIUWRJOUZRbUR3QWllVXhwWHFrYnJNN1lrbnd3UFloYVdNTzNfRUdBSVFmMmx2NGtkd1phUHZHYVNudGRLYkJPb3BaSVBSZURva21IcENQOTBnWVY0dEhYS0hLeGhicUdmOXZ1WVVHYTJXZ2otVC1nMHhqUUt4UktMLU56b0RVZFQ2NzY2eU9FWFllRkpqblhuV2dVSGtyY1JzTW1wY3VLR1RrdTRxLURoMng30gHrAUFVX3lxTE1zdXFVNXhyYW1CTlplR0FoUHF0dDJmQVlZeE9lZU9aNUd4SWppWU9MSXdiOG9paFQ1aTJNUkJONWJ3RTFpSmdDQlYwd2VWdDFSWWxjWHVWa0F1WDRsekF0YkkzNDBpSFhDeDNHaEFVUWhFQ0dKMGllTldCNFNlOWNBbUg5TGZMZGkyWHRoTjFlVjJ1djJHNHpqdXFocWhRNFBZWkpRX0RYODBIeGRsN1NGV0gtODRqbkVJa1pjelNWMTlCWFB4ZW1YWDdsTFZmbnJ6c2tiRU45SnBseGp2dWVrMWh4d2NRMW9vMzg?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Outcomes of reduced-intensity conditioning allo-HSCT in AML patients: Real-world evidence from the PETHEMA registry.",
+    "source": "Leuk Res",
+    "date": "2026-12-20",
+    "url": "https://doi.org/10.1016/j.leukres.2026.108384"
    },
    {
     "kind": "noticia",
@@ -1999,6 +2013,13 @@
   ],
   "roche": [
    {
+    "kind": "publicacion",
+    "title": "Tumor and peripheral immune modulation by FAP-IL2v (simlukafusp alfa) in advanced solid tumors: pharmacodynamic and biomarker analyses from a first-in-human phase I study.",
+    "source": "J Immunother Cancer",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.1136/jitc-2026-016027"
+   },
+   {
     "kind": "innovacion",
     "title": "\"La esclerosis múltiple exige ir más allá de financiar medicamentos, hay que transformar el abordaje\"",
     "source": "Redacción Médica",
@@ -2303,6 +2324,13 @@
   ],
   "sanofi": [
    {
+    "kind": "publicacion",
+    "title": "Cost-Effectiveness Analysis of Influenza Vaccination With a High-Dose Vaccine Versus an Adjuvanted Quadrivalent Vaccine in Older Adults in Spain.",
+    "source": "Value Health Reg Issues",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.1016/j.vhri.2026.102174"
+   },
+   {
     "kind": "innovacion",
     "title": "Los primeros datos del 'Gripometro' sitúan la vacunación frente a la gripe lejos del objetivo OMS",
     "source": "Diariofarma",
@@ -2383,6 +2411,20 @@
   "gehc": [],
   "abbott": [],
   "isciii": [
+   {
+    "kind": "publicacion",
+    "title": "Vancomycin vs teicoplanin for treating methicillin-resistant Staphylococcus aureus bloodstream infections. Another domain for a dominant bacteria?",
+    "source": "Clin Microbiol Infect",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.1016/j.cmi.2026.12.020"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Longitudinal Host Immune Transcriptomic Responses during Tuberculosis Treatment in a Randomized Clinical Trial.",
+    "source": "J Infect",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.1016/j.jinf.2026.106918"
+   },
    {
     "kind": "innovacion",
     "title": "La sanidad pública asturiana recibe más de 2,1 millones del Instituto de Salud Carlos III para 11 proyectos de investigación",
@@ -2480,20 +2522,6 @@
     "source": "J Hepatol",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1016/j.jhep.2026.11.005"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Assessment of Glycemic Properties of Asian Indian Starchy Foods with the Addition of Roasted Peanuts: A Randomized Crossover Study.",
-    "source": "Am J Clin Nutr",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.ajcnut.2026.101681"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Instituto de Salud Carlos III concede 2,1 millones de euros a ISPA-FINBA para investigación",
-    "source": "El diario de Asturias",
-    "date": "2026-12-21T16:37:18.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUDROcWN0YWhGVktHbFZUd3o1amNYQUFCTDVpR1BaYmFzQndnSnljSkhPRDBzemFIa2FmUXhfMG5NNnBXNmo5TGRhVURtRi1EamItbUJINUpEazBkQmNxX09XSnBtSDh5bEctTE9mZG5EMVBjckdWOWtLQTZsRXBZTWNtdDIzN3k4QjVyVmNRV2xfcnZGeXE2T3FfWHoxeEZaRHlHS3FDVTVpd3lFeUdHY1pyRUVuUzFoV0pMLWVoa2RUOExMV2FpWHlGR0lnUms?oc=5"
    }
   ],
   "cnio": [
@@ -3083,10 +3111,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
-    "source": "Gaceta Médica",
-    "date": "2024-02-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
    }
   ],
   "aemps": [
@@ -3755,6 +3783,13 @@
    }
   ],
   "urjc": [
+   {
+    "kind": "publicacion",
+    "title": "Zn-MOF-Mediated Delivery of Eugenol for the Biocontrol of Tomato Vascular Wilt.",
+    "source": "ACS Appl Mater Interfaces",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.1021/acsami.6c21365"
+   },
    {
     "kind": "publicacion",
     "title": "Cost-Effectiveness Analysis of Influenza Vaccination With a High-Dose Vaccine Versus an Adjuvanted Quadrivalent Vaccine in Older Adults in Spain.",
@@ -4805,6 +4840,14 @@
    "outlet": "Gaceta Médica"
   },
   {
+   "kind": "noticia",
+   "title": "Política",
+   "source": "Gaceta Médica",
+   "date": "2026-12-23T16:52:55.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGVW5yQzE5TGFVZmJPUTZvY0c0SHp3OENXSWl3NUVEQVZEd0didURxUktXb052NHNWcUo3eVFUX2t3SFZEb2d4UVR1am9idGNoTVhBdXl2c3ZjUmozYmUyYw?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "Investigación",
    "source": "Gaceta Médica",
@@ -4842,14 +4885,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-23T14:56:29.000Z",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13WWRLM1k5MkFzaFpJTExTOHFtcTFJTVhRX0MxbHRzMTRwaTQxUFpKVWxZRXFqZDU0OEpseTdtQTdPNWFYNHRaYWJVUm5TRDBfaTluX2FkeVU1WUJlclQteEZnekNrczQ?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Esta es la representación de la sanidad en las Mesas del Congreso y el Senado",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T14:31:36.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSEtqWTFSbW5pb0RJXzgyX0lfY2FtekU0bkoxUFotQnh4dVNOWS1EWjFqamxBbXhpRnZCNGttS3kzMXdydFdTZE1YYVlvM0hyUzlMTVRRSTR1aE9PMVZWd29ZYmJwVF9KRlZLTFlzaklkOGltOENrXzN3TnRXOWdJNTQ2MXcwdw?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
