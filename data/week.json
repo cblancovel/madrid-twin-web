@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:05:04.882Z",
+ "generated": "2026-12-25T09:53:46.080Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
@@ -3620,10 +3620,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Madrid instalará su primer computador cuántico en la Universidad Politécnica a finales de noviembre para universidades, hospitales y empresas",
-    "source": "El Diario de Madrid",
-    "date": "2026-10-05T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUlVNV9pVUR1U3l3T3BSVFhQb2JtOHQwMDNjMnNRY2pUZVR4dy1udDFScUZBZGQtOTVoanU3dlNLLTJvamhvcFJKZ05SblZlZVBtV0NBMFJBRGx4a3BndEtVajhXeDNISU1qYWNJMGNBMG9wQV9hOFFTY0VEUllTbFo4UGNISHR4OXJ3SzJmM1lTNkxBdnRBc2gzU2d6ZHNkcFl2MUhqU1V0OHdDV3paQ2tYQlEzeTNjLUIwcFA0WWRORDFwdEtqMVdvb0FqX0c0WVR4NENheVLSAd4BQVVfeXFMTW1YSmNUV2lVMjkxZ25nbER6U2REdnFHMWhKTk9fLW9RZXJLUGFpT3NCUHB3d3NvT1VRcDl6cHJmTVU4REhyaFFEMEY2Uk9fc3pxWGJLRmJQem1xVWJqZ1FDUS1LUmRLZ0dlaUdFam5GLWh5dW9QeDh1QXN1b1RKWWdVYzZhRnlCeEtfWWZXS2M0ams1aG90VEtBWXd6bUtDaXB0Y21HalZpbFk1dFdfcnVHN1NyU0lKSWE1QXpEdmRyeDFjb1otcXI3TzVTTS1lMXpEM241dnZIRTdlQnB3?oc=5"
+    "title": "La Universidad Politécnica albergará el primer ordenador cuántico de Madrid",
+    "source": "Telemadrid",
+    "date": "2026-10-23T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVXpwX3hKU1p2eXF0YlBoWC0zYlJvVnhJLWpwcnM5enhnZktyU3d6VnA5VWNJelJ6RGgyYUg0WEJvSHdmZFlQVk8wZzBkZGV1QlNWQ1VKckp1Q1BKMEJOTHBkcTRGZENwNDl6SjNnemxGOFVYUTRZSGtGMGxxcGhwd1JkUTB1aHZuWVpQdHNuVk0za1poU1pFb05sTl9aQTF1RXNZcllNN05WZzdIZmtZVmJMUWJ6SFZ6WWVfVFo1VE9lc2RhdFBhLXBXM3FFRWRJTkdpLXpsYWdEc0xuRkNFS01PWmN6Z9IB6wFBVV95cUxNOW52QnhoM1RpSDhvSnhlcHVpZ29lSGtwZl96VGt2OVo0LWdMclNRR042NlNCaWw5WFVFVHJjeXN0R0pqRGtKNWFJaTk5NGxpZXJhX0lNcnVYZ2RDMUxib0oxcUJhckdUNF91MFpkNHFfYmVwOGpOaFUtQkhDbW5lM0pZZW5qZkZ2TU9DekwyN09tMFZjWmFjNnRWSERQbjFJNHlvUW5mT0dSWjNJY3dFbkNSVEdfckZEUzRLTUljcS0tTFEya1kwUVlWbzkzQV8xdVd5SXNYMkdGZHA3bTI2RnN4OGc3dEVKeVpv?oc=5"
    }
   ],
   "uc3m": [
@@ -4593,6 +4593,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Generar corazones en animales: un nuevo paso para combatir la escasez de órganos para trasplante",
+   "source": "ConSalud",
+   "date": "2026-12-25T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWC1rWjBiNnpXYTJrT1ZWWjFYVEotZklMLUVtWDhuQ3ppVElCM2pIbjhmSGlUWW5NZnRTSEFSM05rUEJtZms1dk52NHRacDJWcTlUdHF2RWhLWkRFMzZsQ3NxNG54YlhDWXFqbEY3US1ncmRjTmpEcHhmblZYa2NBUE5RbFF5V1dEbjVyU0kySzVGY0NubGVnOGg1Q3JQMlZ5Wi1jUUphS1VwYjBKWHJERnJyQm1tTDJKYVA3STExNm5fQWdKWDBUMDNlYUxoSk9oWmo0dlV4ZjJRcndkSWdWRGRrelEzdWc?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Felipe VI pone en valor el trabajo de los sanitarios ante las crisis de 2026: \"Hemos comprobado de nuevo su entrega\"",
    "source": "Redacción Médica",
    "date": "2026-12-24T20:10:58.000Z",
@@ -4654,14 +4662,6 @@
    "date": "2026-12-24T11:17:48.000Z",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOHVjb1BMOEhIZXlCa0YxdGlHM0VXanZQSnBPZ0JZTkRKaDU1b25MWXo1YXdaTk1XSHVPRHh4UEY5T29zOTVLNWoySEVwOUFNdWtZcVUyMEtkWXNiZGNiMWxqUjZTTHpPRWNLdWhRb0JIc0VFRGYtUWdwVFVRUzdXTlFYNzROeUcyS3p4Nmh1Smo1bE1nOUVhaW5pVmozU3c0ZDU0VlE1bXNZZ0U5Q3I4dVlSTGk4TTQwTDZDeDBWRXQ4MGpKZHd0RHpOTjkxZ2RZODUwZDk2aV85UVd5US1WVXEyMnVCUDJCaV9QNUo3QdIB9AFBVV95cUxQWUpfOE8tX3lRVHlURWhiWlhQdF9faG92RVYycDhHSnBXTklpTlZHTDdXbEJCSFRUa0lmZGdZaThudndoaU1kNzFKOWtnYTN5OFFzV0pERlZqOWF1SmczVkVBb3RGZ3ZYcFBucmxfUHBwVjB4eW01TS1xd3dyM1l0TEJ3c2JGZ0lzeGo4UUo3ZnBSMmtaeFpOZ2NyZ19OdGhUNVY1TmhFU1JwQ1d1VFdfMVktWVJLTms3RW8zZGg0MUF1UXc2TFQtcERGLWltWko1YzRCZk9SZHVMWlFtdDhnRUxMX2ZZRHlPVV9WLWZaSU9fLXhz?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Castilla y León busca convertir el Centro de Recuperación de Personas con Discapacidad Física de Salamanca en \"referente autonómico\"",
-   "source": "ConSalud",
-   "date": "2026-12-24T10:25:18.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWE5HNkZQMTZrV2NkN1Z2Nm10dkx6RENtY3hzZ1A1X1FoTzBTNmNIV3d4MXdmalJaTklYbkJVbFRlQ2plY2VJWTQwaEc5QVptRzJWeUZ3cFhsVmg3aER4azF5d1FXMEdzSDNqcEZUVFY1NC1fT3ZkeGx0bzJzSGoxOERqNWlOWnRtSm9Rem9Sdmx1MXdVa3Vnblk1dVRRZEF5OFJtRFJwYmFCU3BwczV6VERiTE1vaU1IbW1JNWlFR3hqNEJBeTRnT25tUnF5NUdlOHBoNThMcjJpRVRUcmNRbGdsRi12Vzg3ellpakEyRXJHZFFrOVJZSjNJZ2tweFpISk83dFRuTF9odlZmT1VHT3Yza1c?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4809,6 +4809,14 @@
   },
   {
    "kind": "noticia",
+   "title": "CEIMI Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-23T12:45:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aTU03T25aeWduUkpYTG1PTVM3VGVBT3ZNVmZDczRydWdKcEJqY1Q5dDRubDhHLWpldEFCS003S2h5eGhIZ2s1Snhzaw?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "La gripe gana terreno en Madrid: los casos se disparan en una semana",
    "source": "Gaceta Médica",
    "date": "2026-12-23T11:50:10.000Z",
@@ -4822,14 +4830,6 @@
    "date": "2026-12-23T11:19:16.000Z",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM05pSnVINHBPQ0t1dzdBdWVnYjZyXzVMUDJreXEzY0JoV3M0U2NUZjFZd0w5VWE0U3Z5blFHRUZoS0k3LXk1dGZadnhrdi15OGU2U3RxaUhHOG44bC00MTB4YjFGbFRDZ2U0WVJSdWRadjRtS25kbk9hQTloZlk4LXlpVnZib0NTZjJ1d2xsNkI2cWNrYjFrMUhKY3JsVUpQUm52ZkF5OGE?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Pedro J. Tárraga, nuevo académico de número de la Academia Médico-Quirúrgica Española por Medicina de Familia",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T11:08:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcUtycUpIWF9HUXhoTFZBRlBXRlhBN1JOZzlLUzlWYWJRcGlxNFowX2JLWTloZGVqR1NvYWFuWnFNNFJGUlRzYTVpSWE2cHFRWTU4eVFjRkx3a29sZDRWVFAwclUzM1J0SW9DUkY1aFlhRHQ2V012TGFFSEFwUVBzTVdkTmZrbjJ6aUc2NUZpalJsUlBCZTFKMWFNZjRCQQ?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
