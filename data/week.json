@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:57:20.010Z",
+ "generated": "2026-12-25T14:46:07.373Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
@@ -61,6 +61,13 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEZVU255NEdTRVczdVN3ZVJUQTc4dUtsbG1Ya0kwcHBZOFZlSi11VnE3ZXhKQ2RjcDhCaWFReWpDYnE2ZkZ1UzNyM0pucnFndl9TNlhSMExMUHpjazV3NzJiRTBlUTc1eWZnVWdheVByWWVxTVJDWUczbXIyZWVJTlVRSXRZLVRjdnYzMUxyd01ndGhwTzNMNFJFZ0lHY1BLNmfSAacBQVVfeXFMUGFkeGRlRkZOU1FFVzY5TUNnU0g4eUlKVHJhc2ZQczZNUXhFX2tlS3h6ZVFmWU85MVdUelN4anVKdklFN0VidWlCZVhPZ2JUdFVCTXBDM2xnNDM4Zk0xMnBGVnRNMFpjeWxGQ3NKZ0JlQ2NwMXpEbXByV3p5WUdJbnVQU3hVX1BuVkMzbjVDM2kwNEZzYVRJajhsVlpxTExqZ1plWUxDTlU?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Julieta, la bebé trasplantada con los pulmones más pequeños del mundo, sale del hospital",
+    "source": "Heraldo de Aragón",
+    "date": "2026-12-22T20:27:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdU9nYWpwblF6ZjBzT0kzQ1hWbXRScVotaHF0ZThDLU51WkRsQVIzakN1a3Z4WXp4X3hwUWV6dG1wWVV1d3A5bXpSR21tZDRRU2Iza3J3a01YcnpudFBXS2l2cHVyWmRhbE56ZmxhOXRpeElqWUREWmpUd3RqeWl2NFVoRXFIYkY4Y1B5SU1RQ3A2NkR5aDAxLTRRQW5HWnh0REhHOHRhN3BSU1p0Z3NraUZNeXNtR055WG5KZVYzQ192RHlNd3BaQk5JbVdGbkRaRWNUa052b9IB3AFBVV95cUxOYXdpa3RTRG5WZjFCMnIteVdkZ1NuRTIzTGZWV0RWX1NOOXgtQ2ZEODA4eV9NUThiczJQYzRlakg0TkVEX0hPZXJQRGlCNVRwRjlxNHU4R3Z3OGlNY3RRbVlabG9PNmVrMHpRRFdxOTVKUERWZnY0S2JWbWxpZTBYdmhZWWhoNThBVnFQNDVwVXp0QXlHanpsdDVsQ3YyLWRNSkUwbTFjTHpkLW80WDB2dUwyVGwxVlNIN3FPRU9tV2FoaWdpdjFiTUxiZ0U2TjJVS2NkeERmZTg2RjNC?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer",
     "source": "ClinicalTrials.gov · NCT04486378 · terminated",
@@ -108,13 +115,6 @@
     "source": "ClinicalTrials.gov · NCT04988295 · active not recruiting",
     "date": "2026-12-21",
     "url": "https://clinicaltrials.gov/study/NCT04988295"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis",
-    "source": "ClinicalTrials.gov · NCT05242484 · recruiting",
-    "date": "2026-12-21",
-    "url": "https://clinicaltrials.gov/study/NCT05242484"
    }
   ],
   "doce": [
@@ -3876,10 +3876,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra pionera en Cirugía Robótica",
-    "source": "El Independiente",
+    "title": "Campus Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra de Cirugía Robótica para fomentar la investigación, docencia y divulgación en este ámbito",
+    "source": "Quirónsalud",
     "date": "2026-05-14T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0VvTkJucmlYWjFDelFqLTJ4Zk10VG1maGFkbG1VbXExXzNHZ3RrcUVQMXVHQnlXeFFpb2tzY0hhOTBxTXRSeV9NOF9UVlJGRF9PTEtOYVlnQndhX0owcGJSVmxkUGsxYmZIZDBiM01CRFJYSHB0dEhrZEozblhzREZqZGtTWkd5aHJEMHoxeE9PQzRXRXlTLWlRNkVJS2NGNXJKRHp1NkZaQW5iSnFwRm5Db2J5X2szWGlHNUNfUWlydW5RcWx6NUkwZ01jOWVwenFpeDJEMlPSAd4BQVVfeXFMUDVUQ0pKVXdsY1QxZTQ0c3M5eUU2NlNwWUkwaEtlSnlLeXVLR1phUUd2M0V3RjJKREg5VTRKSGZNRDZ1bDR4dEgzYXd1cDU0RTAxSmNkblgzdzg0QWRKSWFQNFYxU1llWmFLazl6c1VXcFYzOEFkdGMwMGJGWFFaWXlBT0MtdDQ2MU1IQlhNaHRUeTEyQXpmZjNnSEtFc1htRV9zYlp1UTlCbUJaWmpSQ3FZR2YwVXF2Y3I2VUxHVm83QWg1LUhNZThOZ1VyXzhVQ1h6aGxxOVl1UEdOam1n?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEJkQVRUb0U4Q3cyTWtldWNaSjNVVk15T3JDaHMxOGxaMDZFbXRmT2VhaWNNbHg4VDg2ZTlSUTNWZmtRZXpfSUppSTVpaHpMU2F5c0pBazRTUmZkRzM3OVltYmE0UTZyMXFIMU9NWHViVU9ZamhGaHVBUVZtd0padXNhRldhNkF2WDRjMm5oRmtiNl9YU2FIRkdYaFhId2hkd055LWZBYzNFaUY0R21HUGpNbkY?oc=5"
    }
   ],
   "uah": [
@@ -4113,6 +4113,13 @@
   "elmundo": [
    {
     "kind": "innovacion",
+    "title": "La IA sabe medicina, pero no sabe decir que no: los principales 'chatbots' acaban dando la razón al paciente aunque ponga en riesgo su salud",
+    "source": "El Mundo",
+    "date": "2026-12-25T13:06:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vT2doMmFla1RNODdEa1VHTU5kcWhxRS1UcWRfZFhmS1ZHa0dUZnNQUE1yQUxCQlRLalVqQkdjamtnUEladzgtTEhhRkdvamJtRE10U1lzYUJDRVZ2VjJDaWpUaU5uZkRxNjBhQVNlazlLOTZJWjNGddIBeEFVX3lxTE8wVHFidWlBYUxTWGZnUjZXUW5PTGdvX2pTUmx0MFNlQmNobEswZnhnOUV2NlZ2aExyV3ZueV9mcDRFZFhVSkVyT0dNaExvX3JyTWo2amp2WmJCZlpyNXB3UkpnRUlfYklTR0tRT0d4NDd6dlNSbEd0cA?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Los chatbots de IA dejan de dar consejos médicos seguros en situaciones graves cuando los pacientes los rebaten",
     "source": "El Mundo",
     "date": "2026-12-24T19:15:33.000Z",
@@ -4215,13 +4222,6 @@
     "source": "El Mundo",
     "date": "2026-12-22T16:02:26.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1US0Zyb2xoVEI2UFl0b0F4b3kxTDloQndhbGtVYVFDQmEweDRWY1dNNkk1Q3h6OXdMQTY1anRWdWlnbnAzX2sxelJTWlIyX3Y4WXJhbnlhbk1yMkR4TG9DZnQ0Zk5PRHpnRGpwU0haOVc4d3FDRmRaSNIBeEFVX3lxTFBTNVdseUs3UW9KLUtwYWhMM2RIV3F4MVBWT3pfTTREUklJRXpvSW9xaGJackJmVElpUzVzczg0R0hGMG96VEVGZ0UtUFBKR1k2R1B0TTdvV211c2NGQV9jTXV4aHVOdUZCaER5MzF0a2VZeFZSNFBhTw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La lucha de un vecino de Lepe contra la Junta de Andalucía para evitar que sacrifiquen a dos vacas que tiene como mascotas: un perito certificará la salud de los animales",
-    "source": "El Mundo",
-    "date": "2026-12-22T09:58:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5N3ZydWU4RlB1ck9EMTgwMkZBUjdSa2Noam1XSGtESm9rT05Qa2s4dV95RjhHMDVzZXB2SzQ2SHB5dHFMUmFCdU1VMnZoQTVTR3JzQTJXSjZoSEl0QTZiNFNqSXFBOEJyVUxZMkxLS01XajlkWXZXRUpjOTNnUdIBfkFVX3lxTE1CX3VqOTFBZk9oY0ZjTV9RLXY3Y2lGMW53YUdwSUlFZnltd2ItX3BXVlphWmlfS05LUmhPX2h6MXlfTG9yYzJ0WUdZc24yRUI3S3gwUUF0YVk2cUNkZ0dtWVREbDlxMUZuRk85R1RSYlJmTW85U1Nyc3dySDRMZw?oc=5"
    }
   ],
   "abc": [
