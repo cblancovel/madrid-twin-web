@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:54:47.593Z",
+ "generated": "2026-12-25T21:16:12.221Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
@@ -1220,6 +1220,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El Hospital Niño Jesús de la Comunidad de Madrid alcanza 100 servicios en su Unidad de Hospitalización Oncohematológica en Domicilio",
+    "source": "Gaceta Médica",
+    "date": "2026-12-22T10:02:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONzhMMXl2dGRxOG5qamtMbjhHa3UxLU8yZ3BhUVAxbG4wQWpzc3JnSE9TTWxfTWk1Tmc1UFhEdWt0WmJLRktGdWVFdUtGMVpZSGJicEw5WktuZldfazAtX2UySlg2b3ZmNm42cDl6RE50ZTcyR0h5XzRSY2U2SUQ2Q29IaFRoWUU1elVna0JnTnVWYXNlT1pXOTc3VmRWckZEZGpBMFFzSVBhU05uRl9INVA3MllENk1Lei1SZ1JJZGlUd3ly?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital Niño Jesús evita 30.000 noches de ingreso con la atención en domicilio",
     "source": "ABC",
     "date": "2026-12-22T00:08:25.000Z",
@@ -1266,13 +1273,6 @@
     "source": "Telemadrid",
     "date": "2026-12-21T11:37:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG50ekQ3UVFyX2RIWDhMZ0JoWjdpVnNwM3M4bmVJaVZMYkRNa0R0M0padC02U1VieHpXZXE3YlktelNUeGlJNGxIMzU5XzVqb3VRZEQ5ZGhuMGp3UUUweVpUbDhLMnV1ODZEWGV1NGNWb1Q1V0VvNjdlOTNjdEJ2VFdQVG9tNnhCN2dnZzdZYTFLRWRUVFhfSTcwQU0tWWFIc1HSAacBQVVfeXFMUER0bTRsYXRhY2tYeFZCXzh0bHdIQkdIQ2hfNmNLanFoeDZCWG9wNTJXUkh2U1I3cEJOVkhTNWp6dHhnaEg1T1FCWTlpSE1qSG44bTFYeTcxZUROcFVFbHVtU1g2NDJLcHpiOTBWWlNwZ3lYUlZUVG5WQ2I5Y0ZnaHpDSWZ0TS1oNTBHaUlPQUFxZmkwUk1odF96UGYzZTk4bENpb3FjNGs?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Niño Jesús de la Comunidad de Madrid alcanza 100 servicios en su Unidad de Hospitalización Oncohematológica en Domicilio",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-21T08:48:48.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNlRRVXRmQnAzRmJDdmJTTGJFUUc2WHVldXJVdFQ4UlVBUHNOeHVhTDFfc0NCaFdLallCbnJLbjhQTWZOUmpqbVExUlN1VkZ5SVVTdjZOVEdpYktPZVVRSFdsd2ZtZmw2QlpGR3BKa29MVXVNdWhldzNVMmRUb2IzdWRxWDBIc0NsZWg0WVVPRWRubzdrWXFtR1FWaEo2NFB1QmlpNjdFZVBTQjdTa3QyUDNqWFBlamhvZTByUlhteGVVM2RIUDVfVEZyaUZJeVVzWGRyNzUzSFlpMUdNQ0RnaFYwU1BiY1NDLUZzT1NUR1RXUQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -2770,7 +2770,7 @@
    {
     "kind": "innovacion",
     "title": "Más de cien grupos del CSIC se reúnen en la UNIA de Baeza para impulsar la investigación multidisciplinar contra el cáncer",
-    "source": "Novaciencia",
+    "source": "novaciencia.es",
     "date": "2026-11-05T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY0JTZ2QyWlZPSy1xYjdNY2dCQzFmMjc2dENPSlFRNGFLejBmaDJIQ3VHX1FMWjZfQnFOc3V0eW8wUnZrVTZNZjJROEQ3SWoyTXplMjVhd2tpMXZLMjZTU1FhS3NkdXdhbjdKZUhSOGRjaWdTWWtxWl9NUkRtQ1pnOVBnZVFsdW5lVHhtOFQyWGpmSHN1d1NoNFNsWldXVzR1Snhtc2M0M25kRlY4SjlLOVNsRkd4RkZNZWxpeHlFeW1HbEFkZGp1SG9SVFNxaHFrVGVHbE9CY3RvLU8tZTJR?oc=5"
    }
@@ -4704,6 +4704,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Reacción enfermera a la subida de Mercadona que iguala su sueldo: \"La sanidad debe cobrar lo que se merece\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-24T16:19:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUVd3SHgydlYxckNYZ2IyazdZcDF5QzhKTXRHbjRubDBxZTQyckRfdWJjZzlTY2w0djZkWGpUdWtDY2RJWTZTSWpiRm1UTkxGTGx3anRweTFCZUIySGNrQlhEenJpZHpVYWhLRnA0MHhEOUtwYXlLMWZuLW50TWpJR2lZYUZKZklaUmJnWm5kb0VBZllxV2VOb1VPRmxGQXV2Xy12LVdzbWNkbWZDRDk3Z1FjMHZpaWEzZUFibl9Za0t2aTN0cUJkcmtsSVRjaExJVDVDVUpqMUxvazBFSmxjUHVZc01KZ1lsRGloaVdsSHphd9IB9wFBVV95cUxPck9VOU81bzlBdXIwTE83TkNMMDJHTUw1M01BY1ZHQTdMQVYtLUNDbktWLXZBbnhpaUR4a2tqWmhDcjJIOExjaHVKUDEyaUMwZ2FSSF9FcGwwSGRUMENfVE1xalU3b2tyNE1pQUstUVJEc2xnSGlCVkZ0OW1Ya25WeU5RekVJbGUzQWxHX2VQMWpzN1BWZXM2VUV0QjgzNE9nb1N0a1VNQ2hYeUdUTm5GYTNPNEViMXc0c1FlWXd1R28zQkFPbDFZSTBYZEZwMXA3R080dExBT0Fna1Y0aHpVQXp1Zkt1amtnN0JMX09jc0NLY3p3cFlr?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Los futuros veterinarios exigen derribar los obstáculos a su especialización: \"La sanidad nos tiene recluidos\"",
    "source": "Redacción Médica",
    "date": "2026-12-24T13:41:53.000Z",
@@ -4732,14 +4740,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-24T11:18:46.000Z",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdE5tV0tFMjJJbXZEdW82WFFmZ3E5ejlWNDJIZkRyN1JlUi1ESG54c1Z6cDdfYXdVYXpqem9UX3ZNYVNyWnRNWDVvX3YtT29mOU9OOFN2eXAzTnNaQ19PeFJnTENrOEUxUnkxWmM3VWZsSzdZUHlOZlcyMllISDRldzRwN3BfTUJrNUdTZkJyX2tObnJ0b2FEb2dlMHRGczZKaFdTSkpOeElKbGdiUHA3YlVnczk1ZUg0OXFmS2czODM5Y3d3RVZJTXg3R2dWaEoyNWJLajlHUXNRUjNwLTFTeWNVMzFpZmVFZ3hEa3A3T3BlN3J0VEFXLUNTb3NEdjFJWGc0ck5qRFpXMW9D0gGSAkFVX3lxTE9SM2E3QzAyd1RxYkpyUlRjUnVVZE9hVmVLNUxGa2duNUZPZDN4UzVWYkFPLUxYamlUUWhYNVpXdlNqcy1ZR3NCNExYQ1BKeDZqSHdsTUlfRFQwWjJwb3JsQUYxMnVJOXdwbWV5bkJyLXNrNk9fZzM5Sm00NVBXMVR1d2diQ2hGYXVXN3dYNDVxSkpFVFVGaUtmMlJkM29oMkpJU2pPanBFbllZUE1qS2UzT1VkTWpPdFJtOU9jMlF0UF8xdzZ3OHhNeFU4a0xFNl83MU5tcHlaTVRCR0RDVVREMjhUa2Vad3NQbW1WRjBXeHJHYVY3cFlBbmRMc2t4V3dhYVdVdjJ3RzhTR2pHVW5ua2c?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El miedo a equivocarse en Medicina: ¿hay diferencias entre los futuros médicos y médicas?",
-   "source": "Redacción Médica",
-   "date": "2026-12-24T11:17:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOHVjb1BMOEhIZXlCa0YxdGlHM0VXanZQSnBPZ0JZTkRKaDU1b25MWXo1YXdaTk1XSHVPRHh4UEY5T29zOTVLNWoySEVwOUFNdWtZcVUyMEtkWXNiZGNiMWxqUjZTTHpPRWNLdWhRb0JIc0VFRGYtUWdwVFVRUzdXTlFYNzROeUcyS3p4Nmh1Smo1bE1nOUVhaW5pVmozU3c0ZDU0VlE1bXNZZ0U5Q3I4dVlSTGk4TTQwTDZDeDBWRXQ4MGpKZHd0RHpOTjkxZ2RZODUwZDk2aV85UVd5US1WVXEyMnVCUDJCaV9QNUo3QdIB9AFBVV95cUxQWUpfOE8tX3lRVHlURWhiWlhQdF9faG92RVYycDhHSnBXTklpTlZHTDdXbEJCSFRUa0lmZGdZaThudndoaU1kNzFKOWtnYTN5OFFzV0pERlZqOWF1SmczVkVBb3RGZ3ZYcFBucmxfUHBwVjB4eW01TS1xd3dyM1l0TEJ3c2JGZ0lzeGo4UUo3ZnBSMmtaeFpOZ2NyZ19OdGhUNVY1TmhFU1JwQ1d1VFdfMVktWVJLTms3RW8zZGg0MUF1UXc2TFQtcERGLWltWko1YzRCZk9SZHVMWlFtdDhnRUxMX2ZZRHlPVV9WLWZaSU9fLXhz?oc=5",
    "outlet": "Redacción Médica"
   },
   {
