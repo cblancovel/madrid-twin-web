@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:20:09.365Z",
+ "generated": "2026-12-25T12:34:22.131Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
@@ -690,6 +690,13 @@
   "phierro": [
    {
     "kind": "noticia",
+    "title": "Dos heridos, uno grave, en un choque frontal entre dos turismos en la N-6 en Guadarrama",
+    "source": "Noticias del Corredor del Henares",
+    "date": "2026-12-25T10:50:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm1ub0phUk5PbEN4c1k1TF9mUGctTFVSNGxabnNpWm9MNURmWUlkMDhSUTVjWExsV2NpZHpzMG5XXzA4NkRIMGJBR1AyOXNTNjJUNE1ENzV2WVJzVktnUXVZZHhEb25zN0ZuZHY3ajludGYyUmliQ2hZcFQwWEJmYVBrRXQxa3BTOVVfV0JKQ1FRUTZJTkkzOHBWNzdQdlBrVTJZYXdQX3dqMHVDS1JhNFV2S3VVekM1dVZkelgwWmlYcUo4Z2pUT0VScw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Un herido grave tras un choque frontal en la N-6 en la subida al puerto de los Leones de Madrid",
     "source": "La Razón",
     "date": "2026-12-25T10:30:11.000Z",
@@ -792,13 +799,6 @@
     "source": "La Voz de Madrid",
     "date": "2026-12-18T10:19:26.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWhmZl82ak1kLW50Mmx1TVVZcG93MXdwV2t1THhGeXExU0ZKUlNuTnRuUVk5bmtuTXFScnRlMTA2RW1KcEx5elktaVN1Tk1XeW5lR0dOWkZyRFUtb3BBSXk1eWpJQ0lVbk40NHNJd2d5clA0MjRzUEJ1Y2t1aDFNQkNDRzRoVTljR0Q4bXpsTDVwZXVRQmxpVG93NktjdWpUVU16eWs5YkdaNlVxaHdLM2RES2VCUmRObWtaWkV6RHhqT0U?oc=5"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study of Izalontamab Brengitecan (BMS-986507) Versus Platinum-based Chemotherapy With or Without Amivantamab for EGFR-mutated Non-small Cell Lung Cancer After Failure of EGFR TKI Therapy (IZABRIGHT-Lung01)",
-    "source": "ClinicalTrials.gov · NCT07100080 · recruiting",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT07100080"
    }
   ],
   "princesa": [
@@ -1646,9 +1646,9 @@
    {
     "kind": "noticia",
     "title": "Diecisiete médicos de Vithas, entre los más reputados de España en nueve especialidades según el MRS de Merco",
-    "source": "Valencia Capital Radio",
-    "date": "2026-12-19T12:41:59.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLTZiQjhzUjJLcjRkLVRmRDJJZXpHMEdJZ1JBRU1pd2l4R3FUNlI3czdHWEU5QkJDT2tfZUoxZ3c2WWx2QWpWNU45dWkzSGFDdzlBVkxtWEFNT3hlRnIxSU52dHZwc1hwT3VPQTdWMFkyUkJ4WDgySk1rNnlJMGtEd1FkcUhDQ2RmY1hfeFBQcWo3eTI2c1R0bDQ3aUVZY1RRa21rM25mNHdKZmFHenl1eUxKZFQta1BQMm8zZHFQUXV2dEpfZkpfZXdNUlBsb01ZVkE?oc=5"
+    "source": "Valencia Plaza",
+    "date": "2026-12-19T05:00:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZVBkYll6Rm9ld2dtQjdOeGRDdjFiSFNxOFcwZW10X3lJLUVXOXAyOFNfLVV0VEhOOWhiVHhMSmp0TUVibmJET2RuNjdWc050VURwYUtBUDBGeTB0VnN1TkRaeTZ3MmdwLVZwMGhrOXctNE9iakU5ZjBVTl9pb3Q2bUpHMDQtMjNSQ3YyOFJFbVhxOUgzMW5JV3pjRGtScVJXM0Q0bVcxbjhKWkFzd0I5WVlZVFYxS0NzSVI4MUtHUWVmZmUweGVuZFZqVGV2SnhoWU1sZlEwMG0xcWFhdTFSWEhESkIyR0loMzdZQWZlM0VSQQ?oc=5"
    },
    {
     "kind": "ensayo",
@@ -3827,10 +3827,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra pionera en Cirugía Robótica",
-    "source": "El Independiente",
+    "title": "Campus Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra de Cirugía Robótica para fomentar la investigación, docencia y divulgación en este ámbito",
+    "source": "Quirónsalud",
     "date": "2026-05-14T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0VvTkJucmlYWjFDelFqLTJ4Zk10VG1maGFkbG1VbXExXzNHZ3RrcUVQMXVHQnlXeFFpb2tzY0hhOTBxTXRSeV9NOF9UVlJGRF9PTEtOYVlnQndhX0owcGJSVmxkUGsxYmZIZDBiM01CRFJYSHB0dEhrZEozblhzREZqZGtTWkd5aHJEMHoxeE9PQzRXRXlTLWlRNkVJS2NGNXJKRHp1NkZaQW5iSnFwRm5Db2J5X2szWGlHNUNfUWlydW5RcWx6NUkwZ01jOWVwenFpeDJEMlPSAd4BQVVfeXFMUDVUQ0pKVXdsY1QxZTQ0c3M5eUU2NlNwWUkwaEtlSnlLeXVLR1phUUd2M0V3RjJKREg5VTRKSGZNRDZ1bDR4dEgzYXd1cDU0RTAxSmNkblgzdzg0QWRKSWFQNFYxU1llWmFLazl6c1VXcFYzOEFkdGMwMGJGWFFaWXlBT0MtdDQ2MU1IQlhNaHRUeTEyQXpmZjNnSEtFc1htRV9zYlp1UTlCbUJaWmpSQ3FZR2YwVXF2Y3I2VUxHVm83QWg1LUhNZThOZ1VyXzhVQ1h6aGxxOVl1UEdOam1n?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEJkQVRUb0U4Q3cyTWtldWNaSjNVVk15T3JDaHMxOGxaMDZFbXRmT2VhaWNNbHg4VDg2ZTlSUTNWZmtRZXpfSUppSTVpaHpMU2F5c0pBazRTUmZkRzM3OVltYmE0UTZyMXFIMU9NWHViVU9ZamhGaHVBUVZtd0padXNhRldhNkF2WDRjMm5oRmtiNl9YU2FIRkdYaFhId2hkd055LWZBYzNFaUY0R21HUGpNbkY?oc=5"
    }
   ],
   "uah": [
