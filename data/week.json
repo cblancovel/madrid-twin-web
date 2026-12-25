@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:49:21.205Z",
+ "generated": "2026-12-25T06:38:54.508Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
@@ -3942,6 +3942,13 @@
   ],
   "elpais": [
    {
+    "kind": "innovacion",
+    "title": "¿Es fiable pedir consejos médicos a la IA?",
+    "source": "EL PAÍS",
+    "date": "2026-12-25T05:55:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0F3ZlVic0xuNE1fcE1HMmR1Ty1aX2UtY1h1b3RrMHJtOGEyRGpranNVNVZqaEpQX25QUzJLTVhXenQ3WjBYemdvWFhrOGlwcGFNSldmcUswbmRPNUVTTjJHLVpjSUY4M3pfWUNBMVNyXzdXRWF5cUhiSm8wcDA3Zml4R1lzM2lvZnc?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "La reforma a los seguros de gastos médicos: las claves de las nuevas disposiciones en México",
     "source": "EL PAÍS",
@@ -4045,13 +4052,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-21T15:40:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYjZob0N3c3NKWm1CdjZTejlRbm1UMXFyRTZfRnhlNWZSbTZEdDlJNGZrVGNGcVliaGdqT1lmckRud2hmVzdDWUhYSXYxV29zbkpVa25uWC04bnNpRWEyd0pTT3h4aUI5ekdhUExkMnRKbUV2R0M3Z3lqV3pjb2ZZakI0LUhmcFRfcDduNlE3czVUMFMtQTdnYVp1eGZNS0wyNVlWZVNIWFlsNVNsN3dCS1d0MGQwMnUwcnk0U3I3RXZYcXp3eXU1OWhuc2JLcnhrc0FJLUY5UG11WVlWMkhNSVR5YWzSAfgBQVVfeXFMTVFXMDBkR29JbW40WG9GUTlJbU5SanM3TjV3VHJwSmtMQTNwYnlwV282NmxtZlhYTzZSeUdtVVNsd29yd3hWRWh5Y0Fsc19uV3d2T3hZTFBUdEsyTnpheUY2elJpMVJwZGE5YWRzbDlETTRaUEZGbzZHNDc1aW92TjhhSWxLc1V6ZWxXYlVIUkJkWFNSdF9VRUk0bkNJZzJQSzBSams1akNfMGpwX2o3RHJrZGhHZ1VjN1dUUGhVSFZsVjJ2YVlIWTU5aFF6TjVDeHpGOFJGYnd4OGktNUNwTkVaSTJueXB2VDNhRlg2cTlEZWhKLWJFQ3o?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Eva Nangalo, matrona en Uganda: “A veces tienes una ambulancia, pero no hay gasolina”",
-    "source": "EL PAÍS",
-    "date": "2026-12-21T15:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa2VjU3Y5ZGRHQmtMUEhLeFhzbEdXU2xoOFlwUWo3bVVnUHp0cUNqM28xQktFTTNkTVlQRmdYdlViR1pFQ3lsNFV4NEFmcE0yZFFodVR2RGpZaTR3TEJaZm95VFF1amF0akl2UlRmYTg0R1VHN2VQalpTRzJuT0prV0drWk1Qd2ZZcWpqTjN1ZGR1Z2FSREtoYVFyRGxhN3ptRDRlczBqRjNsby1YZE8wa01qdkN3dDBuUFFhNVRYdS1lVmpmbE9ONFJ0ejRXUVV6VG02MDJjZmFzd2pIcTRzRkVlTzBGeDI40gH8AUFVX3lxTFBDaGlmeDMweDBOV1NUczllcVY0R2t3N3ZyMjlKYklpN1dIYWhZSHpYUWkxYVE2eTF5SUd0b3VPeG9BcWRGQnVLdVEyd21HaDBqRmtOTWZUbUxFV0ZGUzkzUHh4VXZnM01OQTFoT2pGQXFPOHlnbTlkOU5zTHREVUw1T1BfODVfVW9YYTU3RWdyQlpkXzZXYmtiOEg2WWpKWVhWQ3dVZUYxQnVjZ1dMN2Q0VElxRFJQTXlvV2JrOXZwN0ZYd1JTbnhQNlVxdE5PMTlBeFRWQ0lNWDBxRV9XbkdFRnNmVmliSExOUXFmY2tIek1DZzQ1VmF6THpmcQ?oc=5"
    }
   ],
   "elmundo": [
@@ -4413,6 +4413,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Naturitas lleva el herbolario al ecommerce y amplía el acceso a marcas especializadas en salud natural",
+    "source": "EFE Comunica",
+    "date": "2026-12-23T11:12:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORkJmZmRZeFhzV0FTUXAwM0VOYjlnZmFJRjFDcHFNQlQ5YlItMmF2SEQzVGlkM3JBQTZhQTJpc0Q2QkZLclF6VHh6VXY3Um44SHllQ2NDODl3OTVIck1nd0VKci1DVXZRaExLREhHckVDNlZ0Y0pHdE9JMmg2RjA4RDBPSDJxaURwVjNxcUxKVlBjQzlPelNoUVlMYmJJeG44QVVsN0xSODhWbl9hNFNYNWJsYktRSks5ZmRwa2VNZFZvZ2hkWXNDS1VPNA?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Colaboración internacional busca mejorar la atención oncológica en Guatemala",
     "source": "EFE Comunica",
     "date": "2026-12-22T15:06:35.000Z",
@@ -4690,6 +4697,14 @@
   },
   {
    "kind": "innovacion",
+   "title": "La Fundación IDIS será partner de Connect Health para aportar su conocimiento en innovación sanitaria en el MWC Barcelona 2027",
+   "source": "iSanidad",
+   "date": "2026-12-23T19:38:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdEh2NEZRSzVHVjdqVEdDTXJLbWdCbTBmQXJudFFwUTNVODQyeHB1M1ZqX0ZoZ0k1cUZjOFJFQ3ZIQUt0RkJKb3dFVGsxRkZmM0ZwdEViUTdMbEZ0UFN6RDNfWERicWJoYktJZGdiSkZsbmJmb1IyUk1yS1VfbEd4SUhpLTNsUGlraEJUWUNoZ0JWT1ZEQmpMYmVYR2JNZThIZWlJd2pFTVpia3hVY0pDMWJPZGZKd2stOWUxamg4WTdnb2pPaGc2YmlSUzk?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
    "title": "La primera evaluación clínica conjunta europea con participación de la Aemps analiza un fármaco para cáncer de pulmón",
    "source": "iSanidad",
    "date": "2026-12-23T17:59:43.000Z",
@@ -4777,12 +4792,12 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "innovacion",
-   "title": "Actualidad para la innovación farmacéutica",
-   "source": "iSanidad",
-   "date": "2026-12-23T14:16:46.000Z",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QUzlDeWlOTHdVVTZZeFdtSGlpWWdpcVV0VXNxTzVWSXNFWkozRjBzMTNtTFlhQ0JuTHJ6SVBhRjZLMHQ2Nms5S3A2Q1lVWFJXU2N3cHVaaVZ2d1ZCYml4ODdaaUtpVDZUYnplX0s5SldnM2c2RkhVc0syTzJndWc?oc=5",
-   "outlet": "iSanidad"
+   "kind": "noticia",
+   "title": "La Comunidad Valenciana recomienda utilizar mascarilla en centros sanitarios para prevenir virus respiratorios",
+   "source": "ConSalud",
+   "date": "2026-12-23T13:18:21.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRHR5Y19PcXltNWY1WkZNMktydi15QjlnWFQzZUp6Wi1scUdxSTNKX0t3NG1LY1BvWU1kUDlhSkJFa2E3RmRXQXNJVXNhaU9MRjB3MkpXYkM2dG5DeU5DQ1ZQU1J6NHhrVXRuMTB5LW9hUEw4MVc5Zm9BNmw1Z3ZvYUR4SVBCOEZSck90NVYtZWdEZmhxbzNQcFdVLUdodENJYl9fdmVRdk5zOTVYNXR5eTRpd1RSdVhVb1VORFRUb0VRVHJkdGFOWk5HRC1uMk4yR1FIcFlHOFFYanRlcFFCQUQwSk1DVUZKa2lUMUZaUnZTcmhkVlE?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4815,14 +4830,6 @@
    "date": "2026-12-23T10:08:40.000Z",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVRBbnd3QURzT1libHc1TUJOWDdVQ1pQWTNLb1R2eGpmTHpwZXlpUHJOUjVNbmFXenc2QXZVVW9vTGpVN2tNeWRRNVUwS3hlS093MEZBcHRKY0R0VUtFcUZFTkltZlRzNmVqSkJWN1ZidHJPd01ZZXdLa3ZfY1FmWUVYUEVqaktYdXFOSmNKdTJ1WjdOdFNHUzVnSVNxbjBDMHZoUEtZU253TWhaTUdjMUxIRQ?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
-   "source": "Gaceta Médica",
-   "date": "2026-12-23T09:36:45.000Z",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xuZ2N4OXNacXFiM3R0TU8xZHdBV19qUV9CWmxpU3d0emFYVEZEWjdFQnZ1bFRQTUJfSHd5Y0prR2lpSW9SNDg2MUZrVU1YbVJzYllxS09ObjhQTjRUUTRKZjdzM2FsVUxfZkZWNFgtRnlaZ19Wd2tnOW9uRkhUbHVTMERaRmdCZTJzM3ZodDFhNENUdlE2cHg2WWZVNnFKLXpVX1lINXNUc0VIOFRUZnRKeVhQT25KVUMtNQ?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
