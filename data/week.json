@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:04:57.427Z",
+ "generated": "2026-12-25T22:53:39.870Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
@@ -1334,6 +1334,13 @@
    }
   ],
   "isofia": [
+   {
+    "kind": "noticia",
+    "title": "Los equipos de emergencia rescatan durante cinco horas a un escalador herido en Cabezas de Hierro",
+    "source": "El Periódico de España",
+    "date": "2026-12-25T22:29:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRWpCTDBEUlk3RER1bWZjUGVUZDhiWUI5Tld1aU9vNUowdmJFU04tejc3Ti1wekl0ckMwVTNvVTdsU3RxNllhU2l5Z0ExdEhvelUzeDU5cUxhOVdpLV95bFF3bzVGTndSVURqV3kxcjRnT09wdTNCclBMVG1Qd0k2b3YtdjFkaGdzSFhMR3M1SFdQRGvSAZMBQVVfeXFMUHl2WkdJQmtNXzh1amppamtpRXgwTkZycEh6T0lfQ19lakVCZTU3Wk5SdV9RVi1GTkduQ2lrZUJIQ1I1ZEJ6UUpycGtMbUd3NVhKT256TjI5X0ZxSEIyT0pQVGVwVU85cFFTa0JxdS1ENVhBOHVzclBQcGZKbjhKaFMyX3l0RlNUVkVfU0ZqZVVSRUNZ?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "La Línea 10 de Metro llegará a Móstoles: la Comunidad de Madrid aprueba 4,5 millones para el proyecto desde Alcorcón",
@@ -3659,6 +3666,13 @@
     "source": "Nat Comput Sci",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1038/s43588-026-01098-3"
+   },
+   {
+    "kind": "noticia",
+    "title": "La Universidad Politécnica de Madrid celebra sus 50 años de Campus Sur con una carrera contra la ELA",
+    "source": "MARCA",
+    "date": "2026-12-07T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHEzMnc4bFBvc1lqMmllSDlrZUdKeFdleHlYU1JZcmNnUnhyT2ktb1hPeFh6aWJvd3pjWHFQVE9PYmdwNS1BSjVZSEdPd2xrUFBwV1JmYWtudzJpamRVRDgtSEY2Zk1zRkFIelc4M0NUcWNsZ3RaYXFtZVBndDFUYzNMMkFnb296Z0ZZR3cyOERlRUMyd0VZcXFvSm1nWUVLTkdBalF2MEhCa3hZLVJjbHpDTlBYQnhPZ0dKR0J4UdIBvwFBVV95cUxOODVicjJSeXhSYndmMUhwVDV2R1ZxTHZwUUI5dFVaa1h0ZTZNLW90b3hWTjk5NTFGV2Vla2VuUTU5X2VmRUFzdXNOQWZUekhQTmRQN25QQm1iQVhlM3QyR19LYTg4S3BJaTAwbnpfUFlvR09YOHd4aWpMR0lvMnBJSWs3aHhiWWpadjBWRVpYcmJzbUxvTHJPM1ZVQlVreFRnNG5MUFl0MGl5dWt1ZUo0TXUzc2V2QmVjbzRpNVNvdw?oc=5"
    }
   ],
   "uc3m": [
@@ -4240,6 +4254,13 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVQtNTl6S1RmZU9qRW51ams0UUUwMWZqdG5NSk02YV95c0FMVkZTSktaaTJIdWxmWi01RU5iWGs4T0wzYU5zYWxHc3hiWHAzT2JuUV80Y3F0QU5sNE5SYTFNaS11eUhCWDlOSWxLODV1LU5tMkVnNVRfRTBqZjczYVJ5ZklvakhXZExlOFVJUnZ2azQwbHJJUThFNmQ2NFRZbXh3akRGVdIBrAFBVV95cUxPMnJkNUV1dk1pSVdoWDJxTUhCTWUwbDFxbGlqS3hyNEJubFA4dFVISmlYcTdMTFRLX0I4UmJHbjg3MjluQXIxYWRpS3FFSXo1WVhNajFWd08wNzVSOWh0WjBJdDk5NUxLcU5tQVNfOTJ0ejM0MWI3aE13R3ZtN1NYTXV0VTVFQWlmRUV0SW9vUU0xZ1ZiblBVT0JRQWpqa1VvMDFmc1luZ2NXMTg2?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "No rebata el consejo médico de la IA porque se lo cambiará aunque sea peligroso",
+    "source": "ABC",
+    "date": "2026-12-24T19:00:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0F6ZFMxVGxEMGVqVHVfdG15N0twbktRaFBWVk16NldGVmxYTFZZNEVtbXViajRWYUoyYmNqWENiNzlRVjQxTGVMeXp6dlo3cTluSHFCS0hsT2d6T2VReER4OUItV3lFZGNIclEyYS1mMEtIVFVOTDg1bUVBSXlGQnNRR3Vjemd0UGdCZ3dRU2s2MV9heUFvVS130gGfAUFVX3lxTE45WDJHdHAtUzVMVE5QWUdpMTkzMUtWN2cwcGtKNTdRbnhfWUU5N3hMaERET3hmMlg1dHYxSWlKbk9JeV9mUGtLTlYtSWhlQzVzT3Q5T3RuWWVfOXpXZmRGbVVCN0g2cGdjZ1UwalhVNFlGQ3o2STBxSlN4UzBTY1VCYlk4VDlhNDZma2gwZm9DRFFldUtKZGQ5TzhycndFQQ?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Centros de salud afganos se enfrentan al cierre en medio de recortes en la financiación internacional",
     "source": "ABC",
@@ -4322,13 +4343,6 @@
     "source": "ABC",
     "date": "2026-12-23T09:59:23.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzhBNTZGamoxR3JmdThXSHJfVWNBcUg0UTZZUTlKdjhlS2xGd3MwU1NVc0VjQ1BZUGZfTW95QTdEZ3dvcFJpSEotS2JCMF8tMmZoZWpzenV1eTVxWDlSSF9qaGlJckxaU2RqMGxKQVJsUndwTXRqT3RfN2V2cUVYOXNGa0N3d1RXZW9scEc3bUdwMVJObG8wODYzdzJPRnZiUXpJLVZrcjByR0E?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "«El síndrome del impostor no existe»: la psicóloga Sandra Quiles explica qué hay detrás del miedo a que te descubran",
-    "source": "ABC",
-    "date": "2026-12-23T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNU1NOWTl6cDR1bXVvY2ZBbUpFT3lJS0U2UzgxQ1FaTm5ub0UxU2hEbi1jLV9iY3ZyZXZlbExtc1A5d0xFQ0xqYk9QZGVfdmtMQmFvVUU4cURBelZLQzU3T3ZyeGdzNmdQRXZKUUlqcVFOaWxlaFFVaTBJNzM4NkZtcmJ5VTNQRW9YZFpfUDE4VXdJbG9GczdSVmxFY2pVblN4REh6SlBnM2FvYUU5UUhuQ1dGMUVmS1RWM3B5bThvRDhSTGNjM0RfYlBIQXFjTVM5aEJVbnNDZnVOd2JZbGVJUXlNZnZjdjI1Q3ItS2JfYXVWRDhzSXM3Ri1OTTFDMV93dVNNSUpJelRzcHlJMF9TZw?oc=5"
    }
   ],
   "rtve": [
@@ -4774,6 +4788,14 @@
    "date": "2026-12-24T08:46:33.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNC1RME93ZlhMaDY4UWkxRVByc2prSXJ2Vi03bG1LdUd5T3k0ai03NERwN2lzMk5WZ0cwamdJM1FmU0p3STNMVW5TVGlWbUt2TklHVlkzWnA1bDJzb2RYd2VJekZCQmN2cHNfaHJTLXBpblNUVml2RThBY0t3MWRGRDZNUnZpaXItdkxiaEdiVzRmZHZWQWxDRG44LU5zWC1pNDVQZzBFdUw5R0UzRUMwX1pJSU13TXl6MDJfSXpGbEhlaFU?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Opinión archivos",
+   "source": "iSanidad",
+   "date": "2017-09-19T20:05:32.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VVkJJQ1g1el9xS3MzejEzUnlVUDRfNmhQVVJrdzdDQ3hHX3JxQ1A0S1ltd1JQdDMzcHRDUW1zbXJCN2NBaEdqcEFUV1ExSzFlcXc?oc=5",
+   "outlet": "iSanidad"
   }
  ]
 }
