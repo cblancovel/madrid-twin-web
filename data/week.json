@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T07:28:01.563Z",
+ "generated": "2026-12-25T08:16:23.969Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
@@ -154,13 +154,6 @@
     "url": "https://doi.org/10.1007/s00431-026-07749-x"
    },
    {
-    "kind": "publicacion",
-    "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
-    "source": "Ann Oncol",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.annonc.2026.12.006"
-   },
-   {
     "kind": "ensayo",
     "title": "Effect of Alcohol Sclerotherapy on Pelvic Pain and Quality of Life in Women With Ovarian Endometriosis",
     "source": "ClinicalTrials.gov · NCT06955221 · recruiting",
@@ -173,6 +166,13 @@
     "source": "ClinicalTrials.gov · NCT07789015 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT07789015"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
+    "source": "Ann Oncol",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.annonc.2026.12.006"
    },
    {
     "kind": "noticia",
@@ -241,6 +241,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El Gregorio Marañón atiende a unos 4.000 pacientes con enfermedades inflamatorias inmunomediadas",
+    "source": "La Razón",
+    "date": "2026-12-23T10:35:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ0JwTGdobnhubkhyTVI1NmVNSmdtdld1NVRlamYza2tGTWVwQk5CREVJODB1bUlQWVBJZzRqR19YVVg1MU42WDVGenlLR0Y2OW56TEdZb29CaHM5UFl0WkpNSFZlRDJyMC1uSGU1b0ZUek52TW1oRy1NN2libG91WUFZVXNmajlqbmJyLVJOUGlJVVRuY0VraG9Camg0SGE4Z015dGR0VUJFRHA0SGF3MkpDRjlBWU9VV0xUb0x1ZGhJREFTRWJMYkh5dkpRVWFPbncwdlZkMGx5Q1M1Qll4LUNTTdIB9wFBVV95cUxNblZCa2k5b09PT2JnN3VFOEROSUlEUldISlZ2QUFYN2plQkJnNEtlajhEQkV2U2RUZUxRVXMxQVBQcHcwWjg3VnRmckQydlJSaWtFamh6bzZ2eTNWaVYtTURleWZVcHM3YTdHT3pVdVY1WXkzT0RocHdNVktsdnFHMVctVTBnNENYNEV3cjFJSnBnNmlJcGwxeldTT3Z4X2IwRVdBa2lHWDRNcmVIV1V4WGVnTWpNakdWYmJlV3p0RHRyVExXaVlyQlhORXlqQ1l1UDNUNHpoU3pGS082Z05kak15ZWszZHNCMmtjZ0dwdmctaFVhY2g4?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital Gregorio Marañón celebra el primer congreso para pacientes con enfermedades inmunomediadas",
     "source": "La Voz de Madrid",
     "date": "2026-12-23T10:27:03.000Z",
@@ -289,20 +296,6 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnVqQ2VnNzdPSlhwQ0hNc0g3MmVjMkVHaE9pc1lhOFNDRlUtMFFXeXdBX1JDRXVmdFRfd1U0X3c4XzJ4QXVnVnkxRURxRmZZOE1VcXdldENKRG9pTDdhRmpwRHBwWkZpSV92ZGtqUmE3OElmZmdCc3V2bnkxUW1ON04xdkdBRFdOUnBxdzVUOXJJSVVXU3RZ?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Net Fluid Balance and Major Adverse Kidney Events in Children and Young Adults Receiving Continuous Renal Replacement Therapy.",
-    "source": "Crit Care Explor",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1097/cce.0000000000001529"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.",
-    "source": "Ann Oncol",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.annonc.2026.12.010"
-   },
-   {
     "kind": "ensayo",
     "title": "VE303 for Prevention of Recurrent Clostridioides Difficile Infection",
     "source": "ClinicalTrials.gov · NCT06237452 · recruiting",
@@ -315,6 +308,20 @@
     "source": "ClinicalTrials.gov · NCT06295731 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT06295731"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Net Fluid Balance and Major Adverse Kidney Events in Children and Young Adults Receiving Continuous Renal Replacement Therapy.",
+    "source": "Crit Care Explor",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1097/cce.0000000000001529"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.",
+    "source": "Ann Oncol",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.annonc.2026.12.010"
    },
    {
     "kind": "publicacion",
@@ -336,13 +343,6 @@
     "source": "J Am Soc Echocardiogr",
     "date": "2026-12-21",
     "url": "https://doi.org/10.1016/j.echo.2026.12.011"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Future options in antiarrhythmic pharmacotherapy.",
-    "source": "Expert Opin Pharmacother",
-    "date": "2026-12-21",
-    "url": "https://doi.org/10.1080/14656566.2026.2782381"
    }
   ],
   "rycajal": [
@@ -403,20 +403,6 @@
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbnNFYWFzeFR1TVRtdFA3QkZKOFhhSjN4ZDhXaEVTMk1RWXNPc3N0WGFINjQ5UDFETnE3Uzdtck42Tl9IY2oyXzdJTXpQVnk0YmFtRlNhd0xkdUh0dWN1WVJlOTRwUVh5dGhBOGROclZiaGVhLXM3SFVLVHZfeWdVMXdSYjlCNkJYVzFzcUQ4RVNFOUFWWFFkZllFdW1uLXpwYjduZFoyUXBBRXRtX3pGM3lVS0lITXNmOE00c2QzM2h1M1dtWC1iSVlTUWdVOVg0X0dtVm54bGdBVl9WVXJoWjBxbkRfbF9GanQzbXg1UExMU0ljVlNCRlNHNXRjckdRanRTWUtyaVY5OU91ZDROWXJ1NmcxQWpFVFBId00yYmpwNDNaalFQMTFoMWxkalJnRHRTeGNsQ0pfNzRtZFJVWQ?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Community-based HBV and HCV Prevention and Care for Migrants in Southern Europe.",
-    "source": "JHEP Rep",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.jhepr.2026.102136"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Reply: Does time-lapse imaging of embryos improve reproductive outcomes in IVF/ICSI? Individual participant data meta-analysis.",
-    "source": "Hum Reprod Update",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1093/humupd/dmag043"
-   },
-   {
     "kind": "ensayo",
     "title": "Effect of Alcohol Sclerotherapy on Pelvic Pain and Quality of Life in Women With Ovarian Endometriosis",
     "source": "ClinicalTrials.gov · NCT06955221 · recruiting",
@@ -429,6 +415,20 @@
     "source": "ClinicalTrials.gov · NCT04486378 · terminated",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT04486378"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Community-based HBV and HCV Prevention and Care for Migrants in Southern Europe.",
+    "source": "JHEP Rep",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.jhepr.2026.102136"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Reply: Does time-lapse imaging of embryos improve reproductive outcomes in IVF/ICSI? Individual participant data meta-analysis.",
+    "source": "Hum Reprod Update",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1093/humupd/dmag043"
    },
    {
     "kind": "publicacion",
@@ -624,13 +624,6 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUE16cGo4eDFFcFBRdTlyT1dILW5ub2Nvc05wOVNaeElHc1ZLeHJwX0VOYWpNOVhNUXVjUTRtb0Z2TU9YX3Iyd0FnV3BJaGZfV0ZocGl0ajRZdWdrcTF3djk0STM1emlCOHdKb2c3cEQzYVRjS2FTNWZKbUtSZEFSdUV3d0tFZ0ZiSjBaRzgtTm9razljRk1fUWVRTnZJZHAzeHhYS1NvcDdyMGZnTFVUZlZHaUZGd0ZiT2RyNGpzaw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "National survey on the use of SGLT2i in peritoneal dialysis patients.",
-    "source": "Nefrologia (Engl Ed)",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.nefroe.2026.501629"
-   },
-   {
     "kind": "ensayo",
     "title": "A Phase 1 Study of CTIM-76 in Patients With Recurring Ovarian Cancer and Other Advanced Solid Tumors",
     "source": "ClinicalTrials.gov · NCT06515613 · recruiting",
@@ -643,6 +636,13 @@
     "source": "ClinicalTrials.gov · NCT06619509 · active not recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT06619509"
+   },
+   {
+    "kind": "publicacion",
+    "title": "National survey on the use of SGLT2i in peritoneal dialysis patients.",
+    "source": "Nefrologia (Engl Ed)",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.nefroe.2026.501629"
    },
    {
     "kind": "publicacion",
@@ -703,20 +703,6 @@
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNejNhLXNGemtCWGI2elN0Zm9TS05KWENLNnNBQ3RSVUthdEtyRlF5WVd4cXlxOExKY0txWTQ4SkM3dk56UVlOWE1xUC1HaS1PNXJMLThnWWF5ZzRzaHBKdl9MSngwVW5raDRaVkJnVDJTc20wV2xYcFgyOVRJWkp5RHRwNjNpaGF3YXZKQ1hIb1JsODJMQVVzQlItaGk0V2lnTjB6YmFLQUVJY3VzQ3ItSlVtc1FkSEJ5OGVZWHhna1BJZTI1T3U0U2xGMmRNeDVUTGp5NGVVMlRRa1poeUVUX0FjYzBvUjlxWXFsVF9VTnpTNTl2YjI3LUxuVURnVy16a2M4?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "National survey on the use of SGLT2i in peritoneal dialysis patients.",
-    "source": "Nefrologia (Engl Ed)",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.nefroe.2026.501629"
-   },
-   {
-    "kind": "publicacion",
-    "title": "CYSTATIN IS SUPERIOR TO CREATININE FOR ASSESSING PROGNOSIS IN WOMEN WITH ALCOHOL-ASSOCIATED HEPATITIS.",
-    "source": "Gastroenterology",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1053/j.gastro.2026.11.028"
-   },
-   {
     "kind": "ensayo",
     "title": "A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer",
     "source": "ClinicalTrials.gov · NCT04486378 · terminated",
@@ -729,6 +715,20 @@
     "source": "ClinicalTrials.gov · NCT07067463 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT07067463"
+   },
+   {
+    "kind": "publicacion",
+    "title": "National survey on the use of SGLT2i in peritoneal dialysis patients.",
+    "source": "Nefrologia (Engl Ed)",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.nefroe.2026.501629"
+   },
+   {
+    "kind": "publicacion",
+    "title": "CYSTATIN IS SUPERIOR TO CREATININE FOR ASSESSING PROGNOSIS IN WOMEN WITH ALCOHOL-ASSOCIATED HEPATITIS.",
+    "source": "Gastroenterology",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1053/j.gastro.2026.11.028"
    },
    {
     "kind": "publicacion",
@@ -817,13 +817,6 @@
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUWs3U2dMQ1FiU2hjT0k5OFFGUXhvbHlnZVF2aEV1ZWJoMnVxQkRnbGQtXzFzLVdqVFZXSm1UbnAwY3ZfbEstcHZRS25SZV9fOWpKUTg5VzhTcE5mRnlEMVFScHpLaEFtVlpnbUllVGpqV3BxZmVoRzFBZThpSDNmLWVyMlB0eTZXZU1YTXlVRl9qRjI0N2NzZnMzU29ZdFo3ZlFhLU5rcENqa0R5SkN6enJ5ZHo1N282b2xsdWVmWGJ4dTg4MmdoQzcwb1lmdnFCc2dweG5OcjFVLWs?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
-    "source": "Ann Oncol",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.annonc.2026.12.006"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
     "source": "ClinicalTrials.gov · NCT07789015 · recruiting",
@@ -836,6 +829,13 @@
     "source": "ClinicalTrials.gov · NCT06959524 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT06959524"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
+    "source": "Ann Oncol",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.annonc.2026.12.006"
    },
    {
     "kind": "ensayo",
@@ -1219,18 +1219,18 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnNTZHNzbVpNU0RXWTZBZXd3SkU0MEcxWXRISU5YeTZydDhGR3VHUWZzUHRkdHl5eVZ0Z0ExaFBlZHJoNDh6WHdXYzdNN2NRUlVOQ2ppRmlLczZrbzBLRHhSLU9EUVNvdzVqVUNiNkw4Y3d1cjZPcG9BVlJqaVlpM2V4OTk0TU5SQnlQMFVIZ01OMXhpbXBZczJrLUd4V0c0YWJEZNIBqgFBVV95cUxQVUpSOGQtbm5TNlE0ZjhKRmFCZDJaSXBCMnNlNTJtY0NMQ2Ixck1SUDFkNEdXMWNlc0JJa1ZhQzdDbW9nNmVza3J0Z0lhV1p5d2Vvc29oZTdsN0JSNEg2WlQ3ajVjeUFKQ3RpLXJhWUd3MXYycDctdTdBU1hPdzB6M1RwaVV1Zl9JUUo1Yy0zZndTSUIyWEhjVHRNRmFzRHBOT2ZpSklYLVczZw?oc=5"
    },
    {
-    "kind": "publicacion",
-    "title": "Synovial sarcoma mimicking vascular and pseudovascular lesions.",
-    "source": "Histopathology",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1111/his.70331"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study of Ifinatamab Deruxtecan in Pediatric Participants With Relapsed or Refractory Solid Tumors (MK-9999-01D/LIGHTBEAM-U01)",
     "source": "ClinicalTrials.gov · NCT07630974 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT07630974"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Synovial sarcoma mimicking vascular and pseudovascular lesions.",
+    "source": "Histopathology",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1111/his.70331"
    },
    {
     "kind": "innovacion",
@@ -1449,6 +1449,13 @@
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RbzE5VmNSckp2dzRLQXMtSHdkMUtHVEhubGdUWEpZQ3ZFQjFTcnJRMmw4ZXZFaUJzZmF0MGsxd19EODRSNXRsUWpBblJyQjhqWXFPdkdJb2lnV3JqZzF6U1ZuaUtxQU9heGdaYVRkRGs?oc=5"
    },
    {
+    "kind": "ensayo",
+    "title": "Study of Sacituzumab Govitecan With Atropine to Improve Tolerability in Advanced TNBC and HR+/HER2- Breast Cancer",
+    "source": "ClinicalTrials.gov · NCT07367178 · recruiting",
+    "date": "2026-12-18",
+    "url": "https://clinicaltrials.gov/study/NCT07367178"
+   },
+   {
     "kind": "publicacion",
     "title": "Effectiveness of Upadacitinib for Paradoxical Psoriasis in Hidradenitis Suppurativa: A Multicenter Ambispective Study.",
     "source": "Int J Dermatol",
@@ -1461,13 +1468,6 @@
     "source": "Cureus",
     "date": "2026-12-18",
     "url": "https://europepmc.org/article/PMC/PMC13880145"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study of Sacituzumab Govitecan With Atropine to Improve Tolerability in Advanced TNBC and HR+/HER2- Breast Cancer",
-    "source": "ClinicalTrials.gov · NCT07367178 · recruiting",
-    "date": "2026-12-18",
-    "url": "https://clinicaltrials.gov/study/NCT07367178"
    }
   ],
   "hla": [
@@ -1681,13 +1681,6 @@
     "url": "https://doi.org/10.1038/s44321-026-00562-x"
    },
    {
-    "kind": "publicacion",
-    "title": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
-    "source": "Lancet Infect Dis",
-    "date": "2026-12-18",
-    "url": "https://doi.org/10.1016/s1473-3099(26)00583-9"
-   },
-   {
     "kind": "ensayo",
     "title": "A Study to Learn About the Study Medicine Ibuzatrelvir in Adults With COVID-19 Who Are Severely Immunocompromised",
     "source": "ClinicalTrials.gov · NCT07013474 · active not recruiting",
@@ -1700,6 +1693,13 @@
     "source": "ClinicalTrials.gov · NCT06679140 · active not recruiting",
     "date": "2026-12-18",
     "url": "https://clinicaltrials.gov/study/NCT06679140"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+    "source": "Lancet Infect Dis",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.1016/s1473-3099(26)00583-9"
    }
   ],
   "msd": [
@@ -2614,7 +2614,7 @@
    {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "cnic.es",
+    "source": "https://www.cnic.es/",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -3950,6 +3950,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El Gobierno de Ayuso vuelve a aprobar 400 millones para Quirón y Ribera Salud y evita mencionarlo ante los medios",
+    "source": "EL PAÍS",
+    "date": "2026-12-25T05:55:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOF91QTg4bEtxZEFtZnVOSGlTb2xDUDUzS2hMNE9IRnozbGxGd2R6SDkyYnJlMXotUGdmdVljTWZYZmlSeEVHaElhVDNBdXFjcWFQd3Bzc2tpNWZKT0RXUE13cEMyakgybmdDM1NDQmJyN3FUeXlMc0RFYmlKYW5XbDl1NjN0aWdmRmtCSVBYeDU3TnlEcEwwX3ltU3VNTGhfMmgtcXpXeElSOWgtUHhCT0NHN1ZFWjRQallUM2ktTWExYWxTZEUyM05sY1N5YnJfV0QtNDNsQW5qRWhIMm0tZ1RwUzk0c0Y0U01N?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La reforma a los seguros de gastos médicos: las claves de las nuevas disposiciones en México",
     "source": "EL PAÍS",
     "date": "2026-12-24T20:26:50.000Z",
@@ -4045,13 +4052,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-21T16:00:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPemQwUldVNEYzR3hKUG1peTlYdTEtWDBHaUJSa0RiUlZBSlhDb19ta1B2bUJMaFRFOU1RUGZ3dnpOdVc3NWwyenE5alZTcHZRUnE2NFlvRm85OHZDcHQwLThpa0twM0IyM2dmcWxwYWdwUC03U3NNMjh5S1ZpZWxfLUxUX211RExjaVlVd3FFbjlYTUJBQXFhUDducDhqX3FFUDRMZ3VxVDdfWmx0MkRSV3dBUUtRaHRrTFQ2b1paMV9SalBLMjRQUmUwc2lXam1sbFZlQXBTRVpGMEdKRFg2TXFNMmVLMHdmcVVUZFZJSdIBgwJBVV95cUxPc3V6UVF2STZ1NVprUVJ5ZHhGb1lLNU5kOFk0anJpcjVLRDlzRHZtY0FKQml2X1B6bEw0bk5tSnliNzd3REc3OE1zZ2FNLVI2dmI0ZGlvbFJxMXo3T0hhNWR4cXZzUmZ6dlB6ZFRRNDFxZTdsdm1oNFhEUnNCdkRCMklJUnB1R2ZqMmdMZFZGR0pLSy1DbW5uVFR3OW5FX1AzQWdJVlV4WGZ2ZDFrRzJHLXJ5cG1SRjdkTHVkYzZJTWVVRm5WWVhRNGZRM0wteWVKbk42eXNzMlJhYk92cmJPWU1md1M2T1dGS1J4Q3VmM3A5c1FYR19pRWlPMHpHak1VNzJN?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El hospital Arnau de Vilanova investiga un supuesto error de diagnóstico de un paciente con cáncer",
-    "source": "EL PAÍS",
-    "date": "2026-12-21T15:40:22.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYjZob0N3c3NKWm1CdjZTejlRbm1UMXFyRTZfRnhlNWZSbTZEdDlJNGZrVGNGcVliaGdqT1lmckRud2hmVzdDWUhYSXYxV29zbkpVa25uWC04bnNpRWEyd0pTT3h4aUI5ekdhUExkMnRKbUV2R0M3Z3lqV3pjb2ZZakI0LUhmcFRfcDduNlE3czVUMFMtQTdnYVp1eGZNS0wyNVlWZVNIWFlsNVNsN3dCS1d0MGQwMnUwcnk0U3I3RXZYcXp3eXU1OWhuc2JLcnhrc0FJLUY5UG11WVlWMkhNSVR5YWzSAfgBQVVfeXFMTVFXMDBkR29JbW40WG9GUTlJbU5SanM3TjV3VHJwSmtMQTNwYnlwV282NmxtZlhYTzZSeUdtVVNsd29yd3hWRWh5Y0Fsc19uV3d2T3hZTFBUdEsyTnpheUY2elJpMVJwZGE5YWRzbDlETTRaUEZGbzZHNDc1aW92TjhhSWxLc1V6ZWxXYlVIUkJkWFNSdF9VRUk0bkNJZzJQSzBSams1akNfMGpwX2o3RHJrZGhHZ1VjN1dUUGhVSFZsVjJ2YVlIWTU5aFF6TjVDeHpGOFJGYnd4OGktNUNwTkVaSTJueXB2VDNhRlg2cTlEZWhKLWJFQ3o?oc=5"
    }
   ],
   "elmundo": [
@@ -4768,12 +4768,28 @@
    "outlet": "Gaceta Médica"
   },
   {
+   "kind": "innovacion",
+   "title": "Investigación",
+   "source": "Gaceta Médica",
+   "date": "2026-12-23T16:09:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tUFJhZk90Ym1pWWxsSGc4N1BPa3ROSXQ0S2ROZ2dERUZfTkZhTS00Tk9rekpwRzZ5TnZKV2N3b25nTzUwMG1rNVZvRGd3YThpUlRVblp1dTY5TmM?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
    "kind": "noticia",
    "title": "Sin perder de vista la \"diana\": nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple",
    "source": "Gaceta Médica",
    "date": "2026-12-23T16:01:52.000Z",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "La alerta alimentaria por semillas tóxicas se amplía y afecta ya a 79 productos de diferentes marcas",
+   "source": "ConSalud",
+   "date": "2026-12-23T15:08:09.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2x3LU1PdGNvYXgzSktQdlluZ0FvdHJhTndPVVV1R1Bvd3Z4R0x3UmE0X3E3NEhJMFlXeTIyalFHU1d5X1NKSVFNamt1YXhkUTVleDJuYjRQamUxSkpwcUo2UjVEb0tyYVZxRl9sZDVGa3FjeVEtSm1ZdW1IZ1U4N25JZ1hkSnJoRzktLW10UWpPUG1wcmdpMzlsaEQ0U0Mwa0xQMWxaWUc5dnBycEdjREJvS2FHamhqbFluY1lRTUd3bnh4ejhYMDNmRmNDVEpyQTFNcklB?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4790,14 +4806,6 @@
    "date": "2026-12-23T14:26:48.000Z",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOUphaGc0YkptMUxfVXNUb0FwdnUydmd2R0pDQUtIelNmMWNZbXlJX0cyZlVBalZxUVpwYmRSbFE1TzBuVXprZ3ZfdDQ1VWdubkJLQUU0X3g1bjZ6SW04TlJkXzA5M1V3MWJrYzZDYkVvVXVkeEl1aURON2RTSEhYRzhnNlRGdG9WMExZMjZMeWtRSU10Y1ZSU1Z1Tmc0NXF5bDExMVc0Qm9MWVF4?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La Comunidad Valenciana recomienda utilizar mascarilla en centros sanitarios para prevenir virus respiratorios",
-   "source": "ConSalud",
-   "date": "2026-12-23T13:18:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRHR5Y19PcXltNWY1WkZNMktydi15QjlnWFQzZUp6Wi1scUdxSTNKX0t3NG1LY1BvWU1kUDlhSkJFa2E3RmRXQXNJVXNhaU9MRjB3MkpXYkM2dG5DeU5DQ1ZQU1J6NHhrVXRuMTB5LW9hUEw4MVc5Zm9BNmw1Z3ZvYUR4SVBCOEZSck90NVYtZWdEZmhxbzNQcFdVLUdodENJYl9fdmVRdk5zOTVYNXR5eTRpd1RSdVhVb1VORFRUb0VRVHJkdGFOWk5HRC1uMk4yR1FIcFlHOFFYanRlcFFCQUQwSk1DVUZKa2lUMUZaUnZTcmhkVlE?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4822,14 +4830,6 @@
    "date": "2026-12-23T11:08:27.000Z",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcUtycUpIWF9HUXhoTFZBRlBXRlhBN1JOZzlLUzlWYWJRcGlxNFowX2JLWTloZGVqR1NvYWFuWnFNNFJGUlRzYTVpSWE2cHFRWTU4eVFjRkx3a29sZDRWVFAwclUzM1J0SW9DUkY1aFlhRHQ2V012TGFFSEFwUVBzTVdkTmZrbjJ6aUc2NUZpalJsUlBCZTFKMWFNZjRCQQ?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La sanidad española avanza en atención domiciliaria, pero tiene pendiente la transformación digital",
-   "source": "iSanidad",
-   "date": "2026-12-23T10:08:40.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVRBbnd3QURzT1libHc1TUJOWDdVQ1pQWTNLb1R2eGpmTHpwZXlpUHJOUjVNbmFXenc2QXZVVW9vTGpVN2tNeWRRNVUwS3hlS093MEZBcHRKY0R0VUtFcUZFTkltZlRzNmVqSkJWN1ZidHJPd01ZZXdLa3ZfY1FmWUVYUEVqaktYdXFOSmNKdTJ1WjdOdFNHUzVnSVNxbjBDMHZoUEtZU253TWhaTUdjMUxIRQ?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
