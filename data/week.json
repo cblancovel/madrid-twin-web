@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:16:12.221Z",
+ "generated": "2026-12-25T22:04:57.427Z",
  "since": "2026-12-18",
  "until": "2026-12-25",
  "sedes": {
@@ -2770,7 +2770,7 @@
    {
     "kind": "innovacion",
     "title": "Más de cien grupos del CSIC se reúnen en la UNIA de Baeza para impulsar la investigación multidisciplinar contra el cáncer",
-    "source": "novaciencia.es",
+    "source": "Novaciencia",
     "date": "2026-11-05T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY0JTZ2QyWlZPSy1xYjdNY2dCQzFmMjc2dENPSlFRNGFLejBmaDJIQ3VHX1FMWjZfQnFOc3V0eW8wUnZrVTZNZjJROEQ3SWoyTXplMjVhd2tpMXZLMjZTU1FhS3NkdXdhbjdKZUhSOGRjaWdTWWtxWl9NUkRtQ1pnOVBnZVFsdW5lVHhtOFQyWGpmSHN1d1NoNFNsWldXVzR1Snhtc2M0M25kRlY4SjlLOVNsRkd4RkZNZWxpeHlFeW1HbEFkZGp1SG9SVFNxaHFrVGVHbE9CY3RvLU8tZTJR?oc=5"
    }
@@ -3120,6 +3120,13 @@
   "aemps": [
    {
     "kind": "innovacion",
+    "title": "La AEMPS avanza en la implementación del Reglamento europeo de Evaluación de Tecnologías Sanitarias",
+    "source": "Univadis",
+    "date": "2026-12-25T12:54:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMVlxTXJsRkNNU19HN1F4OFZlY1hMMnZvWmZMS2k1aTlVb2NlbXpkR2Fld3hudlNIS0ljRWhTTWpZWXVMeDBrRTUzYTFMcE5GVkdRa0JWWTd0LXpOU0h2cWQtMG1FWkRFMUxNOGhyN2lyMEY3RmRtX2N0Q0JpbUUxOWZWZmJGRk9Zcks1OWxnbGI2Z3FGdjROZU5hRV81SmplQTluYk16SQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La primera evaluación clínica conjunta europea con participación de la Aemps analiza un fármaco para cáncer de pulmón",
     "source": "iSanidad",
     "date": "2026-12-23T17:59:43.000Z",
@@ -3222,13 +3229,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-21T09:31:10.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU1labnQ3NU04M3JCRGM1SzRVOVRSemFNQXllRUZPVFI3OUJmSlAwZkMyd01nblNnV0NMbGZBeWFZeVJHTFJyXzI4RmZWRGpNYnV2NVItMDB0MnNZejZuc2VMOHZvQ183MV9VYkFycVppV2JxbzZDMXllTzB2Y1hsSExDc3lReHdlTnE2Uktfa1Z5U0ZhVHc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La AEMPS publica el Informe Anual de Vigilancia de Productos Sanitarios 2025",
-    "source": "Agencia Española de Medicamentos y Productos Sanitarios",
-    "date": "2026-12-21T08:00:05.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObTNtejlDQWkxNGNxUHJXbTRGMk8tLUxuQnBLdTR6cllOQ3VyclIzZnVOT2tPZWRPN1djLVVUbk5lV2dSSHBES2FwOUtrQmtZZG8xd2tlSDd0Yi1UUEJMaGtiSUVQS0V1RlBPVEV2WmZHY2lfd3JvRDJrOXZvY054QVgtRGhXOFhzVWt4SzBZcFdIaVpRYkdISVJlOTZIMS11dC1vWi1abjU4b25ZVDV3eTB4dWRLU3VlNk9WSXNFYnRya0IzZnJJSVFjV3lMdnpNbWcyeGZLUzRJZDUtVjVRTDRvNUF3M0pVN1BqdThlSXVaaU84SW0xZjB3TTNHRGlfSmc?oc=5"
    }
   ],
   "farmaindustria": [
@@ -3559,7 +3559,7 @@
     "kind": "noticia",
     "title": "El pueblo leonés que se adelantó a Asturias y levantó la primera gran siderurgia de España",
     "source": "Tribuna de León.",
-    "date": "2026-12-25T15:26:13.000Z",
+    "date": "2026-12-25T18:21:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTS1ZNzVpb3hQYUhRUllqWURTV0ZqLS1sS1A5ZVpCODY4QVhYNUM3RU1nc1IzTWdwekFaWldDOThTWnZkRzlWZDIyUTZDUEJnNUxEQkZERHJLT1pIN0dRaHZ3WXFDd3pnd2JyYlUydVRVcGRxa2REVnlCRXVoWEJWMWRJYWc1OC0xWEI1ck1vSkZ6VHQ0MkMxTkJnZWdVWFpOcFROVVJzd1E2OFg5elVEclg1Zi1OUEotWVhuWnhCMXMyTXltSGMzQzdZVnJHdGs?oc=5"
    },
    {
@@ -3614,9 +3614,9 @@
    {
     "kind": "noticia",
     "title": "Madrid lleva la movilidad autónoma al transporte de residuos en el nuevo Espacio Urbano Inteligente de Valdemingómez",
-    "source": "Diario del Ayuntamiento de Madrid",
-    "date": "2026-12-21T13:07:05.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMlFfcnh1TFFlY3pFMWNGSjRBMGc0VmR0RGctUDlkRHl3eW5pdzJGb3BkRmFpWGlZbXdONFNVckdrOXF5N1JsMmJNWkQtUnF4cUhCTEN2VjV4bl9KTkRYcnBNd0hXUnpiaTdZcUNZQlJkdE9HYm40cEY0Yl9rQWNLRkx6dTJkWnZmU0ozRVlUZmtpS2hwUjRrYTRlYkdnME9GMWk0TmxRLWRDVEwxS05wQnpLS08ydDJnbXJpemxGWUVWdDBvbXItSGNEdzY0cGZxdzN4MFZhZUp2RWlQdUFUUkhEcXlFeGZuX0VSSmNRTFhwVGZVekE?oc=5"
+    "source": "Ayuntamiento de Madrid",
+    "date": "2026-12-21T21:40:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPcnIzVXItZ092Z1hXTFJjQy1idmZCNlVNSHZjaGttaDl5bW5Qb2YyRXc0TEVsTXZwem9TQ3Q5RkFxR0VyQ0VJaFROZXlsUXhWekplbXlVdXJBYUdTZHZTSi1Rekx6aG1HLXhsNnVKTVZqU2tPM1VqNzJvc1lJeFJPekx5Y1gtNzByUmxlZ2lENG9TVF9FZWR1OXlSU2RqdnVaSGhVaFJOcHZwZXBxT3JiaXNuYk9MQW15Z00zYlIwZl9jWk9ybWhzUDNGekJ4WUkySHpIMjF1UEZQa09OS3Y5R2h0akh2YVdMWl85WDdFOGFNY042OHhDU19EVlVpbmVMZ3laUnRyYURYZEI2cURGSTFHMHdFWmdPTWxKb1I0M3pQNkJsdzB3dGhVOG5Lckp3V3JyWWFQdFRtQzI3anJXNkRGbGRzY1VuM3dmck0wbkxENzhSdDBZZXBZVzlEN0hUWjNIcFJNNGRFS2JKOTVGZktrVU5rY2I4dng3N3J1aVh3aC1SVDNtQW95SWxPa2tOZTVrajRGcTBCVzFvZU42V0I4ZURnNmtKV09pRUw2TzVwQ0E2QXNfXzdpMjgwUU81b3VZRDVWNDhrZXEtdGc?oc=5"
    },
    {
     "kind": "noticia",
@@ -3659,13 +3659,6 @@
     "source": "Nat Comput Sci",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1038/s43588-026-01098-3"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Universidad Politécnica de Madrid celebra sus 50 años de Campus Sur con una carrera contra la ELA",
-    "source": "MARCA",
-    "date": "2026-12-07T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHEzMnc4bFBvc1lqMmllSDlrZUdKeFdleHlYU1JZcmNnUnhyT2ktb1hPeFh6aWJvd3pjWHFQVE9PYmdwNS1BSjVZSEdPd2xrUFBwV1JmYWtudzJpamRVRDgtSEY2Zk1zRkFIelc4M0NUcWNsZ3RaYXFtZVBndDFUYzNMMkFnb296Z0ZZR3cyOERlRUMyd0VZcXFvSm1nWUVLTkdBalF2MEhCa3hZLVJjbHpDTlBYQnhPZ0dKR0J4UdIBvwFBVV95cUxOODVicjJSeXhSYndmMUhwVDV2R1ZxTHZwUUI5dFVaa1h0ZTZNLW90b3hWTjk5NTFGV2Vla2VuUTU5X2VmRUFzdXNOQWZUekhQTmRQN25QQm1iQVhlM3QyR19LYTg4S3BJaTAwbnpfUFlvR09YOHd4aWpMR0lvMnBJSWs3aHhiWWpadjBWRVpYcmJzbUxvTHJPM1ZVQlVreFRnNG5MUFl0MGl5dWt1ZUo0TXUzc2V2QmVjbzRpNVNvdw?oc=5"
    }
   ],
   "uc3m": [
@@ -3761,6 +3754,13 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFRYLVNKSlI2eHVSbUd5UEZubmpiWFN1YnFVVnJaNENhcWMybXJua2ZrTDNuYmtSN19ZREp0RFZxSzJCbk85NlJzWk52T1dqSTllN3pLZHRKTEQ5ZFRSWUU0WGNEcm45SFhDeVZoYTZ2SThHSjZFR1dTZmlBVDFjVmlBNGFOOGVNOTZDZ2tialZUWDJBREhaX1g2YWU0Q1BmZFVaMnFaYkZ2MVAyZmc?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
+    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
+    "date": "2026-10-09T13:49:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Universidad Carlos III de Madrid nombra catedrático de Economía al investigador Jan Stuhler",
     "source": "Getafe Central -",
@@ -3773,13 +3773,6 @@
     "source": "Indra Group",
     "date": "2026-06-26T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFRHV1NnQ0tRNXdPN1k0bUFhVzdra2k2bHpjbld4dnFxZHlEREtUZ1dyR1pwYzlrLXd1X3BFS1M4S1NVLXcxM3lfMjhfeUhuXzhuUkFYWmNzQzA2cXh1OGtmc0RLWjlTUFVHc3pOVGRqcWNYWDhJbDdHZEZiMkxGNHIzYnZIMVdIbFlhMDV1TnZBVkRlSUdINWRsN3hjVmphaE5JWTNjc01VaG01YVpNNUc2cUszQldVVVk3U1F0Vmxoa2hwUjJHcmI2RXhDWXVxdG4teTBVYkNQcjlBYmJPUEE1eHQ4dXVEQ3VXOTlyNTlUUlBLMmJ4aWp2OXVOQkc2b2pZMkxvUjRsUTJlS0hXWnpXWjc4ZFRBZEEzR3ZteEg5YXJJSENMSGMwcjU?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid formarán a los futuros ingenieros en Tecnologías Cuánticas de España",
-    "source": "Atalayar",
-    "date": "2026-06-26T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
    }
   ],
   "urjc": [
@@ -4768,18 +4761,18 @@
   },
   {
    "kind": "noticia",
-   "title": "España, entre los países más abiertos al contacto físico a pesar del riesgo de contagio",
+   "title": "El visor de historia clínica de Canarias supera los 2,17 millones de accesos de profesionales en 2026",
    "source": "ConSalud",
-   "date": "2026-12-24T08:46:33.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNC1RME93ZlhMaDY4UWkxRVByc2prSXJ2Vi03bG1LdUd5T3k0ai03NERwN2lzMk5WZ0cwamdJM1FmU0p3STNMVW5TVGlWbUt2TklHVlkzWnA1bDJzb2RYd2VJekZCQmN2cHNfaHJTLXBpblNUVml2RThBY0t3MWRGRDZNUnZpaXItdkxiaEdiVzRmZHZWQWxDRG44LU5zWC1pNDVQZzBFdUw5R0UzRUMwX1pJSU13TXl6MDJfSXpGbEhlaFU?oc=5",
+   "date": "2026-12-24T09:19:21.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmZMN3NkeENQM1NrbG5TU1RvUm95VU50X1FnZEJrbnlVclZLUExrR01IWnhwa09KZjNITWwtUkYzRXBTR1BNZ18wVXo4aGMxNHA2OG5SbUhkcEFTRUYxdnB3ZUkwT0hrbk4yVEs3T1N1Wmo2elNVdjNUdlhPanhOdWxqMjVfbFRDM0VCTVBoLVlBS1pQSFczUHB5eTZDZGZWWGtNVGJlUnVNWGxidmktWUc0UzRUNmhZS05GX0QwLTAzYTlJWGdZamtCeWttOTk4RTdHRktmZ1h1Wm5SekFnTUthdw?oc=5",
    "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
-   "title": "Un TAC abdominal podría revelar señales de riesgo cardiovascular, renal y metabólico sin pruebas adicionales",
+   "title": "España, entre los países más abiertos al contacto físico a pesar del riesgo de contagio",
    "source": "ConSalud",
-   "date": "2026-12-23T21:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTDV6blkteUhtN0FMU1pYS2dzTjlQTEt3eXYyLVpOeV9YUjByVktkTjBpWEREOTdVTFFnTF81YjJPNS1COWh1LXhZTnlWUzlqSm9GTTVuVm5vN25jLVZaVk5WTElMa0ZFZ1BCSXk1SGhQbkc1YnlzMkU3Um9oeDFSTnQ1MVBQMzhJYVdIM0RDRVFCRWsyYlBjNFRfNklZOGowR1lqQmxSV2k1dWs3b2oxUlNiRlFqQV9hUmc0eVBSRHlIb29wQjg3TEY2VC1OdzMxbVJXM043UV9ibUFHd0ROaE1GNU84Yl9WdlZxUXR6NFFWQQ?oc=5",
+   "date": "2026-12-24T08:46:33.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNC1RME93ZlhMaDY4UWkxRVByc2prSXJ2Vi03bG1LdUd5T3k0ai03NERwN2lzMk5WZ0cwamdJM1FmU0p3STNMVW5TVGlWbUt2TklHVlkzWnA1bDJzb2RYd2VJekZCQmN2cHNfaHJTLXBpblNUVml2RThBY0t3MWRGRDZNUnZpaXItdkxiaEdiVzRmZHZWQWxDRG44LU5zWC1pNDVQZzBFdUw5R0UzRUMwX1pJSU13TXl6MDJfSXpGbEhlaFU?oc=5",
    "outlet": "ConSalud"
   }
  ]
