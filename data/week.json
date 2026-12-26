@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:08:19.140Z",
+ "generated": "2026-12-26T15:56:57.024Z",
  "since": "2026-12-19",
  "until": "2026-12-26",
  "sedes": {
@@ -2656,6 +2656,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "La AEMPS actualiza la situación de suministro de los medicamentos análogos del GLP-1",
+    "source": "Vademecum",
+    "date": "2026-12-23T07:03:24.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX20zYm1OOXZ3bmUtemFXVURjMm5fYTNkcThPYWhfUkdlRUliN1B0bGtQcmZBNFNwWnFHWldRY2JBcjVoa2txS2FZMFV5ZF9zaVJTMVY0ZXg4NE9GaUozQ3dFeFN5QlB4ZFd0TkJxdUFncUVGSDhGZXo5NjBHeWZFYllYdGlldnN6ejhmQW1yZjE0NGJMdGlXRUxoSTVfc05YNmJKQ1lvN3lYbnVXbmRldVNDUmJ5U2lvbURKZWJENTRLWVduR25xb1lpUTJwVUVlU3lJSW1MM0FBRzZxVTJyVXdzeFliNkk?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Problema de suministro del medicamento Xenpozyme",
     "source": "Agencia Española de Medicamentos y Productos Sanitarios",
     "date": "2026-12-22T14:49:12.000Z",
@@ -2716,13 +2723,6 @@
     "source": "Agencia Española de Medicamentos y Productos Sanitarios",
     "date": "2026-12-21T11:39:21.000Z",
     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPeDdXSVZqZnJVSDdabGJnSHI4akFONjlTYkNETTdyODdURGZJeVdrVXR3dzc2VmdMcC1IcmRPVnB3UjRnZHpMODlZVG9rMGNQV2RkQnQwZ0RtQVhpOUtKZ2owNGhacTk4TXl5TmZrSC1SZ0dBcjBZWC1GRDRJbXpZSEF3STdXaDZNSEhWaENvaG43b2gySzRpTDM1THFKUk50WTQ0U1h1b2xvR3p1MTJVWlhMMkY4WDlJNldSUW1ZTVRTNWtqWHQxM251NEFkZE5kTHBRcVgyQlhrTmM3NS1NOE5feVI4TnFTWHFoSWg5RUxEU0t6emJkSDV1b3UyR3JLTEFCNDdZWW96YW8yTThkLUtlQTV6eVlyRWpPSjdZRU81M0QtRkM3czMtcXU0Uy1faGt1NA?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La AEMPS actualiza Herramienta de Información Farmacogenómica",
-    "source": "El Globalfarma",
-    "date": "2026-12-21T09:31:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU1labnQ3NU04M3JCRGM1SzRVOVRSemFNQXllRUZPVFI3OUJmSlAwZkMyd01nblNnV0NMbGZBeWFZeVJHTFJyXzI4RmZWRGpNYnV2NVItMDB0MnNZejZuc2VMOHZvQ183MV9VYkFycVppV2JxbzZDMXllTzB2Y1hsSExDc3lReHdlTnE2Uktfa1Z5U0ZhVHc?oc=5"
    }
   ],
   "farmaindustria": [
@@ -3313,25 +3313,11 @@
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ2RBbHZhME1fNDlBd0NXbFJyU1k4b3ZURWUzR1lydUlxNVJhVVBhTGZFcGs3SWFFaUdra2NiQ3F3QjZoYVROeVVLVjBBTm9xOVBOci16MVl3Y3hCSVFOTWlZWF9iOFlidE8tRmRVdHBLY0NLeVlPc0VvcnBvbWRGMllLUHlLVmt3b3VfYjM5TXdHMTF2R05qSnphVXEtYkhGZWNyNlU4UE9qeEpDd2RVcFFJQUQ2R1J6YjJYdWZnRVJOWHNxTmh5b1hrM214R2hfZFVzaUppM2czd2J0ZllOSFhiOHQ5U1ZwdXNR?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "Uso de Inteligencia Artificial en las aulas marca jornada académica con Universidad Rey Juan Carlos de España",
-    "source": "https://noticias.ucentral.cl/",
-    "date": "2026-12-15T14:24:05.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeENiWkIwaEJXX1dMd1FDSWsweExTUWU1aXMwTXNUTHdVY3l2YW9kaVNnOG9zczBtbFVqZ19ZXzhFT1FiMThpU1AwSFlBbFhRVTJ5QjM0RmhlclVXOVEyamNhVjZlNlZyOGpZcng5SHBVd1hBcjE2QktIWkM1X3dXMXUzOWhpR1dkNHc4M0tGOEs4Qzd2RWx4SDJYNFRYU0x4RmxLaEJlZy10N0RYRUJtSjJmNGpmeTlJX2J5Z0prTnRKNDhUU2xvNHRNRkRfZEhyOVNLbXdobTY3NmdSdG81ay1B?oc=5"
-   },
-   {
     "kind": "noticia",
     "title": "Comillas y la Universidad Rey Juan Carlos investigan el uso de las redes sociales y el bienestar de los adolescentes en colegios de la Compañía de Jesús",
     "source": "Universidad Pontificia Comillas",
     "date": "2026-12-01T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Universidad Rey Juan Carlos reivindica el legado del cine español en los V Premios a la Investigación Cinematográfica",
-    "source": "El Cierre Digital",
-    "date": "2026-11-25T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaXU2S3UtN1dtZkhjY0tJbUdUeTRCWE5iYmFlSExBeTNxYUF3dVItWGNEc0t0QzhnSVlxbXB4Ui1HYkpfLVlCYUtwNUp6TFpzcE8yZG5OcHlzWDJ0amJMS2pIdHIwZmh4aDA2Skd2ZnBOczdzOXFBalhzN2xLU3N4RWJoeVBUdkVEQzJSSkRUVk8yb1JtVHAwa3B2cWs4TWZMMExCSFlIWjFCOWNybHBSUzA5MTlVbEZULXZ4MlVobW9yMHk3S2VPVVp6SXh0LWJlelJXaGJB?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3367,6 +3353,20 @@
     "source": "lamarea.com",
     "date": "2026-07-29T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oVTRmZkNMdkRIUnlzdmJlWE9FcDhmb2wxem1DY3FkVEswbzBrYVlwZV9OWFNrVF8tZlE4aTRJbjh6VkJ4Mk93NEt2Z3BRbkFub3FsSF8xNDVJcVdRVTk2QWRJdmRZNWNrb0NZS2RodzVkbFJBdFBOQld1Yl9zdw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Universidad Rey Juan Carlos refuerza su liderazgo internacional en investigación sobre Inteligencia Artificial, creatividad y ética",
+    "source": "Universidad Rey Juan Carlos",
+    "date": "2026-06-17T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNOGRuUEY3T1V4UFNheldMU0IzZmEweHBIa0hoY0ZTME9RSTY1T09weWpqWWxVR2dQYUdVcHU3dEREalFCWWdYcERPaFNocm1iYWpCZFNlLTVrN2RoemdobEp4cU5maG90NF80TTF5bjZRUTdEZGFoeGpoZzlfMlJXekduY1RScXZsbW00ZExkWTNMOV9scUVCbXNUMlFDQnl0ZER2dzh1WGFTSEc1blFCNllVanpkVnlSWEZWekxnMjFnNXhUZjNnUEZmYmlUa2h1eUo5akg1ZnZoT3BDczFXbkpQVmpCa05LeTMtT3pTTmZIU3BSaWw5bkZnZlIzLVlTaXE5ZjNlZ29TbkUxNEZuSHl0Z0hJQnlLamVB?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Quirónsalud y la Universidad Rey Juan Carlos impulsan una Cátedra pionera en Cirugía Robótica",
+    "source": "El Independiente",
+    "date": "2026-05-14T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0VvTkJucmlYWjFDelFqLTJ4Zk10VG1maGFkbG1VbXExXzNHZ3RrcUVQMXVHQnlXeFFpb2tzY0hhOTBxTXRSeV9NOF9UVlJGRF9PTEtOYVlnQndhX0owcGJSVmxkUGsxYmZIZDBiM01CRFJYSHB0dEhrZEozblhzREZqZGtTWkd5aHJEMHoxeE9PQzRXRXlTLWlRNkVJS2NGNXJKRHp1NkZaQW5iSnFwRm5Db2J5X2szWGlHNUNfUWlydW5RcWx6NUkwZ01jOWVwenFpeDJEMlPSAd4BQVVfeXFMUDVUQ0pKVXdsY1QxZTQ0c3M5eUU2NlNwWUkwaEtlSnlLeXVLR1phUUd2M0V3RjJKREg5VTRKSGZNRDZ1bDR4dEgzYXd1cDU0RTAxSmNkblgzdzg0QWRKSWFQNFYxU1llWmFLazl6c1VXcFYzOEFkdGMwMGJGWFFaWXlBT0MtdDQ2MU1IQlhNaHRUeTEyQXpmZjNnSEtFc1htRV9zYlp1UTlCbUJaWmpSQ3FZR2YwVXF2Y3I2VUxHVm83QWg1LUhNZThOZ1VyXzhVQ1h6aGxxOVl1UEdOam1n?oc=5"
    }
   ],
   "uah": [
@@ -3935,6 +3935,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "El SERIS impulsa la estabilización con 28 plazas de médico de Urgencias Hospitalarias",
+    "source": "EFE - Agencia de noticias",
+    "date": "2026-12-25T06:31:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDJBRzNVbUNXZndHaDg3a215OWVnc0Y5TVkzMkxkc2dQYnhFNmpmcmlKZ3QyN2JsamIzREV6SGxHQUdEbjlkWHRKYktOdHNyUkpRY25mTWxGNXdlRTJSZWNzT0VDSVJTZHBZVXpKNDBXekc3VGg2Vkd2WG9NLU1iVWVxeXVPNXpVSFBDY1RhSkUwalRFeTRmbGJlTWczRXU2Vlo3V1dIS0V0WlJUSTBrdndySDhySnkyd0tmUnhzMA?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Por qué el baloncesto castiga tanto las rodillas y qué puedes hacer para evitar lesiones",
     "source": "EFE Salud",
     "date": "2026-12-24T07:34:45.000Z",
@@ -4114,6 +4121,14 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "Manipular cabezas y cuellos humanos en primero de Medicina aumenta el entusiasmo del estudiante",
+   "source": "Redacción Médica",
+   "date": "2026-12-26T13:26:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTGQweTJmdHVKN0VaaGNNMHB5RDhiQjVpLUladVN6X0ZjZHJBcnl3M0k0SlYzYS1GRGZxREU0VGdYUW10WUluWUp2cFVRTHlhVjJSZE5PUGp1V2xDRzNjYk5fSlVmZk0wVHNoTC1MdEJoZzMwYmJLd2JkUENaekpPUW42LU1saXI1ajFjSElOYmF0djVseVVIZHVyM3ZFekphZmJsdUgxd0JDb2l5bU04RmFZQ3BtUkZwZFVfaWtPU25qNkdrWFZqS2pjYXd2ZzlhZVVCWXhqWHhXendRcFRBQkdVMTBERnQ2c3RQN2dIeFBnZnk3dXZsUjBBVTJPM2vSAYQCQVVfeXFMT0ZvbGYwWkxuektLWDlUMUt6U3cwekhiazNHVUVzSTh1OGlpc0RVRjV6eGZ3LU1Ba24zZ0FIZHBDUEs1VXgtMUR4RWlXa3hoWkdFZXhRSFc4Q1M0TWJvakZ5X3BNa3lHRVNva0xualBkVV8zSTRTQktKMC1pRDl5d0E4TWJuWnlNUlh4c1Vyb1NnbHhqRXFNQW1Rc2w4UEhVRFdrQTR3dFZxTWkyWVNMTWlPT3FPSHlnSm8wcHdCUk9lSUoxWXVQWlV5MHBMRDFQUVE2YWRRZ20xd2JUT0J5Q0FVbkM4Z3NJblU1TS1tU0FOVE1jQjh2MEhESno5VVZrSk1BeXU?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "El eje intestino-cerebro: cómo las bacterias de la microbiota reescriben la actividad genética del cerebro al envejecer",
    "source": "Redacción Médica",
@@ -4144,6 +4159,14 @@
    "date": "2026-12-26T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZVN6ZmVVNmlhOXdfdzA3blVZQXJ2TG9HQl9rV1lFaVJrS0N5WHlvUmtVSlk4YlB3MUJuRmpMa3dZWnBnZWZLOF96OWZqRTJCamhzWkMtNUlVcUxSUkVzNVJfMnRWNlNBcE95VkIzNlVyeE43d19tdFplM1FwU0lEWUpsdWVOTHZmUjFxcl93V0RGTW5QdHJrWVRVT0FPT1dIOXNyMzdDZW03bzVRb3JCMi1kaDYwVGMwZzlrbVl5ZGVNUUdfNGVQRDVNR1EtcDZlYnhtdm1EUk9YWk5sNHVOYlUzTUEybi1qUVVOUmN2eHNLajBBMWpnUg?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión",
+   "source": "Redacción Médica",
+   "date": "2026-12-26T09:40:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -4227,27 +4250,11 @@
   },
   {
    "kind": "noticia",
-   "title": "Tu chatbot no es de fiar: si te empeñas en un error, terminan dándote la razón, aunque sea una burrada",
-   "source": "Redacción Médica",
-   "date": "2026-12-25T04:00:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVDFJWE8xUVhzNUFaRXZydVc0OGNYcmc3dDdKU0tFWndKRXlXd05GTFVRel9lN2hBb1ROMEI5NUl1bjAyTW5rSy1nQ0YxVUlKTkQyVDFrOHdKR0Q5M0V0cHFodXZwMDNmNXJaNXJEdk5CN3hyS0VZek1oaElpcVdlWk1PTXI0RHZ4QjhwZVJUN2loNkFEQy1NMllIblFRUWpaeVBUSmF3d0d3MVdOUTItTEJMemEwUzBfekFBemVYX004YlFONWtZX0hYcDBTMXBtbk1aem9kUXBTSTdJRlVlY3c1eTAxOERXOEViem5zdmNzM3pEa2xTRUk1Wk9Wb2ZrZVNSZ3JicHpNWWJfZWfSAZMCQVVfeXFMUFZEbkloN3hPeWRBYWp5bE85VlJlRUdhRGdudGxQN1hnQnpXZnVVaGN5V3dMWGVwdmZjRjYtOHRQQ1FRT3c0b3FIREt0emV1ZUJteXpLcURIQmZMSlY2aG1qRkt0MjhjMmNpMjktdmM3N0tyY0RQck5XeUgzVTcwSXlPaHRhYi1OSWxsNTZBVlVPUHd5VEdFS0M3bnIxY244X1dGR1pJWG5IMnVhZEZhY3pXWkFUOFZXWjRZNkdaSGNyeTZ5NnFTZXMzMXpKeV9DUGthSzhLSE9RcXQ1TjVPSFJfdXQwMTI5YV9HZkp4MDI1eGJKTEY3OUNXU3ZYQVE4dnlBeHN5bWNVSHV4MXAtU0xaek0?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Nuevos músculos artificiales capaces de sentir y reproducir los movimientos humanos",
    "source": "ConSalud",
    "date": "2026-12-24T21:30:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0tZaVpScUYyNXlCS3htbjlpQTFfSWtHX0VqemhnMG5oRGp2MWE0MGVFWUh4YjExM3hGUzU3QzFMa0JiWjM5b0lrd1ptZm1jaDFwN3ppUU5YYU5rRl9OZU5XY2JCeGg1b0MzV0JTemlqZV9Lem9YdmhqeXRmWnBseVdjS3ZGeThvRHpjcmZiQ19VWXItWVFSMEdtM1NHOGx3V1VWY01CMTU5b1FxRmxQRFZIbzlNd0cwQThJMDQ4VGxrZl9iQi1HbHh4LV9VTWUteHIyM1lRdw?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Felipe VI pone en valor el trabajo de los sanitarios ante las crisis de 2026: \"Hemos comprobado de nuevo su entrega\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-24T20:10:58.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNDhpckZrSmRLaVVxVDVQN2JGeHlxR2thblBlYzQ0bjhYOHdJNU5NUHVXS0Ixb21QbHFaOUQ1dmxocmNPRUQ4alBrZmpNeVN5Mzg3cmVnOUtxX2RjbEQ2VlpTZzVfMzc5MHRnb2FyWGZfMEdnZDZWaDVOdWUtWk02aGtGdVhPZnNQdzg1elFueUQ3bVRpUmxKZmVLdHRtREJocEdMUXhlVTE0V0MzWGtMN3RIOWQxVTNSUGI3NG1fTGkwRDhmR0Z1SHFRVXNtWm9aQjBwNllSVEs1eVltdW9KbU1seE5jbzlVYWlEdXlpaC1aWHliMThFbHhoMGQyTnBWVU5OYUZQTmM5d9IBjwJBVV95cUxOcUFFbnNucm03N0x5aWxxOVRqc25jd3l4RGFvMmdFNEZHV0xxNzhBRWJUS3dOcWc2RThpYmpkVDNiUWtnSmlyTjd3a05MUDNIZTVtekNrb1h1dXV5eXgwZFc0QTdkM3JPbUgyb3hSdmxnaDJmOEVqYm5VNjUyVnZ2REM5eE1rOVhGUTVOSEw1Rk9fay02QXlKQ1VJMFlzSHRXOENOckR2eDJDLVh0UHFsNHpSbEZyajBQYnBpZXZieDNyQlNMZGNjZ1dnRk40UDFvSWdEaEo1aGpLYmdFRHh4Zno0X0F0N1JnRGcyblhEVGNoRm9Xc1V3MXd2akJTQzZqVDhrMWRhcG43WVNGSVV3?oc=5",
-   "outlet": "Redacción Médica"
   }
  ]
 }
