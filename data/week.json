@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-27T13:57:19.080Z",
+ "generated": "2026-12-27T14:41:48.398Z",
  "since": "2026-12-20",
  "until": "2026-12-27",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "innovacion",
+    "title": "El cirujano extremeño del equipo de La Paz que ha salvado la vida a Julieta con un trasplante pulmonar pionero",
+    "source": "El Periódico Extremadura",
+    "date": "2026-12-27T14:09:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWU2VnJUdXFIYzFocnBueDdrQ3VOYkR3U1RfZUsySTluaDF6N0FQN3BQWFNJdGNkLXNSUVdaTGNhNjBWWmlHNEZ4WUZ4N05PS0FXeFBjT0t0Z3pLLUZFM2tyRW1hbDRrMWtFM3ZraWozWGRiMEFhQkFGUzJFVmF5OGtxaGVRRFZiRmw4LXRSTXNPazl0MnZMQTQ0am5aeXZGT1NfdWRHZVVmYXhnY0lSTkVTejXSAboBQVVfeXFMTS1hUVBQQXNNUndLMzFGZF9saXZXejJDZVJPcV9SdWJsdndIenpJWlRVeDFqb0tVdGNsZVQwR2V4a3FKWXpWcGZmbm9kS2dfZHV2NjNxMEVyZE0xWXVVYWp2bnpxWFBHbFF5VHNUUkhDVzBGZ0I1NlFlOEZQa19xRG1HdUNxNWtXOVlPQjF3M1BjNEtFb2VMWWl3Nk1BcnRXZ09OQkNvLXh6N3VXLUpXbi1KMHNHQVlTTFFR?oc=5"
+   },
    {
     "kind": "publicacion",
     "title": "Impact of systemic therapy for immune checkpoint inhibitor-induced psoriasis on cancer outcomes.",
@@ -108,13 +115,6 @@
     "source": "Expert Rev Hematol",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1080/17474086.2026.2783882"
-   },
-   {
-    "kind": "noticia",
-    "title": "Eduardo Velay, profesor de niños con cáncer: \"Incluso cuando saben que no hay esperanza, quieren venir a clase\"",
-    "source": "Telecinco",
-    "date": "2026-12-21T05:00:48.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHhhVTNRc25faERMODlJZXQ4QlZ6Q3pwNUFib3JjZFZzbnZrVm9EeGM4NElVV3J0UE9jRHozLWlVY2J6U3dFSmM1X2VkVDhNTERqY2JlcV9HYUQ4LTdBTnp3M2pQdktveEhwYVBlZ3M2LXQtcTQ1X3RjZFpZVVJ4dmhRREZIV0J1Zmt6d0MtSDhYTG1xZ3ROVzhWWVhmNGc0WUYyeUJmejFoQXFUYzF2WU1jbXJzWWc?oc=5"
    }
   ],
   "doce": [
@@ -596,6 +596,13 @@
     "url": "https://doi.org/10.1016/j.patol.2026.100915"
    },
    {
+    "kind": "innovacion",
+    "title": "La Fundación Jiménez Díaz logra un diagnóstico en el 90% de sus primeras broncoscopias robóticas",
+    "source": "Vozpopuli",
+    "date": "2026-12-22T17:41:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY3FwTWtERV93Y1hzTXhsVjBENHdGWWcwN2EtYTlYbU82MEVIRDY0d0kyZVl4b0JIZHFvRWM5RU9COWlnUmdTWnNnTlQwQ3BCVTFiYWJLUEtyTHBGc3pYT05FWE5rdEw3bmc4alFod20wcGQwRFE5ZWlhVFN4STJGRDdZYWlMbWZ2NlVyWFpPV25qc1JTUldzdC1kMnNtN2EyV0IzNUFJbkxYb0FYeWk4dmEzUThFUVplRTZWRnZPVEFnNUVPR2xBM0pWNXVYQ1hrNkHSAdcBQVVfeXFMUFNMTjhEeHotZDF6LW51OXhUQ1h6eXZaU0phT1djblpVRmRnM1lpeFVWaDNrVTg1VkVaeWg0UkNJdlQxOW12YXlIYzB4OThGb2IyTWw0cHJkX0Y1RDU4TXA0b1FUWEFWY2xkV1dLSGVMdmxZWWNaYWNSd3B2V05peHYxR0xvLU1aZVVIT3FqVHBSNEc3LXhtQnAyR0NVZzNEelQ5a2Y4bDlkTnVuTklXblo1SWpvSmZULWlrVncxU3c2Z3Y0cGVSRnc4WmlTQzVONEVwMF8zSEU?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El Hospital Universitario Fundación Jiménez Díaz recibe el aval europeo a la calidad asistencial de su Unidad de Ictus",
     "source": "Quirónsalud",
@@ -615,13 +622,6 @@
     "source": "Elplural.com",
     "date": "2026-12-22T08:46:54.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWFGWktVekFMcGVFVThlRWg2VzFEMVRwYUIzdE5OVHRqMVdSRzhRNk9uX29Uc2E1LU1wLUlhcVBEWEpuUzY4SzdJOU1BTW1FMm5BcVg3TWlqY28wS0pBc0JCODFoVzBPTGJUby1GZ080X2pYdHh6alNjSnZtSzhua3J2NkFhdGFJMG9LbGFCYmFiVGo3eGc0b2dXQVRCQdIBowFBVV95cUxQZl9mTHR3S0k3ZFpNdzJEQlFaOEZMOGV2YzlTbjBoMlhsTzQ1UHNESm5vcVkycWNmNVNXRTdlcTVhMWRfaGFnQnh2clkwNllCWEV6MVczNWVXU1B0dVpkUVBrdHAweTF3X2pScWtnWV9sMXdvMlR3aWQ0dG9lY0VNYnhNLXVKRGlISS1sOHV0LS1uZ295TTZzQUg2LUJQWTI2aU1v?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Fundación Jiménez Díaz logra un diagnóstico en el 90% de sus primeras broncoscopias robóticas",
-    "source": "El Confidencial",
-    "date": "2026-12-22T08:24:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTBRREt6bWVaSTF6SjRwWXl2Tmd5RzcwSGk1Y0dBRzA2WjNOMjBCZ0JKRDQ0dTQzWUw5djhyNWRrdzcybTFkdVJWYmFYeGFWem8zUGlXRUxDbldnRE05WlN5bnRGak9BcVdvSDhyQmtSY0R4S3VmcWZxeUMxZ3IwTUxBX1hzWWdwcnNjaVZvcnM1eFRPTFc3YWVDTEhwZDNZTUJpR1BRR085T3NIT1FQazRXOGkwRHlaX3pn?oc=5"
    },
    {
     "kind": "ensayo",
@@ -3276,6 +3276,13 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFRYLVNKSlI2eHVSbUd5UEZubmpiWFN1YnFVVnJaNENhcWMybXJua2ZrTDNuYmtSN19ZREp0RFZxSzJCbk85NlJzWk52T1dqSTllN3pLZHRKTEQ5ZFRSWUU0WGNEcm45SFhDeVZoYTZ2SThHSjZFR1dTZmlBVDFjVmlBNGFOOGVNOTZDZ2tialZUWDJBREhaX1g2YWU0Q1BmZFVaMnFaYkZ2MVAyZmc?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
+    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
+    "date": "2026-10-09T13:49:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Universidad Carlos III de Madrid nombra catedrático de Economía al investigador Jan Stuhler",
     "source": "Getafe Central -",
@@ -3302,13 +3309,6 @@
     "source": "El HuffPost",
     "date": "2026-04-27T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La princesa Leonor estudiará Ciencias Políticas en la Universidad Carlos III de Madrid",
-    "source": "Estrella Digital",
-    "date": "2026-04-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTjdhYjE4VHZZVWRjajlyUVBBVE9kME5JTzdzMm9WQ190dTlVN2N4dGZiMlgzdmFXVHZJekk2dzltRnhyc04wYlQyWk5NUUI0RGVkMEk3ZmRpZ0Z2eFk3NnJsVjgxT05ZaFlhaEZUZ1IyX2ItTzhhX2lMcFVTVmYwQnFwdF9KRmNRZWlJY3NXX0h5U0o2UjJ6aEh2ZllBSVcwUEVpdmJHMWExaTVRS3BIQTU4UjBZYVppV1JjSlhWMjExcXRjbkd2Z1o5cGdHR0s0RHVnWWxQTDJfLVVwNGotUFIwcXliT19U0gHuAUFVX3lxTFBBd2huQ3BQSVRMV0NIcGpNNTlvekZEZVBnYW9wMTR6MG40a2QyMk1najZSVFlWYjZad1FSUjBaSzVPZzlDd1llRzJoOEkwd042RUpSRDJvWkZhUEVEdjVGSUQ3emUyN0FBQXIydWs2ekU0OFJnX0hoaUhFY0RnVVFTOUFLQ3NIZjZ1OUpvN09RMUJFNlBQdDJzbzVwQVVTWTJQNkl6NXU5V3MxVG9TcXhnS0R3Q3FSdEdSRFdNengwUVIxNjNVdXJlcWFwcmk1ajZBT245Nkw1WnZTUk9GMmhjNWRrXzZOTmtzbmVzT1E?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3549,6 +3549,13 @@
   "elpais": [
    {
     "kind": "noticia",
+    "title": "Maradona, el ídolo al que nadie logró cuidar",
+    "source": "EL PAÍS",
+    "date": "2026-12-27T09:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT0VZa1NzQVUxY1JYbkFXbXVJcnVFRWZnUHlscG1IQXNMWUVGUTJWNTlCTHZqcmFVYkhSb3FOZmpRY2c3dXJCc2h0alJGdFQ1bU5aQ0ptSHhaU2pIQm9seUMzZl9fTGFEUGtoakdSRVB3d0FvelFGeXhWSHNyYXVpcFJtZE5DS1FoNUN5WUtQYjNPZ9IBpgFBVV95cUxNeW1wSXVWUEk5WUpEcDVvdkdtblR5V3JLYVJualdDMGxzUWpzcHdXbWNobFE0RkpIUHZSR2l3YjFieE1jTDNhdWVhNDJ6eUllV2lNUUlSTmZsQXpPYVc5aWl0V0hFcUlDTmxKUEZRdTVMV3M4dnB4WG8yd014ZDlJOUtpR1BPMzdHRHQ5S1o1N3FtemxxbFFoX0NUWUpQMGR4WE81bEZn?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El ‘mercado de la esperanza’ en reproducción asistida: falsas expectativas y técnicas sin evidencia con la promesa de un bebé",
     "source": "EL PAÍS",
     "date": "2026-12-27T04:30:00.000Z",
@@ -3651,13 +3658,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-22T16:20:04.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNGNScmp3TkVZUlpmSENqSUZ5SEVkVHhCajhtUXFRRTJPOEVFY2F1emtBTGduQ0hnM1psNFJHVHhmakNyZ1NUMVBDcXJwRWhvYVFQX18xd3RJZnB3NnpKbEVfb2NDdnpYQ1RfNmlXWUFIaktvYkp0aHdFWXhOV0h1OXZMcG5zZnp3NlJwVWpwd1FQaDZDNEJMc0V6QzRqT3cwSTFYVHlyaXJXNVNQUUY4VUtLYnQ1am9qdmxIZGh0M3JkaXVwUzVyb2luWmxlODRiM2hrbWVGeklyaTR0VmfSAfIBQVVfeXFMUHdrMjVvWVRZTEt0UDB5RlR2OUtySC1fNWlVal84eUVyVzBYeUxsbWpGWWRkcjVYdGZaMUx2V2FybnhFNTUtVXpMYTd2ZzdKTzY3YkxuM0JJT3FMX0g5b0hxT3gtTm9IY0VLSkZ4Z0tzLThvU2FiR0dzWFU3T01ZbVgtWl9ZZ2drY2s0bmwzUUNoSXVHYlFTZjh0SHVKcVM1Ny1lMlczYzZPVjc4RUZvZEtYNERqOXUtTF9DeEEtTTY4NEFOTXNvZVVtTzlUZXdnWkt1cS0zTEg2LVZTQ1hvSjBPdXZXQVNhanZrTkVMUDllU2c?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Un médico en el bolsillo 24/7 | La salud del futuro - Sanitas",
-    "source": "EL PAÍS",
-    "date": "2026-12-22T10:48:23.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcTRHazFCd09hLXZCeTlneEVwM2tJaDZRMHVXQzd4enk4czBGVUhOcy1kSkp2ZEJwNVNVTEhMSGh3bXpuMEVyNTRTNmk0WkpkbTBCYnhtd09XSHNiZWtxV2ZBSmthZjc1Ung3aFJWd0ZwN19EVTY2bFY5eG1rcWsxSWVZMEtCVTdnQmhVajMtYUJqUjlFTmFRNVA0bER6VGxqSG9WWDMxSXJTeFBGT1E?oc=5"
    }
   ],
   "elmundo": [
@@ -4007,7 +4007,7 @@
     "kind": "noticia",
     "title": "El legado de un adolescente en su lucha contra el cáncer: la sudadera de Javi",
     "source": "EFE Salud",
-    "date": "2026-12-27T08:10:50.000Z",
+    "date": "2026-12-27T08:10:51.000Z",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5"
    },
    {
