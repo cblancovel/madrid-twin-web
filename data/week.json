@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:04:24.030Z",
+ "generated": "2026-12-27T13:53:05.344Z",
  "since": "2026-12-20",
  "until": "2026-12-27",
  "sedes": {
@@ -405,7 +405,7 @@
    {
     "kind": "innovacion",
     "title": "Una investigación liderada desde Navarra desarrolla una aplicación para relojes inteligentes capaz de detectar alteraciones electrocardiográficas asociadas al infarto de miocardio",
-    "source": "Navarra.es",
+    "source": "navarra.es",
     "date": "2026-12-22T07:35:11.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbnNFYWFzeFR1TVRtdFA3QkZKOFhhSjN4ZDhXaEVTMk1RWXNPc3N0WGFINjQ5UDFETnE3Uzdtck42Tl9IY2oyXzdJTXpQVnk0YmFtRlNhd0xkdUh0dWN1WVJlOTRwUVh5dGhBOGROclZiaGVhLXM3SFVLVHZfeWdVMXdSYjlCNkJYVzFzcUQ4RVNFOUFWWFFkZllFdW1uLXpwYjduZFoyUXBBRXRtX3pGM3lVS0lITXNmOE00c2QzM2h1M1dtWC1iSVlTUWdVOVg0X0dtVm54bGdBVl9WVXJoWjBxbkRfbF9GanQzbXg1UExMU0ljVlNCRlNHNXRjckdRanRTWUtyaVY5OU91ZDROWXJ1NmcxQWpFVFBId00yYmpwNDNaalFQMTFoMWxkalJnRHRTeGNsQ0pfNzRtZFJVWQ?oc=5"
    },
@@ -2157,9 +2157,9 @@
    {
     "kind": "noticia",
     "title": "El CNIC se une a OneHeart para crear una red europea destinada a ofrecer una atención cardiovascular mejor y más equitativa",
-    "source": "https://www.cnic.es/",
-    "date": "2026-12-17T16:14:13.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRnNsejRCZnZBVGtZNktWMS1hd0ktZ1dsVjBRMUVtbDNTS25mNmM2RmduRHBNX2JvcWJzVXJkQXd4NFJKbjNPMVh2STJLLWxSNGRmSVFpQ1lnVFZ6VHVYOWJVVnZaQktTZWM0Tjg2d0J0WWs5RzU4a0d5enJjSjllTW9zdGxxRl9GT2dYb2JfQWl4cnVjWVh2NkNmWFpSYVUtbzFWek9FT1loRHFCOXF4VkEtOC1yeW5CY3g3dF9IWGc?oc=5"
+    "source": "Gaceta Médica",
+    "date": "2026-12-17T15:16:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEt2ZC1mV0YtdDZEM3lON0J4ZDdJeUNFZjcwV29NaC1HRVVac3gybXhXam5mbklBRGZxT1JYOGtBNnJ4T1lpQWJiSXJ6QzBMdTNjNkRfNi1JNDBmVzZmaWU2M0J1R0Q1WVRMLWdPemJRTnJSbEdHaEM4SjNabm01VEtaQlJkU29raUthdEI4Qy1oUnpNNnhkWl9pYWFfekFNU1NoVXpVTEJXa2FTenJwY1VQSzByaXRfeXFrMmxKYkRrQQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3777,6 +3777,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "El Colegio de Médicos de Toledo destina 20.900 euros a ayudas solidarias en 2026",
+    "source": "ABC",
+    "date": "2026-12-27T13:15:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQlJTYVg4dWRGOV9RU1JPQkUyZzBmb01nZnFvWkhNMzg0SV8yRmJwb1U5Mmo3RTdLRG5ERzZ6V0ZWZHAxZ3hESkgwdzF3N1dwWVYwX21hUDZvRTNLRS0zR2NvQjIyMzBKRUgtcnhIazF6eTZqT2lnWWZkaklBSzJxRm9NWkRxRXZWM2JlQnpOdWQ2WFJaU3NyejFlS3RGakxOd1VTSm8xWEhyVFp1clkwVWgxRVVkTWZfeW4wQzRrbDBqZ9IBxwFBVV95cUxNOVdhX3dnTlk5OHBxTU11N2pGdFZybzd4eFIyOTIzLS1OV0wwSllUcXM5MnBOZUkwRUVmZFNoeS03ZzlMVzkxQlhMcTRMaU9obWxKSkdadHRiR2xwYTBaRENLbHZtZjdXZnJVNlh4ZHNrUHd4aVJPMFNnOTNKTFJSblZVVzV3XzY2bjJqOGE4RHpHOGViQjY5cDFOaHdTcDF6eVlZQXJoUUJjbVRqNWpJVndXUnI3LUVhQ0trQWdXSGtaQmFlb3dv?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital de Alcázar incorpora un monitor para detectar de forma precoz crisis convulsivas en recién nacidos",
     "source": "ABC",
     "date": "2026-12-27T10:44:19.000Z",
@@ -3879,13 +3886,6 @@
     "source": "ABC",
     "date": "2026-12-26T04:39:51.000Z",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUEtsXzlIN1ptbjNYNVZWTUF4bmREckJMSVFPbWtEdm9NTXNuNlowUVB1eS1wcVhHQVhiRk1aQXpuUU9ELWFEaG5Eb1V4eHhWLWJsTkVpNWl1dkxjR0x3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 1002",
-    "source": "ABC",
-    "date": "2026-12-26T03:29:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pclQzcEZ3R3pqcG1Lc2pMTkswXzZxRVJzMldoUV9Ibi1FdVEwT3FtTFBaS0xxT2JybjdycHZBRFE4QmZROEEtTV82OXI3STRqbG5Kcy1VUkNFMGRaM1g0?oc=5"
    }
   ],
   "rtve": [
@@ -4000,8 +4000,8 @@
     "kind": "noticia",
     "title": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
     "source": "EFE - Agencia de noticias",
-    "date": "2026-12-27T11:47:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSE5QeEcybUhXeG40a2staW41OG5fYzVkMjRVMmVTa2FPclJ6NlNVLUFCWDlXWTVpM2lrdkg4MUZkMmZjNlFMNXBUNmpDMEN2YlFCaFQ1NEV4TlJkUjRVRGZPMk5acVdiTnJTWXczaUt4ZzNHZTFEQkFMb1AydHNNYTVvS2NyOUpQQXpXOUdWWXlfN2Z6UDJLQzVtWmhrX2U3QjJBRTVlUjlpMVh1eWRJT0lSbUlnS3c?oc=5"
+    "date": "2026-12-27T12:37:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3FaQnJ4OTRxUmpnRHFHaE0zQTRaUHplT05ud3hYSjlVT1Iwa0ZzZnJaSGJ0LWxUNEs0a1VlOTdZeWVlSmRrR0VCTkJhTDBfV2ZBOXhPc1p3YTdJdnMxaGpCYUVpQWllLWZpLVJPcTRGNGRsNVRHQUZRbDRVTEdSZkF1Umx2elpZeXJockZUeGdMS19DMmJDVDFVZXFhWlY3R3VXZlkwS2xMUlNaRFRvWGFWa3JyVGN1UmNFWkpwRmRQUnpjU0E?oc=5"
    },
    {
     "kind": "noticia",
@@ -4179,6 +4179,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Los internistas alertan de los nuevos retos asistenciales que plantea el envejecimiento de las personas con VIH",
+   "source": "iSanidad",
+   "date": "2026-12-27T11:29:35.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWxJSTVqQ1NjVmp6eHpmS1Z2bnpmSFVZT3pGMjJobGJOZ1Nwbmh1V194aWc2MHVlalJwVXhjMFFkZXlfLWpBenA1dlRGNGZDV1JrNlNfVjF4UzhKR1BRVGlicXRTd2Nfdk5yeG03d1dHdjM0NW9kYU9PUEZKbEVpZHY2MHY0dmx0Slo0QndyYmhDT3JCa3c1U0RWMFY1dUhiV0IyZDFYSkxHMi13R3JHZ3hjWDFuRlZUa0lfOVBFM044QWFQZ2dkWTBFT0ZqSUVmTlZZS003MA?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Una planta de tabaco abre la puerta a abaratar uno de los tratamientos contra el cáncer",
    "source": "ConSalud",
    "date": "2026-12-27T11:00:02.000Z",
@@ -4199,14 +4207,6 @@
    "source": "iSanidad",
    "date": "2026-12-27T10:14:03.000Z",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTU9LNHQwcUU2WDFsUDdLbTBvR0V4MnE1bU9nNjZweWxJNVdmTXFhS2xOb04yVE5sOGstMnYySVl5ZHZzamxWUlljMXJ5djdMaGlMQmhOQ1BBRHhLalJSb3FlemdLZjZqNUMwTHVudlBMeVZObG9Fd3pyVFFpcVFDYzMxRnZmYlJ6bGxsYW5XUjRHa2ZKYWJZOS1IeEp0VVl2cUNmZTZnZ3BKOEJ6ZWhvcEZWLW5BN3BJbUJqOTUwMnlLa1cwRnhRaUJucE4?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La activación de una proteína en cáncer de ovario transforma sus células hasta semejarse a las del tumor testicular",
-   "source": "iSanidad",
-   "date": "2026-12-27T10:14:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXQwcFZlczlfbHBhbmJQajViM0gzNlo2bTZ0Y0o4WGZpRXRrUmRPNExhd1FHa2w0aUxsSTJ3c1kydEU2eWtJc2N3dm0tOWhvMzh3ZmI3RlZQa0VVZ1NBaTVnT2N1cW1YYkJwR04zMlhvM21XZHMyWTZjTVJvQndhRTk4Z0RJUTFSRmxzcXd6SmZHbXVCLWJwck5PcUt0SS1ILVhtS01MMHVzSDNDcGVNVWhFdnhOeXRGZFE?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -4251,6 +4251,14 @@
   },
   {
    "kind": "noticia",
+   "title": "La ciencia aclara las dudas sobre el cribado de cáncer de próstata: es clave para evitar sobretratamientos",
+   "source": "Redacción Médica",
+   "date": "2026-12-27T09:01:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQU3FCREYyZWxkeVVDYUFxM1R4a1BDUWZCNGYyZS13aFM2OGRnUl94RERnMmliRV9zUDctU1R5UHdfcTh3cEJUa1JTTjY0MnRZUFJLcXplUkZNRlB6MUJGckt4UWZidWRxMHJ6ZHZtdGoxUVJDX1dIQnduM1ZEa2pDWDFTcWMzc19vOEJaU1F1OFpqc2g2SnRGUEx5VUlUNEl3ZEdzQUZwQnBmd1VJNXZPeG5xSnRYbXZZZFI1Z19VV1E0SHJRWEZ4WE5nenFsMkxzRnBVay1YZHFfbDR1VjNSX2V0cWFQRWZ1Um5rT2xiVTE2R1JjWVQwQ3RaWGhwUVlYLV83aWdxLVlSdlVW0gGSAkFVX3lxTE8yX3U5NlJJWC1JOFdQX1VVZ0otcUxZdVFsRFo0dzMyNjMybmtEZmJ3Rmh1eS1TbmdjUnU0a1MwM2lYUzBSNXhIU25BNk1UVWhreGwwRGZfdmZQNmR1UjJoRjJlNFF2STQ1aGJIaTRnamJnQzFhUkwweGlIZlRQSEZCdTVmSUQ5cDVQRXNTcm5DZjRlV0puUzI4Mzh0TEtiUjZuSk9xZ2FXZXgyYTlHMDRVOUlpRGcwTGEtQ2xnS2pfUDVseGtuWGxjS3dTVmtoMHJCUDlhYmZwVy1ETXNSQ2RMbWk4R1hBdFZJXzUxTS0ybWxlZXNHaGFoNXd6ajJkTWxJLUVkajlpeF9sd29tZWFjX0E?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "La exposición prenatal a insecticidas se relaciona con alteraciones cognitivas en los niños",
    "source": "ConSalud",
    "date": "2026-12-27T07:00:02.000Z",
@@ -4263,6 +4271,14 @@
    "source": "Redacción Médica",
    "date": "2026-12-27T04:00:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSXNnSXlPRldHZ2hPZXpNSGY2X0VJQ0NDdUpVNFR6ZEQtU1QxYWJaaXNSNjVLcm5WalhXazhGRDd4aE1uYjlfbG1WVkRwekd4cjZFZ0FQQXNENkJNalk2NkpTaXZELWhhRWdRVnhkQjI0eGJpYXdrdFluNXhtZVVGUnl1d05BNHBtaG80ZTl4Zlh6YmZOekJyUXA3VjBWamlNS2NwMGJxd29nYkxrb0RvYmtYMEJ5dHVjNVJsNjhkN3FQSWJxZEZhakduQ0hOQzVmdlhJNHNjRmNuMHJwQVhaQUV2UjRPM19jZUVNY1Awd1NSRWdaV19leWJCdDhQczdpTk05bF91bGlmZDQwMGExdDZ5a9IBmAJBVV95cUxPYzBPLUlFdElvQWc0U3VUMEdaaGtVLW1CMG1WR2NsZXFkUDRmXy1CWTUyTnNQRkNzalUwY2FhbzdKMEEzMVBibGlxOEdQUDdrRkE0R3RZOUtaZVRrYVc1M1NuSVY5QWNMNlNoREJkbFNITnFTbUJleTRRNG9Od1lqZ25BUXlkdzBRN3YxV2h2SmRCR1poa3VtUjBWLThLNjczc2hyODlEeW9fNjMzWGlpZWx2bVpxMzVKRGdHa01iS3EtbTdUU2NUZjJsSVI4dl80OFBNQVFqOWtrbjVqVmg0WHNZRGtweGJ0a1pHN2hiS2xRMnYwWjUxSXJXVG10NTM4SWxJVlRtejFGSm5NTVA0cGxkUnZBZDdU?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Ni Málaga ni Granada: el segundo hospital andaluz con más plazas MIR en 2027 está en Córdoba",
+   "source": "Redacción Médica",
+   "date": "2026-12-27T04:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOckhDY0l3cUp6ZXFXaWl6cVY5MGtnckVSc0IwaGFQbGRsMzh5S05zY0JNbllOSGp5ZGNnRmFUSmMtTUN2UDZNY3p6eEh6QmYxNEJhNkpiQ1F0VUFQMWU1THpSQlozcHFkWXIxMVhLT3RtS3h2dUhNTHlhWkp1d0l0U2JTSU1jQTJrVmVJUlplTGZzTDMycjBBbnVUWWhiOFNTM1ZzTE5kN1dFMkZOQjEwdEJ2ZVA2UHRuTnVHZjZQTlpCZFM0c0ZKb3pRamdKQlI3Z0tZVUdQblNWXzB2RGJKdDF1SkVtY2vSAewBQVVfeXFMUDVycUYtd3RJd2twdDJ5aUFPS3o2NlA3SEZfMmkyTXU5aVoxcmVlbWxaZ2hPa1pGcFJkMVUtcGJXMXY2NzByY3ZtZ094SEFWTndmTnRCa05haEhZUk1VUGoxTVdoRjl2OU5abm9vNTFrUDk1QWs1T1VDNVdfbzl0ODQwZkIwYTFobXpvMUc0Z25GWm5DUmdsTm16cmc4NXFFTlBYa1p4U0lEV2diN1oyZTlUbHM2VllCYlptSnhQSkgzOWtXdGQxUTJkQjNBejZranFfbjcwb1NzU29mNG1vMkFTQUtWX3hfSTFCS1c?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -4331,14 +4347,6 @@
   },
   {
    "kind": "innovacion",
-   "title": "El eje intestino-cerebro: cómo las bacterias de la microbiota reescriben la actividad genética del cerebro al envejecer",
-   "source": "Redacción Médica",
-   "date": "2026-12-26T12:02:30.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbklSc193MEhidEFvV1pRcHJuSzlhaF9HaHloR3dXRGw0ajFqN3Zyb2s3MzdMRDhzTnVhb3pDMmFRdzluTXhzQ2l5eE1NVk9ZLTdxRkxSSmxQZ0k0ZXkyRDdMN1dDWTg3MHdOVXRKTG1XV3lvX3lSdzFVLXQwM1E4VVppSnVmbU5IMVNuZFgtWlAzR0VZOU9XU2lDTmR5d2ZzY0QtbVhFVGRWWDNYcW5pXzlEQWZkd2t1QThFajFxaXJOVlkzdXlkbjJlbDhJbUJ6dDFvVHJuUE9JcnlQcFJQX1pwSEhkSnRVNURIQ3ZqY21ScUZIWnhTb09DUlRyeXZPV2ViZ0FuMGFyWVV4dEHSAZMCQVVfeXFMTnV5TVdGTjBISWdZOFQycTN1NG9nMzByMXlqQVk2SVhaQzBlQ1VKX1FuTGpxWjFVTFJmcGEzbFdldHFvM3lncTZobjF1c3NyeXNxTDZ0Zm56LWNaTGFub2FhVzZxNkdKbUxCOXJqZDhCUHV1TkoyTXdwZTRnajdVWkIwaFlVSlQtMHdZT2ZteloyckpWak5PNXpRTG9fWVl5V01uYXVLaHBsWldGRTY0TDhuWnE4WXFMZlNYX3FCdGlaRFphRmVyQ0NuWDVocXlEdWZPRHdWZW1tTzhVajgtYk1PTElFUzNlQ0JkazZGZEF2My1GNFpOaHRhVE1SSndvd0ptNTA4UVlTTE1UYmZCOXFsSWc?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
    "title": "IA en medicina y renuncia a pensar: la nueva era",
    "source": "Gaceta Médica",
    "date": "2026-12-26T11:08:01.000Z",
@@ -4352,14 +4360,6 @@
    "date": "2026-12-26T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZVN6ZmVVNmlhOXdfdzA3blVZQXJ2TG9HQl9rV1lFaVJrS0N5WHlvUmtVSlk4YlB3MUJuRmpMa3dZWnBnZWZLOF96OWZqRTJCamhzWkMtNUlVcUxSUkVzNVJfMnRWNlNBcE95VkIzNlVyeE43d19tdFplM1FwU0lEWUpsdWVOTHZmUjFxcl93V0RGTW5QdHJrWVRVT0FPT1dIOXNyMzdDZW03bzVRb3JCMi1kaDYwVGMwZzlrbVl5ZGVNUUdfNGVQRDVNR1EtcDZlYnhtdm1EUk9YWk5sNHVOYlUzTUEybi1qUVVOUmN2eHNLajBBMWpnUg?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión",
-   "source": "Redacción Médica",
-   "date": "2026-12-26T09:40:34.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
