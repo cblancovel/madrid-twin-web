@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:49:28.433Z",
+ "generated": "2026-12-27T10:38:04.751Z",
  "since": "2026-12-20",
  "until": "2026-12-27",
  "sedes": {
@@ -233,6 +233,13 @@
   ],
   "gmaranon": [
    {
+    "kind": "noticia",
+    "title": "El IMIDRA y el Gregorio Marañón prorrogan su acuerdo científico",
+    "source": "boletinbien.com",
+    "date": "2026-12-26T12:07:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV1NBdEhuM1dQbG9VXy1sZmpsREttTGFsTW10UVRnZ0tMOHJ3Y2FzVHhZV1ZqWlViUFFaX2VkOWJ4cVlCUFdyUU50RGFPYVVXWGhaLVlVcXY3RnRkVWdYbVUtczRRSGZxS0l5dUsyX1BSYUNSaDVRMXdnaGlFYl9aeWNWV0xCaVlqbVNlN2ZUaXZOZWdRdXdpWlR2Wks5Zlp2aHdXbTdTRW5qTlhKNXhZaURfbkVvZll5V05rMjBydGlpakh2cjc1Wg?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Undifferentiated connective tissue disease versus systemic lupus erythematosus in pregnancy: a multicentre cohort study of maternal and fetal outcomes.",
     "source": "RMD Open",
@@ -336,13 +343,6 @@
     "source": "ClinicalTrials.gov · NCT06295731 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT06295731"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.",
-    "source": "Ann Oncol",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.annonc.2026.12.010"
    }
   ],
   "rycajal": [
@@ -2136,9 +2136,9 @@
    {
     "kind": "noticia",
     "title": "El CNIC se une a OneHeart para crear una red europea destinada a ofrecer una atención cardiovascular mejor y más equitativa",
-    "source": "cnic.es",
-    "date": "2026-12-17T16:14:13.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRnNsejRCZnZBVGtZNktWMS1hd0ktZ1dsVjBRMUVtbDNTS25mNmM2RmduRHBNX2JvcWJzVXJkQXd4NFJKbjNPMVh2STJLLWxSNGRmSVFpQ1lnVFZ6VHVYOWJVVnZaQktTZWM0Tjg2d0J0WWs5RzU4a0d5enJjSjllTW9zdGxxRl9GT2dYb2JfQWl4cnVjWVh2NkNmWFpSYVUtbzFWek9FT1loRHFCOXF4VkEtOC1yeW5CY3g3dF9IWGc?oc=5"
+    "source": "Gaceta Médica",
+    "date": "2026-12-17T15:16:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEt2ZC1mV0YtdDZEM3lON0J4ZDdJeUNFZjcwV29NaC1HRVVac3gybXhXam5mbklBRGZxT1JYOGtBNnJ4T1lpQWJiSXJ6QzBMdTNjNkRfNi1JNDBmVzZmaWU2M0J1R0Q1WVRMLWdPemJRTnJSbEdHaEM4SjNabm01VEtaQlJkU29raUthdEI4Qy1oUnpNNnhkWl9pYWFfekFNU1NoVXpVTEJXa2FTenJwY1VQSzByaXRfeXFrMmxKYkRrQQ?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3488,6 +3488,41 @@
     "source": "J Med Chem",
     "date": "2026-12-21",
     "url": "https://doi.org/10.1021/acs.jmedchem.6c02981"
+   },
+   {
+    "kind": "noticia",
+    "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
+    "source": "Portal de Comunicación UAH",
+    "date": "2026-12-17T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZ2tSdG04ck9iY2VoSTZNRkhocUt6dDNKa3pVeGpXeHl3aEdFTnh5a1N1VGU4UTZORHFVbVpmNEdQZkRZeHA0d1dQaDZPZUREYmFYcW8yUzNNVlBjRzdmaHRQVENNdDNSZWxUQ0QySm1JWjVOdUhYbWJZTlpZcWxQdWlzcm12alc0Z001VnRNRnNNZDJpMG5xcHlzc3VXSlk4aDZ1OU9ickExNU1oQ2pGLVdsc0xxOEhtNlVMSjlDcks5clg2X3dEc0wtUTVjbjJiZnRINjF3UXVwOF8zSmp2bmFCUFM1WU00a045Ql9OMzRSeFlLdFFMS3YzSVU3b00xb1pzMHBkODExQnZfSUE?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-11-26T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La Universidad de Alcalá celebra la Semana de la Ciencia",
+    "source": "Universidad de Alcalá (UAH)",
+    "date": "2026-11-12T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlhUzNqU2ZLWnZPMXQ4MDhVdjlFakVnQjEwdVM3U2QzUzEzRVJhck5FMWF1elQ3NElwbzFRb3ZHYkF1akVKWTJVa0VjYUdUcWdpRFA5YVAxQmN4eUFtQzF3aEZnY3dwd1IxV0ItS1VtaHpBRmExNWhzbXI0VUFuN2NVTjhZektIZHNmTy1MNlNORnZqdnNPOWFaenhHZ0ppbXZRcXYzYkFIdEhJQUhPc1lEdDNyQ0E5?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Universidad de Alcalá entrega los Premios Doctora de Alcalá a la Excelencia Investigadora",
+    "source": "Universidad de Alcalá (UAH)",
+    "date": "2026-10-30T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR3FrQm1odUFHQTgweVZIc3BMOXB4UGFvVjJwVHN6aHZIVjdxQ1gyLXhTV25VSDI0Z3d2c05oZ0RUVFpBeElXZEVyWEZwLTBwZEUzbnRQX1lqNlNyZnoxRkt0UXJlX3V2Q1FEalU0ZVd0dkd4T0JNMjB3Qi1nVVRORTVBOThVVHN3S1VDbG1RWE82MEpzZXVEX1VOR0RyZmV1X1JDUTFuN2dDSHpHU3FpSzZ3RlRlb293T1g2bWk3NTFxM1laNFdQWFhNTWNUNXl6ZWV5Mnp0eWNIRE1xcUF5dWpzcGt5QVZP?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Hospital Príncipe de Asturias y la Universidad de Alcalá participan en el desarrollo de un sistema de IA para detectar una de las infecciones sexuales más frecuentes",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-10-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONUxiU1kxcEg2MmJ5Mkl1M2ZHSWN6RTBobENjSTM1b0ZQakREcGNXXzJiUk41aE1weWdnQU95OFJ4ZUtJWG5WUW9kcTdYSHhLRzR6NU10dURhSEVROUZkLUZEZnE3VjhTSzh6eVFRcDNYbm5fVVlVSXlJcThlWVpEM3AyV2FSV0NIWnhxUnpkQ2haRV9QZ3R3SzR4MTZHSVJoMHk1Um9Xc0NqN2FiWEd3eS1DcDEtSVh5aU04eHpmdXBxN0lNT1hDVHFhc3RiM1BFZjQ0bzkzVW8yN2h0NlUxUnRCQXJnbURjdmNULVVzUWgwTENt?oc=5"
    }
   ],
   "elpais": [
@@ -3607,6 +3642,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Un estudio analiza la movilidad en el entorno del nuevo Hospital General de Castellón",
+    "source": "castellonaldia.elmundo.es",
+    "date": "2026-12-27T10:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa0JLS2thc2JwMkt6SGU2OV9sRnBSMDlHc1cxM3FqSEFrZGgtaHZGcmpOekFiX19uTklhYlEzdzFFN2pkdUJzRy1zLXFEY2lqYVpJRXFIb2g2bkFtd1VoRnlHVF82TUtQZXFyNlZUTGJTazNIVjRaNWNiX25UNkxoUUVFRXlmSjloaUl0SFYwM3pQQ3BEMlM3cjE5SVk1NlhoYmlZQ1RZalY2QjJNYmhlZHBrMW56bWlmU1VIazlKVUU1WUJnU0NlXzRuU19raUZ0MEVSSg?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La farmacéutica española experta en nanomedicina que busca destruir el cáncer y ha logrado regenerar huesos con nuestras propias defensas",
     "source": "El Mundo",
     "date": "2026-12-26T12:18:06.000Z",
@@ -3709,13 +3751,6 @@
     "source": "El Mundo",
     "date": "2026-12-22T18:50:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVWDliTUJvUEF0WXBMVklLaWgtMXUzLXFkQTB0WjJRQ2hUQVVZQ0xWbk1TTUxMcDNITFdoUHp6d1pzSkZQNDZBY1p0ZVpxNGxBUndCZUtsdXFrVTdZZFpwby1QOVpKV3Z1QUlBcHpYRWNXQkt3STVYeXZhcHfSAXxBVV95cUxNalEzaG50aWxENXhWSjVHWlVFeHZPTC1VTFNRdkx6ckIxWGZTTUFLLXh1QmlWRE9XV0J0M2RMNDhpd0ZzUlROQkx6UWVOZ0tYdktma0xfRjhiNFJBbC1kclRrcEU1WDdwM0VTMVlFaHJ3Z1Z2cmZFRUpSRDZo?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La alerta por semillas tóxicas se extiende a más marcas de pimienta",
-    "source": "El Mundo",
-    "date": "2026-12-22T18:21:07.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BR05rYVNyWUJHV3pPUjZKYlZIczlZeER0a0Rnc1FDS3dsNV9lak5wZEcxcnhWYzNXcHEyN2kwbjdiV3VzZTdlbldPVFVrLXhONFhFRkp5b0dDSXBUdk5Vd3ItdmdsLW1jaHluVWduVE56Q0Q5anZHUtIBeEFVX3lxTE9aQjN0Tmk1ZXc5WnFBM0pUdjFWS1hmWUpaREdYR0h1bHUxVjdvdEF2eUQtQk5xLXRpMVFZcTJKaVBGbzhSd3RCbGhaZ0Jtb2NDXzlBSGRHYjNKR3RacTVlUjRDVExJS2dsd3pORHRwaGVMNUJzaHBKeQ?oc=5"
    }
   ],
   "abc": [
@@ -4100,11 +4135,83 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "Los 11 ensayos clínicos que pueden marcar la investigación biomédica en 2027",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:14:10.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkxzMDFYdU5jNGRZYWROSDZ3R1pzc3RtTEZJYTRTSmwtRFZaYkdpbkhaN0dXbFhpUVJ6MEI0MGI0aHVaTVVndVQ5MEpzdHBFQzQwdHhNRzVwR2EyeEZCUm9IaWR0MWJtRWI2Wk4zdlBlZFIzUHRaWTZJdnNSTTViSkhVaW5CR2lBazRpSlBzLUgzOTZQR0d5NlN1WEE2Q2kyUHJrQnBfNWg?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La FDA autoriza Galleri, una prueba de sangre para detectar señales de múltiples tipos de cáncer",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:14:08.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejY0YUFpaTFwMVNncTVreHNhcXdGZ1JkZDViRURDNXFndldickY3a3NZV09famU1eUhkMEF2b3ZZd21ITHdJUk5QX3Nsb1N4WndsQnVGYlhEVmU3ODROa3JlNmpteVFxaVFrSTFIcVJBZ3d5X01MRU5FekZHWndtUUVwVW1ySjVvaHdscGgxT2FfWHdiM09fRjF1T1E4bG9YOVp0Zmt4MVQ3ZUhtMUEyNWdUZ0pJOVZzZFFXY1lDUHMydw?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Genetistas del Miguel Servet identifican una alteración genética de una enfermedad con solo ocho casos en el mundo",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:14:05.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVU4VWhSSHJoZ053cGpuendfM0x6VmZsTFJ6dWlUejRfVUpkV0N6MFlTd2tOTGFXMk9yUzJIRm9QRHo0R1E5ajZBUjBNWUxVb1NnNXBHTzdCSFp6TS1IVk8yWW4zbkwyVUZLSlBCWklMbFB2WnRTQm1QeVRialh4ODE3N0pMRW5JLURmdk5QYWdoZ1hQMldkQkZsSWQ2ZlE3X29fd3JKX0pjNjQ1azBMVE85SFhCTzRaSlE?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Un fármaco basado en ARN de interferencia reduce un 78% el riesgo de pancreatitis aguda en adultos con hipertrigliceridemia grave",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:14:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTU9LNHQwcUU2WDFsUDdLbTBvR0V4MnE1bU9nNjZweWxJNVdmTXFhS2xOb04yVE5sOGstMnYySVl5ZHZzamxWUlljMXJ5djdMaGlMQmhOQ1BBRHhLalJSb3FlemdLZjZqNUMwTHVudlBMeVZObG9Fd3pyVFFpcVFDYzMxRnZmYlJ6bGxsYW5XUjRHa2ZKYWJZOS1IeEp0VVl2cUNmZTZnZ3BKOEJ6ZWhvcEZWLW5BN3BJbUJqOTUwMnlLa1cwRnhRaUJucE4?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
-   "title": "El impacto oculto de tener poco zinc: altera el microbioma intestinal y cambia según la zona del tubo digestivo",
+   "title": "La activación de una proteína en cáncer de ovario transforma sus células hasta semejarse a las del tumor testicular",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:14:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXQwcFZlczlfbHBhbmJQajViM0gzNlo2bTZ0Y0o4WGZpRXRrUmRPNExhd1FHa2w0aUxsSTJ3c1kydEU2eWtJc2N3dm0tOWhvMzh3ZmI3RlZQa0VVZ1NBaTVnT2N1cW1YYkJwR04zMlhvM21XZHMyWTZjTVJvQndhRTk4Z0RJUTFSRmxzcXd6SmZHbXVCLWJwck5PcUt0SS1ILVhtS01MMHVzSDNDcGVNVWhFdnhOeXRGZFE?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "TAC sintético y dispositivos 3D: las tecnologías que buscan ajustar la protonterapia a la evolución de cada tumor",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:13:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWJ0WFFRN1hzWkZ5MzNOdXF1SGp6YnJqTGxDQjBWOENSZE9JY3VHOV9EWVlSMmE5Tl9uYmt2SURrQTFVekRZS1VETUhxQUloV2x5TXozUGloT1I1SWtQQ1lzejdMTWNOcjd6R1JSTGRQWFFMbk5FR1dCdWpVVVBkRHNjaWszNnlVNzhnc0dvNnltTGZqZWVnWkpNMlA2UHJ6RjFOaWFXMmZER1hDWHVleWRJU3JGVlRGM1U5eA?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Noticias breves. 27 de diciembre de 2026",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:13:50.000Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56d0ZBZXBpRHJySmQxa3c4a21JZHJjSno0dl9ueE9QZ2RYNGk0NnN3ZWQxT0hTU3FqcEFWWnVpcmxZT3laaF9MWnM2VS12cmxvTFhfSHJTYVE1UTZYdGRMX08tT051Yk4xUVFFWGdIeUpEQk1ETGFN?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "«La matrona es la que está acompañando a la mujer en todas las etapas de la vida»",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:09:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlJUZU45NlJFVkVueWdKb0cwQWM4bkI4Vy1kb1ZqSTZrMEtGRURtQ2tNbkFOZlYzTEJOMmFkWXRLX2MwV2wzRE1Kamp4OHRqajg5RGxBWW10Mmh1NFVmN3hxVlRIQ05pUmtEWldiRkxLOVVyWmU4cC04NVkxeTZiM291OXRLeE1FdUZvNkt3bkpWZ3lWanVrcjNKWGtCeVQ3VlBQbkl4RDh4T2Fq?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "El ejercicio y la salud cardiovascular: cinco claves para entrenar con seguridad según el riesgo de cada paciente",
    "source": "ConSalud",
-   "date": "2026-12-27T09:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNGowZXF6Wngxd3hKMk8xcVdqWGNEbnAtYnJlZm53a2FldGQ3RFVUYkMxWnE2dXlqQVpKYjZUUmNXYTdNdGNneE1MY3VDVTlqX3h4aUs2Tmc3eUtjN3hib1VFS01FOHZJcGs1VXNiRWZMc0x4VkhJS25vbnhldXlpTERFNmwzYTBBcTFOQ2NHUGpNNG41M2NKWU5JUV9sS3RyMEQwZHhkOWdKcERiOGxyb1dkRmh3Yl9ZU3hrU3NHTHN0WEd4bkxFdTV1RWRZQ0dmb0FCV25lcFgwbXR6emlnWVBIOA?oc=5",
+   "date": "2026-12-27T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVTRUNElBV3BFbU05ZjdiWWJMVUJ5dmVBcEhVcVo1TzVjQVJOSm5tdVBRMGptN1JPNEg3VzZrdl9TRU5PZGd6bWYwQTFBQ0l5XzJ3SHl6NndHNm95b1FuWW1qUDBKYzMzVUhwaGFjcndnNWNya3lRVkl4TncxZW1qdElOdWZCNkJHUzZLeGlMbTkwMUZtNlpaYlJyMjB3LVA0UUc1LVFNem5fMXNMQUtPb3BYVTZWS0Q1MC1sTjFJZU95TkxDSF9WR3Z5ZGtxd2NIaTBvQl9SRFJWWFplMHNUZy1R?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "De la prevención al tratamiento: nuevas directrices para abordar la Covid persistente",
+   "source": "ConSalud",
+   "date": "2026-12-27T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUgwZF9sZ3F2YVNVN3JGTE1rcHI3a2w3Q0tSbDY5ejZWVGsxRllRT2FUV1BlLWJLLXliRlZrTWNrZXBiM1RRMF9MSEt0NFYzb0pvRDk4cVRHbDlGbEZYQkl0amtoTGg5SklZTFkzQ1psZzlvMFdUbFppb05KbGt5V3RkcmNCMlhVbjg3cThya3dvR2F4Q0FlajN6b3dmaEM3TWdvM2JwMy03NFFPUGN1dTE0U3BPQjVSQUdIZ21NLUQ?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -4117,11 +4224,11 @@
   },
   {
    "kind": "noticia",
-   "title": "La medicina de precisión vuelve a acercar la unanimidad parlamentaria",
-   "source": "Gaceta Médica",
-   "date": "2026-12-26T20:47:25.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQS0ZjRjFiUDBsdGdUSmt1OHdCcTZsWlZGa2lzMndwVWZPOUpZZUUyaW5vVWgxclEyRVg3RldSdXprc2VlSFNOWkREOVBUX3RfU3VTQzljWjF0ZzRsTVZwWG9wUG9xODRsZXVxT2hsQTV5UGhWWHhjM2Z2TnY3OWdUek03YmpjdFRvTkhQdERISThyZ1dQR1R1WG5Ma1NPSEY1dldMWHUzQzloYk1RaG55WXJmN0x6a3E1VVl1Q1RVWTM5dTJoOUd6TFRlM19PblFyQ1NVTEVWRjVUN3Fsamx2VmkyV2IxTXFWMFRsMnpicXQzdWpadDlHWkEtcVFNUQ?oc=5",
-   "outlet": "Gaceta Médica"
+   "title": "El médico que se fue a Alemania para no repetir el MIR y ahora vuelve a España: \"Los nativos van a los puestos más solicitados\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-27T04:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSXNnSXlPRldHZ2hPZXpNSGY2X0VJQ0NDdUpVNFR6ZEQtU1QxYWJaaXNSNjVLcm5WalhXazhGRDd4aE1uYjlfbG1WVkRwekd4cjZFZ0FQQXNENkJNalk2NkpTaXZELWhhRWdRVnhkQjI0eGJpYXdrdFluNXhtZVVGUnl1d05BNHBtaG80ZTl4Zlh6YmZOekJyUXA3VjBWamlNS2NwMGJxd29nYkxrb0RvYmtYMEJ5dHVjNVJsNjhkN3FQSWJxZEZhakduQ0hOQzVmdlhJNHNjRmNuMHJwQVhaQUV2UjRPM19jZUVNY1Awd1NSRWdaV19leWJCdDhQczdpTk05bF91bGlmZDQwMGExdDZ5a9IBmAJBVV95cUxPYzBPLUlFdElvQWc0U3VUMEdaaGtVLW1CMG1WR2NsZXFkUDRmXy1CWTUyTnNQRkNzalUwY2FhbzdKMEEzMVBibGlxOEdQUDdrRkE0R3RZOUtaZVRrYVc1M1NuSVY5QWNMNlNoREJkbFNITnFTbUJleTRRNG9Od1lqZ25BUXlkdzBRN3YxV2h2SmRCR1poa3VtUjBWLThLNjczc2hyODlEeW9fNjMzWGlpZWx2bVpxMzVKRGdHa01iS3EtbTdUU2NUZjJsSVI4dl80OFBNQVFqOWtrbjVqVmg0WHNZRGtweGJ0a1pHN2hiS2xRMnYwWjUxSXJXVG10NTM4SWxJVlRtejFGSm5NTVA0cGxkUnZBZDdU?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -4217,22 +4324,6 @@
    "source": "ConSalud",
    "date": "2026-12-25T19:00:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUlxTktHcmkzQm1Oc2VqNVJXTWxUZ2hYYm9ReHhQMWtPUkVHRXh0THM1NEprUVh6U2JhbHRVQXZIN2F4Z1NwM3BNUThFR1dPY0ZXWWNybDdCNU82TDhoVVVJbXdMZ09jNDdraXBJdTdRb21EdzRvS1FlZXJVZ2RhR0dfeU9WdGhSYWdKemJGV1ZmNGJhWi1LZWx4RDh6d19rM1NpSmZTQTRmU0d1ODFfNllPLUlWcXp5OUMwLXZlN0h4VzJH?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El futuro de las residencias de mayores ante el reto demográfico: de atajar la precariedad a un modelo abierto y especializado",
-   "source": "Redacción Médica",
-   "date": "2026-12-25T17:06:23.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPdUJyMW5ZTW1ZMFZCRWZfUllFLWp0ZEE4TDM1XzRTVklOQ25FS0NzdWR2UTNOWjNFVE9PMFRPcFdBZTNSMmViQ0toemhWRHRveDhGX1VWbU4wTEtlZS1fdU1WQW9iTDJQTXJoTFR6SjRST2RJejhBREYzNFI4UUEwRDN0Z0F0UnJrQ3Q1THctNWRiOFlTWjk5Z21GYTBwcWZ0UXk4M3pSUjN4MzNDbFREQnRIRzc5M2E0aU1oTE9KS0ppYVdaMlZ2amxmMEd3Y2Raa0FpbkxBWThMR3ZXck5YV2k4VGJWNGJ5WVRtRGxzTk1qSWhBa0tjQWFmc3VQYnJBNG1tcjFuU2wxMndzcHdHUF9CcjNQYVhpT25j0gGgAkFVX3lxTE5RRTY3LUN3Y0drNEU0Mko0V3hzYkUyNkY0cGtnMFV6U3c3MXY4ZVVaTVRNZWdMNVNPeXdLOUVrcjc2Y0RsLTJ2NzhGSC1qeWVIaF9sMXY1OXcxTHY0Ukk4YU9NV0hXQktVeDVydGtiMEI4ZTNpQUhWU192dVdnZG1xVDhnaUJERVY1aTNzN3pNSGJrS3ZqZWtndXMxWmJPR3NzUzcyeF9MbmlPQkJaUVMwQUhvTnB4Y0hXeWNoRFFLdUVSTlprdVpPUkRMd2pNMERSTDB4UDNCUWZudnc5LTVacjJsMmZ0NjBvUW0yUVBKa0ZFYzJUTkZDMWlIZ29wYjB4WXRWWUxvUFBLWmhESGlJejVoaVo1VW5aZkJJc01sSg?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El microbioma intestinal de los bebés ofrece pistas tempranas sobre su desarrollo cognitivo y lingüístico",
-   "source": "ConSalud",
-   "date": "2026-12-25T17:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdlJfNUEtdnhkWXpJRXpHdV94clJfZXllX3VXd2c0RUpKbm9KdWV4b0ZSRTFqRTBDdTFIbkFoSHc0RVZXOXpXN19fejg1ZTF1cDgxVGZHWmtCLWVGSnhodDA3SVN1a3RqRDV3MkFCTzk4dGNaQXFvZVdQaUwwamZ1dm1zNzVkYzVMcko4V2NjaDRDTk4xSWRxc2pRNUo5a1dkTVhXSlFfX2RYUWhTQ19GTWJHcGwyTFFfTHhhMDhaZkhYcnJzSzV5Nl9WTTEySWpCSW9ndkJ2SXZXOGM?oc=5",
    "outlet": "ConSalud"
   },
   {
