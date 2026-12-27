@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:26:50.095Z",
+ "generated": "2026-12-27T12:02:41.760Z",
  "since": "2026-12-20",
  "until": "2026-12-27",
  "sedes": {
@@ -405,7 +405,7 @@
    {
     "kind": "innovacion",
     "title": "Una investigación liderada desde Navarra desarrolla una aplicación para relojes inteligentes capaz de detectar alteraciones electrocardiográficas asociadas al infarto de miocardio",
-    "source": "Navarra.es",
+    "source": "navarra.es",
     "date": "2026-12-22T07:35:11.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbnNFYWFzeFR1TVRtdFA3QkZKOFhhSjN4ZDhXaEVTMk1RWXNPc3N0WGFINjQ5UDFETnE3Uzdtck42Tl9IY2oyXzdJTXpQVnk0YmFtRlNhd0xkdUh0dWN1WVJlOTRwUVh5dGhBOGROclZiaGVhLXM3SFVLVHZfeWdVMXdSYjlCNkJYVzFzcUQ4RVNFOUFWWFFkZllFdW1uLXpwYjduZFoyUXBBRXRtX3pGM3lVS0lITXNmOE00c2QzM2h1M1dtWC1iSVlTUWdVOVg0X0dtVm54bGdBVl9WVXJoWjBxbkRfbF9GanQzbXg1UExMU0ljVlNCRlNHNXRjckdRanRTWUtyaVY5OU91ZDROWXJ1NmcxQWpFVFBId00yYmpwNDNaalFQMTFoMWxkalJnRHRTeGNsQ0pfNzRtZFJVWQ?oc=5"
    },
@@ -1851,6 +1851,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Resumen semanal: Globant presenta Glob.AI y sus servicios de IA reducen los tiempos de trabajo de sus clientes",
+    "source": "TradingView",
+    "date": "2026-12-21T11:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KSkxmdlEtQ3hjODlqYXBRR2QzQTBqNHhqMWVEM2RlQkIxXzZsY1JBQ2QtSnEyWjBscERJdUNVNDdlV2NxRldPUGlnZ0ZwT2FVVEhhR19xSWZUdkpjakVvcUxEbFk5STlFYWNmXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "PharmaMar desarrollará modelos de inteligencia artificial para predecir la progresión de once tipos de tumores",
     "source": "iSanidad",
     "date": "2026-12-20T15:31:55.000Z",
@@ -2192,7 +2199,7 @@
    {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "https://www.cnic.es/",
+    "source": "cnic.es",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -3391,6 +3398,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El Hospital Rey Juan Carlos de Móstoles, distinguido como el hospital público con mejor gestión de España",
+    "source": "Móstoles Diario",
+    "date": "2026-12-09T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFFPaUhzUGJwX2ZKWDBCUmZVb3BHT2NDanpCSGhXeU5qR2lsRnlnSHFhNWY4QlJqWlBxT01saGJwUjBqd3hqQ3FNZ2FmQjBGMDliRXNJcXZQX3IyVm5UaElFOFd0QXczOVlQN2x1MHAzZnNqNl9mS3hCcGc2Q3YyLUw2OFF0RVNwVDhORXRxSXN2MHNjOTBZZFllUG9YSTY5UFdtdjUxZzlreHY3LTJycG4xMFEtejI0RHU2cVAwODdOUktvMVdrYXNFTXk?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Comillas y la Universidad Rey Juan Carlos investigan el uso de las redes sociales y el bienestar de los adolescentes en colegios de la Compañía de Jesús",
     "source": "Universidad Pontificia Comillas",
     "date": "2026-12-01T08:00:00.000Z",
@@ -3409,13 +3423,6 @@
     "source": "Audiovisual451",
     "date": "2026-11-13T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Universitario Rey Juan Carlos, reconocido con el Premio Best in Class 2026 en “Esterilización y Reprocesamiento”",
-    "source": "Quirónsalud",
-    "date": "2026-11-12T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
    }
   ],
   "uah": [
@@ -3498,10 +3505,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
-    "source": "Portal de Comunicación UAH",
-    "date": "2026-12-17T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZ2tSdG04ck9iY2VoSTZNRkhocUt6dDNKa3pVeGpXeHl3aEdFTnh5a1N1VGU4UTZORHFVbVpmNEdQZkRZeHA0d1dQaDZPZUREYmFYcW8yUzNNVlBjRzdmaHRQVENNdDNSZWxUQ0QySm1JWjVOdUhYbWJZTlpZcWxQdWlzcm12alc0Z001VnRNRnNNZDJpMG5xcHlzc3VXSlk4aDZ1OU9ickExNU1oQ2pGLVdsc0xxOEhtNlVMSjlDcks5clg2X3dEc0wtUTVjbjJiZnRINjF3UXVwOF8zSmp2bmFCUFM1WU00a045Ql9OMzRSeFlLdFFMS3YzSVU3b00xb1pzMHBkODExQnZfSUE?oc=5"
+    "title": "El Gobierno de Castilla-La Mancha y la Universidad de Alcalá impulsan una cátedra universitaria sobre memoria LGTBI",
+    "source": "Gobierno de Castilla-La Mancha",
+    "date": "2026-12-03T21:25:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVZ5QVpJUXJlTkxjM2JQbElCc2s2QzJCSE9mU0d0WmhCdEJZQ2FQZm4yUlpMX01XQ0hvYlBfWXVvTXlDNXp3UEE0eFp5N1Z3LVNwN2UyUy1EQTJIcXZ5ZDdmU0IyMlFHLXJGWFhVVlc1M1FOWDdJYWtraUV5OUVBa0FVbHBwQUpZQmx2Q01Kb0Q4aEIyeW82dGFKX0RYZVVmVHZZSXh4TnB0R3NXZ25GZWRMSkdFdm1Td0FsWUpFdlk2b3h0UUJ5Q0RTOHNqeXFlekJwTUxqbjNhUW13ZGNhVklZOTNKeXM?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3649,6 +3656,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
+    "source": "El Mundo",
+    "date": "2026-12-27T11:40:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XSFVTU094eHNHckZWMjR4WEVRZUNTakRXYTY1T0gzekpIZkMyODExSGlvS09EcVVWMkJwZFNMdThVYnRSMDIyQVM5YThkVmpKRGMxUVJRNUh1TG5Mb1g4UUdkb3lXTlNkamdhS2htWTlqelFENFk2atIBeEFVX3lxTE9GMnhPdko0ZmRCLVgtYUdFcTU1X3FOZ0c3RHY1TGtzd0pYUWNSVTY0OGE4dTh6eDNVNnItQU9WWGs5TW1ZRlg5bjd1ZGtVN0N3c21hM2RDYmpuaTZWZ2F5VklpU05QY2hlSFFvX3pWcTRoNmhSeVNYOQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Un estudio analiza la movilidad en el entorno del nuevo Hospital General de Castellón",
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-27T10:00:00.000Z",
@@ -3751,13 +3765,6 @@
     "source": "El Mundo",
     "date": "2026-12-22T21:09:29.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEU2ZOS0c5YjVZLTJ5N202X01xU2phVjRkcEtaQWZnSkZ1UzJQYzFJNlFwZUZnbXJrd2NTQ3pSTEV6UFFrV3Jnam9WT1ZHLW42aG16YzFmaEh6NWRaUUdwNUVTTkZOUUVjRHNZdWpyTUhmSllveDhOctIBeEFVX3lxTFAwWnB5TEdMcHJTZ1FuNGNsdlN6YzVHTnBBSTVNMmRZbE5lUzZMWUZqUUlzWFFPNHllVWphLWJlTWc1ZFBaZkVvRS0tVU9GbnY3bFR1Z3hOcmgtUko0dDh4Q0Z3SUFsUk9DRXk0WEFWLWVEMmVxY0hRRA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Duras condenas a los médicos que cuidaron de forma deficiente a Maradona en las semanas previas a su muerte",
-    "source": "El Mundo",
-    "date": "2026-12-22T18:50:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVWDliTUJvUEF0WXBMVklLaWgtMXUzLXFkQTB0WjJRQ2hUQVVZQ0xWbk1TTUxMcDNITFdoUHp6d1pzSkZQNDZBY1p0ZVpxNGxBUndCZUtsdXFrVTdZZFpwby1QOVpKV3Z1QUlBcHpYRWNXQkt3STVYeXZhcHfSAXxBVV95cUxNalEzaG50aWxENXhWSjVHWlVFeHZPTC1VTFNRdkx6ckIxWGZTTUFLLXh1QmlWRE9XV0J0M2RMNDhpd0ZzUlROQkx6UWVOZ0tYdktma0xfRjhiNFJBbC1kclRrcEU1WDdwM0VTMVlFaHJ3Z1Z2cmZFRUpSRDZo?oc=5"
    }
   ],
   "abc": [
@@ -3984,6 +3991,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
+    "source": "EFE - Agencia de noticias",
+    "date": "2026-12-27T11:47:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSE5QeEcybUhXeG40a2staW41OG5fYzVkMjRVMmVTa2FPclJ6NlNVLUFCWDlXWTVpM2lrdkg4MUZkMmZjNlFMNXBUNmpDMEN2YlFCaFQ1NEV4TlJkUjRVRGZPMk5acVdiTnJTWXczaUt4ZzNHZTFEQkFMb1AydHNNYTVvS2NyOUpQQXpXOUdWWXlfN2Z6UDJLQzVtWmhrX2U3QjJBRTVlUjlpMVh1eWRJT0lSbUlnS3c?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El legado de un adolescente en su lucha contra el cáncer: la sudadera de Javi",
     "source": "EFE Salud",
     "date": "2026-12-27T08:10:50.000Z",
@@ -4150,6 +4164,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "Europa impulsará una red de hasta 44 centros cardiovasculares integrales con una financiación de 29 millones",
+   "source": "iSanidad",
+   "date": "2026-12-27T11:29:35.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV29ldWJmcWstOV9mUnVMdjdfQjhUaWhOUXBCaTJvNkF4bkxfemNjbE1NQ0M1ZjJTcmlvZmVWUGtTeW1DdDYwcWZuSVJTQW5fQ0JIUXZ0VGtxMG5icndMVDJMcF9USzZId3NKWDhfUlAtaEVGTGZrenB5V180LWk2TnJUZ1hKM19WdnVNaHNfWWZDU3gteW1EQjhKTXlCdjdaUEFOUlBRQWxZQkZZX3hJbGxXM2I2bmJsYk5TUWtYRQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Una planta de tabaco abre la puerta a abaratar uno de los tratamientos contra el cáncer",
    "source": "ConSalud",
    "date": "2026-12-27T11:00:02.000Z",
@@ -4158,26 +4180,10 @@
   },
   {
    "kind": "innovacion",
-   "title": "Los 11 ensayos clínicos que pueden marcar la investigación biomédica en 2027",
-   "source": "iSanidad",
-   "date": "2026-12-27T10:14:10.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkxzMDFYdU5jNGRZYWROSDZ3R1pzc3RtTEZJYTRTSmwtRFZaYkdpbkhaN0dXbFhpUVJ6MEI0MGI0aHVaTVVndVQ5MEpzdHBFQzQwdHhNRzVwR2EyeEZCUm9IaWR0MWJtRWI2Wk4zdlBlZFIzUHRaWTZJdnNSTTViSkhVaW5CR2lBazRpSlBzLUgzOTZQR0d5NlN1WEE2Q2kyUHJrQnBfNWg?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
    "title": "La FDA autoriza Galleri, una prueba de sangre para detectar señales de múltiples tipos de cáncer",
    "source": "iSanidad",
    "date": "2026-12-27T10:14:08.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejY0YUFpaTFwMVNncTVreHNhcXdGZ1JkZDViRURDNXFndldickY3a3NZV09famU1eUhkMEF2b3ZZd21ITHdJUk5QX3Nsb1N4WndsQnVGYlhEVmU3ODROa3JlNmpteVFxaVFrSTFIcVJBZ3d5X01MRU5FekZHWndtUUVwVW1ySjVvaHdscGgxT2FfWHdiM09fRjF1T1E4bG9YOVp0Zmt4MVQ3ZUhtMUEyNWdUZ0pJOVZzZFFXY1lDUHMydw?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Genetistas del Miguel Servet identifican una alteración genética de una enfermedad con solo ocho casos en el mundo",
-   "source": "iSanidad",
-   "date": "2026-12-27T10:14:05.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVU4VWhSSHJoZ053cGpuendfM0x6VmZsTFJ6dWlUejRfVUpkV0N6MFlTd2tOTGFXMk9yUzJIRm9QRHo0R1E5ajZBUjBNWUxVb1NnNXBHTzdCSFp6TS1IVk8yWW4zbkwyVUZLSlBCWklMbFB2WnRTQm1QeVRialh4ODE3N0pMRW5JLURmdk5QYWdoZ1hQMldkQkZsSWQ2ZlE3X29fd3JKX0pjNjQ1azBMVE85SFhCTzRaSlE?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -4246,11 +4252,27 @@
   },
   {
    "kind": "noticia",
+   "title": "Un médico español en la sanidad del tercer país latinoamericano más pobre: \"Falta todo tipo de profesional sanitario\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-27T04:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNENhSThWamVYb1dmWmtFeGdVczFYczNaV2dLSGhqYjJ0YTA5THZ2emw0bmtEd2N5UHJweTBsR1lXSDZmRE9ILXZHTFFqZGQwWDlHaGRZMDVCS1VjYng1cG9OMW5WVFYzVUJBTlNlZFgybWNlY3E5MGVtV0FSZnZUNUVJMll5WkxnYy1weU5mSmVKbnhhS1dZX0xMM3cxVUxGams3SG85QzRfVk1LVmp5cnd5YjV3YThIeU1IRWhaaXZ6MzhqTndhX2poUmUwNmM3LURsM1lXODlmNzhvd3o0NzFPLV8wa0tNZ2lmWUIzd0E3LUt5QmJZVkd3R1g3eWU2TDhNX1FCcUJxbHBnMmkxbTByeGpNVkFqUVZkaNIBogJBVV95cUxQU01UdUp6REEtV1BOOEw5UHU4RDZ3MVl4QjJ1enpzb2p0SVFxTXVrMWR0aGxCeDExWEY1NTZaRjVubS0zdmZXLUV4Wlo4ZWU2eXFJYTViUHRxNEVVdFJwTDRBc2R0VGpZWTFoZENQN29iSHp5bWdjR1ZxbmxaRkJTRXJIaUxHWXdfckptanR3RmFpTlREWHRXNW1DSFdJbnhUalBpN1ZUWnpBQXhrejlET2kzaUF6WkNSeXpYWkJHMGhJOWV0azRsUk9xQWtCN1RIX1p6QkFFem0yZUUwaVBIN1pxOURWdUFzUk8wN0JvV3Y3ZDJGUGFJZDdtcmNnVzF3NUdoVjNkMXR0MGZrZlV1eFhBR1JKN0Z5SEYwczBJOWNUQQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "El médico que se fue a Alemania para no repetir el MIR y ahora vuelve a España: \"Los nativos van a los puestos más solicitados\"",
    "source": "Redacción Médica",
    "date": "2026-12-27T04:00:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSXNnSXlPRldHZ2hPZXpNSGY2X0VJQ0NDdUpVNFR6ZEQtU1QxYWJaaXNSNjVLcm5WalhXazhGRDd4aE1uYjlfbG1WVkRwekd4cjZFZ0FQQXNENkJNalk2NkpTaXZELWhhRWdRVnhkQjI0eGJpYXdrdFluNXhtZVVGUnl1d05BNHBtaG80ZTl4Zlh6YmZOekJyUXA3VjBWamlNS2NwMGJxd29nYkxrb0RvYmtYMEJ5dHVjNVJsNjhkN3FQSWJxZEZhakduQ0hOQzVmdlhJNHNjRmNuMHJwQVhaQUV2UjRPM19jZUVNY1Awd1NSRWdaV19leWJCdDhQczdpTk05bF91bGlmZDQwMGExdDZ5a9IBmAJBVV95cUxPYzBPLUlFdElvQWc0U3VUMEdaaGtVLW1CMG1WR2NsZXFkUDRmXy1CWTUyTnNQRkNzalUwY2FhbzdKMEEzMVBibGlxOEdQUDdrRkE0R3RZOUtaZVRrYVc1M1NuSVY5QWNMNlNoREJkbFNITnFTbUJleTRRNG9Od1lqZ25BUXlkdzBRN3YxV2h2SmRCR1poa3VtUjBWLThLNjczc2hyODlEeW9fNjMzWGlpZWx2bVpxMzVKRGdHa01iS3EtbTdUU2NUZjJsSVI4dl80OFBNQVFqOWtrbjVqVmg0WHNZRGtweGJ0a1pHN2hiS2xRMnYwWjUxSXJXVG10NTM4SWxJVlRtejFGSm5NTVA0cGxkUnZBZDdU?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Genetistas del Miguel Servet identifican una alteración genética de una enfermedad con solo ocho casos en el mundo",
+   "source": "iSanidad",
+   "date": "2026-12-27T03:32:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVU4VWhSSHJoZ053cGpuendfM0x6VmZsTFJ6dWlUejRfVUpkV0N6MFlTd2tOTGFXMk9yUzJIRm9QRHo0R1E5ajZBUjBNWUxVb1NnNXBHTzdCSFp6TS1IVk8yWW4zbkwyVUZLSlBCWklMbFB2WnRTQm1QeVRialh4ODE3N0pMRW5JLURmdk5QYWdoZ1hQMldkQkZsSWQ2ZlE3X29fd3JKX0pjNjQ1azBMVE85SFhCTzRaSlE?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -4322,14 +4344,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-26T09:40:34.000Z",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "\"No basta con incluir a las mujeres en ensayos clínicos; es necesario analizar sus resultados de manera diferenciada\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-26T09:30:50.000Z",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVmc5alE5aG5UaXplQ3Z0dUdZU19VU3VZTHFJTHZacll6SGR2bDA4YW0tZjM5QnVyWVV6cmZhZWRPVTMtQlhhNVl4ZDMzNjZWeUVYc0wwSERpNDRkcTJSdEFadWJaM2FWWGVMcVlkTHFiaklnZmFqbHNzaWhmYndiZ1JZV2xqLVdZZnNoVGE1ZDVFTlJPRHV4enNHS0VHUzMzSkFVWWsyQjNjZERaaGlWUDFkLXQ3QUExeVE3aldSaUs5aTFNdjVaVmY0Y0hsekc2cVZEUk9raDBSRmQtNjBRRXprOGtMVUpsM2RqS2RRNkdJYU9KVlg1Z2x1al84TTV4RHdMbTFUZF8wLTEyX18wcGU1WlVybFRIYVB0V0xKaDJJU0o4R0FERFpsd2TSAbICQVVfeXFMTlJrUkp1YVdEUjZXbUctczNvUTZoSm55T1VWQ084aTNnVlB1RGdRSFN6cEg4NDBMRkJLZW1ZbnFFcHZWa3pBVVFjZlN2TkN0MkdtVjNxaUE1NnJnanp0TG5WQmJ2cW1oanh0ZjI2NEZfMmhyZXY0TGJCRnNBZy12cDR4NUhzS3VXd2VUOE9Qc0RJNjZFQU0ybTVvYTVxa3FOMFFjTHh0azFHVXNkMnNqdTQxUzM5cUQzdHBYSGtfcTJXMlJJcWdGbjNXb2Vsa3diV1hwZEJzU2RXSEVRUlVKTjY2Z3MxWkVNYm5HWWhKaTh5MTdwVkNTMUp5cnhSYm5jRHp5bWluYmcxenRqTGtKdEJ0X1JhMlMxUHl1amRvcFA1MXVlU0s1RE9UaGpoWFNLbkNB?oc=5",
    "outlet": "Redacción Médica"
   },
   {
