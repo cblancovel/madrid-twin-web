@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:56:33.170Z",
+ "generated": "2026-12-27T18:45:13.628Z",
  "since": "2026-12-20",
  "until": "2026-12-27",
  "sedes": {
@@ -89,6 +89,13 @@
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdU9nYWpwblF6ZjBzT0kzQ1hWbXRScVotaHF0ZThDLU51WkRsQVIzakN1a3Z4WXp4X3hwUWV6dG1wWVV1d3A5bXpSR21tZDRRU2Iza3J3a01YcnpudFBXS2l2cHVyWmRhbE56ZmxhOXRpeElqWUREWmpUd3RqeWl2NFVoRXFIYkY4Y1B5SU1RQ3A2NkR5aDAxLTRRQW5HWnh0REhHOHRhN3BSU1p0Z3NraUZNeXNtR055WG5KZVYzQ192RHlNd3BaQk5JbVdGbkRaRWNUa052b9IB3AFBVV95cUxOYXdpa3RTRG5WZjFCMnIteVdkZ1NuRTIzTGZWV0RWX1NOOXgtQ2ZEODA4eV9NUThiczJQYzRlakg0TkVEX0hPZXJQRGlCNVRwRjlxNHU4R3Z3OGlNY3RRbVlabG9PNmVrMHpRRFdxOTVKUERWZnY0S2JWbWxpZTBYdmhZWWhoNThBVnFQNDVwVXp0QXlHanpsdDVsQ3YyLWRNSkUwbTFjTHpkLW80WDB2dUwyVGwxVlNIN3FPRU9tV2FoaWdpdjFiTUxiZ0U2TjJVS2NkeERmZTg2RjNC?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Julieta, la bebé de seis meses trasplantada de dos pulmones, recibe el alta: \"Un día muy especial\"",
+    "source": "Telecinco",
+    "date": "2026-12-22T19:28:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkZzdjJnZ0hwcVR0WnRpNFpUT3hPNzdqcUVOZHN4VWtZRTZoMGRJVzVPMUh5amd2blhRTC1NbGw4cFJRd24wOVpQTm82WTl1ZE8yQWNtQXNqMVNlTGJqVFE2cnVWZElCVFI5S25IcFNfR3FULWpxeDNYcU0wTlMwQkQ3d2N2ZFVnRmlWUng5YW9aNl9xR1N1QS01d0lMRHpYcVJscVhQT2E2Ul9rRGxkb2hCVUoyYXZsUVo1eXpNSDMtcEMz?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer",
     "source": "ClinicalTrials.gov · NCT04486378 · terminated",
@@ -108,13 +115,6 @@
     "source": "J Intensive Care Med",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1177/08850666261517730"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Towards disease modification for hemophilic arthropathy: evalutating therapeutic and surgical options with modification potential.",
-    "source": "Expert Rev Hematol",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1080/17474086.2026.2783882"
    }
   ],
   "doce": [
@@ -3676,6 +3676,13 @@
   ],
   "elmundo": [
    {
+    "kind": "innovacion",
+    "title": "Abierta una investigación para esclarecer el disparo de hasta 28 balas contra un concesionario en Gran Canaria",
+    "source": "El Mundo",
+    "date": "2026-12-27T18:09:33.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xa1JFdmVJUDRNS0ZBSXY5T2hXN1ZBQm1JQ3hrdjQ1ZFFvdzh0VzIzWjZtWE8wb2xvczZEWFk2SEU4UHBTTlJXenRiNTdiSVdiZVN4TnFEcjN1WV9ReFM0ZGJDTXozMklHbzMtU1VZeXlxdlhwMTl4UHRB0gF6QVVfeXFMTXNCSmRxRVJCNGJJelFKYjZHX0VPVjFvSUdXY2RZVE5YbTNtR1J1NnM2ZFZaM2M4ME04ZXRpZnd3MGNyNzZPRVZtMjZlSFp0cUlWeGRsbmtPYkQ1d3BMUWJjVkQ0QVZkUWFQSUJXRmw5N1h5Tm90dWhrU1E?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
     "source": "El Mundo",
@@ -3779,13 +3786,6 @@
     "source": "Sapos y Princesas",
     "date": "2026-12-22T22:27:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTdxR3pfdFN2SU1BeEExelZTLUhmdlVvOVJYeE5vS0xEWVZtNHYzZlIzaUtySzl4dWNFLTZ2WlBzM0xwa28weHpaX3FVanNRVk1NcHgxbmpCdmRJWEc5ZEJmMm00Y2IyZDY2OEFzb2hjUTJPUkJLaGJrREh3NXVZaXZHRm9lUQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Fátima Matute, consejera de Sanidad de Madrid sobre la brecha de género sanitaria: \"La medicina del futuro es la que trata al individuo y no a la enfermedad\"",
-    "source": "El Mundo",
-    "date": "2026-12-22T21:09:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEU2ZOS0c5YjVZLTJ5N202X01xU2phVjRkcEtaQWZnSkZ1UzJQYzFJNlFwZUZnbXJrd2NTQ3pSTEV6UFFrV3Jnam9WT1ZHLW42aG16YzFmaEh6NWRaUUdwNUVTTkZOUUVjRHNZdWpyTUhmSllveDhOctIBeEFVX3lxTFAwWnB5TEdMcHJTZ1FuNGNsdlN6YzVHTnBBSTVNMmRZbE5lUzZMWUZqUUlzWFFPNHllVWphLWJlTWc1ZFBaZkVvRS0tVU9GbnY3bFR1Z3hOcmgtUko0dDh4Q0Z3SUFsUk9DRXk0WEFWLWVEMmVxY0hRRA?oc=5"
    }
   ],
   "abc": [
@@ -4184,6 +4184,14 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "Los asesores y la experiencia, los últimos flecos de una especialidad de Genética que ya espera en Moncloa",
+   "source": "Redacción Médica",
+   "date": "2026-12-27T16:59:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbGxOd05BeVBoRFZONEpKQURCNkZpdm9IdWlVRnVPektCN0FYSmVtZG9iR0x6dzFrSFg5aE1ROGVoTV9ZNk0wOWl0WFVQbnVobzczQ3NwRDRLajEtQlQxLS1xUXZFTC1nVWR0RE1GNWpDQXpBSVdEbVVfYURpTWplOE5kUG9pMzBtR1ZtZ3l6akRKZnJuMU5odnZ2VUl5WXRGdGt0T0pOZmRNaGw0MWNXUk54S1Q0M2xCQTJQRGdELUtxa1VmNHZoQTBnazJTN2p4MkNqeW1OMTdKN1lYRXNPbzNmb083V3ZkWUJIQ1dvSEViNVcwaTE2NXQ2eDBwVTNseDJsNDN2THRDdkxiSmY2eTVkWUxYMS1lSHItdNIBogJBVV95cUxOVU93bmlmZVlyX1hNUVVMLWtQS0g1T1lJY1BoUkd6YTNLbFFnUE5xbVFacVJKQmhxc1F5ZnRDMnJKbzhXTS00RERLd29YTDFMVXA4d0tpZ2tldjdwcGI3NDVRaUdOODdIMWpaN2pVanY5YVUwT3hZWTk4WTNVZmZMZXZGc0ZlVmdtamM4Q2ZPZlBWaTl4SnAtT196SGRtWXkyZG5BbFIxQmVCYkxkblVsQUc5NWlaMTZpRjNuQmhUd183ZVdWaHZtTHQwOGh3WTIxTXRrR0d2UE5wWk4wSmYyOUtwX215Um81WU82T1JfblJPTnpod1FrNGRaUU9LS3pwNHJfZ2N5MHE4SVUxdUxyT0NkbFo5TWJyVmVpNG94WWNTUQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "noticia",
    "title": "El ayuno intermitente logra revertir la diabetes tipo 2 en ratones tras favorecer la recuperación del páncreas",
    "source": "ConSalud",
@@ -4337,6 +4345,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Cogdication Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-27T00:49:49.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNW5INzF5Vks4ZGVIbHRZV3hMaUpfUk5ESzZSajhUREkxVnJmR0Q2bHJVMnA0NzVXZzBxSUZlRHFNaU5yZjFtT3JzRDgzQnFxMU1F?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "La medicina de precisión vuelve a acercar la unanimidad parlamentaria",
    "source": "Gaceta Médica",
    "date": "2026-12-26T20:47:25.000Z",
@@ -4350,22 +4366,6 @@
    "date": "2026-12-26T20:22:54.000Z",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHeGdYLTVvUmNaQnpfRjAya2R3TVVKd1M2UnZrSmk3UWZuQk5ZQ1JFLWFEd1hOXzNKellQQ1VVME1sdnZ6c0pIS1NHM2R0UUZ3NTB2NGhPcFJ3d19MSE1Z?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Así viven las listas de espera los pacientes: de la demora \"eterna\" a quienes ven una \"rápida\" sanidad pública",
-   "source": "Redacción Médica",
-   "date": "2026-12-26T17:15:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ19WUHRudFcxeWJFLWNqcDJGTzBYZkRsLTdhU3hnRUdITzY5YjNDSGhZblFYU3dtS1FHWHVyMHJsa2JqWGNQRW9wM1luVnJOaE0wZDV0WTBOcHByZXk4QjZ4TVdDSEtnVVp0aWc1N0F1UVp4dFVRdWctNDJKakJ1RjBpQWhmelN6bWgyZXZobWNrbEtsVjZQTjZzWEhsR2ZscnJIQUpGNUF3MmxzUzlmbG8yMWRVZUVpWkZsbF9XZ2RHOVg0Mjhzc1dKdElQUVFWc2dQWElwNU1KZ0JkakZyZHRBRjBqdkp6eTFwSFFzNERWblVMRDh1QWYtbU1uNFh6UWFXdEFrd9IBjAJBVV95cUxNN2hJa2QydDlTaDNhcGQ3OWlpQ2VlYjV2eTlkWkgwSTRWZXQ1TlJyaE5JYlRfbGtwTzFBakh0aFR5dG50V3BuSjlTa0dqZXhHUTQ0Q29wTEk5VE55bjBGeXdkRkNvbzBoMXdmcW5LMDZSdFdQRnRfS3BtdXFiU1hvSUdfMkUzTzFoUkRMMWVlX3d4WTIxUm5meUszZ1g0WDhuS2lGUkVVQ09JbVRVNmNaU1lKS0h5ckZEOHhUckx1dDRsLVI5cThaeGpNM0ZCSVdINjAzbngwMFlFbDRTRWRHN2FwODhIeWZ4WG5ocklMMXNVdWUzLWhTTTgxUEJNcTVQd1V6djA5cThlOWVn?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Un PET experimental cartografía por primera vez la senescencia tumoral",
-   "source": "Redacción Médica",
-   "date": "2026-12-26T16:41:41.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlRNZjJyX1lfYmh5WFppN0syczlzdzN6VlN4aUFhNVpldHp3UlBrQVNZZ09EZmd6UWU1bUhER2pvWEFBX2hZZjlLQlJEM21fTk1uakFzbUpON2M4dU1uSGxqRWYzdGl0aHBYaWdjOEtMUTdFejRfRl9TeTliT1FSYVkyeVFTY2xxU05DVGJYUkNDX0VSX3owNm9qbDdqTWJ2QmIzaHFDUXpKNGdyX181dmxQQUZ1WUZOX0E4a2lrTkRNalliV2VzZXRCNWRDLU85ZUHSAdcBQVVfeXFMTkdzZ29oR3BuM1RVZ1VtMWs1VHBJS2dGbUFHSkVUMGxBZ1dPbmtZMGF2VDZ5azFuLUVFeWNrQjFjVjZxRGM4eUQ5aElpd0xOUHJIaWJCMjBlVXRjNVgtWjgtZi1wcTB6RFlzNk9aNFVDQWFBVi1YMmpEQ2FxZVhHT1d3WDdSZE1hOUtJQTB1S2NkSVNhNDNQY0JBcGpaTldmdTVuSF9BN1BLb2ZVZ21JWEhpZHhta2ttUURmN0RYcDBmQV9vNDJSb01aenA0WUlsY0IwbjJZTXM?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
@@ -4382,6 +4382,14 @@
    "date": "2026-12-26T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZVN6ZmVVNmlhOXdfdzA3blVZQXJ2TG9HQl9rV1lFaVJrS0N5WHlvUmtVSlk4YlB3MUJuRmpMa3dZWnBnZWZLOF96OWZqRTJCamhzWkMtNUlVcUxSUkVzNVJfMnRWNlNBcE95VkIzNlVyeE43d19tdFplM1FwU0lEWUpsdWVOTHZmUjFxcl93V0RGTW5QdHJrWVRVT0FPT1dIOXNyMzdDZW03bzVRb3JCMi1kaDYwVGMwZzlrbVl5ZGVNUUdfNGVQRDVNR1EtcDZlYnhtdm1EUk9YWk5sNHVOYlUzTUEybi1qUVVOUmN2eHNLajBBMWpnUg?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión",
+   "source": "Redacción Médica",
+   "date": "2026-12-26T09:40:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
