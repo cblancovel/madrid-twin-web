@@ -1,9 +1,23 @@
 {
- "generated": "2026-12-27T00:53:09.248Z",
+ "generated": "2026-12-27T01:41:48.913Z",
  "since": "2026-12-20",
  "until": "2026-12-27",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "publicacion",
+    "title": "Impact of systemic therapy for immune checkpoint inhibitor-induced psoriasis on cancer outcomes.",
+    "source": "J Eur Acad Dermatol Venereol",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.1111/jdv.70908"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Bleeding Outcomes After Haemophilia Gene Therapy: Who Remains Off Prophylaxis?",
+    "source": "Eur J Haematol",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.1111/ejh.70392"
+   },
    {
     "kind": "publicacion",
     "title": "Diagnostic Value of Laryngeal Endoscopic Signs in Unilateral Vocal Fold Paresis.",
@@ -101,20 +115,6 @@
     "source": "Telecinco",
     "date": "2026-12-21T05:00:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHhhVTNRc25faERMODlJZXQ4QlZ6Q3pwNUFib3JjZFZzbnZrVm9EeGM4NElVV3J0UE9jRHozLWlVY2J6U3dFSmM1X2VkVDhNTERqY2JlcV9HYUQ4LTdBTnp3M2pQdktveEhwYVBlZ3M2LXQtcTQ1X3RjZFpZVVJ4dmhRREZIV0J1Zmt6d0MtSDhYTG1xZ3ROVzhWWVhmNGc0WUYyeUJmejFoQXFUYzF2WU1jbXJzWWc?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Stepwise Dupilumab Interval Extension to Every 3 Weeks in Patients With Asthma After Sustained Disease Control: A Single-Center Retrospective Case Series.",
-    "source": "J Investig Allergol Clin Immunol",
-    "date": "2026-12-21",
-    "url": "https://doi.org/10.18176/jiaci.1234"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epidermal Growth Factor Receptor (EGFR)-Mutated Locally Advanced or Metastatic Non- Small Cell Lung Cancer After Osimertinib Failure",
-    "source": "ClinicalTrials.gov · NCT04988295 · active not recruiting",
-    "date": "2026-12-21",
-    "url": "https://clinicaltrials.gov/study/NCT04988295"
    }
   ],
   "doce": [
@@ -405,7 +405,7 @@
    {
     "kind": "innovacion",
     "title": "Una investigación liderada desde Navarra desarrolla una aplicación para relojes inteligentes capaz de detectar alteraciones electrocardiográficas asociadas al infarto de miocardio",
-    "source": "navarra.es",
+    "source": "Navarra.es",
     "date": "2026-12-22T07:35:11.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbnNFYWFzeFR1TVRtdFA3QkZKOFhhSjN4ZDhXaEVTMk1RWXNPc3N0WGFINjQ5UDFETnE3Uzdtck42Tl9IY2oyXzdJTXpQVnk0YmFtRlNhd0xkdUh0dWN1WVJlOTRwUVh5dGhBOGROclZiaGVhLXM3SFVLVHZfeWdVMXdSYjlCNkJYVzFzcUQ4RVNFOUFWWFFkZllFdW1uLXpwYjduZFoyUXBBRXRtX3pGM3lVS0lITXNmOE00c2QzM2h1M1dtWC1iSVlTUWdVOVg0X0dtVm54bGdBVl9WVXJoWjBxbkRfbF9GanQzbXg1UExMU0ljVlNCRlNHNXRjckdRanRTWUtyaVY5OU91ZDROWXJ1NmcxQWpFVFBId00yYmpwNDNaalFQMTFoMWxkalJnRHRTeGNsQ0pfNzRtZFJVWQ?oc=5"
    },
@@ -1301,6 +1301,13 @@
   ],
   "vithas": [
    {
+    "kind": "publicacion",
+    "title": "ZyGuard: A Multimodal Deep Learning System for Supporting Surgical Technique Selection in Zygomatic Implant Placement.",
+    "source": "Adv Sci (Weinh)",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.1002/advs.79398"
+   },
+   {
     "kind": "noticia",
     "title": "El neurólogo Francisco Mira Berenguer, de Vithas Medimar, recibe un premio europeo de Medicina 2026",
     "source": "Vithas",
@@ -1372,6 +1379,13 @@
    }
   ],
   "pfizer": [
+   {
+    "kind": "publicacion",
+    "title": "Harmonizing &lt;i&gt;in vivo&lt;/i&gt; models for cancer immunotherapy: community standards, consensus, and methodology.",
+    "source": "J Immunother Cancer",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.1136/jitc-2026-016533"
+   },
    {
     "kind": "noticia",
     "title": "Fundaciones empresariales: cómo compartir recursos con la matriz sin perder su independencia",
@@ -1734,6 +1748,13 @@
     "source": "El Español",
     "date": "2026-12-26T12:07:57.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbVo4RVVKUUdJQ3VsYnBpRDM5R0Z1N0pJeGlFS3hyT3dTRThHU3UtcFRlbmRKeE9sS050aUYxOXJoWjFRdGI2U0djbHI5Qm9OdHd3bEVLa2dHZl91dXB4RFBqREUtTllSNzhTM2ZROWNUVjBNTE1RTjRHc2ZQWmtfcnh1MXoxRlRxNGstSU1CWWhnVUZJZTZyT0s5a1FCbUVEVUh2RVdKbzJDVzZaM2RqNmlLaGg5U0V5bTMwUEpqanE1eEhFX0RVOWk4bF9nMUN3MGRCVkJfYmtfc3VUa3ZhdFdpUlRuWXPSAewBQVVfeXFMT25EeVo3ZXJiVkNhS2tOazVsaWZXejVFM25paURTbE1WNHd4TkpMUmE3RFdTY0Fvc09GTUw0Y3h2eEtjeV9MRUtVYU9KUEdGUzhwVkNSU3Q3cDJqUVQ3RmxucHFCM2EySlY0b1d1SXl2eWltWktYZmU5aU10Q1ZuTnh1amtzSnVkVk54MG5sYkZsaGdrTUd5OWk3ZEJXZXo4V3k3VTJnOGxVSEVHdUlNaS1oRmg0WmNYNVBkSWNtRXFCT25mSDRKbkI2S0g3NDB1c3B3UWJtR1Y4QklCb25DbVJmVVJ4TTF0VmFySWQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "¿Quiénes son los más ricos de España en 2026? Conoce a los 100 grandes millonarios del país",
+    "source": "Bankinter",
+    "date": "2026-12-24T13:01:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZQ0JkSDFUaTNwRjN4WHVFZmZIYWZPMFdrZXF4VG1FeFU3M0dueUtZWEhXYURaR2hMRWtvSmxWdzVZUGJiYlZJTDBWeXphaFI1eDhXUUszZ3ZEQ21MakFEYnpMWV9JWUJnRTJJTUs3cklFYl9GTkpZ?oc=5"
    },
    {
     "kind": "noticia",
@@ -2922,6 +2943,13 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEl4MUxMaUF4a1BYZzdRV2NabmJfV3hKRGNibGlOcmtRSDhsOTl6OWVjbWxzSGhxOEdoaVk1Q1FWOTl1aDk4alB5dGFtRE5GVHk3dG5Hc2Q0dlNra1lDdnl6Yk1iU2sxZU9qWDFiRG52b0hxV1MxclE4YUtrTVVySi1kaw?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Characterisation and in vitro radical-scavenging evaluation of carbohydrate-rich extracts obtained from apple pomace using conventional and non-conventional techniques.",
+    "source": "Food Chem",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.1016/j.foodchem.2026.152717"
+   },
+   {
     "kind": "noticia",
     "title": "El grupo CUVPAC exhibe seis proyecciones audiovisuales",
     "source": "Universidad Rey Juan Carlos",
@@ -2983,13 +3011,6 @@
     "source": "Salud a Diario",
     "date": "2026-12-20T11:00:25.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY3pHY3FQVnhuZEVGcWZFQ0tZRGlzWTdoNDhoSUhMeFRkM01QTlk5Rk1FUmpiRzR3eldiWk9IRThYNmlKZWMxYi1rNGlFVUp1V01wSlhOWEhmR3VvS2NSMXRncnBDZWtieW1JdW5LY3pSb29MVE82ZzBVLUxjWHM2MElSX1dtcTRkR0ZMVWx2UlBKOGNrSnZlc0VXZFMteV8yMms0Rnc3OHNvN0hZSTlxZXpoM1IzMVVYWDE4cC0wN1RSS0gxWnNpNkN0WnY?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Princesa y el Niño Jesús celebran 50 años de formación e investigación junto a la Universidad Autónoma",
-    "source": "El Diario de Madrid",
-    "date": "2026-11-24T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVFOTEFpU1JDSVczQzNkMGJzSDRTWE40ZlUycDlUOWJaTVVfZW51cU53WWd0Y2RwSkg4b01xVVl3NmdueHhyeHlkM0dqNjRPTS1palhlcFFhYXVFdWZfa3JoWHdSRTE3UUpabDhBSVpDaUNhYzNkUjBZSldxSEV5MU9JV2xoblEyZ01lcmFOZVNjTnltc3NyNEVsT3FxbXJFUWxJMV9BbVFhT2cwQTItanBtWGZxTjVBT01rSXFPVUxxSF9YZFVjcHROdmtfZ0l2Rl81bExyTTJKcXBXRDc00gHkAUFVX3lxTE5lU2NFZTRvUF9nM0Rla1Y4aEJsNlAzcjlIM2xSenBVcWZSWktHQ0FKWHdqTk5iWG84SVFsWmZRdEc2OEVIMklMQWhIZll6S1NqQnZPYmtVQnhGUU8yUzRrRHh1cmJKbFdBd3QwUl9kdUxNTnFJRnF4Y3BIUkpDSmxCSVdMelNGR3V1Qk1BdzJCaXV5Z0gxUWg5TTk4QTlPNlczT0JUOGVnTGFRTGRRMmlpWElVaFAtM1ozaHVHOHB2bHU5NkViYlM2VmVwbnQxcDJ4UElGZnQzZ0VFNVVqd3JHaTRHWA?oc=5"
    }
   ],
   "upm": [
@@ -3665,6 +3686,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "salud, últimas noticias - ABC - Página 1022",
+    "source": "ABC",
+    "date": "2026-12-27T00:11:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VVDNJc0hnTC1fMktUSmpKSDhPUUZIRGhqTG5LZE11ZUY0dHkwQXhOWmh6TXJBUDNDLURmWTJUb2lCdEhPUDluZmVzd29jWXJ4bXJiQW1YZGpVTGxHYXpV?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 1019",
     "source": "ABC",
     "date": "2026-12-26T19:41:14.000Z",
@@ -3767,13 +3795,6 @@
     "source": "ABC",
     "date": "2026-12-24T19:00:02.000Z",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0F6ZFMxVGxEMGVqVHVfdG15N0twbktRaFBWVk16NldGVmxYTFZZNEVtbXViajRWYUoyYmNqWENiNzlRVjQxTGVMeXp6dlo3cTluSHFCS0hsT2d6T2VReER4OUItV3lFZGNIclEyYS1mMEtIVFVOTDg1bUVBSXlGQnNRR3Vjemd0UGdCZ3dRU2s2MV9heUFvVS130gGfAUFVX3lxTE45WDJHdHAtUzVMVE5QWUdpMTkzMUtWN2cwcGtKNTdRbnhfWUU5N3hMaERET3hmMlg1dHYxSWlKbk9JeV9mUGtLTlYtSWhlQzVzT3Q5T3RuWWVfOXpXZmRGbVVCN0g2cGdjZ1UwalhVNFlGQ3o2STBxSlN4UzBTY1VCYlk4VDlhNDZma2gwZm9DRFFldUtKZGQ5TzhycndFQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Centros de salud afganos se enfrentan al cierre en medio de recortes en la financiación internacional",
-    "source": "ABC",
-    "date": "2026-12-24T11:51:35.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUFEc1lRSkVXYkxXQVNIWjVpZ1laN1Z4cDVHbE41MjVuNmhHUzVuM0V1dS1aM2UxM0tSUTdOLWJSVVE4dU5SQ29iVW9wV0gtVmxsb0dDVDFTXzF6bXpJM01ZbFFHdV9qa0x5OTFFN3FKb1lQQ1h4cUsyUDJJdHZtSlFaWGNhN21rOVFXRTRBamtqN2xyNm5ESkJEMkNVVHdwMnIw0gGoAUFVX3lxTE5zUUU0eUR5NExQSW5scS0tSzZWREtGRm94QzUtQ2U1MlRReG5OdThKUU1HNjNBR3J5Q0ZoNXFhbzNVcVktSnk0TVpPTExpQmxSZ2VQSHN0UVJZZldWUk5DeU5pbUhBM0JrbnpSb2JHYkRwZEdOS1lSa3F5RDFwNEZRSWJhX29XRklUVGhGY01XMWdKOWZDdnloWEgtbVVGbENQNktnYjVXLQ?oc=5"
    }
   ],
   "rtve": [
@@ -3790,6 +3811,13 @@
     "source": "RTVE.es",
     "date": "2026-12-25T08:15:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjhzMXdzTXd1VUdRWlNQOG1CaG5EV3pyNC0tWkYyVGM0aWhZazRudERIZDdTbFlHQVEwY1l0b0REYlp5dFZ5MmlkUEszMzRSdkV1Y2FlNWYtdzhRamRYTUZQS082Mm83ZWo3TFRzVlhxbHBkMFZ6OHZsZzNMVDkzenBCU2VwbTNMNG9FVmtEQmlJdlM1YkZKclV6ZlNlMGgtdXRSTDlGZkpuS2FYd3ZpZTNoX0lSNWZ6dW8w?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Solo el 45% de los trabajadores en España se sienten comprendidos por su jefe: \"Le dije que iba a petar y le dio igual\"",
+    "source": "RTVE.es",
+    "date": "2026-12-24T13:37:53.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUJ0ZlhLYWpZVXJyS0JESDc3eVhoT21mcERydlpldXFRUy01eGZEVU1RT2JQZFZWNndCN0lwOTB0c2J3N1hpMkNrMmx6UHplMExWS21MbUdUeWxsdVlmcFBPY1BWS0RqdkhJY1NCR0VZRzJMNHZqdXFITUhtdkMxWlpoek80X1JLdWt0SFFmT19XdWd3SkY1YUZiYjdNQlR5dld5M1o2SVowaHljN2tIQ19kbFJDcEkzMGxFZFFsaGhpZUZqemc?oc=5"
    },
    {
     "kind": "noticia",
@@ -4024,19 +4052,19 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "La medicina de precisión vuelve a acercar la unanimidad parlamentaria",
+   "source": "Gaceta Médica",
+   "date": "2026-12-26T20:47:25.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQS0ZjRjFiUDBsdGdUSmt1OHdCcTZsWlZGa2lzMndwVWZPOUpZZUUyaW5vVWgxclEyRVg3RldSdXprc2VlSFNOWkREOVBUX3RfU3VTQzljWjF0ZzRsTVZwWG9wUG9xODRsZXVxT2hsQTV5UGhWWHhjM2Z2TnY3OWdUek03YmpjdFRvTkhQdERISThyZ1dQR1R1WG5Ma1NPSEY1dldMWHUzQzloYk1RaG55WXJmN0x6a3E1VVl1Q1RVWTM5dTJoOUd6TFRlM19PblFyQ1NVTEVWRjVUN3Fsamx2VmkyV2IxTXFWMFRsMnpicXQzdWpadDlHWkEtcVFNUQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Abdicación cognitiva Archives",
    "source": "Gaceta Médica",
    "date": "2026-12-26T20:22:54.000Z",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHeGdYLTVvUmNaQnpfRjAya2R3TVVKd1M2UnZrSmk3UWZuQk5ZQ1JFLWFEd1hOXzNKellQQ1VVME1sdnZ6c0pIS1NHM2R0UUZ3NTB2NGhPcFJ3d19MSE1Z?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Un PET experimental cartografía por primera vez la senescencia tumoral",
-   "source": "Redacción Médica",
-   "date": "2026-12-26T16:41:41.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlRNZjJyX1lfYmh5WFppN0syczlzdzN6VlN4aUFhNVpldHp3UlBrQVNZZ09EZmd6UWU1bUhER2pvWEFBX2hZZjlLQlJEM21fTk1uakFzbUpON2M4dU1uSGxqRWYzdGl0aHBYaWdjOEtMUTdFejRfRl9TeTliT1FSYVkyeVFTY2xxU05DVGJYUkNDX0VSX3owNm9qbDdqTWJ2QmIzaHFDUXpKNGdyX181dmxQQUZ1WUZOX0E4a2lrTkRNalliV2VzZXRCNWRDLU85ZUHSAdcBQVVfeXFMTkdzZ29oR3BuM1RVZ1VtMWs1VHBJS2dGbUFHSkVUMGxBZ1dPbmtZMGF2VDZ5azFuLUVFeWNrQjFjVjZxRGM4eUQ5aElpd0xOUHJIaWJCMjBlVXRjNVgtWjgtZi1wcTB6RFlzNk9aNFVDQWFBVi1YMmpEQ2FxZVhHT1d3WDdSZE1hOUtJQTB1S2NkSVNhNDNQY0JBcGpaTldmdTVuSF9BN1BLb2ZVZ21JWEhpZHhta2ttUURmN0RYcDBmQV9vNDJSb01aenA0WUlsY0IwbjJZTXM?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -4067,7 +4095,7 @@
    "title": "Un estudio demuestra el rol de la enfermera de práctica avanzada en las derivaciones a las residencias",
    "source": "Redacción Médica",
    "date": "2026-12-26T12:01:24.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdnZPMVp0aU5XTnY5TTZDajRMMlRMRE1tZ0JQb2ZBS05LSXFIc2EtNmY1VTVxOUNBel9FRXdPWE5iWEdSWmpaUTMtXzY4YzZOMnpLMTE3dWZsVnVhSDBqLS1XSDdRbFBnNGdMVThxd3FnaXVVRDl2VUI0d1hYdS01eHFlVnRfVXhFX2JVdTRNOHVxQ0N5RktOTkNpN0I5V2xaYzdoM2VubXFYSl9DcUxvN2dYYklpRDhyU3MtVl9XTmxrUjBPQkx2S0FocG4zWHNwUkJ0WHhvZi1HNkxRWVhKSkY5RXdoaHI5bDFTclAwS21EeDVNSkRKdkZoc1VoWFkxbmdR0gGIAkFVX3lxTE9DRGNvUU5BNy1nSXFwWm5Cem5mWTUwX3dlOXlweHEzRk1tR2drSFc5NDJSczNWV1FDVUNGU1ExUEJXcTdCazhZeUZiTDV3Y2JESnh0TUJmX0UxSzlVR3NvaVZjR2JwdjE1dWt0cUdWUW1PLXRYUmVrYnpGaXNldzNydjlTVlFYcHVwRld4SkFIZVRvQk1acE5VMUluMDl0ckNRVHdyWTZxellwSHEtRGZZUk8yMkFENXY3MGxucV9pM3NtQkhYS21VLS1iekhkYkRvSmNFTmMta1gtOWRBeW9aUlNTY2c2Qm5QanJvaFJhelhFei13cHR2WURSRVFmZ2d5YUh0ZXpnMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdnZPMVp0aU5XTnY5TTZDajRMMlRMRE1tZ0JQb2ZBS05LSXFIc2EtNmY1VTVxOUNBel9FRXdPWE5iWEdSWmpaUTMtXzY4YzZOMnpLMTE3dWZsVnVhSDBqLS1XSDdRbFBnNGdMVThxd3FnaXVVRDl2VUI0d1hYdS01eHFlVnRfVXhFX2JVdTRNOHVxQ0N5RktOTkNpN0I5V2xaYzdoM2VubXFYSl9DcUxvN2dYYklpRDhyU3MtVl9XTmxrUjBPQkx2S0FocG4zWHNwUkJ0WHhvZi1HNkxRWVhKSkY5RXdoaHI5bDFTclAwS21EeDVNSkRKdkZoc1VoWFkxbmdR?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -4124,6 +4152,14 @@
    "source": "Redacción Médica",
    "date": "2026-12-25T17:06:23.000Z",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPdUJyMW5ZTW1ZMFZCRWZfUllFLWp0ZEE4TDM1XzRTVklOQ25FS0NzdWR2UTNOWjNFVE9PMFRPcFdBZTNSMmViQ0toemhWRHRveDhGX1VWbU4wTEtlZS1fdU1WQW9iTDJQTXJoTFR6SjRST2RJejhBREYzNFI4UUEwRDN0Z0F0UnJrQ3Q1THctNWRiOFlTWjk5Z21GYTBwcWZ0UXk4M3pSUjN4MzNDbFREQnRIRzc5M2E0aU1oTE9KS0ppYVdaMlZ2amxmMEd3Y2Raa0FpbkxBWThMR3ZXck5YV2k4VGJWNGJ5WVRtRGxzTk1qSWhBa0tjQWFmc3VQYnJBNG1tcjFuU2wxMndzcHdHUF9CcjNQYVhpT25j0gGgAkFVX3lxTE5RRTY3LUN3Y0drNEU0Mko0V3hzYkUyNkY0cGtnMFV6U3c3MXY4ZVVaTVRNZWdMNVNPeXdLOUVrcjc2Y0RsLTJ2NzhGSC1qeWVIaF9sMXY1OXcxTHY0Ukk4YU9NV0hXQktVeDVydGtiMEI4ZTNpQUhWU192dVdnZG1xVDhnaUJERVY1aTNzN3pNSGJrS3ZqZWtndXMxWmJPR3NzUzcyeF9MbmlPQkJaUVMwQUhvTnB4Y0hXeWNoRFFLdUVSTlprdVpPUkRMd2pNMERSTDB4UDNCUWZudnc5LTVacjJsMmZ0NjBvUW0yUVBKa0ZFYzJUTkZDMWlIZ29wYjB4WXRWWUxvUFBLWmhESGlJejVoaVo1VW5aZkJJc01sSg?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Sanidad amplía la alerta por pimienta contaminada a otra marca de aceite picante",
+   "source": "Redacción Médica",
+   "date": "2026-12-25T16:02:22.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkZIM3BKTS1FVHFWd1VhZTdmdUtxRDVhRmFsazZoYkUxTEhscmtDekxKWFJVMHdTaVZMNmxKQnY3ci1qN1EwVExJcWJqRU9PWExZajVUeklWM1Jac2k5WG90YjdWNFRLUGQyWENyTWdOZ19VOUJUNE9BWHdJQlBfb0FCV0YxSXc5N1ZIUDlmY01yQ1k0cGhWNFNfWFZzYk5tdDVyVnNLMHdSTDBLNGlRZmJFTEd6NlNjMXFJTlFIWUwwaE1DbFVpY20zdTZmRXl3TFdmc29lZGJUaGhCeEtBQmpwWnRfV0RQZUHSAe8BQVVfeXFMTl85cTcwdmV4YTJIT1ZzMEFwWXFRZndZQkUtX2NYUk94ZTNBUHNFTGdHeERIY253akVUYy1WbFNISmtBVS1ySmc5QzVFNUZFWFk1cFdjZ2hGYzBOR1pYRmlsQU9UczUtbzRXaTFDTzA5ZFBHYVJJd3daNkV4T0ZoV3pZN1V3cW1hdWtDaEF4bEg0THBzV2JidVBCbWV2UVRiTktXZ0tWYnYzNk9QNmpUY0ZaWHE5YndSRnRCOTQxMll2RkJXZ0lBci1ETnJCblJKREpiaVJpbmEtaTVua25Zc3VkRVE3MlFNMG1UZW10TVk?oc=5",
    "outlet": "Redacción Médica"
   },
   {
