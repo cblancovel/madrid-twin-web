@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:38:04.751Z",
+ "generated": "2026-12-27T11:26:50.095Z",
  "since": "2026-12-20",
  "until": "2026-12-27",
  "sedes": {
@@ -1322,6 +1322,13 @@
   ],
   "vithas": [
    {
+    "kind": "noticia",
+    "title": "Diego González, cirujano torácico: \"Invito a mucha gente a que venga al quirófano y vea cómo son los pulmones de un fumador\"",
+    "source": "El Confidencial",
+    "date": "2026-12-27T11:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS2xEdE80MUtUcG56WFhKbGl5WGlLRDhmMGtrSmxKaDdJTTFnc2Q1eENxMEgyVk1sVTRnVkNLanRveFBxRUhwVklxQ09hVFRXZ3ZDNDFSMUpNSEQxTU1LSlZya1FYdGREM3NqTHpTdzZwLXV6LXhLWVVRdWVxS0dDY3BhYkU0THZ1bUdLVlY5RnBuRG9SR3lIVEhERUJEc3FjZjFhb0doTEJYRU1fUHc?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "ZyGuard: A Multimodal Deep Learning System for Supporting Surgical Technique Selection in Zygomatic Implant Placement.",
     "source": "Adv Sci (Weinh)",
@@ -2136,9 +2143,9 @@
    {
     "kind": "noticia",
     "title": "El CNIC se une a OneHeart para crear una red europea destinada a ofrecer una atención cardiovascular mejor y más equitativa",
-    "source": "Gaceta Médica",
-    "date": "2026-12-17T15:16:13.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEt2ZC1mV0YtdDZEM3lON0J4ZDdJeUNFZjcwV29NaC1HRVVac3gybXhXam5mbklBRGZxT1JYOGtBNnJ4T1lpQWJiSXJ6QzBMdTNjNkRfNi1JNDBmVzZmaWU2M0J1R0Q1WVRMLWdPemJRTnJSbEdHaEM4SjNabm01VEtaQlJkU29raUthdEI4Qy1oUnpNNnhkWl9pYWFfekFNU1NoVXpVTEJXa2FTenJwY1VQSzByaXRfeXFrMmxKYkRrQQ?oc=5"
+    "source": "https://www.cnic.es/",
+    "date": "2026-12-17T16:14:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRnNsejRCZnZBVGtZNktWMS1hd0ktZ1dsVjBRMUVtbDNTS25mNmM2RmduRHBNX2JvcWJzVXJkQXd4NFJKbjNPMVh2STJLLWxSNGRmSVFpQ1lnVFZ6VHVYOWJVVnZaQktTZWM0Tjg2d0J0WWs5RzU4a0d5enJjSjllTW9zdGxxRl9GT2dYb2JfQWl4cnVjWVh2NkNmWFpSYVUtbzFWek9FT1loRHFCOXF4VkEtOC1yeW5CY3g3dF9IWGc?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3756,6 +3763,27 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "El Hospital de Alcázar incorpora un monitor para detectar de forma precoz crisis convulsivas en recién nacidos",
+    "source": "ABC",
+    "date": "2026-12-27T10:44:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWk4QmFyU0tLdHltNGhRR01XNVlzSnktLXJWWUFrdGN1bV9OTHI5b2hKTnJ6T2xTaXMya2JPcVZySDFULWJFeGp1azZJbnpCVDIyUFdSVTZOTHZScVlGdFVuQUx3MzVtamx5dno1ZHljMTRDTWNWeEc5MlMyc0VHSHplc2IyUmZEY3hxYUhYRHRDNVhZVmxReWVwcTFnX3plbXJUdXRGdjBlTGV0ZnFhTXBiLWp2TW0tYUtLSnBhemw3UdIBxwFBVV95cUxNYm51WDlyamR5UFVjcy1KZEVsSzJ4X0tVZERuWmxkOUR4a1FKMTVOdE5ITnZyQi02MkVQQVd3UzVyekY4aF9SbHdBb3NvYzhzXy1YMTg1TWlIa01VajNMeWM0LWdnR1lvMXphTlJTclo1TGhhb2M5QWVjSjAxRWNPNDYyNlVxTW5iWUZrUGlIQldQdG9RTkp5SjRtWnpDLVgteC1mVllHMmpzQmsyYU1IN3BMWmV4QU90dTRMQWVQaWVsNGZ6ZjBj?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Galicia encara la recta final para estrenar la protonterapia en la sanidad pública",
+    "source": "ABC",
+    "date": "2026-12-27T10:38:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXBTLUhSV2pWbGNRSV9CMUpMX0FmeW1LdTE1TFRodjA5cVY2OGd1ZFpicjE2eFk2anM5VmY0TkhOX1FZRDd1WUlqbHRVaEpOaU4weXZtbTRfLVZPLTJhSHFmMm0yYW12Y2ItcVM1eExoSXB4TXdWNWktbnNxNnpjTHNuakJETjlOOURRUmhwSGdQOUVXRVhHVzBubXM2djkxRXc2S2J1bzdaWmYtQXlzQlZzUDHSAboBQVVfeXFMTW1XMHhWUVZqQ0NHXy00aGF1VlJTWUNoMHR2SDd2U0FmMVoxSDJnYjF3Y0JVcjZGZ2lRZTZDNHZTdUpzVlNtWlNfRmJvWFhFM2xkT0JOWHVGd2hUWnZjRDY0YkNYM3JkbHNYdGFrYTZHUHZpTEpGR0lZNUh6SDZQTUFjMWJ2VGhBeEkyYnZ3T0hza0o4blREZENBTktzY2pjUkRMb2RlUHlCZWlpbjBPeGVOdUZjY1pQdjJR?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Clínico de Valencia abre las consultas de Rehabilitación en el nuevo edificio",
+    "source": "ABC",
+    "date": "2026-12-27T10:37:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV1pIYW8xbGcwS2ZOZWJkbkRaRFA3NVNiUzFJVzJuNFRfaFFuSE9wSXNEUno1eFdNcWJQMVU1c3RqdEpsMkQ4RkpiZVRxWldoMW5wdG1hYmVQa0ZCQ0JSUlNOTW1OYUc1TVB1c0xqLS1OYjlRYWctOExFVHFFWEdKNzAtSWZwVFRYSU90Q3FaT2prVGVIbXNxSjkxZzJNTmVVVnRxQW9KWXNiaFI4QUVkRjhNQ09iMEcxd1N6U1R3MVdkVlNoZGVSeDdjZ9IB0AFBVV95cUxNNzVnS0ZSUGVKZUFHRjN4NXBRR204dmhoRjF5aVk5VTN1c3ctOGNxbzdYNE1fZUtNXzJsclBJZFpxYlRKT0t6THhVSlUzajRoaDRxU09haWdtUEVKWHNZRTJTbU0wcllEbFpoSGgzZ3pGc0pZMGVPR2JSUjFLcFZLT0RMQ2NpYXoySDNvblJYTjJuVl9ONk4xQUY4ejliZVpzYV9FLWpTdHMyR21VcW51S2dRVGwwZ3ZDRF9uQWFUdFRQVUlaaGViNHhndExjZzgz?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 1025",
     "source": "ABC",
     "date": "2026-12-27T07:40:08.000Z",
@@ -3844,27 +3872,6 @@
     "source": "ABC",
     "date": "2026-12-25T21:42:19.000Z",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54al94cGs5TDVzYmR0aGo4Rm1oWUM2aWVCSFBRUXZ4SHd1ZVVwRXVxa002S2tteDN4dnlUa04wYml0Yjl2YTBJOEh6VC1lVXZuQVJqYzl5UXVwZkIyZllwcl9vazdwQ1dO?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital de Villarrobledo incorpora una nueva incubadora de transporte neonatal",
-    "source": "ABC",
-    "date": "2026-12-25T10:34:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcTd1eWpBSmRGSjNuTGhsVVVnME4xRG81enJzb3pydmhxTkVHSTNaQlBBMjN5d0RQbzBCUW51ZUI0WGxIaS1RN0JZV1lkTmRQMEJmODctWUR6ZXFiRkh2dGZ2bHVQYjNWbVptT19udkxiRUx1dTZ6X0Nuc1Q4bVNOYlN2bGp5LWxVa0w2OEs0eEQ5ZEhkZVpnRVNmODV3NXpGR19EYVJIRGFuVlFiWlNDSzFmS0F1US1qREdvb3pnRnBmN3FtdTRkSk9lanFvTUJqMmtR0gHYAUFVX3lxTE4tbUd2U2FtQ2dhTDFmUENqZWdqeFBZUTd3TmdONzJEZTRIenRiVjU0dEVjbUl1Nmt4OHNDNjBuejVnaHlreHJHVTUtdlBQSDFWRFBvMGNCcUhsRy1wakxDVU81eV9RX0pINC1ObnktU1ViWEtzOTZXLW9uTjZVWHh6Sk9VTG9qc1oxWVdaWWxjVnA2bjRvb21veGltQXZEUnBRS2J0VjZuTlpDd1ZCcDc2UUxlRFFRS21VbDlnZm9DTXlHQ2wtNWZhMG4xbUwxN1Jld3dYeTduMA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Sanidad, últimas noticias - ABC - Página 1496",
-    "source": "ABC",
-    "date": "2026-12-25T05:26:53.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WNkw5UFVwNjZ3Z29jbVgxbHJCcFRaUU13cUhkX0s2VG9Ldl9ZWS10MnVRcDVvV2VQcUd6VHpsbV9mUzBIWm4ySGxhTUV6V0VmQjZMdHJKRWswQWpDSnRiNUhn?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La vida personal de Raphael, 83 años: una mujer aristócrata y sus problemas de salud",
-    "source": "ABC",
-    "date": "2026-12-24T20:00:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVQtNTl6S1RmZU9qRW51ams0UUUwMWZqdG5NSk02YV95c0FMVkZTSktaaTJIdWxmWi01RU5iWGs4T0wzYU5zYWxHc3hiWHAzT2JuUV80Y3F0QU5sNE5SYTFNaS11eUhCWDlOSWxLODV1LU5tMkVnNVRfRTBqZjczYVJ5ZklvakhXZExlOFVJUnZ2azQwbHJJUThFNmQ2NFRZbXh3akRGVdIBrAFBVV95cUxPMnJkNUV1dk1pSVdoWDJxTUhCTWUwbDFxbGlqS3hyNEJubFA4dFVISmlYcTdMTFRLX0I4UmJHbjg3MjluQXIxYWRpS3FFSXo1WVhNajFWd08wNzVSOWh0WjBJdDk5NUxLcU5tQVNfOTJ0ejM0MWI3aE13R3ZtN1NYTXV0VTVFQWlmRUV0SW9vUU0xZ1ZiblBVT0JRQWpqa1VvMDFmc1luZ2NXMTg2?oc=5"
    }
   ],
   "rtve": [
@@ -3975,6 +3982,13 @@
    }
   ],
   "efe": [
+   {
+    "kind": "noticia",
+    "title": "El legado de un adolescente en su lucha contra el cáncer: la sudadera de Javi",
+    "source": "EFE Salud",
+    "date": "2026-12-27T08:10:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El legado de Javi: una sudadera solidaria contra el cáncer",
@@ -4135,6 +4149,14 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "Una planta de tabaco abre la puerta a abaratar uno de los tratamientos contra el cáncer",
+   "source": "ConSalud",
+   "date": "2026-12-27T11:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmhKbXNrYjE0MG9yY1E3SDVEYWtRai1zYUtjZUIzSHBwUktaTHI2YmsxN05fU0dqaFZRNnRfMUhraVM2YTBfQmpuUWtQYUJYUUNjY3pYZ2VSSm84UmFyazRydUYtSk14eFJOZ0wzaFl1YmI5VlUyYkJtem4tcldQeDBJTHBER3gyMWJKSTY2UUNWemYzcDZSU0tNalNka2oxZUdyR3FzbXJKM1dIUVd2ZnlHNGE5SElZNW14Z2QwYzhXRmgy?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "innovacion",
    "title": "Los 11 ensayos clínicos que pueden marcar la investigación biomédica en 2027",
    "source": "iSanidad",
@@ -4239,6 +4261,14 @@
    "outlet": "Gaceta Médica"
   },
   {
+   "kind": "noticia",
+   "title": "Así viven las listas de espera los pacientes: de la demora \"eterna\" a quienes ven una \"rápida\" sanidad pública",
+   "source": "Redacción Médica",
+   "date": "2026-12-26T17:15:27.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ19WUHRudFcxeWJFLWNqcDJGTzBYZkRsLTdhU3hnRUdITzY5YjNDSGhZblFYU3dtS1FHWHVyMHJsa2JqWGNQRW9wM1luVnJOaE0wZDV0WTBOcHByZXk4QjZ4TVdDSEtnVVp0aWc1N0F1UVp4dFVRdWctNDJKakJ1RjBpQWhmelN6bWgyZXZobWNrbEtsVjZQTjZzWEhsR2ZscnJIQUpGNUF3MmxzUzlmbG8yMWRVZUVpWkZsbF9XZ2RHOVg0Mjhzc1dKdElQUVFWc2dQWElwNU1KZ0JkakZyZHRBRjBqdkp6eTFwSFFzNERWblVMRDh1QWYtbU1uNFh6UWFXdEFrd9IBjAJBVV95cUxNN2hJa2QydDlTaDNhcGQ3OWlpQ2VlYjV2eTlkWkgwSTRWZXQ1TlJyaE5JYlRfbGtwTzFBakh0aFR5dG50V3BuSjlTa0dqZXhHUTQ0Q29wTEk5VE55bjBGeXdkRkNvbzBoMXdmcW5LMDZSdFdQRnRfS3BtdXFiU1hvSUdfMkUzTzFoUkRMMWVlX3d4WTIxUm5meUszZ1g0WDhuS2lGUkVVQ09JbVRVNmNaU1lKS0h5ckZEOHhUckx1dDRsLVI5cThaeGpNM0ZCSVdINjAzbngwMFlFbDRTRWRHN2FwODhIeWZ4WG5ocklMMXNVdWUzLWhTTTgxUEJNcTVQd1V6djA5cThlOWVn?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "Un PET experimental cartografía por primera vez la senescencia tumoral",
    "source": "Redacción Médica",
@@ -4304,14 +4334,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Una carambola judicial permite sortear la cárcel a una enfermera que espió el historial médico de su exmarido",
-   "source": "Redacción Médica",
-   "date": "2026-12-26T04:05:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNjNTblB0Yk5DaFBNbl9iQlVSRHQycFdma29SZlV2RHZlbmVJRjRkd05UUE9MejV1TTdfMm5laGl3eGNJeG5GOVhLWENybElNb0Iyci15MkxWc09wZG1adzdiLU9xR0FfcFNMY1phLXVpRVdVd1BDOV9ucWZlQkFmcjFfeEhnZ2dZeHFaTHlrMVJkcEwtdWZxV3JBdU9lRWgtcjNxUzdPclpQOTlneV9QbjZnQ2xRbG96QlR4RGFYMHZqdEhvbUhUcXhVUHFUNW5GTDFack93cW4wbUN5alZVRlJ0MFJsSXhCNXFYd0hpYmxnU3BRMWkxY2lpZXR2R1o4TW4zRkpJLUQ5UVN3S3JSMdIBlgJBVV95cUxNUU1rRXNCemdnUEdlSG5jN2lscS12WEpnbDJVYk1VQjNmQXV4cXZDT0MwMUFmSUVrWmQ0N3BLbmVBaUY1NDdtWU10TUs3TlJxWlR2U0ROSWd6cnVPVUdFRFI3WHFHN1lpVzRKdUk1cnA0TFVpcHAwV2FZMmlrVEFBUUItek56VDcyb2RSbHVyUGRkaTcxNEQtd3h4akhfaG1xNFJSTkY4Q2RGbUp6ODZ6cEtHeXFWaGZ0VDl2VGVvOVlpTVJ0V3ZFTnBWWjZQTnNWQVNITmNGRzVBTy1VQlJNb3JZcUlIMWdxZjNXakN2RFpwMmI1ZVNfbHc2LWllVHJzb0ZTUFJ5S0RIV19LQ1lsQU1oNXdzdw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Las señales metabólicas que alertan del riesgo cardiovascular: una nueva herramienta permite anticiparse a la diabetes",
    "source": "ConSalud",
    "date": "2026-12-25T21:30:02.000Z",
@@ -4332,14 +4354,6 @@
    "source": "ConSalud",
    "date": "2026-12-25T15:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTGQ0NFNsb19JZE9hZUFSa2x2Z1hXYWVuaHR5S3Npd09qVlI1MjVRMFVIb21iZEIzTnd2ZFRSbHFSSWdrN2w2ZDE0cWkxdFpTNkV1V1FNaXVWdFlDdTVLMjg1WmlXcjVndGpZcVlFQ0NNUlhGQTFZdzVnWnJlVVBSRGhqWkkxSWZfSG1lN3VlM2JIRDVfOWtxVjNtam4wRWtnM3NMdUFxWFFDWHQxUHRrYWVqcWR0cGtvVlBLQmkySzFzeHoyNmtoYi1LRQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los casos de cáncer en personas transgénero podrían duplicarse con creces en Inglaterra durante la próxima década",
-   "source": "ConSalud",
-   "date": "2026-12-25T11:00:03.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS1dHYnY5WkstejdwQnNjeGpUd0dmSUdsOF84MXVJS3ZwMjVfR0pfcmtRZEFnMUJlWkVCT2lhdUJJeDNER1kyVUNWYnVaVnVDejhOQjM5ZFpOTnI1YVdFY29ndkpjeGdzelNocUltOXB2d3BNVmd1YTVINjE1cmxqVlJlQ2R0WUNBWkpLeUFzMHR5Ukt2M05PY09weGpkeUFkZ3lTYXBvY1dfZ0NIQk9RajN0bk9jUHo4ZUZKNzJBUGlVcDZoNTlodER1MWtwVW81c25YZ0tCVnVTcW5jS0F1UzRpM19ZOTA?oc=5",
    "outlet": "ConSalud"
   }
  ]
