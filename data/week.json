@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-28T17:35:34.082Z",
+ "generated": "2026-12-28T18:24:35.099Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "noticia",
+    "title": "El hospital La Paz participa en un estudio internacional para buscar vínculos entre la depresión, la obesidad y el alzhéimer",
+    "source": "20 Minutos",
+    "date": "2026-12-28T18:11:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZEtQVFd3UHBYaXYxMWtSLUplVGdxQUlWQzRRTGFqSUhrSVN4UHNXUFczRzNWbEp6V09kTG1FY0JwRzdDNG8yd3kwcHd2WWRVVzF2S2ZHX1V4REFMczFRSVIyeGdQZWw0VmtXTk54MWVLYkNldlBOdVR1SXQtVmhjcmgzRUFUQnVRancwS1dodG5QSHhwU1hFSW4tV1lpMFR6cVNWaVJNVHZsbG03elFQVnhUaEVsQl9vbzFxMktMeDBIMDZfMzRERXJjZDlUMzh3TzdueWE2U2lUZVhZSHNLNi1uRWI?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El Hospital La Paz participa en un proyecto internacional para detectar vínculos biológicos entre depresión, obesidad y alzhéimer",
@@ -108,13 +115,6 @@
     "source": "20 Minutos",
     "date": "2026-12-22T21:06:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR0o2ZHRWR0V3bDNBWi1oS3ROOU5BUjJWRkQyZFdjZFNVUVN5R203a2JtajBicjFRQlg5elktMGJaX3Y0eV92Xy1SUE9FeEdCbjlTRjBMT3hybXdLUGthOWtibmZ2Z2c3NkxCZWpHZVZjdFpOVWd5TEhLM1VVRE1uRmI5SUxwenBXWWtDeUpoT2pvTlVWTmhuTXlESjJlLVpEc3J2Y1kwYjlWblJEWmZuT1l0ck4tcUluTmN2RURSYWIzVG05cnotTjlrM0dyQl9ocXBZQ0tGdlNkQ084RmYxYkFB?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Julieta, la bebé trasplantada con los pulmones más pequeños del mundo, sale del hospital La Paz",
-    "source": "Telemadrid",
-    "date": "2026-12-22T20:35:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEZVU255NEdTRVczdVN3ZVJUQTc4dUtsbG1Ya0kwcHBZOFZlSi11VnE3ZXhKQ2RjcDhCaWFReWpDYnE2ZkZ1UzNyM0pucnFndl9TNlhSMExMUHpjazV3NzJiRTBlUTc1eWZnVWdheVByWWVxTVJDWUczbXIyZWVJTlVRSXRZLVRjdnYzMUxyd01ndGhwTzNMNFJFZ0lHY1BLNmfSAacBQVVfeXFMUGFkeGRlRkZOU1FFVzY5TUNnU0g4eUlKVHJhc2ZQczZNUXhFX2tlS3h6ZVFmWU85MVdUelN4anVKdklFN0VidWlCZVhPZ2JUdFVCTXBDM2xnNDM4Zk0xMnBGVnRNMFpjeWxGQ3NKZ0JlQ2NwMXpEbXByV3p5WUdJbnVQU3hVX1BuVkMzbjVDM2kwNEZzYVRJajhsVlpxTExqZ1plWUxDTlU?oc=5"
    }
   ],
   "doce": [
@@ -1848,6 +1848,41 @@
     "source": "ClinicalTrials.gov · NCT05242484 · recruiting",
     "date": "2026-12-21",
     "url": "https://clinicaltrials.gov/study/NCT05242484"
+   },
+   {
+    "kind": "noticia",
+    "title": "Johnson & Johnson presenta ‘Diario de Vida’, un documental que acerca a la realidad de las personas con cáncer de pulmón",
+    "source": "El Globalfarma",
+    "date": "2026-11-17T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWpidWsyZ1dQdklPeDZraDkxQm9Kb0FFT0lOcXpfQW4xNlVlZVR3NmlTNHFPa2dUTEtQcnFBT29Vay1pLXdLUVBBdEI5S0h6X1JSOHZ1N0lYT1A4VnhoQWRzM1Awd3ItcHgtMEl5ai1UMERxNGx3UVpnU1Z5WXAwNFh0aXVGbHotQkxhaVcwMWNEZ2dhSm9TWmlfVkg2R3M?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Imaavy (Johnson & Johnson), disponible en España para adultos y adolescentes a partir de 12 años con miastenia gravis generalizada",
+    "source": "El Globalfarma",
+    "date": "2026-11-05T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbk5PbV9VWEdzcnlyd19xWlJKdERSSkh4M3c2SEJrMEJlcEFlN3YwWjFpVHY1QTRvT3NVcW9LR3NsY19rbEhsWXl0MThXVzZsZ2l1U2x6RFp5VE0yR1JoeldWdlRlYUNJNDFBVGVOc1lwa2Z0Q0oxa0hBbWlKVGppRV8yQ1NyZTNYSGxDTkEyT2hMRHNmeC1JV1hFeVRCdDZmUjBSTmpYWEJ0cmU5LWdfZ3FkRHIyOWFD?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Johnson & Johnson actualiza su Modelo Afectivo-Efectivo: «La innovación alcanza su verdadero valor cuando ofrece una atención más humana",
+    "source": "Gaceta Médica",
+    "date": "2026-10-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2VtSW56UnJXNzBiM1dBNktrNVRjVXVQRVNMbmxDMEJDMmRmaVJ1MHpJMlhiYVBmR2Y3VXhKRWo5cGZxUERyRVA5MU5GWGdMS21WSmRZeDlOR0ktVWRJN3BPQ0QyZ1R0N29sWXNjemgyazZaTG53ZVAwcE9mejZ2SmlnaGg3aTdjRXhnQmowZUVwaWJzc0hScW5kZjQxNDlZM3dXcE5MVDB6djgxUlc0UkRfYw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "David Beas (Johnson & Johnson): \"La innovación biomédica debe evaluarse más por su alto valor social\"",
+    "source": "El Español",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPeXBPTy1nUW5EUmhiU1ZjZUJIRkRtRUR0STVsY3VjQXd3MnN4Ti1sRHYzSVZBcDd1YzVQekVXSmpxRzd5SDYtUkhsN0tDdzBsU0lINW5ES1J6S3ZtbVRvQldMWUhGNFd5RER6QVFYTTRlY3Vpbmt0UlhvaGFaTDVWUGJselZhYTBjNGx1cXVDTE15WmdWUGQwYmRZWG1zcU9xWVBNcmhpcFAxUVZMNUJudmFwaGttN1MwN2FDZVU5MTdQRFhZRmZ4VHRIM2h5QUJ4bFpPSmp1R1dUd3l4TU5ka1NVX0Q0aGZiUjdZajV0U0c3S3JrSFpERkVvMEEzeVN6eHFwbEZ5MUZDWVJfOVI2cUpNai1IU0xp0gGeAkFVX3lxTFBrZEk5ZVpfTXM1ME5vdzhHSlZ0OEFyR3NkT0xlbHZneV82ZXE5RmpiSjJPUzBkMmR5ZEliZ3oyMzBTSDVYaDI0Mzc5Q2RvSUtWZkJvZm5leEFSamhzTnAxZFFDSFd4aG9OZHlTZFlpN09Cd01vVVpCN1N1WmoxckkzTnZBZmZac3VMNnRxT0UtbWx6SGpZcjM5STJVbVlHLW5TQ3BkaENNRGtPbzd5Z0lhNGZQNFUyaVdCQkRrT0VRaU05RHFkVFNaRFFtX0RBNVhuSzFvdEdFMW1OWVJfNGx0Q0kyUFYzQXFOSjNtRGwzV1BGaGFrZmVMZk05N0FDbndsbkdLQTZ3Q3RxSE14MW5RMmxyU1c4X3gtNndHNXc?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Empresas.- Llega a España 'Tremfya' de Johnson & Johnson para pacientes con enfermedad de Crohn y colitis ulcerosa",
+    "source": "Infosalus",
+    "date": "2026-05-11T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2RJOElEeXdKOWJ3VGNGUWlmUUZpZEFqZGFYb1Z2empmbnZKY1dENXJ5Tl90SEVqMkFrQWlPMngtTElSVTJiUV9tSmNWS2N1TERzSEFJS0ctRzJPQ2hjbFlmdTRNbHUzdDV6LTBfWmN1a0xxaVlic2hJSVlmNUVDWVVBNFRHLXdhUHhObVdyNEhpZjM1RlJJNW5oMU9OdnhQZDFsbUpVS1pIYXlwTW5MZ1A5aFhJMHBxa0ZUU0YtQVdBeUNVdDZjeG8zdXlCcUVUTXM5U001ekpuVjlFdmI5cVBCUmYwUms?oc=5"
    }
   ],
   "roche": [
@@ -2524,7 +2559,7 @@
    {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "cnic.es",
+    "source": "https://www.cnic.es/",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -3629,11 +3664,11 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFRYLVNKSlI2eHVSbUd5UEZubmpiWFN1YnFVVnJaNENhcWMybXJua2ZrTDNuYmtSN19ZREp0RFZxSzJCbk85NlJzWk52T1dqSTllN3pLZHRKTEQ5ZFRSWUU0WGNEcm45SFhDeVZoYTZ2SThHSjZFR1dTZmlBVDFjVmlBNGFOOGVNOTZDZ2tialZUWDJBREhaX1g2YWU0Q1BmZFVaMnFaYkZ2MVAyZmc?oc=5"
    },
    {
-    "kind": "innovacion",
-    "title": "La Universidad Carlos III de Madrid nombra catedrático de Economía al investigador Jan Stuhler",
-    "source": "Getafe Central -",
-    "date": "2026-08-29T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2VzTmlmUWVnZTZoQWUzaUM3LW1HOXJnVWNaV1N1VWxYbzNoXzVxRWlkSnRRZEt0R1dzTDVYTkZtX2FLd0RFdVdQMEtRckhrTXlsNHRseV8zLTM4ZmMzQUxlX0RMZlFxNldoRndRREVrYjIyZkhMN2VuaXdpWEd2aFB6ODlRc1BPb3ROZURmZlFOWVVaMHZucGw2eG1SUFJTN2pVa2ExLTFmMXVybF9zVGtlVVFzMzJFNlpCR1pyWmtzcHBCZUNpMkV5d2pNUUhoVGc?oc=5"
+    "kind": "noticia",
+    "title": "Profesor Boris Fiegelist Venturelli expuso sobre los mecanismos alternativos de solución de conflictos en Chile en la Universidad Carlos III de Madrid | jur.udec.cl",
+    "source": "Facultad de Ciencias Jurídicas y Sociales UdeC",
+    "date": "2026-10-09T13:49:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTR5S0pVWlB1dElUOHJhMDN2bHRrV0lhOTlUSURVQXRQOHpYRThvWEM3VXB6Y0xTaHNXSEVVR0RmbDFab1lsN3dZWHBrNWFuU1dwZHlFRUZFbVR1dTVKd3VvU1JIdXZDN055Q3MtXzNEWUYwaUlzclBoMGgyT1ZZWlhaVEoyc09NaXRoNVBqN0hPWHVZX2czRU5iak02d200MDN6WlZqQV9LSDlOYVl1aEtaY2xiYU5YZkpOa0tOcUlyQQ?oc=5"
    }
   ],
   "urjc": [
@@ -3981,6 +4016,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "La UME y el General de Castellón se coordinan ante accidentes de buceo",
+    "source": "castellonaldia.elmundo.es",
+    "date": "2026-12-28T18:01:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZm5IQWREUjdSZi1wM241NjFZeDBfUmdBNkowczJ0QUxpb25MWEhzOVB3M1M2YjlMaEFCOFh0bzk4SXhHMWVVaGtDd3BWU0xVVDhCUlR1WDR3OTVpZU4yU3dEbGh1OV9HYkJ2emY3eVR4aFVCcVdLTTBZdmNsbmU5WEVFcmFLX3IxSUdhajdNbmdfTHVud3dF?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Un \"incidente de ciberseguridad\" tumba la web de la revista científica 'Nature'",
     "source": "El Mundo",
     "date": "2026-12-28T15:43:48.000Z",
@@ -3991,7 +4033,7 @@
     "title": "Sanidad retira del mercado el estimulante sexual Vitalfer por riesgos graves para la salud",
     "source": "El Mundo",
     "date": "2026-12-28T14:03:03.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wd2J0SFNxU0M0d2Vha3NuMGpkeHoxMDBnNGtQNXhBbDB0dWRTVGVlREJuMzBNQlZjd1RNX2Y3MVNocHdSTUdidDlKN2x0aUdHZW9vdGJyemRSNVRNdEJnVVRDM2Foc3FlajIwbko2ZjZYcTRPOGJxSw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wd2J0SFNxU0M0d2Vha3NuMGpkeHoxMDBnNGtQNXhBbDB0dWRTVGVlREJuMzBNQlZjd1RNX2Y3MVNocHdSTUdidDlKN2x0aUdHZW9vdGJyemRSNVRNdEJnVVRDM2Foc3FlajIwbko2ZjZYcTRPOGJxS9IBeEFVX3lxTFBmQmtheDRZQTRCREJENjdqcl9RNFhqSTNxWmxFOXpGM3RLdy0zTGg5RWZIN2hLeTdXUTk4cEQ1LVBCX29nZ0tqRmNTemdnTlgwSHluQmxfbDd0SUhScExCTE85a2I5ZlN4U0tNTjZ3T3V2TlgtdEp5Yg?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4083,13 +4125,6 @@
     "source": "El Mundo",
     "date": "2026-12-23T10:01:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNcVNSenpJWUFIZGxfc2hkRkU4ZUNwZlZxNXNDdjBRUkRZazBabXp2QVFjMDBHbXdfVHR3aFFxR2R4anlGQ2VwSk1aMk9hN0ZmLVFkWGV4ZHhUYXRkaGFPWk45Mm5uQUpWa1VyU1ZPc1pnUGdncUlHZUFB0gF6QVVfeXFMT1JmS2hySl9QOEhQZ0dVX0IyNkFac2hZckNKR2pRX2lJdlFteEhoNVc5a0d4ZkZBS2Z6M1YwS0huSW4zOTZhcERYQjFlcDlYNTlxOENIZGl6ZlYzNDNpM3VUVU9PZlhZSVBCSE45Z0tuN3BVV2FoT0ZTdWc?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Portell de Morella tendrá médico a principios de 2027 tras adjudicar Sanidad la plaza",
-    "source": "castellonaldia.elmundo.es",
-    "date": "2026-12-23T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVUpaSkxPZGNkYW5qNWwtbWJuMm4zMnhXYm80eGR5emVZcjIyakswOEJITFJ4U2dhSGxwUENyMGhQX28tVndCVGpuX0MtbGFVd1A0ZnQ3Z01EZEdfSlVJSngtUWpDbkE2eXNHM1BZQVBqaDluN2FLcEVsNmVmZk9VUFppT213a01zVDY4eHExclFtM055ZllnaUJ0X1BuVDBzd1BxcnRSY1dNNXpncTd6TGd2d2JncWhfMXRBY3M3eXhab0JQQUxDeFItdUowM0JCMXBzU0dQUTlsb29lNUxVbVYtamhIbE55aHBIcTB0bw?oc=5"
    }
   ],
   "abc": [
@@ -4513,6 +4548,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Cataluña recibe 27,2 millones de euros del Fondo de Cohesión Sanitaria en 2026",
+   "source": "Redacción Médica",
+   "date": "2026-12-28T16:27:14.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS21fQjVBUWtxZ3VDUTRYTHI4NzNXb0xSVW4zbzdYaVYxN2NhYmRWMFdISk5GMmczUHc5SGRrZURkeGtzM3NfTnBoMldQRmJZa3JwN3ZiUU1jTGgyNVVqTDhlUU5tWmowRHZVV1Yzel9LWDk0eDFnM1dEMlRINHhaQlctSU1QWGJfUWR3RzVVOHA1NVhEaDVURDViSDliVUJmLXVsV0xRMEw1NExvVWlERm1oRzFVSzQ2cmRpQmJoVHpYc2hEd2dmek5sR0dGeUVxOVRVR1pkemTSAd4BQVVfeXFMTjlYY2lRQXNpeFNNQjd0ZTJuUWk0Vm04cGxGM1p3UHFiOUtEempwcTI4dG5qZE9NZWtWVnpRZ0U5RVh4cGh2LXNNVUo2WHhqUjFSTUNSV0ZlN1NUNmZZZFI5RGYzUGZuM202c0xlazB1QW0yaFg2MnVLb256R01NTjlMSTg3V1JuMTRfWFpOYU5WbFNGSjdxMV9fWEJRWjlXaV9rdUF4RVhkQXFnUm9jWUtsSnNRNVdCR1NlRk4wcGpBZGpIb0piYU5LZ0ZRc3hMeHFlakJTVWZoWHp5ckJ3?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "SATSE denuncia ante la Inspección de Trabajo la saturación de las Urgencias en Madrid",
    "source": "Gaceta Médica",
    "date": "2026-12-28T15:24:26.000Z",
@@ -4526,6 +4569,14 @@
    "date": "2026-12-28T14:42:13.000Z",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmRSdVlzek5QUEp0XzZXT2RyOTVSX19jNVBsUnhRTDlWUWpvOGZYTE9fUkxyWF9vM095aFhUZE5ZVU9ZZExuTVBYMlNDNU1VdHhvX1Z6dnFmVjJIWXBTV1dsc1pzSmc0bUVSZFpxZkpCYTI0RXZRckp1Q2xpWDNLSHI2aXBHbGhob041c1NPWEJ1MEJwVmNrSzZhYjBUekdTb2xHSEV1VQ?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Coronavirus MERS: la OMS pone el foco en su expansión geográfica tras los tres casos de China",
+   "source": "Gaceta Médica",
+   "date": "2026-12-28T13:11:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1N3cUpsMGd3VFc1SXZfc2ExY0VQNVB3V1FXUkNpN3NraHdCdmRJMnVBSHFDcXRadWJfaThXSTdtX0RRc3J0d2puMlRpVTdtaTdVVEZWRlpld2hJSzFtTVdObEEzVnBkU01vWGcwcURGOUItbmhmRWVQOTk5U0dEQ0ZLcDRtNk9zSWViYVdNT0ZKVUE?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -4664,14 +4715,6 @@
    "outlet": "ConSalud"
   },
   {
-   "kind": "innovacion",
-   "title": "Los asesores y la experiencia, los últimos flecos de una especialidad de Genética que ya espera en Moncloa",
-   "source": "Redacción Médica",
-   "date": "2026-12-27T16:59:48.000Z",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbGxOd05BeVBoRFZONEpKQURCNkZpdm9IdWlVRnVPektCN0FYSmVtZG9iR0x6dzFrSFg5aE1ROGVoTV9ZNk0wOWl0WFVQbnVobzczQ3NwRDRLajEtQlQxLS1xUXZFTC1nVWR0RE1GNWpDQXpBSVdEbVVfYURpTWplOE5kUG9pMzBtR1ZtZ3l6akRKZnJuMU5odnZ2VUl5WXRGdGt0T0pOZmRNaGw0MWNXUk54S1Q0M2xCQTJQRGdELUtxa1VmNHZoQTBnazJTN2p4MkNqeW1OMTdKN1lYRXNPbzNmb083V3ZkWUJIQ1dvSEViNVcwaTE2NXQ2eDBwVTNseDJsNDN2THRDdkxiSmY2eTVkWUxYMS1lSHItdNIBogJBVV95cUxOVU93bmlmZVlyX1hNUVVMLWtQS0g1T1lJY1BoUkd6YTNLbFFnUE5xbVFacVJKQmhxc1F5ZnRDMnJKbzhXTS00RERLd29YTDFMVXA4d0tpZ2tldjdwcGI3NDVRaUdOODdIMWpaN2pVanY5YVUwT3hZWTk4WTNVZmZMZXZGc0ZlVmdtamM4Q2ZPZlBWaTl4SnAtT196SGRtWXkyZG5BbFIxQmVCYkxkblVsQUc5NWlaMTZpRjNuQmhUd183ZVdWaHZtTHQwOGh3WTIxTXRrR0d2UE5wWk4wSmYyOUtwX215Um81WU82T1JfblJPTnpod1FrNGRaUU9LS3pwNHJfZ2N5MHE4SVUxdUxyT0NkbFo5TWJyVmVpNG94WWNTUQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
    "kind": "noticia",
    "title": "Noticias breves. 27 de diciembre de 2026",
    "source": "iSanidad",
@@ -4681,18 +4724,18 @@
   },
   {
    "kind": "innovacion",
-   "title": "La FDA autoriza Galleri, una prueba de sangre para detectar señales de múltiples tipos de cáncer",
-   "source": "iSanidad",
-   "date": "2026-12-27T10:28:32.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejY0YUFpaTFwMVNncTVreHNhcXdGZ1JkZDViRURDNXFndldickY3a3NZV09famU1eUhkMEF2b3ZZd21ITHdJUk5QX3Nsb1N4WndsQnVGYlhEVmU3ODROa3JlNmpteVFxaVFrSTFIcVJBZ3d5X01MRU5FekZHWndtUUVwVW1ySjVvaHdscGgxT2FfWHdiM09fRjF1T1E4bG9YOVp0Zmt4MVQ3ZUhtMUEyNWdUZ0pJOVZzZFFXY1lDUHMydw?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
    "title": "Los 11 ensayos clínicos que pueden marcar la investigación biomédica en 2027",
    "source": "iSanidad",
    "date": "2026-12-27T10:28:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkxzMDFYdU5jNGRZYWROSDZ3R1pzc3RtTEZJYTRTSmwtRFZaYkdpbkhaN0dXbFhpUVJ6MEI0MGI0aHVaTVVndVQ5MEpzdHBFQzQwdHhNRzVwR2EyeEZCUm9IaWR0MWJtRWI2Wk4zdlBlZFIzUHRaWTZJdnNSTTViSkhVaW5CR2lBazRpSlBzLUgzOTZQR0d5NlN1WEE2Q2kyUHJrQnBfNWg?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La FDA autoriza Galleri, una prueba de sangre para detectar señales de múltiples tipos de cáncer",
+   "source": "iSanidad",
+   "date": "2026-12-27T10:28:32.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejY0YUFpaTFwMVNncTVreHNhcXdGZ1JkZDViRURDNXFndldickY3a3NZV09famU1eUhkMEF2b3ZZd21ITHdJUk5QX3Nsb1N4WndsQnVGYlhEVmU3ODROa3JlNmpteVFxaVFrSTFIcVJBZ3d5X01MRU5FekZHWndtUUVwVW1ySjVvaHdscGgxT2FfWHdiM09fRjF1T1E4bG9YOVp0Zmt4MVQ3ZUhtMUEyNWdUZ0pJOVZzZFFXY1lDUHMydw?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -4718,14 +4761,6 @@
    "date": "2026-12-27T04:00:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSXNnSXlPRldHZ2hPZXpNSGY2X0VJQ0NDdUpVNFR6ZEQtU1QxYWJaaXNSNjVLcm5WalhXazhGRDd4aE1uYjlfbG1WVkRwekd4cjZFZ0FQQXNENkJNalk2NkpTaXZELWhhRWdRVnhkQjI0eGJpYXdrdFluNXhtZVVGUnl1d05BNHBtaG80ZTl4Zlh6YmZOekJyUXA3VjBWamlNS2NwMGJxd29nYkxrb0RvYmtYMEJ5dHVjNVJsNjhkN3FQSWJxZEZhakduQ0hOQzVmdlhJNHNjRmNuMHJwQVhaQUV2UjRPM19jZUVNY1Awd1NSRWdaV19leWJCdDhQczdpTk05bF91bGlmZDQwMGExdDZ5a9IBmAJBVV95cUxPYzBPLUlFdElvQWc0U3VUMEdaaGtVLW1CMG1WR2NsZXFkUDRmXy1CWTUyTnNQRkNzalUwY2FhbzdKMEEzMVBibGlxOEdQUDdrRkE0R3RZOUtaZVRrYVc1M1NuSVY5QWNMNlNoREJkbFNITnFTbUJleTRRNG9Od1lqZ25BUXlkdzBRN3YxV2h2SmRCR1poa3VtUjBWLThLNjczc2hyODlEeW9fNjMzWGlpZWx2bVpxMzVKRGdHa01iS3EtbTdUU2NUZjJsSVI4dl80OFBNQVFqOWtrbjVqVmg0WHNZRGtweGJ0a1pHN2hiS2xRMnYwWjUxSXJXVG10NTM4SWxJVlRtejFGSm5NTVA0cGxkUnZBZDdU?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Genetistas del Miguel Servet identifican una alteración genética de una enfermedad con solo ocho casos en el mundo",
-   "source": "iSanidad",
-   "date": "2026-12-27T03:32:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVU4VWhSSHJoZ053cGpuendfM0x6VmZsTFJ6dWlUejRfVUpkV0N6MFlTd2tOTGFXMk9yUzJIRm9QRHo0R1E5ajZBUjBNWUxVb1NnNXBHTzdCSFp6TS1IVk8yWW4zbkwyVUZLSlBCWklMbFB2WnRTQm1QeVRialh4ODE3N0pMRW5JLURmdk5QYWdoZ1hQMldkQkZsSWQ2ZlE3X29fd3JKX0pjNjQ1azBMVE85SFhCTzRaSlE?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
