@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:48:10.111Z",
+ "generated": "2026-12-28T15:08:39.120Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
@@ -3022,6 +3022,13 @@
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUzA2dVl1bEswR2x6b3NlMGItRmQwOTZzOUJKT1NKNXQyckplNVBZbU9IQzR0X2tGT3VWVXZvWlczMEhtR1ZhckdMQzc3LXBCN0ZkNDNqNmZDZmVJWDA0eXdWamk0TTRyZDUyTUk5TDFiWnhKbGdfdEZPYmdTZHhVYm5mOTR6LVBkWG9UQi05QmxpV0ZHalpNZnNKRkhkbmgxZmVITkthaDI5MXo0NDRNcEpwZV9YdTE2c21lMEJqMG1jMDduSlFjME1yMHpPanVjX0xLZ3N2cFFpdk9zOVE?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "La AEMPS retira el producto Viltalfer por contener tadalafilo y sildenafilo y no declararlo",
+    "source": "Agencia Española de Medicamentos y Productos Sanitarios",
+    "date": "2026-12-28T10:31:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObkZxcGtCWkVqR1p1d3hFMGEtMmRRYkRSYkMxQk9DUUNRTVJUcWNTbUhIdWdCN1BMaHh1ZzN0akpIZUNJZGZlXzZtejhoYU9ZcFZ1cGdCTW1NUzlhdzF4UmNTQlV3UEtMV1c1dzcybG9qS3U3SlJsUkNaSUdpUU5EQktwOEdIeHdCVTBQalhORXFuV2dHWDZDNlE4empqdG5CY0tKSTlwdzkyRmxOSFE4LUZvUjZJSWVEcWd5VHNJeFMxdkk?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La AEMPS avanza en la implementación del Reglamento europeo de Evaluación de Tecnologías Sanitarias",
     "source": "Univadis",
@@ -3118,13 +3125,6 @@
     "source": "Farmacosalud",
     "date": "2026-12-21T16:00:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX2UxUGpHSzJrX1c4R01mZHRyRDdzOERDdUtWRllQSlZqWHlZLXpPZWJON3RfQi05M0p3dXVJOW16RndwUWhTZGxCZlVWOUNuLUU4X0sxenFPZVlrY0lHWTlBTERuNV9JYUNCVThqa2MtQnhKdmc3VC1lUF82aGstQWY4dkpqQi1xLXIxS29pZ3drdXJhMzExS2dtUDZ5SzhtYmtTUFVKRUZGcThORlpYbGxvTWh2eXk4UXJZdDNUbzl5dUJRMWZEcW9PZDU2OExTMFVCVzhTai1HOXhHTGc?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La AEMPS alerta de problemas de suministro de una conocida pomada para las irritaciones de la piel autorizada en España desde 1960",
-    "source": "La Vanguardia",
-    "date": "2026-12-21T13:44:37.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUkzUW9BYUJRcURsSThQazBRdG1iRU4yYnR0NHdZMGJ0a1l3OVFvaXVyU3RiY1ZRVnBNRmRYY1l6dGc3VWtWS0xJSXFMeXZRNEhsWTN4b0dYYnNycVpxYVpTdkFfQy1FX3k2ajRJaUFKMU1US25oUHNKTFhfQVI0Nm9GcWhvRlRRcWdNOVFGOUdqbUpBY05VWFBNYmNTUmtGbngwT1lWQzlrSlljdk1YVU5MeGhCdko4ZERVMWdLb1RLaUdaaFFYeV9BNkxuTTZGbU5QeGxjTmNOTkk3dXB1T9IB5gFBVV95cUxOMlc1dGNZTnJPbGkxbXlGUHRWa0J1cENTLTFzbEIybUUtUmxvbXUtclFrS3kxQnh4by1TZ0xpMFhuWDU5alRWMHBzeFY5ZlNGQ0ljV2duLUQ2b1JqR1YycE9qdnIxdWZ5R1VUeHdwdWx0ZHhDMVZ2cFRSRVFfSWhqUGRpdmp3c2ZfUVZ0aGhtWDBTQllUOE9PSUQwN0dKS01qUmVSTmtjeUFPU1pFTXdCSE9kTW4tZEFNUjMyc0xLQUpBYm5PdGFfSEEzRGtBQ1dTR2JxZ05PVmZqMjBsb0NCdjdtY0w0dw?oc=5"
    }
   ],
   "farmaindustria": [
@@ -3755,27 +3755,6 @@
     "source": "Universidad Rey Juan Carlos",
     "date": "2026-12-22T06:57:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeHZXdEI5UkFwVG84WndudXc0cWlILWIyVTdzc3NOclR4YzktVHpXaFBBZV9JQmdvV3YtM0JiMXZEc2RrQmYxbjg1VjNkWWpoUTU3WmhrWFY3VDhULWxFTy1GZXhZQXNXM05qdWlKQ1c2djY1NkdmaEJGR2hFZkR1UUZTZ1lXM3JGZFhpV3hXd09qMnEyT1R6bkdpSjBLS19vTEp4SFh3UUhnc0FqZGhlRml5VmdxQ25EZWVRNk5lZEQ2ZTFxbmQtXzVoZFNCX2M5Z1dOUjlsUWZ2VVpnU1ZqaTVjU2hZcnJLM1FaVTlB?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital Rey Juan Carlos de Móstoles, distinguido como el hospital público con mejor gestión de España",
-    "source": "Móstoles Diario",
-    "date": "2026-12-09T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFFPaUhzUGJwX2ZKWDBCUmZVb3BHT2NDanpCSGhXeU5qR2lsRnlnSHFhNWY4QlJqWlBxT01saGJwUjBqd3hqQ3FNZ2FmQjBGMDliRXNJcXZQX3IyVm5UaElFOFd0QXczOVlQN2x1MHAzZnNqNl9mS3hCcGc2Q3YyLUw2OFF0RVNwVDhORXRxSXN2MHNjOTBZZFllUG9YSTY5UFdtdjUxZzlreHY3LTJycG4xMFEtejI0RHU2cVAwODdOUktvMVdrYXNFTXk?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Comillas y la Universidad Rey Juan Carlos investigan el uso de las redes sociales y el bienestar de los adolescentes en colegios de la Compañía de Jesús",
-    "source": "Universidad Pontificia Comillas",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "FlixOlé y la Universidad Rey Juan Carlos anuncian los ganadores de los 5º Premios a la Investigación del Cine Español",
-    "source": "Audiovisual451",
-    "date": "2026-11-13T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
    }
   ],
   "uah": [
@@ -4122,6 +4101,20 @@
   ],
   "abc": [
    {
+    "kind": "noticia",
+    "title": "Pérez Llorca asiste al 40 aniversario del Hospital Universitario Marina Baixa",
+    "source": "ABC",
+    "date": "2026-12-28T15:03:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc3hYQ2M4dFpzRFZsUVZ5VWZBRE1GdjJvaXlTVDdQNjFBeEFIY0U0Y2hZWVFBUDJTUWhMQmMwVFRHejFwMFVJTmp6SG1RVTVId2VLdmZMSS1kSWpRV1ZMQzhCN3NHYVJoSE13cUwtWWUzMUxmRFNyTmJETW03TW1qTk5RTm82QnpKSmtfbkwyOGlGcGNhZGpCWWEzM1NfMXFMd0dSZkhRczNYbHhuOU9Z0gG0AUFVX3lxTE83SEhnVzFTNDVIZHMyYUExc1NLTVpzM05XandmQWlTNGlzdmZ4Mjd3OWxCVTU4QjNTcjZqZFhpR3lXbnd5US1DQkJXbzFrSTZyMXVocUY0WVJ5M0prenp3MFhKRHV1TnNMRmZDYk1jTTl5TFUwX3lybXR0NWxlQ2l6TDhEWWpXWU43YXR0R0c5a0E1M2JEZTFEX05CVGNLeWdQVDJ3ZGlVYzBET2JxMTJZdVhsQg?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Hospital Vall d'Hebron de Barcelona es CSUR en cáncer de tiroides complejo y discinesia ciliar",
+    "source": "ABC",
+    "date": "2026-12-28T14:48:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGZpaUt5dnhlSEZsaE9RNjNWdy1tUFRZaWxrZnRNYXNNcGVSVjFlWUY0amhuSl9mQVhRaXdoUEEzc1ZDaVRYcVRQanpORFhRQVN2X0Jhdm5OSVA0SUxudVNKQlFSaVZPdndiekRFbGRWVkdUNTFXckM3bUF4bWJlRjNjQWpkUGh4UC1BSXpERnZsT0kyZm1qWHdwOUl0cWRHN0t1cNIBqgFBVV95cUxPMzNKdXVxOE45OENuSUgyc2xqaXByeTR2S045ZndISi1PZDQ0UjJzUEV2SW5BTFlHTFpmeFJVRFFiTlEwdGtoQXllNjBYc294SGxGRFdlQU9QbGFNdF9TU0t1MWZpQlZoQmZvUWY5RlpXc0k2b19aWnJPc0ItZl80VXl6eXhybDVjXzdOYnF6Zk1EOVBoMUhVY1paMTUtZUlTb040WXk2VkRYZw?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "IA para mejorar la atención al paciente: Sanidad despliega el escriba digital en 150 consultas en Aragón",
     "source": "ABC",
@@ -4218,20 +4211,6 @@
     "source": "ABC",
     "date": "2026-12-27T13:15:59.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQlJTYVg4dWRGOV9RU1JPQkUyZzBmb01nZnFvWkhNMzg0SV8yRmJwb1U5Mmo3RTdLRG5ERzZ6V0ZWZHAxZ3hESkgwdzF3N1dwWVYwX21hUDZvRTNLRS0zR2NvQjIyMzBKRUgtcnhIazF6eTZqT2lnWWZkaklBSzJxRm9NWkRxRXZWM2JlQnpOdWQ2WFJaU3NyejFlS3RGakxOd1VTSm8xWEhyVFp1clkwVWgxRVVkTWZfeW4wQzRrbDBqZ9IBxwFBVV95cUxNOVdhX3dnTlk5OHBxTU11N2pGdFZybzd4eFIyOTIzLS1OV0wwSllUcXM5MnBOZUkwRUVmZFNoeS03ZzlMVzkxQlhMcTRMaU9obWxKSkdadHRiR2xwYTBaRENLbHZtZjdXZnJVNlh4ZHNrUHd4aVJPMFNnOTNKTFJSblZVVzV3XzY2bjJqOGE4RHpHOGViQjY5cDFOaHdTcDF6eVlZQXJoUUJjbVRqNWpJVndXUnI3LUVhQ0trQWdXSGtaQmFlb3dv?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital de Alcázar incorpora un monitor para detectar de forma precoz crisis convulsivas en recién nacidos",
-    "source": "ABC",
-    "date": "2026-12-27T10:44:19.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWk4QmFyU0tLdHltNGhRR01XNVlzSnktLXJWWUFrdGN1bV9OTHI5b2hKTnJ6T2xTaXMya2JPcVZySDFULWJFeGp1azZJbnpCVDIyUFdSVTZOTHZScVlGdFVuQUx3MzVtamx5dno1ZHljMTRDTWNWeEc5MlMyc0VHSHplc2IyUmZEY3hxYUhYRHRDNVhZVmxReWVwcTFnX3plbXJUdXRGdjBlTGV0ZnFhTXBiLWp2TW0tYUtLSnBhemw3UdIBxwFBVV95cUxNYm51WDlyamR5UFVjcy1KZEVsSzJ4X0tVZERuWmxkOUR4a1FKMTVOdE5ITnZyQi02MkVQQVd3UzVyekY4aF9SbHdBb3NvYzhzXy1YMTg1TWlIa01VajNMeWM0LWdnR1lvMXphTlJTclo1TGhhb2M5QWVjSjAxRWNPNDYyNlVxTW5iWUZrUGlIQldQdG9RTkp5SjRtWnpDLVgteC1mVllHMmpzQmsyYU1IN3BMWmV4QU90dTRMQWVQaWVsNGZ6ZjBj?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Recta final para estrenar la protonterapia en la sanidad pública gallega",
-    "source": "ABC",
-    "date": "2026-12-27T10:38:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXBTLUhSV2pWbGNRSV9CMUpMX0FmeW1LdTE1TFRodjA5cVY2OGd1ZFpicjE2eFk2anM5VmY0TkhOX1FZRDd1WUlqbHRVaEpOaU4weXZtbTRfLVZPLTJhSHFmMm0yYW12Y2ItcVM1eExoSXB4TXdWNWktbnNxNnpjTHNuakJETjlOOURRUmhwSGdQOUVXRVhHVzBubXM2djkxRXc2S2J1bzdaWmYtQXlzQlZzUDHSAboBQVVfeXFMTW1XMHhWUVZqQ0NHXy00aGF1VlJTWUNoMHR2SDd2U0FmMVoxSDJnYjF3Y0JVcjZGZ2lRZTZDNHZTdUpzVlNtWlNfRmJvWFhFM2xkT0JOWHVGd2hUWnZjRDY0YkNYM3JkbHNYdGFrYTZHUHZpTEpGR0lZNUh6SDZQTUFjMWJ2VGhBeEkyYnZ3T0hza0o4blREZENBTktzY2pjUkRMb2RlUHlCZWlpbjBPeGVOdUZjY1pQdjJR?oc=5"
    }
   ],
   "rtve": [
@@ -4241,6 +4220,13 @@
     "source": "RTVE.es",
     "date": "2026-12-28T08:23:02.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXg2V3VWQkE1NDhKZUQxRlY5WXp3elFwNjRraTlOczhmSU5fSGs5bS1KdW1FY1VYUHBoamJkYUJTM0thUGhmbC1QRjlhMElLdHkwb2lwTXk2NUNoYlJJemdkTy1sY0NSWGJZZXVrdlRMZ3FBSFNMcmVtSjRYWFB6eXJOQ1c2SFh6a0lyd1JQcS1RdTNSaFdteUk0dGJzQkRH?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La IA llega a las consultas médicas de Aragón: menos burocracia y más tiempo para el paciente",
+    "source": "RTVE.es",
+    "date": "2026-12-27T23:01:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWtrMThtNkdMTElicTR0enJtVWk4c0wyeFprOEw0SjQ5Y2EzajZuc05fWXhzdjJyMWhkYU9MYTFJYU9oV2NPM2ZzNnpFYXRPd1dBUkFpQ0lHUFdhZ2pmMU9haUhiUzZfU2tkYUMyajZjX3M4VXJCSkJ1VXZxck1TN2JFaldpc1NvOEFmWnIzaWl6aDJSc05PZ0dudUJ5Z1h4RE9XQ2hjRV82YkFocWpDMnZtSHIyb0x2RXhoaWFlTnFyMHRaa0VRQjBPbGtZZw?oc=5"
    },
    {
     "kind": "noticia",
@@ -4339,13 +4325,6 @@
     "source": "RTVE.es",
     "date": "2026-12-21T17:00:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDJsSjlwOF9ST0lVYkJpOUxkV2VyRGs2UWRKVXR2NFY4UVZRaHlxam1kTDU5WlcyWVFxWG1HNnBUa3VKdUFES05YeXpWZW1LOUFhX3AxY0oxXzYtd1REMGdIcThmd0Y1STNtQlJJWmJLb2N6ekppcDNMZkNUUFVMUkN5XzRjQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "MSF en Haití: En Carrefour, con 500.000 personas, no queda ningún hospital abierto",
-    "source": "RTVE.es",
-    "date": "2026-12-21T15:20:44.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGtpbHh1Z3JzY2FYa1VfYXgycDg5NFdwa2lwbHNiMXc4TWpVU3puU0FwMXlhNEpIdmk2MWRURGVGX3RWMzQzNFllWWFKcUQ3eTNrTlB4bVB0RlZYLTdaNUk1QjRMN1ZnZDhabHBoLTk5NUQ2M0pLU253SloxWEFvNE52RHlVWXBSRGYxcmJaU0RUbmltTFRJRkxHcGhQSEFwWGpNSmdKVkhfTFQ2T21saEdvY3cxMjRMOURCMkNwSGE?oc=5"
    }
   ],
   "efe": [
@@ -4358,10 +4337,24 @@
    },
    {
     "kind": "noticia",
+    "title": "Sube a 12 la cifra de muertos en una estampida en un supuesto acto caritativo en Nigeria",
+    "source": "EFE - Agencia de noticias",
+    "date": "2026-12-28T07:39:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pLXdzZ3Z5U3JBSWJ3R19DSkRjVzQ0REtoQnFuVGliSnlSYWVUSmtiLWplOU9IMlBpNU9OY2oydGF2RFZLczlRdk1GbUpEblZZMUlWQzFZdkw4d01ZbmVmS25McXZ0c3ZISklR?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Cómo los atracones de series nocturnos empeoran tu sueño",
     "source": "EFE Salud",
     "date": "2026-12-28T07:15:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EQW9RcmJqTzBnTTVPYThHLUJkNnFGSkk4NXBoSnNKY2NRYURaZDNsRDFmZk9TY092Y1BPcHByZUFwN1VjNWNoVWZIQ01aNmQwcWFPc1NIMEhWZVcwYnkzMGoycw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La sudadera solidaria de Javi, el sueño de un adolescente en su lucha contra el cáncer",
+    "source": "EFE - Agencia de noticias",
+    "date": "2026-12-28T06:00:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFg5X2E3RGt5eXgyaXdxbjR5SkJza292NVZVWk52V2ZHR3p0NmxuT2dOTzhja0JuenU5TnBPUEp6VWpqOWktY0JWZFhkU1h0a3p4cHN4MFMzd2FjVTFNVGszbEhJSzd2VTgxbDRtcFdIU0xKY0VyLXQxUjNRRG1JX2NhRUhYdVNlUXd0cXRYZllYdlUx?oc=5"
    },
    {
     "kind": "noticia",
@@ -4446,13 +4439,6 @@
     "source": "EFE - Agencia de noticias",
     "date": "2026-12-21T18:06:36.000Z",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2hub21hWUJLOTJDd0pvcEh0UE43YzBlcXNfU3FRdTdnM0NkM2lPVmo3R1VrazRNYVE0aXVpV056U1pGV3ppTHZfdDNvcE9lV091LXdhdEdTN0NUZW91cS1sYmlBV0JIRmhWMk1tTlVvQldjNGRTa0lNblFrNEE4N0prMkFOa193NTFVcDdsR0xpRjJScTM5R191NXJiR2kweEx5WU44SEN5UHFFZFRPNWliZGxiZEl5SmU4LUMybmFyMG5QYjZtcmVR?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Claves del coronavirus MERS, primo del virus de la covid-19, al reaparecer en China",
-    "source": "EFE Salud",
-    "date": "2026-12-21T11:08:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EWW0tN1p6QWxLejdSbW9RbnpkT2RvTDlBRHFCbE9QSk5qUjRjTTVLRFN4Y04xYnFfUXN1Wlh6UUVaQ2REbkNtZi1UXy1Jc1hpd0VMM3c5WWhRWTVKQW5YOQ?oc=5"
    }
   ],
   "diariomedico": [
@@ -4508,6 +4494,14 @@
   ]
  },
  "prensa": [
+  {
+   "kind": "noticia",
+   "title": "Inmaculada Cervera, presidenta de Semergen en Valencia, reelegida vocal de FACME",
+   "source": "ConSalud",
+   "date": "2026-12-28T14:42:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmRSdVlzek5QUEp0XzZXT2RyOTVSX19jNVBsUnhRTDlWUWpvOGZYTE9fUkxyWF9vM095aFhUZE5ZVU9ZZExuTVBYMlNDNU1VdHhvX1Z6dnFmVjJIWXBTV1dsc1pzSmc0bUVSZFpxZkpCYTI0RXZRckp1Q2xpWDNLSHI2aXBHbGhob041c1NPWEJ1MEJwVmNrSzZhYjBUekdTb2xHSEV1VQ?oc=5",
+   "outlet": "ConSalud"
+  },
   {
    "kind": "noticia",
    "title": "Coronavirus MERS: la OMS pone el foco en su expansión geográfica tras los tres casos de China",
@@ -4715,14 +4709,6 @@
    "date": "2026-12-27T10:28:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejY0YUFpaTFwMVNncTVreHNhcXdGZ1JkZDViRURDNXFndldickY3a3NZV09famU1eUhkMEF2b3ZZd21ITHdJUk5QX3Nsb1N4WndsQnVGYlhEVmU3ODROa3JlNmpteVFxaVFrSTFIcVJBZ3d5X01MRU5FekZHWndtUUVwVW1ySjVvaHdscGgxT2FfWHdiM09fRjF1T1E4bG9YOVp0Zmt4MVQ3ZUhtMUEyNWdUZ0pJOVZzZFFXY1lDUHMydw?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El ejercicio y la salud cardiovascular: cinco claves para entrenar con seguridad según el riesgo de cada paciente",
-   "source": "ConSalud",
-   "date": "2026-12-27T10:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVTRUNElBV3BFbU05ZjdiWWJMVUJ5dmVBcEhVcVo1TzVjQVJOSm5tdVBRMGptN1JPNEg3VzZrdl9TRU5PZGd6bWYwQTFBQ0l5XzJ3SHl6NndHNm95b1FuWW1qUDBKYzMzVUhwaGFjcndnNWNya3lRVkl4TncxZW1qdElOdWZCNkJHUzZLeGlMbTkwMUZtNlpaYlJyMjB3LVA0UUc1LVFNem5fMXNMQUtPb3BYVTZWS0Q1MC1sTjFJZU95TkxDSF9WR3Z5ZGtxd2NIaTBvQl9SRFJWWFplMHNUZy1R?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
