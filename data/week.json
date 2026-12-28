@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T15:08:39.120Z",
+ "generated": "2026-12-28T15:57:50.533Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
@@ -119,6 +119,13 @@
   ],
   "doce": [
    {
+    "kind": "innovacion",
+    "title": "Cuba concede la autorización definitiva para el uso de un nuevo tratamiento frente al alzhéimer",
+    "source": "Science Media Centre España",
+    "date": "2026-12-28T13:09:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlp0VWYwQWxsa1VFb2pvVS1lS0lubXJhWnY3ekltY2NrbjZFaWhVakNlR1RsV1h3SWc1ZzJVbldrLXV2Xy02eUV0ampiRDVmV2ZvYmwxekhhdldCRzlFc291NEdlUU1nNEZUblpiT1I4TUs5eGN5SXFPZWhWOXRZakVZUEZGZjdjWmRkWWprYkZ5dGhsLS15bTk1T21QQnNLbWxZSkw3b2Znc0I2ZXNCMHNKM2NCNFFwSnU0MWZjdWVPeVU?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Remote Monitoring and Optimization of Heart Failure Therapy",
     "source": "ClinicalTrials.gov · NCT07622472 · recruiting",
@@ -222,13 +229,6 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-12-21T08:29:02.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOFZNMzluRVhXSWhoaWtjel90QTYtdXBTdTVsTmtRbjljSGFpMEs3RFlnaFNGUTBTaFZpWnR6RjZTaklZb0d0RjNuNU1LQk1PdU9WY040UEtxSjFvTHA3eG5pVFU0eEF1NHJSSWJOSjlXaHlhMTVlT29FN2hZQWRsN3dsRmczbEw5TUEycHp2Y1FJNkp6blhJR0VoWjhhVFdtcW5STjdXeVZ0WmpLN0QzbFlBZm40VzNYTkZGZy0zYzlqMHBRazF6QWRYQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Dieciséis profesionales del Hospital público 12 de Octubre, entre los mejores de España en sus especialidades",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-21T08:29:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1ducUFmNjJ2ZUdVV2tsQmxKYzNfZXBpaUIzcS1JOUJTOGhXMmVqTm9KNmNRcjdOZWhRVlFaVHFlYUFYTEtfWW1Yc082Smd5TWJRRHQwMERmamxNMHUtUWVhdEFCUHJrOG1Bclo2alBQb202eUN5RnFnRktJUl93MDNWY2VrbUhyeGExRGV2cDRQZTJZVlhmNGFCRzVyNnktNW84RXBxTEs0T1JqczZycGctYUJwbmtDR1dBTWxuYWNBWlBJWVRGMGlB?oc=5"
    }
   ],
   "gmaranon": [
@@ -967,6 +967,13 @@
    }
   ],
   "pasturias": [
+   {
+    "kind": "noticia",
+    "title": "SATSE denuncia ante la Inspección de Trabajo la saturación de las Urgencias en Madrid",
+    "source": "Gaceta Médica",
+    "date": "2026-12-28T15:24:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWFUZDNRdGp3NEhfMlo2UzN2NmU0NzFmdUJMSzU1cXVHOUswMlBnQ0hueUNsbVNIZlZUV1VyQUxZN2cxeVFkYkZLMGxQd1BERG8xWHhGR0xrMTBsU2NReFMtR1ZINDZJOEFzUG9FUTFfQ1lZMEtiNzFQZTFtZlozSlF3NjVJci04TTExSUlVY2U3eGd1b1ZXaHIzQzJlQQ?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Denuncian el \"colapso\" en las urgencias de Madrid con 234 pacientes esperando cama esta mañana",
@@ -2288,6 +2295,13 @@
   "isciii": [
    {
     "kind": "innovacion",
+    "title": "El IdISBa recibe una subvención de más de tres millones para impulsar la investigación biomédica y sanitaria",
+    "source": "www.caib.es",
+    "date": "2026-12-28T14:10:04.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPak9GV2JkRVF4bi05Umw4cXpMVFNhWTMxRlpYM0RYcndzbUxnNTBjNmVBTjlnc3Z1MGZ3UWhjQVBTZVFrSG5xTHplY3Z4QThhd08wRDF2ekVhWlRMX2pDZ0J2bkFYcWNRZVpMVmVzYlpYTEpRdUJ0Mi1NSm81Sl9walZOa0NHTHZMMVhDNVltNA?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "El IdSBa recibe una subvención de más de tres millones de euros para impulsar la investigación biomédica y sanitaria",
     "source": "Forbes España",
     "date": "2026-12-28T13:54:43.000Z",
@@ -2390,13 +2404,6 @@
     "source": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
     "date": "2026-12-22T11:10:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON3FaaHhuUF9ld0RYbi1CSk0ybmNfQkZITlI3UW9hMFQyYUROY3ZiVnhDWU1xMmZDQ21lWHRxR1J1b1FXMHgyWUZMSW1HdW9oWDl5M2hROTJaV3RTUmxPYndsZ3M3NDNNR01weEFjeEJfalJrVGR0ZG9DWHNNVU4xbWVQNDk2LWJSbjl6ZFlNV0lFMGU0RGl4bW01elZVT1c5cnY0ei1aRzdiTkpvWGh4MTk0dktZMjc0WmMtMU55NlJ0dEdF?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La AES 2027 arranca con 156 millones ampliables en 50 más y extiende los proyectos hasta 4 y 6 años",
-    "source": "Diariofarma",
-    "date": "2026-12-22T09:47:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUmhFQXVtNzV1c19HekxWT0w5cVUzdWZRZEctTWZhX0luYXRhQ3ROZmJYOG9nTVFYZEs1WG83QTZrQ3JjeXl0WFUxbHc0UllYYWNTeV9pZjlKMGZnbDhzS2YwZ0RtY0VFZnFGcV85TDdNZk1oMU4xVHZIMU0yMG13WVMyZkFkTlZpR09QRXdHWGJKVF9Ebmg4VDc3WVNFRG05d0ZITlRZM2pWa1o4cUo2Q0pJMDludw?oc=5"
    }
   ],
   "cnio": [
@@ -3755,6 +3762,27 @@
     "source": "Universidad Rey Juan Carlos",
     "date": "2026-12-22T06:57:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeHZXdEI5UkFwVG84WndudXc0cWlILWIyVTdzc3NOclR4YzktVHpXaFBBZV9JQmdvV3YtM0JiMXZEc2RrQmYxbjg1VjNkWWpoUTU3WmhrWFY3VDhULWxFTy1GZXhZQXNXM05qdWlKQ1c2djY1NkdmaEJGR2hFZkR1UUZTZ1lXM3JGZFhpV3hXd09qMnEyT1R6bkdpSjBLS19vTEp4SFh3UUhnc0FqZGhlRml5VmdxQ25EZWVRNk5lZEQ2ZTFxbmQtXzVoZFNCX2M5Z1dOUjlsUWZ2VVpnU1ZqaTVjU2hZcnJLM1FaVTlB?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital Rey Juan Carlos de Móstoles, distinguido como el hospital público con mejor gestión de España",
+    "source": "Móstoles Diario",
+    "date": "2026-12-09T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFFPaUhzUGJwX2ZKWDBCUmZVb3BHT2NDanpCSGhXeU5qR2lsRnlnSHFhNWY4QlJqWlBxT01saGJwUjBqd3hqQ3FNZ2FmQjBGMDliRXNJcXZQX3IyVm5UaElFOFd0QXczOVlQN2x1MHAzZnNqNl9mS3hCcGc2Q3YyLUw2OFF0RVNwVDhORXRxSXN2MHNjOTBZZFllUG9YSTY5UFdtdjUxZzlreHY3LTJycG4xMFEtejI0RHU2cVAwODdOUktvMVdrYXNFTXk?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Comillas y la Universidad Rey Juan Carlos investigan el uso de las redes sociales y el bienestar de los adolescentes en colegios de la Compañía de Jesús",
+    "source": "Universidad Pontificia Comillas",
+    "date": "2026-12-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdkVvaEZWM2NLQnQ0cTRxeXV1cG9WbEFXUDlQc2lHX0pFdzA0UDZTX19rbWYtUE1KTElZcE8wcU05MEVsV2ZIZGJWYnF1eDJta05rMVVBNno5X0tnSEJVa2xGMUlBbzBiV2ZMdlRJRmczbDJLWEszUUx3QWdIc0p3ZFMwWGFraENrTDJPNl9vVGtSSjd5aWVQYzg3YnFYWS1ENGpHSG1pODhqUkpPTDFMNUJJZVB2cnNSS3VLUWJ2V3M3ZUxBQm0tZ1RhcVo3bFhzZXNIN1BobUx1Vkw0MUxhWjdSaDBHWUd0blZtUTRaY0hvM0RmcXJQb1JPbXRMbldvMnUtcm10VFBVdWJLYm1vVTlpc1BCdw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "FlixOlé y la Universidad Rey Juan Carlos anuncian los ganadores de los 5º Premios a la Investigación del Cine Español",
+    "source": "Audiovisual451",
+    "date": "2026-11-13T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUY2dzNzdmxxZ1cyYWNTcUlNLWtzS1g0aFZLZWV6Z25LMXlQc3lkZWJZc2xzeHJfTWxvYXFpTGVRZWF2S05ydVJVTllxeEJsVjlLU3U3THM5NHUtZXhLZ09Tc1lLbm9XWWFjRFI5MVlWdUdGMzZEZ2ZaYmJHWFVhcVBESTczSVp5b0pEWF9VbXFVaDcyeHpZQWhCUmc1enVRTmlmdUVuM2hXdFduRVdDOEV5OVdwRVFXZ3pmX2NyX3RRYzVfRmhzSGVwUVFxeXFvUjJVN2pHbHNSNWZiazBBN3Q0SQ?oc=5"
    }
   ],
   "uah": [
@@ -3873,6 +3901,13 @@
   ],
   "elpais": [
    {
+    "kind": "noticia",
+    "title": "El reto de tratar la enfermedad rara que acecha los pulmones de la pequeña Olivia: “Tenemos limitaciones, pero intentamos que sean pocas, sobre todo para ella”",
+    "source": "EL PAÍS",
+    "date": "2026-12-28T15:09:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNYkJqMWtSVlJjSTdoWXJ6eUhkVE1kUFZKWHFvYVl3WHVnV0x1a2loOHVfVVhYN2dndkJQTHZTSzc1M1U1MzU0cWU5cVYzREVITEdfWUxQUXlvckxST0NESS1CYmx5SkdhRlpNaGZncG1BYlprbHJhWHlaUTRrZThmX0JKM0tUSHIyZW9XOVNfdFpOaFk2UlU0Z1FoSVBPNkw2YkZnd216UjFLNHJKVGstemktMXFicVNmZ2ZrR3NLYkc5OThvaGJOWU5hWUtkc2JDWncxVGxMMmh5ckI0RnZ5RFdGc1F6MFpSODVJcjFaLUlPYWgtRzZSY0I1NzRMNFFVZlBhRVVBcFJTUG5uNTFiTF9md083UDlnaTVqdzlzczBlLUNXYnc0R200RmJiM19k0gHEAkFVX3lxTFBmMHB2UlRMc1ZjWUlxQnRUTDdUN1lYQl9FRHdfcE5ITHdYb29WTmFLUWFBTTNTM0paZkFVRUZpUHJua1dDWG9WTHpaUXFTTVNULV9aZllLNXZMelMyd1NhYU83NTh0b2YyMVZ2RmwtUGpKRWdpNjJ6SU13N19zZ3U1NGhaX3FISEdJemxyM3hnZGdFTXZVcm5MR2c3SGhRekxoeGpvTXZPY3Ezdk1kcnBaaDk1eHBpSlBERUwtelpMYXdXRV9qQUFLeU9haGZXaGFYS1VFTF9rZ2NXakRheUVfcmg4Zm51ZHMwNU05Ul95SHUwZXltd3NQT3FkWTV2VDJHRV9sa3FyYnU4SlNrbHVBWTdzVTNRWjBvaTRNMVpTYWZBc3YxLVVxZXM5Z1FrMC16cElBQVhIOWVlWC1taFJENm5Tbg?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "¿Por qué EE UU aprueba muchos más psicofármacos que Europa?",
     "source": "EL PAÍS",
@@ -3976,13 +4011,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-23T11:44:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMURhY1drektHTTVVbjkzY1BVZnVyN0RWRmNrUUk3WDRVWHRuQzItX3VxUDVwRmpiVk5kemJacHd0dHRhZnpPb09Oc2owTUM3WWZ6eERQOTJlYTU1ZjVDTmdXMmNzQ2ZaQlZOWmxQZy1GWGN2SW03aGZDMXJXdHY4Q2FwWnhhUnJ6V2FuX3NvZDJMSFh3VXdrbXhCSGp6SGpqdURJQ2NjNDB6ZTEtOGNiZnVyNkdQLUE3Mk83WDJ4MWlYVC1ZZ0s4RFJvb05lR0J6OG1DVmMzUEZDMVdZT1RtdkJ2WmVZMDgyWVg1cVJRcXLSAYQCQVVfeXFMUHU1Q0hZd1N1X2h0ODdHelN0R3ZwNURibVZ3VmhxU0wwZjZuU3JjWnRKeGt1U1N6d3RlakgzLVZ2MGNvckMzN0oyWUUtdUVGdkM2SEY1U0YxVTZSMC1RcGJsU0xYVE5hYVlVOXc4c09BOEM2dUVqSDFjdFAyQlZPU1FidDl2SUV4UnFQeFh3WERjeHpfTVBabmlNdlowakpEYkh2UnJfRTd0SWFYeXJHWGdsTXNlZHlYY1RQSldSS0lvUE1PRW5YMXJzM2FjMFJObng4OHdSOGlaZ2tyUXhIMHpPb25JbjFfTDJEcC1JaW5mSGoxOHlxNFJ2dUl6cDZiNGR0dzM?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La cara y la cruz del test sanguíneo para detectar cáncer aprobado en EE UU: “No ha demostrado utilidad clínica”",
-    "source": "EL PAÍS",
-    "date": "2026-12-23T04:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQazlMMkxza2xPSko3ZS1wVklta1NxY3d3d2tKMmp5TktNWDVnUGt5NlVPTjVPbS1heDY0WWNyTGFsYWRHVnE4MXptX01sM1R0eUl5UWlrMGpQcWR5c1BIUUVUZXNNMDlGeVhJOUstY3FCZnNjQTdzakZVVDV3RFIyWmx5b3hOOURzOXZjWkFKNVloRC1oaDd3bFd2ZHA4bEpRMzZEWjYzMjhDSmhCeXJZVDRQYk1Fem1qaFZUMW1QYnhQWUpNT1RHOTRhaEhEVF9pbXo0Z2JoZWVzYVRhYlhKd3dJdGx0ZnZnSWZTUzh5TXBWWDVE0gGIAkFVX3lxTE5mZkZRc0l6NEk4V0RZS0hHV3g5dF96cm1VbU5RcnRPRUVNbzRwUkZJYkhXSjg1cFB4N2VoaWVMSVJlczNBTER3YVN2WXBEU2hpcEZsMUlEVEEyVjBIVlR5ZHpzc056MHBRU0UyYnBPeldPQWk1YUZOLW8wSnBDVzk1Q3E0MndweEYydjRTU0FRQm12MzdxY0F4di1GTU96OW5lRG4wcUxOdmNIeEp5YXJUUXl0MjhTOUUyQU1fTHRlR21OVnJKSkZCV0RNNktGX2ZSaXpXMnFWenRDd3RURWVqcGR2b2NFc191X3VzS3JnbGRZNGJEY25IalNzMEFMbVU2NWdULUQzZA?oc=5"
    }
   ],
   "elmundo": [
@@ -4102,6 +4130,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Moreno reivindica el «esfuerzo» presupuestario en la sanidad pública",
+    "source": "ABC",
+    "date": "2026-12-28T15:38:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWhNRmF6NTZjTkpMZFN5UTNOOVJoc0NLd29OMXp4VE0wQnlFcDgzSG10UGhyenkwOXpNdS1zeUc2VHRHTGx5a3drNWFXZmpXVmZCbDdaZ18yZDUzcTdyVWZFd0xub2RYX3dMRnVCYVM3YTVpMDdGeF81SFBIc0dneUpMNkR4WDdGNmZRMGRXa2EzTHhFNGlKQWVfOW5NZzd1Q1ZURFljSVBWWVBRb0RxeTF4UTJOaVZ20gG-AUFVX3lxTFBvdDhwOXE1N0JIZm9oWUh3RmxYQmlqbFFQNG05SUdTV2hYbjJuNWlLeERoZnBtdkVFdXFmQ2xGdHdDM3JEVjRsaU9VZ3lOQ2lYY3RHc0RrN1Z3WDd5NjZmc2o2MVlfdjlzZlRkcVNjOXh5VzFVOWdpenZsai00Q0F5NDhFUTBKSjZxV3VIT1Z5cjhiQS1tM19EY01xdVJpel9JaFFVS3hjYWlMQUtCYUUyamI0LWlOWFp6WW9YcVE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Pérez Llorca asiste al 40 aniversario del Hospital Universitario Marina Baixa",
     "source": "ABC",
     "date": "2026-12-28T15:03:59.000Z",
@@ -4204,16 +4239,16 @@
     "source": "ABC",
     "date": "2026-12-28T02:20:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQaFdfejdZM1huZkFHZ09kU2tOME5ybUVlRDJyX19KYjRYZEptT3dNLW5VUUprWHliT1ZsWjBQOGg1bEw3bS1JOFl0aGFzOUhoaDBEOGtRZDE4NUo0d1BR?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Colegio de Médicos de Toledo destina 20.900 euros a ayudas solidarias en 2026",
-    "source": "ABC",
-    "date": "2026-12-27T13:15:59.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQlJTYVg4dWRGOV9RU1JPQkUyZzBmb01nZnFvWkhNMzg0SV8yRmJwb1U5Mmo3RTdLRG5ERzZ6V0ZWZHAxZ3hESkgwdzF3N1dwWVYwX21hUDZvRTNLRS0zR2NvQjIyMzBKRUgtcnhIazF6eTZqT2lnWWZkaklBSzJxRm9NWkRxRXZWM2JlQnpOdWQ2WFJaU3NyejFlS3RGakxOd1VTSm8xWEhyVFp1clkwVWgxRVVkTWZfeW4wQzRrbDBqZ9IBxwFBVV95cUxNOVdhX3dnTlk5OHBxTU11N2pGdFZybzd4eFIyOTIzLS1OV0wwSllUcXM5MnBOZUkwRUVmZFNoeS03ZzlMVzkxQlhMcTRMaU9obWxKSkdadHRiR2xwYTBaRENLbHZtZjdXZnJVNlh4ZHNrUHd4aVJPMFNnOTNKTFJSblZVVzV3XzY2bjJqOGE4RHpHOGViQjY5cDFOaHdTcDF6eVlZQXJoUUJjbVRqNWpJVndXUnI3LUVhQ0trQWdXSGtaQmFlb3dv?oc=5"
    }
   ],
   "rtve": [
+   {
+    "kind": "noticia",
+    "title": "La discinesia ciliar primaria, una enfermedad rara respiratoria que afecta a Olivia desde que nació",
+    "source": "RTVE.es",
+    "date": "2026-12-28T15:34:53.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYXhYRUcwYlZZc1B0TDN3NmFjTl8yRXFmUlhNSGVuZXhDRUhLM0hlSWtpMnRCYnRPSG1VQ3h5ZktSeUVodExsNHJhWFNIUkNfTlJSRGlWcHk3MTV1RGdhRFV3WWVYMEVQZFYtWjF4NF96QVFKV1VTNjZHQmVLdklDUkZ1ZzFqcXZtdVlXcmtHdzRRZktFTnIyRjRiZGx1N2FXS2ZhSE84QVZoZVlGZHU0cXZSaVFTUndKX2hscl85b29Bbzdtcjlzck8ta0QyOExKcGc?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Informativo TERUEL 08:45 del 28/12/26",
@@ -4227,6 +4262,13 @@
     "source": "RTVE.es",
     "date": "2026-12-27T23:01:37.000Z",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWtrMThtNkdMTElicTR0enJtVWk4c0wyeFprOEw0SjQ5Y2EzajZuc05fWXhzdjJyMWhkYU9MYTFJYU9oV2NPM2ZzNnpFYXRPd1dBUkFpQ0lHUFdhZ2pmMU9haUhiUzZfU2tkYUMyajZjX3M4VXJCSkJ1VXZxck1TN2JFaldpc1NvOEFmWnIzaWl6aDJSc05PZ0dudUJ5Z1h4RE9XQ2hjRV82YkFocWpDMnZtSHIyb0x2RXhoaWFlTnFyMHRaa0VRQjBPbGtZZw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Exposición solidaria de maquetas de trenes en Bilbao a beneficio de los niños y niñas con cáncer",
+    "source": "RTVE.es",
+    "date": "2026-12-27T23:01:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSUxLUEVNTGZvS0wyVjQ3MVdSWXRNLVk4NFFCanh5NE9ITWdVNWRuRElvZFFHa3ZveTF3Rlg1dDFsdWVzT3Q1RlZCSmdoWVBWVnNyR1dPalBWSGY0TmRfaFRxaW96RzdvOWpUWTZzQnBSQkdsY3BtYU52ZEcxb2tGWTk3WFZ5dG9GYTZDNHJVNjJEenUyM1dNSzctaXdjaDFuWlpud0tJOGxPZW5yaElrTzA3d3N0eldHV2FZa0RSdDM2TE9XQW5QSXVkLV9XeVZH?oc=5"
    },
    {
     "kind": "noticia",
@@ -4311,20 +4353,6 @@
     "source": "RTVE.es",
     "date": "2026-12-22T11:05:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPblN5bkZFSlpTSHVmZUZZbVBSVjFkVWRBdzdzcUJtdVFyeVpNb3NLUXNNN0JyWVRETmNTb3l1RU1UQUhlUEpGcnpVQXlHVmRCQ3B5T1dKb0lDUDVLaHRyOXJqOTE0dlVCVmwxNTRtcmRUVVd2VUZaQzhaaDRqZFY4RGI4cURTWjhJcVJJakNSRmlEZGdOQW9UV1Rva1JWMVFnUFhmd2VDdk0xVWdnNGhBLXo5d016TnVpdUE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Barça, tranquilo ante la investigación de un presunto delito fiscal que apunta a Bartomeu y a un hermano de Messi",
-    "source": "RTVE.es",
-    "date": "2026-12-21T17:11:21.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnNIYkszeHZtWHY1WUVBbnlCd2pCUEJycl92WXdPMF9CSVFERDI5clhZV2s4UlFIaWprNWY1RVVuLWd3NEtsM01GLVFmNnFTWGFqVm1yLW9JcUZGaldCY3pQN3lxcFlTc0ZVZS1aV3VmY0hFY01weTU0dnlpTFozb0RCQ09FMVpZNmh1UmMwVEhxR2M5UWdDeEFzdnIwR3hHNnR1bE5iQzZ6OW1FQ1lvX1NUVFBsUGZyMmc3dWRlMDA2RGxUU3pES0tpVHg1R01FV0JrbkdTTkVSYVJl?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Semana - Capítulo 7: Salud, dinero y amor… ¿algo más? | Ver ahora",
-    "source": "RTVE.es",
-    "date": "2026-12-21T17:00:03.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDJsSjlwOF9ST0lVYkJpOUxkV2VyRGs2UWRKVXR2NFY4UVZRaHlxam1kTDU5WlcyWVFxWG1HNnBUa3VKdUFES05YeXpWZW1LOUFhX3AxY0oxXzYtd1REMGdIcThmd0Y1STNtQlJJWmJLb2N6ekppcDNMZkNUUFVMUkN5XzRjQQ?oc=5"
    }
   ],
   "efe": [
@@ -4496,19 +4524,19 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "SATSE denuncia ante la Inspección de Trabajo la saturación de las Urgencias en Madrid",
+   "source": "Gaceta Médica",
+   "date": "2026-12-28T15:24:26.000Z",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWFUZDNRdGp3NEhfMlo2UzN2NmU0NzFmdUJMSzU1cXVHOUswMlBnQ0hueUNsbVNIZlZUV1VyQUxZN2cxeVFkYkZLMGxQd1BERG8xWHhGR0xrMTBsU2NReFMtR1ZINDZJOEFzUG9FUTFfQ1lZMEtiNzFQZTFtZlozSlF3NjVJci04TTExSUlVY2U3eGd1b1ZXaHIzQzJlQQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Inmaculada Cervera, presidenta de Semergen en Valencia, reelegida vocal de FACME",
    "source": "ConSalud",
    "date": "2026-12-28T14:42:13.000Z",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmRSdVlzek5QUEp0XzZXT2RyOTVSX19jNVBsUnhRTDlWUWpvOGZYTE9fUkxyWF9vM095aFhUZE5ZVU9ZZExuTVBYMlNDNU1VdHhvX1Z6dnFmVjJIWXBTV1dsc1pzSmc0bUVSZFpxZkpCYTI0RXZRckp1Q2xpWDNLSHI2aXBHbGhob041c1NPWEJ1MEJwVmNrSzZhYjBUekdTb2xHSEV1VQ?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Coronavirus MERS: la OMS pone el foco en su expansión geográfica tras los tres casos de China",
-   "source": "Gaceta Médica",
-   "date": "2026-12-28T13:11:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1N3cUpsMGd3VFc1SXZfc2ExY0VQNVB3V1FXUkNpN3NraHdCdmRJMnVBSHFDcXRadWJfaThXSTdtX0RRc3J0d2puMlRpVTdtaTdVVEZWRlpld2hJSzFtTVdObEEzVnBkU01vWGcwcURGOUItbmhmRWVQOTk5U0dEQ0ZLcDRtNk9zSWViYVdNT0ZKVUE?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
