@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:51:47.759Z",
+ "generated": "2026-12-28T21:40:43.724Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
@@ -575,6 +575,13 @@
   ],
   "fjd": [
    {
+    "kind": "noticia",
+    "title": "La Fundación Jiménez Díaz encadena once años como líder del Índice de Excelencia Hospitalaria",
+    "source": "iSanidad",
+    "date": "2026-12-28T19:27:54.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX1VsMjkzamlkZ1NWd1ZDZXAydEgyTHJyZnJoVUlUUFZlbkhNbmJDX0FOQTRMUUR1MHd2RW5rcmxZZGNmOWJaOWtGTVFKd3E3TzVtaTNWQTBFX3pwNTRxbWJ0WExTUV80ZTl4ZDFwczBxRjh1VHl4RDhISGluejZqY1NyalVhckxqVlpMVmxRX1BLX2ZBcXJJbjhOVDFJT2V0OFF2X0RWcnU2UFU4X3BLWnVjWHRGZXg4NTVORC1oZUFFMmRVSFp2UXZsX1AxMXl4LWRMV3dZbUd2Vl9G?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Fundación Jiménez Díaz logra un diagnóstico en el 90% de sus primeras broncoscopias robóticas",
     "source": "Diario de Sevilla",
@@ -678,13 +685,6 @@
     "source": "Elplural.com",
     "date": "2026-12-22T08:46:54.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWFGWktVekFMcGVFVThlRWg2VzFEMVRwYUIzdE5OVHRqMVdSRzhRNk9uX29Uc2E1LU1wLUlhcVBEWEpuUzY4SzdJOU1BTW1FMm5BcVg3TWlqY28wS0pBc0JCODFoVzBPTGJUby1GZ080X2pYdHh6alNjSnZtSzhua3J2NkFhdGFJMG9LbGFCYmFiVGo3eGc0b2dXQVRCQdIBowFBVV95cUxQZl9mTHR3S0k3ZFpNdzJEQlFaOEZMOGV2YzlTbjBoMlhsTzQ1UHNESm5vcVkycWNmNVNXRTdlcTVhMWRfaGFnQnh2clkwNllCWEV6MVczNWVXU1B0dVpkUVBrdHAweTF3X2pScWtnWV9sMXdvMlR3aWQ0dG9lY0VNYnhNLXVKRGlISS1sOHV0LS1uZ295TTZzQUg2LUJQWTI2aU1v?oc=5"
-   },
-   {
-    "kind": "publicacion",
-    "title": "National survey on the use of SGLT2i in peritoneal dialysis patients.",
-    "source": "Nefrologia (Engl Ed)",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1016/j.nefroe.2026.501629"
    }
   ],
   "phierro": [
@@ -2695,14 +2695,14 @@
    },
    {
     "kind": "noticia",
-    "title": "La otra crisis que le espera al próximo Ministerio de Sanidad (y no se trata del Estatuto Marco)",
+    "title": "La otra crisis que le espera al próximo Ministerio de Sanidad (y no es el Estatuto Marco)",
     "source": "El Confidencial",
     "date": "2026-12-28T04:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWRLVWk0a29ESThUNWhBNnRCSzBrMW9paWM4OXVMRUFZUFJicnI5aUtZM0ZWYlJyZHlrX2swWDA1QXVWb1IzQTZZQS1ONVFBRHRvZXdJWUZidEJIM1plNVFfMl9yWmRuRGdxSUpmbnhjQmRRZm83RDdSdzdjQWliTENSYlYxc0xxUzZTaUhQaXVDYnBQQUNsVGpVcVFZdm16cDZBNQ?oc=5"
    },
    {
     "kind": "noticia",
-    "title": "La otra crisis que le espera al próximo Ministerio de Sanidad (y no es el Estatuto Marco)",
+    "title": "La otra crisis que le espera al próximo Ministerio de Sanidad (y no se trata del Estatuto Marco)",
     "source": "El Confidencial",
     "date": "2026-12-28T04:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWRLVWk0a29ESThUNWhBNnRCSzBrMW9paWM4OXVMRUFZUFJicnI5aUtZM0ZWYlJyZHlrX2swWDA1QXVWb1IzQTZZQS1ONVFBRHRvZXdJWUZidEJIM1plNVFfMl9yWmRuRGdxSUpmbnhjQmRRZm83RDdSdzdjQWliTENSYlYxc0xxUzZTaUhQaXVDYnBQQUNsVGpVcVFZdm16cDZBNQ?oc=5"
@@ -4523,6 +4523,14 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "España acogerá por primera vez el Congreso Mundial de Ortodoncia WIOC junto al Congreso SEDO Alineadores en 2028",
+   "source": "iSanidad",
+   "date": "2026-12-28T19:27:54.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0Nqb3BENUVIbURYRDdmQXBhT1hhTHRFNTdfeDN1TEVkLXpCbFhIR1hmTWlUeml1UmJhdnJPaGZRUW5lOG5uVUo0ZHAxTTVjT1JYdkxCcWRfWkI0QVU2aGZpb2lfWkFpNDZnb1pUak41MjN6Y18yLWc2dlFGZjZaNUtEaFJ6ZVdiZWZJR0tCbEtmc3lSSEU0bjgzd2xINm9CNEZvWjdNU19aWUQ2c1RaVGdmR01HZXczX1dPN0Y1cmtTdmdMLV80Z3hWbHJjc0M5bHhXRXB0MjY?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "El Codem considera un \"peligroso precedente\" la decisión de Madrid de financiar el seguimiento de pacientes crónicos en oficinas de farmacia",
    "source": "iSanidad",
@@ -4604,6 +4612,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Atención Primaria consolida su papel en Facme con la reelección de Inmaculada Cervera",
+   "source": "Redacción Médica",
+   "date": "2026-12-28T13:55:11.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWUJMYzEtN3ZaSlc4OE9FQm5XdTlDQ3RmRnBDa2owTExlSEtaQ19ybXRKVml5ZnVJaW5qNlVpc0E2T0xCZmFFc1BCSzY1NlpGZFhUZDZUTm9kV0JoMFJ5YWNQVl9Renp5dnZ0VUlNRHczTGdLYkNkUzFUQnZPWkdIWlE2Y21kemhGa2NMSXJ5QVlpRkRmNGZ5WTVYUjBYVFBTT3hZU3VDYXR3bzRqMmg2VDlqd2thTWU1aHpKa1dVanl2LW5KZjA3cUpOeEIzUk9RNUZtd3lnN09sRWtzdE5GYzVwNmtfaDlSQWR0bTRPZ2l6TnhSbC1mcEFyclRNQ2JCbC1TbzIwYlHSAY4CQVVfeXFMUDNxWDk0ZnpmS002aGhEanhmekcxSFgzVmlrVkR5RzdiVHBYX1VRblgtN055M29KVnFmTWlEY0x6bmV1ZFJJc2RNN0VDeFVyN1FLZFh1OERBbnB0cGZwUjlzcWplTWNtVi1vRG40ZGkxanNQSjlqakRTUnRjTy1XQndkN2U1eU1Ia2ZDTzlzMWh0Z180ckJyTXpFNWMtVUR1akN0ZW9yNGptb2J4N044eXVsbmVLOGlxb1NqUmtQNGpYdUNGV3VDR0F4akt3QU9idzJBWVljZnBCWWZkQ2t2b2ZDNG9WUVNCVmNZbnRjTFdOWHczLXNFWmVxUUNzaEh4S01UVzBLckJKanR2R2ZB?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Madrid bate su récord y sitúa seis de los 10 mejores hospitales de España en el ranking IEH 2026",
    "source": "Redacción Médica",
    "date": "2026-12-28T13:39:44.000Z",
@@ -4657,22 +4673,6 @@
    "date": "2026-12-28T11:17:45.000Z",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdVNoWVJHNm9TeTAxLUZDQkRvejBmZkt0eEdhVXZoZGVnU3R0M2xXWTNSSFIyWEtsdHZwOUFfRkFQRThwVkFWQjlTdFdZVDFLUkdfWEMzMXlOdVZvbWpYY3F3QnVZNm11MGtaT0oxWUhFOVRtdGtFbjZYcjdPSk1wS1YtQnhLWjJzSHFlVVduclRTbHEtQTNJeWExZ2lXbk9PZ3JyRzQtMGUzakl4dWtJMWFsNmlqSk1vcjZ2cWh0WG5JUGYybnBaSjlPNXZIZXRoMThvWDk1Tjl2cV9mZUdoUjd1TkQ3akV1VWhLLV9nc3daUUU?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El Tribunal Supremo blinda la confidencialidad del precio de los medicamentos tras el debate sobre una terapia avanzada",
-   "source": "Redacción Médica",
-   "date": "2026-12-28T10:50:45.000Z",
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPVHpEVW9tNFVKb1hIZEpkSFFPNThNanF6VTVYYzNjd2FHZ1h0bWMwUXViUDJuWmljYXBEQUduVzFzdFJfdnFvajY3djNwT1dma2hreWNQNXVvYllaSGpLVVQyZkMzTTZYN202cS1sajZWckNacHI1TWlRX2I4TGtrc1hHYlpscVRJVEdlSnFIRFp0V1c3UThaN2Q5ZmtpR0l4MGc3elZaUFdLTGt2b2FSYzRfSU0wbDM0NERuMk9YN1FwckVFRFpxN1BpekkzaHFjZ2lGZXVtaXZ3ZDVnT21IRFR6d3JlUHYtRGg1X0NiVmxtb0JaTS1BUU9RUEowcW0tTDU4OXhFZUkyQl95OVM2OUFOMmU4ZUxGMWpyeUxDYVlxZ3cwc1hORHdnTUZaOFHSAbQCQVVfeXFMTjJOc2QyZ1RFbGlZVmkzUWN5U0F0MTFRaTVpSUtVbHE0TXIxbXQ5QXBHS19FTkkwcDRIREFEekE0QmtvcFBURmh6SnEwcE9HRXVacloxazJCS1hBSEFLS202OHNKQWtNMXNFVkxfMG11dU5GUHlZN2lOaFJMcmxSQ0x4N09tRF9XcnBFSXJOYVVubFMzcnpKM1pUWS13bWtOcXlEOHdCRGJtX0szaFVPSk85Z1h6SXczeDNEWUxzdUk3ZXpwOXZEbWVIV0ZRYWt0bzl3Y28xd0FHVFByRW5TeGVMU2szTUtVd3FpUFpDRU9mTDlvb1piVzZ5SDUtdzZRQVc1clByV0Njbl9OSUsyb3RGMkFiSTRXWG84MWtVVzJkSmdRY0JGSS1HQy1haUptTnpSa2U?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Recurso contra el Icomem: el juez pide el expediente",
-   "source": "iSanidad",
-   "date": "2026-12-28T10:36:20.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUZOX0R4UGRkRUVoTHJBZnpFdXl6d0h5SWFRclJ3OUNqdER2UUkwOVA2V0NPc01pdUFCSDV1dnZ2QVU3TU5FdWI1dUhsbVJuWnhiSUhRRkhHcm9RNWxTWFBjLWd0WEg2bS1LQm52azg1aG40dnFsc1o2TUtYZEFWdC1SREU2TlJCYndvSjdPZkpTVTA?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "innovacion",
