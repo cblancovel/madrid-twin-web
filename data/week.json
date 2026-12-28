@@ -1,9 +1,23 @@
 {
- "generated": "2026-12-28T08:36:30.888Z",
+ "generated": "2026-12-28T09:25:07.877Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
   "lapaz": [
+   {
+    "kind": "noticia",
+    "title": "El Hospital La Paz participa en un proyecto internacional para vincular depresión, obesidad y alzhéimer",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-28T09:17:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWlVleEVRQjQ1T19WZHFpQllZM3l1dTJsTTdkV1ZQMkxMTzdCTi1USzdlS3RUWWRLMkdSSkFYdlhOYk51MnM0Vi1CdFNSSjRIRkJDQ2ZlMEwyQmd4SUNuRy1yMDBsSmNfWUZuZkZoYldnU0tJbTV0RDdZZXZQQWhYd2VtNDktVHcxZGhhOHRVV19MZWg3RG9jSjNnTlFWQXlsNGJkNFFnaU53NXlScVlfbnVyQkgxSk9CempDZFRDX2o1cXc3UUNKMVdCc0laVUdOVkg0YmFUZ2xfLUpITGhSSA?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Hospital La Paz participa en un proyecto internacional para detectar vínculos biológicos entre depresión, obesidad y alzhéimer",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-28T09:12:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOVlNOFU1V0dId3FFT2xDelZxbndsR21va3hnZUJnUlpDY3VLX3hxX25wbUphZE5wRTJnemlTRHJKMy1SR2FqQXEydy1xMERub0IwTy1rQkJKNFZHNkNIclh4QXVDTzV2dVNsRm80eExaWHRWblltT2FjRUFNZ19LVHBpR3l3UU9xOEJsdzFsaUltUzcxVC1DMGstU2pMbjJjODhzNi0zNnk0eTRQTTBHT18wOHFqNGtGY0hfT2N3VHRjUjhuVWM1YVRKTm9aVzIwc3FmVjVTOVRab0hkRHo4QVY5ZGFFSG8?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "El cirujano extremeño del equipo de La Paz que ha salvado la vida a Julieta con un trasplante pulmonar pionero",
@@ -101,20 +115,6 @@
     "source": "ClinicalTrials.gov · NCT04486378 · terminated",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT04486378"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients",
-    "source": "ClinicalTrials.gov · NCT04888312 · completed",
-    "date": "2026-12-22",
-    "url": "https://clinicaltrials.gov/study/NCT04888312"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Biologics in Near-Fatal Asthma: An Emerging ICU Rescue Strategy?",
-    "source": "J Intensive Care Med",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1177/08850666261517730"
    }
   ],
   "doce": [
@@ -562,6 +562,13 @@
   "fjd": [
    {
     "kind": "noticia",
+    "title": "La Fundación Jiménez Díaz lidera por undécima vez el índice de excelencia hospitalaria",
+    "source": "Demócrata",
+    "date": "2026-12-28T08:18:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHZkT0tsUTB0bDdjdmQzcGt4SUktUVI4YmNWMjVKbERXS21yTXNfb05QWmxkNWdOaTRGMkVoMFFoNnBsRUV4UHZnMXZ5eWxITC1zX0pUMmpJQXFlaVQ5T0FHUk9NZXlGSzgtVUZpemVIVEM4c3lRa3d3QmpvX1Y1VFNmdFJYTnZIcE52RHdzSmY1WWg4T1Y3UVRFVzV2TEhyb3AzeS11a2dhY0VDVUw4ZmRJcXZCZ1FHRUcwSdIBwgFBVV95cUxNUFZEUV9oTnFTQTB4Y3FXUUd5MHFUQTBDbkZJcFVuOHRwc2pxdGNMTTF5UHg0RkdxUGtUYkdfTktnLXhrd3VtOEVHaVlCUHVVTUNZWDJYbDRPRUlDLWp1TEdTZ0JOYm95ejQyNkxKMXV3MzdQbjRKTG5pTGYwZUpGeWlDZTZCRWNMbFA4bnNGR21vOEk0MGZPaDlrSXpKdDlGTnN6MzZCcS02X3ZkUTZaRGJaN2F5WlFkeV9ZWHdPcGxhQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La Fundación Jiménez Díaz, mejor hospital de España por undécima vez en el Índice de Excelencia Hospitalaria 2026",
     "source": "Infosalus",
     "date": "2026-12-28T08:14:51.000Z",
@@ -664,13 +671,6 @@
     "source": "iSanidad",
     "date": "2026-12-21T21:28:34.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa19XVDdzQUNBVGphVElFYl9KaVVoMGk1a25DelpfaDREQkRiUTRfWklKMDNfY0xrbjdDQTJIeG9iWElYTERFcFVxRVhaTkh6THRjRGs3dTBGVEVYcGE1TG1Gb0M5cVFIZFB6T0lFalBacFhfSUFwYTNXcFZkbWlieUE5MzlMTWtjc3I2ZVRfU1I3ZmlVcmlva0x4VUtRV0c1QWNuQ0cwM1R5YzZuQkhKSHl4UDF6TVRzN0Njb0hrSGdCY0ZJVHdTLXRncnpvRnpHTEw2ZURWQTc1UQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Jiménez Díaz consigue un diagnóstico en el 90% de sus primeras broncoscopias robóticas",
-    "source": "Redacción Médica",
-    "date": "2026-12-21T12:25:18.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSXpEVllIZk9wSXhwY2pDQU8yS1I4Wk5Ud0hSck9oSlR0dl9kaDdOUVpCaTkxM2JIcUsyckNpaGM4ZHpuTnBWRElaR21kb2pXYXBIMGNDM3RQTGVMZTBfRjN6NjY2b1ZBQkNCUFQyUHVXZEZBZUw2czRsSlpIeXlBYlpjMThGbnVrR3JQR0JpOFliYzJmMmY2QTdmSFNKYWVoOFBKWTdlT2psYUxZM0hPS3hNbmxEY2RKQnhiUzkwNWh1RHdXSGZYVE1mVGRNWVpOaTZzSlU2S0FkMTRNS01oOWxlQjN1NU01dFN2MUc1b9IB9AFBVV95cUxNWGl3MGNnQUZiM01PS2lvTzhKT0FRTUlSUDk0SWRfUGZ3aUNERGtGY1hHQnNoRlJRMUY0OUdZb1F6bW5jOGNGVmxFbzcxc3YyZXAycHp2bTMtNk1ZZHVZQ0l2ZF9oaVhibXJkaV84Yk9VcUozbmRDeFkwSVdDZ2ZHb3VBck45MlNQX2VWOWQ5enp2YWJkNFFvUWtpdGJ5LTNaX2Z4Mk9uWWJaaGNhYXNLWDUzNXhIM2ljOV9lRi1IcFE0bUY3TXB2ZnoycS14RkRGQUdsRGtmUmd3SUN6RktYaEJ0cjBsMkhoTUhDTjN3SjVydjFk?oc=5"
    }
   ],
   "phierro": [
@@ -1990,6 +1990,13 @@
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BdDlEZkhUNTNRY2x1dVE0aGdrVHhIejFuZGlQcHd1VW9sUUVYWGJyQUxoWUtqRGoxZXcxbFEwNHpKaVdpQzNFNTVxbnU2dGNmNGtWbHJWWG5kT09RR3c?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "La Acción Estratégica en Salud 2027 eleva su financiación por encima de los 156 millones de euros",
+    "source": "El Globalfarma",
+    "date": "2026-12-22T11:22:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdXVHV1VXTmNlc2tST1UzOXI1NGhfRnNpM2VsaXNDYkg4ZWpwT2pLaFYyLUFOaXFHR3BlT2JjZGZpbE9GanoyLWc4Z0VqTi1YNTBSR3lFcTVIVWxXUVFoZjdJRGtfTUtaMzVwU3dpczNfdzkyZExZZXpLbXJ1bndKT3NjTmw?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "IDIBELL obtiene más de 5,1 millones de euros de ISCIII para impulsar la investigación biomédica",
     "source": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
@@ -2023,13 +2030,6 @@
     "source": "Health Sci Rep",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1002/hsr2.73692"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Determinants of Transitions in Health States and Multimorbidity Among Older Adults in Mexico: A Longitudinal Study Using a Latent Markov Modeling Approach During 2001–2021",
-    "source": "Health Sci Rep",
-    "date": "2026-12-22",
-    "url": "https://europepmc.org/article/PMC/PMC13896819"
    }
   ],
   "cnio": [
@@ -2171,7 +2171,7 @@
    {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "https://www.cnic.es/",
+    "source": "cnic.es",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -2300,6 +2300,13 @@
   "sanidad": [
    {
     "kind": "noticia",
+    "title": "La otra crisis que le espera al próximo Ministerio de Sanidad (y no se trata del Estatuto Marco)",
+    "source": "El Confidencial",
+    "date": "2026-12-28T04:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWRLVWk0a29ESThUNWhBNnRCSzBrMW9paWM4OXVMRUFZUFJicnI5aUtZM0ZWYlJyZHlrX2swWDA1QXVWb1IzQTZZQS1ONVFBRHRvZXdJWUZidEJIM1plNVFfMl9yWmRuRGdxSUpmbnhjQmRRZm83RDdSdzdjQWliTENSYlYxc0xxUzZTaUhQaXVDYnBQQUNsVGpVcVFZdm16cDZBNQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Ministerio de Sanidad ordena retirar unos ‘vapers’ tras la intoxicación de cinco jóvenes en Logroño",
     "source": "elDiario.es",
     "date": "2026-12-27T11:31:44.000Z",
@@ -2402,13 +2409,6 @@
     "source": "Amyts",
     "date": "2026-12-21T17:20:06.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWUhOY1huSE1tdjJiZ2QwbXB1ZGF1LWdqdnk4bHFNV2FER0E2OVlyb09GTDBWbjVnQW5SQ1BZRW15UGdwd0xsX0JRQzN4M0ctb2libi1ldTBQLWVwT0E4Q01mRUxuRUcydWNDck9zdFNfZWtWTlRMd0J3QzZQVGZqVW10YnduaVpLbmttMENoYlAxbnNQaDc2TlltdEc1VnRPRTVrZWFqWHAwZ0N2SWRuSFltMEMtM2pRU2p3?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Prensa y comunicación - Noticias",
-    "source": "Ministerio de Sanidad",
-    "date": "2026-12-21T16:14:15.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yYUFDbG5PTU1EbXREbW5EUFlTZ2c4eEtLWldFeldtTlY5WHdUZlh6cjg5TmxtOUlQSjFUVWRjOXBpYWt5QkJPdUwxS3pka3Q4emNoU1U5WlZyVEJtdFRDeDZJcjVKWkxRcFE?oc=5"
    }
   ],
   "ciencia": [
@@ -3165,6 +3165,13 @@
   "uc3m": [
    {
     "kind": "innovacion",
+    "title": "RoboKinetics: la ‘spin-off’ que revoluciona la rehabilitación del ictus mediante robótica colaborativa y gamificación",
+    "source": "Revista Emprendedores",
+    "date": "2026-12-28T04:04:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wU2QxaTNHLS15NkY3V0JyT2M5TEctc0dfck1fUlVFN1FXbDY4NFRYNi1EU09TZGVTUEVvSnZrbV83UFFncl8xTkxEUDRmWTBsNVVCblUwVVJ0X2JXUHMzakxlUS1oNmxFYThocw?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "RoboKinetics: rehabilitación del ictus con robótica isocinética",
     "source": "Revista Emprendedores",
     "date": "2026-12-28T04:04:47.000Z",
@@ -3267,13 +3274,6 @@
     "source": "Atalayar",
     "date": "2026-06-26T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbTdVVlJ6UExmUG1GSkpWdGRuZ1J2N19hUHV3TTBmRzJkbnBvNWIzRVFEaXhRRy1yZ19FSzZ0aDFOdlJmSDAzdTRTUFgzdk8yM2dfNGtqVW1Xdjg4UjEtQ3FYY1l6OU56Ujl0bzIwUjMzLWUwdzlvUzg5WkstX3kxM3M3RzRyWVZyQ0lLOGxZTlJ5STdpVTE5c2lUd2ZCN0p3RFExX2tKTlZuN3lpdUxNUzBQX0s5TGtRYUItUWNNWHJGYThPd2dyclBxOWw3MnM2bDlOTFA1ZEdRLUNCZ1FEZ3JLVzNPZlRyajlyZ3pHdmN1WFdYamtLQmhPSkNqQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El plan de estudios de Ciencias Políticas que cursará la princesa Leonor en la Universidad Carlos III de Madrid: cuáles son sus asignaturas",
-    "source": "El HuffPost",
-    "date": "2026-04-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
    }
   ],
   "urjc": [
@@ -3506,13 +3506,6 @@
   ],
   "elpais": [
    {
-    "kind": "noticia",
-    "title": "El ‘mercado de la esperanza’ en reproducción asistida: falsas expectativas y técnicas sin evidencia con la promesa de un bebé",
-    "source": "EL PAÍS",
-    "date": "2026-12-28T06:26:53.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSWNrQldMenlKQ3lVLUNZbUxCall5bXJrem5nbVR4T0ZmYkU2TDVCVkZiNHNSUUxSdFdSMWZpa2Frb05SbktEMUN5dmM0U3hXa3ZmNGlzNm82ZlBhckFnYU9SbDE2QzV4SWg2enlrWjd6bXhPeVpUWndNaTJxdGtiTFVSd3h0b0NwV29UNTU2eFJKeFU4UmQyekpGUDVCTDNTWGlkU2NzYk9UQXF0OGpGeGsyWVRDZEhxRmFweTJyZUR0VnBsMmE1OFh5VUgxZXlNY3NZOVppaThiUGhHTHFDYVpiV0ZsV3hjbjN5MUUyVS04aUtPXzl2R2lsUmlKZTJ6elZBX0NB0gGaAkFVX3lxTE1sbjZyMGJEbHltLTJmZ1hQMjZiaml3bTBDbUdNVXRzdEVSZXpEWExKNlFhemlaS25QQ0d3V242ZjZ1WG5ZSFhPdFNGWmd5ZFpiUTNJdy1zRGFabDVaVlFPUUg0b2ViMmFLSV9zN2oxeGdWa2FrOV9OVmJOclRmTGZudzF6QkJWN1g2N2RPblBNV2ZUYkExbjl0UHNJX25SdlZYSEZkR0RuQUxpak5zcE1Mc09XaXpNcnY0aVdOVWNVVmVrXzI3TGswdlh0dF9vZkZ4UXVzNU1qYmJkQTZ3Y0pnTnR0WkZJbXh6aF9Ca2lUcVR1aldvbXl0NXM5aGZnN2FwcjdtN0E2TWo2cjFjTEFxZnlpLVBRSnhpdw?oc=5"
-   },
-   {
     "kind": "innovacion",
     "title": "¿Por qué EE UU aprueba muchos más psicofármacos que Europa?",
     "source": "EL PAÍS",
@@ -3525,6 +3518,13 @@
     "source": "EL PAÍS",
     "date": "2026-12-27T09:30:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT0VZa1NzQVUxY1JYbkFXbXVJcnVFRWZnUHlscG1IQXNMWUVGUTJWNTlCTHZqcmFVYkhSb3FOZmpRY2c3dXJCc2h0alJGdFQ1bU5aQ0ptSHhaU2pIQm9seUMzZl9fTGFEUGtoakdSRVB3d0FvelFGeXhWSHNyYXVpcFJtZE5DS1FoNUN5WUtQYjNPZ9IBpgFBVV95cUxNeW1wSXVWUEk5WUpEcDVvdkdtblR5V3JLYVJualdDMGxzUWpzcHdXbWNobFE0RkpIUHZSR2l3YjFieE1jTDNhdWVhNDJ6eUllV2lNUUlSTmZsQXpPYVc5aWl0V0hFcUlDTmxKUEZRdTVMV3M4dnB4WG8yd014ZDlJOUtpR1BPMzdHRHQ5S1o1N3FtemxxbFFoX0NUWUpQMGR4WE81bEZn?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El ‘mercado de la esperanza’ en reproducción asistida: falsas expectativas y técnicas sin evidencia con la promesa de un bebé",
+    "source": "EL PAÍS",
+    "date": "2026-12-27T04:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSWNrQldMenlKQ3lVLUNZbUxCall5bXJrem5nbVR4T0ZmYkU2TDVCVkZiNHNSUUxSdFdSMWZpa2Frb05SbktEMUN5dmM0U3hXa3ZmNGlzNm82ZlBhckFnYU9SbDE2QzV4SWg2enlrWjd6bXhPeVpUWndNaTJxdGtiTFVSd3h0b0NwV29UNTU2eFJKeFU4UmQyekpGUDVCTDNTWGlkU2NzYk9UQXF0OGpGeGsyWVRDZEhxRmFweTJyZUR0VnBsMmE1OFh5VUgxZXlNY3NZOVppaThiUGhHTHFDYVpiV0ZsV3hjbjN5MUUyVS04aUtPXzl2R2lsUmlKZTJ6elZBX0NB0gGaAkFVX3lxTE1sbjZyMGJEbHltLTJmZ1hQMjZiaml3bTBDbUdNVXRzdEVSZXpEWExKNlFhemlaS25QQ0d3V242ZjZ1WG5ZSFhPdFNGWmd5ZFpiUTNJdy1zRGFabDVaVlFPUUg0b2ViMmFLSV9zN2oxeGdWa2FrOV9OVmJOclRmTGZudzF6QkJWN1g2N2RPblBNV2ZUYkExbjl0UHNJX25SdlZYSEZkR0RuQUxpak5zcE1Mc09XaXpNcnY0aVdOVWNVVmVrXzI3TGswdlh0dF9vZkZ4UXVzNU1qYmJkQTZ3Y0pnTnR0WkZJbXh6aF9Ca2lUcVR1aldvbXl0NXM5aGZnN2FwcjdtN0E2TWo2cjFjTEFxZnlpLVBRSnhpdw?oc=5"
    },
    {
     "kind": "noticia",
@@ -3849,6 +3849,13 @@
   "rtve": [
    {
     "kind": "noticia",
+    "title": "Informativo TERUEL 08:45 del 28/12/26",
+    "source": "RTVE.es",
+    "date": "2026-12-28T08:23:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXg2V3VWQkE1NDhKZUQxRlY5WXp3elFwNjRraTlOczhmSU5fSGs5bS1KdW1FY1VYUHBoamJkYUJTM0thUGhmbC1QRjlhMElLdHkwb2lwTXk2NUNoYlJJemdkTy1sY0NSWGJZZXVrdlRMZ3FBSFNMcmVtSjRYWFB6eXJOQ1c2SFh6a0lyd1JQcS1RdTNSaFdteUk0dGJzQkRH?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "¿Por qué el daño a la biodiversidad afecta a nuestra salud?",
     "source": "RTVE.es",
     "date": "2026-12-26T03:30:29.000Z",
@@ -3940,6 +3947,13 @@
    }
   ],
   "efe": [
+   {
+    "kind": "noticia",
+    "title": "Expertos destacan la estrecha relación que hay entre salud mental y convivencia en el aula",
+    "source": "EFE - Agencia de noticias",
+    "date": "2026-12-28T09:23:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRWlXRHRqMm1kdFBrYlRyc2pibWpySmNHd1N3TTVtSmtnNVZ3dURSYXB6Q183d0hraFJ0OVlPMkRXSEx0U0Z2TlZES3RqdE14NDVHODFoa2ZrckFab25ScHE1aFVNMVJ6d0JYVFRXVkdoMGtxX0U4cV82bTBaUUFLdGk4RlJ4Y19XQVFVQ3B3bE9nSWphSmx2TlRVQUg3M3ZyaWRuc05vT21XYWZNOFkzRDBONGphQWhmYXRhS29IZW5hQ3VQVUNQazhDc2lsMWF6NDQyTE5n?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Cómo los atracones de series nocturnos empeoran tu sueño",
@@ -4093,6 +4107,22 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "La IA médica se vuelve complaciente: el 83% de sus consejos pierde seguridad ante los cuestionamientos del paciente",
+   "source": "ConSalud",
+   "date": "2026-12-28T09:04:56.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNld6LV9jNzVmQTgxS1VoVTNrdjRzWGRRYjZHZEtETVZDc3Q1RzZZY0pUVkkzbXRyZTE0Z3VIdHhGcEkwTXpOcmxfS2U1VUMtMURaa1U4MjYxTXJIbUdMZ1pHXzNpdnhPTWpCd1g1ME1TZ0tKSVNwU3A1VVZTZE1yN0N2TE00U0d4RnlxRTdEZ0N5MHZyREk2WWg4RVJNNy1VcUtwTWliM2tvekhQWDJZNElWeDlwdEIzOWktanIyam5tSlNwX1lvNFRiMHFwRmNyOVhLckRJam5rRlhMdzlFN0VWYnZNZkU?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Estatuto Marco: del hito de 2003 al colapso del Anteproyecto",
+   "source": "Gaceta Médica",
+   "date": "2026-12-28T09:04:37.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFRkWTExR182akIxdkFJV1Z2dzJha0FYNV9vR0hLSGdlZ1JXQXozSm9FNUVNV1d3Nk5tOVRjc0w5eGYzZm05ejUtRG9YZElYZ3dEajBvNkpFcndLX3FpdFlJNW9WUkxSRDZrdFpGcGpYX3RUUmJxTWFLOVl1eFotaDhFdU5ETTJr?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
    "kind": "noticia",
    "title": "Residencias de mayores: qué hay que cambiar antes de 2030 para trabajar en unidades de convivencia",
    "source": "ConSalud",
@@ -4130,14 +4160,6 @@
    "source": "ConSalud",
    "date": "2026-12-28T06:00:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMm1SRFpQc1VIZGxiNHN5clhXQjBxRkdNc2F4cWltSF9nQ05PeHNfdVB5SEpRT3o1NHdEYWE4MmM3V0JFUFU4TFF4UmVhOTJyS0MzeHFha1FEX3loM2l1c3UyV3QyOHZXS2Y1SWJMSS1oM0owcjFLemxtQU96OXo4MGExZE1UZmVGMHVkNjdwelRuTkQyVHczZE9rR3RiSnMwUFVWNVhLdlpuRnhqSnBfZVlnUDZtTVc5dWs0OGR0cXdKd2pLQ3NUNEpxbnpaQkJfclhDUw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "El acceso en Estados Unidos a los tratamientos contra la obesidad: grandes brechas y desigualdades",
-   "source": "ConSalud",
-   "date": "2026-12-28T06:00:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZWlsY0ROZTZfYWUteGlDWUhJU2MtRFdmUGZMMzdRYmQyOTlaMWVuWFAtMmJ2LWQ1ZVZ1RlBjaFZyOEdSUDdiR0h6Z2hJNHdPYVpENkZZVG82VFN2Z1pnWndyRjNGX3ltYUw2OUpEQ2hQNjBRZ0NyS0x6WFVqa2cxWmoyLThONFNZSUlWWFlPY1hDeFllRi15blNva3VSSzJTb0hBeWJfNDFLSUxfU0ZhSkthSHBFXy1LYnFyYmMtUEwwSllUOXBvYlRpWWc2RFllb0hPRmZjTFI0VnB5?oc=5",
    "outlet": "ConSalud"
   },
   {
