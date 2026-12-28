@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T06:09:40.064Z",
+ "generated": "2026-12-28T06:58:37.284Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
@@ -119,6 +119,13 @@
   ],
   "doce": [
    {
+    "kind": "innovacion",
+    "title": "Un estudio español abre una nueva vía de investigación con neuromodulación para los afectados por la colza",
+    "source": "Noroeste Madrid",
+    "date": "2026-12-25T06:01:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQczd6Rk9DbGh5QTM4djBjN3BsbG1oSEktbzV6Yzk0dFlrQm1aelBSUUZmTDhuNE04RGtvSE9xamFfSDR6THIxQm12U2dCLUdoRlVoZzUxN0NiQi1uaC04a1RFRnMzckdaanppbDk1XzdyMVhDRm90b1diRkNZVHplYThBNFhSazh1REJQTUI2SnFYRDY2Q2NxU0RYblE1NHJOWlB0LXZLU1hOWERfTi15LWQ1Q2xUakpFYTlNeWM5UDRycWd0NU83cEpBSTVSRkdjTExqRDlEeFpSeFhON2JF?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Diecinueve profesionales del Hospital 12 de Octubre entre los mejores de España",
     "source": "Gacetín Madrid",
@@ -222,13 +229,6 @@
     "source": "J Am Soc Echocardiogr",
     "date": "2026-12-21",
     "url": "https://doi.org/10.1016/j.echo.2026.12.011"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Study to Test Effects and Safety of RO7568282 in Early Parkinson's Disease",
-    "source": "ClinicalTrials.gov · NCT07781644 · recruiting",
-    "date": "2026-12-21",
-    "url": "https://clinicaltrials.gov/study/NCT07781644"
    }
   ],
   "gmaranon": [
@@ -3714,6 +3714,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "salud, últimas noticias - ABC - Página 1030",
+    "source": "ABC",
+    "date": "2026-12-28T05:07:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUVRYVmZWY2ViMWFZNXZQU3liYUFnanBvOVE0UkluYmVGaTFUQVhTMkZiUXFzd2lzN3NxMTZ5bjNmMDh6emVPeU1mTThUbTBBWUdyNjZLMVluTnQzRUxN?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 1029",
     "source": "ABC",
     "date": "2026-12-28T03:57:14.000Z",
@@ -3816,13 +3823,6 @@
     "source": "ABC",
     "date": "2026-12-26T06:06:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16QWRSanF0Qm1icmM0M3dlOVdSdEphU3FaSmd0MFAtQTNEUlh6U2Z5Z1dfZFlzNmp1enpnbkFna2VsN1kyOXlkcmNJSENqalgwVExtTExqS1dDbF9Bb3Bv?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 1006",
-    "source": "ABC",
-    "date": "2026-12-26T05:37:17.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12R2NhbHBFcGp1U19RdVl2RXpLS1ZjNmNZSlpJenZYTTdPOC1zak42TTJVTWc1RkpaSU8yN0xocl80dU1vV2hfNEloSTNXV0RBMldReXl6SHJENklNWHU4?oc=5"
    }
   ],
   "rtve": [
