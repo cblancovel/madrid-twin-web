@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T03:42:53.571Z",
+ "generated": "2026-12-28T04:32:02.156Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
@@ -3029,6 +3029,13 @@
   ],
   "upm": [
    {
+    "kind": "innovacion",
+    "title": "10 universidades españolas donde la innovación va más allá de la inteligencia artificial",
+    "source": "El Confidencial",
+    "date": "2026-12-28T04:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeG1TQzB2dExpQnBlc0NfQnQxUzBwZUg0Vk9Gb0pUVUVGcGhYYTVsaVNEaE00U3VtaUdnMUVoc3EtMHNyRTZldEFuQlc4blUwT2ktaFJUc2FLVkdUaW52SkNtMXBWLTdLR1YyeXBhQXFHTm9rZXVocEljdHNGVTJELXFfMDRQSjFlUzhHMVpueGNXV3BsNC0tc0NORkE1dGotZmxxRktacmdMaXRzSzZmREN3LVY2Tkk?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Revolución en la construcción: la Politécnica de Madrid convierte el plástico de los cables viejos en morte...",
     "source": "OkDiario",
@@ -3132,16 +3139,23 @@
     "source": "Comunidad de Madrid |",
     "date": "2026-12-06T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdHVpTEN6WUw1SFZJcWJZMGIwWm1GZU5ORXBJX2NFdEJqdXFBOE5SOWxuWWE4dDBSNl9tb1NjQnRvUHh3bGFzZlZEOEJDcTRGUGFPX19aNWhIVlF5TWVfOUo5RUtFbjRuWGZBX2VLWjRKQWYtaWp4ZWllXzBUQUl3aktyTmtfeTRFNHVSc1R0aV9rWXF2Wko1UDV3N2lDWGY5RzdDYjFNb1NCdWRfTFNUd3VLa0IxbnR4d1d3MjJGdEg5SV9KSWtFWG1ZTGpIZ1lwY0J2d2tsNWxPUWxWbTZyYnZHZWlhYmdsVXFHeHM3VERBNEJ2Q2tCaTZLZ3FDbnd2Uzhj?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Ferrol acerca el puerto a los alumnos de la Universidad Politécnica de Madrid y refuerza su compromiso con la formación",
-    "source": "Naucher",
-    "date": "2026-11-26T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTEVaT2FaQ0REcWRBWmRPbDFnekdERFJBRHk5NmpaLURUckZUeUJMT0VWR0I3YVh6VnpPY0R0SUxTdEJsNFJsei1rSDlQUnhYSmpNdzBhYmtlTnhSc1pnR1hVQks1dmthRFlFQW96S05kYS1NaV9qS3p4RVBXSVgxdDJGQjJjeFFrVjlITEc0Z0tGS2xPOVFzczB4MUI2eU9mVy1XdGJ6MUxzT3BvTlh5TFU0QjhMZkN5clpOb2tac2hxVmpHczhmNGR6ejlLVzFqYUhNdnZkNlZuZVZM?oc=5"
    }
   ],
   "uc3m": [
+   {
+    "kind": "innovacion",
+    "title": "RoboKinetics: rehabilitación del ictus con robótica isocinética",
+    "source": "Revista Emprendedores",
+    "date": "2026-12-28T04:04:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wU2QxaTNHLS15NkY3V0JyT2M5TEctc0dfck1fUlVFN1FXbDY4NFRYNi1EU09TZGVTUEVvSnZrbV83UFFncl8xTkxEUDRmWTBsNVVCblUwVVJ0X2JXUHMzakxlUS1oNmxFYThocw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "10 universidades españolas donde la innovación va más allá de la inteligencia artificial",
+    "source": "El Confidencial",
+    "date": "2026-12-28T04:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeG1TQzB2dExpQnBlc0NfQnQxUzBwZUg0Vk9Gb0pUVUVGcGhYYTVsaVNEaE00U3VtaUdnMUVoc3EtMHNyRTZldEFuQlc4blUwT2ktaFJUc2FLVkdUaW52SkNtMXBWLTdLR1YyeXBhQXFHTm9rZXVocEljdHNGVTJELXFfMDRQSjFlUzhHMVpueGNXV3BsNC0tc0NORkE1dGotZmxxRktacmdMaXRzSzZmREN3LVY2Tkk?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "LightForge: simuladores solares LED portátiles y de alta precisión",
@@ -3239,13 +3253,6 @@
     "source": "El HuffPost",
     "date": "2026-04-27T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Indra Group y la Universidad Carlos III de Madrid crean una cátedra de investigación en tecnologías cuánticas, espaciales, radiofrecuencia y electromagnetismo",
-    "source": "Indra Group",
-    "date": "2026-02-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNLVNJYmM5dHFsb1EwTkh2RnZ5X2VKQlFmUVNsVnA2NFpTNEJ2VkZSMFdOWElZQUpqYWNDOW12blFubmF6b3g4SmxKYlpIa0JBS21QSng4STJDeUEwRHFsdUJvOGx0Z2g0UG0wSnZaaEYyTzVCMmh5MHM2Vnc0Ry1NbjhXcUh5aG1kVGh2S01JTjZjMDBOU3k4WGRJR1lPd3A3UDhCZER5d0t3ZmJPclF2NnlnVGVXWnlGakQ3TWlydlo3bzBrWVlsQ2I4Y3JzcmMwUFpXLUlIek1BN2FrakxjNEgtOWltR3dJY1dfeHZLWkw1MGZETUFSSUtZWWc5V3c4dlh3UVZTLWhpbmxWbGE3Q2xTcjFUNEIxWmdhWDFfRHo?oc=5"
    }
   ],
   "urjc": [
@@ -4211,6 +4218,14 @@
    "outlet": "Redacción Médica"
   },
   {
+   "kind": "noticia",
+   "title": "Ni Málaga ni Granada: el segundo hospital andaluz con más plazas MIR en 2027 está en Córdoba",
+   "source": "Redacción Médica",
+   "date": "2026-12-27T04:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOckhDY0l3cUp6ZXFXaWl6cVY5MGtnckVSc0IwaGFQbGRsMzh5S05zY0JNbllOSGp5ZGNnRmFUSmMtTUN2UDZNY3p6eEh6QmYxNEJhNkpiQ1F0VUFQMWU1THpSQlozcHFkWXIxMVhLT3RtS3h2dUhNTHlhWkp1d0l0U2JTSU1jQTJrVmVJUlplTGZzTDMycjBBbnVUWWhiOFNTM1ZzTE5kN1dFMkZOQjEwdEJ2ZVA2UHRuTnVHZjZQTlpCZFM0c0ZKb3pRamdKQlI3Z0tZVUdQblNWXzB2RGJKdDF1SkVtY2vSAewBQVVfeXFMUDVycUYtd3RJd2twdDJ5aUFPS3o2NlA3SEZfMmkyTXU5aVoxcmVlbWxaZ2hPa1pGcFJkMVUtcGJXMXY2NzByY3ZtZ094SEFWTndmTnRCa05haEhZUk1VUGoxTVdoRjl2OU5abm9vNTFrUDk1QWs1T1VDNVdfbzl0ODQwZkIwYTFobXpvMUc0Z25GWm5DUmdsTm16cmc4NXFFTlBYa1p4U0lEV2diN1oyZTlUbHM2VllCYlptSnhQSkgzOWtXdGQxUTJkQjNBejZranFfbjcwb1NzU29mNG1vMkFTQUtWX3hfSTFCS1c?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "innovacion",
    "title": "Genetistas del Miguel Servet identifican una alteración genética de una enfermedad con solo ocho casos en el mundo",
    "source": "iSanidad",
@@ -4233,14 +4248,6 @@
    "date": "2026-12-26T20:22:54.000Z",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHeGdYLTVvUmNaQnpfRjAya2R3TVVKd1M2UnZrSmk3UWZuQk5ZQ1JFLWFEd1hOXzNKellQQ1VVME1sdnZ6c0pIS1NHM2R0UUZ3NTB2NGhPcFJ3d19MSE1Z?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Así viven las listas de espera los pacientes: de la demora \"eterna\" a quienes ven una \"rápida\" sanidad pública",
-   "source": "Redacción Médica",
-   "date": "2026-12-26T17:15:27.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ19WUHRudFcxeWJFLWNqcDJGTzBYZkRsLTdhU3hnRUdITzY5YjNDSGhZblFYU3dtS1FHWHVyMHJsa2JqWGNQRW9wM1luVnJOaE0wZDV0WTBOcHByZXk4QjZ4TVdDSEtnVVp0aWc1N0F1UVp4dFVRdWctNDJKakJ1RjBpQWhmelN6bWgyZXZobWNrbEtsVjZQTjZzWEhsR2ZscnJIQUpGNUF3MmxzUzlmbG8yMWRVZUVpWkZsbF9XZ2RHOVg0Mjhzc1dKdElQUVFWc2dQWElwNU1KZ0JkakZyZHRBRjBqdkp6eTFwSFFzNERWblVMRDh1QWYtbU1uNFh6UWFXdEFrd9IBjAJBVV95cUxNN2hJa2QydDlTaDNhcGQ3OWlpQ2VlYjV2eTlkWkgwSTRWZXQ1TlJyaE5JYlRfbGtwTzFBakh0aFR5dG50V3BuSjlTa0dqZXhHUTQ0Q29wTEk5VE55bjBGeXdkRkNvbzBoMXdmcW5LMDZSdFdQRnRfS3BtdXFiU1hvSUdfMkUzTzFoUkRMMWVlX3d4WTIxUm5meUszZ1g0WDhuS2lGUkVVQ09JbVRVNmNaU1lKS0h5ckZEOHhUckx1dDRsLVI5cThaeGpNM0ZCSVdINjAzbngwMFlFbDRTRWRHN2FwODhIeWZ4WG5ocklMMXNVdWUzLWhTTTgxUEJNcTVQd1V6djA5cThlOWVn?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
