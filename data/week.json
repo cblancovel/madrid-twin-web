@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T06:58:37.284Z",
+ "generated": "2026-12-28T07:47:12.744Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
@@ -1126,6 +1126,13 @@
   "isofia": [
    {
     "kind": "noticia",
+    "title": "Sierra de Guadarrama: cinco accidentes en tres días. Guía seguridad invierno.",
+    "source": "carreras de montaña, por mayayo",
+    "date": "2026-12-27T16:07:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU19ZS0hIdEhTbTY0RmR0NTJNa1V3WUNtbjJialBISDBhZFRqdWNOU3c5eVJGZkVOclhCSmNjaFpmY1BZSkhrN0tWWHB3ZmFkcGlSQlFON05ocUFCaXBWRTQtaEMtWV9EczNaMGo4cjRIUXhucERtbXczdEdSZnAyQ3hnVWhwc0FGbTN5WmxB0gGOAUFVX3lxTE9TX1lLSEh0SFNtNjRGZHQ1Mk1rVXdZQ21uMmJqUEhIMGFkVGp1Y05Tdzl5UkZmRU5yWEJKY2NoWmZjUFlKSGs3S1ZYcHdmYWRwaVJCUU43TmhxQUJpcFZFNC1oQy1ZX0RzM1owajhyNEhReG5wRG1tdzN0R1JmcDJDeGdVaHBzQUZtM3labEE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Sierra de Guadarrama: cuatro accidentes en dos días. Guía seguridad invierno.",
     "source": "carreras de montaña, por mayayo",
     "date": "2026-12-27T16:07:11.000Z",
@@ -1743,6 +1750,13 @@
   "takeda": [],
   "rovi": [
    {
+    "kind": "innovacion",
+    "title": "La Agencia del Medicamento aprueba el superanalgésico 'Placēbum 31©', descubierto y fabricado en Granada a partir del piorno",
+    "source": "El Independiente de Granada",
+    "date": "2026-12-27T17:28:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeUdRZ1FISDFwS0VvaG5mUE93bzgxQjEwblM1NmhjM01nX1dWZWM2LW5IZkVNbVF1WG5uaDFlbEd5X2FCSXF1ajNVbG1CMmFKWVNwLXJrRHNyUGJUekI2SkZJQ1MxNHYwUVluUVgxeUpmbWVKN0hjVnk5NW1wWVJkdVQtcnJGeG5mak5Eemx3UnI0QlJiYlhQVE5nekluVHlhamlSQlVCRmF2ejVBYnpfUVRVeGJOMjBrZlh3bFN2WEppdFdkWUtSaWtWNWNzbDNK?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "De Gestamp a Rovi: los herederos de grandes fortunas que toman las riendas del patrimonio familiar",
     "source": "Economía Digital",
@@ -2114,13 +2128,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El CNIC en la Semana de la Ciencia y la Innovación de Madrid 2026",
-    "source": "https://www.cnic.es/",
-    "date": "2026-10-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2MUZlcTVCR2lBX3dmX3FnM2UzUzVpR3JxNGNDQTVXaXJnV3FNSXlDSHppdkgtbHZza1BvQmx0YTJIUEx3WU1wbGtERXBNRzAwWEZOTUZjR0JnYnNZRnZiQ2dvcW5SZUJVQU9hRlllbWxZMldDRlV2WEU1THZENnc?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "El CNIC participa en CHAIN para acelerar el uso de una inteligencia artificial fiable en la atención cardiovascular",
     "source": "https://www.cnic.es/",
     "date": "2026-10-13T07:00:00.000Z",
@@ -2150,7 +2157,7 @@
    {
     "kind": "innovacion",
     "title": "La SEC visita el CNIC para reforzar su colaboración estratégica en investigación, formación e innovación cardiovascular",
-    "source": "https://www.cnic.es/",
+    "source": "cnic.es",
     "date": "2026-06-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl5VHBHU1huNHVZX2tSeTVNYzQxLWd4SzRJdHA2dS1WaXZSRDBpVkFlcVhHTmRueldpS0owS1p3VUtYRHRvbmZ3c1dGLXplRlBIODBpaWtlRWxuS3BMc1pfSWMyVy1SU3o1elpVcmZSQUpuMGVYNlgycHk4UUpOVVRLUTJmVm1tUlZ3SnR6Q3V4ZVJIRTVqbXVWakZiNUpqUE95UFUtbUdodENPM2NXNWd0QXVBZw?oc=5"
    },
@@ -2160,6 +2167,13 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC en la Semana de la Ciencia y la Innovación de Madrid 2026",
+    "source": "https://www.cnic.es/",
+    "date": "1970-01-01T00:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2MUZlcTVCR2lBX3dmX3FnM2UzUzVpR3JxNGNDQTVXaXJnV3FNSXlDSHppdkgtbHZza1BvQmx0YTJIUEx3WU1wbGtERXBNRzAwWEZOTUZjR0JnYnNZRnZiQ2dvcW5SZUJVQU9hRlllbWxZMldDRlV2WEU1THZENnc?oc=5"
    }
   ],
   "csic": [
@@ -3488,7 +3502,7 @@
     "kind": "noticia",
     "title": "El ‘mercado de la esperanza’ en reproducción asistida: falsas expectativas y técnicas sin evidencia con la promesa de un bebé",
     "source": "EL PAÍS",
-    "date": "2026-12-28T04:45:00.000Z",
+    "date": "2026-12-28T06:26:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSWNrQldMenlKQ3lVLUNZbUxCall5bXJrem5nbVR4T0ZmYkU2TDVCVkZiNHNSUUxSdFdSMWZpa2Frb05SbktEMUN5dmM0U3hXa3ZmNGlzNm82ZlBhckFnYU9SbDE2QzV4SWg2enlrWjd6bXhPeVpUWndNaTJxdGtiTFVSd3h0b0NwV29UNTU2eFJKeFU4UmQyekpGUDVCTDNTWGlkU2NzYk9UQXF0OGpGeGsyWVRDZEhxRmFweTJyZUR0VnBsMmE1OFh5VUgxZXlNY3NZOVppaThiUGhHTHFDYVpiV0ZsV3hjbjN5MUUyVS04aUtPXzl2R2lsUmlKZTJ6elZBX0NB0gGaAkFVX3lxTE1sbjZyMGJEbHltLTJmZ1hQMjZiaml3bTBDbUdNVXRzdEVSZXpEWExKNlFhemlaS25QQ0d3V242ZjZ1WG5ZSFhPdFNGWmd5ZFpiUTNJdy1zRGFabDVaVlFPUUg0b2ViMmFLSV9zN2oxeGdWa2FrOV9OVmJOclRmTGZudzF6QkJWN1g2N2RPblBNV2ZUYkExbjl0UHNJX25SdlZYSEZkR0RuQUxpak5zcE1Mc09XaXpNcnY0aVdOVWNVVmVrXzI3TGswdlh0dF9vZkZ4UXVzNU1qYmJkQTZ3Y0pnTnR0WkZJbXh6aF9Ca2lUcVR1aldvbXl0NXM5aGZnN2FwcjdtN0E2TWo2cjFjTEFxZnlpLVBRSnhpdw?oc=5"
    },
    {
@@ -3714,6 +3728,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "salud, últimas noticias - ABC - Página 1031",
+    "source": "ABC",
+    "date": "2026-12-28T05:47:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BN1c0V2NMSlIzUWJLZk80djB5azdyeDFvalpJXzlRY2pnem9tVlA5bXVvUEhFWno3cTQ1dm4tUWRMcDFhSlhjckh2NTVvOTNvajFfRUR3WWhoV2dZRnpv?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 1030",
     "source": "ABC",
     "date": "2026-12-28T05:07:48.000Z",
@@ -3816,13 +3837,6 @@
     "source": "ABC",
     "date": "2026-12-26T08:32:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qY09CMlA2Mi1yYk9tajQ3WWw2clhMeTAxNS1sVldiRzNvMHQxZjhvOHJJYjNQQWFYVDJLT1d1YkwzZFFLVkZFZUNWQXBsaFF0NHdFdU1yc0k0ZFkzcFpz?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 1008",
-    "source": "ABC",
-    "date": "2026-12-26T06:06:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16QWRSanF0Qm1icmM0M3dlOVdSdEphU3FaSmd0MFAtQTNEUlh6U2Z5Z1dfZFlzNmp1enpnbkFna2VsN1kyOXlkcmNJSENqalgwVExtTExqS1dDbF9Bb3Bv?oc=5"
    }
   ],
   "rtve": [
@@ -3919,6 +3933,13 @@
    }
   ],
   "efe": [
+   {
+    "kind": "noticia",
+    "title": "Cómo los atracones de series nocturnos empeoran tu sueño",
+    "source": "EFE Salud",
+    "date": "2026-12-28T07:15:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EQW9RcmJqTzBnTTVPYThHLUJkNnFGSkk4NXBoSnNKY2NRYURaZDNsRDFmZk9TY092Y1BPcHByZUFwN1VjNWNoVWZIQ01aNmQwcWFPc1NIMEhWZVcwYnkzMGoycw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
