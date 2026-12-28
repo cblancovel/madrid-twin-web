@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T04:32:02.156Z",
+ "generated": "2026-12-28T05:20:46.012Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
@@ -3485,6 +3485,13 @@
   ],
   "elpais": [
    {
+    "kind": "innovacion",
+    "title": "¿Por qué EE UU aprueba muchos más psicofármacos que Europa?",
+    "source": "EL PAÍS",
+    "date": "2026-12-28T04:30:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkhzdlZTelpoQTExai1ndEZ0b2d4V0dWMTh4c2pVZjY4REl1Z29zUkZqcC1oanBIUjZPa0VWX1V5M1EyNG1XeUVmRXFHVDlyUHZSaERncXY1YXRMLU9hWlFIOWM0RGJ4d2xFUGo1M19QWnVSM2tpVUNRNjBYOFdDdHBJZHFOaTZsX2JROWZKdmVyVzYzTUo0V25oZGJJODFTcC05LXlLR1pUTDNXRGpR0gHDAUFVX3lxTE9QUWoxRlpSaU5wVTNQUHJGczdxekRnR0xxcUtEVkdSLWJkVUlHY09ON1I0Nm1COHFrQU51MHF6dDVrc1BxdnNTUzJaTF92YmpjSlFaNl94RjREemg1S3FmbFRZaFhjN1pNbmZyZmI0TDZUaktRNHlOVGZyLVA5aERfM1ZDTU1KYnNGTmxVSDM1SjZhQmx4Wi1tTEJOSFhndE0wSDdRcXVLTzJSS3pWWTVncmZYeUtuNDdZRmVZenlQdHhzOA?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El ‘mercado de la esperanza’ en reproducción asistida: falsas expectativas y técnicas sin evidencia con la promesa de un bebé",
     "source": "EL PAÍS",
@@ -3588,13 +3595,6 @@
     "source": "Cinco Días",
     "date": "2026-12-23T04:30:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWtndkNVS2dhRHZnQ2JIMld3Y3pWWkVXaVhrcDJCREtxU21FZ25MQVhKNE5xNEF3OXluX3JCRUtLcXlyOGJEem9RRVZqUm9QbUVOVFRZSmtmRTRHc3hiVmRWNzFWVnRQR1Z6djdpQjFfVlVXMDdMVkdzcU1JMGRZanY3UnZOTmRPdy1CM01UN1FTNzUtSjBTT3VybXlKaEZaaFJPSm9WZFppYXN1bW9OZDFyNUQ5T2UzT1ZzWjgzelppQ3ZNUW05ODRaVjhRYUZPVEltNUxBQWXSAewBQVVfeXFMT3VRdU5yVENSM3oxMlVqUVV4Qm9LZGN4LUZyLURFMTJEVVVvNmV1Z3FjTndLMVBGZ0dQUEdKOUJpV1FtTmg0MkJwLWg3OFZHTFlzTU4yRUt0SWRoR1MyY0M3MmZ5ZGRVLTdqR0ZmbUsxWnJmcXhObWlJc3BjNF9raWJmekJGWHIwUzlvUnd2TWtSMVNZa3FPUVJ6RTk4NjctSmgxNlhYRzNIaUtXMkVVeVlRTk9NUDQ0LXRkQ3BYMDVOZFNmTFBXbmNuNnZPUkFMNWF2QWNQMmJudlRIMC0wYzhSSHNDQlJ5UUljUFY?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Un paciente de cáncer de Lleida reclama 32.000 euros tras ser dado por incurable en la pública",
-    "source": "EL PAÍS",
-    "date": "2026-12-22T16:20:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNGNScmp3TkVZUlpmSENqSUZ5SEVkVHhCajhtUXFRRTJPOEVFY2F1emtBTGduQ0hnM1psNFJHVHhmakNyZ1NUMVBDcXJwRWhvYVFQX18xd3RJZnB3NnpKbEVfb2NDdnpYQ1RfNmlXWUFIaktvYkp0aHdFWXhOV0h1OXZMcG5zZnp3NlJwVWpwd1FQaDZDNEJMc0V6QzRqT3cwSTFYVHlyaXJXNVNQUUY4VUtLYnQ1am9qdmxIZGh0M3JkaXVwUzVyb2luWmxlODRiM2hrbWVGeklyaTR0VmfSAfIBQVVfeXFMUHdrMjVvWVRZTEt0UDB5RlR2OUtySC1fNWlVal84eUVyVzBYeUxsbWpGWWRkcjVYdGZaMUx2V2FybnhFNTUtVXpMYTd2ZzdKTzY3YkxuM0JJT3FMX0g5b0hxT3gtTm9IY0VLSkZ4Z0tzLThvU2FiR0dzWFU3T01ZbVgtWl9ZZ2drY2s0bmwzUUNoSXVHYlFTZjh0SHVKcVM1Ny1lMlczYzZPVjc4RUZvZEtYNERqOXUtTF9DeEEtTTY4NEFOTXNvZVVtTzlUZXdnWkt1cS0zTEg2LVZTQ1hvSjBPdXZXQVNhanZrTkVMUDllU2c?oc=5"
    }
   ],
   "elmundo": [
@@ -3714,6 +3714,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "salud, últimas noticias - ABC - Página 1029",
+    "source": "ABC",
+    "date": "2026-12-28T03:57:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JdmhZUTRRckJlN1ZtMUljZXRVbV9pSk9qd29KVXZpcUM2cTZoM19PbnBQSktPTHUwdmktdzJaUTRXamF0UlZXQUFzTEJYYzJEdFNYOG9IRGdDc0Nza1Nn?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 1025",
     "source": "ABC",
     "date": "2026-12-28T02:20:50.000Z",
@@ -3816,13 +3823,6 @@
     "source": "ABC",
     "date": "2026-12-26T05:37:17.000Z",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12R2NhbHBFcGp1U19RdVl2RXpLS1ZjNmNZSlpJenZYTTdPOC1zak42TTJVTWc1RkpaSU8yN0xocl80dU1vV2hfNEloSTNXV0RBMldReXl6SHJENklNWHU4?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 1004",
-    "source": "ABC",
-    "date": "2026-12-26T04:39:51.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUEtsXzlIN1ptbjNYNVZWTUF4bmREckJMSVFPbWtEdm9NTXNuNlowUVB1eS1wcVhHQVhiRk1aQXpuUU9ELWFEaG5Eb1V4eHhWLWJsTkVpNWl1dkxjR0x3?oc=5"
    }
   ],
   "rtve": [
