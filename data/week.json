@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:02:48.275Z",
+ "generated": "2026-12-28T20:51:47.759Z",
  "since": "2026-12-21",
  "until": "2026-12-28",
  "sedes": {
@@ -347,6 +347,13 @@
   ],
   "rycajal": [
    {
+    "kind": "noticia",
+    "title": "Papá Noel cambia el trineo por la moto para repartir ilusión en el Ramón y Cajal",
+    "source": "Telemadrid",
+    "date": "2026-12-28T19:07:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2dfWFlESG16eFRuU1lSMmZxYmdYdjNVWnViSkVfUjA4NDZKVHY4WVJuR0FiOFBOclQ0VzloMzB5cVNneHQzbW9oV1dHakdrMl83MTdha1lYejg3OXZyaDlock50S3R3UnQ1RF8zNlFUallFZVRpeGhPOXJqZFkzMHJFUUp0YzhuX3hBNFpR0gGTAUFVX3lxTFBuWkozN0YtSUlMOEhubU9kZVdBNy1kTTIydmlMOUJsYWY3a002ZFB6RnF5SVptYTJENUxsNUk0LUwycV9rVTNzbUdPUEdGWC1xWDJxcmdPS0Nyc1B3S2ZMdmlKOVpWUDFsZDlKNFJkMkQ2SlE0bGdtOEN2ajhncFZ0QXNkVGFRSUlhdFQxX25FOTVZNA?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did Not Achieve pCR (MK-2870-012)",
     "source": "ClinicalTrials.gov · NCT06393374 · recruiting",
@@ -450,13 +457,6 @@
     "source": "ClinicalTrials.gov · NCT06955221 · recruiting",
     "date": "2026-12-22",
     "url": "https://clinicaltrials.gov/study/NCT06955221"
-   },
-   {
-    "kind": "ensayo",
-    "title": "A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer",
-    "source": "ClinicalTrials.gov · NCT04486378 · terminated",
-    "date": "2026-12-22",
-    "url": "https://clinicaltrials.gov/study/NCT04486378"
    }
   ],
   "clinico": [
@@ -4524,10 +4524,10 @@
  "prensa": [
   {
    "kind": "noticia",
-   "title": "La brecha global en el envejecimiento saludable se amplía hasta los 35 años",
+   "title": "El Codem considera un \"peligroso precedente\" la decisión de Madrid de financiar el seguimiento de pacientes crónicos en oficinas de farmacia",
    "source": "iSanidad",
-   "date": "2026-12-28T17:25:32.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNW8xT190VnpQdDVKbWVxcXIzQmRSUHVvdV9XdkNrX0RzbFVVb1lWNkoxdnR0a1h6MVB0RTdWeGkyYWZVLXdmbXNXYWNndjRxdDl6aUtJVGJUSEtMY1d0bTZ4bTZCLVd2Z0tyRTBwMmt0cEpZTXBaTHhkZ3JPMlI5c3ZNMTFOZG9sNndjeENZcmYwZw?oc=5",
+   "date": "2026-12-28T18:31:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUERtQlNweUZaa2FnUTBBb0l1Vk04a3pONTRsR0FXaFFYM2JEYnU1YXhOcm52bUxFR2Q3bklWcFZKMmVaNkRZY2o5R2gwSnc2X3poSGZWMHlQNmJtYlVQc1U4dW1ETGJCcV9IRnN2aHlwMnJiQmlmelhBM1BWV3AyeFRnSm5XOXdPd2J1U3ZBOEoxVmtIekxTckJsX0pMUlMwY1RvOFBERmprQnNoZE9oV1RwYjNhM0xkbkpJNmFuT0NGa1FPMGNkd3hlcjdrRnY0YkFpUnNyLVhPWU5xR0ZOSEY4eVlyUEQ3OEdwYWYwd284dHZCZ01UMC1obw?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -4536,14 +4536,6 @@
    "source": "iSanidad",
    "date": "2026-12-28T17:24:47.000Z",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON2VOOXdxM1UxVVF0YzhvcTItTVVPX1lQMnBfVlJGZ3FaaVZPUHA4MFI1SVZVcDdkMEc5SDI5TENZSzJrcmhpTEN0LTR4Y3YwaEJOUzQ1LUVMYkY0aVd2OHN4bTNkbWo4Z3dETTJiZTBMa2pvQjFQaDZ0ZnBIVndUZnF2ZE9FdWJwaThKTGhHNGpsdjZ1b3JvZ09GMmZZV09IS0pISS0yWWdtaXFqTXRmZlYyVDF4b3dPS1ZDTjkzWUluU2V1STFiZkM0UDlKUFE1Vk5EZVgtcjJINk13UHhrdEVB?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Las infecciones respiratorias repuntan en España con un aumento de la incidencia de gripe y VRS",
-   "source": "iSanidad",
-   "date": "2026-12-28T17:20:12.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXpHSVI5Qzlra3M4R05yR0JZRGxqTkVIVE9nN3JoQ0JNd1RqUmd2THpKblgzYl9DYmJIOUp0N3NXR1BkWDhkRzRtUmYwdm1pdkNCZE16VWw2dXViQURrT19vd0R0LU15NXJYS3B3RWNuRENickt4ZG1WZGRpdDRrdndodkwwbU1RcVFzbC1mYkVXOWpGNG9rdWMyYmF0dkJ4QTVvUkdXSGJRRnNxYTAzQmdzRmxZVmllZXBhdVBNNW5kZw?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -4572,6 +4564,22 @@
   },
   {
    "kind": "noticia",
+   "title": "Trump sitúa la sanidad entre las prioridades de los próximos dos años tras atacar Cuba y confía en alcanzar acuerdos",
+   "source": "Gaceta Médica",
+   "date": "2026-12-28T16:23:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzBrNUVoWExSS3B4VUZ6TnJjbVV4bWZJeXBiVDdCX3JNTWJSRlBMVThiSEtWR2ktelNGU2dDVlJrbmtoTmozRl9fa0FXeFlUMFR4cDVzN2JMdl9rSGpGNnpHaVctelJRYzNtWDRGTWVRblRsVWh4WUxDNGt6aFJkUkt0eFAyQVJDVXdnYXRYSQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Otra prueba de biomarcadores de alzhéimer aprobada por la FDA para confirmar el diagnóstico",
+   "source": "Redacción Médica",
+   "date": "2026-12-28T16:01:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWHpDY1cxYjFiSzFnNjFpNzhHZ1R5ZTd6MzJ4YWNjcGhNdFlZZnVHbTN6d0kwMTNpUDNvcWNzX0pWTlhDLWhVaERId0pGT0lUS2JSdTFUSDUxTFlYenMtOWJEV1pldXpwU093aVBGcVZvU1hMZjlaamxIdHREY184VXVkWUlDak5obzU1LUdZQWQ5d0o3cXFGT1Q4cFFfWDY1NHBCNFlOTFpKZm9xbTZXRXkwMzFyQk9jd2NocEpZamZxaFVWTEc1SFZPNTZiXzQ2OG0yWlpKR0ZIVi1XZWNldVozemNCekNMVlHSAe8BQVVfeXFMTzUtZWx2NmdWaEpOaGhycDFGLTlydWhabmVUWGNRNG9rUG1HMnp4a1U4TjhlLWhWZXNsNGtIc3dybno0bWp4aDdiUF90SGpUT3hjb0ZWRi1Hb0E3SUdoVzJsXy1pWjc4UDFuWFl4ZW5mLXhCSjJGQ3dCT1RvUjZmRExNQlVJdFFNQ01wQmlGS0JvSFExaHUyRE5lSHlGbHdlWEQ2VnBYblNmU3VocG12VFdJdEtFTVhScnlXTmlGdnpHdjQyVzB2TnhxQmNhUE54dWJPWnQ5TDVFOWc4YVNlZkxZN2JGV3JuT2JDTHFFSVk?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "SATSE denuncia ante la Inspección de Trabajo la saturación de las Urgencias en Madrid",
    "source": "Gaceta Médica",
    "date": "2026-12-28T15:24:26.000Z",
@@ -4585,6 +4593,22 @@
    "date": "2026-12-28T14:42:13.000Z",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmRSdVlzek5QUEp0XzZXT2RyOTVSX19jNVBsUnhRTDlWUWpvOGZYTE9fUkxyWF9vM095aFhUZE5ZVU9ZZExuTVBYMlNDNU1VdHhvX1Z6dnFmVjJIWXBTV1dsc1pzSmc0bUVSZFpxZkpCYTI0RXZRckp1Q2xpWDNLSHI2aXBHbGhob041c1NPWEJ1MEJwVmNrSzZhYjBUekdTb2xHSEV1VQ?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "“Como médicos cubanos estamos a la expectativa, con una tensa calma viendo cómo va a derivar esta intervención militar de Estados Unidos”",
+   "source": "iSanidad",
+   "date": "2026-12-28T14:14:15.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSm5wSDVBOG1zSGJKaFBJa2wyQnY3WFk1M2k1aHZiN3RMdlh5Y0luRlRHcl9kcTN0NVY5WVYyekdwMW14Wm92NlRBRTlRQ2FYRWlndUtpd1BRLWo1dzc1RDZobzNucUxKTDE3aEJ5amRueTJUMWg3ZFZxZnhxcXVqZzhUWkpleWFnUmlLZjM5NnBNbGxodEJURm9fTS1UcDJrZld6anIxNWVBN2toOW1NNHB6RjYtYzZKWGxGb2ZCSTFPd1J2THE5YjE5d2NtbzIxRTZ4aGxRX0lUMkdoYkRhbFNtenJGQQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Madrid bate su récord y sitúa seis de los 10 mejores hospitales de España en el ranking IEH 2026",
+   "source": "Redacción Médica",
+   "date": "2026-12-28T13:39:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOazYteDhST1VuVFJfa2hpU1lXenVmYUIyNjUxS0lHdkJGaG9uX19lZndnUnlESnpDclRfbkxHamdQZndQbXV0bHJTR0hMMTNTUzlhQXZSVjk5eFNjR3M3YzNqX2c1SldYekZrSHp1YWF0V3g3eDNzdlM5THlZcGFnaGoybk5IdEN6NHJ3akcyOUFhZ1p3S2ZLRHR4am5pT195RHBuZDJMUXVKN1dxSExRdlgxa3MycXhnSEMtVXZSYkhhQks3dkl3WE9MZmlGRnp1RWMxNGw1YWppWV9Ga0FibFdTb0szTUlDWHdLatIB8gFBVV95cUxNa1VkNnFpWjZPcE1fT09OV0tPc0JjaUR0WlZvRGh4RjZpVHZnQkJ2cWZ2cGlPeUxZMmFzbnFLMWFIUV9vTWNPakhUVkNxdTRCckZWaVBJWEg5NEFtZE5MVm1TZDVVdEZNYkhibDJUNGN4ekRzMF9JS05Xa3dGNTRkakJaRmpwZjBkaTctaFBTWGFpT2phZThPRXZCdm41MVNYdm9XbS1PUEk4ZThIR1ppYU1fNm1McjFLSzNDNXRIMjdfSFhMcVhQdXRkcDhucGRJLTF0aG5UeERVcWM0cnhCSFJyWnRMdjh4RFY5LVFwN244dw?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
@@ -4651,14 +4675,6 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "noticia",
-   "title": "Castilla-La Mancha amplía el cribado neonatal para detectar hasta 37 enfermedades congénitas",
-   "source": "Redacción Médica",
-   "date": "2026-12-28T10:19:03.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQV1ZIX1gzV2hmS3hxM2FDMHJ1bWVWSDdyX1F4TENLYWh1VmotTXliX3NmQWFPT2FiN0IxUzFsSEFDZ3puUlNob2t2TUY4bjZqeWx5c25RWGtHX0JDbmVuQmd6bEVsdjJlby1lc2hhbU9ZbW5lV3NZZnllX2xnemh1Q0JQaVRDS1drVG85QnloMWwwMlh5VlJTZnhBRDNvaF9sdl9iQS15bUowQ1VuU2NobVI3V2l3WHlSbnpPUjFqUkdGWEVadTJXeXNCbDJMc09sd1NqVy1sVDdBTm1RcVNOT29BaVpNT3pWZHBWWmxnSXc2eEk0OGRxYTd5MTZ5Tmxl0gGGAkFVX3lxTFB1UmVPeGZuX1BPR09QdlBtOHlKQ0ZCRTRRM1ZXelJxUVFmOHFtU3RTcUFQUUNibVAxSFp0SUt0ZDR1N0l0Z1lYcnJpTDVSZjN4TEJUTnIwbEJ2TXJVT3Z5MldtU09iNHc4MkxmYVV0WTVZQk1kczlNSDZZb2xrVVl2S2F2ZUVQcWFUaEhaSGFXQWpMdjVid0dNaE5PNmtsOUZsMGt2WjVwX2QtejBjeHpkOVFQRDd6UUlUVjRKM2F0ZmJWdWVpc0thUC1YNzRqSHAxTFFvWTZwZVJoQmg0NV9Ja25IZVhRcEJDeThzVEwyWFFaLXFqR2F4T0E4OTQxekxXeUJVblE?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "El centro de protonterapia de Galicia prepara su estreno: recibirá a los primeros pacientes en 2027",
    "source": "ConSalud",
@@ -4673,14 +4689,6 @@
    "date": "2026-12-28T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlI3OG55Ql9WbjdrWGNmS3ZkZWV5U2I0cHFVNmFZUlRfTGMzX2xyTnE5WnE0ZllMT2pabXpLSWJXLTREb01yX19vWDU5Z2tBVUZ6dmx4VkpjUmFCS0xTc215ak1hZHNLaVpEakVveXU1bkZUNmtZTjQ5UWNaZnhyV1ZFb1JrSHhBSTljZnlSTGZyR090TVkzRFlUdVEzZ2lHS2RMOFF4bzhJdFl4aEE?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Medicina de Familia pone en valor el reconocimiento de la especialidad en las grandes academias nacionales",
-   "source": "Redacción Médica",
-   "date": "2026-12-28T09:55:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMldQTkFkSGU1TEltbU5DaHdWRzl0azdlVDJocE13V0Myc1Q0dHFESmdHU1hacEVVOWV6VTBQZ0ZOakJUazJfWUxySE1HQ1VZdkZyM3N4a2d2QUZKa1dFMzVNT3dFVi1CbkZUNk8tOUNuOWF1ak9tTlFYdlhXWFJYYlkwTnJBOEc2b0tHaEEzdnZSNEt6QmFaOWJoZE9yUEZRSTR2TkJWVjRCX3ZpVjFfem9ITkJZX0ZjeFdkTEpvVDl1SHRVVkxTd0VEOTNLOUQ0RU5EbzNWb2NtWnZpODNTSzRRQ1hGeFppbkYzSTU2ZUlValJIOFJqRzJ1elExNFNvRFlfaU1XMDRvSEJwWjNjWEZ4SVRxVU9qWFFKYdIBogJBVV95cUxOaDlEbmU5Vks5MHJiQkhXcGVUeXliMFkwQzV1SmRmaTFEMlIzcjVfd21RbWNCY3lCdWxrUkJLOE5TQldjUENkVU9NY0gtX1ByVnFxMDVuaC1xUlFablpEUW02T0piaXhqUUZTelZmWkhDMFptMFdVTDRCdFZnOExIZ2tkVWJYTUdraFlzR1dGY0lKaU8ySkhjV3M0TjAyWUFTUVNZZGdFMFFQYnBhQmNnLTE1MVRZRnZZSHBxYWZ2bXZuWXYwdXVtMUxTaEQxVWd4WTBaZk1YSW55Rk1DZmZ1aXBNaC1iRThCLXgtVmJHWTlvOEM4WjVzZThLa3JWNVo2VnJOc3RRMlAzSVdKRWlPeWF5RXlXV2h2dWxXb2pHQnJZZw?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -4753,14 +4761,6 @@
    "date": "2026-12-27T10:28:32.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejY0YUFpaTFwMVNncTVreHNhcXdGZ1JkZDViRURDNXFndldickY3a3NZV09famU1eUhkMEF2b3ZZd21ITHdJUk5QX3Nsb1N4WndsQnVGYlhEVmU3ODROa3JlNmpteVFxaVFrSTFIcVJBZ3d5X01MRU5FekZHWndtUUVwVW1ySjVvaHdscGgxT2FfWHdiM09fRjF1T1E4bG9YOVp0Zmt4MVQ3ZUhtMUEyNWdUZ0pJOVZzZFFXY1lDUHMydw?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El médico que se fue a Alemania para no repetir el MIR y ahora vuelve a España: \"Los nativos van a los puestos más solicitados\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-27T04:00:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSXNnSXlPRldHZ2hPZXpNSGY2X0VJQ0NDdUpVNFR6ZEQtU1QxYWJaaXNSNjVLcm5WalhXazhGRDd4aE1uYjlfbG1WVkRwekd4cjZFZ0FQQXNENkJNalk2NkpTaXZELWhhRWdRVnhkQjI0eGJpYXdrdFluNXhtZVVGUnl1d05BNHBtaG80ZTl4Zlh6YmZOekJyUXA3VjBWamlNS2NwMGJxd29nYkxrb0RvYmtYMEJ5dHVjNVJsNjhkN3FQSWJxZEZhakduQ0hOQzVmdlhJNHNjRmNuMHJwQVhaQUV2UjRPM19jZUVNY1Awd1NSRWdaV19leWJCdDhQczdpTk05bF91bGlmZDQwMGExdDZ5a9IBmAJBVV95cUxPYzBPLUlFdElvQWc0U3VUMEdaaGtVLW1CMG1WR2NsZXFkUDRmXy1CWTUyTnNQRkNzalUwY2FhbzdKMEEzMVBibGlxOEdQUDdrRkE0R3RZOUtaZVRrYVc1M1NuSVY5QWNMNlNoREJkbFNITnFTbUJleTRRNG9Od1lqZ25BUXlkdzBRN3YxV2h2SmRCR1poa3VtUjBWLThLNjczc2hyODlEeW9fNjMzWGlpZWx2bVpxMzVKRGdHa01iS3EtbTdUU2NUZjJsSVI4dl80OFBNQVFqOWtrbjVqVmg0WHNZRGtweGJ0a1pHN2hiS2xRMnYwWjUxSXJXVG10NTM4SWxJVlRtejFGSm5NTVA0cGxkUnZBZDdU?oc=5",
-   "outlet": "Redacción Médica"
   }
  ]
 }
