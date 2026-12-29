@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:27:25.841Z",
+ "generated": "2026-12-29T07:39:17.822Z",
  "since": "2026-12-22",
  "until": "2026-12-29",
  "sedes": {
@@ -2220,6 +2220,20 @@
     "source": "Novaciencia",
     "date": "2026-12-22T15:12:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVm0zbFBkT2ZMNy1DNGNzTmp4V3R1X0cwa2cwdVRDd3VPMXVpRVVnNGUySWRxTkx0VEhOcGx4RVMta1RmOGRFWlpCcDBwWXExQzdYRHJjZS03U295VFN3THRXcmc1OXNyNFExSlhheWV2cmkyQzVqTDRLMldDNk5ILU9BNjRFTEE1ekpDRTNWSlRlTTZFcEVZanFDVlM5bFppUVdOR3dpRTc3dC16NEx4cEdkRkQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Una herencia de 400.000 euros permitirá al CSIC investigar nuevas vías contra el cáncer",
+    "source": "Telemadrid",
+    "date": "2026-12-02T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2tpTXBEUGJDbEZ5cFl4QWNxcU9XUXdIeld1WHNXUmZ4SkdLS0RKcTVWaTZuZE5BRTd0OERRdk9DY3RWSnhNTGVxZWxvbkNxYXlUSWI3QnpSQXF1TkFfOWpfa1ZTWERlTWFUQmdrRmpybFJVOS01emh3UlBlUk55YkIyMmtaX0lhOHkzWnhZYnNKWlBBbHfSAZsBQVVfeXFMTzM0dGdtZkxuMExuM2EyS1RaY016by1RWUxxZ1h1aldHZUhIRHJfTE1ZV2syR3VwTS10VFVIUlBwWEFoMzRXajdEaXdremlmUDk3YkplOUIwUDMzdVF4d3ZXTXBCekZLVU55cnBxRHNiU2RFbm1VOXNIcHlhTTZYSmtRR0JxT2o0QzJmZ2pSRmFxdGRnRmJCWjFDWVE?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
+    "source": "Infosalus",
+    "date": "2026-12-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeUJiemxXU3B1VFJSUHd3dmpPTi1FR0lWSmRhSkw1WXRDRTNTbU9abjUwX3duRXZpeXdlcFJERzdWTnVjbTlhdHc1a1NJVndobGhEWmk0WGNBMC16N01xU2VRTmZEMmZ4RkFHdlRSTDRxU3NwUVMxQ2VLbll3RHRTSzBuaUY1cWptaGNzTUdxdjloTlM2V3BGcThrRDFBbVY2QU04emF6cHdkaDFJX1JEUFVGbElRUUVRdEI0a3pLbGNaaFJYRzRFakFZMVhOaE5NMzd4ci1sLVBIRGVWeFdNTThLc2Qtak1wcWhkMjRMLXVuSVE?oc=5"
    }
   ],
   "sanidad": [
@@ -3510,6 +3524,13 @@
   ],
   "elmundo": [
    {
+    "kind": "noticia",
+    "title": "La sanidad encara las 35 horas en la provincia con 192 profesionales más",
+    "source": "castellonaldia.elmundo.es",
+    "date": "2026-12-29T06:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1dEb0NPSHAtSHFETzhraENaakVHQndFNFZWZnJ1SUZoWTYxcGFabjFIdnItX0gzWUpib05qeE5jNTViQUZXWG85V1NfenhSQVQzOC1DY1NWcVFiS2lOd0NocUVjOHVXb09BeTFJX2NQM0NBa1czUWk4alN3REE5clM3QWNUVjgxejBuY1QzOXFscHRFenE4WmVvWFZCUkdQZ1MydEVoeXppQUUwbmNGUkFQTXc3ODJSTnlWTWpUTnRqb2c?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La tecnología revoluciona el cuidado de la salud: una medicina más personalizada, preventiva y conectada con el paciente",
     "source": "El Mundo",
@@ -3613,13 +3634,6 @@
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-24T07:19:58.000Z",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMllvZzJFWk5scUtsVEE5MWlEX2lIVFNuUXZtX1Y3VVNEdFB3RmpSMHZtcUtubWxDaElEeVI1b3pYWmgxcHU2bDhqczhUUFNHMHdqVHN6dm5XUWdoaGotMEdlOWZ4Qm0xRTludC1tckptX0gzRzgzVDA4aXNIaDdaRnlhV1E2TzlCTGFjNA?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Sindicatos creen «insuficiente» el plan del Hospital Provincial de Castellón para aplicar las 35 horas",
-    "source": "castellonaldia.elmundo.es",
-    "date": "2026-12-24T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN0pkUllISTlRalR2QTZrMWZ0X1ZRVlZNclF5bnlIZFBGc1dwTjNiWFBiNkVYVDZEU1JtUGJlRDJFZ25mZmlXUF9vLWhHdzE0TkV4dzMxeFM5cFNiQjBqbjVPUEluekJ0U0Y3d0c5QnNBVHpNSWpEb2N0b2tKMk1Tc1p2S08zZTVOLVA4cTAtSm1aV3hWZnUwdkkzMi0tVVFGakstMHRWOGU1SU1tRGUwNFZpNkl1R1JNWDY5d1BVRWRnS3MydmNJb2dtUERic2NPdENXcC1UU0EtVkVTODZkd1BTaXB0QkRm?oc=5"
    }
   ],
   "abc": [
