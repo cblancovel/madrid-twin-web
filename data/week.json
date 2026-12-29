@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T19:49:28.228Z",
+ "generated": "2026-12-29T20:38:48.908Z",
  "since": "2026-12-22",
  "until": "2026-12-29",
  "sedes": {
@@ -461,6 +461,13 @@
   ],
   "clinico": [
    {
+    "kind": "innovacion",
+    "title": "El Bilbao Basket aprueba un presupuesto de 4,8 millones de euros para el curso 2026-27",
+    "source": "Infobae",
+    "date": "2026-12-29T19:01:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRWlUMkFnZTlDdTNnWEZYb1RSTHlEbEVFcVJpd2JPSmRMbDBjalM1bDVNZ0JWZnNfcmc2UEVucWd5WHhnTmI4NExaZHhsM1VVR2R0d25Pc2NDR1RTcGFUSUR6TmFrNGFSTEkxQk84OGJHSUFXb29QNVZESDJONDdlQ1hDZmdYU2tYS3RVNEh0ZmQtZHNZV2VJMUhQQUVmOVh5X2VnU3VBTjBLLUQ3Ni1EZlFMVllyN00xMGU5cjNRc0xPRjlZQVJUZjRjTDVyUVRxRnRj0gHuAUFVX3lxTE5ob2hKR1ZISENTYTVMTzdYR0ZkOVh3dXhxczhIVUdNU2FxUGlMdVIyWlJWUEhYUGhVT0xrVmVKYVJQQTREMDJ6c3ZsV3Q2WERIeWFNeGtiTS1oTTFDLXMzOXo0dGRPNDBfRElUb2pnejA3X3l6aFRFVmlyX2NLazVqQUlVUjZJOGNab1F5emc5VUt4RkwxcFQzOVlWc1Q1YVZYOWdrNGRZdzBvOUFGeUZHWWZhb2JNSkhHbDl0VHNJc2gzem9vOERQeXV3dEUtZTdHQWhDWk5oQ2EzTDNQNWUzeGc0N1hzWVZkTllxelE?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Una administrativa del Hospital Clínico de Madrid lleva a juicio a los responsables de su Instituto Cardiovascular por acoso y colar a pacientes de centros privados",
     "source": "Infobae",
@@ -559,18 +566,11 @@
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ga2FwS3dBdF96Q1RoRTVPRjkwUE5BcHA4SEhsVGFncUZETFlLRFN4TXI0dFQwSWZiNEpCYUxDMl9KTmNFdUNHMFVIMDdjMzlTYjFyeUVMTFlUXzVPbXc?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "Julián García Feijóo mejor médico de Oftalmología en España",
-    "source": "El Mundo",
-    "date": "2026-12-23T09:38:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hVkNnVFdmM1Z0UnR2MGNVWGRTRWlZbHBKUjNuVm55aEJMOUpVUGNOOWJiYTBvTndlQUp4SGt3MkZBRk1tZTRtS0ljaFhvRlNfOGZKZHFjYm5rcXFFQmNyd0pOcHVqSlNjUkhUbFQwMWV0M1ZPSjJGQlNB?oc=5"
-   },
-   {
     "kind": "innovacion",
-    "title": "El Málaga aprueba las cuentas de la pasada temporada con unas perdidas de 2 millones",
+    "title": "La Fiscalía Europea pide al Supremo un juez que supervise la investigación sobre Vox por presunto fraude",
     "source": "Infobae",
-    "date": "2026-12-22T15:31:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPckxJRkFudUlMU0tVX2l5VHdrdEQ2YU1sUnBIdVM1a0Zza1QtZ3dMRFBKaFlCdjFvdHd1NTBPYlJmTVdPcVE1ZDBHT0tTUTduVUdUZW5mYXBPRHpMMGgzVU4yYkRURXNqb1IwOFE4Yi1EbERtOGNpUXRmVV9wQTFWcnZtQzR4QTd3ZWVxcTUySnV6MjdKNUc1Z1VXckxkRVhjRVJHRjhzZnJoXzhldWxkZFJWbmp2cTNRanJ2dUtLS1RDbEU5czRVUlNYNk9QNmdrTHfSAewBQVVfeXFMTlNDT0RHdHRPMGtoTjdvVE1TMS1IQkx6M3pXMzk1ZV8zOVI2aDl3QUFNcVlQcmpqbEVoZjVGUW9fbzFWclJQQ2JOZVlNX1VDNWFWUTZVdGsxZzMwQjRMcXlkT3JoOEVCT09xUUJUM2ZuSVo3dnJWQkZEekVURDhQS2xlalg1Y212TElSNDVXY2lhWkFKcFVLTkZ6M3dmUWd0VjdoSmRaTDM4X3dJVy1XY2l3RmdGU3V3RFNJVXg3bl9VRzBXSkJtQzJhbkhqOER3N3JQbi11ZTRGVnk1UzEzdDRrRWk0MVRDU29pbW0?oc=5"
+    "date": "2026-12-23T10:16:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPODl5WFVPWmxyMzFzQmwtU1doSHdIRlU4WERaX29xM2x6N0JBTGlNUHE1cEdwTVI5SDFmclpyOFRXcEM0QlZNSjY2MHdlRERBWHdMUTkyRkJ5SG1CbGx2NW8tcnpJdWVRRzQ5U0pOeWVhcU8zYkJXancyWGFITDFKeURDOXNkZWxmU0VfSWhMejdXclY2dHUwaGowWWRwYVMxbEEtMU5IVUtwanRsT3U5VGVILW53WmpHWk5CZFppejYxTFZFeE03M1B0VkIwWUxQOWZLamNLRTFMdndoc2tWZFZZQTdwN3FsbFg5TtIBhwJBVV95cUxOUmlueHNFVS03NncxMElwRDl6MmN6M1lsNEs3UUVfUjJVT0hvOE50cGVDWkVsQkhDa2pLbnhrc3VFVDlRUVBxSkZxYlByUHFSVTlyXzF2OG1uV0hVLUhwQjd5TjhIN2RYd1Fyb1F2U09yR1VBYlhkb19ZUXVKX0w4R1dTdjMyRU9WcUU2bmg1cnJMN0VDamYtZ0c3TU5SbGczYnBiZzBJR040b2J3cTNYTnNUQ1ZrTTNublMyOElONk5ZN0hqcjdKZVRrSlRuSXlEMXNsUWs3X3M4LXFpT3VUMUVvQ2RWRUlteklNTERpRkhjRFFTUzJ2eXgtNXlzOEJBU1FJeDhkUQ?oc=5"
    }
   ],
   "fjd": [
@@ -1025,6 +1025,13 @@
    }
   ],
   "fuenla": [
+   {
+    "kind": "noticia",
+    "title": "La OMIC de Fuenlabrada atiende a 181 afectados por el cierre de las clínicas Vivanta",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-29T12:20:33.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVVSckRrLXN5bU4xZ3A3ekhIcDEzbHJZMDRFZmlVR3ZsWFREOVFQb01uNC1PV0ZSZXNoTEZpZXo0UU9CUHN5ZGdQY0stRmN6V3MyaXdOcjFGQUYyRkkxUFVBYUpQUGFORFJNbzU5Q2U5SUxORC1pdU5EMjFjMEpxazRYdlFyVjVmSjg1a0NDNlp0ZEx2aEtVT0w3NDl0NnZzTnNjTUh1SW5rM24xUVJaLUZRQ3ZJNTFLNzBKeXVfYm53dXl2Y1BTWVAzeEI1NzV0Mmlz?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "267 universitarios realizan actividades de voluntariado con el Banco del Tiempo",
@@ -3989,6 +3996,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "CICR entrega suministros médicos a hospitales y centros sanitarios de la ciudad yemení de Taiz",
+    "source": "ABC",
+    "date": "2026-12-29T19:48:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalU5cGR4LU5QdThfdnd2aWxMWU1MS0c5YlhISF9DU05KdkUwZklaZm9TNHhSdHNOc1ZpMTgzZmlZN0N5VTJtS1RJYXpSbDUtd1RvVmswNVJBTjFYVzJCN3F0bjBKZWJZSlhfMng0V3k0bnB2MTBwdXpvdW1yMkhNMS1kNjZjU096UkpuSUVkVXpROWdzMTkzMzVVV1FEbUlNVVF6bnNDU2tMMERrMjlSWXcxZGFsN1pNNUHSAb8BQVVfeXFMT0VZVFRpOHBaYlZ5NTRzcG1kWV9wUGlsTXpMSFZuTWUtMDJNSWF4QkVUbkZMc05rUmZHVVJvODFRM2ZPSXExbGJKLWtsa3c1TXF2dTk4amtzWFFoS04xVV9FdFZxSEdnTXRfa2VucnhHUy1pbzNvS2txYTNJRUowRERsWVZpVDdQNHlUSjZsQVJ4d2EzQWxuQXlzWUpOVHk0R1JoWUk2cHhWMkRXMzUxekI5UTJWWUhNSnFjMGl0YWM?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Aragón mejora las condiciones laborales de sus médicos: 10 euros más por guardia y progresión en la carrera profesional",
     "source": "ABC",
     "date": "2026-12-29T18:00:42.000Z",
@@ -4091,13 +4105,6 @@
     "source": "ABC",
     "date": "2026-12-28T13:28:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeEc1elFveVgzZkRNT09WSHJOWFRvUE92c2hIX3Z0NHphYWhoQk1tZ1VkdmlOM3hValpScEFRckxidFdpZjFyd2hKZU5Zd2tUSjBlZ0JXZHhpVFI1VUtNNXdobnpraVc3RXZZZ0JoUURUanBLMGM4alRmdUZPQmhnazRrbC10TnlKeDFqQlM0dzVhNjNsSkttWGZ4OU5KLXBmaEZtZ1Z0MHlQcnRDTVVRM09VdUl1eEtjSmfSAb8BQVVfeXFMT1RrUk1FTllwVWREN2tZUzF6ZTN1b2FNa1hKc0h5bmxhZ1loNWM0enhJYXlteDdkOUU4Zlc3MEdkSFR1aWZQMzdNYlNHMGQ3YzZQZElWbU1HVUNPbzlpOGlseXB6VVg1eW1qcW0tQWVvZFFiZzV3RXdWanp0TjRLbndBZFBZRGtHVmtKUGFCa3NuQTVLd3ctNm9qTUt2cktickJoQzJSTVU5cHk2dG9zN1dFLUtjX1dwUU41NnNZVlk?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 1037",
-    "source": "ABC",
-    "date": "2026-12-28T11:49:37.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hVHpXallqVWpsRzl1T1VGTkd3ZkE4Qy1qdWs0QWVTTmlJSEZJTndNRF95NXAwR2hHaTMxWDJxTVVJQzNNWV84WkJMNFZDTTZwVDlITTJENEhoTkYySlRj?oc=5"
    }
   ],
   "rtve": [
@@ -4376,6 +4383,22 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "El cálculo imposible sobre el coste de la lista de espera: \"Es necesario cruzar los registros\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-29T16:44:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc3NJa29fcGtCUjFVYjJNTGtFYk8yRnJpTWZCaHIwOTc2aWw3dDhpMFlkajZxbWxPN1JCZWJCWkxwVEJnQkw3dFJhRS1QSjJTMHdXR3RYWGx5c1NCSHJJcEdvR2pXZ1JJUmMxaGNPblJNUnZ1WjMydzJLMk1fUkZfNzhkeVJNdE42VVRkT1lYeDFDeFFBRldvaXY4bzI3SXplM2dmUzg1NWxGbWVUUkYwd0RBenY5MDNGTXNMZzdQRzFPWkxZMUp1VFBaYUxGYzdXb1dDSVhtZFR4NEhLek1OZlVVLU1wdzVOc09tNjV5SGxUeFI0VUZz0gH8AUFVX3lxTE1nODRkTVA0bmVJbnFvY2tJTHRPbzM3aWRkdnJwZVRBdUFGMUFBdFZHbDhNSWF0eF9faHZVNDF1S0phUUs5YUZOZ19NQWZLNVpHOVhSSnZPOUdhWXlNLUxHSnl1aTd3NnRfZlpWRUJlRHRoTTRIUFIwTFhHSjJCXzFDSzVIUVkxUEIxUEstYXhTRzFtRGVJYS1hZ29QWkZGSEtQTDRQaWdPdnZBVkpFbzhPeVFqQ1NrWkxkUF9fcy1oZ1k5bndYa1VocVFhaGlDU0pJZ1NWY29jbmZpTUoyUXJBTGtQT3liRmg4TlRveTFPNmlyZGMyeF81TWJ3Rw?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "El Salud aprueba sus dos grandes acuerdos laborales: más precio por guardia y IV grado de carrera profesional",
+   "source": "Redacción Médica",
+   "date": "2026-12-29T16:39:59.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbWlLRW5YMWJnbHdvU3FjdTJXUzRhdU5YNVVQekZGbE9tWUk0Y0Z4SUZSSzFXeWFNQW5ETTRJMVVZSU4xSnZhSkZNQ3doaFhEMEVHeG1XVFhYMWJKdVlfV1ltMmVEb05xVHNfNjFlZFo3MjFzTnZRX0x5ZEhRcHhhcmRGdXZ5NXBUckI4U0VRbjFjb2lUN3VfZjcwTnQtTG1KOWhFNW1UM2JxMXRqUGM3VEpxV3hFNmZ0Vjd3MTRNNGdjalF6YmlfSUVsaWJlMHJKM0Rpc0FDNHdiclpDSXU5MmI3dGt6SldPVHFNZWZkSzhaMmxSaVNETU9uQzFVem1FWGfSAYcCQVVfeXFMT2xFXzhXSHJRZ3d3NXVwSHU0czBXZmNRY1c0UlA4UmhXN2EzT3JsbHBfa01hb2dFMVdfQWJ0d2lyTlhRdWJ3azJSd1RuT01OM2NBemtzSkFNV3ZiSXR5QnZqQ0NuTy1lR2pVZ3BnZk93cllLeGRXZ1J3X2dzeENLLWNnNzJJcHRBMS13TGFDNXI2bU5ZbjZxS2NycUx5bmVmNHFEbDBEZ09NbUk0b01NOUJGXy03amZLNmU2S0ZEcmhVTTRILU02NUh4ek04Wmdtd0dnS01CUjRWWi1MbUdtV2JXci1vdGxsMS12dGI2eU1mQkdHUjdmOUZBQ1k3RkZxZmFPZktVclU?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Cuenta atrás para el relevo en el Ministerio de Sanidad: Feijóo fija la investidura a mediados de enero",
    "source": "Redacción Médica",
    "date": "2026-12-29T15:33:21.000Z",
@@ -4431,27 +4454,19 @@
    "outlet": "Redacción Médica"
   },
   {
+   "kind": "innovacion",
+   "title": "La Xunta de Galicia amplía hasta el 24 de enero la campaña de vacunación frente a la gripe y a la COVID-19",
+   "source": "Gaceta Médica",
+   "date": "2026-12-29T11:33:29.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXFzdkFDVElGdzFyaU5SMTZ0cU4ySkNCdE1wZ3JyZ1VLZjRnMnRkTHJIMTk2RG0tUVc4X0dDZnZuMFBadW95UGZqZ2NCNWg4MmJhNjhsOVp5TUhRQjA1N3ZvYXZtRjRkZDhYb05DeGtOSUd6N3FLVmZfRGpvbU1tOUhicEVIYU9Ia1lGQXlyVQ?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
    "kind": "noticia",
    "title": "Eva Martínez Ochoa, nueva gerente del Servicio Riojano de Salud",
    "source": "Redacción Médica",
    "date": "2026-12-29T11:08:59.000Z",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ2l6OU9NVnBHTXdwMjlwc1NERmlCNDJMWjU2d2RJUUJ3VzQ1eVVrM1haTmszbi00YzRTbDZyUWItMTRlWWNuSWZlRGJGUGRQUEVEOG9RNkZDTW90Rk1Pd0hvN2lwUDJwc2RMb0JYRExMOVA5Q041bk9SdnZuZGpKTF9Pc0JEZ2VPTy01Q2VWeUJyVWxaeU96ZHZKR3FzZWl3ZXJxLVY1dkI0WmFwcWprWVRuNnV1MlBIdElCX2xVcGd4V3BPRTg40gHMAUFVX3lxTFB4QjNObERUbHk4NFRZUE10Q056SGZJVG02cHJlVHRrblc0cDc0OTlVQVh0T2FGdklZaHE1bEdoRXMwanZfNzhxWThyWkJSUzEwaE5sM0RoYVJ1azk2SER5dHRnM216RjY0ZENObDByY1N3MURxd25UMHNGdWQ2cUM3ZnBlSUNHR1RPU3JycUp5Rm12dDVpREcyZmFRMktHNlVPOFgtM05iQUw5M0tBQ3YzdDM1eHY2bHVHOVVJT0Y3S3lVaW5PVXlCQzE2Nw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Consumo propone la creación de un sistema de vigilancia sanitaria para suplementos alimenticios",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T09:53:46.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcV9Gclk2ZXZleUROS05RcjROblRpNC1Tc0lmVjYwZUN2QkxMd1RBZzVqV29uR3VLbE1XdnJlM2NEQ3JrbGVETnBtMy16VGNfQWFnNkpyTmdWZ0kwazZXU2djdjJXZmJlQXlkVGtDOEYwOUhXMkw3VWxqTnU3UEJ3VnktYnJ3TlA2dEVBb2dCSkthQXhrQVl1TkhlQTBsQnBJU1NPZGVzVjhDeVFINVVJZTljWTdWWFFoZFhQMG5Xc3JnOFljQjJIZUowRDhHSHo0UHFlTnZtOUVXUGlsVm1YcHluWlB6YzFCLUtpRjJB0gHzAUFVX3lxTFBXRGlXOUdMUy1adF9KcEw2UkRpZ29DUnN4UHQwZ09VNEItdHZkLW5jTDczekdSSmFGTXh5Snhxa0R1T1RibUVhUXJ4bVIzVW94Z0xUVm9kZlByaWdjdE9Pa0JBaVJacmJJRjVJX3BQaVJIZzl4SFFIa0FpUFQ5WmVmZ25TNzJqdW1wX05lWWVZUjRZNTI3SWRBXzd3Rlo5dlhfSlBackdkRWdJOVNXZV91ZnRiOGk5V2dkamR5MUlTN2NUS2xLSUtEbEdiNmNfNnpaRnhXVWtTdUpRWThfMzB5TkYxcHFQOFM1SFNqUm5kYkRCUQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los hallazgos médicos más relevantes de 2026 (que igual tardan hasta 4 años en llegar a España)",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T08:54:31.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNFdzb2xBSjFjekFLTjNlUGtRYVZfTUJVcXZCUk9hbXFGTGpPeF9zbXYxUEk0Wk5sUk0waTRnNHBoWHZ5SlIxQVFwMHA0c0ZIMmg4Sm1HN214aldYRUFNWlhpWnFwQ1FQSEtKSlFrWFVyOUNBcW5WRzVHYUJ0U243Y2Jac3FSbE05bFlheEpLUWJ3V1VrcGN4SHJid3A1dG9OYzhwakxPLWZva0QyeGd3UjdqX1hGTFgzQjd5OS1pdUNjSzJDMkxYM2Q3MHgwSkQ2U1dBVGdjR3VZVGMtQ3cwTmprZ2xYbUp2bVhOV1M2a9IB9AFBVV95cUxQeDdIdXpQemVnRExHU0l4cEVtcUhITS1EeEs1RnJ0Nzl3dXVnUkN1aUo1UERXZWRrOGFuYlRtRVNGS2lwblprS2Q5LTFGQVJfNW50X1pxeEw3eG9IWHZ6Q1VNZjQtdmdnTjNDVVBWQXRUYkdBTnFJSnoyZDVneU1ORW51dm1vSktsSVpsd0hIM0dCdW5nVExlX2NNZVQtQlU1RXlISGtJYjAwU1BUX3dvTmNwNktpNmxHbElWRktRS3MtVXc2TXJRSHJSVkRzbWFvcmRMTmVaSzcybmN3LU40Z1dQTjkybnRlbTJkU3pQaWl6NFpk?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -4605,14 +4620,6 @@
    "date": "2026-12-28T09:04:56.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNld6LV9jNzVmQTgxS1VoVTNrdjRzWGRRYjZHZEtETVZDc3Q1RzZZY0pUVkkzbXRyZTE0Z3VIdHhGcEkwTXpOcmxfS2U1VUMtMURaa1U4MjYxTXJIbUdMZ1pHXzNpdnhPTWpCd1g1ME1TZ0tKSVNwU3A1VVZTZE1yN0N2TE00U0d4RnlxRTdEZ0N5MHZyREk2WWg4RVJNNy1VcUtwTWliM2tvekhQWDJZNElWeDlwdEIzOWktanIyam5tSlNwX1lvNFRiMHFwRmNyOVhLckRJam5rRlhMdzlFN0VWYnZNZkU?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Estatuto Marco: del hito de 2003 al colapso del Anteproyecto",
-   "source": "Gaceta Médica",
-   "date": "2026-12-28T09:04:37.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFRkWTExR182akIxdkFJV1Z2dzJha0FYNV9vR0hLSGdlZ1JXQXozSm9FNUVNV1d3Nk5tOVRjc0w5eGYzZm05ejUtRG9YZElYZ3dEajBvNkpFcndLX3FpdFlJNW9WUkxSRDZrdFpGcGpYX3RUUmJxTWFLOVl1eFotaDhFdU5ETTJr?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
