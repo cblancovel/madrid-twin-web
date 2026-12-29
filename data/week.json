@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:44:23.454Z",
+ "generated": "2026-12-29T16:33:24.509Z",
  "since": "2026-12-22",
  "until": "2026-12-29",
  "sedes": {
@@ -426,9 +426,9 @@
    {
     "kind": "noticia",
     "title": "Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto",
-    "source": "Tribuna de Ávila.",
+    "source": "Tribuna de Zamora.",
     "date": "2026-12-22T20:44:59.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWpDMVRpTGhNM29TdjNKai1VbWtIMVN4UVhEWkZkOVE3SVgwVEc2WTczRV8tOHgyWE9wX1RXOUtLNmxwNTFHSTZNNWdEaUI4YU1MRHdzemFWRkZCdEtQZVNCVV9ZNkNSRkRBbmpYV1JzWEx5RGVvWnZibG56VXhQbFoyQ2pGSXY1c0NqLXlWSTFYTXN4OFZqaHQ3OVNJTkRPMXowWFdRV0pYbUFBUTRMU2pVZzlCNjQ1XzY4OXBlSzdEWVI5UEpaM1RBQ3R0UTFK?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUVkaVBOQWpaZ1lWamhGZmc5Nm1BV0ZwYlZma1M2OWpwakFHc2szaE4zZDA4cDhYX2RncndlY2tFaWp2TTUyemh2c3BKSEpLRXZxOUF3dVpubkVkREt0S1NUQW0tOFRnVk9lSG5OU3hFNmtkQVlyU0R0UGdvZDFFd2RsQV9ZemxiNm9lUG9QNTNiMTJrVDVRNXFpeXJ0WG10d2tsQmxaRlh4bkVRQ1pfdjFtcWM4QVFpWVRXLUNiQWp0QmdtdlhpY2pKdy1hbW5zZnc?oc=5"
    },
    {
     "kind": "noticia",
@@ -1420,6 +1420,13 @@
   ],
   "vithas": [
    {
+    "kind": "noticia",
+    "title": "Vithas nombra a Ana Trabado nueva directora de Enfermería del Hospital Vithas Sevilla",
+    "source": "Vithas",
+    "date": "2026-12-29T14:12:23.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRm5UN19FRTZKREk4SXJtNElZUGFUM3lkSjlnTm44ZXp4NUg4MGVNODBPRUIzd0ZUdUdiYXVBLS1pRHN3TnZiZ3RXUU1FMW9SR2ZUMTBFbjFEcTdFUFhCYzF3NExRYnBrRkNrUmRpU1N6RU1RaDZlb0RmLWgxU0hyWGtLNjMxMGVqcDh0OVJ4QU5QWWRjcmtMUkZNZFRIbEM4a1M5S1dHakpsS3MzSTZqS3NuTE5tdVVmbEhUbUVnOGRnZF9OeXMw?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Learn About the Study Medicine (PF-08653944) in People With Obesity or Overweight and Type 2 Diabetes (T2D)",
     "source": "ClinicalTrials.gov · NCT07400653 · active not recruiting",
@@ -2361,13 +2368,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El CNIC en la Semana de la Ciencia y la Innovación de Madrid 2026",
-    "source": "https://www.cnic.es/",
-    "date": "2026-10-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2MUZlcTVCR2lBX3dmX3FnM2UzUzVpR3JxNGNDQTVXaXJnV3FNSXlDSHppdkgtbHZza1BvQmx0YTJIUEx3WU1wbGtERXBNRzAwWEZOTUZjR0JnYnNZRnZiQ2dvcW5SZUJVQU9hRlllbWxZMldDRlV2WEU1THZENnc?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "El CNIC participa en CHAIN para acelerar el uso de una inteligencia artificial fiable en la atención cardiovascular",
     "source": "https://www.cnic.es/",
     "date": "2026-10-13T07:00:00.000Z",
@@ -2407,6 +2407,13 @@
     "source": "https://www.cnic.es/",
     "date": "2026-06-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVp1LUdnclBhbWc4eGltcUdMUFNvQmVrbGpkR2Y1UzFOcnplb1VuaXhzNlZRRE8yMmQ5VFp4dmxlWWVvb3cyYk5UeDhHMUU0d2EwWl9ZRE9WaU5TOERWU19nRm40MEZHbnVnU2Y0UThxQ25PaWFUUXNKOHcwcUE0Wk9Sd0tNUm1QMUc1b3g5S2ROUl9LYzJDa0tkQndlREpnZzQ0Z2tZeGgzdUFVQ28tVlZvb1NzTkJzeEtMUQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El CNIC en la Semana de la Ciencia y la Innovación de Madrid 2026",
+    "source": "https://www.cnic.es/",
+    "date": "1970-01-01T00:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2MUZlcTVCR2lBX3dmX3FnM2UzUzVpR3JxNGNDQTVXaXJnV3FNSXlDSHppdkgtbHZza1BvQmx0YTJIUEx3WU1wbGtERXBNRzAwWEZOTUZjR0JnYnNZRnZiQ2dvcW5SZUJVQU9hRlllbWxZMldDRlV2WEU1THZENnc?oc=5"
    }
   ],
   "csic": [
@@ -2847,17 +2854,17 @@
   "aemps": [
    {
     "kind": "innovacion",
-    "title": "La Aemps autoriza el ensayo clínico de una terapia avanzada para la enfermedad injerto contra receptor",
-    "source": "Redacción Médica",
-    "date": "2026-12-29T15:04:54.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQbzVHUW5zSDZZdXdFRGNxV1lKa3lXUkwzZUVlWGF1XzB1akhxMjZza1dhT2o0NkJ0OVVxMnNRRmFfVER5Yi1zei0zWFVlbHllUlhPZ1dBdWE5a2Rld3pKVktrYmtQa0VPN2RFRVpkM0YtRlgySk1mcEJJekExN0tlTnJMQ2dKQVhOczZ6Mlh6RVlGQkNkTEJrV0hLbTBZUF9NSlVvSFB6ZTVKS2dndFFRa084OHIwV2hVeEVpQUtpTVBrYXBZRjlqVjlLWHluWTQteXRHTEVkeG5NbjJYd3FJc3JnYlVHMmU2VUM2R1hRR1ZReFdpWHE4d0FLUDR6TEVORUM2WGV1UlpnXzJQcm1ZNVE3VTgxWmtn0gGeAkFVX3lxTE84dmNjcFlrVGlMZkdTNURrMTFQWGZqQ0s2cmhnSHRQWUNIZ0VjWFZNOVgwaXZHUGNiSmhJd2tmRmRQT29mRW5mZ0g0eWl6cTdWaWJCbXZwc3Z0SUV0LVY3OWhZa3lNSHY4N2VOZlZDOHRwRy1GVjYtbU03X21vRENJMXF4d0RmUVF2WFdka1dTWGNjWm01MkNIc29xaUtraWRRNzdRSnlUVlpjS2xSdlF1TjJEbmZudy0zeFBsdlgxcVJSNXphNDlOWWl5S0ZjeU16b0dwTzlGS0IyVlZMME1kQWxWcU5nSVlhX3k1akdzd044Mm8wRnJqV2ppUzZsMWZ5SjVyX29kcFFHR1NzSUxNQ0gwRUhCM0N3eXViaUE?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "La AEMPS da luz verde a un ensayo de terapia celular para pacientes con EICR aguda",
     "source": "Demócrata",
     "date": "2026-12-29T09:48:37.000Z",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVdyTjZnUjV4a1hTSWJ0VG5hUUdkTTE1VUVXQTlxYjc0Ynd3YXNtMnlJWlk0ZUVXUHJ1ZFRTRHdmbWxIb2NOd1VGTjNqX1E1QWxCSEZtTUw5QmxYckRKTDh4VGRoQ0kyX0UtaTlKcnhKTmxUQmh3cWdEVDUwa1hTaWVNSEZ6amVMR3ZMQjk2TS1yejhEVEFVWXBjRzdCQ19vQXhaalBSV245WE1vUEdycmxVU3A1WknSAbwBQVVfeXFMT1gzUWRsZTRzRXhha3prYzlqaHJETlVOdjlDODdraTlBeGZGYlE3OFBSeDlBcTV2bE1fSXdnemdwS1hZSWtDQW1mdUY0N3lfWS0tamRlbTBkb3B2dmtSM2RrdDEzT0F4R2c3UFozaFQtWUtGMVpLWTVNdm53cTBjZEdiVVdHbWc1WVRpUjVyN216OXZmUEI4a1RFUzFJSW9JYkhOZHYxOVJESy10THdUb3FISVBwMDVFenlTVzU?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La AEMPS autoriza el ensayo clínico de una terapia avanzada para la enfermedad injerto contra receptor",
+    "source": "Infosalus",
+    "date": "2026-12-29T09:47:04.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHkwMHRTb2taZ2RaS1puMWRMVUxwckJQdThfdDhrN25UUm9Ob2J4dGd3aTZ1VGNyMUtQTW5VbkUyMld2YXBXWmwtbkJFcWhqbXlPaU4zT1o5a001bm1DcHdSYlBlUmt3al9iWkR3SEhyd1FCNlAyRmt0d0lZRFlwbU1pSm9WYjJGeEZMLUZvOVF2d19mWTh6TV9QRDZaLU4wVWgtQzYxZzE0Q0Z2SXBNVlN5U1VqRTEySHVsNWgyamhCTTNwWE5CRnVrelBxaTRtQ2JjNUVHX2ZYdl9nMzJyNzVJWno3S1hzajZF?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3833,6 +3840,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Consumo eleva la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas",
+    "source": "El Mundo",
+    "date": "2026-12-29T14:59:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tWEFSRGRuZ0NnNk5QM2lJYUpPV3BSX1V6cmJHYUJJYUg2N1dRNDhtM2ZMNDlpR2ZJQlI1enl6WEVVRGhDX0VSWWFjX2hEcjB4YnBBVmlqYkFSSlBpSGMyTEt0VGlaTTJJR0JySHUxemt1bzZKZGM2ctIBeEFVX3lxTE1tVUJ2YzMySXJDUHE4Y2xISzBGbzRuY3JjWGlWZGZmWVBKckxqem9rRWpSRUNkN21yZjEyUnE1djZ2aUFHTlNfZnBzamRENzJENWRDXzRJdUlvdXU2Wk5wd1NnUzNVRUtRQ2FYQWNuQmpUUXo0UnBWVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Cómo proteger tu cerebro: Seis hábitos saludables que promueven el bienestar cognitivo",
     "source": "El Mundo",
     "date": "2026-12-29T11:57:57.000Z",
@@ -3935,13 +3949,6 @@
     "source": "El Mundo",
     "date": "2026-12-25T13:06:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vT2doMmFla1RNODdEa1VHTU5kcWhxRS1UcWRfZFhmS1ZHa0dUZnNQUE1yQUxCQlRLalVqQkdjamtnUEladzgtTEhhRkdvamJtRE10U1lzYUJDRVZ2VjJDaWpUaU5uZkRxNjBhQVNlazlLOTZJWjNGddIBeEFVX3lxTE8wVHFidWlBYUxTWGZnUjZXUW5PTGdvX2pTUmx0MFNlQmNobEswZnhnOUV2NlZ2aExyV3ZueV9mcDRFZFhVSkVyT0dNaExvX3JyTWo2amp2WmJCZlpyNXB3UkpnRUlfYklTR0tRT0d4NDd6dlNSbEd0cA?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Los chatbots de IA dejan de dar consejos médicos seguros en situaciones graves cuando los pacientes los rebaten",
-    "source": "El Mundo",
-    "date": "2026-12-24T19:15:33.000Z",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PUG1IMTZlcmoyV2hPSjlKcFFyYUVBMEhFYWk4aHZGZW9Ndl9BVHZmeS1BR1ZuUG92U1d6Z01lMlRuTlFYb1ZLU2tfVk9ySEdWQU1VZmxPZnpKWGdtbkg4Z3MyV0dVZHJrSTg3c1haWjh5MDgzUnQ0anVqdkNWT2vSAX9BVV95cUxQUVZnS28tdHlmNUh6ZGROQmNxbGMzUVYyOHFYaTYxMENDREpVU2RQZUZZazJ6WTg5Qld6Sk5xbi1NMmZINF9fMGZlMmMtU05lS2dwTzdtTkFSYjVoZTZYTENBUFNhMUd6bWNadjJ0ZzF5cmdiTHQ1cC05b3F3MVA4?oc=5"
    }
   ],
   "abc": [
@@ -4405,6 +4412,14 @@
    "outlet": "Gaceta Médica"
   },
   {
+   "kind": "noticia",
+   "title": "La Fundación Jiménez Díaz encadena once años como líder del Índice de Excelencia Hospitalaria",
+   "source": "iSanidad",
+   "date": "2026-12-28T19:27:54.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX1VsMjkzamlkZ1NWd1ZDZXAydEgyTHJyZnJoVUlUUFZlbkhNbmJDX0FOQTRMUUR1MHd2RW5rcmxZZGNmOWJaOWtGTVFKd3E3TzVtaTNWQTBFX3pwNTRxbWJ0WExTUV80ZTl4ZDFwczBxRjh1VHl4RDhISGluejZqY1NyalVhckxqVlpMVmxRX1BLX2ZBcXJJbjhOVDFJT2V0OFF2X0RWcnU2UFU4X3BLWnVjWHRGZXg4NTVORC1oZUFFMmRVSFp2UXZsX1AxMXl4LWRMV3dZbUd2Vl9G?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "innovacion",
    "title": "España acogerá por primera vez el Congreso Mundial de Ortodoncia WIOC junto al Congreso SEDO Alineadores en 2028",
    "source": "iSanidad",
@@ -4437,14 +4452,6 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "innovacion",
-   "title": "Regulación, evidencia científica, integración de guías clínicas y privacidad marcarán el uso de la IA en medicina en 2027",
-   "source": "iSanidad",
-   "date": "2026-12-28T17:24:47.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON2VOOXdxM1UxVVF0YzhvcTItTVVPX1lQMnBfVlJGZ3FaaVZPUHA4MFI1SVZVcDdkMEc5SDI5TENZSzJrcmhpTEN0LTR4Y3YwaEJOUzQ1LUVMYkY0aVd2OHN4bTNkbWo4Z3dETTJiZTBMa2pvQjFQaDZ0ZnBIVndUZnF2ZE9FdWJwaThKTGhHNGpsdjZ1b3JvZ09GMmZZV09IS0pISS0yWWdtaXFqTXRmZlYyVDF4b3dPS1ZDTjkzWUluU2V1STFiZkM0UDlKUFE1Vk5EZVgtcjJINk13UHhrdEVB?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
    "kind": "noticia",
    "title": "Lorenzo Cotino (AEPD), ante la oleada de ciberataques: \"Las empresas sanitarias deben actuar mucho más rápido\"",
    "source": "Redacción Médica",
@@ -4459,14 +4466,6 @@
    "date": "2026-12-28T16:27:14.000Z",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS21fQjVBUWtxZ3VDUTRYTHI4NzNXb0xSVW4zbzdYaVYxN2NhYmRWMFdISk5GMmczUHc5SGRrZURkeGtzM3NfTnBoMldQRmJZa3JwN3ZiUU1jTGgyNVVqTDhlUU5tWmowRHZVV1Yzel9LWDk0eDFnM1dEMlRINHhaQlctSU1QWGJfUWR3RzVVOHA1NVhEaDVURDViSDliVUJmLXVsV0xRMEw1NExvVWlERm1oRzFVSzQ2cmRpQmJoVHpYc2hEd2dmek5sR0dGeUVxOVRVR1pkemTSAd4BQVVfeXFMTjlYY2lRQXNpeFNNQjd0ZTJuUWk0Vm04cGxGM1p3UHFiOUtEempwcTI4dG5qZE9NZWtWVnpRZ0U5RVh4cGh2LXNNVUo2WHhqUjFSTUNSV0ZlN1NUNmZZZFI5RGYzUGZuM202c0xlazB1QW0yaFg2MnVLb256R01NTjlMSTg3V1JuMTRfWFpOYU5WbFNGSjdxMV9fWEJRWjlXaV9rdUF4RVhkQXFnUm9jWUtsSnNRNVdCR1NlRk4wcGpBZGpIb0piYU5LZ0ZRc3hMeHFlakJTVWZoWHp5ckJ3?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La inteligencia artificial llega a 150 consultas de Aragón para reducir la carga burocrática de los médicos",
-   "source": "ConSalud",
-   "date": "2026-12-28T14:46:07.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMGhySjYyOTI5LW5IRXQwVFc0Y2s3ZTFRLVc5bGJ2Q2JJUzZpSHhvS1QzcFh5UnhlX3B3YmdUQ1RTNjg4M05JU1NXYUVLZjNtTFNrNEJIaUtTaWo0NjdQSTU0RXhESmVERWoyNGdsOU90TDJMQkx0aFI2OGZKeVVqa3Y1LTdPZUN6YTBjbHZZOC1uSVBjejd6SFYzeTRDZ0ZZQ2xpN1ZxM1JWV2ZzQU5yN3FCNnIwd1l4V21PZkNOd20zM0s5eDhONWEyOFc5ZThvRW1HQVVtSFlnSmNvU0hUeHR1V1lSMEpGb1E?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4546,6 +4545,14 @@
    "source": "ConSalud",
    "date": "2026-12-28T10:05:22.000Z",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSEtlNEZvanp6MjNVV2ZkaU9HUE82eHNtTmN2d055TGdyUFltX0JhY2g4LThFT1hHWkZMWHBHQngwdTRUX2hsN2dkNkRxQl9jQUxNRmhnQzROb1RnYTRURVBiTWktNFRFN1phelctMkI0RjJ3NXJmTmJobjlnZHdrYlUtMC1nTzhhdm5hQ2k1MGtRVDB0Z3Y0OThFdEFELWRydi16bkY3WlE1QnBjYW9qVENYcVlaQlBmbXgtUGVZeWdVT2djU0oxYzJRN0w4clVrYUo2bzBTQUhYdw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Madrid alcanza su récord histórico en excelencia hospitalaria con seis centros entre los diez mejores de España",
+   "source": "ConSalud",
+   "date": "2026-12-28T10:02:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd2IzaXcxSGhQV2RrbmJxd2F1Y3RTWUt1dlNjYnFFNS1SN21DQ0IzSDkzSHRBNVU5bURsbmhBZjV2NXBCbm5wbHptMlpPQWxPTWRJTFJCaVVoa3dTdkJweTY3Z2Y2LXlZVzREaV83SnB1OUk1S2dCUDZ6MFVqQVI3WGJldUp5TzJYbjROcmFwMjhkaEtrRE15MG9jb0JPQnhJS0RWamlaUlJQSHYzbVhrbi1TVFRkQXJYandWTmF1alhKMUxxcnJEMUwwZW5YeEozejh6MEhqVE1tVXBXaWZtRklaS2RoYVN3OHNVRjZXS1JUdw?oc=5",
    "outlet": "ConSalud"
   },
   {
