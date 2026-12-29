@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:49:35.073Z",
+ "generated": "2026-12-29T06:38:30.845Z",
  "since": "2026-12-22",
  "until": "2026-12-29",
  "sedes": {
@@ -877,7 +877,7 @@
    {
     "kind": "noticia",
     "title": "El Hospital de Getafe consigue 117 donaciones de sangre en su 30º maratón solidario",
-    "source": "Periodico Al Cabo de la Calle",
+    "source": "Al Cabo de la Calle",
     "date": "2026-12-22T09:19:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEQwdTRXMzAzY2IzbEc1dzF2QnJwSldTVmI5Vkh0THlaZmx0ZnZVbnlKTl9SR2s0Zzl0VlNIaG1qTVpaVnB2Ymd0UEJRYTF3ZEdkbVdhNlVCV0ZvTGM1dTZNWFFSZk0zTFIxdFJDWC1idUxUbTZtN29qUG52RURqUXd1ZWd6ZW9yYjNqdVFjUEY2ZTRyUUdnVWpxZk1lZjRZQUhSdEdpQTFPN0JtZWFFNDhKck9IZXRXalN0YmE4TQ?oc=5"
    }
@@ -2409,13 +2409,6 @@
    },
    {
     "kind": "innovacion",
-    "title": "El Ministerio de Ciencia, Innovación y Universidades distingue a Coseba por su desarrollo tecnológico propio",
-    "source": "SegurosNews",
-    "date": "2026-12-21T10:17:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUFByX3otTXpvS3BmRmVnaDZERmwxQzFLTUtkYmY3M3hwbm14OERyM2lwazFUaWhPbnR2VzZuMm5FSW8taUJFNjNxNWFRNjRpVlZnaHhOaDVjU0FXbnJiWVZxTnZSUmFpTlVWOVdMZ29lakxKdTZDRE43dC1XVl9TV3lfVURMUnY2eXV2OG9LNVcwU09lTExacTRTMFI4SXJlZ2lzSFhEbGNlaUFZbXN2eWhMUmhHRktvYnhDNnk5blBpblhhNDBFUGlDM0l4U09jb3l3V0I3ajQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Actualidad Universitaria - Cuatro graduados de la Universidad de Córdoba consiguen el Premio Nacional de Fin de Carrera del Ministerio de Ciencia, Innovación y Universidades",
     "source": "Universidad de Córdoba (UCO)",
     "date": "2026-12-21T08:23:00.000Z",
@@ -2427,6 +2420,13 @@
     "source": "Ministerio de Agricultura, Pesca y Alimentación",
     "date": "2026-12-12T00:26:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQbHc0RkJBelQ2dW5VOFNPTkdfb2kzTnlENEFIei1jbmdDM2dWMTgxTjFudUtMc3NxSUtXSEVaSnJQSDFUSnhZU0NfSVhnelV6RTMtajJLdjIxSHpFd00wVXpMTjFjTEpmX0NDbkpJbTNYZ0tyMjBvemlCMVhvbmRTMDBpQzZicjdjY3Ntdnh2Q1ZWUFpZSmg5UU9CY1NPYmhiaWhOdEZweE5FUDNCNXRkaGNjWk54U2lRRWkyeFpaQ0hFcDE3d3d2eFlHdTlHRUtlbFlTaFhsYUZ1VjM4Y2Q1ZXVVT2dmbTdhaDNxWUZBNDBRQmNCTUhuRmxNSVJyR1BuREpXLVM3WmdvaWxHSGN4RF8zcTAtODlrNFJsWkk5SG5FdXpnVmNYaXZ0UGkyQzdieVQ3V1pnVVFWSjA0R3RtN1lJaWloWTlCZkVTekQwWDJnT1R1TlNvWg?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Más de 2.500 científicos y universitarios reclaman un Ministerio de Ciencia, Innovación y Universidades con entidad propia",
+    "source": "La Voz de Galicia",
+    "date": "2026-12-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcC1uOFdtcDNiSTA4UG85eW5QMTNkVVpFNGpBbmNzNEVLelFwbmdHN0hiclZjSzQ4TmtaeU51VVg0bzlUa1hCck9ybVo5eTlGM2NKcEw2azJqNy1rYmE4QVBEVi1weTl4UldyXzhOX2k3WGZ4Z3dWaU9CbmZLeFcyeGdCTmtsNUpqQ2JzWno5aGwzTkVLaExPOUJkTHNCZFRrdmdEVE1XSG41MlUtMjcxRDRwX1FaTl84SktQYkpSSkhJZUtNT25JdjJyNHNzbGxVcFM4LTc3Y2JMUFRxUHdLUGt0c3lwQUVpRThPcGU5bU9rRWxWX3A4RksxeElXc0lSMEwyR0tFRFI3OHJVNWtLNVpn0gGuAkFVX3lxTE5FaTNwZ3F5SldLdU1jM19EN05aZG1sQXNjR1dPenBBYllmX05fNzRzZ2dZUVE4NFFHZm9HQzZaUVlHRWV3c3Fnd250bmZMZkt1YUdWQWdZUGxoN1dGNkpYUWhHTXp2OVZjNTBibHhTeGFuZXJ0OEMtTWpncU5wUmE3cHd3SjZVVFJST1kwOVdPOGdrRkEzT19HS2RfLURhQXFEX2pSOVdDaW4wTGYzQ1pQZzBLbE0zRlJ3djc4bXBtdFRvcGtfT1ZKWDFmT2k3WWRqb0lfcHFFS3Nwd1RMY1k2T3BERF91Nk5hU0ZoR3VJUTh5amw3b3FFZjJkWk41a1FrR2xpN3lxX01GTUpycmdtOFh1WDBDd3FObWpQX2J3NVNhSEo4SkNyRWhVQ0d3?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3046,10 +3046,10 @@
    },
    {
     "kind": "noticia",
-    "title": "Madrid instalará su primer computador cuántico en la Universidad Politécnica a finales de noviembre para universidades, hospitales y empresas",
-    "source": "El Diario de Madrid",
-    "date": "2026-10-05T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUlVNV9pVUR1U3l3T3BSVFhQb2JtOHQwMDNjMnNRY2pUZVR4dy1udDFScUZBZGQtOTVoanU3dlNLLTJvamhvcFJKZ05SblZlZVBtV0NBMFJBRGx4a3BndEtVajhXeDNISU1qYWNJMGNBMG9wQV9hOFFTY0VEUllTbFo4UGNISHR4OXJ3SzJmM1lTNkxBdnRBc2gzU2d6ZHNkcFl2MUhqU1V0OHdDV3paQ2tYQlEzeTNjLUIwcFA0WWRORDFwdEtqMVdvb0FqX0c0WVR4NENheVLSAd4BQVVfeXFMTW1YSmNUV2lVMjkxZ25nbER6U2REdnFHMWhKTk9fLW9RZXJLUGFpT3NCUHB3d3NvT1VRcDl6cHJmTVU4REhyaFFEMEY2Uk9fc3pxWGJLRmJQem1xVWJqZ1FDUS1LUmRLZ0dlaUdFam5GLWh5dW9QeDh1QXN1b1RKWWdVYzZhRnlCeEtfWWZXS2M0ams1aG90VEtBWXd6bUtDaXB0Y21HalZpbFk1dFdfcnVHN1NyU0lKSWE1QXpEdmRyeDFjb1otcXI3TzVTTS1lMXpEM241dnZIRTdlQnB3?oc=5"
+    "title": "La Universidad Politécnica albergará el primer ordenador cuántico de Madrid",
+    "source": "Telemadrid",
+    "date": "2026-10-23T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVXpwX3hKU1p2eXF0YlBoWC0zYlJvVnhJLWpwcnM5enhnZktyU3d6VnA5VWNJelJ6RGgyYUg0WEJvSHdmZFlQVk8wZzBkZGV1QlNWQ1VKckp1Q1BKMEJOTHBkcTRGZENwNDl6SjNnemxGOFVYUTRZSGtGMGxxcGhwd1JkUTB1aHZuWVpQdHNuVk0za1poU1pFb05sTl9aQTF1RXNZcllNN05WZzdIZmtZVmJMUWJ6SFZ6WWVfVFo1VE9lc2RhdFBhLXBXM3FFRWRJTkdpLXpsYWdEc0xuRkNFS01PWmN6Z9IB6wFBVV95cUxNOW52QnhoM1RpSDhvSnhlcHVpZ29lSGtwZl96VGt2OVo0LWdMclNRR042NlNCaWw5WFVFVHJjeXN0R0pqRGtKNWFJaTk5NGxpZXJhX0lNcnVYZ2RDMUxib0oxcUJhckdUNF91MFpkNHFfYmVwOGpOaFUtQkhDbW5lM0pZZW5qZkZ2TU9DekwyN09tMFZjWmFjNnRWSERQbjFJNHlvUW5mT0dSWjNJY3dFbkNSVEdfckZEUzRLTUljcS0tTFEya1kwUVlWbzkzQV8xdVd5SXNYMkdGZHA3bTI2RnN4OGc3dEVKeVpv?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3404,10 +3404,17 @@
   "elpais": [
    {
     "kind": "noticia",
+    "title": "Levantarte a atacar la nevera de madrugada puede salirte caro: los riesgos para la salud de picar a deshoras",
+    "source": "EL PAÍS",
+    "date": "2026-12-29T05:55:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUFJMjVzWHRCVWVNaW11di1MWGQ2RlJPZndtM0RJT3RRUEZlOGp5WVA4bWZ3Y3RzWWVTYnlsSEVjX2Z3cEFEYXRoVGJZMXJhT0FyVVpHX2tZQWpOSjl1cGozanZNMDJJR2EwTWhIb1JBc0VmeUM5QTkzWXNHQ2J6UjA0U2VweEdSekoxVEhGMHd1Z1dHLVBnRk5ZbUw4N0FHWlFGQzZabGtSWEE0Mk5NZDFZRHZsY0l4OG1SQjNNYXdpVmFibFc2bTgyUktJazhTazhRWnBKTnNaNVVqQy0xTHA0Zw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Cuidado con picotear a altas horas de la noche: así impacta a la salud metabólica y hepática",
     "source": "EL PAÍS",
     "date": "2026-12-29T04:30:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRnZ4bGc0UmpVWmticnVYVHZ6SlJTWG9vNWRqQnE4R3lyUUowdEk5VFMyNHEzQ3A4NmNuZndoellOck4tYTl6SmR4M2tVNWVfVkt4SG1FTTFUN0NxN09nYnVQNzV1ZDRVR3JEQjhLWU1ZQktIMlRfSWs0SlZVcTV4bHNrTVdZcnVJZ2VOaXFJeC1WVnhOVVZnYlRMUTBNdGZZMWZwc1NENmgtSngyVzFkbVlfbHhYZTRkT005a0NRZF8xOWppM2N0SWRUd0RsZk1sQzNHOTBPN2dqTURL?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRnZ4bGc0UmpVWmticnVYVHZ6SlJTWG9vNWRqQnE4R3lyUUowdEk5VFMyNHEzQ3A4NmNuZndoellOck4tYTl6SmR4M2tVNWVfVkt4SG1FTTFUN0NxN09nYnVQNzV1ZDRVR3JEQjhLWU1ZQktIMlRfSWs0SlZVcTV4bHNrTVdZcnVJZ2VOaXFJeC1WVnhOVVZnYlRMUTBNdGZZMWZwc1NENmgtSngyVzFkbVlfbHhYZTRkT005a0NRZF8xOWppM2N0SWRUd0RsZk1sQzNHOTBPN2dqTURL0gHwAUFVX3lxTFBaUnBIMGFUbG5qa2N0bGhEaGZhalBHekdzNEx1VEZBblRZa1RZRXdJQjZ5ZlBmTXJ6ZVBNTXduaElrZHBUSTUzRHVOcDloLVZSYTE0b0Y4V0htWklHcDU1R2hvdXhBSkpNbUJFZ19lY0JjYTY1NElVbG4xUnc4UW1seXdmWFdVekxaN211OXNxWS1US1NXM1R1ZWo5VW15WUFObFF5YnVLNjk2R1ZKeGUyRmFHMGJHNnQ5THZnLTR5blpzZWgwWWJHOVZTMHhDb0kzUldWU1lPU1gzRVc4Q1YtekU0UU9zTF9lZUIwWEJtYQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -3506,13 +3513,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-24T05:55:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVFFKcko0VTRfc0F0RWVVcC1yOTBwVEhreWpaNFdYS3hGQXVEdXpqR082R0NaTElsRVZxUnVJT1JDYVJOWWduUk44bmk4Y0VEZ3R5OVUzemp0TDNJcVpmVDhSYkVJckk4VHBNTTY3akgyMXliSlZLRk4tbmZTZmgycWpYb0pucWk0Qk9LMUpWYWRpRnZ2ZWF2d0RjV0FzUlRoQWZ1YmlUZHpYVHliUFJ1OGV6cTZ6MGhnU2pvUXh6Z0U3QUEyVlZ3Y3VIMk1FeHAxY0Q2cUtfQ2FFdGh1NFVNQ1RpYkNZY1hwZjBGeHo1MjFzQnhoQlRncmhBQlZqQQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Fiscalía de Ciudad de México abre una investigación de oficio tras las acusaciones contra Manelick de la Parra Vargas",
-    "source": "EL PAÍS",
-    "date": "2026-12-24T03:37:30.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORzQ3bHA1Qk80bmRZVEdRcUdhY3lMMkFkd2hjbk84Rm9RN3NDVmlTZ3FBVGx3dlFUTkVqeXFEM1RMclY0SDhfVjBoZ0F5WkN4NU1WcmlzSlQwbThSd2MyYk9TdDNIWndaN0poZk5WODgzUnp6T0dWNUZ4YkI1RlROTmtMUXpxU3c3eXpWb3dwUXNVdC1BRHI3UG9MZ3pCU1BMOTV4emstaVR2X3lhRnBpUlg1dGJ2WFVlcXA4VEtiWWczbURSWGZyNkdmQVoyRzRmUEdRNVQ1QnFDSjNFS19LbXQwU1lLejVsUFAxTTdYc1AyRk9C0gGIAkFVX3lxTE5uNjJ0dkx4dUgyR0M3Qks0UGt5ZkF5eWVQMGJSQklTbWVvZmxmNzJZTEhVNDJtOEN3V2VJbEdVUW9yYm1UNVZxZmRJMWNxeTBRSnF5Uzc4c2wzUlo3bW9qODVrQmpBaFNSU1AzTjR4b1FmX1l5anE2OWdlX2szSnp1TGZxTThBOHJnZEtEV1dicG16a3Z1cFNVQ2NTajAyRXM3Tm9lTXZXWDhrVmxaNk1vTHUwMGcyZmxzbWNJa2lVbm45dGJ4cHBhemRhUExENGJGQ2VTT00wZnlCN0poMzF3RVdUTldjMkllQnZVbDhwNTd4VVllZC1YUlI3NTAzTlhyVWhBZzNDWg?oc=5"
    }
   ],
   "elmundo": [
@@ -3632,6 +3632,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "José Elías, empresario catalán: «Que un repartidor acabe ganando lo mismo que un médico en la sanidad pública en España no tiene sentido»",
+    "source": "ABC",
+    "date": "2026-12-29T05:30:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaDVyQ0JDaGVQRWVMQmE1eUhPRmljcWRXS3I4dVdiNExLS3RxN3BVbzYzejVhVlVmWFljY0V0YWJGemRnVnNTNG9iekpyT0wxTXpuMUxuWnJBVlNiS2pha00xQm1SVXN4Ymo4X1JrWGtNSXpzY3lrY1FmMXpRdTVueDZVa1RwNUlPMzFsY2JSREdnZ0l6QVJaRzlrdUFZVVRITmt5Ym42TUxuOEFXMVBVbUtn0gG3AUFVX3lxTE5uUW1XeXItaVVIYnVnMUtIQ3NYSDJrN2ptWFcwMERHa2pqY2ZsV3FBT1lhOTR2MDJ6NndTRjhZMXdiSkhiR2VJWGJVa2tsMWhhSEp6SjdkQ1NNZTlyVldwUWIwRU5BbjQ5RzdabEZsZ25XZEE0OHlMTTFjSnhxV1V1Q3czbjNnR2pkTkJNVWlQZVhrWGh5aVl2QzVWUjliM19Yd0dCTl9qejFXdk90d00tbXNfSVQ4aw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Moreno reivindica el «esfuerzo» presupuestario en la sanidad pública",
     "source": "ABC",
     "date": "2026-12-28T15:38:35.000Z",
@@ -3734,13 +3741,6 @@
     "source": "ABC",
     "date": "2026-12-28T03:57:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JdmhZUTRRckJlN1ZtMUljZXRVbV9pSk9qd29KVXZpcUM2cTZoM19PbnBQSktPTHUwdmktdzJaUTRXamF0UlZXQUFzTEJYYzJEdFNYOG9IRGdDc0Nza1Nn?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "salud, últimas noticias - ABC - Página 1025",
-    "source": "ABC",
-    "date": "2026-12-28T02:20:50.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQaFdfejdZM1huZkFHZ09kU2tOME5ybUVlRDJyX19KYjRYZEptT3dNLW5VUUprWHliT1ZsWjBQOGg1bEw3bS1JOFl0aGFzOUhoaDBEOGtRZDE4NUo0d1BR?oc=5"
    }
   ],
   "rtve": [
