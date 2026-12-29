@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:55:17.320Z",
+ "generated": "2026-12-29T15:44:23.454Z",
  "since": "2026-12-22",
  "until": "2026-12-29",
  "sedes": {
@@ -347,6 +347,13 @@
   ],
   "rycajal": [
    {
+    "kind": "noticia",
+    "title": "El Hospital Ramón y Cajal celebra la primera jornada a nivel nacional de Física Médica para pacientes",
+    "source": "Espacio Diario",
+    "date": "2026-12-29T15:03:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaUp5aWg4X2czZFZOQWhTY3B2VjZtaHNUUWVzUW1MMXZockNQaXcwVG1SemZzU20ya0NwUGZqUEtTVlBHZ0FScERqWlpEdktKelZsUEtwdWhFdEI1R2t6ckFibmhnT1JMeWh1ODZXMlFlaVpVOGlibFJtTWRja0hIaXlKLWNmRktOcnl6RDdMN3pIcm00SHdzYWN5VGpINjZLUmxVMTBQVGZubTJZYk1wX0dBX25pS3p1bnJEeHBZMnlfcWdDcnJR?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Test Radium-223 With Docetaxel in Patients With Prostate Cancer",
     "source": "ClinicalTrials.gov · NCT03574571 · active not recruiting",
@@ -419,9 +426,9 @@
    {
     "kind": "noticia",
     "title": "Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto",
-    "source": "Tribuna de Valladolid.",
+    "source": "Tribuna de Ávila.",
     "date": "2026-12-22T20:44:59.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbGpJQUJsUklVdWRINzR4WHZmOVctQl9ubzU5R1pDSExDeW5pQWZGMFJMUk1LNnBYXzVjdzlkeTU2N3MycWJZYlFGRGlMcFcyT2gtSjkya1hPa2JLN0pCVEh2em5wb0llbXlzXzJ5R2xWRkoyTDRBOXdvbVFCNHhVR1NRYTZWRWhIeG1OYlJNSjJSVGR6SGM0SDJEWEVBYzBBdjdBT3ZEY3BqMThMYkZIdHhNb0NGTnZnbmZpMHJpOXhKWVYxdnZ1cHhxcWQ5VXJuelM3RS1EZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWpDMVRpTGhNM29TdjNKai1VbWtIMVN4UVhEWkZkOVE3SVgwVEc2WTczRV8tOHgyWE9wX1RXOUtLNmxwNTFHSTZNNWdEaUI4YU1MRHdzemFWRkZCdEtQZVNCVV9ZNkNSRkRBbmpYV1JzWEx5RGVvWnZibG56VXhQbFoyQ2pGSXY1c0NqLXlWSTFYTXN4OFZqaHQ3OVNJTkRPMXowWFdRV0pYbUFBUTRMU2pVZzlCNjQ1XzY4OXBlSzdEWVI5UEpaM1RBQ3R0UTFK?oc=5"
    },
    {
     "kind": "noticia",
@@ -450,13 +457,6 @@
     "source": "Diario de Navarra",
     "date": "2026-12-22T08:59:28.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQTBvdGJ1cXdoZEJNVGprcEFRQUhwdUI2b0VCd0tEVGhPdVRtYk5Kak52aUR0ak1jZmRXWUdpRGtsN2NpVEhDLW1LeWhpZmU0emZ4TUtxcmNpMWI5WXlQTk5yYkVCYWxJYzZ0aDJETWt2LW4xUXRZQi0zTGhkZWVmWC1XM3haVzFqODVrcGhkR093VjBTVUtYZHo0aUw2SGdnMVM0VGdMYkc1RUFqaWdUWGdDcTdlNzhpakZsZXFEQlVaMWpyaUhCenYwUFRjcmZZWWtnaTlfUzlfQQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Una investigación liderada desde Navarra crea una aplicación para reloj inteligente que detecta signos de infarto",
-    "source": "Noticias de Navarra",
-    "date": "2026-12-22T08:26:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3RsVDVDVVp0TF8tMDk1QUYxN3FYeGNPZnpjeVo3Nk9VR2ZRQms5MjVFZlZlZ1NJTVk3TXdlRnA4Wk9mTjZzd0otRDlwYXdwdnN2aVZmYjF1N2xnSE90VVVlLTdPbEM2SmdYNW1nVDFDUElndlNpR0ZiTnU2eldfMXE2Ymp3cmJKYXV3ak9rVDhzcjMyZ1JjMFpEejN6LWt2NWNEVXlnbEtWQktXU3VJQmNDb03SAboBQVVfeXFMTy01Vm5OeXZkVzZJTkJQWFd3RW15cmp3bEoxQ1pKdHFXM1RhTC1paWhUaFBsNVBqX0xhSl9GeWV2VWpRd1BYbXJtOEd3bGhBa1hMaWJFakRheWQyVk9POHA4ZnRBdFJxNE11RmVJc01CYjBPU2lONHNhN0g2NnJFZ0czbE5qV2RKTjZreFBTeDZZZ0dqMzVkbDJ5NzdiZzJsU1JFRDV4VEp0R0k0Z25EMDA0RlJBTGZkR0FR?oc=5"
    }
   ],
   "clinico": [
@@ -1048,6 +1048,13 @@
    }
   ],
   "ileonor": [
+   {
+    "kind": "noticia",
+    "title": "Una geriatra desmonta uno de los grandes mitos sobre los huesos: \"Es exactamente lo contrario de lo que hay que hacer\"",
+    "source": "Cadena SER",
+    "date": "2026-12-29T11:26:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wdThWX1ZMSUxmUzZfS2s4WVBXRzVIcGZldzQtZTdhRHJ2Y0pyOVl4U2JCQ28yZUQ4cUU4b0FPRERiR21hSWk2X0dPNVRiTlRhQ3VUcHZkdUZEdVU?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Las enfermeras se plantan ante la saturación de las Urgencias en Madrid y rechazan doblar turnos",
@@ -2174,6 +2181,13 @@
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcHJQT3g3T2VVU1I4UWFybHEtdThGRDRsMU9LUS0xb0YzamYtY2Vsam0td29wRVBDSTZOQVB6RTlxMFVrMFRLcFc0MXpKMmdTVVhPWUJrMXBaTmxBMVBwWlJjT2gyNXE1akxWSXZMYk4tUVkzMVYwcE45VTBrdW1ibFU5M0s0UDNZZXR1azA0bDVLRXJTXzFncl8wLTlhcWFrcFl6NWN4ZDl0eThvX1BOdDBFLXpjQUxtdHBKb0R0T0FlbWc0RnlRY2x6QzRRYnRvWGNEOXdlS3o3TEtDWGlGY2N3NUl0WlFObFpYTDlSRlRoNEdRQTFON19MYw?oc=5"
    },
    {
+    "kind": "noticia",
+    "title": "Las Palmas estrena la unidad que revolucionará los ensayos clínicos",
+    "source": "Canarias en Pleno",
+    "date": "2026-12-28T11:23:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByNHl3OWwwY3RxQWFRM2ZNVDhHbXRhbnBYSnRNbVVVUVpDNVozTWRWOGlVNGpkb09uRVRZWDM1eWx2ODFtdDZHcVpLZ0RDR0dic3VTenhZSkVDUUpSY05oMTZsT1JvY2RlMW92RA?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "El Gobierno de Canarias inaugura la Unidad de Investigación Clínica en Las Palmas con 1,3 millones de euros",
     "source": "La Voz Canaria",
@@ -2228,13 +2242,6 @@
     "source": "El Búscolu",
     "date": "2026-12-23T13:30:13.000Z",
     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPN3V0clYyck94NWxvVEhBM1M2dUdBbVlOUGpwelJiR2p0dnBBZk9zVWhoUldQbHhQeVNLUTFVMjM1Q21iNlRlX0daWmVBb09LXzdoYWpxSDhuMjVnTHBEcENESUhDQkpveEFITWJlOTJwa3l6bnVxNzJIV19RQXJZQ2ZLMjloenVhX2VaZXlyeUFZdnc4MGRYX3JoTHd0LXRpYktLNWJGX1QxS3pmTHhZMlBzNzdDS3kyeTI5cUVJeGpCMTBPV29EdGptMlpqU2luZGJqa1lXS1dSSlNQSGtfdFhRdl9WaEQtU0pjYnlPRkN5S0JNaV9aelRraTZGbUpKX2N2U2g3YlctRDRmZFdB?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Instituto Acreditado Vall d’Hebron lidera la financiación de la AES 2026 con más de 10 millones de euros",
-    "source": "Vall d'Hebron Barcelona Hospital Campus",
-    "date": "2026-12-23T10:27:11.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeG5OZUNFNHgtY3h6T2xOSUVGZ1paREo5RXdJUGdtX1Uzel9jUklmOURDdUd6WDlyejRUbnN4UTdvMGxsdzRiMDRzME5RcElxUkJ4M1BHUDZIOXNNcV9yLUZrenpDOG90UENDdTJhRnZ6X25HWlhUUHNMbHFaNnNXR29PUXdGUVFILUpCNFZpX0xrRThkdjFldkdES0FzTXVPQlVFVmxvLWJZWGhadzM4WmFSTmxXemh1a1lEVlR5QXdEOXpHZHZwX1ZrNUM5aGk5bmVfN3k3RHduVC1kSi1wOWR1WGxnZFRlTHNMNw?oc=5"
    }
   ],
   "cnio": [
@@ -2518,6 +2525,13 @@
   ],
   "sanidad": [
    {
+    "kind": "noticia",
+    "title": "Cuenta atrás para el relevo en el Ministerio de Sanidad: Feijóo fija la investidura a mediados de enero",
+    "source": "Redacción Médica",
+    "date": "2026-12-29T15:33:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUhNZnlOdWdrb0FTcExDb0FuQ1dYczMzNEYtdmlZYjVOM1A2RjFaeEUxUnYwT1E3TTdOX3BkeVVhUHBkdDBPV0kzXzhGaHR2RWtPajZOTzlJZzZ0dlZ4MWM0Q0NGMTl0T0tFaGxDZ2k3cmxRRnU0Y2FhQUNHbXR6RTl0bWU4Q01INDZsZTVGOHdGSTg3YlBXcGt3VTAxMnN4dmZpVTBPbWFPUlJQSnZtVnpZRmNObEpJV1RTbl9wUlp0UG1tTDE1UDFiVmpuWTNYcEZNVWNaLWNYR2ViRWp1WC1TV3Vfc3laRXZmVktGVdIB9AFBVV95cUxQeUxma01KQy1WbVloOVFITVJqT1p1bzAwYkdsYXFvSXF3ZnRyOVJ6REwyRXdDOW5YYXhRNzdTQ2dtZVBCWTVqMVgwOVpZSU9fejZNZmJDMTNna3R5R1RWRlZ0eWpWQzFxa0hHNnBKN0tsTzlaXzFBRzdVa2lRRjB1dlRjTTNGbElKb2VLNjFjWlh5M0VYMkRTZllnbEdCVE9IYVZTTkdBbFdUWGpYcTdFNUwxeklVQW83WHNDNy1PQnR5NlVkcTN6YnR2Z004ckJwT0o3VkFXTy1WVjFLUXpEMlppOGZ2RmVmVXZrUVUzdGI1V2E2?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Sanidad incluye Mounjaro entre los medicamentos con rebaja de enero",
     "source": "Redacción Médica",
@@ -2621,13 +2635,6 @@
     "source": "La Razón",
     "date": "2026-12-22T20:39:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWFY5Q3pBRlU0V29hb29mZkpGUzZVTXpCcXotb2oxRVlfSEgzYllrM1BndjA3VzR6Ulh1dm5KSVJBT3dtcnR1b0dxbFdpOXZTSDFiZGJpd0o0UVFwRTBDNC1vbTd1MTc4cDFNckpKbTR1dW5Tbk42bFNqcWlEQWxrTzBfVS01TWUzdE92REJXWXp3NDM5NUdZVjliM2NCZEtIMzdkbWdNd2F5VHFQNE1CWGlBRWlObzU4VDE4MXRGRTMzNW1RVFhhT3JOU0FPajJPeGhqVUZLS3NrRlUzVUo1TDY5VkdIUTDSAfsBQVVfeXFMTjczM0tYN2owcHF4cUtTemhvbDNsQWQxR0VlbWxTUWtiVkRSM2psWWZjenp3a1lZTEszdFBCLU5hUTdjSUpsb3kzbjQ5TTBQczlValRJZDd2MkhhQ2d6c0RkZkU5SmY5cWhBeDRsc0VHZXZCYW1lTWdUTHRKdVZiYlNYUjlGY2pNZEgtelpmLUFWN01yYkdVSG1GVzFtdTc1UjgwNF9kbjltMVF2amVLQndCYTR6Q05BeEVpQ2hsVjhYZUd4dEJaYUZCbEhTRXVVYmlRcVRLQjlHMENKTm5yZUgtR0JOUkdvMXMweXRFaUQ0eVBaV0RYQ0ltV28?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Sanidad financia un 4,5% más de medicamentos en 2026",
-    "source": "El Globalfarma",
-    "date": "2026-12-22T15:10:28.000Z",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zVVd4VVJHSzBQQ0dNcl83WnlLa25OdzUxYldTQzlJb2dCUXhsaEhtU0d0YUJYbVd2X2Z4OEZfSDlZcU5fd0E1OUxmQ3RnbUhxY3lkVlM3Y2E0dmk1ajVqc3V1Tjl3R3RNaFlsMG9xUUxzMW0zTE9BbDNsUGJub1k?oc=5"
    }
   ],
   "ciencia": [
@@ -2740,7 +2747,7 @@
     "kind": "innovacion",
     "title": "El Ministerio de Ciencia reconoce a CICYTEX como Oficina de Transferencia de Conocimiento para acercar la investigación a los sectores públicos y privados",
     "source": "Junta de Extremadura",
-    "date": "2026-12-10T08:00:00.000Z",
+    "date": "2026-12-10T09:23:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDZQVnFDeWs4d2swY3lzYk9uTDktTjNubnRJazJyMFM4Q3NkbkVIM3pTX3gwdVhQejY0czc3LVFXRXlxalJGZHZsNFhaRXBrOXhIdzVaYjVVb0hRR0c0OXJoN3J0Smc3Wmc3aEFveEdKNzdfX2pwWlZ6Ym9UMTNNTmdnaEFGQS1vSWNmMndLOU1TckVWYXJYUjJoUndpMGI5MkdUZTBLd3pUZ2VVd3hsOA?oc=5"
    }
   ],
@@ -2840,17 +2847,17 @@
   "aemps": [
    {
     "kind": "innovacion",
+    "title": "La Aemps autoriza el ensayo clínico de una terapia avanzada para la enfermedad injerto contra receptor",
+    "source": "Redacción Médica",
+    "date": "2026-12-29T15:04:54.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQbzVHUW5zSDZZdXdFRGNxV1lKa3lXUkwzZUVlWGF1XzB1akhxMjZza1dhT2o0NkJ0OVVxMnNRRmFfVER5Yi1zei0zWFVlbHllUlhPZ1dBdWE5a2Rld3pKVktrYmtQa0VPN2RFRVpkM0YtRlgySk1mcEJJekExN0tlTnJMQ2dKQVhOczZ6Mlh6RVlGQkNkTEJrV0hLbTBZUF9NSlVvSFB6ZTVKS2dndFFRa084OHIwV2hVeEVpQUtpTVBrYXBZRjlqVjlLWHluWTQteXRHTEVkeG5NbjJYd3FJc3JnYlVHMmU2VUM2R1hRR1ZReFdpWHE4d0FLUDR6TEVORUM2WGV1UlpnXzJQcm1ZNVE3VTgxWmtn0gGeAkFVX3lxTE84dmNjcFlrVGlMZkdTNURrMTFQWGZqQ0s2cmhnSHRQWUNIZ0VjWFZNOVgwaXZHUGNiSmhJd2tmRmRQT29mRW5mZ0g0eWl6cTdWaWJCbXZwc3Z0SUV0LVY3OWhZa3lNSHY4N2VOZlZDOHRwRy1GVjYtbU03X21vRENJMXF4d0RmUVF2WFdka1dTWGNjWm01MkNIc29xaUtraWRRNzdRSnlUVlpjS2xSdlF1TjJEbmZudy0zeFBsdlgxcVJSNXphNDlOWWl5S0ZjeU16b0dwTzlGS0IyVlZMME1kQWxWcU5nSVlhX3k1akdzd044Mm8wRnJqV2ppUzZsMWZ5SjVyX29kcFFHR1NzSUxNQ0gwRUhCM0N3eXViaUE?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "La AEMPS da luz verde a un ensayo de terapia celular para pacientes con EICR aguda",
     "source": "Demócrata",
     "date": "2026-12-29T09:48:37.000Z",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVdyTjZnUjV4a1hTSWJ0VG5hUUdkTTE1VUVXQTlxYjc0Ynd3YXNtMnlJWlk0ZUVXUHJ1ZFRTRHdmbWxIb2NOd1VGTjNqX1E1QWxCSEZtTUw5QmxYckRKTDh4VGRoQ0kyX0UtaTlKcnhKTmxUQmh3cWdEVDUwa1hTaWVNSEZ6amVMR3ZMQjk2TS1yejhEVEFVWXBjRzdCQ19vQXhaalBSV245WE1vUEdycmxVU3A1WknSAbwBQVVfeXFMT1gzUWRsZTRzRXhha3prYzlqaHJETlVOdjlDODdraTlBeGZGYlE3OFBSeDlBcTV2bE1fSXdnemdwS1hZSWtDQW1mdUY0N3lfWS0tamRlbTBkb3B2dmtSM2RrdDEzT0F4R2c3UFozaFQtWUtGMVpLWTVNdm53cTBjZEdiVVdHbWc1WVRpUjVyN216OXZmUEI4a1RFUzFJSW9JYkhOZHYxOVJESy10THdUb3FISVBwMDVFenlTVzU?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La AEMPS autoriza el ensayo clínico de una terapia avanzada para la enfermedad injerto contra receptor",
-    "source": "Infosalus",
-    "date": "2026-12-29T09:47:04.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHkwMHRTb2taZ2RaS1puMWRMVUxwckJQdThfdDhrN25UUm9Ob2J4dGd3aTZ1VGNyMUtQTW5VbkUyMld2YXBXWmwtbkJFcWhqbXlPaU4zT1o5a001bm1DcHdSYlBlUmt3al9iWkR3SEhyd1FCNlAyRmt0d0lZRFlwbU1pSm9WYjJGeEZMLUZvOVF2d19mWTh6TV9QRDZaLU4wVWgtQzYxZzE0Q0Z2SXBNVlN5U1VqRTEySHVsNWgyamhCTTNwWE5CRnVrelBxaTRtQ2JjNUVHX2ZYdl9nMzJyNzVJWno3S1hzajZF?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3354,10 +3361,10 @@
    },
    {
     "kind": "noticia",
-    "title": "La Universidad Politécnica albergará el primer ordenador cuántico de Madrid",
-    "source": "Telemadrid",
-    "date": "2026-10-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVXpwX3hKU1p2eXF0YlBoWC0zYlJvVnhJLWpwcnM5enhnZktyU3d6VnA5VWNJelJ6RGgyYUg0WEJvSHdmZFlQVk8wZzBkZGV1QlNWQ1VKckp1Q1BKMEJOTHBkcTRGZENwNDl6SjNnemxGOFVYUTRZSGtGMGxxcGhwd1JkUTB1aHZuWVpQdHNuVk0za1poU1pFb05sTl9aQTF1RXNZcllNN05WZzdIZmtZVmJMUWJ6SFZ6WWVfVFo1VE9lc2RhdFBhLXBXM3FFRWRJTkdpLXpsYWdEc0xuRkNFS01PWmN6Z9IB6wFBVV95cUxNOW52QnhoM1RpSDhvSnhlcHVpZ29lSGtwZl96VGt2OVo0LWdMclNRR042NlNCaWw5WFVFVHJjeXN0R0pqRGtKNWFJaTk5NGxpZXJhX0lNcnVYZ2RDMUxib0oxcUJhckdUNF91MFpkNHFfYmVwOGpOaFUtQkhDbW5lM0pZZW5qZkZ2TU9DekwyN09tMFZjWmFjNnRWSERQbjFJNHlvUW5mT0dSWjNJY3dFbkNSVEdfckZEUzRLTUljcS0tTFEya1kwUVlWbzkzQV8xdVd5SXNYMkdGZHA3bTI2RnN4OGc3dEVKeVpv?oc=5"
+    "title": "Madrid instalará su primer computador cuántico en la Universidad Politécnica a finales de noviembre para universidades, hospitales y empresas",
+    "source": "El Diario de Madrid",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUlVNV9pVUR1U3l3T3BSVFhQb2JtOHQwMDNjMnNRY2pUZVR4dy1udDFScUZBZGQtOTVoanU3dlNLLTJvamhvcFJKZ05SblZlZVBtV0NBMFJBRGx4a3BndEtVajhXeDNISU1qYWNJMGNBMG9wQV9hOFFTY0VEUllTbFo4UGNISHR4OXJ3SzJmM1lTNkxBdnRBc2gzU2d6ZHNkcFl2MUhqU1V0OHdDV3paQ2tYQlEzeTNjLUIwcFA0WWRORDFwdEtqMVdvb0FqX0c0WVR4NENheVLSAd4BQVVfeXFMTW1YSmNUV2lVMjkxZ25nbER6U2REdnFHMWhKTk9fLW9RZXJLUGFpT3NCUHB3d3NvT1VRcDl6cHJmTVU4REhyaFFEMEY2Uk9fc3pxWGJLRmJQem1xVWJqZ1FDUS1LUmRLZ0dlaUdFam5GLWh5dW9QeDh1QXN1b1RKWWdVYzZhRnlCeEtfWWZXS2M0ams1aG90VEtBWXd6bUtDaXB0Y21HalZpbFk1dFdfcnVHN1NyU0lKSWE1QXpEdmRyeDFjb1otcXI3TzVTTS1lMXpEM241dnZIRTdlQnB3?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3696,10 +3703,10 @@
    },
    {
     "kind": "noticia",
-    "title": "El Gobierno de Castilla-La Mancha y la Universidad de Alcalá impulsan una cátedra universitaria sobre memoria LGTBI",
-    "source": "Gobierno de Castilla-La Mancha",
-    "date": "2026-12-03T21:25:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVZ5QVpJUXJlTkxjM2JQbElCc2s2QzJCSE9mU0d0WmhCdEJZQ2FQZm4yUlpMX01XQ0hvYlBfWXVvTXlDNXp3UEE0eFp5N1Z3LVNwN2UyUy1EQTJIcXZ5ZDdmU0IyMlFHLXJGWFhVVlc1M1FOWDdJYWtraUV5OUVBa0FVbHBwQUpZQmx2Q01Kb0Q4aEIyeW82dGFKX0RYZVVmVHZZSXh4TnB0R3NXZ25GZWRMSkdFdm1Td0FsWUpFdlk2b3h0UUJ5Q0RTOHNqeXFlekJwTUxqbjNhUW13ZGNhVklZOTNKeXM?oc=5"
+    "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
+    "source": "Universidad de Alcalá (UAH)",
+    "date": "2026-12-17T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2ZNQnhTelpwY1JzSmdSRHIwR0dmbkpDMkViZU4wT3hTZlU1eENPMkxKb0g2LThhY1FRYTBOR3RCQThyaXp3YTVaeldCbE5PVEhsUE9uWjVqYWFzWkJqa1A4NWZ2WUJlX0cwY3Z5YWh4WUlTWGZJbW83dUtzc0FwVXZBNnNXY1hFd3dPN21NcmdpYVVuQWpTdENOek9wVUVEX3JRVEI4b1dJUGdwd0w1Ykp0enRZLWdwOTBPTjhSRTJwVGVPVU5mSkZjTmJ0S19tWDl6UDNZMkhCTUtFb2x6ZVA2YlBMTGZaMGFyeDFfYUQ1blctaTZTdGd3RVlGVG9OcXA2a2I1eHRfb3dSR1Bj?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4184,7 +4191,7 @@
     "kind": "noticia",
     "title": "La enfermedad rara de la pequeña Olivia: la discinesia ciliar primaria",
     "source": "EFE Salud",
-    "date": "2026-12-29T09:17:01.000Z",
+    "date": "2026-12-29T09:21:07.000Z",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01ZF9wUmVkX0VJcG9fX29vLWZCQUkyalJiSF9vS3pNVkJXV2RwUWdndlZPVHlidVItV2w2a0hXNnBuQWVCTnBoVzVJcWI3a2JuRkxteV9IT04yUlVQekVaQzQ1Rkl2T2VuT3NTQ3QtYVpYN281?oc=5"
    },
    {
@@ -4327,6 +4334,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "El Rey pide a Feijóo que forme Gobierno con la agenda sanitaria aún por definir",
+   "source": "Gaceta Médica",
+   "date": "2026-12-29T15:19:39.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHJZOTJLSnBvVTB3SFBJNld5ZXNRVVpqZm1qZm5YUjJZTVFzNzJ5Q09pWTRyVjdiT0RNeC1kaGxOVkp4R21HTC15QnVYZnZabmdjN0VuTjRNTTRsdmJ4RDBEMlpHVUZ1T2htN192U19sSGJzVlF6ZFBpUVVZaklUTVlMNjJ6OGtDeTU4MHdyX1hsYmoz?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "'Sanas Compañías' supera las 676.000 visualizaciones en su segunda temporada y destaca la contribución del sector privado a la salud",
    "source": "iSanidad",
    "date": "2026-12-29T14:34:42.000Z",
@@ -4348,14 +4363,6 @@
    "date": "2026-12-29T12:12:06.000Z",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KS1BIREE4RXBTQU1mREN6MV9OOGpFa2VVcUkyamw2MjVCTlRQQXFodjltQmF1MklHT0RneDgxUVZ3Z2I2QW5VQlpmTW9sUk1sVGpnbjRCOEhFT25HY01HdjdsN3ozVl8tWDJzZUJ2VXB3dWcyUF9jMnZsWFVhZw?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Muface militar avanza en su concierto: \"Se espera su firma a primeros de 2027\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T11:38:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT2dEOWlFb1RPelBIazk1ckh6VnFtNjNuT2tsVi1JcGRiQV9acHMtaFgzd002QlVhak5LT0J4QXZMQWwzWFRrMERfRkhXVUlxeFdRS19NbjYxREFid09mRkVWd2NwYV81MU9FeFdfeV9WUFBSNl9TREhrUXhvTWEyTUx0VDFDWWpkOGc4NXpGZmZ0U2Y0Ri1QdEF3ZUdWaTlpSE5lcmxaWldDWnlqdGd4VlRVYzl0Wm1IM3BBajExSTkxOGJhQVR0REtoeVpFbnVjcGRIQndB0gHbAUFVX3lxTFB3WGR5UU5mMEJtV2NPVm1pRk0zUy1MQ1B3SnNmbkpSSE1oRjZ0NGttQ1FqRXBrNUFJVEFEMUtpR3djek1JbHEtTUZqX3VEOHVZWENkdm1uWUNqWV9fNlYzT1dzTXlyWUNCeTIyOTZzQnFYZjhhSTF6dFpmbjI4MlZ5bWhlcHJsTUR1YjdWbC0wVS1KNlkzRnpXMFAtMVJ3NWUwaEJ4ZDhHNGhoSTdjYVRkajdLdXBlZFFJaUh0aXc3VzhfclhaMlZrUnJzbTZxdWJwdUN6Z0x3b1I2TQ?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -4454,14 +4461,6 @@
    "outlet": "Redacción Médica"
   },
   {
-   "kind": "noticia",
-   "title": "SATSE denuncia ante la Inspección de Trabajo la saturación de las Urgencias en Madrid",
-   "source": "Gaceta Médica",
-   "date": "2026-12-28T15:24:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWFUZDNRdGp3NEhfMlo2UzN2NmU0NzFmdUJMSzU1cXVHOUswMlBnQ0hueUNsbVNIZlZUV1VyQUxZN2cxeVFkYkZLMGxQd1BERG8xWHhGR0xrMTBsU2NReFMtR1ZINDZJOEFzUG9FUTFfQ1lZMEtiNzFQZTFtZlozSlF3NjVJci04TTExSUlVY2U3eGd1b1ZXaHIzQzJlQQ?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "La inteligencia artificial llega a 150 consultas de Aragón para reducir la carga burocrática de los médicos",
    "source": "ConSalud",
@@ -4476,6 +4475,14 @@
    "date": "2026-12-28T14:14:15.000Z",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSm5wSDVBOG1zSGJKaFBJa2wyQnY3WFk1M2k1aHZiN3RMdlh5Y0luRlRHcl9kcTN0NVY5WVYyekdwMW14Wm92NlRBRTlRQ2FYRWlndUtpd1BRLWo1dzc1RDZobzNucUxKTDE3aEJ5amRueTJUMWg3ZFZxZnhxcXVqZzhUWkpleWFnUmlLZjM5NnBNbGxodEJURm9fTS1UcDJrZld6anIxNWVBN2toOW1NNHB6RjYtYzZKWGxGb2ZCSTFPd1J2THE5YjE5d2NtbzIxRTZ4aGxRX0lUMkdoYkRhbFNtenJGQQ?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Atención Primaria consolida su papel en Facme con la reelección de Inmaculada Cervera",
+   "source": "Redacción Médica",
+   "date": "2026-12-28T13:55:11.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWUJMYzEtN3ZaSlc4OE9FQm5XdTlDQ3RmRnBDa2owTExlSEtaQ19ybXRKVml5ZnVJaW5qNlVpc0E2T0xCZmFFc1BCSzY1NlpGZFhUZDZUTm9kV0JoMFJ5YWNQVl9Renp5dnZ0VUlNRHczTGdLYkNkUzFUQnZPWkdIWlE2Y21kemhGa2NMSXJ5QVlpRkRmNGZ5WTVYUjBYVFBTT3hZU3VDYXR3bzRqMmg2VDlqd2thTWU1aHpKa1dVanl2LW5KZjA3cUpOeEIzUk9RNUZtd3lnN09sRWtzdE5GYzVwNmtfaDlSQWR0bTRPZ2l6TnhSbC1mcEFyclRNQ2JCbC1TbzIwYlHSAY4CQVVfeXFMUDNxWDk0ZnpmS002aGhEanhmekcxSFgzVmlrVkR5RzdiVHBYX1VRblgtN055M29KVnFmTWlEY0x6bmV1ZFJJc2RNN0VDeFVyN1FLZFh1OERBbnB0cGZwUjlzcWplTWNtVi1vRG40ZGkxanNQSjlqakRTUnRjTy1XQndkN2U1eU1Ia2ZDTzlzMWh0Z180ckJyTXpFNWMtVUR1akN0ZW9yNGptb2J4N044eXVsbmVLOGlxb1NqUmtQNGpYdUNGV3VDR0F4akt3QU9idzJBWVljZnBCWWZkQ2t2b2ZDNG9WUVNCVmNZbnRjTFdOWHczLXNFWmVxUUNzaEh4S01UVzBLckJKanR2R2ZB?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
