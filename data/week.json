@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:28:30.960Z",
+ "generated": "2026-12-29T13:17:21.294Z",
  "since": "2026-12-22",
  "until": "2026-12-29",
  "sedes": {
@@ -340,6 +340,13 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2dfWFlESG16eFRuU1lSMmZxYmdYdjNVWnViSkVfUjA4NDZKVHY4WVJuR0FiOFBOclQ0VzloMzB5cVNneHQzbW9oV1dHakdrMl83MTdha1lYejg3OXZyaDlock50S3R3UnQ1RF8zNlFUallFZVRpeGhPOXJqZFkzMHJFUUp0YzhuX3hBNFpR0gGTAUFVX3lxTFBuWkozN0YtSUlMOEhubU9kZVdBNy1kTTIydmlMOUJsYWY3a002ZFB6RnF5SVptYTJENUxsNUk0LUwycV9rVTNzbUdPUEdGWC1xWDJxcmdPS0Nyc1B3S2ZMdmlKOVpWUDFsZDlKNFJkMkQ2SlE0bGdtOEN2ajhncFZ0QXNkVGFRSUlhdFQxX25FOTVZNA?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "El Hospital público Ramón y Cajal, reconocido en los Premios QSIA España 2026 por su innovación en la atención cardiológica",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-28T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHFrbkpEcE5BVS1WNFdBamFzWHVrR2wwZ2JzTURMbm1qQVBUeEdsWEdEUmc0UVhwaVNUcGF6SHBnR2VXRXZmMWY3dkZHQ0N2OEJvUDM2ek12ZUg5QVZEWnhSXzFCX0NnbU43Ynlub210c3FtQjFrQUFlUWZCWGhTOW9nZ2JKWkNUS2t1dWZka3FuVllpOG9STWljcXR2SjlSVFh5VXR0M1NUM3ctVVQxUkxSNDZicEdqN1pDdGJYVFRIT2VVSGxYcmVyOUhSLXZrdjcwWi00ejVjMWlraFBTVzdvTQ?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did Not Achieve pCR (MK-2870-012)",
     "source": "ClinicalTrials.gov · NCT06393374 · recruiting",
@@ -436,13 +443,6 @@
     "source": "JHEP Rep",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1016/j.jhepr.2026.102136"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Reply: Does time-lapse imaging of embryos improve reproductive outcomes in IVF/ICSI? Individual participant data meta-analysis.",
-    "source": "Hum Reprod Update",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1093/humupd/dmag043"
    }
   ],
   "clinico": [
@@ -2058,6 +2058,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El CNIO estrena en Madrid una máquina que lee más de 40 marcadores en un mismo corte de tejido: así se ve q...",
+    "source": "OkDiario",
+    "date": "2026-12-26T08:28:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNC1TOW1qd2E5UzlrMXpYWUFCUXp3SFphYjcwWDN1b19XSXN0ODJHQ3RTT3A4c2s1TVhrMDlBczd3dGVZbzNMd3ZfWHktUHo2S2Nhdl9MUEVJY3pXbEQxclZMOWZtcm5EQjRNWnhIdnZZM2J5UEdDcjh4aWZrdWJTZHRlcU1TZ0Q1YnFxMVlCaEJpSFh6Z1HSAZsBQVVfeXFMTnJLN1JNanl0VENQeHV4TlNLaE1fQjM1TXJFTHJZdDRBRFJ0cFRNTkhNUlZacWI3NnA1c2JhVWthMTh4b19mT0x3NzhEbXdOV1dfSzBYZUxOUk9NQkNzNEZTVW9LMGlEdXZGOFhlZDJob3FoNXA4d3NXcjBmUXNFVko4MElrdDBGd01WNDVjS0V5SWphNkhCMGtNTzA?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Una molécula guía dirige un compuesto antitumoral a las células del cáncer de próstata en ratones",
     "source": "Revista Pharma Market",
     "date": "2026-12-23T13:00:00.000Z",
@@ -2330,6 +2337,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "Sanidad financia un 33% menos de medicamentos huérfanos en 2026",
+    "source": "El Globalfarma",
+    "date": "2026-12-29T08:33:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnJwTjRmdHJXeG5iQ1RLeHlyM0c0YVlRLTU1SUxzWm9nUFNmWFZ4TWVhV1Jhc1d3c29fWUNXXzh4bVVRbm9yMmhvcFNvUHBGM281U21NUmd1WEs1TkNzREMxdEtXV2ctYUhSNHM1NndaVndiUEYzaEN6ZzdSRkV5MVBMRndRX0s1VkFuYURjdDc3UQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Sanidad insiste en su visión sesgada del acceso a fármacos innovadores",
     "source": "La Razón",
     "date": "2026-12-29T02:34:09.000Z",
@@ -2425,13 +2439,6 @@
     "source": "El Globalfarma",
     "date": "2026-12-22T15:10:28.000Z",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zVVd4VVJHSzBQQ0dNcl83WnlLa25OdzUxYldTQzlJb2dCUXhsaEhtU0d0YUJYbVd2X2Z4OEZfSDlZcU5fd0E1OUxmQ3RnbUhxY3lkVlM3Y2E0dmk1ajVqc3V1Tjl3R3RNaFlsMG9xUUxzMW0zTE9BbDNsUGJub1k?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Sanidad estudia modificar la normativa sobre la prescripción de medicamentos a través de plataformas digitales",
-    "source": "IM Médico",
-    "date": "2026-12-22T13:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTEdpR0t0NTBVeEQ5Z3lqNS1XVGw3ek5nNl9KZU00RjdxLTRtUUZhMjZJZXJFQVY2YmhLY0hMb2xvZ1JIckV6RVZESVUzZnRyRFA5cDR0dnNKa1hkSTZTMzJjZm1TemEwQUdQZFc1OGI0NDFaTGE3Yl96VndqQ1RBOGx1QVg1ZzdSR0lTZHI5OEp2OVN4RTFYTEI0SWVZeHREOUlYNll3SERnd1FrR0FfVzl0U3MzSFBRb3lQRGpJalI0UdIBvAFBVV95cUxNRlRBTTc1QlhRNDZreGlDcWlWLXdHd0pEV080M29ocDJRZmVQcUw3N2N1NGxHZnpCdjlYQ2NOV1hBOUl3WDd4Y2ROM0o2UlFreGtVd1RMS2RrclBvMnpBOEpEc3JGb2E2Q1gzeEtZQUNJMHA3eGUwZEsxemlSbnRwM183RDE3UElaYTdhQ3dXTzJ0ZWRUVEhNeG1aWDBJSzhfR0I1TjQxZnBYR3U5N1NsdmNvZHItWTcwTzk1Vg?oc=5"
    }
   ],
   "ciencia": [
@@ -2659,9 +2666,9 @@
    {
     "kind": "innovacion",
     "title": "La AEMPS autoriza un ensayo clínico con células estromales mesenquimales modificadas genéticamente para tratar la enfermedad injerto contra receptor",
-    "source": "El Confidencial",
-    "date": "2026-12-29T09:06:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemFJWFhEMnk5cGkza2pYTEtPbHpibnlsNUFLZTRmVU9saHppOXdDV0RSQTROTFFfU0p0a0pJRFdPM1lRRVNqYVFQcDhsUjdtZ2ZDb2tVdE4xYzE5UHQ1bEhuT01oaEFKQVlrVlNtNVA5bUJNRm5OUUZhMVo2aFpZaHp6WXFDdERRT21FanpzVUFVcm8zLUVUUzVTRkRFS0hjQVo3cU9VTU9HbWEwdFNHZnJVQ29nZw?oc=5"
+    "source": "Quirónsalud",
+    "date": "2026-12-29T09:38:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2ZrVmNNT0ZqQjRGQkVLUGtVM0tSUWlIbmtrMm1VOEkydFBlVWZoSXIwektrVmRpVWhXdTktNHNINllsVjIzZ294LWJiT2ExUFlHYjJHUkJUUUdlMXZpTGJXS0gzMGFOaEdOcHM5cEtTQWlhX2xyem5iaEZsdXV3Zi1iSzE1alZ4MVdJZ2lmTklKLW1HYV91UDJhZEVZZHV2d0h3TTlwV0lSQnpkdHN1UU9sd20?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3500,10 +3507,10 @@
    },
    {
     "kind": "noticia",
-    "title": "El Gobierno de Castilla-La Mancha y la Universidad de Alcalá impulsan una cátedra universitaria sobre memoria LGTBI",
-    "source": "Gobierno de Castilla-La Mancha",
-    "date": "2026-12-03T21:25:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVZ5QVpJUXJlTkxjM2JQbElCc2s2QzJCSE9mU0d0WmhCdEJZQ2FQZm4yUlpMX01XQ0hvYlBfWXVvTXlDNXp3UEE0eFp5N1Z3LVNwN2UyUy1EQTJIcXZ5ZDdmU0IyMlFHLXJGWFhVVlc1M1FOWDdJYWtraUV5OUVBa0FVbHBwQUpZQmx2Q01Kb0Q4aEIyeW82dGFKX0RYZVVmVHZZSXh4TnB0R3NXZ25GZWRMSkdFdm1Td0FsWUpFdlk2b3h0UUJ5Q0RTOHNqeXFlekJwTUxqbjNhUW13ZGNhVklZOTNKeXM?oc=5"
+    "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
+    "source": "Portal de Comunicación UAH",
+    "date": "2026-12-17T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2ZNQnhTelpwY1JzSmdSRHIwR0dmbkpDMkViZU4wT3hTZlU1eENPMkxKb0g2LThhY1FRYTBOR3RCQThyaXp3YTVaeldCbE5PVEhsUE9uWjVqYWFzWkJqa1A4NWZ2WUJlX0cwY3Z5YWh4WUlTWGZJbW83dUtzc0FwVXZBNnNXY1hFd3dPN21NcmdpYVVuQWpTdENOek9wVUVEX3JRVEI4b1dJUGdwd0w1Ykp0enRZLWdwOTBPTjhSRTJwVGVPVU5mSkZjTmJ0S19tWDl6UDNZMkhCTUtFb2x6ZVA2YlBMTGZaMGFyeDFfYUQ1blctaTZTdGd3RVlGVG9OcXA2a2I1eHRfb3dSR1Bj?oc=5"
    },
    {
     "kind": "innovacion",
@@ -4139,6 +4146,22 @@
   },
   {
    "kind": "noticia",
+   "title": "El Muface militar avanza en su concierto: \"Se espera su firma a primeros de 2027\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-29T11:38:01.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT2dEOWlFb1RPelBIazk1ckh6VnFtNjNuT2tsVi1JcGRiQV9acHMtaFgzd002QlVhak5LT0J4QXZMQWwzWFRrMERfRkhXVUlxeFdRS19NbjYxREFid09mRkVWd2NwYV81MU9FeFdfeV9WUFBSNl9TREhrUXhvTWEyTUx0VDFDWWpkOGc4NXpGZmZ0U2Y0Ri1QdEF3ZUdWaTlpSE5lcmxaWldDWnlqdGd4VlRVYzl0Wm1IM3BBajExSTkxOGJhQVR0REtoeVpFbnVjcGRIQndB0gHbAUFVX3lxTFB3WGR5UU5mMEJtV2NPVm1pRk0zUy1MQ1B3SnNmbkpSSE1oRjZ0NGttQ1FqRXBrNUFJVEFEMUtpR3djek1JbHEtTUZqX3VEOHVZWENkdm1uWUNqWV9fNlYzT1dzTXlyWUNCeTIyOTZzQnFYZjhhSTF6dFpmbjI4MlZ5bWhlcHJsTUR1YjdWbC0wVS1KNlkzRnpXMFAtMVJ3NWUwaEJ4ZDhHNGhoSTdjYVRkajdLdXBlZFFJaUh0aXc3VzhfclhaMlZrUnJzbTZxdWJwdUN6Z0x3b1I2TQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Consumo propone la creación de un sistema de vigilancia sanitaria para suplementos alimenticios",
+   "source": "Redacción Médica",
+   "date": "2026-12-29T09:53:46.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcV9Gclk2ZXZleUROS05RcjROblRpNC1Tc0lmVjYwZUN2QkxMd1RBZzVqV29uR3VLbE1XdnJlM2NEQ3JrbGVETnBtMy16VGNfQWFnNkpyTmdWZ0kwazZXU2djdjJXZmJlQXlkVGtDOEYwOUhXMkw3VWxqTnU3UEJ3VnktYnJ3TlA2dEVBb2dCSkthQXhrQVl1TkhlQTBsQnBJU1NPZGVzVjhDeVFINVVJZTljWTdWWFFoZFhQMG5Xc3JnOFljQjJIZUowRDhHSHo0UHFlTnZtOUVXUGlsVm1YcHluWlB6YzFCLUtpRjJB0gHzAUFVX3lxTFBXRGlXOUdMUy1adF9KcEw2UkRpZ29DUnN4UHQwZ09VNEItdHZkLW5jTDczekdSSmFGTXh5Snhxa0R1T1RibUVhUXJ4bVIzVW94Z0xUVm9kZlByaWdjdE9Pa0JBaVJacmJJRjVJX3BQaVJIZzl4SFFIa0FpUFQ5WmVmZ25TNzJqdW1wX05lWWVZUjRZNTI3SWRBXzd3Rlo5dlhfSlBackdkRWdJOVNXZV91ZnRiOGk5V2dkamR5MUlTN2NUS2xLSUtEbEdiNmNfNnpaRnhXVWtTdUpRWThfMzB5TkYxcHFQOFM1SFNqUm5kYkRCUQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Así se vive el repunte de la gripe en Atención Primaria: «La capacidad de respuesta no es ilimitada",
    "source": "Gaceta Médica",
    "date": "2026-12-29T08:21:43.000Z",
@@ -4291,14 +4314,6 @@
   },
   {
    "kind": "innovacion",
-   "title": "El Tribunal Supremo blinda la confidencialidad del precio de los medicamentos tras el debate sobre una terapia avanzada",
-   "source": "Redacción Médica",
-   "date": "2026-12-28T10:50:45.000Z",
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPVHpEVW9tNFVKb1hIZEpkSFFPNThNanF6VTVYYzNjd2FHZ1h0bWMwUXViUDJuWmljYXBEQUduVzFzdFJfdnFvajY3djNwT1dma2hreWNQNXVvYllaSGpLVVQyZkMzTTZYN202cS1sajZWckNacHI1TWlRX2I4TGtrc1hHYlpscVRJVEdlSnFIRFp0V1c3UThaN2Q5ZmtpR0l4MGc3elZaUFdLTGt2b2FSYzRfSU0wbDM0NERuMk9YN1FwckVFRFpxN1BpekkzaHFjZ2lGZXVtaXZ3ZDVnT21IRFR6d3JlUHYtRGg1X0NiVmxtb0JaTS1BUU9RUEowcW0tTDU4OXhFZUkyQl95OVM2OUFOMmU4ZUxGMWpyeUxDYVlxZ3cwc1hORHdnTUZaOFHSAbQCQVVfeXFMTjJOc2QyZ1RFbGlZVmkzUWN5U0F0MTFRaTVpSUtVbHE0TXIxbXQ5QXBHS19FTkkwcDRIREFEekE0QmtvcFBURmh6SnEwcE9HRXVacloxazJCS1hBSEFLS202OHNKQWtNMXNFVkxfMG11dU5GUHlZN2lOaFJMcmxSQ0x4N09tRF9XcnBFSXJOYVVubFMzcnpKM1pUWS13bWtOcXlEOHdCRGJtX0szaFVPSk85Z1h6SXczeDNEWUxzdUk3ZXpwOXZEbWVIV0ZRYWt0bzl3Y28xd0FHVFByRW5TeGVMU2szTUtVd3FpUFpDRU9mTDlvb1piVzZ5SDUtdzZRQVc1clByV0Njbl9OSUsyb3RGMkFiSTRXWG84MWtVVzJkSmdRY0JGSS1HQy1haUptTnpSa2U?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
    "title": "Nace el Centro en Red de Terapias Avanzadas de Castilla y León: estas son las claves del nuevo proyecto",
    "source": "ConSalud",
    "date": "2026-12-28T10:45:47.000Z",
@@ -4312,14 +4327,6 @@
    "date": "2026-12-28T10:36:20.000Z",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUZOX0R4UGRkRUVoTHJBZnpFdXl6d0h5SWFRclJ3OUNqdER2UUkwOVA2V0NPc01pdUFCSDV1dnZ2QVU3TU5FdWI1dUhsbVJuWnhiSUhRRkhHcm9RNWxTWFBjLWd0WEg2bS1LQm52azg1aG40dnFsc1o2TUtYZEFWdC1SREU2TlJCYndvSjdPZkpTVTA?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Castilla-La Mancha amplía el cribado neonatal para detectar hasta 37 enfermedades congénitas",
-   "source": "Redacción Médica",
-   "date": "2026-12-28T10:19:03.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQV1ZIX1gzV2hmS3hxM2FDMHJ1bWVWSDdyX1F4TENLYWh1VmotTXliX3NmQWFPT2FiN0IxUzFsSEFDZ3puUlNob2t2TUY4bjZqeWx5c25RWGtHX0JDbmVuQmd6bEVsdjJlby1lc2hhbU9ZbW5lV3NZZnllX2xnemh1Q0JQaVRDS1drVG85QnloMWwwMlh5VlJTZnhBRDNvaF9sdl9iQS15bUowQ1VuU2NobVI3V2l3WHlSbnpPUjFqUkdGWEVadTJXeXNCbDJMc09sd1NqVy1sVDdBTm1RcVNOT29BaVpNT3pWZHBWWmxnSXc2eEk0OGRxYTd5MTZ5Tmxl0gGGAkFVX3lxTFB1UmVPeGZuX1BPR09QdlBtOHlKQ0ZCRTRRM1ZXelJxUVFmOHFtU3RTcUFQUUNibVAxSFp0SUt0ZDR1N0l0Z1lYcnJpTDVSZjN4TEJUTnIwbEJ2TXJVT3Z5MldtU09iNHc4MkxmYVV0WTVZQk1kczlNSDZZb2xrVVl2S2F2ZUVQcWFUaEhaSGFXQWpMdjVid0dNaE5PNmtsOUZsMGt2WjVwX2QtejBjeHpkOVFQRDd6UUlUVjRKM2F0ZmJWdWVpc0thUC1YNzRqSHAxTFFvWTZwZVJoQmg0NV9Ja25IZVhRcEJDeThzVEwyWFFaLXFqR2F4T0E4OTQxekxXeUJVblE?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
