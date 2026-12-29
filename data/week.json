@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:22:28.978Z",
+ "generated": "2026-12-29T17:30:56.269Z",
  "since": "2026-12-22",
  "until": "2026-12-29",
  "sedes": {
@@ -1031,6 +1031,13 @@
     "source": "Fuenlabrada Noticias",
     "date": "2026-12-28T14:32:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMml3WWIyMm1pckpMTFNsUmFpRHBBWTRwZ1l5ZDMzczEtdFJJUXFGQ2FVcmpNQXV5NUNFUE40UEhpWWY1ZWhmb0U1MnV5UUlKNEx3ZTBxSlQ4OUJhVzJHSDB5REVGV25OZXhCdDJHcHlwVVNBY0NodmFldkdka0QzVWtsZ2Qxd01FSHJtUjdBcVlsalh1SGxqTEktbUYtM01NdEQtTHdUN3dmdE5hOW1PSWRkaXYwUnJxdWp4bTZjN0pJVEZScjIyOU90cGpRSjd2R2hjcjNR0gHbAUFVX3lxTE53cFUzcG5FMm5tZWZWSjRoQzBEYlRwWnNaNW5SZXZvNDVQU1BuYjQydVNobTF5ZU83VWZvT0JibVlya2FiN0dFNE13RVh2V21vQkRKUlAwNjAwLU9EaFZIcVE3VE1ISFBiZ2c0SldVd0l2RVFEbkhJdHA2anZldncwNFcyYkpOSnRKVUtXcF9FdlZxNEY0S3BvU2VCZk1xZlRfazBqSTJYalVOcnE5UGw1UFROb3dLenhiSlJrbG5nbjFOVDBtS1dsVWpsX2pHazdtVGZHX2pKMWdvNA?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Ayuntamiento de Fuenlabrada destina 53.400 euros a 267 estudiantes voluntarios",
+    "source": "La Voz de Madrid",
+    "date": "2026-12-28T10:16:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTkRoOFhPZWJmMk1FdlFPTVBxa1B5WmFtY0Rsb1Rxb3h1VC1lcVh0Ym5FOHVTVkFzRnpnUmNRekZBMlhPd2cxNkJTOXdQRHlCbVdPZjMtSEZhZkgyYWFRUHlUTzVlSUJkUF82aWFVclNIY3FmVGx3WHpaaDZvNWljcHBJTFBMRnhaelZkU212OVkwdlUyX0NleTlrSk1vam9aVkR6RUdxOHZvczQ5b1UwQWxnQ2pQdHF2cFBjeEpJcjJkVEV0MHRhT24xeFRkZw?oc=5"
    },
    {
     "kind": "noticia",
@@ -2426,9 +2433,23 @@
   "csic": [
    {
     "kind": "innovacion",
+    "title": "Descubren el potencial de una proteína casi invisible para activar las defensas frente a infecciones",
+    "source": "La Razón",
+    "date": "2026-12-29T11:37:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSHItVVVLa2stT2dxSlVQWDNvdVRKNmI3LXdqUE5uWl9ZY3hwQjkweXVhVGJaOXFfdDRrbUZpUU5pdkNLX1A4ZjhPS3NtejRKVXNscjRuTVJZanVXMllsRzRpcTZtbFNJbXp6dU5RejB5NWc5N3J2T21PTTM2ZE4xUkpCbDJyTTVLNGJyQXhyaHBXRC1HejdmSTF6b01YTi1DZXZkeUVlUjE2U0MwUE9IeG4wRDZPaHhLRjFKUFpheVB2dTJjcW1OQW1VTVN5Q2R6cENiT083cURJbVVuSTJN0gHzAUFVX3lxTE1taDROMHZFaFNJd0wwT3pGMGRhc05xcGZfSy1tYjVaamY4c25XT0w1N01ON1g3eTJJZW5jQjNMcHBsRklEajd4MnVJNlkyRWtlOV9WdVBFZFRmZFJLNWxlM0g5TC1ZMkVVdDgyeXZZY3BRX3Q5MmgybVNpS0pNaXg4aFdvemduMDJvQmZHR19HcmdDRDFFcXVhUGVhUVBuOEJWU2JrTTE5aEVZWDNjUjdoUFpGNW1xOGlVcldVeFZ2ZExlbkx0eHZidG9ZY05jb2VRbG5fTXpLdWozSTZJeFdHdWIwRF94Rm9obUlaQTlXc2h3TQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Indra y el CSIC se unen para acelerar el desarrollo de tecnologías avanzadas y su aplicación en la industria",
+    "source": "Europa Press",
+    "date": "2026-12-29T10:16:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd3FOSVV5eUNrbGd5YUViNTZmMk9nbi1TTmlXX2tPRnpkb3lUNE1LYWVkOVlWRFpVRXNoVlIyZGk0aXVmVlBqVEI1RkMtWEdaV05BbVBPTDVKczB0cGV1OWZoM2dVd1dHZGQxb2Y4djFmQjRQZzBuUzlCeFdUcHl5Smc0d0kycm9HWXJKMDI1WTF6d2tBdTg4TERjQmFna0Z2UG5oVEU3X0ctYkt3RUVhNVhMNXZrRG5SdGhQcjZZYWhtRU1FWHFLeHNKcUlwN2JucE1uaHFYUElXQQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Atraer para retener: la estrategia del CSIC para el talento investigador",
     "source": "Innovaspain",
-    "date": "2026-12-29T06:04:04.000Z",
+    "date": "2026-12-29T07:08:56.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWwtcW03SXB1VjNuOFQ2NlhkYU82QTZnOWpOd3RHMTNualp2QlV0ZUU5VDQ0dlFsSGxUX2VTMng1bVZLZ3NwZmoxbDhaX1pUVUtORHg3OFVnVzhKRUtvc2J2eTUtXzk3TkpQV3NpRkZNMUhaVDFPMHZEN19xQkFwbEt1aTE4MzJsTjFNSFV0dFo5WV9vY0JTcUdQQ2ZKQQ?oc=5"
    },
    {
@@ -2437,6 +2458,13 @@
     "source": "Infosalus",
     "date": "2026-12-28T10:40:12.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUVFwbllGU0dZd3gzT1MxTlExSU4yUmdZZXhMN0RsT0FPSUc2Sjd1Z1NOM3BmTUFJaUlIVk1tOVNXWUF1ZmlScGhiTF8wa1RlQmZOemtMNXRhcHhkYkNaUnB2N0JEcXk1SGtrRVBFWUNncTlpc2Zhc0dWa0JCQTlMdkllRGZZdGlkenNzWUFoUWQ5bmxpallPRHhBSkY4aE4tdm55ZVVsZFRod29GTVFKNTVJQ09NUXR4VFBBTUxmYngyd20yYmduVkRUYkJJU0xuUHhndnlvUWVNcTBUelVRcWN4cw?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La activación de una proteína en cáncer de ovario transforma sus células hasta semejarse a las del tumor testicular",
+    "source": "iSanidad",
+    "date": "2026-12-27T10:28:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXQwcFZlczlfbHBhbmJQajViM0gzNlo2bTZ0Y0o4WGZpRXRrUmRPNExhd1FHa2w0aUxsSTJ3c1kydEU2eWtJc2N3dm0tOWhvMzh3ZmI3RlZQa0VVZ1NBaTVnT2N1cW1YYkJwR04zMlhvM21XZHMyWTZjTVJvQndhRTk4Z0RJUTFSRmxzcXd6SmZHbXVCLWJwck5PcUt0SS1ILVhtS01MMHVzSDNDcGVNVWhFdnhOeXRGZFE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -2514,27 +2542,6 @@
     "source": "Salud a Diario",
     "date": "2026-12-22T15:15:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeDR6eF9fMTBXd1l6V3FMeEdxM29sMHdyZS1yVE00X09lVzdaVmo5VmFfOG9tcm45aXZPSjFuNmREdS02T2hCc1JaSUd6ZHZGRWlyN0UyRGNCeC1FWFJENUdGX2hKRDJCQ2lsdFRiMW1sdm4tWnFna0ItMEk0UDNPUGJqYTYzMUppM1VzcndWUnhaQXpYQjhKaTJpdHpBS1BsbGQyOE5DOTR1UkhvUXFndjhhdHZQa090Y3pwYW8yenZwSzdtWE1OQXRjU2lydjhXU29R?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La UNIA y el CSIC convocan tres ayudas para residencias científico-artísticas en Andalucía",
-    "source": "Novaciencia",
-    "date": "2026-12-22T15:12:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVm0zbFBkT2ZMNy1DNGNzTmp4V3R1X0cwa2cwdVRDd3VPMXVpRVVnNGUySWRxTkx0VEhOcGx4RVMta1RmOGRFWlpCcDBwWXExQzdYRHJjZS03U295VFN3THRXcmc1OXNyNFExSlhheWV2cmkyQzVqTDRLMldDNk5ILU9BNjRFTEE1ekpDRTNWSlRlTTZFcEVZanFDVlM5bFppUVdOR3dpRTc3dC16NEx4cEdkRkQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Una herencia de 400.000 euros permitirá al CSIC investigar nuevas vías contra el cáncer",
-    "source": "Telemadrid",
-    "date": "2026-12-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2tpTXBEUGJDbEZ5cFl4QWNxcU9XUXdIeld1WHNXUmZ4SkdLS0RKcTVWaTZuZE5BRTd0OERRdk9DY3RWSnhNTGVxZWxvbkNxYXlUSWI3QnpSQXF1TkFfOWpfa1ZTWERlTWFUQmdrRmpybFJVOS01emh3UlBlUk55YkIyMmtaX0lhOHkzWnhZYnNKWlBBbHfSAZsBQVVfeXFMTzM0dGdtZkxuMExuM2EyS1RaY016by1RWUxxZ1h1aldHZUhIRHJfTE1ZV2syR3VwTS10VFVIUlBwWEFoMzRXajdEaXdremlmUDk3YkplOUIwUDMzdVF4d3ZXTXBCekZLVU55cnBxRHNiU2RFbm1VOXNIcHlhTTZYSmtRR0JxT2o0QzJmZ2pSRmFxdGRnRmJCWjFDWVE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El CSIC concede 400.000 euros a dos proyectos de investigación en cáncer gracias a la donación de una ciudadana",
-    "source": "Infosalus",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeUJiemxXU3B1VFJSUHd3dmpPTi1FR0lWSmRhSkw1WXRDRTNTbU9abjUwX3duRXZpeXdlcFJERzdWTnVjbTlhdHc1a1NJVndobGhEWmk0WGNBMC16N01xU2VRTmZEMmZ4RkFHdlRSTDRxU3NwUVMxQ2VLbll3RHRTSzBuaUY1cWptaGNzTUdxdjloTlM2V3BGcThrRDFBbVY2QU04emF6cHdkaDFJX1JEUFVGbElRUUVRdEI0a3pLbGNaaFJYRzRFakFZMVhOaE5NMzd4ci1sLVBIRGVWeFdNTThLc2Qtak1wcWhkMjRMLXVuSVE?oc=5"
    }
   ],
   "sanidad": [
@@ -3012,6 +3019,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Pedro J. Tárraga, propuesto como académico de número de Medicina Familiar y Comunitaria",
+    "source": "Revista Pharma Market",
+    "date": "2026-12-23T17:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmZlaVlUVDdrRzlNY0hjY2hwa2ZLb0FzNHV2UmxpVV9Va3pDcmZ4VVM0TzQyNXFZdVBDQWtXaXVQaFJuY3psR2w4a1NQTWNDUXRWZURUaUpMNVFYMV9lalBQdTNRME83aTJCS1BxekFsNFdLVGJId3c1WVJzeTFaZEtTRTNmdE1YSlZNTWEzSjdxdnNYR1lqckpDcFgyRlhVR1l5RGwyUW4xR2d6c0NfR2dHUVg0ZmFwU05B?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La Medicina de Familia gana presencia en la Academia Médico-Quirúrgica Española con el nombramiento del Dr. Pedro J. Tárraga",
     "source": "IM Médico",
     "date": "2026-12-23T17:00:00.000Z",
@@ -3447,6 +3461,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Decreto universitario, Leonor en Carlos III y Estatuto estudiantil definirán 2026",
+    "source": "Córdoba Buenas Noticias",
+    "date": "2026-12-24T09:57:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU3VoaVZqWkxjMXRkS3lhUnpBSER3VkZHcUtZT21HdEpleGhVNzZnY2JEaDVpQVAtTTB3b2xtd2t3cko2aHdDUUUxam1mT0traF9uU00tcEZSMnMwdmZxNEJKQ19ySjN3Z3pFMUNuVjVrM3VSdWlQWHlYNUQ5U1M5NW1vRzI2WlQyeExvUWdFZzlya2ZsbTVDVGpGcERkMEdzX1hoOWhuS0ZSUE1xNDhFQUdKMmhIaUJwLWZJNHVjclViQU5WVW9CbHlfMXFXRU5jVzlwSGlndlFTaXNLZ1hiQjhJc09ZZE9wTHQ4ZNIB8gFBVV95cUxNTmZCeUk3bi1rYWNsa3RKYUZfVTZZX2ZhVXZOcUwzS3M1R0ZrSk9kakd1cFZWQnFBbTk2MEo4dGVkQUJVanlVZVA5dGh4anNGNVhaQWFRVEpxSjBWY1I0dUl0VUpYOUNUNW1DYTB6UWdpcVpKM2ZSbTJnRklWeTN6dkRXNTNORXUxbHl1ejVpd3dFbWRhWXdZQzBGMWNic1BZUEpiUzJBMVBSRW5hdVJUb2pscG90ZVZYX2hBSkVGcWl0NDdWLWlnUDl2MHdTYkxfZDlaLV81b2xJbkpPSnVtc19rZ2U3QXd0NGpqUTZEMy00UQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El decreto de universidades, Leonor en la Carlos III o el Estatuto estudiantil marcan el 2026 en materia universitaria",
     "source": "Europa Press",
     "date": "2026-12-24T09:44:54.000Z",
@@ -3493,20 +3514,6 @@
     "source": "Soc Sci Med",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1016/j.socscimed.2026.120171"
-   },
-   {
-    "kind": "noticia",
-    "title": "Profesor Pablo Aguayo participa en actividades académicas en la Universidad Carlos III de Madrid y en la Universidad de Valencia",
-    "source": "Facultad de Derecho - Universidad de Chile",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFRYLVNKSlI2eHVSbUd5UEZubmpiWFN1YnFVVnJaNENhcWMybXJua2ZrTDNuYmtSN19ZREp0RFZxSzJCbk85NlJzWk52T1dqSTllN3pLZHRKTEQ5ZFRSWUU0WGNEcm45SFhDeVZoYTZ2SThHSjZFR1dTZmlBVDFjVmlBNGFOOGVNOTZDZ2tialZUWDJBREhaX1g2YWU0Q1BmZFVaMnFaYkZ2MVAyZmc?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Universidad Carlos III de Madrid nombra catedrático de Economía al investigador Jan Stuhler",
-    "source": "Getafe Central -",
-    "date": "2026-08-29T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2VzTmlmUWVnZTZoQWUzaUM3LW1HOXJnVWNaV1N1VWxYbzNoXzVxRWlkSnRRZEt0R1dzTDVYTkZtX2FLd0RFdVdQMEtRckhrTXlsNHRseV8zLTM4ZmMzQUxlX0RMZlFxNldoRndRREVrYjIyZkhMN2VuaXdpWEd2aFB6ODlRc1BPb3ROZURmZlFOWVVaMHZucGw2eG1SUFJTN2pVa2ExLTFmMXVybF9zVGtlVVFzMzJFNlpCR1pyWmtzcHBCZUNpMkV5d2pNUUhoVGc?oc=5"
    }
   ],
   "urjc": [
@@ -3646,6 +3653,13 @@
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTlnNFhzaEdTZml0c0h6S0V5RTFxWGF5RXBWdlBpX0V2eFQzaF9SRWNVX25TcUUtZDZfUjBUbVpnZ3lTbFdDWnptZnZaX1otX0RMTFJ5aUJXVE5WUVdEc085ZHNrdWU5eUxhb3dNWHBSSVZFMDhBWk9qT2VGUHIweTZBV0RROHYtTmVHZ2Z0YnVEU0pBLXZfZGNvbVdsZnRRUGRfV2E4NkNmNlNtNjF1cEFRRlRIVWVEb0pyS001WHFqa28?oc=5"
    },
    {
+    "kind": "innovacion",
+    "title": "Descubre cuáles son las mejores universidades españolas por especialidades",
+    "source": "Bankinter",
+    "date": "2026-12-24T13:01:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFpDX0ZwUUd6aEFVSXd2bF9CNVRpR3pVaHQ2SXJIdFExMHowNWxIMy00V1hKOHg1b3J3S2UzVXhDTVhROTNwNVZxajhMd0txV0VHeXQwU3p0RzRKekw0emUta0MwRXRsNF9DemNxTWMyc3Z5dGpLRkZ0WmZGTnk0ZW12RVdRdw?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "2026, el año en el que la Universidad de Alcalá eligió nuevo rector",
     "source": "Portal de Comunicación UAH",
@@ -3679,6 +3693,13 @@
     "source": "PLoS One",
     "date": "2026-12-23",
     "url": "https://doi.org/10.1371/journal.pone.0363262"
+   },
+   {
+    "kind": "noticia",
+    "title": "La Universidad de Alcalá y la Junta de Castilla-La Mancha firman un nuevo contrato-programa de 88,5 millones de euros que garantiza la financiación de la actividad de la UAH en su Campus de Guadalajara durante los próximos cinco años",
+    "source": "El Heraldo del Henares",
+    "date": "2026-12-22T22:50:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNYU1DRlQwbWJ2YVNyQ2h4bTlObkZmYUFoQlRfWnp0Z0tfakV3Tl9zdDcwbUN0YmpJZnV4YUNicExldUo4OU9GM0FfbTdQczRwZHJ6SEN0eFpzb21XNU5UaDJnSWdHYi1fNk80YWw2QkFfQ1p3TFhtUURmQjlua01JeS1NT0NUTlltSEFaajg0MUJGMVdTSUFWbi10dUlPczdCZjVlNVJoeUV4bXN3R01RbTMyZl93ckhnRVFwcFBQcTQ2eEF6am9iaWlpZmdYQlZwLUNZOGFJVGpEUDZxUmRIMGxwMDJ4c2N2bVRQTkE1d3JlTTFrRXNTeU11cVpnZHJDT3pkTjlsbjZOa0JDUFZIUkxBRXdKYzlXSzd1ODBBN2xFRmxoZ1dxQVg2TTRBbk92UC01QVRxeU5DOHE5SGZRUE5RdVBIRGFuNk1ybVBrd01lZVpmSEpQYnlLX2hxbWxiNUZWYTN0VQ?oc=5"
    },
    {
     "kind": "noticia",
@@ -3721,20 +3742,6 @@
     "source": "J Intensive Care Med",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1177/08850666261517730"
-   },
-   {
-    "kind": "noticia",
-    "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
-    "source": "Universidad de Alcalá (UAH)",
-    "date": "2026-12-17T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2ZNQnhTelpwY1JzSmdSRHIwR0dmbkpDMkViZU4wT3hTZlU1eENPMkxKb0g2LThhY1FRYTBOR3RCQThyaXp3YTVaeldCbE5PVEhsUE9uWjVqYWFzWkJqa1A4NWZ2WUJlX0cwY3Z5YWh4WUlTWGZJbW83dUtzc0FwVXZBNnNXY1hFd3dPN21NcmdpYVVuQWpTdENOek9wVUVEX3JRVEI4b1dJUGdwd0w1Ykp0enRZLWdwOTBPTjhSRTJwVGVPVU5mSkZjTmJ0S19tWDl6UDNZMkhCTUtFb2x6ZVA2YlBMTGZaMGFyeDFfYUQ1blctaTZTdGd3RVlGVG9OcXA2a2I1eHRfb3dSR1Bj?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-11-26T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
    }
   ],
   "elpais": [
