@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:51:39.001Z",
+ "generated": "2026-12-30T18:40:35.039Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -1972,6 +1972,13 @@
   ],
   "takeda": [],
   "rovi": [
+   {
+    "kind": "noticia",
+    "title": "El Íbex 35 cierra prácticamente plano y se mantiene en los 19.500 puntos",
+    "source": "El Conciso",
+    "date": "2026-12-28T09:05:44.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejJqRjRyYmQ0N25JZFJEbVljakF2LVQ1S3hlZG9jSG91c0RRVFF2NWlvdEJJZTBPVjZUV09wUWxjRmtJTnZjY2FhRWpEYy0xOVhvYXoxcHBEX2Y4aXk2ODV4ZDJUS0dubEstMnd2RzdkMXhkZ0xqenZzTTJxQl80aHl1TDZ3bVBk0gGOAUFVX3lxTFBxdTl6V2hCMWp1NmVRQ3ZySjNvT0VMY0cwS1pzb3RiUE5mVEhZX0xZTHhnWlFXSFQxMklCZ2pYUWhObnFGdHdJZ2ZnOW5xZTBqTUhmNk1zdm5qV0k2WjIwa0g1ck9JUjdVYU5UNUFKNEtzTzRBNUE1NmpTV3lLSGtpa0REY3I0UFVQa1VGVFE?oc=5"
+   },
    {
     "kind": "innovacion",
     "title": "La Agencia del Medicamento aprueba el superanalgésico 'Placēbum 31©', descubierto y fabricado en Granada a partir del piorno",
@@ -4352,6 +4359,14 @@
  },
  "prensa": [
   {
+   "kind": "noticia",
+   "title": "La sanidad que el Rey no nombró en su discurso",
+   "source": "iSanidad",
+   "date": "2026-12-30T18:09:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSVB5UjNraUw2dVhSSTNZMEVmZHp6c2xXS2dHTGRabmpQNm00M1ZlQXhEWnh4eWFyOFhvalFNTlVrenhaanp2aWRFSk9PWTUtWHV4aGItRk1IWk9wZzNtbEFuMURnWWRfbmxydQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "innovacion",
    "title": "Ecógrafos con IA integrada, el punto de inflexión en el circuito asistencial de la insuficiencia cardíaca",
    "source": "iSanidad",
@@ -4365,6 +4380,14 @@
    "source": "Redacción Médica",
    "date": "2026-12-30T16:22:37.000Z",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVE5sRmZ4QnQzNUtjX05KcG9HOUswem5vVzVITWlnRDBnT1F3cmpuLW5zTmJYTGlTeDhFSU9ZX2NaNmRHU3FaSjBzLW1NY2tmR2VhMElZemt6X1dXMDNDRkFDZWpVczJIUjRrdnZCRFZzMWJQelhVY3dLZHR5TDZjZWh1UHNqSE0taTdocUl3OWFGcWhfaUJxZWNDaTdtaWdud2VlUHBZeG90dTlsYW1kQmIxckkzaDJIekNiYmZBTTRFdk02X0NxbGpXTjdNS1QtWWxhWVRVUG5kWlFC0gHiAUFVX3lxTFBja01ab3hsNktkRzMwUmxCSFUzc1oxUFE5LVlURmttdFZoVmRHS1RPR0gyWjNEbEY1RzR5TlFHdDRLcXNzOUdRV1U2RFJNVW5uSG85VTI1blZqeFJ0U1VNZGU1ZnN4VVZJZThSU05lLTNaOWF5Z0RtdzZ5ODV6UVFMbkxYdG1fTVlCN3VvbDlac1VFTDZyekp5MVRZMnoyNlpBMGtqNVJEQnJnRjJsN0M5X3d0LU1KSTNKSEJ6eGhkYmNTR1J6VEl5TFlEd1JLN0JmZEs2dVpwQmJHc3ZiSWxPWFE?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Proyecto pionero en la Comunidad Valenciana para asegurar el rescate y protección de animales en emergencias",
+   "source": "Redacción Médica",
+   "date": "2026-12-30T15:51:29.000Z",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUW5EWTB1Z0d6ekRrSHlWNk1UUFlXd1NhZXZyclVoZnExOTNzNEQyeVB1QXE0YkJKaWNFTmRUaWM5aEFESXVXb0FEYUJMQl9tcEtjdDgxRllVanVOOGgzRnRZNGx6SHMzRjJzaEdsUlZWT0F1MlpBek1OczB2NTVZS1RvWW1RVGlYRkR4b3FwcU56VUVsVXJ3dGlxdHJySUVvVnl1TnpHVi1NLUVSNlhsdVJxSm00a2NVaU1ULXRabjB1YjNVblRlcEpsLWdkMVJZekdPRlVBVnZ5NHFvWno2VWNPY2g5bk1PQi1Fc0JpTTI5RzA1Vjc0QU9IM3BTM3ly0gGGAkFVX3lxTE5ZX2dsTXJ2WGFQX0NzYkVjM0VxLW9oWE9oZTJKQVVXb1pQUURzQWRWUnZFVlN0RUcxYnBFWWtscUZ3R2hyZHdaYlZUQk9DVWpmYnpsRzZDb1NnbmY2WjYwOGZHSlJheVFEYVFlRDNMZ2Rzd0VWRldZTHVoODlWNVRtSGQzb1NyZm5xYlZzWlQ2UE5ybHRWLUJVM3lZS1E3dGlyVi0yRjlSOVpVM0lfRDZQWHRFUDZEaUdQekZWaWR6RVRJVjZFQ1AxaXlKTmJLUXkxYnBvWFN3c2lRaERHTDl4RzRIUlRySlQ3Y3o2R2ZQelZlTUMtU1pqRU4xZXQ3NmgzQTRDc3c?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -4481,14 +4504,6 @@
   },
   {
    "kind": "noticia",
-   "title": "El cálculo imposible sobre el coste de la lista de espera: \"Es necesario cruzar los registros\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T16:44:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc3NJa29fcGtCUjFVYjJNTGtFYk8yRnJpTWZCaHIwOTc2aWw3dDhpMFlkajZxbWxPN1JCZWJCWkxwVEJnQkw3dFJhRS1QSjJTMHdXR3RYWGx5c1NCSHJJcEdvR2pXZ1JJUmMxaGNPblJNUnZ1WjMydzJLMk1fUkZfNzhkeVJNdE42VVRkT1lYeDFDeFFBRldvaXY4bzI3SXplM2dmUzg1NWxGbWVUUkYwd0RBenY5MDNGTXNMZzdQRzFPWkxZMUp1VFBaYUxGYzdXb1dDSVhtZFR4NEhLek1OZlVVLU1wdzVOc09tNjV5SGxUeFI0VUZz0gH8AUFVX3lxTE1nODRkTVA0bmVJbnFvY2tJTHRPbzM3aWRkdnJwZVRBdUFGMUFBdFZHbDhNSWF0eF9faHZVNDF1S0phUUs5YUZOZ19NQWZLNVpHOVhSSnZPOUdhWXlNLUxHSnl1aTd3NnRfZlpWRUJlRHRoTTRIUFIwTFhHSjJCXzFDSzVIUVkxUEIxUEstYXhTRzFtRGVJYS1hZ29QWkZGSEtQTDRQaWdPdnZBVkpFbzhPeVFqQ1NrWkxkUF9fcy1oZ1k5bndYa1VocVFhaGlDU0pJZ1NWY29jbmZpTUoyUXJBTGtQT3liRmg4TlRveTFPNmlyZGMyeF81TWJ3Rw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "El Rey pide a Feijóo que forme Gobierno con la agenda sanitaria aún por definir",
    "source": "Gaceta Médica",
    "date": "2026-12-29T15:19:39.000Z",
@@ -4501,14 +4516,6 @@
    "source": "iSanidad",
    "date": "2026-12-29T14:54:09.000Z",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY0htRzZrMVE4dWNHektXdG93MHl0alctajAwRFlDOVdBeDdwQ1hjdzgxQ25QWEJxQmFrODB4OEdlblJScGhRM0FkYUh0WWt0cFJwVDdnU1d3Y3J0aGhtRGRoTUdPZm13bnItemJVbkhzMUltdWNMakpHWXFIdTBnclpZV0Y2Y1RJamhRU3ZSU0hjbmZIZHpoNUlSU1dLTm1mNzZqS1RVblJseFRZU0RPWm5NYVpVajc0RnByaHhaYWk4TlUwUGFKYjR4T21HTGZYbmZTODN3TEVCanhud1hHVDVB?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Tecnología sanitaria en 2026: avances que transforman el diagnóstico, el tratamiento y la práctica clínica",
-   "source": "iSanidad",
-   "date": "2026-12-29T14:54:09.000Z",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjFnX2JIdTJHOTFDWnFSbm9CWjhjdFk3a0hrb1V2TGJyTEZ4aVZCSEhfM25tWnBqOVZsbzBzRkZHVDRweHFJU3RINk1vRzFCT0ZzTUJINEVBNnJ6cDM5bWR5S09YN1EtdzZvdFY3d1lreExfYmpvRmx5aWprOGZ4MEI3aUNkM2xiRlNGTGkzV2RWWGdHR1VGZnE5R09EYUxXSi1uUl82anNBNlY4bFVBU21hY3lMS1hueWpZRldrM2U1dXFNVVVsb0ZIT25oUQ?oc=5",
    "outlet": "iSanidad"
   },
   {
