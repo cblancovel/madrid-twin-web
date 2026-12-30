@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T08:03:19.121Z",
+ "generated": "2026-12-30T08:52:31.557Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -862,6 +862,13 @@
   "getafe": [
    {
     "kind": "noticia",
+    "title": "MIR 2027: la quiniela de especialidades, regiones y hospitales más cotizados ante una oferta récord de 9.676 plazas",
+    "source": "Gaceta Médica",
+    "date": "2026-12-30T08:31:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclBjaF9yZG15ekJQTHYyVTV2MHc1TGt3X3paQWE5czhJV3l6U1NMQVNPaC1OZHJIaWxDUFpBNG1SMDhOT0MtMWNudl9xQnF2Q3VoRXBIRHNPTTU5c1lEeWZYMnFOel9fakRraVJfSlpZXzFYUTVVUWJKaTJ3UXNvWEQtWUk5T3JCNVJlV1ZBMFQ5N0FRY0RGRkFWUjdKcnNQekgwaGdjdnlPY2NxZGlv?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Entrevistamos a Elena González, coordinadora de trasplantes; Alejandro Selas, enfermero que coordina los trasplantes, y Celia Casares, responsable del banco de tejidos del Hospital de Getafe.",
     "source": "Cadena SER",
     "date": "2026-12-28T10:57:16.000Z",
@@ -1178,6 +1185,13 @@
    }
   ],
   "alcorcon": [
+   {
+    "kind": "noticia",
+    "title": "Ganar Alcorcón denuncia la saturación de las urgencias del hospital y exige más personal",
+    "source": "Noticias para Municipios",
+    "date": "2026-12-30T08:31:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeXhJY1FwdkRzUEpsWXdBTUtqeF9NUjl3OWttbWxkNmdXbnZTcnItZmVKMm1URW5WNTdKaVpWREEtQ2dhM1V2bTJWdjVKM051X0c4d1dJeC02REEtSk9ieGZRclk5OS1zbWNqOWs4RTRuUGhGMEZhYjBERGRoWExUMlp1NEtvU05sbEtQa2VWNFZ6ekhsOUh3UDN1Vm1ONGtGck5KSHJiYU5kM2ZrSGFIdGI2dGpWZ2M?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Contratos sanitarios en Madrid: suministros para 5 hospitales",
@@ -2055,6 +2069,13 @@
   ],
   "cnio": [
    {
+    "kind": "noticia",
+    "title": "Las sorpresas de la ciencia más básica del CNIO en 2026 (Parte 2)",
+    "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+    "date": "2026-12-30T08:15:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUm1SZ2JwRl9XVUlJckpac1ZtUHlVSFdHWXRJQjRZeEFCZ2tzbV9hMTlITjZWazFZSzR5ekRaMWNtdzN1ekFhcnRHeVVETFUyUEIwdTltSTJKRU5iTkxBak9FZlVRU2QtLXVORUplU0RtT2g5NVF3eHlwbVlOc3ppQUVSRFM1QTdKaklGVnI0YlVoM3FlQ0Uwc0p0d29MRXp5WFBnS19KTXpTY2M?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Así avanzó la investigación del cáncer, y esto aportó el CNIO (Parte 1)",
     "source": "Centro Nacional de Investigaciones Oncológicas - CNIO",
@@ -2306,6 +2327,20 @@
   ],
   "sanidad": [
    {
+    "kind": "innovacion",
+    "title": "Sanidad fija en 24.675 euros el precio provisional de Vyjuvek, la primera terapia para la piel de mariposa",
+    "source": "Redacción Médica",
+    "date": "2026-12-30T08:31:23.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSTdLVkIxbldjWl92VFlfZ2dURlZtLVZJN19jX0dXa01CdEFVQnZYRFc2V21BY21tRXBwUHd6Wl94SWgtWThkTkpySmpQTFg1VWd1eG0xZmZnak9tdjc5cFRKLUpkT3RQMXlhdXdXMnJva0wyR3NxRTVFcklMeVdBdWdsYVF3MTFGWGZSaVZZNU16Y0c5TlE3c2syTm84bmd6ZTJnakxjTHhwRThlbmxxSHJCdXNEOTlFaEM3YTIwQkY1cGVRelRLY2FpV19pa24yd0txeEV6MFlzZnh0T0QzX3J1Y3RvY19UbVJiSjZNQUkxbzN4b1pqaDhkMEYxQTBXc1QzTU1Selk0b2_SAZACQVVfeXFMT3N5elJ2dkVUeE5EX3ctQ1VNZmN5WEhab0xybnllUmZNdm83Sko2ZURQMmpmcHVxSWZrczJvS215QkVPdWYtWnFadG9ld1ZzTnhJMzBzc2EwSlFWazM2RVVaZUwxdEJLWTRBczJxWU9nZlJTcFA5eFFuSWhZaTBwMFhBc2JUMjZweHRqZTNnWXEtNUI3SEJLUUJ4aGdRNS1YcV94RHpmTVNsX2NIajJtQ0o1RGlYcmUzV3BXT1VWaW9CaDRYaGtTRmhpYm1pNURzSWpXSVd3MVkwaUNFNDNpRW93MnZZWlVlRXU1M1l4Y0JzZzlNUlkwSjFnTEx2cXZCRlF1WTJNeEVQNmVXMnFKY2U?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Los deberes que los médicos ponen al nuevo Ministerio de Sanidad",
+    "source": "Gaceta Médica",
+    "date": "2026-12-30T08:00:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUNzRElNSkRzUExyZ3hySVpXYjlvdTdFMXBEVm9uWElkaHlLT1ZlX3FBWU5iLXNXMTJTX0VnVmpjNnVJYU5NTWxFNHNYa2ZzMnBTRVk0algzUl82SWYyajBxWVpuMDBRM0tVWnExaHBES3pEYlVRSm45NTZnLWRsejFUTUtCeTJxTUVIcGpuMHVXbmxndXc?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Cuenta atrás para el relevo en el Ministerio de Sanidad: Feijóo fija la investidura a mediados de enero",
     "source": "Redacción Médica",
@@ -2402,20 +2437,6 @@
     "source": "El Español",
     "date": "2026-12-24T04:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTGhhOHFJZ1lqdzZKdDNGeVpuNHk3d25IVTBoUUZWSXRSclJxcHFEbDladXd5bEtRNzlvM1VEREJ4d0wxREpSb2FQUC1FdDBMOVFRWEttVU5rV0syYUZhaTFNb1FBcjBNRW9fdFA5TjdwWVIyMnZUemxOa3hERXQyRzY5V3o1eHBsYzQtQjBDYUZzaDRBM1R1MWhRdTFSclJPc0xRU1N6bElvUmducWt0d0Z3aE45VEE5MDVpeDVWNThMQkdCU0NqRTdBY2Yxajg3QzB1aDVFVWNGVzM1T1kteW5pRno0eHlOclHSAe8BQVVfeXFMUC00Yl9CNnNiQWx4NlppY2pmVnRmZGFlcUdDY2wyOGJ0RHNyYkk4YkdibjNsdUZ3MFNfREd4MFFzekxyOVlyVFV0VzFlQXhybExlU01na1pCSE92M0s3UG1DX3dZblFtS29nRDJSdmQtLUExeUkxYlA4dkQyeDREcU42X3VTYzJ4TmVEVnlRSEgwOFNZZkVtLXZkeWhScWdSV3F2N01lRWY2NGQ1TnB5dmdhUGJxVmVfYXVNc1p5bTBZZ2tRVVp6and0Y0I1R0tFY1lmWlg5eUxvSnhEX0oyM01Mb3pmZDRiTVVXb2VzbWM?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Ministerio de Sanidad: reagrupamientos familiares de niños evacuados de Gaza",
-    "source": "vivirEdiciones",
-    "date": "2026-12-23T21:11:05.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzFRLV9WRXgxQ0V2WG9tQ2F4aHkyaG5QejhwUlV2bnVBNXY5ckFqQ2RRU0Z2Q1BsQ3hpbkV5blVBOW55VXc3REp1S3Q2b1IzWlZocVg3YVdTbVo5T2JOMXM2bFUxeXdWdDl2eF9YTjNxSFdyNFBlMGlFM09TS1lGVWV0ZkhDa1BtU0xn?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El Supremo confirma que el precio real de los medicamentos seguirá siendo secreto",
-    "source": "Civio",
-    "date": "2026-12-23T06:18:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXFJRDlFbDlQZ3VxdjNrOVhjUlE2ZW9tc2pPSGhwaUdGLXRYaVEtc1hsWDhQVXg2eHoyaVVUTUxTNDkwXzA2YnozaTdNQkcyU0JwVWFnblNDNUZiSS1USmJWYnBXYTlYdjd2bmlQVDhyVHlFUUdQb2ZOMHB1a0xSUnVwNUJVbmRJc3ZmUVJmQk1QRWh2Z3o3WVB2OHlEd1ZJeTNLLUpNbTZCYlo5dUZaQnlMQ1JyazJXOGQ2Yg?oc=5"
    }
   ],
   "ciencia": [
@@ -3686,6 +3707,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Nani Roma: «No poder ayudar a mi hijo a volver a caminar fue mucho más duro que mi cáncer»",
+    "source": "ABC",
+    "date": "2026-12-30T00:08:24.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWjlZZjQzQUtyQ3pZZUVRQWM0aXVpNW9lUzRvMER0OW5FeTJQLS1welpNaG5WZ1BtYWtTb0c4YVkwT0J2UU9scGhiVUhvb1ZieE9DczdseTlfZVNfeGRCU0FtQTliU0R5eGdyaS1VVWRTRVQwUjU4V2NEZTF5Z01PSG1ER0FqZE1jb2NlR0dDdDRkOVNMQ1o3eNIBngFBVV95cUxOblc3MVlOOWZYM2tWRUgxVThLd29JYnEyeTd5WHU3VW94VnhXTjdIYnFjdmYtLTNLT0xwdXhtTGtHVGNydWpTeDNuZVlHWmprMXBycUZRc0UwOFMxY3ZicHZtcGwzcUo0eHV2dDl5ZHkxbUZQaFU5TXNpZ0hSVWl6Q1JoX21TQ096VHIyZ1BRT3I5UlhUZExkMGxNMlJoQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 1045",
     "source": "ABC",
     "date": "2026-12-29T22:51:06.000Z",
@@ -3788,13 +3816,6 @@
     "source": "ABC",
     "date": "2026-12-28T14:21:24.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV3h3U0FoemVTN1YzN2RFczI0S3RBcklFSDVWdmt4T0JVZVpqWUJ5T0UzLUM5T1hzemYwVGthaFQ5SDZidzBtNTFHTTBzampaSXRfUU9OVjVDVTBmck9oYjJyMFNPaHRQRWktVTJ5N00wSXc1WGFseVFfVGxiclQ5bFFuWkJXSVZ2dV9uZkozZkVMRG5LazVBVHloZUXSAaIBQVVfeXFMUG56dk9PcGU3aWdCZ21OeGxHaFRXWXpQbVdMdVNFazJtUi1iaEpNbTh3V3J6c2ZoSGM2Ym1pOG1VcGpMLV9VUGJrOHAxZENtV3M4TXBPdHRxclVvc2RTOGV6M3dFS0tFUWJwcEcyVEFSdkR3Y01PWUNibFFhWl9JU2duY2FvdUttZ2phb3FDOVU5YlQ2Zjd2bnFsTDFKekU1bjNn?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Moreno reivindica el \"esfuerzo\" presupuestario en la sanidad y se compromete a fortalecerla",
-    "source": "ABC",
-    "date": "2026-12-28T13:42:24.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSTRKb3F0MjZDLVlDNjc1RllmeDlwc1BabFFrckVaNUY4MDNBd0RZNVp5a3BGamZPdHZxRC1vSkxYWGVqNEdlSk1faVhlUTJjV1cySVRvd212aUtNMDF4d1BlRFRSX2hxejVEQjlUclU1RktPM1JLVE5rVEZJaFhRNUNqNE1lZlpqRUlEZWlpRjBmUFdJdVFWQ3dLWEdsU3pUQmQxZThZZW9kek1WSnlmV093Q0dmby01eTIyZ2NFRdIBxAFBVV95cUxQdDY2REJic3h3em11S2FMOWJMeHJ2UkJqRnY4WHpENUk4SjBYRXpqTkQ4R1BmVUJhUkdCX08xUFRPbVl4M09qX3dEaUd3WmxXdjgxdi1UZWc2a2lLalROWFlBZk43ZW1kSDVZLU92d3lwRzJPdVFXTEZicEJKS1F2YktwRnFoZlJsbExBVnREU0w2el8zWExEWFhBN2ZIZzFUWXpFek1pbFFJUnJLUUpFUF9KSFFKVElJeWgxRFB5NmpCd3NB?oc=5"
    }
   ],
   "rtve": [
@@ -4028,6 +4049,13 @@
   "diariomedico": [
    {
     "kind": "noticia",
+    "title": "Cómo contestar el examen MIR, FIR y EIR sin perder tiempo ni puntos",
+    "source": "Diario Médico",
+    "date": "2026-12-30T08:06:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTdzcnBFTV9oM2hyRHRiaDZpM2dILXhkZ1h6QUVHa3BkSFR1LWV2ay1XbF9YbWJBUlk2endKSHFHYXJXaDVWbElYUmRmV0p6QlJTREo5akRWcE4yQ2hwRkcwclBfcGMxenNGMFA1UWhzVVJzQmxhbDNJMnl0V0JfT1pjaU1DZE5Pd2VNeDk4d2lsa1A3SU9mUUhscjUtbHU3bl9FOFB1NFV5Tmk2dVE?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Sebastián Petricio (1554-1626)",
     "source": "Diario Médico",
     "date": "2026-12-28T08:28:00.000Z",
@@ -4242,6 +4270,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Felipe VI abre la ronda de consultas con la sanidad en manos del futuro nuevo Gobierno",
+   "source": "Gaceta Médica",
+   "date": "2026-12-28T11:23:07.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VmRjVKM1IyVmNKOUx3U3hxU0xKWkhsWTFMbVhsZUNENi1lbmhzNjg0THJybVp3N1kwVnFhZ1NQaGVFalZPQkhtQnVONS1ESTNXMWhwUVB4OUlFLW44LXFYVzAwcFhIOFVVVWI1WkZyc2I0UlhKeHlPRi0xc3RlU0RyM0pvVEE?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "El proyecto extremeño Radar ha impulsado 3.249 cribados de enfermedad renal crónica en zonas rurales este 2026",
    "source": "ConSalud",
    "date": "2026-12-28T11:17:45.000Z",
@@ -4295,14 +4331,6 @@
    "date": "2026-12-28T09:52:09.000Z",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU42T29SenhJcnhpNXRSWmZlZVNnQWVXV3l5TDhTRWtsR0o2Sy1rSlF5c1l3b2lBNHNSV1VTcFlQTlI4MTIyTkEwWm94QllOaTVzTjI2dk81WWJ5aDB5VjRZQXFGZEZnQ2xjdG9fTVd0SWlBNXZuR2xWeWt2V09yYkZFU2tDb1k?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La IA médica se vuelve complaciente: el 83% de sus consejos pierde seguridad ante los cuestionamientos del paciente",
-   "source": "ConSalud",
-   "date": "2026-12-28T09:04:56.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNld6LV9jNzVmQTgxS1VoVTNrdjRzWGRRYjZHZEtETVZDc3Q1RzZZY0pUVkkzbXRyZTE0Z3VIdHhGcEkwTXpOcmxfS2U1VUMtMURaa1U4MjYxTXJIbUdMZ1pHXzNpdnhPTWpCd1g1ME1TZ0tKSVNwU3A1VVZTZE1yN0N2TE00U0d4RnlxRTdEZ0N5MHZyREk2WWg4RVJNNy1VcUtwTWliM2tvekhQWDJZNElWeDlwdEIzOWktanIyam5tSlNwX1lvNFRiMHFwRmNyOVhLckRJam5rRlhMdzlFN0VWYnZNZkU?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
