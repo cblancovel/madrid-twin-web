@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T16:13:29.270Z",
+ "generated": "2026-12-30T17:02:36.135Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -1380,6 +1380,13 @@
   "severo": [
    {
     "kind": "noticia",
+    "title": "Los Reyes Magos llegarán en helicóptero a Leganés",
+    "source": "Madrid365",
+    "date": "2026-12-30T16:33:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkRLWUhPeTlyeUY3Zmg0SHQydmZpRkVMbkU2Y25sOVgxTmF6cVg2UlQyc3RMRUFMcUxOcnNqNGJIbVE0c1FwbU96UzJBUTdRRnBiTl9ReFpQemhfRTNCd19raTYtcTVLRjRSU2EtZ1pNaXEyakd6OHF1RGlYTHlNWVBHd0ZRdnZLQk42ZHhzYjJMSXBRVEZCZNIBngFBVV95cUxNTkdIZWM4dmYwU3diX2pIU09GUVI4aEs0STkwYW5CMXp2NlVucU4xUlVwZGprNlpzVEJvM1JxVDBHSHBBWnUyLVp4eGp4RjhZdlBOWDQ3ZC1WRlFHMWNRemxsWnE4NFhmckZMTFQybV8zVjB5N01xMEV5a1hGSkR0OUlONThqNUYxMktkNXl5OGYtdW5LY25leWljRW1BZw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La misión más solidaria de Star Wars y Marvel emociona a pacientes y sanitarios en Leganés",
     "source": "Leganés Activo",
     "date": "2026-12-30T15:47:35.000Z",
@@ -1467,6 +1474,13 @@
    }
   ],
   "vithas": [
+   {
+    "kind": "noticia",
+    "title": "Los jugadores rojiblancos reparten ilusión en tres hospitales de la Comunidad de Madrid",
+    "source": "MARCA",
+    "date": "2026-12-30T16:46:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFdOWmJpNXBiaVF3YkdWSWRPdHpNeVloX2stWkRUNFhWRzloN3U4R0dhVVFoaldrQ2MwOThBbGpkV1FJMjBkanE1NHFHT1YxTzBDTWNfTnZiYnNGcTM0Wi1lcXBjcEd4MDVpNnVMRjhwRFJRTG9WZEt5XzdJRl9jYThaNkNGWGJxeTA5Y0N0OW5vTDh0TUxwS2R1eklTVy1fVHlCcmRNa3Q3c01rbnlCa2FFSDVCbnhfVk03LUtuNldrcUnSAcMBQVVfeXFMUExUZS02TEkwSkRGU1NFUVNqSlVDSDFvZ1oyR0xGbFBkYVZCYk5yZzd5UEI1VERjMEFvWmR1VmJRV0YxV2tzcEpKUTZmUjJycl85ZURoOXJMdkpXVjl2ekFOSkJ6cElXamU5NmNkRHZoVWZRMHY3M0JiY29YSEc5dl8wRGFiVkF1WFA0QU1rOEVyZkdCcWliNzFqbF8zaENtZmJ2ekRoSVJWckhDWGF6d1ZGZlNlWEd5SzNNbGlzWTE2a2Nv?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Los problemas de erección pueden ser una señal de alerta años antes de un infarto",
@@ -2081,6 +2095,13 @@
   "abbott": [],
   "isciii": [
    {
+    "kind": "innovacion",
+    "title": "Una mutación del virus de la bronquiolitis en España desafía a la vacuna que protege a miles de bebés",
+    "source": "El Periódico",
+    "date": "2026-12-30T16:21:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOajFTREhjZW1uWHcyNGgxSmw4bVJPQlNLdkRGd25IWXB3SFc4bkpiTjRBQzJGSmtEbllPX29UbzBxekI1bGtnMHpWZzZEY2RSUzE1VU5IQlFlMWxVX3RCRE5US1pmNlJxM2RCQW5EUG1pTnJRVHFLcjZiMURSa0FjSHVVWFg3N1hYV2ExQUdxUEZORG85Vk10X1Z3c2xEOGFQUk12TWFQbjE5c3d6cjZmMzNLUmZUcGM2cGhhSC1wVVhUTnlhSlJXNjkteW9pMEdseFJSa9IB1AFBVV95cUxQcTNEN1dpOVNIYnBUSk5FbENkUXJqRHN5RUp2T1k0OE5ia1JDdmJDcnF3akFhb2s0eGc0SVhVdXh2eGM3SXYzSXB2RnhFZ2VFZGRiZmtoUFpHVHJCWkpFcnJ0NXVGZ0s0WkpBSWdrSmVVc2lyc2JiZ3JFeVlfYkE2cHpuNUt5bHRObWR1SGtiek44OTNXZ2QzdjQ2Uk4xOGFockt4blZpVk9XcWtHckt3TVFOQzJSVUtlWE1pTUprM29UV19Ra0ROMnVycVN2UnRMamtuVw?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Clinical significance and diagnostic implications of frequently overlooked low alkaline phosphatase activity.",
     "source": "Clin Chem Lab Med",
@@ -2184,13 +2205,6 @@
     "source": "Indian J Ophthalmol",
     "date": "2026-12-28",
     "url": "https://doi.org/10.4103/ijo.ijo_841_26"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Hitting the target, missing the benefit: what neutral trials teach us about microRNA therapeutics.",
-    "source": "ESC Heart Fail",
-    "date": "2026-12-28",
-    "url": "https://doi.org/10.1093/eschf/xvag315"
    }
   ],
   "cnio": [
@@ -2505,8 +2519,8 @@
     "kind": "noticia",
     "title": "Sanidad elabora un informe sobre la situación del personal administrativo en Atención Primaria",
     "source": "Ministerio de Sanidad",
-    "date": "2026-12-30T13:51:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sdWtpMFEySi1BY3pDVGZhTU1XUVFHLV9jMnpHRjhVSkJNNFB1VW0waVBoS2EtNy10WmVfck84MnRwd2F4TnJSblJnTmpZWkRtT2toNFAzS0Y2NWFFb2ZfenFSVTluZUU0aW9UY0x3?oc=5"
+    "date": "2026-12-30T09:31:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFQ002aHdwY0N6RUprZUYzR2lkWmU0V2tRSVhqdnFxeTQ1WWJXRGl6dEVyT0wtSVA5OG5zZ2tWUi1MakdnOVhneERrbXNfN25oVWxUV0I1d2RSNFR6ampWZjZUcjJ2b085TEE?oc=5"
    },
    {
     "kind": "innovacion",
@@ -2617,6 +2631,13 @@
   "ciencia": [
    {
     "kind": "innovacion",
+    "title": "Biomip declara la guerra a parvispinus con una investigación respaldada por el Ministerio de Ciencia",
+    "source": "Ideal",
+    "date": "2026-12-30T16:40:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUldHTGVDbTRNanVaZGtHa2ViOEdQYVdPMXZTMG03QnE0MXYzTFNHbG1GZHhHYXVYY0FxV21mUkxjRVpmaW4tS05rMXdOY1A1N1g1dkZ2RGFraG1kTl96RkNEQlZwTzBLSkxvSHV6RzhXRGE5VWhxNEJIN3Y3d3pLVkRCcE5tNVpMLXpONFBHNWJwTm9sNmsyU3Zqc21kenRQSk9jLVotTkNRZFplblNxUDZOR0lEaC1xYU5keWdHVmJDYkN1Sy1pem1xUXNCUdIB0wFBVV95cUxPb3ZEOHV2VE5EbEVSTFdXM3hpRzlpdlYtSkJPXzVWbW80bnJ2bWJRa3dwcDZwNHJhSno5alpyMUNTZHI4cmxUV1FPdWZLR1hhNERlYkhuVGprVWhMR3BWN0Y4ZzYtcWt4d2lCRG5LU0tpSWFlTHRIb2lVVzlPMmtYR0U2cjdfcHdzZC1nUS1ZTGZfWGM4Mml4aFcyVmh0NXJ1WE5OeXlHSkZXdmlzb2toRTV0VUZ6aWF6ZkhFUDhMZ1BETktlbUZTWTk1VEtsR3pwU3Bv?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Los grandes organismos científicos europeos alertan de que las megaconstelaciones de satélites amenazan la investigación astronómica",
     "source": "Servimedia",
     "date": "2026-12-30T11:07:00.000Z",
@@ -2719,13 +2740,6 @@
     "source": "Universidad de Córdoba (UCO)",
     "date": "2026-12-16T08:10:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZF9yNGVaMzVGZ3Exc0VJMFVyODBhQXBSNnkzdzluN3EtenpNYTNQemVlWkprU2QyUmsycFNYYlpTcjBBTlVNdkhEUUc3YnQ4eGFpUTVwYktBRzZLdVhoNXY3VllDSXBEZHBZek5mNUN2OUVRbmtBTHJ0d3BwODRiajJRRGdUa0pmaVA0ZWxOdjZRSmJYcm1tdng1ZzBDNDNfWUtpWWlzaUduOGlOVUpqNFRtV2VpRTZzTzhVWHJTTTRpSGZsRlMxUlhvT0NWbzVaX3FWRXhSM2MtSEpXamlQN0d1RQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Más de 2.500 científicos y universitarios reclaman un Ministerio de Ciencia, Innovación y Universidades con entidad propia",
-    "source": "La Voz de Galicia",
-    "date": "2026-12-11T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcC1uOFdtcDNiSTA4UG85eW5QMTNkVVpFNGpBbmNzNEVLelFwbmdHN0hiclZjSzQ4TmtaeU51VVg0bzlUa1hCck9ybVo5eTlGM2NKcEw2azJqNy1rYmE4QVBEVi1weTl4UldyXzhOX2k3WGZ4Z3dWaU9CbmZLeFcyeGdCTmtsNUpqQ2JzWno5aGwzTkVLaExPOUJkTHNCZFRrdmdEVE1XSG41MlUtMjcxRDRwX1FaTl84SktQYkpSSkhJZUtNT25JdjJyNHNzbGxVcFM4LTc3Y2JMUFRxUHdLUGt0c3lwQUVpRThPcGU5bU9rRWxWX3A4RksxeElXc0lSMEwyR0tFRFI3OHJVNWtLNVpn0gGuAkFVX3lxTE5FaTNwZ3F5SldLdU1jM19EN05aZG1sQXNjR1dPenBBYllmX05fNzRzZ2dZUVE4NFFHZm9HQzZaUVlHRWV3c3Fnd250bmZMZkt1YUdWQWdZUGxoN1dGNkpYUWhHTXp2OVZjNTBibHhTeGFuZXJ0OEMtTWpncU5wUmE3cHd3SjZVVFJST1kwOVdPOGdrRkEzT19HS2RfLURhQXFEX2pSOVdDaW4wTGYzQ1pQZzBLbE0zRlJ3djc4bXBtdFRvcGtfT1ZKWDFmT2k3WWRqb0lfcHFFS3Nwd1RMY1k2T3BERF91Nk5hU0ZoR3VJUTh5amw3b3FFZjJkWk41a1FrR2xpN3lxX01GTUpycmdtOFh1WDBDd3FObWpQX2J3NVNhSEo4SkNyRWhVQ0d3?oc=5"
    }
   ],
   "consejeria": [
@@ -2794,6 +2808,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
+    "source": "Diario Público",
+    "date": "2026-11-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
     "source": "Gacetín Madrid",
     "date": "2026-10-20T07:00:00.000Z",
@@ -2826,13 +2847,6 @@
     "source": "Gaceta Médica",
     "date": "2024-02-01T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
-    "source": "Diario Público",
-    "date": "1970-01-01T00:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
    }
   ],
   "aemps": [
@@ -2973,6 +2987,13 @@
    }
   ],
   "ranm": [
+   {
+    "kind": "noticia",
+    "title": "Inmaculada Cervera renueva su cargo como vocal de FACME en representación de SEMERGEN",
+    "source": "IM Médico",
+    "date": "2026-12-28T14:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNclpkT051YWROWWNUNFpad0E1TnU3YnV1SDNyVFYxcFIya3NWcmFXTEl6Y05LaEg1dmNkSFZ4azMzM1p2VjJMYmRlUk53Vmk0MGhsakluWDFySVJ5cWtfTzVVTnFBN2hkTXJsRlFabkR5TWdqQ2VSdm5qWHVwclBpSnh1M2NvTFZWUzRuakRyTFlzSG54RkN3NWZ0WUxiaXRsQjExOG5oQnZLRHVkekxKMERsRWdEV2J5ckpxWExkQk1kYWvSAb4BQVVfeXFMT01yVVlhbmx4OXVNMUtIeVFIZDFjZHV1M0o3ZmllazExS3kzRGxHbWhSUzVoemUtX2JTeUdVQ0d2TnBuTVp2RzNWd3J1bGtEem04cjZkZEd5dTBjUEtZbGpvVkJoY0V1amRINFZGVGdXLUlUNEZGQWJlVEpRMGFVS3c2cmtnYU0wVzdTNGdaTDJRaUJVQ1BhR09QaHRWaU5hcHRXak1DZnV4YnIyZ2NRRExXakpVbERNTUFwZGpnZw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Medicina de Familia pone en valor el reconocimiento de la especialidad en las grandes academias nacionales",
@@ -3237,18 +3258,18 @@
     "url": "https://doi.org/10.1016/j.foodchem.2026.152717"
    },
    {
+    "kind": "noticia",
+    "title": "IBERO y Universidad Autónoma de Madrid buscan impulsar movilidad estudiantil y formación doctoral conjunta",
+    "source": "Prensa Ibero",
+    "date": "2026-11-27T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZnBoMm1yMEt1X3NZWjgwWVBDOVJtRGdYWmFiSW03M25BQkd6djFPR1RyS2dyb252Z2hKUjlTMUFFNWlMVTFaY3BZNS00NmZrNUxBc3ZYVFdNWTZqb3g3V0MyWF96anVCcENISTVPMlJtLU5rVWdDOTNKbEZaTzdJMmFvTm5FU2oxLXQ4cVY3Z0dyRjN3TWd2djJZQk1lc2F3QURRR0lONnNFT1NrVGFXTEthbjlfMG5rYWFIWTVORGJBX05iekJqeW5NVVVzZ00?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Princesa y el Niño Jesús celebran 50 años de formación e investigación junto a la Universidad Autónoma",
     "source": "El Diario de Madrid",
     "date": "2026-11-24T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVFOTEFpU1JDSVczQzNkMGJzSDRTWE40ZlUycDlUOWJaTVVfZW51cU53WWd0Y2RwSkg4b01xVVl3NmdueHhyeHlkM0dqNjRPTS1palhlcFFhYXVFdWZfa3JoWHdSRTE3UUpabDhBSVpDaUNhYzNkUjBZSldxSEV5MU9JV2xoblEyZ01lcmFOZVNjTnltc3NyNEVsT3FxbXJFUWxJMV9BbVFhT2cwQTItanBtWGZxTjVBT01rSXFPVUxxSF9YZFVjcHROdmtfZ0l2Rl81bExyTTJKcXBXRDc00gHkAUFVX3lxTE5lU2NFZTRvUF9nM0Rla1Y4aEJsNlAzcjlIM2xSenBVcWZSWktHQ0FKWHdqTk5iWG84SVFsWmZRdEc2OEVIMklMQWhIZll6S1NqQnZPYmtVQnhGUU8yUzRrRHh1cmJKbFdBd3QwUl9kdUxNTnFJRnF4Y3BIUkpDSmxCSVdMelNGR3V1Qk1BdzJCaXV5Z0gxUWg5TTk4QTlPNlczT0JUOGVnTGFRTGRRMmlpWElVaFAtM1ozaHVHOHB2bHU5NkViYlM2VmVwbnQxcDJ4UElGZnQzZ0VFNVVqd3JHaTRHWA?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Doctoranda en Historia Contemporánea de la Universidad Autónoma de Madrid encuentra soporte bibliográfico en la Biblioteca AECID para su investigación",
-    "source": "aecid.es",
-    "date": "2026-06-25T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wWmVKQk5sejhNd211ZVc5bDdwUmNwdm9xNHZJR3ZrV1R6R3FPZENaeU9YOHpLVTNVTEpubXl4dEtvR2dQdUhYOHFlQXYtU1ZMOXVQV2FacWNBYlVnaG05dEFJVjg?oc=5"
    }
   ],
   "upm": [
@@ -4108,14 +4129,14 @@
    },
    {
     "kind": "noticia",
-    "title": "Exposición solidaria de maquetas de trenes en Bilbao a beneficio de los niños y niñas con cáncer",
+    "title": "Muestra de maquetas de trenes a beneficio de menores con cáncer",
     "source": "RTVE.es",
     "date": "2026-12-27T23:01:25.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSUxLUEVNTGZvS0wyVjQ3MVdSWXRNLVk4NFFCanh5NE9ITWdVNWRuRElvZFFHa3ZveTF3Rlg1dDFsdWVzT3Q1RlZCSmdoWVBWVnNyR1dPalBWSGY0TmRfaFRxaW96RzdvOWpUWTZzQnBSQkdsY3BtYU52ZEcxb2tGWTk3WFZ5dG9GYTZDNHJVNjJEenUyM1dNSzctaXdjaDFuWlpud0tJOGxPZW5yaElrTzA3d3N0eldHV2FZa0RSdDM2TE9XQW5QSXVkLV9XeVZH?oc=5"
    },
    {
     "kind": "noticia",
-    "title": "Muestra de maquetas de trenes a beneficio de menores con cáncer",
+    "title": "Exposición solidaria de maquetas de trenes en Bilbao a beneficio de los niños y niñas con cáncer",
     "source": "RTVE.es",
     "date": "2026-12-27T23:01:25.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSUxLUEVNTGZvS0wyVjQ3MVdSWXRNLVk4NFFCanh5NE9ITWdVNWRuRElvZFFHa3ZveTF3Rlg1dDFsdWVzT3Q1RlZCSmdoWVBWVnNyR1dPalBWSGY0TmRfaFRxaW96RzdvOWpUWTZzQnBSQkdsY3BtYU52ZEcxb2tGWTk3WFZ5dG9GYTZDNHJVNjJEenUyM1dNSzctaXdjaDFuWlpud0tJOGxPZW5yaElrTzA3d3N0eldHV2FZa0RSdDM2TE9XQW5QSXVkLV9XeVZH?oc=5"
@@ -4325,11 +4346,27 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "España afronta una mayor contaminación patógena de alimentos a raíz de dos bacterias",
+   "source": "Redacción Médica",
+   "date": "2026-12-30T16:22:37.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVE5sRmZ4QnQzNUtjX05KcG9HOUswem5vVzVITWlnRDBnT1F3cmpuLW5zTmJYTGlTeDhFSU9ZX2NaNmRHU3FaSjBzLW1NY2tmR2VhMElZemt6X1dXMDNDRkFDZWpVczJIUjRrdnZCRFZzMWJQelhVY3dLZHR5TDZjZWh1UHNqSE0taTdocUl3OWFGcWhfaUJxZWNDaTdtaWdud2VlUHBZeG90dTlsYW1kQmIxckkzaDJIekNiYmZBTTRFdk02X0NxbGpXTjdNS1QtWWxhWVRVUG5kWlFC0gHiAUFVX3lxTFBja01ab3hsNktkRzMwUmxCSFUzc1oxUFE5LVlURmttdFZoVmRHS1RPR0gyWjNEbEY1RzR5TlFHdDRLcXNzOUdRV1U2RFJNVW5uSG85VTI1blZqeFJ0U1VNZGU1ZnN4VVZJZThSU05lLTNaOWF5Z0RtdzZ5ODV6UVFMbkxYdG1fTVlCN3VvbDlac1VFTDZyekp5MVRZMnoyNlpBMGtqNVJEQnJnRjJsN0M5X3d0LU1KSTNKSEJ6eGhkYmNTR1J6VEl5TFlEd1JLN0JmZEs2dVpwQmJHc3ZiSWxPWFE?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Del laboratorio al paciente: nueve inventos buscan su sitio en la sanidad catalana",
    "source": "Redacción Médica",
    "date": "2026-12-30T15:07:23.000Z",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2hEVlRFQkxDaFVpSmtyaGZjZ2FacmtBYU4tckhGaS1NUTN1VUpCSWZpQ1lpVFdHcmNKQ3p6R0lSeklNazRQcW1BbWJtVGI1Qmh6OC0yYjBzR3h6SWh4REg5Q0o4Z0wxN01sbWNKSE9IQVU3bHFFVThGcUFYTXFuOXdkT0dtS0YtaUlFY2NIOWR5cXplbFJTdk8zZEVtWWlhNGlyS2dFZmVkNzVpMGZXVUVWSHRROHFTb0dQRkZ4NG5MNXJWelY2Uy1IV0k5RmVnQ0J4Q3NONlZqSHhTV1NLN3BYUEFKWTBnMUlQVGxR0gHzAUFVX3lxTE03c2dsdDFIT1lvZFU2NTVUOUNoSExBNWl0aTBXMDZUWDlvQm5RSHIwMkxwbm96VEF3bWZDZEdkS0JqdWtGc3FwR1A3Q3RTQ1kxRkQyODQ3Zkg0RUFtcUU3ek1CQnV0b21fZnA0eHlBWldLTndSaWhrRktGMTR1N1dsa0tTb3EzQjROZlhYLWFidENaV29ZakpYcjdFNXlINlctWkJJZlFiN0o3TnNuN2t4RHFBT2M5NWxRYV9vOWp1bFp4WjB0SlpVQ3FrSEwxRWlJUXhNMVotSU1jV3lZb2VPTk5MbXJJZk9NZHlGMkJxRkVDYw?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "La gripe se acelera en el cierre de 2026 y dispara las hospitalizaciones pese al descenso global de infecciones",
+   "source": "Gaceta Médica",
+   "date": "2026-12-30T15:04:45.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNQR1BzTkdVQXE2RUYyZ0twSVdtRlRBOWlQVkh5LXdLOW93a0RwQjQ4TVpLTTdWXzVhN2tJVEFqellCNENHQkpkWmh5bThHaUlybFcyX0ZmRFdfTTY4ZjVxRnBJNl82ZS1MNG9aemZzN256Y05UZ2FEU2c2ZnFRQTBCcDAtekRDNnctM1dOVnprTXBOUEE?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "innovacion",
@@ -4421,14 +4458,6 @@
   },
   {
    "kind": "noticia",
-   "title": "Cuenta atrás para el relevo en el Ministerio de Sanidad: Feijóo fija la investidura a mediados de enero",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T15:33:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUhNZnlOdWdrb0FTcExDb0FuQ1dYczMzNEYtdmlZYjVOM1A2RjFaeEUxUnYwT1E3TTdOX3BkeVVhUHBkdDBPV0kzXzhGaHR2RWtPajZOTzlJZzZ0dlZ4MWM0Q0NGMTl0T0tFaGxDZ2k3cmxRRnU0Y2FhQUNHbXR6RTl0bWU4Q01INDZsZTVGOHdGSTg3YlBXcGt3VTAxMnN4dmZpVTBPbWFPUlJQSnZtVnpZRmNObEpJV1RTbl9wUlp0UG1tTDE1UDFiVmpuWTNYcEZNVWNaLWNYR2ViRWp1WC1TV3Vfc3laRXZmVktGVdIB9AFBVV95cUxQeUxma01KQy1WbVloOVFITVJqT1p1bzAwYkdsYXFvSXF3ZnRyOVJ6REwyRXdDOW5YYXhRNzdTQ2dtZVBCWTVqMVgwOVpZSU9fejZNZmJDMTNna3R5R1RWRlZ0eWpWQzFxa0hHNnBKN0tsTzlaXzFBRzdVa2lRRjB1dlRjTTNGbElKb2VLNjFjWlh5M0VYMkRTZllnbEdCVE9IYVZTTkdBbFdUWGpYcTdFNUwxeklVQW83WHNDNy1PQnR5NlVkcTN6YnR2Z004ckJwT0o3VkFXTy1WVjFLUXpEMlppOGZ2RmVmVXZrUVUzdGI1V2E2?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "El Rey pide a Feijóo que forme Gobierno con la agenda sanitaria aún por definir",
    "source": "Gaceta Médica",
    "date": "2026-12-29T15:19:39.000Z",
@@ -4513,14 +4542,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-29T08:31:53.000Z",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1pXbzJveEpCZ2FDMGlDREhHc2txdGtkdWJGOE5rVXg5YVd6dWhSWXhUb0NjVVZqWkl4QzFOc295TVVUcVA2OTlydkVGdFlLR1ZUZFVGS0hnSmJ6YTNuSm4zM2xKQnlTTVJQcURJQjU3WWhzUW1aaElabzlMVURfbnBhNW4tWkZJeXVZTkRUNDZ4UXNZc1FWY1lXOXhjeFQ1RldRVDlpa1F5MTVxbGZfMmc3ZzY?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Así se vive el repunte de la gripe en Atención Primaria: «La capacidad de respuesta no es ilimitada",
-   "source": "Gaceta Médica",
-   "date": "2026-12-29T08:21:43.000Z",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKaENWaFhKelM5VUdOa3psVllGa3FFSFRIQ3lfVUpQZ0VIWHA5S3hzM1hna0hGU2hwVVB3N3EwTE40WjFOR2F6LWxxTVlkUXF6QkRESHlvQ2U0TWJjd1dFaGtFYURqMURMVjJsUmxkMVZiT2dLaFE?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
