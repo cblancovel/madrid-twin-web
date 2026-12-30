@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:58:35.602Z",
+ "generated": "2026-12-30T04:47:19.723Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -1720,6 +1720,13 @@
   ],
   "lilly": [
    {
+    "kind": "noticia",
+    "title": "Bernard Asmar, nuevo director general de Lilly Portugal",
+    "source": "PMFarma",
+    "date": "2026-12-30T03:14:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2N0VEhWSFBYMXRJRG5pU0tTekFGdVQzNVA1UTZrc3FLTkFpOHgydzF2Nnlud2JtT3VScWZDa1paV1l1MmllZGZxbHpTNWZvazRpZ2xSeVZWS1dzWXJzbmVRc0ttMmZHSWw5YzVwbDdQOHhOOU9CdmRQdFo1X0hidW14MC1lNjRaZjNEVGFZMU5Pd2ZQZlFvQWxsYUl5Zw?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "First-in-Human Study of Tersolisib (STX-478) as Monotherapy and in Combination With Other Antineoplastic Agents in Participants With Advanced Solid Tumors",
     "source": "ClinicalTrials.gov · NCT05768139 · recruiting",
@@ -2943,6 +2950,13 @@
     "url": "https://doi.org/10.1016/j.foodchem.2026.152717"
    },
    {
+    "kind": "noticia",
+    "title": "IBERO y Universidad Autónoma de Madrid buscan impulsar movilidad estudiantil y formación doctoral conjunta",
+    "source": "Prensa Ibero",
+    "date": "2026-11-27T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZnBoMm1yMEt1X3NZWjgwWVBDOVJtRGdYWmFiSW03M25BQkd6djFPR1RyS2dyb252Z2hKUjlTMUFFNWlMVTFaY3BZNS00NmZrNUxBc3ZYVFdNWTZqb3g3V0MyWF96anVCcENISTVPMlJtLU5rVWdDOTNKbEZaTzdJMmFvTm5FU2oxLXQ4cVY3Z0dyRjN3TWd2djJZQk1lc2F3QURRR0lONnNFT1NrVGFXTEthbjlfMG5rYWFIWTVORGJBX05iekJqeW5NVVVzZ00?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Princesa y el Niño Jesús celebran 50 años de formación e investigación junto a la Universidad Autónoma",
     "source": "El Diario de Madrid",
@@ -2955,13 +2969,6 @@
     "source": "aecid.es",
     "date": "2026-06-25T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wWmVKQk5sejhNd211ZVc5bDdwUmNwdm9xNHZJR3ZrV1R6R3FPZENaeU9YOHpLVTNVTEpubXl4dEtvR2dQdUhYOHFlQXYtU1ZMOXVQV2FacWNBYlVnaG05dEFJVjg?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Universidad Autónoma de Madrid cambia el criterio de las cátedras y deja fuera a profesores con más experiencia",
-    "source": "elDiario.es",
-    "date": "2026-05-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRENFTFoySk1NNWp2bFlSRmN1OWlVbTNhbjcxaG5lT01PMXd5aS1ZVTA3M1JIRUEzY0FhQWZuM3lESVdDbFFzeFhldVo5Z2VKUU4yRDlza2MtcU9hZVNLZm1vUUw3ZzhIQWVmQS1lQ25sbHhQZUY4MjJ0Wm05MVlwX0lQOWRkbTFYUnZuT3RPQVBmZVEtVS1SbngxR3pCampaV3duWUYzamhoaUVtc3RLZzVxdWxvRjdCVk83ZXZ4OHU1Z0k3TnliY29EdnhZMlRR0gHWAUFVX3lxTE5sSGR5TXd5VGcxeFZ5ckl2NF9GZzQ5T1drWGJ5dTJfb1UtNzVNd2JUY0ctTTFvR1oxR1VSbVBVZXBsS1VJVDgyd29sQk0yVUFQWkpFSlV1UlJUbnJYNm12T3k1ZEMwNXR3eUtFNGVFVURJX040UTFnejYtUE5RQ1ppZTlyZUdscDNReWRQNVBncUxRN3dKdENiRDZHeTNLb0VMaGYtSTh5VGZEQ19mcFN1YW1sbVJlZ254WkFlNjF6ZzFTdk1FSWRsWUlMSnRDWVdnbk1KZ1E?oc=5"
    }
   ],
   "upm": [
@@ -4031,14 +4038,6 @@
  "prensa": [
   {
    "kind": "noticia",
-   "title": "Todas las noticias de ConSalud",
-   "source": "consalud.es",
-   "date": "2026-12-29T18:07:19.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TbFpvSkRVYW1pbUQtTC1aM3dyeHM2dkt4LTFyaTZxOXVxMGdiVm1UWEFia2Q3WmkwcXBhTzJVVFZLaXU5MDhLa1I0RjhJc3NhaU5ZUlVnLUk?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Sanidad insta al blindaje frente al MERS: más colaboración con Veterinaria y aumento de pruebas diagnósticas",
    "source": "Redacción Médica",
    "date": "2026-12-29T17:37:08.000Z",
@@ -4268,6 +4267,14 @@
    "date": "2026-12-28T09:52:09.000Z",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU42T29SenhJcnhpNXRSWmZlZVNnQWVXV3l5TDhTRWtsR0o2Sy1rSlF5c1l3b2lBNHNSV1VTcFlQTlI4MTIyTkEwWm94QllOaTVzTjI2dk81WWJ5aDB5VjRZQXFGZEZnQ2xjdG9fTVd0SWlBNXZuR2xWeWt2V09yYkZFU2tDb1k?oc=5",
    "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La IA médica se vuelve complaciente: el 83% de sus consejos pierde seguridad ante los cuestionamientos del paciente",
+   "source": "ConSalud",
+   "date": "2026-12-28T09:04:56.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNld6LV9jNzVmQTgxS1VoVTNrdjRzWGRRYjZHZEtETVZDc3Q1RzZZY0pUVkkzbXRyZTE0Z3VIdHhGcEkwTXpOcmxfS2U1VUMtMURaa1U4MjYxTXJIbUdMZ1pHXzNpdnhPTWpCd1g1ME1TZ0tKSVNwU3A1VVZTZE1yN0N2TE00U0d4RnlxRTdEZ0N5MHZyREk2WWg4RVJNNy1VcUtwTWliM2tvekhQWDJZNElWeDlwdEIzOWktanIyam5tSlNwX1lvNFRiMHFwRmNyOVhLckRJam5rRlhMdzlFN0VWYnZNZkU?oc=5",
+   "outlet": "ConSalud"
   }
  ]
 }
