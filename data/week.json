@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T09:41:40.126Z",
+ "generated": "2026-12-30T10:30:39.153Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -119,6 +119,13 @@
   ],
   "doce": [
    {
+    "kind": "noticia",
+    "title": "El Hospital público 12 de Octubre entra en el Top Ten de los mejores hospitales de España, según el Índice de Excelencia Hospitalaria 2026",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-30T09:41:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYzBUbzlLSlBVRUMycno1cmVKLVFQdHJXZTZiMFNYOWRqWDZTbUlXUVR5UjgwWlJrQVVkR2xMdVV4N25XV0NwTXpDeTRjQ01JWWFubDB1NWxocVlRdm9BUmRqdlkyXy1MbHQ5VHlJdXV4NWpkOUZ1U0RiLXJRWlFvOXRNWHNoa0s4NmtvRUJ6Z1BkYXU0STdNSW5jbkt3UlJjQjN6aTVhUFJMR2hYLXVDa1haTC11U196dE94bHVJWEcyT0ZkWW5ZV1ZwVGlYWVlia3BqN0p2SHlJamtKQnZNMmZXS3RMeXM?oc=5"
+   },
+   {
     "kind": "publicacion",
     "title": "Maternal Ascites in Early-Onset Pre-Eclampsia: A Retrospective Cohort Study.",
     "source": "BJOG",
@@ -190,6 +197,13 @@
    },
    {
     "kind": "noticia",
+    "title": "El Hospital público 12 de Octubre se une al proyecto 'OneHeart' para crear una red europea destinada a ofrecer una atención cardiovascular mejor y más equitativa",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-23T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQREJ6b0tUUkJ1WVJUVS1aX05XZTNmYS1lRkdlTWVVQXh6M0xyRm9yME81b3FDZzR0S1ZzYS1tQjdVQzhmYlRzNzhZUURVQzlTVzUxX0FsR0pRRVBOWUZsZG5VN3lDWWpYTUhpbTc5RVJuVE14S1l4cWc4S3VmcWlnOW13elI1ME5vUkVONjhxdFJzX09KLUgwVlZJUEZWaTJ0X1pjdVVxUVFycEgteUVLeVNXaW5MTklVY3BSYzJWLVBTMUIzU0loM0VOM0pnZHZyUlh6RVpjeWJSMGpTT0VfMnF5TlhBMDBmWXNQY25yd2lsT1FJWlJGTE1WLXA1TnVHbkZPbV9B?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital 12 de Octubre se une al proyecto europeo OneHeart para mejorar la atención cardiovascular",
     "source": "La Voz de Madrid",
     "date": "2026-12-23T10:19:23.000Z",
@@ -201,13 +215,6 @@
     "source": "La Voz de Madrid",
     "date": "2026-12-23T10:19:23.000Z",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY3Y3ZFZlZ3VvZV83XzFwS0huVjg2ak5MVDNxYUp4RnBQcWRaMFlMeEFQOHFmRDdJTjFpWUR6NXJaU2RKX05JZWF6VzkyLXBsX25JZjhBTzF4VTFkNFFvcjBIY3RncGpQY2JFcjVJVjhMZ3JpUFRIcGVEUl85RlBXQ2lUMXBITkhxUzdNeFE3RC1EVWROWl9xQzVrcWZhQ2Z4Zkw5UDYteGVoVUFqR09MOHNNeVJ1Z251TWgySlc0RHpUelB6MU13NGRNd3JLdw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital público 12 de Octubre se une al proyecto 'OneHeart' para crear una red europea destinada a ofrecer una atención cardiovascular mejor y más equitativa",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-23T10:01:41.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRWNGTlpMNkhqTko0ejFPLVk2d1hERjUtQ2lHMUswUUF1czFrcE9tMjlmOE9sd0tlUXQtVzZOVHl6YUMxaDB5SVY2cWIyX1UwUWJRa0pidnVmbWJfVmRDU3dTVDY3a3BFV3BRRUtsVmRvT0FJWV9ib1RyOGxLRnBjWkJXSldDX0phdkFyWFptX20xcHZtVlVuUF9haXVHWXBEVll4c292MUNTNFRVMlVkbW9vZVZZR1BwaF9hbktHaUxMaDgzNHBSREgyV0RwTVQya3hWOUlRa085VlJtYjFHZjV2Vnk?oc=5"
    },
    {
     "kind": "innovacion",
@@ -222,13 +229,6 @@
     "source": "Clin Pharmacokinet",
     "date": "2026-12-23",
     "url": "https://doi.org/10.1007/s40262-026-01727-0"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Correction to: Temporal trends in the clinical presentation, management, and outcomes of children with congenital cytomegalovirus infection.",
-    "source": "Eur J Pediatr",
-    "date": "2026-12-23",
-    "url": "https://doi.org/10.1007/s00431-026-07749-x"
    }
   ],
   "gmaranon": [
@@ -861,6 +861,13 @@
   ],
   "getafe": [
    {
+    "kind": "innovacion",
+    "title": "La Comunidad Valenciana aplica un nuevo decreto de selección de personal estatutario y aprueba programas de productividad",
+    "source": "Gaceta Médica",
+    "date": "2026-12-30T09:31:33.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenNrM0ljS1RNakJMZDJmTnRvNWNHUVZLREoweEVEUC1HWjJySFRxWHBUOWZyc0FIZEtxOUhXS0s5czkwSTl5TFF0Sk1JUjBlRHk3ekZ1QUdJRmJkSUNubTZRQ1dJRGJ3ZWowS0hCX3JRR3hPVEd2RWV1bFNlRUd2X1ZWcWVrQmtmc1EtVWl4QjA1ZHZhdDJTMFp1UHVtSmZXZUNVcGc3dHluUzk3dlZ3Vw?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "MIR 2027: la quiniela de especialidades, regiones y hospitales más cotizados ante una oferta récord de 9.676 plazas",
     "source": "Gaceta Médica",
@@ -1120,6 +1127,13 @@
    }
   ],
   "ninojesus": [
+   {
+    "kind": "noticia",
+    "title": "El hospital La Paz participa en un estudio internacional para buscar vínculos entre la depresión, la obesidad y el alzhéimer",
+    "source": "20 Minutos",
+    "date": "2026-12-28T18:11:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZEtQVFd3UHBYaXYxMWtSLUplVGdxQUlWQzRRTGFqSUhrSVN4UHNXUFczRzNWbEp6V09kTG1FY0JwRzdDNG8yd3kwcHd2WWRVVzF2S2ZHX1V4REFMczFRSVIyeGdQZWw0VmtXTk54MWVLYkNldlBOdVR1SXQtVmhjcmgzRUFUQnVRancwS1dodG5QSHhwU1hFSW4tV1lpMFR6cVNWaVJNVHZsbG03elFQVnhUaEVsQl9vbzFxMktMeDBIMDZfMzRERXJjZDlUMzh3TzdueWE2U2lUZVhZSHNLNi1uRWI?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Cártama volverá a caminar contra el cáncer infantil el próximo 7 de febrero",
@@ -2337,8 +2351,8 @@
     "kind": "noticia",
     "title": "Sanidad elabora un informe sobre la situación del personal administrativo en Atención Primaria",
     "source": "Ministerio de Sanidad",
-    "date": "2026-12-30T09:27:34.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZcFlFeVBZcmZoRkpHMEZ1aEhzT0RXajVpM0JadlItblJGNTNjaEFEY0VKeE9tZzJ2S2k1UVM1TDhHaFFUNDhfT2FIMHYwVUc5eUpBQXNlenlnc1lFc05OSzlvV3ZwbGw1VXFLend3?oc=5"
+    "date": "2026-12-30T09:27:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zWnhkckRNZlBNMHRqZVNVZmYtbTJKYXJObFdVQW9BWU5pSjkyMGRiQ2hrR0hqWGtDWlBoOE5oZ19jSllybnFNLUFienhSZGVQblp4MjJRYkFJcWZZTVZlODVxYTN2TWxNcnhleF93?oc=5"
    },
    {
     "kind": "innovacion",
@@ -2542,6 +2556,34 @@
   "consejeria": [
    {
     "kind": "noticia",
+    "title": "La directora de Humanización de la Consejería de Sanidad visitó a los pacientes del Hospital Universitario Guadarrama",
+    "source": "Guadarrama Noticias",
+    "date": "2026-12-28T17:45:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcVlOZjZUanoxbGNEWW91Z2RoOGVIdVNyQzc0bHQtZ2ZHVmtBSU53dDl6LXpNTG9nNVhFaFhyaHVHZFZRVDhDT3hoY0xuSFU5ajBUNjdVUUdxb1cweXg4TzNucVUtVlQ1RWd0OTVVQWFrZHJoVU5tZjZ1Si04bS1JWmRHdlZwekgtY0wtOWFxWm5NVTdoTFRReTlFSnJJeHhfMlQ4bHRMSzlSWEUzMEY2YTA4Tzk4S2x0WTUtU1ZpMHZzci04WnMxWmt3QXJYMEgzVXNCTEJZTFNvZWUtT3VqQzRNQWZKQ0xMZDNsdHh3?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "SATSE denuncia ante la Inspección de Trabajo la saturación de las Urgencias en Madrid",
+    "source": "Gaceta Médica",
+    "date": "2026-12-28T15:24:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWFUZDNRdGp3NEhfMlo2UzN2NmU0NzFmdUJMSzU1cXVHOUswMlBnQ0hueUNsbVNIZlZUV1VyQUxZN2cxeVFkYkZLMGxQd1BERG8xWHhGR0xrMTBsU2NReFMtR1ZINDZJOEFzUG9FUTFfQ1lZMEtiNzFQZTFtZlozSlF3NjVJci04TTExSUlVY2U3eGd1b1ZXaHIzQzJlQQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Los tres mejores hospitales de España están en Madrid: la Fundación Jiménez Díaz, La Paz y el Gregorio Marañón",
+    "source": "Libertad Digital",
+    "date": "2026-12-28T14:43:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOHNINGlwZUxpSGYtWjd1cXQ4NXg5Q3RWd0VzcmtzRFpCMFJuN0RlTGRoLWtuRk9KVDU1V2NvbnI2d3A5dzNqem5NV3JhTmw0LUVCMnBCYUJRTHpzTnpGZ3dFbDhkeEJ3YUZPdXBGcjhSVXR5alYxWlgwRFRpb2xuSkZ2VHd0Wkp0b0RKSXFtbXgxTFo2MWp3cEN3MzdwYkZoMktlUjBUNEhFMzNmeUdXNTlpX0ZSc0pBaEg4bnZKUG5hckZ1RHBhdTIwbWlxTmVoUTdwdXJkMkkyUk5kOERFbjM2YjRmRUxHVkh5LUVSQmZrWXBkaE5lelY5VdIBhgJBVV95cUxQQ2kxcmRMdDJzUXZySE9nWk5FV21Cb1Q0elFIMVBSQjBxTThtZVptVTFpMDdiSzZEM1JFSXI2ekU4S2JYdFNGRU1BYlg0NUgxSnZ6cUhxb1Zzem1oNkJKRWtIVTVsTzZFNHBqNERqTjFrUlVYNU5vOTlQYWpCWEVpNFl5emY4LVBtZC0xUk1GbGpiNUc4Zk52ZzI2QzFDd1gtTWxUbVprVDdkS2lYS3JUb2hmaGpya3gwSG1Tb29fQ25hbVNGTTIyNG9qNnVHQ1dsN1BkRm5URkZlYTdKLUl1VjhIRmVuRldQREluRFdxMVBMaS1qa2pFa2JKc1FHWHhSNzhzSXdB?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Nuevo calendario de vacunación en Castilla-La Mancha para 2027",
+    "source": "boletinbien.com",
+    "date": "2026-12-28T12:16:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHJucExVRHZoTUJhajY1ZmRfcHZaM2c3S2NRVkJnWHNIRktPaDhibUt1bG1Edk9NQjZzLXNwLXBpc24tYzJfMGlKOVFLR2FzLTVaSS1uTXhnQ3MzNlNwVjlqdnRKdDlZRXY0a1lJR0YtUVBVYm9FVkhneVJQck9OQnNONDhqU0NhTHJZUWdIM05uNTAyVmhQaGg4bFdCOFhsaG85eDdHS2s1b2ZUTnFYcGg0cjZXUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La gripe gana terreno en Madrid: los casos se disparan en una semana",
     "source": "Gaceta Médica",
     "date": "2026-12-23T11:50:10.000Z",
@@ -2553,69 +2595,6 @@
     "source": "Elplural.com",
     "date": "2026-12-23T06:51:29.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc3o5VVRLZEZhMDE1eUplcHFFNkUwUFNjRGcwSXFfdTFOZGhCdGRjaTdLQ0dUTURiaDJPbHIwMER4aHBXeXI0enVveTZUamNmMGVQb2hSQnlvR0xpSFp4SmJrZGlHRGFGNEpJZGFjWXlrMUJhVlowZ05vcnNpZmxCdHdDZlU4VHpkaVliamcxeEtUcWYyYUxpQm5XYjlJLS1oWkpHZTFhZF9BXzhlZnpUamVFRkxFbXVPdjJCLXRleDFMN0pJWE0ydjE3WGU2WXZIVTRjNExWR1VTQnlJSUFfOXVxd9IB6AFBVV95cUxQbVRuZFUyNmUyS3QxM3lneGNhX211a3JnUVhQaXdDWUEzU01oVEEwN256T09LQVNvNmthT1Bvc0N1R2U2VzJKa2FQYVlFZ0l6YXpZcWJLNDJRcU1TUEUyME51UXRqaTh5OHZnMjZDMHBQeEhfdVY2X2toN0tUWEZtV1VrbldyLW9fVDVuTWozYnhCTWdPWUUtb2lBWFVsM3UwZDM3dF9qQnZyX1U1Vi1RMVI2MHZPaThmUXRIWVlOMnJSY0UtMTJOQUtxcUpkRmZXN1VQaTRmRF8xMFo0TVB1WXpoOUpGeHNZ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La sanidad madrileña obtiene el reconocimiento al mejor proyecto autonómico de transformación digital",
-    "source": "El Diario de Madrid",
-    "date": "2026-12-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
-    "source": "Madridiario",
-    "date": "2026-11-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
-    "source": "Madridiario",
-    "date": "2026-11-11T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
-    "source": "Diario Público",
-    "date": "2026-11-10T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
-    "source": "Gacetín Madrid",
-    "date": "2026-10-20T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La Sanidad madrileña se digitaliza: IA para detectar dolencias y trámites médicos en menos de un minuto",
-    "source": "Telemadrid",
-    "date": "2026-10-05T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
-    "source": "Noticias del Corredor del Henares",
-    "date": "2026-09-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
-    "source": "Telemadrid",
-    "date": "2026-07-19T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
-    "source": "Gaceta Médica",
-    "date": "2024-02-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
    }
   ],
   "aemps": [
@@ -3599,6 +3578,13 @@
   ],
   "elmundo": [
    {
+    "kind": "noticia",
+    "title": "Sanidad prevé que la incidencia de gripe siga aumentando durante dos semanas más en Madrid",
+    "source": "El Mundo",
+    "date": "2026-12-30T09:40:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRWMtMWJYOG5zQlRoZGJRU19wWGZGeHhoeU9pTHpJdDFuTk43RkFwa1ZUMFQ3aVZ5eVNLaEhsZEQxNTVkYkxYNHhYcWVLRTNPVmp4UnBBSHBvOEUweDFoaWxOd3lySjNGT0ZOQlE3Q3VBUVU4M0VmUDR30gF6QVVfeXFMTzNPdGVIZGlWQUdvZ2pLRTJIOFVyY1lJY3phX0k1NzFtc3FWUEhvczJxRU5HTm5SUUtXeTRUWmtXRDd3S2tLZHZxdFZsNTFKMHRqcFNxUVNUNXJrWi1hUDdmNFVFWjJXREotcTFSODNTaEx1LTlDbHBDd0E?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Inmunoterapia: El avance de la 'tropa' propia que combate enfermedades como el cáncer",
     "source": "El Mundo",
@@ -3702,13 +3688,6 @@
     "source": "El Mundo",
     "date": "2026-12-26T23:03:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXAtRFpYM1ZIVHpHUGxEWUlGcmNLQTF0QmVUSElNaXpWV1hwSXAtX0tSWGdvM1Y5cjBUU1hId3VzaTU0ajVULXpSSTlodHpTMW9lU0UxTkoxS3dZRnFQN2tMTnNSWE0tV29XRVRZa1M5cFVfRURLT0xKNzdIS3JHSkdlVdIBgwFBVV95cUxOdXQ1cFNLNEctcExDQjRYZFZFM1dyN282S1ZfSW51V0FHVGpxZ3VPNzBQdWtHd2RRdkRjZmhHc1pnOTE1M2diSHZuRjFEcU9wbl9Kd2RXd0xFYzdsMXc2Tl9qenNTcmc1elVSYkpaVlRVNjhlLWtZNHljbDZ5N1BUaXVlSQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La farmacéutica española experta en nanomedicina que busca destruir el cáncer y ha logrado regenerar huesos con nuestras propias defensas",
-    "source": "El Mundo",
-    "date": "2026-12-26T12:18:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wZ09ScmVkSEpmbTAwV2l0OE5TS3Z4bjZCSVJSUkEtUHJpLTlYSk5EdjRFWldFbnptWXZjTmtpVzBydl9SUnBsNlZ2bU1JREVLbkVHQnY1OVZDdG9oeG1iWjBjZjF4RlROQVYyaTRGMHpIR3hOQTVrZtIBeEFVX3lxTFBkdXJKemdrVWVydFdpMjZ3NEZZbnVoT0l6VTRJdHN5cXZjYThLaDBMU0IyMF95RTVJU0prU21mYXNBTTR0clhyRWNZWHRDa3RtaUw1aVp1dUNXMHdJTVNWWFFkb2didUpmNUpIM3VTbjVpanlCUVdxMA?oc=5"
    }
   ],
   "abc": [
@@ -4109,46 +4088,6 @@
   },
   {
    "kind": "noticia",
-   "title": "\"La farmacia es, sin duda, uno de los recursos más cualificados para aportar soluciones a los grandes retos sanitarios\"",
-   "source": "ConSalud",
-   "date": "2026-12-30T06:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRXpQZWRiZHo1RVlhRjdVcjkwdDJMa3d3UmJhTERKblhmeTNXdHU1OUN5cVFicjZnTlY3N05WbVJ4SVR2bERrZVU2T1dyM0gtZWxzYlZIV09jRlBPLW1RRkJ5blVwTTZfTl9qNVVKS1hFQTMxVE01c2syRDljaFYzSkZiSWZTRFhReGxWcTBDMWpfMTBMZjJaSG5mSXVtbXllemdTT0hPZlNES3hGd1ByZUdieGhETnBidERJS2Y4cW1QSnRhcXBzaVpuYkhucm9zN20wNWxxRmVsNFQzY190WC14YWtDVGhCaTQ0VVpyOG5OTHNFTEZzcGRmSQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sanidad insta al blindaje frente al MERS: más colaboración con Veterinaria y aumento de pruebas diagnósticas",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T17:37:08.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNHl1cTJ0Zm1EMmNXcmxTenFwM3ozcGU4MkRoNHo4dTF5RFdVRGh3T2xfMXRUWGduelVYSVR3NGk0cncybHctd1REdVRiRnJCZVM1TUNReU9NZWwxLUE0RWVDaEdqTXZaT1VXdTlCb3M4NTdhZmJ6SUFWT2I1RmM4TTlRMHVHeTBrRG1sNXc3N2lVNzRlREhQYkxYYm9hazJVWHJkMnFFeTZFQzBjeDBVSl95eW91QzI4UUZCaW5VMGdPbHk2dXdCVl8tYVI5MUoxSlVaaHBnV3NaZGZXUnIwbjZoMUNhdmE5akxfWFRHbG11cF9BYkFELXVYYUxib2PSAYQCQVVfeXFMUFkzYjVYdm9JM0JQYU9BekhGMkV3d0RYY2ZjMmhqS2M3ZTJqcWYwR3AxejRnLTcyT0kxY0dQdzFkbEhkLUs4UGxkX2w2Y0Y5NFNkSEtsQjVqd2JhUUZ3RFRMOU02SThRd21FWm92SkhKOEhWaGRpSVNocTVROEMzNWl3dF9EMnRPRGRsZWFHa01fbm5YS1U2d2lpakdobjJ6SWNFbFJUTmtxZ200a1QwbTBPclNRYWwwbTBtaktlWFBTMDdtTTk3SHJVMVJUVFFIb000U2hoel84Rk5LNzVkbTE0UGt4QXhjOTJZWHlYUkptYm5UOUhNZ1VPYVZsWU1UNjd5aEM?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El cálculo imposible sobre el coste de la lista de espera: \"Es necesario cruzar los registros\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T16:44:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc3NJa29fcGtCUjFVYjJNTGtFYk8yRnJpTWZCaHIwOTc2aWw3dDhpMFlkajZxbWxPN1JCZWJCWkxwVEJnQkw3dFJhRS1QSjJTMHdXR3RYWGx5c1NCSHJJcEdvR2pXZ1JJUmMxaGNPblJNUnZ1WjMydzJLMk1fUkZfNzhkeVJNdE42VVRkT1lYeDFDeFFBRldvaXY4bzI3SXplM2dmUzg1NWxGbWVUUkYwd0RBenY5MDNGTXNMZzdQRzFPWkxZMUp1VFBaYUxGYzdXb1dDSVhtZFR4NEhLek1OZlVVLU1wdzVOc09tNjV5SGxUeFI0VUZz0gH8AUFVX3lxTE1nODRkTVA0bmVJbnFvY2tJTHRPbzM3aWRkdnJwZVRBdUFGMUFBdFZHbDhNSWF0eF9faHZVNDF1S0phUUs5YUZOZ19NQWZLNVpHOVhSSnZPOUdhWXlNLUxHSnl1aTd3NnRfZlpWRUJlRHRoTTRIUFIwTFhHSjJCXzFDSzVIUVkxUEIxUEstYXhTRzFtRGVJYS1hZ29QWkZGSEtQTDRQaWdPdnZBVkpFbzhPeVFqQ1NrWkxkUF9fcy1oZ1k5bndYa1VocVFhaGlDU0pJZ1NWY29jbmZpTUoyUXJBTGtQT3liRmg4TlRveTFPNmlyZGMyeF81TWJ3Rw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El Salud aprueba sus dos grandes acuerdos laborales: más precio por guardia y IV grado de carrera profesional",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T16:39:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbWlLRW5YMWJnbHdvU3FjdTJXUzRhdU5YNVVQekZGbE9tWUk0Y0Z4SUZSSzFXeWFNQW5ETTRJMVVZSU4xSnZhSkZNQ3doaFhEMEVHeG1XVFhYMWJKdVlfV1ltMmVEb05xVHNfNjFlZFo3MjFzTnZRX0x5ZEhRcHhhcmRGdXZ5NXBUckI4U0VRbjFjb2lUN3VfZjcwTnQtTG1KOWhFNW1UM2JxMXRqUGM3VEpxV3hFNmZ0Vjd3MTRNNGdjalF6YmlfSUVsaWJlMHJKM0Rpc0FDNHdiclpDSXU5MmI3dGt6SldPVHFNZWZkSzhaMmxSaVNETU9uQzFVem1FWGfSAYcCQVVfeXFMT2xFXzhXSHJRZ3d3NXVwSHU0czBXZmNRY1c0UlA4UmhXN2EzT3JsbHBfa01hb2dFMVdfQWJ0d2lyTlhRdWJ3azJSd1RuT01OM2NBemtzSkFNV3ZiSXR5QnZqQ0NuTy1lR2pVZ3BnZk93cllLeGRXZ1J3X2dzeENLLWNnNzJJcHRBMS13TGFDNXI2bU5ZbjZxS2NycUx5bmVmNHFEbDBEZ09NbUk0b01NOUJGXy03amZLNmU2S0ZEcmhVTTRILU02NUh4ek04Wmdtd0dnS01CUjRWWi1MbUdtV2JXci1vdGxsMS12dGI2eU1mQkdHUjdmOUZBQ1k3RkZxZmFPZktVclU?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Cuenta atrás para el relevo en el Ministerio de Sanidad: Feijóo fija la investidura a mediados de enero",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T15:33:21.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUhNZnlOdWdrb0FTcExDb0FuQ1dYczMzNEYtdmlZYjVOM1A2RjFaeEUxUnYwT1E3TTdOX3BkeVVhUHBkdDBPV0kzXzhGaHR2RWtPajZOTzlJZzZ0dlZ4MWM0Q0NGMTl0T0tFaGxDZ2k3cmxRRnU0Y2FhQUNHbXR6RTl0bWU4Q01INDZsZTVGOHdGSTg3YlBXcGt3VTAxMnN4dmZpVTBPbWFPUlJQSnZtVnpZRmNObEpJV1RTbl9wUlp0UG1tTDE1UDFiVmpuWTNYcEZNVWNaLWNYR2ViRWp1WC1TV3Vfc3laRXZmVktGVdIB9AFBVV95cUxQeUxma01KQy1WbVloOVFITVJqT1p1bzAwYkdsYXFvSXF3ZnRyOVJ6REwyRXdDOW5YYXhRNzdTQ2dtZVBCWTVqMVgwOVpZSU9fejZNZmJDMTNna3R5R1RWRlZ0eWpWQzFxa0hHNnBKN0tsTzlaXzFBRzdVa2lRRjB1dlRjTTNGbElKb2VLNjFjWlh5M0VYMkRTZllnbEdCVE9IYVZTTkdBbFdUWGpYcTdFNUwxeklVQW83WHNDNy1PQnR5NlVkcTN6YnR2Z004ckJwT0o3VkFXTy1WVjFLUXpEMlppOGZ2RmVmVXZrUVUzdGI1V2E2?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "El Rey pide a Feijóo que forme Gobierno con la agenda sanitaria aún por definir",
    "source": "Gaceta Médica",
    "date": "2026-12-29T15:19:39.000Z",
@@ -4173,35 +4112,11 @@
   },
   {
    "kind": "noticia",
-   "title": "La sanidad privada blinda su big data frente a los ciberataques: \"Los datos nunca salen del centro\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T12:38:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUHZIUDZVbVV3STNOcUFvWWZMUmxDZFFJRXgxS0pRblA0SllmVUYtZ25LVjVXenFuai1YNFd6dHV2X3dJYzVrSFV3SGVod2lreDk0dEtyTjRIUGVCTzNERFI3cjlqdTZLNEdVM2laSG9XYUNhWXV6WVN4eENQelpYemstTzUySzUwODBzbWVEVGdXYUdVdzVGYXNaZFA5VHNZWU5UNGxmN3h6QXhEdE5ERFR5LWo4ZzJ5MXVaeWc5Rlh0eUxpMWtKbnROX3NUUlRWYi1mOHVvcUUyYU93UEk1LUdZNWJXS21zTGk2a1JFX2pJejZDVG01UTRSYmZMQ3RZVkNGddIBigJBVV95cUxPaUlreVJPZGptRDNKekduRGp0NnBleWx3SW50ZEcxclN6WkF3c2MxNzZ6STFkV2trUU03WWFnV1ZPeVZJQ1E4UHpDRlUwRUc1cXpxbi1Xd0l6bnUyZUVFMFBqb2VLTEsxemc5ZnRSdGFqZFduXzNvZkNpOF93ZnRsMWV6OFR6djVrVVBtOUhhZ1pqWEdYSHFBaGpQUllLQllrVzhoQWgxNXZrZ0N5ME8wQWs5eV9EVmQ3Q0xoQVNwUHBsU2NQTm5CaG4xNmZMQVhGTUp3TUJZOVlDZ25xTHQ5bzltTzBUbno4aDhHUGRhd25xSzNLZXZ3Vy1mWV9QRkJOcWtoSmJ3N0VKZw?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "El Consejo de Gobierno nombra a Eva Martínez Ochoa gerente del Servicio Riojano de Salud",
    "source": "Gaceta Médica",
    "date": "2026-12-29T12:12:06.000Z",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KS1BIREE4RXBTQU1mREN6MV9OOGpFa2VVcUkyamw2MjVCTlRQQXFodjltQmF1MklHT0RneDgxUVZ3Z2I2QW5VQlpmTW9sUk1sVGpnbjRCOEhFT25HY01HdjdsN3ozVl8tWDJzZUJ2VXB3dWcyUF9jMnZsWFVhZw?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "El Muface militar avanza en su concierto: \"Se espera su firma a primeros de 2027\"",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T11:38:01.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT2dEOWlFb1RPelBIazk1ckh6VnFtNjNuT2tsVi1JcGRiQV9acHMtaFgzd002QlVhak5LT0J4QXZMQWwzWFRrMERfRkhXVUlxeFdRS19NbjYxREFid09mRkVWd2NwYV81MU9FeFdfeV9WUFBSNl9TREhrUXhvTWEyTUx0VDFDWWpkOGc4NXpGZmZ0U2Y0Ri1QdEF3ZUdWaTlpSE5lcmxaWldDWnlqdGd4VlRVYzl0Wm1IM3BBajExSTkxOGJhQVR0REtoeVpFbnVjcGRIQndB0gHbAUFVX3lxTFB3WGR5UU5mMEJtV2NPVm1pRk0zUy1MQ1B3SnNmbkpSSE1oRjZ0NGttQ1FqRXBrNUFJVEFEMUtpR3djek1JbHEtTUZqX3VEOHVZWENkdm1uWUNqWV9fNlYzT1dzTXlyWUNCeTIyOTZzQnFYZjhhSTF6dFpmbjI4MlZ5bWhlcHJsTUR1YjdWbC0wVS1KNlkzRnpXMFAtMVJ3NWUwaEJ4ZDhHNGhoSTdjYVRkajdLdXBlZFFJaUh0aXc3VzhfclhaMlZrUnJzbTZxdWJwdUN6Z0x3b1I2TQ?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La Organización Colegial Veterinaria anuncia los ganadores de sus I Premios Nacionales",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T11:35:56.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGFHVkxmMkxhSEtZTF9pWEI5QTIxdTBHelhIc2F6RHppZG52ck1rSlpON1ZwODdHV1ZRTVdnaU5FWHFVUWJQeWVxdXQwak5qbTVlbE5ndXpkSnV3UUc0LXVMSVRFZnUzNWtrZC1qcDF4OHlzRDJudkZDMnVzdlRPTVE4dHBYeUtYbGVRQzN4eVJBMFVMSDRNTDM0ZlEzbnpzbUlrc3FwMmphanlSQ2h4NFZCbHhqVXNqaWRLd2hPNVBNdU1ncG9vcFl5bEp5aVhWV2ozUWpZRVNrUTBjRUFTNkZtOU5PRFHSAewBQVVfeXFMTXFQZFdJMHBZRl82T0twdUdMRVdPRi1aNXZ2bGVXeVBUVXR4UWgzRmdBWlQxQmFNc3ZWYnktcVJBTjlkTzg2S1Jwc0RkQS1FTmc3d1cyN2dzd1Y2Z2gzZUNERlpkeXJHY1pVcTNLQnB0Ny1qM0dta2o5cEtscHFGZ0tNejJpYjB2SXIxT2gxQ3VqS2lERHBGSmNGODhrUktmcTY5cEpiejhWcFM5a1RYSHphUTEzclMybW95em0xRE5SVXFkYVBhQ0RzUDBNSzRGemhDLTN1S1YwTG9ES1VWazNlVzFSM1BNeDVfNWk?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
@@ -4213,19 +4128,19 @@
   },
   {
    "kind": "noticia",
+   "title": "Castilla y León amplía el complemento de atención continuada en sábados a todo el personal de atención hospitalaria",
+   "source": "Gaceta Médica",
+   "date": "2026-12-29T11:27:40.000Z",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEJIT1gzWE5lRjV6Q280S0JyM3N0NnhmaXBubmlic1haTzVHMUNFZkdzNjB6UHc2SC1BV3ltMW9ITGR2bkNxekxSWVRzb3NlQXdrQS1qRlQ1bVZSY1BMTGRTeG1qTU1lbmVZUFRvTjFZTlFsN1FhYXhsbi1mQjB3amVSeE1iNkJqb2lqcFd4LVVXeDlrUkpyMlBwaw?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Así se vive el repunte de la gripe en Atención Primaria: «La capacidad de respuesta no es ilimitada",
    "source": "Gaceta Médica",
    "date": "2026-12-29T08:21:43.000Z",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKaENWaFhKelM5VUdOa3psVllGa3FFSFRIQ3lfVUpQZ0VIWHA5S3hzM1hna0hGU2hwVVB3N3EwTE40WjFOR2F6LWxxTVlkUXF6QkRESHlvQ2U0TWJjd1dFaGtFYURqMURMVjJsUmxkMVZiT2dLaFE?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "La \"gripe sin gripe\" que llena las Urgencias: el cóctel de virus que dispara un 22% las hospitalizaciones",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T04:05:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT19lYnVXUWVzV2xhUWlaUHZDTkZZOWxoVnVGcV9ycVg5eXpSYi1CTzdXQ2ZvODE5UXdtQ3luY2VfZ0VzSXpIWkFQaWlBWWlMemlrWWd5RUJpOFVkOWpJU2dkdHcyZjU4eEM2ekN0R215MTh6Z2h3d0N6MGU5TjBEZnNnd1V2SlBEZF9JZHJwVXI3VkZZT0NzbGdfMmFkUDlMM0dnMk4xNi1VRjJQd2xKczZUN1VNamRkeVVDS2dBMzFCYXhPd0diNEVYeWlZdnVBWmxtX3lYcENLTVFxYW1aSmxiSlZqeFlVR2hRbno2QWhEd9IB9wFBVV95cUxNLVNPUkVXU29laDcySUI4bXhvRGluaXZ2bGFVc3h1ZlJDWDZYY2NHeng4NDlEM05tWkhQXzZvek90UWlzRDVxVkgwbzE2c0JxWE9kaWE4YWFLNzJfQlZySktfbUpWN0tCejlSRWdCVVRSbHVZVl94TlZKa0IwVFhXZmFfeWU3UnlmXzU1X0FiMzI5SENhelE5Q25ZMEVOUXRHSXVPVUtDd0pJcV9nN2RqcTZScER6R25oX3c3dEpwemxIUTduZ2dTTFVrNmVad01KbGt6UUhRTzEzNzVmVDZtMDc2N0UwOVVKTzE0cktOUzlCQmNCa04w?oc=5",
-   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -4252,14 +4167,6 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "innovacion",
-   "title": "La inteligencia artificial llega a 150 consultas de Aragón para reducir la carga burocrática de los médicos",
-   "source": "ConSalud",
-   "date": "2026-12-28T14:46:07.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMGhySjYyOTI5LW5IRXQwVFc0Y2s3ZTFRLVc5bGJ2Q2JJUzZpSHhvS1QzcFh5UnhlX3B3YmdUQ1RTNjg4M05JU1NXYUVLZjNtTFNrNEJIaUtTaWo0NjdQSTU0RXhESmVERWoyNGdsOU90TDJMQkx0aFI2OGZKeVVqa3Y1LTdPZUN6YTBjbHZZOC1uSVBjejd6SFYzeTRDZ0ZZQ2xpN1ZxM1JWV2ZzQU5yN3FCNnIwd1l4V21PZkNOd20zM0s5eDhONWEyOFc5ZThvRW1HQVVtSFlnSmNvU0hUeHR1V1lSMEpGb1E?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "noticia",
    "title": "“Como médicos cubanos estamos a la expectativa, con una tensa calma viendo cómo va a derivar esta intervención militar de Estados Unidos”",
    "source": "iSanidad",
@@ -4274,14 +4181,6 @@
    "date": "2026-12-28T14:09:14.000Z",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByX01Mc3V4d09SV2lUeDZicVFKUndNMFBUa2d3VXc5aXFrcC1vUnRxZnhVbEJKdzA4S2JkV1dudFpWSkdvOXliWk5COEFoLWdsZ3VObHU4RHRhVGxqM19vR041Y1k4QmFhMVJLSzN3?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "Vall d’Hebron alcanza los 57 centros de referencia y se afianza como el hospital con más CSUR de España",
-   "source": "ConSalud",
-   "date": "2026-12-28T13:34:47.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUUstOUlBekxVTUk2Nng3UlZuYmJlbFVpVGN5WWNhMzViN2VVdG5pTHV3bEtxbkxZS2tNNVA5WG9IcFVGbjhkMXd5WmhadXo4dWx1a0VSZi1RLUp1a2FlYVI3aDZMbmk5b19jZk1HaHhISVNHVHVwVHltWWM2ZlRvRGZtV1h0eDBPLTBURkxPd2pTdWc1bDdaTElMYUpzVkdLOGtMb1VQUS1tY1NpNHI0aEVkQ2s4aFFLWXVFSlB6dFpxbUo4RDhOMHNGa3dPUTF5YklCaGtOamc?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4301,43 +4200,11 @@
   },
   {
    "kind": "noticia",
-   "title": "El proyecto extremeño Radar ha impulsado 3.249 cribados de enfermedad renal crónica en zonas rurales este 2026",
-   "source": "ConSalud",
-   "date": "2026-12-28T11:17:45.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdVNoWVJHNm9TeTAxLUZDQkRvejBmZkt0eEdhVXZoZGVnU3R0M2xXWTNSSFIyWEtsdHZwOUFfRkFQRThwVkFWQjlTdFdZVDFLUkdfWEMzMXlOdVZvbWpYY3F3QnVZNm11MGtaT0oxWUhFOVRtdGtFbjZYcjdPSk1wS1YtQnhLWjJzSHFlVVduclRTbHEtQTNJeWExZ2lXbk9PZ3JyRzQtMGUzakl4dWtJMWFsNmlqSk1vcjZ2cWh0WG5JUGYybnBaSjlPNXZIZXRoMThvWDk1Tjl2cV9mZUdoUjd1TkQ3akV1VWhLLV9nc3daUUU?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Nace el Centro en Red de Terapias Avanzadas de Castilla y León: estas son las claves del nuevo proyecto",
-   "source": "ConSalud",
-   "date": "2026-12-28T10:45:47.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZlRxTktsSXdTZ2FZaEM3eUVrb1JtS3c5Nk9YTzVhdEs3aDA1WEJkZ2NmTWlNRkM2aEdveFM2dWhQV09iaks2R2xWS2tNUFhDTTh3N2d5MHNybGgwYnpfdVh0aFREaEVPVUllTFUxdDhwT05RajhhVDRISlZnOUZpT1hKYURIcmNBWkpkMkZIT2xFZlRIenh3cXJmaF9lZGlwNWpveUJvRDB1WHhoV25TVFJrcUpNV0p4Q3gxNmE5MC1BVjJWTFRIY1NNeEpuOWxzY1hkSmxXLXBKV3FleDk0ZXBmNGswVnlPRTdHTkF0QQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
    "title": "Recurso contra el Icomem: el juez pide el expediente",
    "source": "iSanidad",
    "date": "2026-12-28T10:36:20.000Z",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUZOX0R4UGRkRUVoTHJBZnpFdXl6d0h5SWFRclJ3OUNqdER2UUkwOVA2V0NPc01pdUFCSDV1dnZ2QVU3TU5FdWI1dUhsbVJuWnhiSUhRRkhHcm9RNWxTWFBjLWd0WEg2bS1LQm52azg1aG40dnFsc1o2TUtYZEFWdC1SREU2TlJCYndvSjdPZkpTVTA?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "El centro de protonterapia de Galicia prepara su estreno: recibirá a los primeros pacientes en 2027",
-   "source": "ConSalud",
-   "date": "2026-12-28T10:16:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRHlsZXJLR1otc3BxdWxlNnRMOUptTEtlWGhoRDdrcW5RZzJQTTBfaXprOElXRXV5ekpSdGtSeXRrVUU4QUhUb0taNzV6bFZIRDdlRGJablotUUZSRGFjWi0yZlVheUo1NWpKbW1vQTFuRmo0ekkwYW52RzRSZ3UzZ0FWN2QwQU9BLXZMOVdUc3NkVS1TLTVpd1pXYlRCNDJHTVRuZ2NudHZfZUF5T1VrMVpxS05KcncyUU1TdXhsb19qMHpZU1NPYzVwMEYxMHRsSGJtNkJYZXQ4MVJ1ckRr?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "China descarta vínculos entre los tres casos de coronavirus MERS y la OMS evalúa la evolución del virus",
-   "source": "ConSalud",
-   "date": "2026-12-28T10:05:22.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSEtlNEZvanp6MjNVV2ZkaU9HUE82eHNtTmN2d055TGdyUFltX0JhY2g4LThFT1hHWkZMWHBHQngwdTRUX2hsN2dkNkRxQl9jQUxNRmhnQzROb1RnYTRURVBiTWktNFRFN1phelctMkI0RjJ3NXJmTmJobjlnZHdrYlUtMC1nTzhhdm5hQ2k1MGtRVDB0Z3Y0OThFdEFELWRydi16bkY3WlE1QnBjYW9qVENYcVlaQlBmbXgtUGVZeWdVT2djU0oxYzJRN0w4clVrYUo2bzBTQUhYdw?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
