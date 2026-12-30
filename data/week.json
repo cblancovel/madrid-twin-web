@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T08:52:31.557Z",
+ "generated": "2026-12-30T09:41:40.126Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -1879,6 +1879,13 @@
   ],
   "astellas": [
    {
+    "kind": "innovacion",
+    "title": "Los hospitales privados abren el acceso a las terapias que Sanidad no financia",
+    "source": "El Economista",
+    "date": "2026-12-30T05:00:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1pmSXROQ0pCSjRhc3BpQU5PYUZKZFpGX3R1LVNEc2sxZDREd0FvMFpjeEtYUFFJbHN3UnRoQ09lNTVuNkJYR21telNOOTAzdHVPWEltVEk1dXdSVm10TmpFXzNVZWZmUDA4dU41RzhTaTFTbkhMWDhRYUYtdjRpNEN3dy1oc2dRdHEzS1RuNFR5SjlQaTA4QVcyeThOZTdZSFNBd0ExRDhVTkZMLXM5R3l1VFFKdnR0RU1SY2hCUjJYSHV6Y2JVVV91YXZQYVhUbTdPaXZyNkxwX0VIOWQwZXpJRkFKd9IB0AFBVV95cUxPNWIwMDZ1WkNtZ091MkI5bXItZ01QcjVXd0prYkNuY2pzcmVNLXh3NzliZ3Y4cTFWRFVNNFhFTnhBdHMwWTdkVG1NYmFNRWdqYk1BWmpnNG8wYVdLR1JRcHpBZVllenpLQzdVczdaUzgzMTF5eFV5WlY4MHZLenJkTGdrLThEVjVHZ2thV05Hc3BpRHhDVVhpNW5hOV9CRFVmdFo0Q1Y5TXVTVktRNkJmZkQ2Y2ZwUl92amxWUnNta3FpeVFjYXFIa1BGTmVCNFFQ?oc=5"
+   },
+   {
     "kind": "ensayo",
     "title": "A Study to Evaluate the Effectiveness and Safety of Setidegrasib, Given With Either mFOLFIRINOX or NALIRIFOX Chemotherapies, in People With Pancreatic Cancer",
     "source": "ClinicalTrials.gov · NCT07409272 · recruiting",
@@ -2327,6 +2334,20 @@
   ],
   "sanidad": [
    {
+    "kind": "noticia",
+    "title": "Sanidad elabora un informe sobre la situación del personal administrativo en Atención Primaria",
+    "source": "Ministerio de Sanidad",
+    "date": "2026-12-30T09:27:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZcFlFeVBZcmZoRkpHMEZ1aEhzT0RXajVpM0JadlItblJGNTNjaEFEY0VKeE9tZzJ2S2k1UVM1TDhHaFFUNDhfT2FIMHYwVUc5eUpBQXNlenlnc1lFc05OSzlvV3ZwbGw1VXFLend3?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Comisión de Precios de Medicamentos fija su calendario de 2027 con una primera reunión en enero",
+    "source": "Redacción Médica",
+    "date": "2026-12-30T09:13:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeTRGU0VnbjgyQkk1MHBBMEc3OWRndW01TERWWXMwd0hYaVZQRXJuVHctNzh2bFlGV0ZDRWpJWHd3ZHB5bElLQmtnb0ItenJWV2hYOTFxUXVtdUIyTDVYcG5TOHFRMkhXbjA5X0RDZEJ6Z0lOaXhVSlpKam1QNVY4OXR1OXAzRUVtVkI0ak4yV05ZeV9xSEQ1bkxmZnZlUW9PRXZYQTlrd3NyOUhZdVR4WGdBTk1adm5relFxTWNpVG9oTThlWVVnWjBiM0d2RUJScFR2c19RYmZWTGNxQmUyeVVPUzdPSVB0eUs1a2Jyd2otbnRZTDhlTm05ME41RzNjNmlDc9IBigJBVV95cUxNanY1S3k4QnhZZkEyYjZKMlhhTnFlNWl5WlY0b0ExUTNBSTRxaWY4SFVXSFM0ZnB0cm5IT1BFaWZQWE5XbVo5VlVzVERPem0yUUJJeE9vU0NjaU5nZ3N1a1c3RDdGZ1hPTmFfc0N5MGVfbll5Q29CSFVKemdsaFEtc2xaM2p2VEJGakNlemw4N0F3bV9URTFGb09VODdrYXN0OGdoRnlhTjkyV1JZZUY3WkkyNVI0aDNjaERqUk1PRXVyQjF5dXZENjh0NGxHbW9DWVUtNXdwelFXaGswbHpXTHNfZmx0Z2d5Tm90TFYzVDIxTWtmNmlUaEh0UDJIWm9ud0VmUmNSR1VVUQ?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Sanidad fija en 24.675 euros el precio provisional de Vyjuvek, la primera terapia para la piel de mariposa",
     "source": "Redacción Médica",
@@ -2423,20 +2444,6 @@
     "source": "La Razón",
     "date": "2026-12-27T02:20:05.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ1BlRHNwb2k2ekVaZk1OOHdHbEh5NHV3RUtIbHRFc2RTa21VTEkzV1ZWblZrTzBTY0tfaDA2T3VCZXBXVGVqLXhXRTNzLVZra0luakhhOWdmVHBvT2hkZTUyNXdlRzR4OWhWajZ0RGhmeHJUOERuSGZ4ZThnbzNJWkN1RG9xWFptaEtBSW8yTFhpR3pMT2laVVdjZmVvQmFBVlJkQVFLbFVvQmdyem91Y090aFp4NVhvdkpHLUpGZklUd3VsTWpyQko0UdIB3wFBVV95cUxNMlI1amFiUkhZMzZCZGJ5QzliQ1dLalRnRFhKRFF0bDlXVVF2U1hzQTI5TWlxWDlvV3c1aTdnR2hZQVFuMmRvZ1luc1dVTnFsVHBLSmJib0ZrX01OZ244NHZaazFoVk80aTRWcW1sUlZsUl93TGN2WHozckdnSWVUam1WV3J4THRaMTdjaXFWWGRUUnlHNVJOZksxazVpT2FHRTBzOW9aY0FBRXA0cE80OTNRVEV0UzJ2YVlEemRhS2tfYUtuQ01BeWw5LXhWTWFLZDBMWk1xWmpDQkMtSm1n?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "OPINIÓN. Nuevo artículo de Julián Ezquerra, presidente de Honor de AMYTS, en Redacción Médica:",
-    "source": "Amyts",
-    "date": "2026-12-26T08:49:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPRkRGOTB1RnM4UUQwZy1qdTd5SEJRRklJSF9VaEtneFIzVVJPQjBuLTJLTWo2Sm1KVUpKdG9kNTVIZTEweUJmZ0poWk9YTG95YnBXUENsNVhNeG5FRGtteUV4djFuT0lYVDdmUFB0b2FMZVZ0Ni1YRnBlRjIzU1lSZWVQR2FzN0VkdFJZWklJaG1PZlRpYklpaHNFQU1fZnpQbFhlWkVNUWVUem5RZkZDc1ZPNkpYVkMzQjNGR0dOTnI2Z3JOZ3ZjalIwRWdaVFRYd3NWbW9CQ19aaTd4Z1lFZjd0TGVvLTRwR2k5TkppRnBPMlQyTkVwb0dkZUdtT2JSMVNWM3RQMDBLVzllZDNfMGFyRmxZX2tIMjlnU3lLUFVEZG02TjlOYzJzMUxUQTI2cFZYbDRGOGtLRmlqNGtYcjdwZElHRXhzdURhQlFLYld6T2pWdjhWMXhHcEZRX0k?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Las quinielas de la sanidad española: los nombres que más suenan para dirigir el Ministerio con PP y Vox",
-    "source": "El Español",
-    "date": "2026-12-24T04:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTGhhOHFJZ1lqdzZKdDNGeVpuNHk3d25IVTBoUUZWSXRSclJxcHFEbDladXd5bEtRNzlvM1VEREJ4d0wxREpSb2FQUC1FdDBMOVFRWEttVU5rV0syYUZhaTFNb1FBcjBNRW9fdFA5TjdwWVIyMnZUemxOa3hERXQyRzY5V3o1eHBsYzQtQjBDYUZzaDRBM1R1MWhRdTFSclJPc0xRU1N6bElvUmducWt0d0Z3aE45VEE5MDVpeDVWNThMQkdCU0NqRTdBY2Yxajg3QzB1aDVFVWNGVzM1T1kteW5pRno0eHlOclHSAe8BQVVfeXFMUC00Yl9CNnNiQWx4NlppY2pmVnRmZGFlcUdDY2wyOGJ0RHNyYkk4YkdibjNsdUZ3MFNfREd4MFFzekxyOVlyVFV0VzFlQXhybExlU01na1pCSE92M0s3UG1DX3dZblFtS29nRDJSdmQtLUExeUkxYlA4dkQyeDREcU42X3VTYzJ4TmVEVnlRSEgwOFNZZkVtLXZkeWhScWdSV3F2N01lRWY2NGQ1TnB5dmdhUGJxVmVfYXVNc1p5bTBZZ2tRVVp6and0Y0I1R0tFY1lmWlg5eUxvSnhEX0oyM01Mb3pmZDRiTVVXb2VzbWM?oc=5"
    }
   ],
   "ciencia": [
@@ -2444,8 +2451,8 @@
     "kind": "noticia",
     "title": "Ceimar participa en Eco-Rok, el proyecto de respuesta al alga invasora Rugulopteryx okamurae, conectando a la ciencia con el sector productivo",
     "source": "IPac Acuicultura",
-    "date": "2026-12-29T06:41:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xOThkTXpwRmxIdXl6NlF1UjlJZllUcGtXSC15a0RHT19tYS1xcklES21lbVJUdXc3RW0xMWtPRjBldmw4WjRKNUtaNnptTnFxODJZTEdlRG1FVWN4d0xYX3VDa0J4QXJiS2kzRUxCbjYwVGs?oc=5"
+    "date": "2026-12-28T11:05:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVVFBCNlhZWld6QkIzeUxmQ3pUWDZ6R2pnVmQya3F1UW1QaTBFWXBSd3h4bHlrWTh0ZkF6Sk83ZGxZQWdEd3VSTmpRd2dzT3FuMTk2WHotNXFMT3JCV2E2MnBFdDl3aEFyOGc?oc=5"
    },
    {
     "kind": "noticia",
@@ -3706,6 +3713,13 @@
   ],
   "abc": [
    {
+    "kind": "innovacion",
+    "title": "El investigador Giovanni Montà (UPV), galardonado por sus trabajos contra la sumisión química y el cáncer",
+    "source": "ABC",
+    "date": "2026-12-30T08:52:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTW5HV21IYUV3RHp4LVJHbHRxYkRyeEE1c25uQzhsdWtrY2NnYWo3LUd1LVVvMTJudThoZVFwQTN2ZS1HLU9aUmpmNDlXcG5Yd1FkZEh5bllxcVBBUnlleDU1eG5kN3RnUTNZaGIxUHVtT2pjVU9lN25jb21qZ2RFcnA4RUdjXy1GZTdDWWw2V1M2Z2M5WlZPdUNxVTZ1VkhVMUpqTm50RXlKbk94LVE5Z3pObjJZc0VZSmtsQzlkSURRTlA0eldGYjNNd9IB0AFBVV95cUxNVkg2a0d5YlNrckF1YnpmTGtRNnRQS0VaX1o3c2l5WXhmNTBqSC14Y1lhSFB2elNoOXVsSHBSekZiRHZtcG9mU2Z6ai1kSXhITVc1NEZmUHJBU1RlQjh5dXFlSmxaNV9BVzRIa2tDM2ZhZ05oOElMSHVzU05YbUhHRWNHQ3VDOVVYMjhrQTd4cVc0N2N6dmF3MFppVnZEaXBNaS0yTjlQV3U3X1JwajNWdHNBQ3ZpQ19mWmZxdnZnZ1lPaEJTdFozWkZCLXNzQTdp?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Nani Roma: «No poder ayudar a mi hijo a volver a caminar fue mucho más duro que mi cáncer»",
     "source": "ABC",
@@ -3809,13 +3823,6 @@
     "source": "ABC",
     "date": "2026-12-28T14:27:28.000Z",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkVwOFk4MVAxVkpZZDhIUEFWVGVpMHg2M1pSVFNzUGxKNUZjVHA4TTcwcDlqQlJfbU92NDZBR2djN0dpQVgxWDd0RGlldEhQZmFndHdtS0ZGYzlYTEx6N3VOamJ4Zmdkd3BCYmFzV0k3SUs3cTVyV1RFUmtFU3AxUGVILXhVeGxpcmJMdXpoR0tPel9qWmRmNmFUWVkzbVnSAaQBQVVfeXFMT3M4eW5WLVBteUY1ZUNVWDdpVHBlZ2VpY3VoUjJianY0ekVUcWl6N1Uyc0N6WkRQbXUtajlUNjhsRWtQNW9CYVV2X09GaEJNdS1FQi1Eb2NhdkE1dXFvTEwyZ3ItejVmbVhnbnlZNlpERXhvcmhHOWJmVFBMQnVoakR5VmkyeGhBOXNkT1FndlJheTNDNkhEeU1jMnZ0NmR1NXpfOXQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La primera fase de las obras del Hospital Marina Baixa abrirá a finales de 2027",
-    "source": "ABC",
-    "date": "2026-12-28T14:21:24.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV3h3U0FoemVTN1YzN2RFczI0S3RBcklFSDVWdmt4T0JVZVpqWUJ5T0UzLUM5T1hzemYwVGthaFQ5SDZidzBtNTFHTTBzampaSXRfUU9OVjVDVTBmck9oYjJyMFNPaHRQRWktVTJ5N00wSXc1WGFseVFfVGxiclQ5bFFuWkJXSVZ2dV9uZkozZkVMRG5LazVBVHloZUXSAaIBQVVfeXFMUG56dk9PcGU3aWdCZ21OeGxHaFRXWXpQbVdMdVNFazJtUi1iaEpNbTh3V3J6c2ZoSGM2Ym1pOG1VcGpMLV9VUGJrOHAxZENtV3M4TXBPdHRxclVvc2RTOGV6M3dFS0tFUWJwcEcyVEFSdkR3Y01PWUNibFFhWl9JU2duY2FvdUttZ2phb3FDOVU5YlQ2Zjd2bnFsTDFKekU1bjNn?oc=5"
    }
   ],
   "rtve": [
@@ -4094,6 +4101,22 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "MIR 2027: la quiniela de especialidades, regiones y hospitales más cotizados ante una oferta récord de 9.676 plazas",
+   "source": "Gaceta Médica",
+   "date": "2026-12-30T08:31:28.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclBjaF9yZG15ekJQTHYyVTV2MHc1TGt3X3paQWE5czhJV3l6U1NMQVNPaC1OZHJIaWxDUFpBNG1SMDhOT0MtMWNudl9xQnF2Q3VoRXBIRHNPTTU5c1lEeWZYMnFOel9fakRraVJfSlpZXzFYUTVVUWJKaTJ3UXNvWEQtWUk5T3JCNVJlV1ZBMFQ5N0FRY0RGRkFWUjdKcnNQekgwaGdjdnlPY2NxZGlv?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "\"La farmacia es, sin duda, uno de los recursos más cualificados para aportar soluciones a los grandes retos sanitarios\"",
+   "source": "ConSalud",
+   "date": "2026-12-30T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRXpQZWRiZHo1RVlhRjdVcjkwdDJMa3d3UmJhTERKblhmeTNXdHU1OUN5cVFicjZnTlY3N05WbVJ4SVR2bERrZVU2T1dyM0gtZWxzYlZIV09jRlBPLW1RRkJ5blVwTTZfTl9qNVVKS1hFQTMxVE01c2syRDljaFYzSkZiSWZTRFhReGxWcTBDMWpfMTBMZjJaSG5mSXVtbXllemdTT0hPZlNES3hGd1ByZUdieGhETnBidERJS2Y4cW1QSnRhcXBzaVpuYkhucm9zN20wNWxxRmVsNFQzY190WC14YWtDVGhCaTQ0VVpyOG5OTHNFTEZzcGRmSQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Sanidad insta al blindaje frente al MERS: más colaboración con Veterinaria y aumento de pruebas diagnósticas",
    "source": "Redacción Médica",
    "date": "2026-12-29T17:37:08.000Z",
@@ -4315,22 +4338,6 @@
    "date": "2026-12-28T10:05:22.000Z",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSEtlNEZvanp6MjNVV2ZkaU9HUE82eHNtTmN2d055TGdyUFltX0JhY2g4LThFT1hHWkZMWHBHQngwdTRUX2hsN2dkNkRxQl9jQUxNRmhnQzROb1RnYTRURVBiTWktNFRFN1phelctMkI0RjJ3NXJmTmJobjlnZHdrYlUtMC1nTzhhdm5hQ2k1MGtRVDB0Z3Y0OThFdEFELWRydi16bkY3WlE1QnBjYW9qVENYcVlaQlBmbXgtUGVZeWdVT2djU0oxYzJRN0w4clVrYUo2bzBTQUhYdw?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Madrid alcanza su récord histórico en excelencia hospitalaria con seis centros entre los diez mejores de España",
-   "source": "ConSalud",
-   "date": "2026-12-28T10:02:44.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd2IzaXcxSGhQV2RrbmJxd2F1Y3RTWUt1dlNjYnFFNS1SN21DQ0IzSDkzSHRBNVU5bURsbmhBZjV2NXBCbm5wbHptMlpPQWxPTWRJTFJCaVVoa3dTdkJweTY3Z2Y2LXlZVzREaV83SnB1OUk1S2dCUDZ6MFVqQVI3WGJldUp5TzJYbjROcmFwMjhkaEtrRE15MG9jb0JPQnhJS0RWamlaUlJQSHYzbVhrbi1TVFRkQXJYandWTmF1alhKMUxxcnJEMUwwZW5YeEozejh6MEhqVE1tVXBXaWZtRklaS2RoYVN3OHNVRjZXS1JUdw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La OMS insta a cerrar las negociaciones del Acuerdo sobre Pandemias antes de mayo de 2027",
-   "source": "Gaceta Médica",
-   "date": "2026-12-28T09:52:09.000Z",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU42T29SenhJcnhpNXRSWmZlZVNnQWVXV3l5TDhTRWtsR0o2Sy1rSlF5c1l3b2lBNHNSV1VTcFlQTlI4MTIyTkEwWm94QllOaTVzTjI2dk81WWJ5aDB5VjRZQXFGZEZnQ2xjdG9fTVd0SWlBNXZuR2xWeWt2V09yYkZFU2tDb1k?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
