@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:17:34.081Z",
+ "generated": "2026-12-30T17:51:39.001Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -1039,6 +1039,13 @@
    }
   ],
   "fuenla": [
+   {
+    "kind": "noticia",
+    "title": "El CF Fuenlabrada lanza sus abonos de segunda vuelta con un 50 % de descuento",
+    "source": "Soy de Madrid",
+    "date": "2026-12-30T09:32:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZldySzE4b3pSOHdQcGVkaDhKUDltdDR2SzRuZTlzU25iSVY3SUpWMEdoWnI5UTdqS3pQcENXX3FNX3lMaDZZRVFHX1Q0NFlXelBHTVhRdjQxdVdvNUZFQ2NSTUZ1bjBMWmdFcXN2aGdrSDZieDhPa002QWRrTlY5LUxaVFYtU2RQdnJoVUlvX05tQmxFRFJkMHJXNnRUX3ZPbk11MllZRGFuenlqb0Y1V2kyOE9RV0R2WU55Zy1rcVFUTXZVcTUydjFPS25BVmFH?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La OMIC de Fuenlabrada ha atendido a 181 personas afectadas por el cierre de las clínicas dentales Vivanta",
@@ -3715,17 +3722,17 @@
    },
    {
     "kind": "innovacion",
+    "title": "La Universidad de Alcalá moderniza su laboratorio de disección con inteligencia artificial y tecnología 3D",
+    "source": "elDiario.es",
+    "date": "2026-11-27T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeUJKajFVV3BibWdxdWJkQVZKZUVISkpPYUctYXpKS29xTDg3eEl6ZkhyVnRxZjMyVHh3UmhTNnNnc25sSWVWRk1sekY2NWJ4cnBxXzZZVXFCTFN5V0pyUmQ0RDRTMWp0QnZpWVhlUkdBYWJhNEItRGQxWjdWTTJaYTdNR0JqSHZ2TkJRbGJ4VGVwVXppZUZ6SGFDQmZHOTdZcUZ5ZHNxbnh0ajJmWnRmWHJjY3RXQVhmSUtHLXo1dWVQbWxzbnRQMFMyaTRsZGpRYWRRT3VSa0xfd1dwY0xMams2b0g3OFZuWlVsdzJzbUtJd9IB9wFBVV95cUxQM1Vjb2NtQ1JwYUFTUjYxazB2ektfWXBmS19LbmloVEhHeUVYYWthdXh6a2VZVkVBWkJDWmowMVROSXZaR3Y4SnpyUG9RYmNFN21WU1VLdE1BSnQzU2oyekpldjNCbml2eFRoWmxwQXlOenZxM2IzNkhpZkVGaEVrX1p1RVgyX2RWTlp5ZzlEMnp4YS0yRWtIdXJhZlp1WTBVVWhZNDk4b1ZCcjdIaHl3SGptREwwQVBIMkFVejFGMXRlNnhpQ1pGeFJiRmd0bEJWcy1iX1lhVVg5VnlZSEVfWTY3Zl9zMUpTMTB5cXdoSk03SGNmMmI4?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Un profesional del Servicio de Cirugía General y del Aparato Digestivo del Hospital público Ramón y Cajal obtiene la máxima distinción de excelencia docente de la Universidad de Alcalá",
     "source": "Comunidad de Madrid |",
     "date": "2026-11-26T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Una piel de cabra de hace 7.000 años revela una sorprendente conexión genética gracias a una investigación de la Universidad de Alcalá",
-    "source": "El Periódico de España",
-    "date": "2026-11-15T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUEdUTUIwcl9mNlFzT1JhYWJaaVVJZmtjdkd2cmlleWtXQmpmS1NLaWVlOGItLTlZZHJyT3NMUzZwdE1Yai0zOU56RmFoWjNOZ29WeXVCWmZVU2FKd1BkLU9KYm14SnJDcDE3Z3BPWW82a2dCZnpBTk5MT2hsOVRyUFVPS0o4Tjd5MzRjSnhWSWxNWjlaekduNzBObC1lMTcxb0o2UDlwN1UwVlBSZFEyQ2xXd3k5elFGWkduVFEzdllTbzNmcVHSAcYBQVVfeXFMTi01M0FNMEozR09mRjNjd2FiVEZHWkE5VHBQcHEwdEJMQlFtdE9GMDdUczFaWDBTTlFjMmRqZEVmd3Mtcm4zREdqenlOTm9ZdmM4Skg0b0dZQVhnZHp5NnVaZXRGY1NBSkc3NE5GcG9IVVFfNUI1ZGg5TUJEdDVXRUVVMUI0T1A5eHJwZ2FzRXBXWUJpMTg5QUhOcnBqVzFWbUV2NDNzQkRlSDZYeFhLbzU1SW9DODJzSzNBX0xWaWhWYlRoTFJn?oc=5"
    }
   ],
   "elpais": [
@@ -4345,6 +4352,14 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "Ecógrafos con IA integrada, el punto de inflexión en el circuito asistencial de la insuficiencia cardíaca",
+   "source": "iSanidad",
+   "date": "2026-12-30T17:09:37.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVJfaE1VOTZ1ZV9rMmw5SDgxTUJtZldfVG9TVEl6SWRBU18yUkV0RWpfRDdFN21fTTRYdzFsY2dBbkFaN1llOXRhLUF5LXRRNkRPVk9SZkUzWXNYdHB6T05vZFZwanZDeDBsS2ZSVWZrS0pzaTFBNWpFNGtHYjliWnVqTE1CamFGVU1KS3V4MnJKSmJIYUpOOGxHbmxtS3NjaENwU09fanlZaF93NVNpekJfNG5wRnBySjFCUWRJbDYyOWlBUHZPVFJEellwUQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "España afronta una mayor contaminación patógena de alimentos a raíz de dos bacterias",
    "source": "Redacción Médica",
@@ -4410,14 +4425,6 @@
   },
   {
    "kind": "noticia",
-   "title": "MIR 2027: la quiniela de especialidades, regiones y hospitales más cotizados ante una oferta récord de 9.676 plazas",
-   "source": "Gaceta Médica",
-   "date": "2026-12-30T08:31:28.000Z",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclBjaF9yZG15ekJQTHYyVTV2MHc1TGt3X3paQWE5czhJV3l6U1NMQVNPaC1OZHJIaWxDUFpBNG1SMDhOT0MtMWNudl9xQnF2Q3VoRXBIRHNPTTU5c1lEeWZYMnFOel9fakRraVJfSlpZXzFYUTVVUWJKaTJ3UXNvWEQtWUk5T3JCNVJlV1ZBMFQ5N0FRY0RGRkFWUjdKcnNQekgwaGdjdnlPY2NxZGlv?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "\"La farmacia es, sin duda, uno de los recursos más cualificados para aportar soluciones a los grandes retos sanitarios\"",
    "source": "ConSalud",
    "date": "2026-12-30T06:00:02.000Z",
@@ -4431,6 +4438,14 @@
    "date": "2026-12-30T06:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdC1hUGJSTGg3amlWV0NQQjMzSmVsaTZWcHBHajUyOHh2b1dsOFJ0UENMc1FCOW9nOWtQLU9pUjVZbkZNWkhOV1ZzYlVWZTAxR040OUtBSm9hclE2bV94SWJyZ2s1ZVgzX2dRWkNia2Q2YkN0WU8yMWhLMkJuMThXT3RrWEpoRlNyLUg4ZkFLV3NVRV93MEJtd014YVg3U0lXM210azhEZjVXVzg5MW1yZkNoa21LV3RMcGNMTkgxQ0J1Rm4tR2RDYjJn?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Dos investigadoras de la Universidad Europea lideran la producción científica mundial en inteligencia artificial aplicada a la odontología",
+   "source": "iSanidad",
+   "date": "2026-12-29T19:26:41.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcGwxXzlGUzZaWWcxMmxLd29EQ01kd0ZMcW9LaTRMVC1RLTIxb1J0RFltZXB5ZjhBQVRlUUtmWl9ucU9GY0V6eTNNbEd6VWZFQW9BYzR6cWtVd25jQjdUdFF3MzRPM0U3a1Y1M1pwLUpmTml4clpSd1JhTTlPXzJvZVp4ZHd5UGJiQVZtYVRhM3NoN280ZjQ3aU5WbXdxYW5kMUJmeEwxQXlSekM0MnM0SDVwVVZvWDQwMEY5WHZqYlp6amJHZ2NGSDVNbWhZQWpmTlZsb0g1VEN3Sko0UmV6ZXI4UHZjaVJmUlF4dGVBN0FfWDYwY3NkS3VoYw?oc=5",
+   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
@@ -4447,6 +4462,22 @@
    "date": "2026-12-29T17:37:08.000Z",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNHl1cTJ0Zm1EMmNXcmxTenFwM3ozcGU4MkRoNHo4dTF5RFdVRGh3T2xfMXRUWGduelVYSVR3NGk0cncybHctd1REdVRiRnJCZVM1TUNReU9NZWwxLUE0RWVDaEdqTXZaT1VXdTlCb3M4NTdhZmJ6SUFWT2I1RmM4TTlRMHVHeTBrRG1sNXc3N2lVNzRlREhQYkxYYm9hazJVWHJkMnFFeTZFQzBjeDBVSl95eW91QzI4UUZCaW5VMGdPbHk2dXdCVl8tYVI5MUoxSlVaaHBnV3NaZGZXUnIwbjZoMUNhdmE5akxfWFRHbG11cF9BYkFELXVYYUxib2PSAYQCQVVfeXFMUFkzYjVYdm9JM0JQYU9BekhGMkV3d0RYY2ZjMmhqS2M3ZTJqcWYwR3AxejRnLTcyT0kxY0dQdzFkbEhkLUs4UGxkX2w2Y0Y5NFNkSEtsQjVqd2JhUUZ3RFRMOU02SThRd21FWm92SkhKOEhWaGRpSVNocTVROEMzNWl3dF9EMnRPRGRsZWFHa01fbm5YS1U2d2lpakdobjJ6SWNFbFJUTmtxZ200a1QwbTBPclNRYWwwbTBtaktlWFBTMDdtTTk3SHJVMVJUVFFIb000U2hoel84Rk5LNzVkbTE0UGt4QXhjOTJZWHlYUkptYm5UOUhNZ1VPYVZsWU1UNjd5aEM?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "'Sanas Compañías' supera las 676.000 visualizaciones en su segunda temporada y destaca la contribución del sector privado a la salud",
+   "source": "iSanidad",
+   "date": "2026-12-29T17:19:36.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdDB4dzBRRHRacVVqdUJtNEl3OWFwbW5uYkFuZFFEekUzY2dwVkJwbjR6NWE0Zk1RblRZZUlBX090Y1JmMDJBVTlEai1ibEZIQkVGUjB6Tld1aVZhSjY2Y0l1dGc2bkVfUEpKbFBudkM4aXZsNUg3S2NTMTV1NkpwMU9XN0E1c2ZiQnRrWDFqMy1tRWxUdVp3MXZOZTlSM0pKbHB4N0V2RUlsc3lINXFmQy1YMV9HblZKZzl5bndDUVZwSXkzQmNpdG4tLUlCa2hnckVialc5YmhVS3d2ODdlaFZTOEhGaDluc3JXMFRtY2Q?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Política Archives - Página 499 de 500",
+   "source": "Gaceta Médica",
+   "date": "2026-12-29T16:51:48.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xQ19xdFBKUVdfdEtwTVhteU9hYmpJUGRQUi1YdUNxZTlSWkpJLW1DTkE0THdtTkdaaENyWnlFM1Z2ejhDNkVOY1lHWkdsUkI5dG84aGVn?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
@@ -4473,11 +4504,27 @@
    "outlet": "iSanidad"
   },
   {
+   "kind": "innovacion",
+   "title": "Tecnología sanitaria en 2026: avances que transforman el diagnóstico, el tratamiento y la práctica clínica",
+   "source": "iSanidad",
+   "date": "2026-12-29T14:54:09.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjFnX2JIdTJHOTFDWnFSbm9CWjhjdFk3a0hrb1V2TGJyTEZ4aVZCSEhfM25tWnBqOVZsbzBzRkZHVDRweHFJU3RINk1vRzFCT0ZzTUJINEVBNnJ6cDM5bWR5S09YN1EtdzZvdFY3d1lreExfYmpvRmx5aWprOGZ4MEI3aUNkM2xiRlNGTGkzV2RWWGdHR1VGZnE5R09EYUxXSi1uUl82anNBNlY4bFVBU21hY3lMS1hueWpZRldrM2U1dXFNVVVsb0ZIT25oUQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "Noticias breves. 29 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-29T14:49:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBSXd0ZFp2bGc3MGFtTVpDVGlFWUdTYjU4dG10ZnlNN1kzNDJHZ3hEVERoTmhTc0Rpd2QyZkRlMFFFRzBWRTVXUDAwTGlXcTdxTUUzRndRSkJEYXJjSlZUZWNpcGptTGhxcDFzM1NPLTBMWlFIMzVz?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Bloquear la NETosis, una posible estrategia frente a la resistencia a la inmunoterapia en un subtipo de cáncer de pulmón",
+   "source": "iSanidad",
+   "date": "2026-12-29T13:43:53.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ1lVdXpfSDFIc0FkVnpFR0c5NUdjR2todUJ4Uk1NZDhYWnhPVGo2ZzNwWmQ4c3IwakgwaTBRQWJxVWxkUnJvQU5ISm56cWNLa3VzQkkybnAyTWVBcU9hVDg3SDRnUkRDU0RTOEM0V2l6cGpOQVBJTTFuSGZQTlVMM1E0S0tXbVdLWFk5blYxN2YtU29MLXQ2WTB3SlVwVU5VaER2amNvd0g4bThRRVR3bGpmMW9NcFI4NkJPa3BOTlVRVG1iUWZ3dGx5al81QUQtMmlRRENabUtGUjQzVXQ2SzlR?oc=5",
    "outlet": "iSanidad"
   },
   {
@@ -4543,46 +4590,6 @@
    "date": "2026-12-29T08:31:53.000Z",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1pXbzJveEpCZ2FDMGlDREhHc2txdGtkdWJGOE5rVXg5YVd6dWhSWXhUb0NjVVZqWkl4QzFOc295TVVUcVA2OTlydkVGdFlLR1ZUZFVGS0hnSmJ6YTNuSm4zM2xKQnlTTVJQcURJQjU3WWhzUW1aaElabzlMVURfbnBhNW4tWkZJeXVZTkRUNDZ4UXNZc1FWY1lXOXhjeFQ1RldRVDlpa1F5MTVxbGZfMmc3ZzY?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Sensores, inteligencia artificial y vigilancia animal: las claves para anticiparse a futuras amenazas sanitarias",
-   "source": "ConSalud",
-   "date": "2026-12-29T06:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRmwzM2Y4LWFRTVNjYWI5RVhQSm52bEZxY25McGxzcWxRT2wyeTdaVl9ITUxtbzhqNjVYMFFBSTR6RG41RVNJYVFKbjhGc3M0LWpqVDlEOWI4MUR6UDBCREZyQTlCWlVDQmljTi1RYlIxZEdueWxiR2RRQ0MtcWpSQXJmRkxVZ2pFdmZYQU1FVEd0WFBQc243LWIwc1ljdEdVa1dIUDhNNjhFTjNhd2pZa3FmeGw1NC1pWW5sc3NLSWd4bmsxbnJCY2JlZGVfOXlJVlp2YjRQT0x4aDg5Rm9aTDFRZw?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "La \"gripe sin gripe\" que llena las Urgencias: el cóctel de virus que dispara un 22% las hospitalizaciones",
-   "source": "Redacción Médica",
-   "date": "2026-12-29T04:05:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT19lYnVXUWVzV2xhUWlaUHZDTkZZOWxoVnVGcV9ycVg5eXpSYi1CTzdXQ2ZvODE5UXdtQ3luY2VfZ0VzSXpIWkFQaWlBWWlMemlrWWd5RUJpOFVkOWpJU2dkdHcyZjU4eEM2ekN0R215MTh6Z2h3d0N6MGU5TjBEZnNnd1V2SlBEZF9JZHJwVXI3VkZZT0NzbGdfMmFkUDlMM0dnMk4xNi1VRjJQd2xKczZUN1VNamRkeVVDS2dBMzFCYXhPd0diNEVYeWlZdnVBWmxtX3lYcENLTVFxYW1aSmxiSlZqeFlVR2hRbno2QWhEd9IB9wFBVV95cUxNLVNPUkVXU29laDcySUI4bXhvRGluaXZ2bGFVc3h1ZlJDWDZYY2NHeng4NDlEM05tWkhQXzZvek90UWlzRDVxVkgwbzE2c0JxWE9kaWE4YWFLNzJfQlZySktfbUpWN0tCejlSRWdCVVRSbHVZVl94TlZKa0IwVFhXZmFfeWU3UnlmXzU1X0FiMzI5SENhelE5Q25ZMEVOUXRHSXVPVUtDd0pJcV9nN2RqcTZScER6R25oX3c3dEpwemxIUTduZ2dTTFVrNmVad01KbGt6UUhRTzEzNzVmVDZtMDc2N0UwOVVKTzE0cktOUzlCQmNCa04w?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Las infecciones respiratorias repuntan en España con un aumento de la incidencia de gripe y VRS",
-   "source": "iSanidad",
-   "date": "2026-12-28T17:34:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXpHSVI5Qzlra3M4R05yR0JZRGxqTkVIVE9nN3JoQ0JNd1RqUmd2THpKblgzYl9DYmJIOUp0N3NXR1BkWDhkRzRtUmYwdm1pdkNCZE16VWw2dXViQURrT19vd0R0LU15NXJYS3B3RWNuRENickt4ZG1WZGRpdDRrdndodkwwbU1RcVFzbC1mYkVXOWpGNG9rdWMyYmF0dkJ4QTVvUkdXSGJRRnNxYTAzQmdzRmxZVmllZXBhdVBNNW5kZw?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La OMS pide que los países compartan los datos genómicos del MERS-CoV de muestras humanas y animales",
-   "source": "iSanidad",
-   "date": "2026-12-28T17:34:49.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekVISkJJTkt0RnE0Y0pmeFR6M0RfOHB2Q3FXZVdZNUI0U3VkckFILTBMeHJzMW1CdkdmU01Kb2ZJRTNGdEo2NTVyNXlPaGxMS09sODh5aWNTV1ZScDBBU09MQTBBbjNiM19lWmxkakRqYWNNR2V4ZnpLWjg4WkdLb3BDMUs3R01ueTRZeXF2bWxxZkMwVUhNVlRlbXg5cTQ3V1dYMTNObEZZTUJNWElTT1hGWXl0NHNNOVJteUtiZHlvdGItbnB0YQ?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Regulación, evidencia científica, integración de guías clínicas y privacidad marcarán el uso de la IA en medicina en 2027",
-   "source": "iSanidad",
-   "date": "2026-12-28T17:24:47.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON2VOOXdxM1UxVVF0YzhvcTItTVVPX1lQMnBfVlJGZ3FaaVZPUHA4MFI1SVZVcDdkMEc5SDI5TENZSzJrcmhpTEN0LTR4Y3YwaEJOUzQ1LUVMYkY0aVd2OHN4bTNkbWo4Z3dETTJiZTBMa2pvQjFQaDZ0ZnBIVndUZnF2ZE9FdWJwaThKTGhHNGpsdjZ1b3JvZ09GMmZZV09IS0pISS0yWWdtaXFqTXRmZlYyVDF4b3dPS1ZDTjkzWUluU2V1STFiZkM0UDlKUFE1Vk5EZVgtcjJINk13UHhrdEVB?oc=5",
-   "outlet": "iSanidad"
   }
  ]
 }
