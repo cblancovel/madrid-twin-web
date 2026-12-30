@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T04:47:19.723Z",
+ "generated": "2026-12-30T05:36:19.995Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -1835,6 +1835,13 @@
   ],
   "pharmamar": [
    {
+    "kind": "innovacion",
+    "title": "Sin acceso al mercado, no hay innovación",
+    "source": "El Economista",
+    "date": "2026-12-30T05:00:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEt4YWF3d3ZOME1YX2NENXg4SFF6Vl9HNnRmbHU3ZWZIdmRPZjJrY19aeThuTU5WRktjeVp0SWowM0lKYUlNNUM4eC1sdVpYMWZKVndLNFF1OU13QWVBZ09oYUozeS1QcG84UU5rQjdZakY0YWRmSkMyOFEzQWg3c2RKRVItTEFWSjk0ZWpfYUxmNXYzUGZIM19wbVhnc091NVVlYXV0QUl0cEd2M1JnYTJ30gGcAUFVX3lxTFBOTkdmZE5NakVHV2hZTlUyREQyV2dqaDhDRW95UVFieGlfMmpUQnh3Si15VG9DRm51OU56dUFNSXA5RUoyb29zTGltczY4Y2ZfVGdkSER1UVhfcDktQ0s5S0hIYkpqd2xkcl9veEQ0M1JkWGVFQXFIZGZMQ3M0UnFfd0pLbFR3UTA0M3o2M1NVamRBS0NmLWlUY1BqcA?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "Biosensores de grafeno para frenar la metástasis",
     "source": "La Voz de Galicia",
@@ -2318,6 +2325,13 @@
     "source": "EuropaPress.tv",
     "date": "2026-12-28T14:10:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVdKUVVYNm1jODlTR3dkY2N0bTRCUmxIc2V1ak5hdkpSam5CTFZZb2VuVTZ3U2FpRWhFOG5NTWRCQ0lQOWVRc1M2REU3d19TTkFLZ2ptYmpTZFBfa1Z1NEdUZ0h5RENMNjR5NGRHeWkzUVN1T2JCdWpyN211b05pMUF2Tl91ZUJhN2tOWWpQa3BaSDFWNENOdW9nNWNOY0kwZFJuaw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El Tribunal Supremo blinda la confidencialidad del precio de los medicamentos tras el debate sobre una terapia avanzada",
+    "source": "Redacción Médica",
+    "date": "2026-12-28T10:50:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPVHpEVW9tNFVKb1hIZEpkSFFPNThNanF6VTVYYzNjd2FHZ1h0bWMwUXViUDJuWmljYXBEQUduVzFzdFJfdnFvajY3djNwT1dma2hreWNQNXVvYllaSGpLVVQyZkMzTTZYN202cS1sajZWckNacHI1TWlRX2I4TGtrc1hHYlpscVRJVEdlSnFIRFp0V1c3UThaN2Q5ZmtpR0l4MGc3elZaUFdLTGt2b2FSYzRfSU0wbDM0NERuMk9YN1FwckVFRFpxN1BpekkzaHFjZ2lGZXVtaXZ3ZDVnT21IRFR6d3JlUHYtRGg1X0NiVmxtb0JaTS1BUU9RUEowcW0tTDU4OXhFZUkyQl95OVM2OUFOMmU4ZUxGMWpyeUxDYVlxZ3cwc1hORHdnTUZaOFHSAbQCQVVfeXFMTjJOc2QyZ1RFbGlZVmkzUWN5U0F0MTFRaTVpSUtVbHE0TXIxbXQ5QXBHS19FTkkwcDRIREFEekE0QmtvcFBURmh6SnEwcE9HRXVacloxazJCS1hBSEFLS202OHNKQWtNMXNFVkxfMG11dU5GUHlZN2lOaFJMcmxSQ0x4N09tRF9XcnBFSXJOYVVubFMzcnpKM1pUWS13bWtOcXlEOHdCRGJtX0szaFVPSk85Z1h6SXczeDNEWUxzdUk3ZXpwOXZEbWVIV0ZRYWt0bzl3Y28xd0FHVFByRW5TeGVMU2szTUtVd3FpUFpDRU9mTDlvb1piVzZ5SDUtdzZRQVc1clByV0Njbl9OSUsyb3RGMkFiSTRXWG84MWtVVzJkSmdRY0JGSS1HQy1haUptTnpSa2U?oc=5"
    },
    {
     "kind": "noticia",
@@ -3379,10 +3393,17 @@
    },
    {
     "kind": "noticia",
-    "title": "Cinco profesores de la Universidad de Alcalá, considerados como mejores médicos españoles según el ranking MRS-Merco",
-    "source": "Universidad de Alcalá (UAH)",
-    "date": "2026-12-17T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2ZNQnhTelpwY1JzSmdSRHIwR0dmbkpDMkViZU4wT3hTZlU1eENPMkxKb0g2LThhY1FRYTBOR3RCQThyaXp3YTVaeldCbE5PVEhsUE9uWjVqYWFzWkJqa1A4NWZ2WUJlX0cwY3Z5YWh4WUlTWGZJbW83dUtzc0FwVXZBNnNXY1hFd3dPN21NcmdpYVVuQWpTdENOek9wVUVEX3JRVEI4b1dJUGdwd0w1Ykp0enRZLWdwOTBPTjhSRTJwVGVPVU5mSkZjTmJ0S19tWDl6UDNZMkhCTUtFb2x6ZVA2YlBMTGZaMGFyeDFfYUQ1blctaTZTdGd3RVlGVG9OcXA2a2I1eHRfb3dSR1Bj?oc=5"
+    "title": "Un proyecto científico rescata el legado intelectual de la Universidad de Alcalá que cambió el mundo hace 500 años",
+    "source": "elDiario.es",
+    "date": "2026-12-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcmo1R0Y1Z3hJMlZsV2VpSWlRcU11SlBNU29YSWVUVlUxRHhsY1JnRE5CNDdXTUhWUW1yTG1LYlVKMG9ZaTZlcDZTVFoxTDJwcWNGN2JSR2ZOVURCMHN1amhwNWJ5Yl82Q3FTQTlpOHlLTWlCeEpqQWFhVjB5VHFuSXVjRFExbTFXZVhrenNDejV2eVZtTklGLVRiNGtBVkl4VG1vYXN4eVFaUFdqUEQxQUR6dVZuMHV0WENEVk1NWDlmYnFaX2VsX0dJTjdwZTZqQW5HUlhWZlhqSkhjXzR1enV2X1c1V29UMW03c19tQzDSAfYBQVVfeXFMTmZ4RGQyNFNIREdfOF9lUXkzb3k4ekVMZnZjRE9LMTdrRUl4Vm14MkZXNmV2WHdHcFlTMjNOSXRpRERtb2dRLXNOdWNRZ084V181V3d4TkdIckxYenFOMWE0TXFvR1NpRzdNc2ZwdVZnS2JxN09tYUJmaDlfYjZfUUdNYTVzX3BXTE9MMXVsLURXcHF6b3FuNWE3V0VLYzU1SHBDbkcxYXNibGtnVUpQWElONkNFeDlSQ2ptVHZiRmxtaUt5bHJSQWloblVqY2cxVS1RbkZsanhSTTRWSDhla01jb2dhX2xId2E5d2RCV3RrUnJ0YXlB?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Rubricada la cátedra de Memoria LGTBI en la Universidad de Alcalá",
+    "source": "La Crónica de Guadalajara",
+    "date": "2026-12-04T06:17:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHNER05zRkttdW9qcmF4QTJiTTY4bkFkZzZOeEJZVEd2YVEydVktYmI3WV9CLUJ2V2N1UFM4UVowWkU3eXZ1T0NjYXZtWThOcDZ5RFA3N1R1dmVfU0ozVjhDY1pVNmZ1QnhwMlRQbXpCeWt1cjNyMGk4b1dVQzNYZUFuS0NOODU4dG9MUktYRTU1bmdkRUxB?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3392,11 +3413,11 @@
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVlQYnZ3X0ZIdi1mczFNOTY3Y2VqMlJxVjQ1TGI0Z1I1b25zaEdFOGZLc2R2OFpDbXNlYlI0ZjZ1VHREaFJidl8xWGR2STVQTTZkcEtRRWxxMGZTZFY2bGdwbDh4SWUyLTVqMUo5S0hOZnlTaEVTdm9QbUFpd091QzJCYjJKNFNrVXFXRkI0SU8tT0MyU181TmtXdDRwTWJWN0ZCRlQ4d1ZYMHVaNEdGNWJ4am1EclpnRnc5R2hYbEF4TURueGlpS19yRWQ5MThMNFJsVlpaVFpnVzlhdzRlTGEwQjVnb19zc1hoYg?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "La Universidad de Alcalá celebra la Semana de la Ciencia",
-    "source": "Universidad de Alcalá (UAH)",
-    "date": "2026-11-12T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlhUzNqU2ZLWnZPMXQ4MDhVdjlFakVnQjEwdVM3U2QzUzEzRVJhck5FMWF1elQ3NElwbzFRb3ZHYkF1akVKWTJVa0VjYUdUcWdpRFA5YVAxQmN4eUFtQzF3aEZnY3dwd1IxV0ItS1VtaHpBRmExNWhzbXI0VUFuN2NVTjhZektIZHNmTy1MNlNORnZqdnNPOWFaenhHZ0ppbXZRcXYzYkFIdEhJQUhPc1lEdDNyQ0E5?oc=5"
+    "kind": "innovacion",
+    "title": "Una piel de cabra de hace 7.000 años revela una sorprendente conexión genética gracias a una investigación de la Universidad de Alcalá",
+    "source": "El Periódico de España",
+    "date": "2026-11-15T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUEdUTUIwcl9mNlFzT1JhYWJaaVVJZmtjdkd2cmlleWtXQmpmS1NLaWVlOGItLTlZZHJyT3NMUzZwdE1Yai0zOU56RmFoWjNOZ29WeXVCWmZVU2FKd1BkLU9KYm14SnJDcDE3Z3BPWW82a2dCZnpBTk5MT2hsOVRyUFVPS0o4Tjd5MzRjSnhWSWxNWjlaekduNzBObC1lMTcxb0o2UDlwN1UwVlBSZFEyQ2xXd3k5elFGWkduVFEzdllTbzNmcVHSAcYBQVVfeXFMTi01M0FNMEozR09mRjNjd2FiVEZHWkE5VHBQcHEwdEJMQlFtdE9GMDdUczFaWDBTTlFjMmRqZEVmd3Mtcm4zREdqenlOTm9ZdmM4Skg0b0dZQVhnZHp5NnVaZXRGY1NBSkc3NE5GcG9IVVFfNUI1ZGg5TUJEdDVXRUVVMUI0T1A5eHJwZ2FzRXBXWUJpMTg5QUhOcnBqVzFWbUV2NDNzQkRlSDZYeFhLbzU1SW9DODJzSzNBX0xWaWhWYlRoTFJn?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3418,13 +3439,6 @@
     "source": "Universidad de Alcalá (UAH)",
     "date": "2026-09-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWQ4eGVWZ1Z0Uk9xUDJqSHllRGNJc1ppNEZjNVgzdzUxOFFMZDJHWlhMdUxNZExQUXlQbDhFTEFLZDU1VzhMd0NTZWhqcGZyVjlfMlU1TXVZemRFSVZsWUl0a3JfT1ZBN0xYbmFMcnI0NkRydVNZN2dhMlZMdDU4MTc2b0JRdjc5V19FUkRkeWhvUVBydVk4ZFlNdzJkcnR2X0ZUNlBqNTgtVFowWUJNeWZyQWxrUy1iVGw3VGJhMy1wczI3V0FCWGp0MldleVhpZzNvc2RkZ3pTREVfM0g4cURxY1FiTEVkQUJr?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Profesionales de Fisioterapia del Hospital público Ramón y Cajal y de la Universidad de Alcalá obtienen una ayuda a la investigación por un proyecto de innovación en docencia",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-07-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSS1pQ1JhUDByZmFqMnY3ZWZKZ0VCemUwc0dTYnpJcW92T0p2OXpJSkpVOElKZ0Roc2R0bmxtbUhkM3BqUzQ2bGdRUzE1YjNuN2dpdmNtVzhDQzBKVGxZNUl2X2swWENXcDloMHFGY3JyaXIzVmU3a3VKVWJNdlplUTBiN1VwTEI2T0V0dDFPN25Na0ZnWHdralBIeW5zbEp1OVZXQmNZSHRhOVhUR0ZFdGt5eDFNQTdoX0cxRUVCVlNBZ0djMHBWUWRucVlzcFVOU3N1dWp3Mk51TlNIejRUY0lCb2NDY0dZNHZ6MUg4ZFdLdTF1cndsWlQ5dnMyQ1JOZGc?oc=5"
    }
   ],
   "elpais": [
@@ -3546,7 +3560,7 @@
     "kind": "innovacion",
     "title": "Inmunoterapia: El avance de la 'tropa' propia que combate enfermedades como el cáncer",
     "source": "El Mundo",
-    "date": "2026-12-30T01:20:15.000Z",
+    "date": "2026-12-30T01:43:09.000Z",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95RjdZenZMZEZXVF9jRlRtbS1TZFFTS3o2enRCbERRazdiY3BkTGlHLUI2cjZmTFAxUnExUER3SlJOdzZROWJDRDNBUE5FeTdDcnFvWXJaZGpEZGZOXzNtanlrQlpSX1pubjBQYjZKd1VPWGptQy0yT9IBeEFVX3lxTE5RalBycGZKR3BOQnBsdU90enp0VVZhd1lScktQMG5tOUd5SVVfbzJCUVlUQThORUpncUdlYnVGUTlZQ3k0d3Z6aWY5bGZhVlBsLWJWaFVUbzBkR0gwSlB2SWtKN3kzVWpoMmtyNEdZbDJnN1FKMV9ocA?oc=5"
    },
    {
@@ -4078,6 +4092,14 @@
   },
   {
    "kind": "noticia",
+   "title": "ComunicaTEA facilita la expresión de personas con dificultades de comunicación oral mediante pictogramas personalizados",
+   "source": "iSanidad",
+   "date": "2026-12-29T14:54:09.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY0htRzZrMVE4dWNHektXdG93MHl0alctajAwRFlDOVdBeDdwQ1hjdzgxQ25QWEJxQmFrODB4OEdlblJScGhRM0FkYUh0WWt0cFJwVDdnU1d3Y3J0aGhtRGRoTUdPZm13bnItemJVbkhzMUltdWNMakpHWXFIdTBnclpZV0Y2Y1RJamhRU3ZSU0hjbmZIZHpoNUlSU1dLTm1mNzZqS1RVblJseFRZU0RPWm5NYVpVajc0RnByaHhaYWk4TlUwUGFKYjR4T21HTGZYbmZTODN3TEVCanhud1hHVDVB?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
    "title": "Noticias breves. 29 de diciembre de 2026",
    "source": "iSanidad",
    "date": "2026-12-29T14:49:10.000Z",
@@ -4139,14 +4161,6 @@
    "date": "2026-12-29T04:05:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT19lYnVXUWVzV2xhUWlaUHZDTkZZOWxoVnVGcV9ycVg5eXpSYi1CTzdXQ2ZvODE5UXdtQ3luY2VfZ0VzSXpIWkFQaWlBWWlMemlrWWd5RUJpOFVkOWpJU2dkdHcyZjU4eEM2ekN0R215MTh6Z2h3d0N6MGU5TjBEZnNnd1V2SlBEZF9JZHJwVXI3VkZZT0NzbGdfMmFkUDlMM0dnMk4xNi1VRjJQd2xKczZUN1VNamRkeVVDS2dBMzFCYXhPd0diNEVYeWlZdnVBWmxtX3lYcENLTVFxYW1aSmxiSlZqeFlVR2hRbno2QWhEd9IB9wFBVV95cUxNLVNPUkVXU29laDcySUI4bXhvRGluaXZ2bGFVc3h1ZlJDWDZYY2NHeng4NDlEM05tWkhQXzZvek90UWlzRDVxVkgwbzE2c0JxWE9kaWE4YWFLNzJfQlZySktfbUpWN0tCejlSRWdCVVRSbHVZVl94TlZKa0IwVFhXZmFfeWU3UnlmXzU1X0FiMzI5SENhelE5Q25ZMEVOUXRHSXVPVUtDd0pJcV9nN2RqcTZScER6R25oX3c3dEpwemxIUTduZ2dTTFVrNmVad01KbGt6UUhRTzEzNzVmVDZtMDc2N0UwOVVKTzE0cktOUzlCQmNCa04w?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "La OMS mantiene su recomendación de utilizar el antígeno LP.8.1 en las vacunas contra el covid-19",
-   "source": "iSanidad",
-   "date": "2026-12-28T19:27:54.000Z",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlVrRFhkWG1YdnM2N0I1X0s2MFBCdWdUaDBjd3RTSnhVOUs4Z0piVzFnc2NZUWdsakZVZnVkMEZjcElkQlg0amFBLTR5WnplVl9NWVo1b1FjdkZUSTN4VzJmNVF2dW44TjVxcldIV2o1Z0R2bVlqR05nYnhHOTctWUk4cGh6c2NjYmZacXlOWlJtQlRlZFFkc0FEa1ZlbFZjUE5FQ29LQW50ZE1WdXREbEp4TWEzeUdjR29tV3drdkZMeDBa?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
