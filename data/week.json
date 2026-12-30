@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:19:32.599Z",
+ "generated": "2026-12-30T12:08:35.016Z",
  "since": "2026-12-23",
  "until": "2026-12-30",
  "sedes": {
@@ -120,17 +120,24 @@
   "doce": [
    {
     "kind": "noticia",
+    "title": "El Hospital público 12 de Octubre entra en el Top Ten de los mejores hospitales de España, según el Índice de Excelencia Hospitalaria 2026",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-30T12:02:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS2tfNDhDcy1fUEFpV0pIdlBIRHRDbktYcU1aa1NuVFVNX25Sei13NHBRRzZQUUFUano1Y2tJYkkzalducTUyeV9pd2FCZFdJdldxa1JJN0hNSmtMSGF0R0ZQdXo4cUQtYmJ1RGNfNWtPMHVBdkk3eVFqR09UODZ3Ync3VW41b2g4Mzlmdks4ZmFHT0lhWmEtMWFWS255YnJGekc2bHpMS2ZwTWN6bjhkVkktZGNCZ0pLOWVBSC1qdU5RZ0dwRXhCZG5tWDY5LXdNSDhPa25DN0NoeE91ZGNCOXc2OTk3U3VIS3c?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital 12 de Octubre entra en el Top Ten de los mejores hospitales de España",
     "source": "La Voz de Madrid",
     "date": "2026-12-30T10:21:39.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY2g1R1JLblFIdzk2aVNMUmdITERQLWlISkJrOGNIM2Y4RHg2WGdrdzN0aEE3dXdtTkJHZGk0b1FieTk2aTVaUWlqU0t5WC1vSFIwbzFnclRaYlRsaXFUc1RKUFdFejR0dEV5cWp1Q2ZScGMzSW1qRU1WeUZDdllNRW1ONkRKOVpULXBHaVk1TklEMmhJUWFHb1Y3Nm4yV1AyV19kMXhPRDRDN3E1bDNEeTllNlNCZUh4bzBMU3VaTXBNMkcz?oc=5"
    },
    {
-    "kind": "noticia",
-    "title": "El Hospital público 12 de Octubre entra en el Top Ten de los mejores hospitales de España, según el Índice de Excelencia Hospitalaria 2026",
-    "source": "Comunidad de Madrid |",
-    "date": "2026-12-30T09:41:32.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYzBUbzlLSlBVRUMycno1cmVKLVFQdHJXZTZiMFNYOWRqWDZTbUlXUVR5UjgwWlJrQVVkR2xMdVV4N25XV0NwTXpDeTRjQ01JWWFubDB1NWxocVlRdm9BUmRqdlkyXy1MbHQ5VHlJdXV4NWpkOUZ1U0RiLXJRWlFvOXRNWHNoa0s4NmtvRUJ6Z1BkYXU0STdNSW5jbkt3UlJjQjN6aTVhUFJMR2hYLXVDa1haTC11U196dE94bHVJWEcyT0ZkWW5ZV1ZwVGlYWVlia3BqN0p2SHlJamtKQnZNMmZXS3RMeXM?oc=5"
+    "kind": "publicacion",
+    "title": "Maternal Ascites in Early-Onset Pre-Eclampsia: A Retrospective Cohort Study.",
+    "source": "BJOG",
+    "date": "2026-12-29",
+    "url": "https://doi.org/10.1111/1471-0528.70415"
    },
    {
     "kind": "ensayo",
@@ -145,13 +152,6 @@
     "source": "ClinicalTrials.gov · NCT02242942 · completed",
     "date": "2026-12-29",
     "url": "https://clinicaltrials.gov/study/NCT02242942"
-   },
-   {
-    "kind": "publicacion",
-    "title": "Maternal Ascites in Early-Onset Pre-Eclampsia: A Retrospective Cohort Study.",
-    "source": "BJOG",
-    "date": "2026-12-29",
-    "url": "https://doi.org/10.1111/1471-0528.70415"
    },
    {
     "kind": "innovacion",
@@ -468,13 +468,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06321302"
    },
    {
-    "kind": "ensayo",
-    "title": "Prevention of New Onset AF After TAVI (PAF-TAVI Trial)",
-    "source": "ClinicalTrials.gov · NCT03991754 · completed",
-    "date": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT03991754"
-   },
-   {
     "kind": "publicacion",
     "title": "Metabolomics-based prediction of type 2 diabetes in two independent high-risk populations and potential modification effect by an intensive lifestyle intervention.",
     "source": "Metabolism",
@@ -487,6 +480,13 @@
     "source": "Biomacromolecules",
     "date": "2026-12-28",
     "url": "https://doi.org/10.1021/acs.biomac.6c02289"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Prevention of New Onset AF After TAVI (PAF-TAVI Trial)",
+    "source": "ClinicalTrials.gov · NCT03991754 · completed",
+    "date": "2026-12-28",
+    "url": "https://clinicaltrials.gov/study/NCT03991754"
    },
    {
     "kind": "ensayo",
@@ -703,6 +703,13 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0tHZW0xVmwxMmJtWHV0RmV5cjJBMkRRU1lWdmlIZWlrYjlYNzBSSS1FaC1qSnhMVEVzQ2RTUTc4bEJPVXJSTzdnckRWWVNDS1dYZ0FqbV9pYjZCS2F3Q19hOEl0RFhMdnVlckJfZDRHWWI5NjVLX0VhN05kd2ZYZmpRTXEyLVY0MVdZZkctVVhqUkVGSm9zTXN5TUJsQnJUQmc?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Non-destructive assessment of olive fruit oil content integrating magnetic resonance imaging and machine learning.",
+    "source": "Food Chem",
+    "date": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.foodchem.2026.152865"
+   },
+   {
     "kind": "ensayo",
     "title": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did Not Achieve pCR (MK-2870-012)",
     "source": "ClinicalTrials.gov · NCT06393374 · recruiting",
@@ -782,13 +789,6 @@
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR1VKSWgxTlE4NWJOZG9WQ3c3dkw3cjF1Y3ptdHZvSEx6MkoxZ3BqUVl2WnFHTXZzcXBsNUFVTkJYZVlRT25HZ0xkZ3M1ZUtvVVA0WWRfa2Jua3YySnFfdXRpVTN2V2hyNUJNRkJuU205VFZiWGY2QzBUUjdMSzRjRzVzQXBwSXVfM0ZnRDlKQkM1Mm5aZUtjOGJwbVE4UEt6RzZfS1ZlZkE3Nnd2V3hCYXNPMVV4cFFZUW9aeV9UeWZabkhfVXNwa2tqTnRZeWlOaE1ubnZORzVpc25wMEFXSHBpV0I2bUk?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "Study to Evaluate CCS1477 (Inobrodib) in Haematological Malignancies",
-    "source": "ClinicalTrials.gov · NCT04068597 · recruiting",
-    "date": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT04068597"
-   },
-   {
     "kind": "publicacion",
     "title": "Therapeutic approach to elderly patients with moderate-to-severe psoriasis in Spain: a multicenter retrospective real-world study of 950 patients.",
     "source": "Actas Dermosifiliogr",
@@ -808,6 +808,13 @@
     "source": "Actas Dermosifiliogr",
     "date": "2026-12-28",
     "url": "https://doi.org/10.1016/j.ad.2026.104807"
+   },
+   {
+    "kind": "ensayo",
+    "title": "Study to Evaluate CCS1477 (Inobrodib) in Haematological Malignancies",
+    "source": "ClinicalTrials.gov · NCT04068597 · recruiting",
+    "date": "2026-12-28",
+    "url": "https://clinicaltrials.gov/study/NCT04068597"
    },
    {
     "kind": "ensayo",
@@ -1128,6 +1135,13 @@
   ],
   "ninojesus": [
    {
+    "kind": "innovacion",
+    "title": "HM Puerta del Sur incorpora la cirugía robótica con una primera operación de cáncer colorrectal",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-30T11:23:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNzFiakVHSzAxd0pNOXNlVE0xVFRyQUVSRDZCeDZqMU96b2dKRnI0Q1k0VW1LbWNPa2NzNDZvSmYwVFNaMzFtOUdGdlhSN0NKYmVCTUNlNmUzTmdLc0k1R3RTYk1ibGt4LUFYRjhfQnF4ZUVEaUxnQ253NVRwWS12UUpzMUUwMUR0dXNVM05hMnFTWjlQV0FFNWQzX2RiRnR6WTJmOWdsVnlZZmNKWWh6elgzVzFWQ2dBMFZURjlZcmtPS3dpWlFIOHp6MUtLQ2lPcjFSckQtNXdEZHJwNUFPM3gydi1Fa2_SAewBQVVfeXFMTlV5SjY3OXgwc2l4dUpWY196TDRUS21ZWFlqSE5jUlFvc002RTNyenJLYlVLSzUycFdXbGNCX2U3U0VEcF9FVlF5MG52Nm5qN0gxYXljQjY0d0RjcE94QlVGQkI1c3JSZkVfSWJIbE41SVRuTnZNQnhiX1k1dkx2MHJQcmZJUkItNmZubzl1UzRCR3NWVHQ4elBTVnpkYkpXU2liQTJMajMwWHZYUmM3RXJPRThiMUxKV3M5MmNGMS03bkU2YWROV0lsQTJ0bE1hLWNyVVNSWDMtc3lvSzF5cWVucDY0dUNhS0gwUlY?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El hospital La Paz participa en un estudio internacional para buscar vínculos entre la depresión, la obesidad y el alzhéimer",
     "source": "20 Minutos",
@@ -1142,13 +1156,6 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRE9fU0FGNzB4UGVCVnc5U09KZ2g2M29icVVDdFlhUmpQMExoQkxzZFpjN0ljS2dpNVZMcmNNQjNYTDdobHZ1Ym5nc0lOUmRsTl9aMUl2Zi1hZmk3Q1l5dDg3LTBFZnl1VUxaT2dkd1ZiTE9KM3RNS29vWHFQZkt1dG5xTE9zdzhrUHZiOXZtQXEteXZKWWxzNHpaWjlFOWVsaWdCcFJzamJZdmdvWWJkV2RkSGc2Wk5MZkhqeDR3?oc=5"
    },
    {
-    "kind": "ensayo",
-    "title": "A Study of Ifinatamab Deruxtecan in Pediatric Participants With Relapsed or Refractory Solid Tumors (MK-9999-01D/LIGHTBEAM-U01)",
-    "source": "ClinicalTrials.gov · NCT07630974 · recruiting",
-    "date": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT07630974"
-   },
-   {
     "kind": "publicacion",
     "title": "Exercise reprograms tumor bioenergetics and lowers the apoptotic threshold in high-risk neuroblastoma.",
     "source": "J Sport Health Sci",
@@ -1161,6 +1168,13 @@
     "source": "Actas Dermosifiliogr",
     "date": "2026-12-28",
     "url": "https://doi.org/10.1016/j.ad.2026.104809"
+   },
+   {
+    "kind": "ensayo",
+    "title": "A Study of Ifinatamab Deruxtecan in Pediatric Participants With Relapsed or Refractory Solid Tumors (MK-9999-01D/LIGHTBEAM-U01)",
+    "source": "ClinicalTrials.gov · NCT07630974 · recruiting",
+    "date": "2026-12-28",
+    "url": "https://clinicaltrials.gov/study/NCT07630974"
    },
    {
     "kind": "noticia",
@@ -1332,6 +1346,27 @@
   ],
   "hla": [],
   "hmsanchinarro": [
+   {
+    "kind": "innovacion",
+    "title": "HM Puerta del Sur inicia la cirugía robótica con una operación de cáncer colorrectal",
+    "source": "Demócrata",
+    "date": "2026-12-30T11:34:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0RXTm0xYU0tT0dsa2s4VW90cGxsRXhXUUppeFhPWTFUemxwcVJlYjZXMTM2aU9LNU9nMndnV1RPMEtaSFRmem10VXplR0lROHQxY1l6VEJXTGxfRXhOZ09WNXZlUlgxZUttaHhXaHBhLVBmR2Z4ZkZTZU0yWEYyZEpVSTY5RzA2SU9xQWpySlQzV3A3dDBNX3pwR1k5WlFNdktJOWlkazVMRmZxYXFHel9wTFZxYTg0X1HSAb8BQVVfeXFMTjVTeTV2RnFjSXRXTUw3WGVFQmhGU0pKOFF3VnhjMms0MzQwM3hKZWVFX293Zmk0YWdPdlRlZkFBdFpFVXdjc18xZGtYWkhRbXVxUGVzWVB1SVowS3lkc3plSWRPWHlYaURfMXhrUnhjdU5qZndLTFA1czhvd1hZOG1YRkpyaTFXSHh2YXdrcVA0a3dyQlhwREhBZWpTXzlOck9Tb1cxbVlQQW1FM2R5ekJ4X2Y0LWtRR3pqR1dmNGc?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "H. Universitario HM Puerta del Sur estrena su programa de cirugía robótica con una intervención oncológica",
+    "source": "Infosalus",
+    "date": "2026-12-30T11:30:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT1kyZENMS09vbEVUVi1tUlEtZlkzclVLTzZ1QmxtM09aLWF0RkNmZl9ESFEzdEo5WnFiSkxrem1IY2JjZW9hdG9wRUdLS21WSUMxOFFqeE1HYS1oSmRWYWdiZ2FBckhxYTdJOEhPQjlsQzN4UlhHeDJrZ3VyWm9UenQ0dnlfX2ZPWS05X3U2U2JLMDZPXzVSWWlndzJaZjZNMm5JRUNOVUtJNUVFN2paWFFMN2RfY3UzaG1KUnpkRXZRQXZUOXV1aWZ2a2p4WUo0VS1hN2NHX1FVUUcxZ0VwTWxWMWw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "HM Puerta del Sur incorpora la cirugía robótica con una primera operación de cáncer colorrectal",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-30T11:23:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNzFiakVHSzAxd0pNOXNlVE0xVFRyQUVSRDZCeDZqMU96b2dKRnI0Q1k0VW1LbWNPa2NzNDZvSmYwVFNaMzFtOUdGdlhSN0NKYmVCTUNlNmUzTmdLc0k1R3RTYk1ibGt4LUFYRjhfQnF4ZUVEaUxnQ253NVRwWS12UUpzMUUwMUR0dXNVM05hMnFTWjlQV0FFNWQzX2RiRnR6WTJmOWdsVnlZZmNKWWh6elgzVzFWQ2dBMFZURjlZcmtPS3dpWlFIOHp6MUtLQ2lPcjFSckQtNXdEZHJwNUFPM3gydi1Fa2_SAewBQVVfeXFMTlV5SjY3OXgwc2l4dUpWY196TDRUS21ZWFlqSE5jUlFvc002RTNyenJLYlVLSzUycFdXbGNCX2U3U0VEcF9FVlF5MG52Nm5qN0gxYXljQjY0d0RjcE94QlVGQkI1c3JSZkVfSWJIbE41SVRuTnZNQnhiX1k1dkx2MHJQcmZJUkItNmZubzl1UzRCR3NWVHQ4elBTVnpkYkpXU2liQTJMajMwWHZYUmM3RXJPRThiMUxKV3M5MmNGMS03bkU2YWROV0lsQTJ0bE1hLWNyVVNSWDMtc3lvSzF5cWVucDY0dUNhS0gwUlY?oc=5"
+   },
    {
     "kind": "ensayo",
     "title": "GEN1042 Safety Trial and Anti-tumor Activity in Participants With Malignant Solid Tumors",
@@ -1621,6 +1656,13 @@
     "source": "Clin Chem Lab Med",
     "date": "2026-12-30",
     "url": "https://doi.org/10.1515/cclm-2026-1965"
+   },
+   {
+    "kind": "publicacion",
+    "title": "Approval-time variability in AstraZeneca-sponsored oncology EU trials requiring IVDR performance-study authorization: a retrospective sponsor analysis.",
+    "source": "ESMO Open",
+    "date": "2026-12-29",
+    "url": "https://doi.org/10.1016/j.esmoop.2026.108955"
    },
    {
     "kind": "ensayo",
@@ -2032,6 +2074,13 @@
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0xlRGN2eGxicFYwWVJuS0dsLTRYSDhFbHhCWTMtQmlsOVNuWEl3Zl9rUU9QaU9mR3o0UU5EMWU5em5lc205ZjJhc1h0dDd0NDJlUnVmN19QSG1hX1l4RmtzMmlnbFUzdld2azdFNGJudG5yZlc0S205OEw0cjNFM3JXRElrV0RSaEJTYWpTam42U0tXblJaeEMwdnRXU0p2XzBEbnBVRXpZVTJfZW9seHlSWUN2UVJjckpOTm1kS3l6YXRhcEJZeFJKSQ?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "A double index for assessing symptoms in psychosis based on acoustic and semantic information.",
+    "source": "Schizophr Res",
+    "date": "2026-12-29",
+    "url": "https://doi.org/10.1016/j.schres.2026.12.019"
+   },
+   {
     "kind": "innovacion",
     "title": "La investigación sanitaria de Baleares dispara su financiación estatal hasta superar los 3M€",
     "source": "Economía de Mallorca",
@@ -2082,17 +2131,10 @@
    },
    {
     "kind": "publicacion",
-    "title": "Drug iatrogenesis and iatrogenic dependence in older adults: current status and interventions - a scoping review protocol.",
-    "source": "BMJ Open",
+    "title": "InterGATE: A multi-cohort graph-learning framework for prior-supported gene-pair prioritisation in Basal-like breast cancer transcriptomes.",
+    "source": "Comput Methods Programs Biomed",
     "date": "2026-12-26",
-    "url": "https://doi.org/10.1136/bmjopen-2026-127154"
-   },
-   {
-    "kind": "publicacion",
-    "title": "RPTPβ/ζ inhibition reduces repeated binge drinking and alters persistent TLR-related transcriptional adaptations in the prefrontal cortex.",
-    "source": "Neuropharmacology",
-    "date": "2026-12-26",
-    "url": "https://doi.org/10.1016/j.neuropharm.2026.111322"
+    "url": "https://doi.org/10.1016/j.cmpb.2026.109770"
    }
   ],
   "cnio": [
@@ -2276,6 +2318,13 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWwtcW03SXB1VjNuOFQ2NlhkYU82QTZnOWpOd3RHMTNualp2QlV0ZUU5VDQ0dlFsSGxUX2VTMng1bVZLZ3NwZmoxbDhaX1pUVUtORHg3OFVnVzhKRUtvc2J2eTUtXzk3TkpQV3NpRkZNMUhaVDFPMHZEN19xQkFwbEt1aTE4MzJsTjFNSFV0dFo5WV9vY0JTcUdQQ2ZKQQ?oc=5"
    },
    {
+    "kind": "publicacion",
+    "title": "Global grassland biomass response to pulse versus press precipitation change is modulated by soil fertility.",
+    "source": "Proc Natl Acad Sci U S A",
+    "date": "2026-12-29",
+    "url": "https://doi.org/10.1073/pnas.2617724124"
+   },
+   {
     "kind": "innovacion",
     "title": "Observan por primera vez cómo se desbloquea la ARN Pol III, esencial para el funcionamiento de las células",
     "source": "Infosalus",
@@ -2309,6 +2358,13 @@
     "source": "Onda Cero",
     "date": "2026-12-26T11:41:24.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbW5GV3pWOWsycVRVblV5QVQ5UDVzTnB3V2JKQlNHZzZTc2Y3VXZyUXRrRVNXSWF2c1Q3MTZGWnBZcWs1MDF2UExRWkZ4emRRcUYxTC1uck5vTExTNHdaYmF2dkFqOHhLM0RFYWpldHJzcm1waG1aRXJfTkFjX045WUYwd3U4cDQxcWhXMVZlOExvMWd0Wm5MRUl5U0xpaF9La0hjZTJaa3k3UjZ0R0tLX0tsVWFEbmhUVC1xMmRLSnlJUkJFX1BQMF9CNDNpRUR2UE1MeVhrRnNiRTJncTdiNzZsMTBZRmc0eVdicmpUcmk0SkFyMzVUakJFeUR1OHJqbERlcTRqOXNlazJNZjZjSjU4TlRFd9IBlgJBVV95cUxOczh2Y0JwVGdMaDRTZmFCRUFXeVl2RTBwTGtUMlZVa1haMjhxQVg5UXMyTlhjOFl1TTFKcU1udE5xUFh2VTRWSzI2X3hGdl9aYk52OGM0QjFOcXg0VUVWdkNJVmtpQndPWFQxSEFaQjdhVTdNc2NFNF9QOE1HbEdCbkpHMWlfekI2N3FEX0d3WHQwXzBfTlpNRGZfT0hPLUZDeW13YTVvYTVfcFpjNWc3dm5ma3Mwd2RLbmM0MkdXdVc3Rk9xeVZHN1NqWUg0UjhidFNwYVBBVDFCTGNXZ2hXY0RwVE1tZjRGSUZSZkt4LXdIMktNeGEweURNbFRDaFMtWkhlWHA3ODZ2WWJRRm5wZm1BVFZIQQ?oc=5"
+   },
+   {
+    "kind": "publicacion",
+    "title": "InterGATE: A multi-cohort graph-learning framework for prior-supported gene-pair prioritisation in Basal-like breast cancer transcriptomes.",
+    "source": "Comput Methods Programs Biomed",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.1016/j.cmpb.2026.109770"
    },
    {
     "kind": "innovacion",
@@ -2351,20 +2407,6 @@
     "source": "La Voz del Interior",
     "date": "2026-12-23T12:55:36.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3ltNFRIZFRPR0R0d0xwMk80bVZYMkRCNDN5UTI3T3BpZUtodDhOMFgwbTIwM2NRSXNyTlFkSVBEZ2JWMGV5RDQycF90dk5fdFI0Vy1ZQXBGd3BkaEtuQ2N3QmdVdnczSlFGd2pHYkhQVVV6YnpSbGVkQTJDbjgwY0d6cjRpc0x4U1N4aHhCVUg3RmVvNUdweGlXQ1BneGQtaG0yQmFwRmdMenM?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "Investigadores del CSIC logran frenar la replicación de los virus de la gripe y el covid",
-    "source": "Expansión",
-    "date": "2026-12-23T12:18:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVc3bVZ2SzEwVUd1WXNCMkpZUk1iNWdfZnQxMDlURmgtU1RWWDNnUFY1ck9wUHE0UzljVWNmVVhkU2pjWTBOa1Y2aTk1RjZmdi1ib3d4ZVlSZURPYmRIb2NZZ3Y3eDktdWRVbjQ3WmRCOV9aSTBsSlk3dEpDV3NqRXhpdjJtcGJQMEoxODJTWmhSRFFWWjM4TXZma2tXOFVTOTJxRUVxU3YtMkxwWWdaelpqci0wQzNmeUFZNUlPVFrSAcABQVVfeXFMTXFfQ3k1QndfeFdhOTlrZ0NGRDJoOXFGTmVxM2hBZHBIWF9UOFQ0Y3QwOXhhNlZLMWV4bkZWT2M2UzJ5aXF2a3c1MUMyai1VaV9tWjZjbUxNeE1PbnRvcTlmaDR3QUd6OENXSWozMUYwbnNuRk9TTzRfSFRhY21rTVBSREpySDkzRDlTVFVEU3lwd3V6WlVxRlhHZlpLdW1KZ2JoUVE3MllpUFdmRjV3QUI3aWpJby1FNk02YkRQZ3Jh?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Una nueva jornada del Itinerario Cicerón acerca a la sociedad los avances del CSIC frente al reto de las zoonosis",
-    "source": "Centro de Biología Molecular Severo Ochoa",
-    "date": "2026-12-23T09:03:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMm1vTTJMZ1ctQjFmVmN3NFhjdHBPZnZpejZTR290UU91aV9yZU10dTZwVGVWejFRa0hoZkktODZGX0FMM2Nmd3MySDRBaEhGM2hKbUVQaVhIUkFNaU4yd0x6NVk1ZXhxa2VhaHFXLVZKYUVfa1NEU011dExzc21DWjd2aUJXTkRSM3U0NHpNNzlQbEFvbU5mTlVMNUI0Zi1xdUQ5bVA4RXBTeFJjM2xuMTlucEx6cnQtZlNjOHVReEZjMU5XX21FLWNfTzNvRkNtdW9UUW9kaXZGMHQ4ZHVaNTA3R0ttQkhad0dMWVdDOA?oc=5"
    }
   ],
   "sanidad": [
@@ -2572,6 +2614,13 @@
     "source": "La Moncloa. Gobierno de España",
     "date": "2026-11-18T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPallUNkR2RUdXcGExMDU3WmdPU0hzTFRjT1pVT3hXUXhzTkZMRGpQT09ueWwxZ1JXaGxuN3dKWW5pa0hJdGxxS05UZE02VVh0NVZkY044VEZpOG5qQjQyeE9udnEyZ3NTWXA4Vkl2X1NkUHM2LXFvRzR0bXl6YUdyYWtyemh4MWx0TkJ3ZUJSQy1neDk0aFhvUmR6VkEtRERWbWh6Y2RQVTJXbm1BOE9hYTc1ekYxY3pibGRjOFdoOGc0dVo4ZFZ0RENtVTVsOVhEVWxQTg?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "El Gobierno impulsa una gestión pesquera más sostenible y rentable mediante la colaboración entre ciencia, sector y administraciones",
+    "source": "Ministerio de Agricultura, Pesca y Alimentación",
+    "date": "2026-11-03T13:30:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQbHc0RkJBelQ2dW5VOFNPTkdfb2kzTnlENEFIei1jbmdDM2dWMTgxTjFudUtMc3NxSUtXSEVaSnJQSDFUSnhZU0NfSVhnelV6RTMtajJLdjIxSHpFd00wVXpMTjFjTEpmX0NDbkpJbTNYZ0tyMjBvemlCMVhvbmRTMDBpQzZicjdjY3Ntdnh2Q1ZWUFpZSmg5UU9CY1NPYmhiaWhOdEZweE5FUDNCNXRkaGNjWk54U2lRRWkyeFpaQ0hFcDE3d3d2eFlHdTlHRUtlbFlTaFhsYUZ1VjM4Y2Q1ZXVVT2dmbTdhaDNxWUZBNDBRQmNCTUhuRmxNSVJyR1BuREpXLVM3WmdvaWxHSGN4RF8zcTAtODlrNFJsWkk5SG5FdXpnVmNYaXZ0UGkyQzdieVQ3V1pnVVFWSjA0R3RtN1lJaWloWTlCZkVTekQwWDJnT1R1TlNvWg?oc=5"
    }
   ],
   "consejeria": [
@@ -2683,6 +2732,13 @@
   ],
   "aemps": [
    {
+    "kind": "noticia",
+    "title": "Oncología sigue en cabeza como el área con más IPT elaborados por la AEMPS en 2026",
+    "source": "El Globalfarma",
+    "date": "2026-12-30T08:07:53.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5US3pJa0k1dG9CS2padm15Sk9VYzI4RGluTUxSZVNPTnMyMXZuTjBCTGRyMnUzal92WU13Vll6aVoyZlR5QnFIWWpOajQtNjBmeVFFQ0J4cDF2dlZnLXVqeUJsdFplbVFicWdtN2d2SjR2M21wa2NfaHZDZDE?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "La Aemps autoriza el ensayo clínico de una terapia avanzada para la enfermedad injerto contra receptor",
     "source": "Redacción Médica",
@@ -2786,13 +2842,6 @@
     "source": "Diario Veterinario",
     "date": "2026-12-23T11:20:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdW5RSkdCU080Wk9VQ3Fpd09INWEtaFVxcDRZR096T051cmJKZ1VaMkNwX19aLVZvMERNQUpjTjR3enY3OE1jNkVQcmhWd01EZkhtREhXZ3RTNHdrVXdRNlZsUVhsM1VSQ01IeUtrNlExZExMZmdnbmE3N1FLVW00TXlaMDBBZ2sxMExOemdULXYzbGZTd2l5ZDV4Y3c2QzRMU0ZtZVFlVUIwUjRfS3JOSHdGSGdPeldSSVAwd0FBWjdLMEVS?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La AEMPS actualiza la situación de suministro de los medicamentos análogos del GLP-1",
-    "source": "Vademecum",
-    "date": "2026-12-23T07:03:24.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX20zYm1OOXZ3bmUtemFXVURjMm5fYTNkcThPYWhfUkdlRUliN1B0bGtQcmZBNFNwWnFHWldRY2JBcjVoa2txS2FZMFV5ZF9zaVJTMVY0ZXg4NE9GaUozQ3dFeFN5QlB4ZFd0TkJxdUFncUVGSDhGZXo5NjBHeWZFYllYdGlldnN6ejhmQW1yZjE0NGJMdGlXRUxoSTVfc05YNmJKQ1lvN3lYbnVXbmRldVNDUmJ5U2lvbURKZWJENTRLWVduR25xb1lpUTJwVUVlU3lJSW1MM0FBRzZxVTJyVXdzeFliNkk?oc=5"
    }
   ],
   "farmaindustria": [
@@ -3363,6 +3412,13 @@
    },
    {
     "kind": "publicacion",
+    "title": "InterGATE: A multi-cohort graph-learning framework for prior-supported gene-pair prioritisation in Basal-like breast cancer transcriptomes.",
+    "source": "Comput Methods Programs Biomed",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.1016/j.cmpb.2026.109770"
+   },
+   {
+    "kind": "publicacion",
     "title": "Zn-MOF-Mediated Delivery of Eugenol for the Biocontrol of Tomato Vascular Wilt.",
     "source": "ACS Appl Mater Interfaces",
     "date": "2026-12-24",
@@ -3430,13 +3486,6 @@
     "source": "Quirónsalud",
     "date": "2026-11-12T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWJJak1mMnVTa2czc09rWjBFdVl0c2RMUG9WUGFUelI2UzVlMTVKd0VTdDdOUElhRXJKRG9DY2ZEUkp1Y0prbXJnRWdSemlDVXlPai1XcFJBWDZUWjdlTnhKYjJYQm9pZVN3dzI5bFQ1YlEzRUJYeHpEdUY0WmNESmhzYm01bElfRDhaNU4xTm5tcmNBcUNyMXhMUy1YZm0xaHZoZ1lZcWd6UEtULVI3OTNsR3c?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "VisionLab, Acerinox y la Universidad Rey Juan Carlos, finalistas de los AM Awards",
-    "source": "Interempresas Media",
-    "date": "2026-10-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkhxcTZKVlVXZ2t4ZnljbF9hVFdGRGhpX1JxYm83MF9BWmE0MEQtd1NBLWFEY2pFMnVIdWppX2RTdl9GUGJ2dk9uNTdSVXhDOVlkd19uMEpDcjRFU3BqMnkzLVZxeWQwLW5ZYVBHUzFabVZNWV9taWoyQTlFRWVqYmU3aDE5elFmMGFkemZ6OHFsRkpLSDQtMGhEeTFzOF9KbWtWenRjbm1tQUd6UHNPcUpJVWJxeXg5REtBU2hJVmZMb3p1TUJOODJIdnNkeENa?oc=5"
    }
   ],
   "uah": [
@@ -4170,11 +4219,27 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "Descubren mecanismos celulares que podrían ayudar a prevenir la leucemia infantil",
+   "source": "ConSalud",
+   "date": "2026-12-30T11:45:53.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR01MaXo4ZDAtVEpxUk1tUklYWThuQ0xySm1VR1NQWGdSRVFOcXg3S0hRa1ZLZ1hkT2dyc0x5ZGNMTGJ5LTlvNHFwX2dmVUhCdWJFWTAwTTRqSlAwemZsRWp0Vm5IcGFNd2lUYjh0Njc1cEdvX1NwUVZCZmV5WUs0VVk0ek55b3UzOGdNYS1BaERnUTNZRWtZUzZ3UkJSRGN1S0xjQ29UU0t3dWxqa0g3Sm95aE9zdmlvQkVvRXYwcTAxUQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
    "kind": "noticia",
    "title": "MIR 2027: la quiniela de especialidades, regiones y hospitales más cotizados ante una oferta récord de 9.676 plazas",
    "source": "Gaceta Médica",
    "date": "2026-12-30T08:31:28.000Z",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclBjaF9yZG15ekJQTHYyVTV2MHc1TGt3X3paQWE5czhJV3l6U1NMQVNPaC1OZHJIaWxDUFpBNG1SMDhOT0MtMWNudl9xQnF2Q3VoRXBIRHNPTTU5c1lEeWZYMnFOel9fakRraVJfSlpZXzFYUTVVUWJKaTJ3UXNvWEQtWUk5T3JCNVJlV1ZBMFQ5N0FRY0RGRkFWUjdKcnNQekgwaGdjdnlPY2NxZGlv?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Los deberes que los médicos ponen al nuevo Ministerio de Sanidad",
+   "source": "Gaceta Médica",
+   "date": "2026-12-30T08:00:38.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUNzRElNSkRzUExyZ3hySVpXYjlvdTdFMXBEVm9uWElkaHlLT1ZlX3FBWU5iLXNXMTJTX0VnVmpjNnVJYU5NTWxFNHNYa2ZzMnBTRVk0algzUl82SWYyajBxWVpuMDBRM0tVWnExaHBES3pEYlVRSm45NTZnLWRsejFUTUtCeTJxTUVIcGpuMHVXbmxndXc?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -4197,8 +4262,8 @@
    "kind": "noticia",
    "title": "Todas las noticias de ConSalud",
    "source": "consalud.es",
-   "date": "2026-12-29T18:26:33.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tdFhkcHZxbTQxUWgxVFB0bnpib0l0QlRBNlJ1bzlWLVB3YVpoY1BLVU4yeEJMbDRib2JLX2dlTG5GRXV3NmpSMk5DLWNDRW11UC1wMHMwWWc?oc=5",
+   "date": "2026-12-29T18:07:19.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TbFpvSkRVYW1pbUQtTC1aM3dyeHM2dkt4LTFyaTZxOXVxMGdiVm1UWEFia2Q3WmkwcXBhTzJVVFZLaXU5MDhLa1I0RjhJc3NhaU5ZUlVnLUk?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -4392,22 +4457,6 @@
    "date": "2026-12-28T13:34:47.000Z",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUUstOUlBekxVTUk2Nng3UlZuYmJlbFVpVGN5WWNhMzViN2VVdG5pTHV3bEtxbkxZS2tNNVA5WG9IcFVGbjhkMXd5WmhadXo4dWx1a0VSZi1RLUp1a2FlYVI3aDZMbmk5b19jZk1HaHhISVNHVHVwVHltWWM2ZlRvRGZtV1h0eDBPLTBURkxPd2pTdWc1bDdaTElMYUpzVkdLOGtMb1VQUS1tY1NpNHI0aEVkQ2s4aFFLWXVFSlB6dFpxbUo4RDhOMHNGa3dPUTF5YklCaGtOamc?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Un único marcador epigenético logra distinguir tumores malignos en cuatro tipos de cáncer con un mismo umbral",
-   "source": "ConSalud",
-   "date": "2026-12-28T13:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWTQ2dVNOTndtZno5ZUs2ODgyTWpVbEN5Y1FIa3BGYXZGTV9rZmp2bUktajNsYmZaOUw4cFdXbzR2T1RBZW9CUVJZLURSTnVBbVB1X3BYNkUzbjFuNzVJTUNkMnR3UVVmcFFPRUljQXFiUXpYLVMzNnVRN0VneXFIR1ZPZFJwRTQ2VkdnbTRwZWc1Y2o3S0lCWDlPVFp1RUpHbjhXemRJLVVZM1JXb01QLUpDZG9iNGkycG1PZFhfZDZDT0NvbGR3OEVYR011QXNvSFR0ZHNEeERRaXhwU3VOTjJ6Rms1N2c?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Coronavirus MERS: la OMS pone el foco en su expansión geográfica tras los tres casos de China",
-   "source": "Gaceta Médica",
-   "date": "2026-12-28T13:11:59.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1N3cUpsMGd3VFc1SXZfc2ExY0VQNVB3V1FXUkNpN3NraHdCdmRJMnVBSHFDcXRadWJfaThXSTdtX0RRc3J0d2puMlRpVTdtaTdVVEZWRlpld2hJSzFtTVdObEEzVnBkU01vWGcwcURGOUItbmhmRWVQOTk5U0dEQ0ZLcDRtNk9zSWViYVdNT0ZKVUE?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
