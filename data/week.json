@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:11:13.088Z",
+ "generated": "2026-12-31T01:59:59.659Z",
  "since": "2026-12-24",
  "until": "2026-12-31",
  "sedes": {
@@ -1145,6 +1145,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Donación de sangre",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-28T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uSzFyby1xZ3FUWS16UzJXWEVzcmhkbWhtd3RjaDhGMzJhekRxRWplaXB0RW95MUxiTXMyM2NVS2R4dzlNUWNkU1RhLW1BZTlSR2lLY0xmQ3dzMEdSWVJ3?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Contratos sanitarios en Madrid: suministros para 5 hospitales",
     "source": "boletinbien.com",
     "date": "2026-12-28T09:16:14.000Z",
@@ -1317,6 +1324,13 @@
     "source": "ClinicalTrials.gov · NCT07318805 · recruiting",
     "date": "2026-12-29",
     "url": "https://clinicaltrials.gov/study/NCT07318805"
+   },
+   {
+    "kind": "noticia",
+    "title": "Donación de sangre",
+    "source": "Comunidad de Madrid |",
+    "date": "2026-12-28T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uSzFyby1xZ3FUWS16UzJXWEVzcmhkbWhtd3RjaDhGMzJhekRxRWplaXB0RW95MUxiTXMyM2NVS2R4dzlNUWNkU1RhLW1BZTlSR2lLY0xmQ3dzMEdSWVJ3?oc=5"
    },
    {
     "kind": "ensayo",
@@ -2477,10 +2491,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Más de 2.500 científicos y universitarios reclaman un Ministerio de Ciencia, Innovación y Universidades con entidad propia",
-    "source": "La Voz de Galicia",
+    "title": "Investigadores piden al nuevo Gobierno que garantice un Ministerio de Ciencia, Innovación y Universidades",
+    "source": "Diario Público",
     "date": "2026-12-11T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcC1uOFdtcDNiSTA4UG85eW5QMTNkVVpFNGpBbmNzNEVLelFwbmdHN0hiclZjSzQ4TmtaeU51VVg0bzlUa1hCck9ybVo5eTlGM2NKcEw2azJqNy1rYmE4QVBEVi1weTl4UldyXzhOX2k3WGZ4Z3dWaU9CbmZLeFcyeGdCTmtsNUpqQ2JzWno5aGwzTkVLaExPOUJkTHNCZFRrdmdEVE1XSG41MlUtMjcxRDRwX1FaTl84SktQYkpSSkhJZUtNT25JdjJyNHNzbGxVcFM4LTc3Y2JMUFRxUHdLUGt0c3lwQUVpRThPcGU5bU9rRWxWX3A4RksxeElXc0lSMEwyR0tFRFI3OHJVNWtLNVpn0gGuAkFVX3lxTE5FaTNwZ3F5SldLdU1jM19EN05aZG1sQXNjR1dPenBBYllmX05fNzRzZ2dZUVE4NFFHZm9HQzZaUVlHRWV3c3Fnd250bmZMZkt1YUdWQWdZUGxoN1dGNkpYUWhHTXp2OVZjNTBibHhTeGFuZXJ0OEMtTWpncU5wUmE3cHd3SjZVVFJST1kwOVdPOGdrRkEzT19HS2RfLURhQXFEX2pSOVdDaW4wTGYzQ1pQZzBLbE0zRlJ3djc4bXBtdFRvcGtfT1ZKWDFmT2k3WWRqb0lfcHFFS3Nwd1RMY1k2T3BERF91Nk5hU0ZoR3VJUTh5amw3b3FFZjJkWk41a1FrR2xpN3lxX01GTUpycmdtOFh1WDBDd3FObWpQX2J3NVNhSEo4SkNyRWhVQ0d3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVNaUHVULXRuNHdpaFI0ZDFXRDQ3V1Z0QVlMOW01bEdOeUphcVM3NzJURjNYX1d6TzF6c0dlSGZPSk4tbWhQb3JWckt6azdNcTI0Vmk0T1B4ZTdsM2lWSFA1N21DOWtCNVVUc3NDTEQyT1FhVklLdlJZQTNfa3ozQmVkbW5ZSEZOVUtDcGZTeG9OdEpPM2N6SWxvMnE4OHFIcWpfd0t3TDVNRkN3UnoyQXljaXhHWE9Idl9XeFh4T3pLREtW0gHKAUFVX3lxTE1Dc2N6WFA5dGd1M2NRZVRqTXMwWGN1TmlQSlVLQnJZbEFHbGdaQnI1aHA1WkxkNXpVM0Q3cnpqTFVtUnYwQXVTQjkwV2RfM3ltS05GVnNPdkU1YjJxa1RlWDRVcnlXMW1CRk9UT2YwV3VWRGRpWl9pWEpBWDIySWRmYkVqeXBVTGZvR0dGckJmejR0WDhYQXlrMF8wSnROS2haUVV5akpkdVFWU0w3bjNnQl91UEdtS1FEVkttWmt2T2ZxMEs1ejcxLXc?oc=5"
    },
    {
     "kind": "noticia",
@@ -2546,6 +2560,69 @@
     "source": "boletinbien.com",
     "date": "2026-12-28T12:16:05.000Z",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHJucExVRHZoTUJhajY1ZmRfcHZaM2c3S2NRVkJnWHNIRktPaDhibUt1bG1Edk9NQjZzLXNwLXBpc24tYzJfMGlKOVFLR2FzLTVaSS1uTXhnQ3MzNlNwVjlqdnRKdDlZRXY0a1lJR0YtUVBVYm9FVkhneVJQck9OQnNONDhqU0NhTHJZUWdIM05uNTAyVmhQaGg4bFdCOFhsaG85eDdHS2s1b2ZUTnFYcGg0cjZXUQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "La sanidad madrileña obtiene el reconocimiento al mejor proyecto autonómico de transformación digital",
+    "source": "El Diario de Madrid",
+    "date": "2026-12-02T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1ltcldKYWZneHdlZXUwUDVoUm5DVDR2ekJKZzdhel9RUWRJRTJjVVlDbTNTSkNvbEpFSW40cG4wY0JpamcwR2xBQXc0NXFJRE84SkNOV0xqNnFNNUZyRUJOM2Uzbk5OQk5DYS1IYjJvN1d3bF9FRkRwb2g4TEpJUTRjdnZMTjJIY3NTVGxwSDdWYXdObFRjT0I2NDJ4U20wRGRac21rY0lyZDF0MFVBWXVZSVlVZ9IBuwFBVV95cUxPNnpWbmNxWUtTVTdobldIakVEb2U2bml1Y2p5MmdKdjdjN2NhY05VR3Voa0dQMDBOZ0p3dGNCUlNmODFndnlxblJ6VlphQkNFbWFQVEg0aHpYSTdoR1BYRDNVdjM5UW5hMkNWNWtLZUI1TFVqU0NEN3l3ZE5PUjRMOGpHR3NlUlpTZW5LT3pPemVEY3Y4MGVsbzhsQklXYi1CN3lwaEYyUThYQXpEX2g3QmhHcFI3MV9WUEw4?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "El papel de la Inteligencia Artificial hacia la Sanidad madrileña del futuro",
+    "source": "Madridiario",
+    "date": "2026-11-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS21jMmpYQWl3LWdpbzFXV1lJYVRJQmNvWmpPaDdneldLbEFFSEkxZjBfMnVpZWVnY2F2YWJmWmw3V2w0ZE56ek84Q1JlbEFseGV6TmpVY2gzcjIwRzBOMW5WaFd5aGZTYUdGM0JrZ2Fhbl9JcWlTcndDazRqNkxCN3cwaWF4SERw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inteligencia artificial, hospitales y farmacia: las claves de la sanidad madrileña de 2035",
+    "source": "Madridiario",
+    "date": "2026-11-11T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNXlMYVFvb05SbTdxeGFNb29sX0xDUXVpRE05UUExdlRIa3FKTVRxNDZGaXNVMUVWMXRpLVNMN3VIMnRGLWxVOTFZU0ZMVzBjUmJwbG9FRDlqNkVHcGNNZkV4MUxrX3ZsQlFMdUNmRWxsODRaSks5QnVrVQ?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Contratos a dedo en la sanidad madrileña: la delgada línea roja entre abuso sistemático, prevaricación y corrupción",
+    "source": "Diario Público",
+    "date": "2026-11-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEhYdGNUcDZ6RnhIUjJfdkFOQVE1X1AzWEJTWnM3S2NXSEhsT0t6d3IydG10d0tWNjhBbzZqbHdtdWNIbmJXZ2c3bFZEVFVpcXY1RE5KWjQtVXRoOEQ2ZE9GM3AxcXNPLVlQNm43b1d6WDM4OVFVbmVldlI3czBydzhGUHJieUhrSi1uN195akFzdTgzaEQxLVA3a0RoOVZQRVhmSFc2LXRveGloZXAzU2xLWVphUzNwYkkzdS1MX2NhN2w4YkRkUzJ6NNIB0AFBVV95cUxNVFlJQmt0NnAzOU5mLTZLanozT0FqbW5Dd3d5MW1BMnBzcmVUckdnOHNIWmFoQXFzS2U4MTBQbkVBaTJueDFHS1Fjd3lLa0VkR1N1SmlCeHU0UEJkdW9vNGdXdlhVX090MkthWTVrbDZRQU9KVXlPbFFQSk5OT1lpbWxVQ2ZnRUNkVGtVUElFZjBRY2RUNHlXenlDZURleExjNnN3WHpqSzVyUlRvT1N1b3V2LUl4bVZCOEIwa2xhSGxVZE5hY2E2eE5aUzNnaC0w?oc=5"
+   },
+   {
+    "kind": "noticia",
+    "title": "Condenada la sanidad madrileña por negarse a financiar un tratamiento con hormona del crecimiento a un niño",
+    "source": "Gacetín Madrid",
+    "date": "2026-10-20T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhmT296ci1MN2MtLUo1QjlmY3lwNGVYMGRkWFlab3pRYkx3al9OU1k4cUxkS0dZWm9OOE10NzVHa0dtOFE1ZkNIQzNaeDZ1R2g2NzJ0d290T3U0RTFWTzRTUGRydHBFV1JWdk1XQXJJU1gyVkdrSHJZRkE1SE80TUFSYzZZRnpaeE9hdUNzdENBNzhOT3Z4ZE9FeFE?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La Sanidad madrileña se digitaliza: IA para detectar dolencias y trámites médicos en menos de un minuto",
+    "source": "Telemadrid",
+    "date": "2026-10-05T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa1FKT3N1aDBzVm03WFVwVVczanl0WFEzY1lrVmlzZHJMcGdkdzVvUzVRMzdzbXc0NGhlMTFsb24xMU1OZ1FvSDA3eWhibGdvTVU4OEFrbnBsZTJxS3dPU0tGcnNJRzNUSW94XzViZnVid2p4aE91OG5xZ2dSSE9kTjZpV2dIbmlIWWV5ZmwyWmhuS0lsMVJXaHJ0N0ZfZHlyaDhTTWNUYzkwc2hoMzlPZkRlY3c0U05pVThyeUE5Qms1X3Bfbkh6eHdGaDlmQ0dDY0dFQUJnWng3bWZwcWYtVUdFMHo1M0hFUkJBVUZoWHJFY3Jyc3pFcVZ6TC0tWW5PMnBFVGNWYkp2Z9IBjwJBVV95cUxQYUJndVkzNlRKNlNSVDhHRmo0T2NXV1E4LWZyZUd1LVVaa1B0WjNZYlhidl9DUHY5SVRJVEtxaFZkX09QQmpoaV9IMHByUUZpazhMTWZoUzlzTkJIVTUzVWFpbDJlZ0Y2QjVDN3FzU0t3d01hSUd5NUZMbVQ0Q0s1NDBvMU9oN2xqYVFRZUJKSmpXMnNFdm5UQ1VEaS0wSUx3UWJwZU05cE9RR3hUVVFTNkhOdVNjZy12SXdmeUdLclVRYmJPS1RweW83Nlk2S2k0cjUzak9sdk9hZkpaa2lNdTJEUVRmR2pZbHFUVUstbERQZDN6cDJhUnRodUVoU0JoSFVxQXEwYkN4RnBXWVQw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña logra que una niña con un solo pulmón y tres graves malformaciones sople las velas por primera vez",
+    "source": "Noticias del Corredor del Henares",
+    "date": "2026-09-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVhyT3F2d3YzcHBFQ0M3RGpNdEstYjllUnhNdWpIR1Y5Mm1FOEc3b21YVFNEOVQ3cHdYeERvbnhEcjVjTVVQV3hJS1hxa1Bkd2otNDZpQjNxV2FENkJCd2tzQ2k3dmliSnlESWVtc2Q3aG8wRGFMYU1tMDRpc2lZSElNLUMxT2d1aXpWMG5oT3lZQ2hlUEZSRklQakJJdEJkOS1jUEhJNTg1Ynh4c3pHWjZ4M3Myb25HYmNNeFNaNHNLQVBsRlJlX2NIaFZ4bVRKaTFrbHp5LThob3VfcXNfNnRMbEtqeU9UU3hKXw?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "La sanidad madrileña incorpora un potente medicamento para luchar contra el cáncer de mama",
+    "source": "Telemadrid",
+    "date": "2026-07-19T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEg0NkhDNVZNNWVrVHRZU1FqZmZKNWV1Ym9LYmJJTUNNb25PaHZPRWZrV2ozcTl0YjhVTE8xMzBlMlJ1Zk5ZbjhUTjM0UU9iQnRyaEFPS2ozVWhCUTJzQ29nLXI1R0ZpWlhHTGZ5cHZJY1RFU1hsUndNVGhSNHlqSFZDNFFnazRlSGhqcHkwUXN3elg4R0xnSGV4M29Xdkt1a1R6OVpvVWcycGFIQUpiNHlnbDR4NVA2WHNOaUVWcXczSkxodXBDalNPLVExQWMybko3Nm82eGtwWkM5WVhwRldhWHdVTzRKYVJLOHU0MDlRdzlNM1BROTJyQVdSNE92eTUzdmVHZDVXenIwUm1vY2RpR1BkZ9IBmwJBVV95cUxNbEM1My1RNkxkSy1ZaWo2X01aNWZNaGlFT1pDRmw2VnpaTmFYTUxsbmZ6cG5wYTVnSlI4T1N2WDdTSWFNV1dJVk00Z3RadkVwUHdIMi0xX2VudkM2YnBHYkhFNkV6bEw1bU9yS1NKMXpLLWpMZi01NkxLVHR0WkdhaWdqZ2h6UUZScDdvcU1la0ZGOEFEYVRCRkFtb2QtcHZTX0k4LVkzN3haNmUzZlZIZTY1bHRONmhPWFpkOU1LaWVEM0ZxalRTYVRCQU94T1dXM3NZR2htWmUtQ3lXSllocXlWQUlCRkxsWUczUEZqWGtsQ0hCS1EtaUcwSUVkUUVraENMOFNxTzV2Nk9kODhrMXhqaUF5aVhfVG5F?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Inmaculada Ibáñez, nueva directora general de Investigación y Docencia de la consejería de Sanidad de Madrid",
+    "source": "Gaceta Médica",
+    "date": "2024-02-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTlJcmRmQmc1emV5cTJsNXExaHd0eUFiN1QzQkxxUFAtVi1WQVAxVEQ3dDFaVEpiMDJDZnJDdkxzSUlJR0FmNjcyUUhEdUZNTmZrc3B2LTBzWFREbjF0VVpkdXhfZUFQaUJZSWpBU2ZsTDYyRjVpd2xVbVVqeHRIc2Y5Y19WUHJfbXRvSXVKSkJNM0xNOFF1QjFkMGY2bUUwUHhHZ3JEX1FtWURCVXU4NWg5QjRVNllqam56bnVjYmNIWktpcWg2WTRiMmdZZF8yRTUtbjlJb1JiQQ?oc=5"
    }
   ],
   "aemps": [
@@ -3032,6 +3109,13 @@
   "uc3m": [
    {
     "kind": "innovacion",
+    "title": "El investigador de Cuenca que ha conquistado un importante reconocimiento en Madrid: este es el premio que ha recibido",
+    "source": "El Digital de Cuenca",
+    "date": "2026-12-30T19:12:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONGdoR09xYmpHdUFMbUREbGFyY2Z4dWI3T1o2LTU0T1VmM1Y4MndWZXRoNnlwdWxvZzEzOXR5T2tlMzVucTJDQWxOckdiN2FTNkh2MlZBRFVYakgyOEM0NG9rN3JBN3lyNm1CZGdIRl9TdW1WMGdZOUY0OGxZNVI3d1VRRUNZV3lzXzRBX3RLQjV2NTNDVmxQSDBCVWpZaXI1RVRtcmNHcE5yM3l1S0VyTWFPd184Y0ZsZTNjSGcwX0NLejF3ZHQxTkxTeC03QTFqZ0pZdW1VdjF3ZzN2bjE1ZkpxZ2ZhRDBOb1BPUzFReUU?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "RoboKinetics: la ‘spin-off’ que revoluciona la rehabilitación del ictus mediante robótica colaborativa y gamificación",
     "source": "Revista Emprendedores",
     "date": "2026-12-28T04:04:47.000Z",
@@ -3134,13 +3218,6 @@
     "source": "El Español",
     "date": "2026-05-20T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSG41RE16SlpzY0hudUo4RVo2ZEltclVIZ3VROHQyQktaSEk1MTRTLUdoTjY3TFJneWJueFNnN3hkVjBkc3JROVdYQVBTMnl6U2J1WUlVRi04b1hwQVh6TDA1MWQwT093VGxFWEpKQUp0ZTlRcVBva2IxN19qYW5KWTdad2RjaFlBMEd3QnZBT25QeW9iX3cwTDByYm5RMzVrLTJ6enZEV1BzakR3c25uYm9iZmZzcTlGMjM0ZkF2T2VCMDk0Q2xMR1pWb9IB0AFBVV95cUxPTUxFdDRLSUp2TnJMb1ZiOTJxWUV3aWRFVzIwSk1EUWJwSk5aRnl1a2NmTWVHeVNERnpEdEtoLVYwWlJhaXpQTnFXREY4NGxfYlQ4MXFTekJSRVZyaXJMOF9USUVZaVdUMnAwWWZSajVFZ2MybGdBWEluV0xOb3hSaWFvbUNtZFMwY0FxVG1scmVVbzdJLXpETm92RF94a0xrWG9FZ0ZONlBkS3ZodXNmZkUzY0M2TVJOOHhlLU9PYWdEdEdMNll5MFI3M2dtVmVn?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El plan de estudios de Ciencias Políticas que cursará la princesa Leonor en la Universidad Carlos III de Madrid: cuáles son sus asignaturas",
-    "source": "El HuffPost",
-    "date": "2026-04-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYVF5X0FOaldLNlgzSzJxZUF1ZVo1TERwNzlES3MyaWtROHNLRTRPVmRVeWZJb2tEMEYzakFkdy1OX1lRanpERTU3UDdDUi04YXpEbURFU0N1cGVzMklrNUZQNzZTdGZveUxMd0hDdkZZZzBfUGVSZWNYQTZPbkFTdDl4dDU2cDN2WjlJdFRrQ014V3hxNHQ0MGt5RUJsZkZscDBRbkNGVy1EdXk5bzJSal94clozNkJDdXBrTlhfYVRiNXFwTlRZYVplYWdsNllZS2pRNXpLakxDZVRmdXN5N0Njd2JzcXY3R0hXWmw5YnFkTzV3TnFfV29aX2d4OEN0OEtSYmYzV0I1RVluUVpCa3NB0gGmAkFVX3lxTE4yWnhhOXVyd1RUY1F0YS11R3FNUTRxcFZway1Sdk5HZDkzcWdhVjlkczdULUM0eXdCYzlOb0F3V1VyMlpUSENFV21xUFVCOTNXa3BpbWFfLTlPcGNjQkE0aUl2dEFFU2hZVVh1c2Fyby01aG5iTnZqRFhFelJnZVdLLUN6X1k4SUlEOEROdG5yZ25HSWR1OEpwLU04UGJFVFdqSlBFVUxqazZQRjk3MGxmRUkzdHB2eGVCOUpZUzhITDJYOUs4b0dDR0tVbWJra3VIRDFaNmpjeXBGZG1IcTV2bTFLWlMzcVVmbDdXeVJ3MHR3S3VOLXVNZkU2WE82QklfWm95VlI2bFhyeTJadlNlYVNHZURiRWdnVXlQcjlPOXVRMDBIZw?oc=5"
    }
   ],
   "urjc": [
@@ -3481,6 +3558,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Prohens defiende el \"baluarte\" de la sanidad pública, que hace 25 años gestiona el Govern",
+    "source": "El Mundo",
+    "date": "2026-12-31T01:30:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1naXlMTkQzVGFwZlliNGxBOUdjTF9saE1NeHFWSzFmXzJjRTg5R3BqTUlYbTA1ZmJheXR4aGx5elBFLW5ZVmlBeDZrRFVCWDUtMlZ6VXJpZ2MyRkV5S0plaS1wZGY4aFphMmJKaHBTaEFSWWpsbUtTeTN5aHTSAXxBVV95cUxNbFFLbGtJVlpnXzY5R1MyaDhubEZacjVuZVdQMzNpT1NTUHdLbDdNSTRjUHFoN1dUR0JrWFpKTG5FdC1XWERtX1dINktCUmtaMnN6LTBPOWU3UHk4bkU0N1kzVFFpbzJJck1aNnZ2YUZycXpxY041aEViUFZz?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Consumo amplía la alerta sobre semillas tóxicas a más marcas de sazonadores con pimientas",
     "source": "El Mundo",
     "date": "2026-12-30T15:50:50.000Z",
@@ -3583,13 +3667,6 @@
     "source": "El Mundo",
     "date": "2026-12-27T18:09:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xa1JFdmVJUDRNS0ZBSXY5T2hXN1ZBQm1JQ3hrdjQ1ZFFvdzh0VzIzWjZtWE8wb2xvczZEWFk2SEU4UHBTTlJXenRiNTdiSVdiZVN4TnFEcjN1WV9ReFM0ZGJDTXozMklHbzMtU1VZeXlxdlhwMTl4UHRB0gF6QVVfeXFMTXNCSmRxRVJCNGJJelFKYjZHX0VPVjFvSUdXY2RZVE5YbTNtR1J1NnM2ZFZaM2M4ME04ZXRpZnd3MGNyNzZPRVZtMjZlSFp0cUlWeGRsbmtPYkQ1d3BMUWJjVkQ0QVZkUWFQSUJXRmw5N1h5Tm90dWhrU1E?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
-    "source": "El Mundo",
-    "date": "2026-12-27T11:40:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XSFVTU094eHNHckZWMjR4WEVRZUNTakRXYTY1T0gzekpIZkMyODExSGlvS09EcVVWMkJwZFNMdThVYnRSMDIyQVM5YThkVmpKRGMxUVJRNUh1TG5Mb1g4UUdkb3lXTlNkamdhS2htWTlqelFENFk2atIBeEFVX3lxTE9GMnhPdko0ZmRCLVgtYUdFcTU1X3FOZ0c3RHY1TGtzd0pYUWNSVTY0OGE4dTh6eDNVNnItQU9WWGs5TW1ZRlg5bjd1ZGtVN0N3c21hM2RDYmpuaTZWZ2F5VklpU05QY2hlSFFvX3pWcTRoNmhSeVNYOQ?oc=5"
    }
   ],
   "abc": [
@@ -3972,10 +4049,10 @@
   },
   {
    "kind": "noticia",
-   "title": "La gripe se acelera en el cierre de 2026 y dispara las hospitalizaciones pese al descenso global de infecciones",
+   "title": "La gripe acelera en el cierre de 2026 y dispara las hospitalizaciones",
    "source": "Gaceta Médica",
    "date": "2026-12-30T15:04:45.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNQR1BzTkdVQXE2RUYyZ0twSVdtRlRBOWlQVkh5LXdLOW93a0RwQjQ4TVpLTTdWXzVhN2tJVEFqellCNENHQkpkWmh5bThHaUlybFcyX0ZmRFdfTTY4ZjVxRnBJNl82ZS1MNG9aemZzN256Y05UZ2FEU2c2ZnFRQTBCcDAtekRDNnctM1dOVnprTXBOUEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHlKMy1WVzRzN1lLMVlfSU42Z3g1dUlSbEliU2IwSjVRa0syaFZ4NXAzc1JpRUVxMnlWQnhIWGxhUUVoWDlJRVBzNGZWVUZVNGQyZFh3WXRlTXA4QWpuVEdTeTBqbTBmUnZheVZoa1VJb1VaR0tQVTJTQ2ppTWZxUnFqSkRSSkZMUW9HbGxvTVJEX0li?oc=5",
    "outlet": "Gaceta Médica"
   },
   {
@@ -3988,10 +4065,18 @@
   },
   {
    "kind": "noticia",
-   "title": "Vithas Valencia supera las 250 intervenciones con una técnica de descompresión discal percutánea",
+   "title": "La estructura de la tuberculosis, bajo lupa: cómo mejorar la eficacia de los antibióticos",
    "source": "ConSalud",
-   "date": "2026-12-30T11:53:54.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRzFmRGRFMmp1ZmtpdXpKLTYtRkw0Y19HNXpYZkdCTFhjalpueEVCZXlvYTdHQ2RVWEdiNVNvOWVjOTVyQmpPbXVBTHp1MDFLYVI2YzRFSDNaVVUwZGRYMkdCQjF3UU5mak5teVp6V0VtT2tFWktDaHY3LTQwUzBQUE4yQV9qdWIyeDBzbWZLaGZnUEJmVmVCcVZrMmZoSHpQdnlQUWpubDN5c2tSbUtiQVR3d09OamNmbk9zYzRLZFpZSU04Sk9kN2ZrNFFuZGxUWFh5OWxOQW9IeE51MW1B?oc=5",
+   "date": "2026-12-30T13:30:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTEVDQ1J1Y1pPbG10SDhxN0tkN3pNNmptQWJkVUlnc2hIMlprTk1OVERjX2tzWnlueVpWMUNodXMxazNvU2RKSDdDWmpmYjFzQ1NfSjh6QkxRM1pkZEZCRHcwa3FwQi0yOFZkTEMxbGdFWWJLci1wcTJWRlFaSU5WUTZ0MGI5VmJOU2NYUUNQMFRoY0E3emNUSmNHNmJwTFNMUU1SS0JsN1pCc2stNWotdlNOemt1aTdhazNZcTdCNHlVcHIwX1hpM1dDTGhFVURfWHRpdQ?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Los retos de la digitalización sanitaria en 2027: “España necesita una Ley de Salud Digital”",
+   "source": "ConSalud",
+   "date": "2026-12-30T13:30:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTEVYT1FjQUNtVk44RXMtUzA1ZUVGNGZlNVRYYTc5dWxJSHByclJqMXV2aEpyT25WVDYzcV8xaG9fQ3M5aHg5c3BZblMwSGtnTElUcTZ3TWNXZ2c0TjhWZVcwamItLWdSclN5YWJkVmpfcjloNW4xMjdpU2M5SWl5MFo4dC1mRDNCVkJZSlNhUmVNSFdaSmtYV3VIbDZ1cGpRMXlhS0Y2Rmx3Mm80Sm8tamlPSUhFTVVSUXp4dURLWTE5ZnRBUjVhOE0zbUd2eEtFSGR6dU4zOUh1Yll3b1Rr?oc=5",
    "outlet": "ConSalud"
   },
   {
@@ -4113,14 +4198,6 @@
    "date": "2026-12-29T13:43:53.000Z",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DdC1YS1pTbEdxTE5sLWdvaGd0WVFrV1pwMERsMGFrbTJjM0lvWEtwekVDcXdPdmNLTC12ZDJFMDBpQjBCSk9OazA2dVI1SGNocmhKdUVwNHZhaVVMU2FRb0ZpRXYxNHdUclNhZ3E5ZXQyaDlaWkxyN0NhcEpxdw?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas",
-   "source": "ConSalud",
-   "date": "2026-12-29T13:03:31.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
