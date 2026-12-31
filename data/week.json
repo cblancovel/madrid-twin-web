@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:03:38.402Z",
+ "generated": "2026-12-31T06:52:18.736Z",
  "since": "2026-12-24",
  "until": "2026-12-31",
  "sedes": {
@@ -548,6 +548,13 @@
    },
    {
     "kind": "noticia",
+    "title": "La Fundación Jiménez Díaz, La Paz y el Gregorio Marañón lideran el ranking de excelencia hospitalaria nacional",
+    "source": "Madridiario",
+    "date": "2026-12-28T18:38:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWE45M0hVT091SGF6TW5SOEROWG16clY2MkFyYmZuMVhoX1hQaG9GQlNJenlDZlBVa2o1NlMtY20xdHUza28wMVFnQlFmc00wVkxCR3FPVTV4UUE4YUNPdDVjWUNyUkVlZ0k2UXRLM2lfWTNqUFM2eEJhTkJYV19qU25Mc2VmYlBHejkzVTdPT0E3ODNpUDBfWjNEWmtiN19CeWxkREdTYTU4UUNlakk0OEdBVy1MS2tVampsWA?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "La Fundación Jiménez Díaz vuelve a ser el mejor hospital de España por undécimo año consecutivo",
     "source": "Telecinco",
     "date": "2026-12-28T11:08:47.000Z",
@@ -601,13 +608,6 @@
     "source": "Infosalus",
     "date": "2026-12-28T08:14:51.000Z",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa3RvWHB1cTdJd2pPOW5qX19CUWxqU2w4V1ZTUXZqRy14UnEwVUFYcmJrQ0hfZVM2dVo2am9mTl9JM09VV253RXZJOGlqYUJxd2ZvUEd3TW1mdU9xd0dVcDVZcFlNdWpubnFBLWdNeWhHQlVUN2NGZnd2czJZU2dzQmk2VXV3ekVzWkg1aGJ4UTZJVWlUNUQtOGtFdDIydnlRb2dMd25RN2VoUXlES0tMaW1XUkJxTkdtdExjbTNUX01CVXZ6dUFTR1VaU2EwRC1nTjVweEtoZ18xQV9aWFBEYjZXZVF1VmhsWGFRYVZMTQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La Fundación Jiménez Díaz encadena 11 años consecutivos como mejor hospital de España",
-    "source": "El Confidencial",
-    "date": "2026-12-28T04:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcVR4WkktbzdzQlVhdGNwN1dDNDZxX29jN0syVkdUUXVfOXRnREYyYzRJUGh4WHNFTG5fNFRRanNXdXUtT1pFd2ZZdHJvSGc3WThvZkRzNkdxb05ROFBIYXo0dThnb1JhTmhtX2FxeEdBam5MUDBPRjh3djhjWFBqbEdWbzd6Vkpvd25rT0t6NTdIaVR1ZlU2TTJ2WDdEZk0zd1otSTBMSkV2ZHJLc0V4NmFpNVo0dHRtUkE?oc=5"
    }
   ],
   "phierro": [
@@ -783,6 +783,13 @@
    }
   ],
   "getafe": [
+   {
+    "kind": "noticia",
+    "title": "La Cámara de Cuentas afea a Madrid el abuso de contratos menores para abortar",
+    "source": "The Objective",
+    "date": "2026-12-31T04:25:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUQ1RGRKbmxWRE5aTjEwNFIzS29ZNEJlNm0yMndveHJCVzhaR3hvWmhBMWpDQUxrQXNRanBxTWktUUttaVkzN0w5SGpITXB4ckZEVVJsT0JHTXhCNTg5Y01CYnhEc1JLQ3I4RV9Jd2FWWW9pVldORWVxaUs3WmROQ0Q2X0QtRUV5ZmlpWElWSURUMnQtaU5HQ1U4ZE53ZlRyblE2bk5BdHJVamp3cjJ6WNIBtgFBVV95cUxOdzJsUVNPUG5KeElQQXdSMk1aa0o5Tklpd2ctNXc3X2pQTEZteEE3cFhrdlNGV2hBNEE5TlBzWFZRUm03Q08zZmQxRC1VbnJXeTBMaGV1bXdjcFNfX0FPU09Fejlua3VmQjFMSVFsRFptNFBBbUdUUVJVR3BfaW5pblZmTWpyanhVSnJteXJuZzZ3SWN1RzBxZHpVTWVYMFQ1YTFTQm1tZE5nZzVIS1Q1ZVhSMzlOUQ?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "Una explosión en una vivienda de Madrid deja nueve heridos, entre ellos cuatro policías y dos niños",
@@ -4094,6 +4101,14 @@
    "outlet": "iSanidad"
   },
   {
+   "kind": "innovacion",
+   "title": "Ecógrafos con IA integrada, el punto de inflexión en el circuito asistencial de la insuficiencia cardíaca",
+   "source": "iSanidad",
+   "date": "2026-12-30T17:14:10.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVJfaE1VOTZ1ZV9rMmw5SDgxTUJtZldfVG9TVEl6SWRBU18yUkV0RWpfRDdFN21fTTRYdzFsY2dBbkFaN1llOXRhLUF5LXRRNkRPVk9SZkUzWXNYdHB6T05vZFZwanZDeDBsS2ZSVWZrS0pzaTFBNWpFNGtHYjliWnVqTE1CamFGVU1KS3V4MnJKSmJIYUpOOGxHbmxtS3NjaENwU09fanlZaF93NVNpekJfNG5wRnBySjFCUWRJbDYyOWlBUHZPVFJEellwUQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "noticia",
    "title": "España afronta una mayor contaminación patógena de alimentos a raíz de dos bacterias",
    "source": "Redacción Médica",
@@ -4212,14 +4227,6 @@
    "date": "2026-12-29T21:30:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNkdWVWt3SlNWLVFob0FCTTYwZmJITEszdnhfY1JNRFZ5ZWdOOV9nU1pyeWFlY1RocWVKSmM0VFJIcHJMZW4wUXhXcVYyLThXMUktWDZSLTUzUnRmQ2JHOG9NWTZ2Y0FlZ0plZ21MYnp6V3hPRHV3YmYzZlcyUjltTWV0V1BLU2hfREdSdThJYmtQZ3BMMXdRY0o2S1BrcXhBT19JWmdWVVBOZEl5QXZVVktfM25BZjg4Nk8tYzVoNTU4bXktVkVWdV9od29KTmpIYkIxUUphWkNrbk5v?oc=5",
    "outlet": "ConSalud"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Dos investigadoras de la Universidad Europea lideran la producción científica mundial en inteligencia artificial aplicada a la odontología",
-   "source": "iSanidad",
-   "date": "2026-12-29T19:26:41.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcGwxXzlGUzZaWWcxMmxLd29EQ01kd0ZMcW9LaTRMVC1RLTIxb1J0RFltZXB5ZjhBQVRlUUtmWl9ucU9GY0V6eTNNbEd6VWZFQW9BYzR6cWtVd25jQjdUdFF3MzRPM0U3a1Y1M1pwLUpmTml4clpSd1JhTTlPXzJvZVp4ZHd5UGJiQVZtYVRhM3NoN280ZjQ3aU5WbXdxYW5kMUJmeEwxQXlSekM0MnM0SDVwVVZvWDQwMEY5WHZqYlp6amJHZ2NGSDVNbWhZQWpmTlZsb0g1VEN3Sko0UmV6ZXI4UHZjaVJmUlF4dGVBN0FfWDYwY3NkS3VoYw?oc=5",
-   "outlet": "iSanidad"
   },
   {
    "kind": "noticia",
