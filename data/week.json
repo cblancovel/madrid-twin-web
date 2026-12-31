@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:27:47.128Z",
+ "generated": "2026-12-31T14:12:30.914Z",
  "since": "2026-12-24",
  "until": "2026-12-31",
  "sedes": {
@@ -118,6 +118,13 @@
    }
   ],
   "doce": [
+   {
+    "kind": "noticia",
+    "title": "\"Después de Nochevieja, los hospitales se van a desbordar\": sanitarios alertan de otro invierno con Urgencias al límite",
+    "source": "Diario Público",
+    "date": "2026-12-30T19:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQnNzVlBUa2R4OXRsNDJNNEh3TVhLU1g2N29SUy1LdkY4UnkzbFFrdGFXZmNGYV9GMGxCYl9Fb1dUMVdlQnVCUFVnZndDbm1HajB0NGZkcVJQcWFha05sdWkxcXhaTGo0NkNjZFBSaHJKaWhTYkZMZmsxd2hhUFd4TUNEdVlNMlR0ektWdmZ2MURpNVlJT1U3RlZWeTljSnBKWFMxbEJBN2JveDhENGJ6V3M2SGxrSS1HaVVCcWFqWEtFWF85RHBuWNIBzgFBVV95cUxOREN3cGl5ZjRjTnlaUC0zZDVUVG8zSGh2TEZtWE9JbE5ZRDhsUEZGTHhsV3dlVjc3cnRIbEFJOVVJaXJzM25RcTh4cG41Z05KSVgwTzlVZXQ5VTkzUTQzVTBjR1pKV2VBM2YtajhQcWJOU1FfR1l1eTV2eURrMEg1eFpPcHBPU2tacFBaLTFUaFJPV1h5Q0loSktmMTlTZmx1WTc5MmZRU3FCRjdCT1F2NDNsSW16WWktQ01KZ0l0MTlQQmd4elJCMnkxWExBZw?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "El Hospital 12 de Octubre entra en el Top Ten de los mejores hospitales de España",
@@ -2140,6 +2147,13 @@
   "abbott": [],
   "isciii": [
    {
+    "kind": "noticia",
+    "title": "El ISCIII destaca proyectos en cáncer de mama o deterioro cognitivo como avances en un 2026 en el que celebró 40 años",
+    "source": "Infosalus",
+    "date": "2026-12-31T13:39:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeGt6MEIyWjNqT3EyaS1WQ1Q2STVfbkZvNlpnS3BNUHRpSmVWNHplNF9HeVpVU1I2UXdTbDNrR01kcE1hWUtPYkp5UEFlVFFCcGN5cFZ4WXVJdENQYU9Hd1F2S2pxeWJhNjFyVmoxczd1YktTUGlHWENpWGJ3bFpGS0VVNFc4R2tWY2d0SEdURW1pT0UzUWV0RFVNeEYtRVFOQnV1aThScFhBV3oyWmo3RklKZDlGZ3dtMU93V250YVhoTE1yMFluNHZPMWVwUEVxcGx1MHEwQXBSSG5mY09JVnpxekJHNTJXbVl6OXJjT0I?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Madrid blinda la investigación en enfermería hasta 2029",
     "source": "boletinbien.com",
@@ -2243,13 +2257,6 @@
     "source": "Economía de Mallorca",
     "date": "2026-12-28T16:02:24.000Z",
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1piWXpobWRPYzlIUXhGRzRsU3d1eXEycWNVZHQ0R05fUWlCT05nYlFKc2xFbFdmdDg5bElYbEJlaXkyOENqNkVCeHR5eTlpS3pfdjhfalJCSEpHX3k5Ny1kbFg4c09xYkZXcnY3X01udzRjNUl1NFpQTWJ2TTh1NlFwSHVfc0FSWS1kUXc0RUN3d1JNZ0xCY0dYZXk2eXdRYjZDamdzbnRIZ0lvcU9yLVRsdnk3OFFZU3ZsZldLNk5ZbGVxNVlMTF9Ldm9Ub00zUlE5eURRN2dZdDRLZlVVS2VyZGhreXZINzgzSk9DaXpNSnItUUFKbmlB?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "El IdSBa recibe una subvención de más de tres millones de euros para impulsar la investigación biomédica y sanitaria",
-    "source": "Forbes España",
-    "date": "2026-12-28T13:54:43.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWEFZaDlVWVZ3dWdQZUhGVTJjLTcxYTJFZnhBckZNTEdZUE9oVWdEZW9jbVRYOVFqUFE3Skc3TWtEV2pDQjZCYk5vSjhIV2ppNzNsVEtuS2lxVnRzVk9vRmE0dmctM09OT0xZWjk4YS1LMnhsNURMZHVFd01oRi03QThvTXJSRTV6OFZIYjlrQjdiMFRwZHVOcnBpbGlHSWFBanRSckswNkdPUlhpbFFxbWJkeU81QTZrcGdiY2VENHFidGR3VDNqMU1ISjNjNmNMXzhKUWpZMHQ0TEZmY25sWlRSa2tNLVJjS0YzQ3RRTFROeEpKYVBOMjNIWmpnVDUxNXc?oc=5"
    }
   ],
   "cnio": [
@@ -4328,6 +4335,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "VEC Archives",
+   "source": "Gaceta Médica",
+   "date": "2026-12-31T14:04:47.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81Rl9TbDlIMnBndU1NMmNDY0NhSkttR01WMDQtWnkzX2U3a3l1RDdqRnZ6cFZnZmdicWh1eVRYZzlIbE1KT3JXSg?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "\"Estamos renovando junto a Primaria el documento de consenso para abordar la enfermedad renal crónica\"",
    "source": "Redacción Médica",
    "date": "2026-12-31T11:06:10.000Z",
@@ -4357,14 +4372,6 @@
    "date": "2026-12-30T18:14:17.000Z",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSVB5UjNraUw2dVhSSTNZMEVmZHp6c2xXS2dHTGRabmpQNm00M1ZlQXhEWnh4eWFyOFhvalFNTlVrenhaanp2aWRFSk9PWTUtWHV4aGItRk1IWk9wZzNtbEFuMURnWWRfbmxydQ?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "El SAS convoca el proceso excepcional de encuadre del nuevo modelo de Carrera Profesional",
-   "source": "Gaceta Médica",
-   "date": "2026-12-30T17:39:40.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3U0QVJsRWJ2ZVIwZG1IQWhIQmF5TEx0Q1lZQmVpOHFGcEhUTUJIdDNkT1Y3c2JqVVF3enYyaTJjOWVfM0kwcGxhekVtZVd1Tm9OY2xZM19mLV94MF9hQlVsWFVlX3FuLVBYbEJMaGZFRmZSWE5CUm5GaG9hMjBDT1RNTzJvaEpIaXhBTC1MeGE2S0VDV2Q1NXV5V3BUZ3g4Z3pMRk5DODN3M00?oc=5",
-   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
