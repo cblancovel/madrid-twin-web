@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:57:42.876Z",
+ "generated": "2027-01-01T13:46:33.984Z",
  "since": "2026-12-25",
  "until": "2027-01-01",
  "sedes": {
@@ -1092,6 +1092,13 @@
   "ileonor": [
    {
     "kind": "noticia",
+    "title": "Vera, la primera bebé madrileña de 2027: llega al mundo al ritmo de las campanadas",
+    "source": "El Periódico de España",
+    "date": "2027-01-01T09:33:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV19JN2x0XzRFM2tROWJCV1BHbDduQWFvMGU1b0ItUjYzSTBwVFdCMFFZV0lrakdPVjhpejRCd044aWZ5NkN3M0lDUE42TWl1M2JzOUFOcjVpS2ZIRW5HX3g0dDBoOWRvZ3hzTzJ2LXNCSnhfZ3hxR3JELVMyUlpUZ3JiYzhzbXQ2VUp3ZmFqNNIBjwFBVV95cUxOU3l0MU5EcHZKMWhFdnB4U2E4YVNlVzIwNjh5OEp1RE9aYVBqVlpTWnFDbzdQUklFUDI0MFJ0TkhGa0d0Wklsd2xoSmtrbGJORHZZTktGZUM3d1JyenBpTVpaWFQwYlJhZWM2N0hHanBzSzJyckFtTGZOMDRtUEViTWFXcEc0WUJLOE5WYV90UQ?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Vera, la primera madrileña de 2027: llega al mundo al ritmo de las campanadas",
     "source": "El Periódico de España",
     "date": "2027-01-01T09:33:11.000Z",
@@ -1711,6 +1718,13 @@
    }
   ],
   "gsk": [
+   {
+    "kind": "publicacion",
+    "title": "Chemical-Genetic Screening Identifies Cyclopiazonic Acid-Sensitive Calcium Stores as a Potential Antimalarial Target in Plasmodium falciparum",
+    "source": "ACS Omega",
+    "date": "2027-01-01",
+    "url": "https://europepmc.org/article/PMC/PMC13931184"
+   },
    {
     "kind": "noticia",
     "title": "El futuro del cáncer se construye juntos",
@@ -4097,14 +4111,14 @@
   "rtve": [
    {
     "kind": "noticia",
-    "title": "Aitana, Vera y Aarón, los bebés nacidos al filo de las campanadas de 2027 en España",
+    "title": "Aitana, Vera y Aarón: los primeros bebés de 2027 nacidos al filo de las campanadas",
     "source": "RTVE.es",
     "date": "2027-01-01T11:39:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUY1RHRpNTdJUS1WWVIwejgzQVlueGRfYlQ5WjVBUUx3VG9ZYWduU2lUZlVTRGFmREhzR1g0enpzSGdnZEpoRlZmbkRMUWdiaEJLVFdWSXFMa2RTWWpCa0hQZkprejM0N3NiNlVaWGJjU3dqX3dqa0prNEI3U1FvR1FjWkhldw?oc=5"
    },
    {
     "kind": "noticia",
-    "title": "Aitana, Vera y Aarón: los primeros bebés de 2027 nacidos al filo de las campanadas",
+    "title": "Aitana, Vera y Aarón, los bebés nacidos al filo de las campanadas de 2027 en España",
     "source": "RTVE.es",
     "date": "2027-01-01T11:39:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUY1RHRpNTdJUS1WWVIwejgzQVlueGRfYlQ5WjVBUUx3VG9ZYWduU2lUZlVTRGFmREhzR1g0enpzSGdnZEpoRlZmbkRMUWdiaEJLVFdWSXFMa2RTWWpCa0hQZkprejM0N3NiNlVaWGJjU3dqX3dqa0prNEI3U1FvR1FjWkhldw?oc=5"
@@ -4429,6 +4443,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Los estudiantes de Psicología abogan por un grado de cinco años: “El máster se ha convertido en una barrera económica injusta”",
+   "source": "ConSalud",
+   "date": "2026-12-31T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa0VZVGZuWFdDN0VreU9Tc1JCS0t5aDN1a2RzYlNrZlV0dDQ3MjRqSzNuY01FdmxyVVExRm9ZbktsRWcwaXBfN0J0RGdNNnh5UjF4elFuT3dUTDF5bUNLS09vb290SUVNNUFrSUoyTHIwMEd5SGhYbld3OC1BQ0lhVWtQSllwb1pDcnJnWHdmbms2b1RmdHVfSG9lbkFraXFKSHRiYnFTek55ZG85OFdJdVZHalh3MjFHWGJET3I3TU02QkdtSnpaMDVBMnZtWnlVcGM4cmhhMTB2d0Q5dDlUVWZvbWZtRzA2d2pOaUNDX0NVQTN4eVZiN1cwRzhwNEE0dHVIQzR2TzA?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Muface experimenta un aumento de la demanda de sus servicios de urgencias en pleno debate por la inclusión en el 112",
    "source": "Redacción Médica",
    "date": "2026-12-31T04:05:00.000Z",
@@ -4524,19 +4546,27 @@
    "outlet": "Gaceta Médica"
   },
   {
-   "kind": "noticia",
-   "title": "España afronta una mayor contaminación patógena de alimentos a raíz de dos bacterias",
-   "source": "Redacción Médica",
-   "date": "2026-12-30T16:22:37.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVE5sRmZ4QnQzNUtjX05KcG9HOUswem5vVzVITWlnRDBnT1F3cmpuLW5zTmJYTGlTeDhFSU9ZX2NaNmRHU3FaSjBzLW1NY2tmR2VhMElZemt6X1dXMDNDRkFDZWpVczJIUjRrdnZCRFZzMWJQelhVY3dLZHR5TDZjZWh1UHNqSE0taTdocUl3OWFGcWhfaUJxZWNDaTdtaWdud2VlUHBZeG90dTlsYW1kQmIxckkzaDJIekNiYmZBTTRFdk02X0NxbGpXTjdNS1QtWWxhWVRVUG5kWlFC0gHiAUFVX3lxTFBja01ab3hsNktkRzMwUmxCSFUzc1oxUFE5LVlURmttdFZoVmRHS1RPR0gyWjNEbEY1RzR5TlFHdDRLcXNzOUdRV1U2RFJNVW5uSG85VTI1blZqeFJ0U1VNZGU1ZnN4VVZJZThSU05lLTNaOWF5Z0RtdzZ5ODV6UVFMbkxYdG1fTVlCN3VvbDlac1VFTDZyekp5MVRZMnoyNlpBMGtqNVJEQnJnRjJsN0M5X3d0LU1KSTNKSEJ6eGhkYmNTR1J6VEl5TFlEd1JLN0JmZEs2dVpwQmJHc3ZiSWxPWFE?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
    "kind": "innovacion",
    "title": "Proyecto pionero en la Comunidad Valenciana para asegurar el rescate y protección de animales en emergencias",
    "source": "Redacción Médica",
    "date": "2026-12-30T15:51:29.000Z",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUW5EWTB1Z0d6ekRrSHlWNk1UUFlXd1NhZXZyclVoZnExOTNzNEQyeVB1QXE0YkJKaWNFTmRUaWM5aEFESXVXb0FEYUJMQl9tcEtjdDgxRllVanVOOGgzRnRZNGx6SHMzRjJzaEdsUlZWT0F1MlpBek1OczB2NTVZS1RvWW1RVGlYRkR4b3FwcU56VUVsVXJ3dGlxdHJySUVvVnl1TnpHVi1NLUVSNlhsdVJxSm00a2NVaU1ULXRabjB1YjNVblRlcEpsLWdkMVJZekdPRlVBVnZ5NHFvWno2VWNPY2g5bk1PQi1Fc0JpTTI5RzA1Vjc0QU9IM3BTM3ly0gGGAkFVX3lxTE5ZX2dsTXJ2WGFQX0NzYkVjM0VxLW9oWE9oZTJKQVVXb1pQUURzQWRWUnZFVlN0RUcxYnBFWWtscUZ3R2hyZHdaYlZUQk9DVWpmYnpsRzZDb1NnbmY2WjYwOGZHSlJheVFEYVFlRDNMZ2Rzd0VWRldZTHVoODlWNVRtSGQzb1NyZm5xYlZzWlQ2UE5ybHRWLUJVM3lZS1E3dGlyVi0yRjlSOVpVM0lfRDZQWHRFUDZEaUdQekZWaWR6RVRJVjZFQ1AxaXlKTmJLUXkxYnBvWFN3c2lRaERHTDl4RzRIUlRySlQ3Y3o2R2ZQelZlTUMtU1pqRU4xZXQ3NmgzQTRDc3c?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Canarias celebrará entre enero y marzo los exámenes para estabilizar más de 12.400 plazas sanitarias",
+   "source": "ConSalud",
+   "date": "2026-12-30T15:46:37.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb0VSWUdpYTdXSm9yZThFSTNwRDZRY1pvYi13LTF4bWdBT2JOWTJLQUFaY0I5dU8tcjE5TFk0YUNJTVdLTl9ZZk1QYm1yeWhqMHUzNUdNenp4Q1RpRTYxaTVXY3RJS2tlWGpuUFEzSWJKV09XeWpXUWZLWEh0STFSb1MwTDBjWjl5bTRrZXlmYkdpSlpQUnZRdnBoNHdTZWVFZ0Q3SS1kTkVEcUpGQnNfOUpzajhtNUJ6VXFVbGRPbExtSGRIRzlVNGVjSnZ4WDhTZGQw?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Del laboratorio al paciente: nueve inventos buscan su sitio en la sanidad catalana",
+   "source": "Redacción Médica",
+   "date": "2026-12-30T15:07:23.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2hEVlRFQkxDaFVpSmtyaGZjZ2FacmtBYU4tckhGaS1NUTN1VUpCSWZpQ1lpVFdHcmNKQ3p6R0lSeklNazRQcW1BbWJtVGI1Qmh6OC0yYjBzR3h6SWh4REg5Q0o4Z0wxN01sbWNKSE9IQVU3bHFFVThGcUFYTXFuOXdkT0dtS0YtaUlFY2NIOWR5cXplbFJTdk8zZEVtWWlhNGlyS2dFZmVkNzVpMGZXVUVWSHRROHFTb0dQRkZ4NG5MNXJWelY2Uy1IV0k5RmVnQ0J4Q3NONlZqSHhTV1NLN3BYUEFKWTBnMUlQVGxR0gHzAUFVX3lxTE03c2dsdDFIT1lvZFU2NTVUOUNoSExBNWl0aTBXMDZUWDlvQm5RSHIwMkxwbm96VEF3bWZDZEdkS0JqdWtGc3FwR1A3Q3RTQ1kxRkQyODQ3Zkg0RUFtcUU3ek1CQnV0b21fZnA0eHlBWldLTndSaWhrRktGMTR1N1dsa0tTb3EzQjROZlhYLWFidENaV29ZakpYcjdFNXlINlctWkJJZlFiN0o3TnNuN2t4RHFBT2M5NWxRYV9vOWp1bFp4WjB0SlpVQ3FrSEwxRWlJUXhNMVotSU1jV3lZb2VPTk5MbXJJZk9NZHlGMkJxRkVDYw?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -4562,30 +4592,6 @@
    "date": "2026-12-30T14:48:45.000Z",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTXFVbUZtT0NwU0llY2NPc3d5dGhtT2tsdjZTYjZoZDNTc1RFZ3ZFS3Z4ZWtiNk1XeWVTZkx3ejNFdl9kUlBjQ3BFV3pjU3AwRnM5VDlYUXFVakFHdy1HV0dYdWw2dHdfT2FqRXFXVzVfMzJ2OVp4aFA0SlBOSVZaNVpubjF2T2l1OTZmZWdiRHEwSUFfUEN4SnpLSFpjU0xSSS1VZzNHcjYwQlFDdEs0Ny11dU4?oc=5",
    "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La estructura de la tuberculosis, bajo lupa: cómo mejorar la eficacia de los antibióticos",
-   "source": "ConSalud",
-   "date": "2026-12-30T13:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTEVDQ1J1Y1pPbG10SDhxN0tkN3pNNmptQWJkVUlnc2hIMlprTk1OVERjX2tzWnlueVpWMUNodXMxazNvU2RKSDdDWmpmYjFzQ1NfSjh6QkxRM1pkZEZCRHcwa3FwQi0yOFZkTEMxbGdFWWJLci1wcTJWRlFaSU5WUTZ0MGI5VmJOU2NYUUNQMFRoY0E3emNUSmNHNmJwTFNMUU1SS0JsN1pCc2stNWotdlNOemt1aTdhazNZcTdCNHlVcHIwX1hpM1dDTGhFVURfWHRpdQ?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Los retos de la digitalización sanitaria en 2027: “España necesita una Ley de Salud Digital”",
-   "source": "ConSalud",
-   "date": "2026-12-30T13:30:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTEVYT1FjQUNtVk44RXMtUzA1ZUVGNGZlNVRYYTc5dWxJSHByclJqMXV2aEpyT25WVDYzcV8xaG9fQ3M5aHg5c3BZblMwSGtnTElUcTZ3TWNXZ2c0TjhWZVcwamItLWdSclN5YWJkVmpfcjloNW4xMjdpU2M5SWl5MFo4dC1mRDNCVkJZSlNhUmVNSFdaSmtYV3VIbDZ1cGpRMXlhS0Y2Rmx3Mm80Sm8tamlPSUhFTVVSUXp4dURLWTE5ZnRBUjVhOE0zbUd2eEtFSGR6dU4zOUh1Yll3b1Rr?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sanidad busca consolidar al personal administrativo en Primaria para reducir la carga burocrática de las consultas",
-   "source": "Gaceta Médica",
-   "date": "2026-12-30T13:13:36.000Z",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDNldktsRnJtM2E3WVR0aVFldzlpOFpWTXhfVzc3TUF1STZ1YjdfSURYZnc5bTJhRnJNMUF6V214b0Fjcl9Yd1JnQmh3akdFalZTV0k0Y25JVGVEWnQ4WEJoS25qWVYzeEZvTmw2NW5BVzNOcHJJRVJFcEFRalRNN3RCUkthWGd0V3ZUb1RtMFJaLVBQZUN5WXNSTGxHWW9RUTg1VzlUOA?oc=5",
-   "outlet": "Gaceta Médica"
   }
  ]
 }
