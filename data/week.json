@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:09:06.420Z",
+ "generated": "2027-01-01T12:57:42.876Z",
  "since": "2026-12-25",
  "until": "2027-01-01",
  "sedes": {
@@ -655,6 +655,13 @@
   "phierro": [
    {
     "kind": "noticia",
+    "title": "Vera, el primer bebé en nacer durante 2027 en Madrid a las 00.00 horas en el hospital Puerta de Hierro de Majadahonda",
+    "source": "20 Minutos",
+    "date": "2027-01-01T11:19:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3VSMnQ4SFNhemxhc2J4d1ZHZEp0eXdXNS1kN0g1X1BhV251LVlSVmFlem5NNnNkSFNhejdXRDFZQU5TUVFXN0lmbG1hQzlBN2ZKMGZRQlVsYUhmUmV4WnVIMzd5WHhaS3dGUFVQVVpjaTJfM1c1bDlMdmVBdkQ1Y25nSmxWTTlxb2lkeDNZUHdybjVDMWQtRDhHVk9kS3dsd2w5dnVhMHlLN1FPWGMzbFhNM2RpTHE5eWJKNHlqbzJHa2xVZ2c?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Vera, el primer bebé nacido en un hospital público de Madrid en 2027",
     "source": "El Debate",
     "date": "2027-01-01T09:15:53.000Z",
@@ -757,13 +764,6 @@
     "source": "MiraCorredor",
     "date": "2026-12-25T10:50:10.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm1ub0phUk5PbEN4c1k1TF9mUGctTFVSNGxabnNpWm9MNURmWUlkMDhSUTVjWExsV2NpZHpzMG5XXzA4NkRIMGJBR1AyOXNTNjJUNE1ENzV2WVJzVktnUXVZZHhEb25zN0ZuZHY3ajludGYyUmliQ2hZcFQwWEJmYVBrRXQxa3BTOVVfV0JKQ1FRUTZJTkkzOHBWNzdQdlBrVTJZYXdQX3dqMHVDS1JhNFV2S3VVekM1dVZkelgwWmlYcUo4Z2pUT0VScw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Un herido grave tras un choque frontal en la N-6 en la subida al puerto de los Leones de Madrid",
-    "source": "La Razón",
-    "date": "2026-12-25T10:30:11.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTEtNXgxc0U0aEZCUlM2ZFk4V19XUUg4YzdWWWhycG9BVWVram8tWG41WDZVc3NCWmxVeGQ3dWUzNmVKN1JEM0llaVZYbUdhTWNITEttbXhOMTQ1QThzZm83WDI4dUJucm5Rck5sci1ZQ0x2bk1jX0pXZXlNcnZzdU9XQkE4eVNWbmswMzVhaHFhbFZwUm5PdnNfM0hzMmlEdTFjT2c5NmNJT1pVVEVoM05GRdIBxwFBVV95cUxPQkUtRGtKNTJpVlRKd2pNd2dQQklENjZ2dDJhXzhObGZoWmhyd2hscXRaNXlkdnZCdFhhWWFkM0ctNjRCTTdNMTJvWHc2ME05OURRTkk0dGE5ZmVNWmE4YmRLT2lHMWJuazdsWjNDM0thTlZRdWxMTmQ1NTZoUDlWek0tbW0yelFUVlA0Mkh4aGlqUlFjelhSY2FCOEVvWllKU2FwZEVFRE9lQzRCYVdjODJKcExETkVMaEFMcENIVENaa3ZkRGVr?oc=5"
    }
   ],
   "princesa": [
@@ -2795,10 +2795,10 @@
    },
    {
     "kind": "innovacion",
-    "title": "Ciencia, Innovación y Universidades habilita el portal para solicitar las becas Medrano y facilitar la movilidad entre universidades con 900 euros al mes por estudiante",
+    "title": "Ciencia y Universidades destina 39,4 millones a atraer a España a 38 investigadores de excelencia internacional",
     "source": "La Moncloa. Gobierno de España",
-    "date": "2026-11-18T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPallUNkR2RUdXcGExMDU3WmdPU0hzTFRjT1pVT3hXUXhzTkZMRGpQT09ueWwxZ1JXaGxuN3dKWW5pa0hJdGxxS05UZE02VVh0NVZkY044VEZpOG5qQjQyeE9udnEyZ3NTWXA4Vkl2X1NkUHM2LXFvRzR0bXl6YUdyYWtyemh4MWx0TkJ3ZUJSQy1neDk0aFhvUmR6VkEtRERWbWh6Y2RQVTJXbm1BOE9hYTc1ekYxY3pibGRjOFdoOGc0dVo4ZFZ0RENtVTVsOVhEVWxQTg?oc=5"
+    "date": "2026-12-02T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSC01Tjg1NHloODBSakgxSkkxUGJOWXZnR2JNeHh5Z1ZIUGk1UnEtY045RFBKYkV4VXlobFdsN3U1ejVpYkprdmk2X1pONHpvbUZmenpnYkc2VjFkQ3Z5Rk1ha3BaTmJSTG5FZFhvYXp2NWxqcDIxT3pGS0pIVzhBRkxVOHZtRzh1RUpYaVNISUVlREc0MU1ueml6TEgzZnAxbFVsSDV5bEpGWS1jUE0xUmw0Z0djUVBHZ0JNMW9TaE5YN0tEMVY3bUE0c200YnhzWlF4Z2JKUW11UV9oTzNXUTI1M3c?oc=5"
    }
   ],
   "consejeria": [
@@ -2932,6 +2932,13 @@
    },
    {
     "kind": "innovacion",
+    "title": "La Aemps recoge nuevas vacunas para vacuno, porcino y aves en su boletín trimestral",
+    "source": "Eurocarne",
+    "date": "2026-12-30T23:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQWhySXRWUnlORWE1czN1YmVUM2NBSVQ5OEExZzJXaUhidElCRTN6d3JJampjOGNrMFlqbHJoS3pwMnByVGJqcDVPbW02MC1jUXFhYV9iM21RZW80a3hQeThJajMyQl9pM2EzY0x3TV95dnNTVVp0ZnNMaXN1LU5kYm1wWk04aldNekZMVzFrQWNVcXQwUjY5MHN4WDJKV25yemMyODhJQ0FockVpbjRqVmhrVVgwRGViakpqdEJjV09sZXEzcU1uZE1TOHpxWC16RDJ3?oc=5"
+   },
+   {
+    "kind": "innovacion",
     "title": "Los medicamentos examinados por la AEMPS en los IPT de 2026",
     "source": "El Globalfarma",
     "date": "2026-12-30T12:39:03.000Z",
@@ -3020,13 +3027,6 @@
     "source": "Infosalus",
     "date": "2026-12-28T14:07:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHptQ09LZktQcEhzZTdpQjJaUUYwaWltbUJrMVg1T2gwaTZJSTZkbzRqdHlfbEFvRndZOE5lZXB6ZnVhX2NKeUVURVh5YVlJV2ZJU1FiNlNjNkl4S18zdko5S1N5SjhBU3RrbzdsWE4yTFc5ZUstQlFONVdRS0JueDlXT1VPNVU2UGxDX05LRGlTNWh4VjNzLXNJNGY0U09nZVZzU002OTdJTVZ1cjh1bWdpNGFfbG1YdTl5ZENITEY2YldrQkFUS210UEtfa3p4QUdEUC02eEUzQQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La AEMPS ordena retirar 'Viltalfer' por contener tadalafilo y sildenafilo sin declarar en el etiquetado",
-    "source": "Ultima Hora",
-    "date": "2026-12-28T12:20:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV2ZDNEJDcE5xOTBfazhUcVFNNnBVa3dSOVh4bGctU3Y2X3VWQVRmMzVSWXhFeE11TW15bzcyM0VqY1lrcm1ITGVvY2RndmprbHFibExjUk5rSWFhUFJpVWY0dUtXcW9oMklZYnp4SlVtUmJKeU1nV2VnTUUydHpXODdLV0FvNlpkRXZHT2Zlc1ZxdWFsVE9UR3lwZk1GdllIRHQwRDFMdDF1RXdkQzJyVGxnXzhWN3A0ejVXNGQ3eGhKbGRRYkNLOFNMQkJwTWt6TFNUOVN3TGE0M2pTekdfZk11MHdoTTJmY0HSAeoBQVVfeXFMT3ljWms1bU9lT1U3LW9UeEtfYWVUV1lSVy16S0YtYnJ3RXhRWk41cllmTWtNMWJZX0dDbExNVlFlTnJ3UGtUajFiTnBBWDBDLW85SDExaFhnZ2pzcmtJZ0F1RlR6dW1rczJxVF9SajZPUEI1dzJGdVdBemJMeGNCY251ZTlGSW45MmVMNVhwWlZhdUMyTDVkOU83WHBTV05jTFJNUzNVM2YzeGFTUVFXTWQtdGp0MnM0T1ViOGljZS16d2JvZm5OMHNoeDV1Q0VoT1VIQjhZLTh6NzBDVS1sSFA2WmllTzZvekZ3?oc=5"
    }
   ],
   "farmaindustria": [
@@ -4097,6 +4097,13 @@
   "rtve": [
    {
     "kind": "noticia",
+    "title": "Aitana, Vera y Aarón, los bebés nacidos al filo de las campanadas de 2027 en España",
+    "source": "RTVE.es",
+    "date": "2027-01-01T11:39:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUY1RHRpNTdJUS1WWVIwejgzQVlueGRfYlQ5WjVBUUx3VG9ZYWduU2lUZlVTRGFmREhzR1g0enpzSGdnZEpoRlZmbkRMUWdiaEJLVFdWSXFMa2RTWWpCa0hQZkprejM0N3NiNlVaWGJjU3dqX3dqa0prNEI3U1FvR1FjWkhldw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Aitana, Vera y Aarón: los primeros bebés de 2027 nacidos al filo de las campanadas",
     "source": "RTVE.es",
     "date": "2027-01-01T11:39:46.000Z",
@@ -4199,13 +4206,6 @@
     "source": "RTVE.es",
     "date": "2026-12-27T01:56:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOand5VGI3a2dYUWNNOU9tRUJENi03dHZ1NE5QVXZRZWllaTd0NHRfcjhXWFR4VzhXZUwzNjJieDdza2FZY3UwNTFnYnV0WlcxekFuVzhmejJzVWJuZ1VKZ3F2WTBjMTRDNUY0MmZjTHE1MS0yUTVnbzlCMXY3cUtackoyQmdHeFF0Y0djZVFLNG02d1JWLWZNMXVSQVR1cW5qajdSZFhGeDVIWVUtNzBoT1JJWQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "¿Por qué el daño a la biodiversidad afecta a nuestra salud?",
-    "source": "RTVE.es",
-    "date": "2026-12-26T03:30:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEhZZkZtNzVuOTgyUGpVdUVYSHlFck1YZFg3LTV0bEh4MVhyNFdaZHd6NHBKRW9zM1RtNTFyV3ZfM0Vwbl9jVFludnM3cmluTE41bV8xMHRCSUhMeVhwRzVTbEJOc0FIaGR1TzN6VDFfOU84UWtoeXcxRTJyZXJkWGRHbGhENVZXY0VkcEFxVjhkV2M?oc=5"
    }
   ],
   "efe": [
@@ -4349,11 +4349,27 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "La sanidad española pone rumbo a 2027 con ocho frentes abiertos sobre la mesa del nuevo Gobierno",
+   "source": "ConSalud",
+   "date": "2027-01-01T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR1ZfQURRN28wQkhlc3FLSm1MZUtJUHNFY256UGY0Y3J2UUFrYUlwc1VwV0hvSzU5OWszM21MandYb00xUENFREhtcF9QNFBnOUpGeEVvWjVVOFlaQWlsVUtCU0JsLUU1cFptQ1h3VTh2WTVkc2JCdk1RTlhfQ09VclJ0Q1hvWmhxTHBqVVYxLUFxTUpNQ25qWGxQX3FNRmgtZHl2U3MyS0swdlcwQUJKU1RKRWt2VXdDUk9uOUNFZ3llRHFQQnpBa3BxbTdCLTA?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "¿Caerá el sueldo médico con los 30.000 extranjeros homologados?: \"El problema vendrá cuando desaparezca la prioridad del especialista\"",
    "source": "Redacción Médica",
    "date": "2027-01-01T09:07:35.000Z",
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQV2o1MjgyMktQYjg3M00tenp6R0J3UjFlMW5tUEpWSXNicmVzeEh2blpVOHQzNS1rYmVzY0Q5Q2NMcjA0bUZja2FJUzVaOTFYbGRoU2c2UGtTbGUyQVdWS2p2eFJlWEdfWFM0NnJJNnFaeWFMYlVST0tEb2s5amJCdjVUQm5EUjZOdTZEcEZnMTYzMVVvWjBCLW9kaGJrbUNVR2h0S3VSZ2pvelhrQ25YcjdYcGdPc0lPSkFnSmVidVlBN2EyREVoY0xtYTQtSFB3eG0tajdScDlHakI5MXd5LXl2TVBOWkQ4aXZXblBmdXcwZTlyQVpicnRkT0xRc0hZLVdwYm9XNlhNbUNvSUVfMHZFREZlSVJ0Rm5iY3NVdXk2enl5WjZR0gGsAkFVX3lxTFBvQUdjVE9zNU50djRMcUQ1WGVEdUpTUzJFOFp1cFduNWtRLVBiZWpoY2lsVXk5dEUtandXaDI0NGNxcGFYV2d5YlE1eW1nQnhXMTZ1dF9nNTFLYUN1ZGlPS0ZTclVKQXBJdkkzT1pxT3B5TXRMMzBoRTlqUi1yVTBlMGVWMkZ2RWtKa2JTRHZQT0tnMlFjdWctZzFWMktqbnRRWU9PNWQxZFJpNThnZzBTdEhVb3EydXZ6OHNIdm5DWXNnUzlIOXFXM1VQU0hXMzNiUzlVNmdzMmR1eEVPVUp1RzgxckRtQVNsalJVNGpvZWlKYUlBc1czMVFsTnFpRElJRGNxMHk0Q0lDcEhCdkhNY1ZqNDVzcU1oTzAySmRFWF8yUEV4a2dzTFI0dQ?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Ensayos clínicos en 70 días y adiós al prospecto en papel: la AEMPS acelera su modernización en 2026",
+   "source": "ConSalud",
+   "date": "2027-01-01T06:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeFJXbXA3N25ack1jU00tVGh3R29OMXBza3lEWWlHY1ZwNGJfeHYtMmp2RzRYS0wxdVE3T29jOU5pV0VHYm5RZWRIVnpDbWc3blJ1SUliT0pjUGIwNlRJdXFXMkRqUEV1OVhLQlIxaHo5WXhxNTRkaGFTOVVaUGFPV2g0SnNqbVNVV0MyTVB1cjdQU3NGc2RiNE5fVW9Na3FIX3NXdHE1ZV9sT2RrVGhaX091eGxkYXVxSU81b0dxRWNSeGdJVTMtbmRCOENOdXl5RFk0cA?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4386,6 +4402,14 @@
    "date": "2026-12-31T11:06:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbkxSc3d4RDU2OENQTkVWNFp4LWFpU1FWZ2ZUM0p6dzJfR1hHVWdheEx2dFplQnNiTTJWUlI5X2c4Q0pyZWRMZXU3RlZfOU9IZTBkMmdPUGF1bnFxZkd1RVNuX21jcmtEQVgyVFpxY190RXZDS1NkcHJDQkg0SmtkYmxpN0p0VnVjRzZRQzFOb2ttT2VHZlNlM0k1SnFvWTRGUjVfZW0wdUZ4dWg1eGQwRTh2bzBKdjZIajd3MXhGSGU0VFg4UDZlU0lIUUN1cUlaaWV5bmtYUlBjb0RSMXNQdmVGcWR2YkN6dTFUVzlhSU15QlpYU1RhQ2doQmlKdGVndjZWdWE0N080dHp6bHhwcnAzakJBamRjRUHSAZ8CQVVfeXFMTmdjel9vY1pjRkVubXNwRkZsRk9zdVZYXzhucHhySlZsb0VSa1lhQU11UlFIN0U3ODhPMEJUVkFwYTB4QV9fNTZmUDNmVnNNd2tIYVVoZEpuNjFSU3BvemdFS3JwS0Y0VDhEcU4tSE9DT2RNMFZIazhNa2lydDBJLXpET1UtOGxlamNFNzlGMW9yWFRMXy1pSmdkWXJOc2xtMHhWazExR1ZDTlJYbWRhLVExaFBmUFdDenZ4bmRqWi1wbEszMTZFb21qVUU2RFA2VHByY3YwOGI4YlIwUDZ4R3hKZHUzT3hBNG1MemV0dVdqajFSTUZiOEtjY2NUR2xpYkJzNG1kQlFCb0xQNlNDQ0dVQmZweDNjV1VKY1ZzVGM?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "OPINIÓN - Balance de 2026 y los grandes retos del próximo titular de Sanidad en 2027",
+   "source": "ConSalud",
+   "date": "2026-12-31T11:04:54.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0RnRUlHZ2N6S0RwZnNmN2RSSlozY1RVRU9EcGVULU14SW9lVnQwT0lIWXUtbHN4SnBvY3c0M3ctRVJtNk1ReDhaOUNpc2RYVzZ0TkJDQkV3X2E4T2NnRld0OC1YM3JHTm0yR1c3SWhlVGMwZ3piT0hvS0hsQi1PeDlxaHNpeFAtMXZUdnBzVS1yYzE0MkFiLUlKOU8xNHJPTUZjWjFyMGN5Ujg4Q0lFZXdDYlJMbkVCQlN3b2RxYjQwUmlOUVhfX2luQ2RSdw?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4561,30 +4585,6 @@
    "source": "Gaceta Médica",
    "date": "2026-12-30T13:13:36.000Z",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDNldktsRnJtM2E3WVR0aVFldzlpOFpWTXhfVzc3TUF1STZ1YjdfSURYZnc5bTJhRnJNMUF6V214b0Fjcl9Yd1JnQmh3akdFalZTV0k0Y25JVGVEWnQ4WEJoS25qWVYzeEZvTmw2NW5BVzNOcHJJRVJFcEFRalRNN3RCUkthWGd0V3ZUb1RtMFJaLVBQZUN5WXNSTGxHWW9RUTg1VzlUOA?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Un estudio alerta del aumento de medicamentos en los ríos durante las lluvias intensas",
-   "source": "ConSalud",
-   "date": "2026-12-30T12:41:19.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2FJSF9fQTBLdTRGSVd2Znp4UEVGRWNIbG42MXp2VDNud251MEpjMHhVTWpONGlPQ0NCWENYd0RaWEJnUHFOLXZfWWRyUTZ5TF8wLW1LQ2FRWWVXYWFMZEZaYzRxdkhQSmc1dzk5S2NnNFBRemM2am5NT3VDQndVTjVRRXpSMmo3MXc0V1RqV2VrT3BwaDR3dmZKTXZtRHZPc0RINGlSdmJRbzlhcGJTQW9DYTlyZmZUQ1RSOVpmVDM3ajUyd1VqQnBENlAzTTlaWGFPRzdB?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sanidad propone fortalecer la figura del administrativo en Atención Primaria para desburocratizar las consultas",
-   "source": "ConSalud",
-   "date": "2026-12-30T12:25:41.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZUVFVXlMVU9kSHVjcGQ4cGFUenhPM1duaEJBT2k3OC03RUMwR1VBQWptWHRiYk9aX0tDLTg3Z1hlZ3A0MkdsM2ktNkVXSVdWa0IzTHRnOFFoVEI1bjZfcWN5SmFWd0JsVXROSERDSXltNTUtTDlzRTc3TzJyM0ZuaUFCSmhTQmV1YjhYNGt4UzBNaFhSZ0tDY0pJV0pRQXE3OGJtOThrcXpFX0ZvSGE3QWRVVEpYa2pCRzhlR2ctMWRzem8tSVl0akhwTU5XalZBMHYyUUIwNzc1bENGbGg4SG9qOA?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Un estudio del IACS asocia la infección por VIH con una aparición prematura de patologías crónicas",
-   "source": "Gaceta Médica",
-   "date": "2026-12-30T12:21:56.000Z",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTZWQVVhcGFIQzFoTkNFWGpRLWs1MWlTYndoczRFR0FMcVgzX0gydmNZSEtyanprUkJFczlDTUZ1RjdVSGFyblY4cXExWjNaQmpkb0ZFMWNYbG1XRTJzalUxY1FvdHJ1azQwQXIzOUp6TGdtXzFOWlc0MkszWHF1dWVweGxRVk9tS01mMFAtNlc3QVkyXy1sTkxxUQ?oc=5",
    "outlet": "Gaceta Médica"
   }
  ]
