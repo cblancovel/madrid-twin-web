@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:23:46.985Z",
+ "generated": "2027-01-01T16:12:28.100Z",
  "since": "2026-12-25",
  "until": "2027-01-01",
  "sedes": {
@@ -3997,6 +3997,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Blanca, la primera bebé del 2027 en Castilla-La Mancha, nace en el Hospital Universitario de Toledo",
+    "source": "ABC",
+    "date": "2027-01-01T12:39:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQm1EM1J1d0UyMExJQnhqYVJFZHhOQ3lDZzdkbWpBeldiZnpTQlNrbXJyYjBmQU50YXlSbVlOaFdQWDF3MDc2VVJ0b2J5ODBiaEtvVVB5dnpvUWFjbWQxUkZTODRFZUNRZXlGWXNFTXNaMVNDZ3hzLVBNYXk2SDlxNDNwZDdnYnFkSmMyVTE2djE0V1lzNWV3NEFjdXFFai1vd2xNd1hnQ2dTSEs2RzdYdXFFRzloUdIBuwFBVV95cUxOZ3ZXYXdOU1pXdUdzc3o4TDNTUWhrMTFZSjdVcERROEZ2Y0hZbFpZU1JFdFdfT0lhRlZkcWFINmpMUnE5M21nNFdiM1J2dV9aaEdfUHpGZ3oxeFF4emRweXBubXNGVzhJdlFSWk5YY2NhU3Z4WS0za0RCdGRQbWNxZ2FxSzZLdHI4MlFwSlkwRTlYclowS3ZYQTZOanVUWDdaZHdUTVNWMWZiUkRuWjhYWlFRZ0hGaHEwRUtj?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El primer bebé de Sevilla en 2027 se llama Jaime y ha nacido en el Hospital de Osuna",
     "source": "ABC",
     "date": "2027-01-01T11:23:18.000Z",
@@ -4099,13 +4106,6 @@
     "source": "ABC",
     "date": "2026-12-30T08:52:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTW5HV21IYUV3RHp4LVJHbHRxYkRyeEE1c25uQzhsdWtrY2NnYWo3LUd1LVVvMTJudThoZVFwQTN2ZS1HLU9aUmpmNDlXcG5Yd1FkZEh5bllxcVBBUnlleDU1eG5kN3RnUTNZaGIxUHVtT2pjVU9lN25jb21qZ2RFcnA4RUdjXy1GZTdDWWw2V1M2Z2M5WlZPdUNxVTZ1VkhVMUpqTm50RXlKbk94LVE5Z3pObjJZc0VZSmtsQzlkSURRTlA0eldGYjNNd9IB0AFBVV95cUxNVkg2a0d5YlNrckF1YnpmTGtRNnRQS0VaX1o3c2l5WXhmNTBqSC14Y1lhSFB2elNoOXVsSHBSekZiRHZtcG9mU2Z6ai1kSXhITVc1NEZmUHJBU1RlQjh5dXFlSmxaNV9BVzRIa2tDM2ZhZ05oOElMSHVzU05YbUhHRWNHQ3VDOVVYMjhrQTd4cVc0N2N6dmF3MFppVnZEaXBNaS0yTjlQV3U3X1JwajNWdHNBQ3ZpQ19mWmZxdnZnZ1lPaEJTdFozWkZCLXNzQTdp?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Nani Roma: «No poder ayudar a mi hijo a volver a caminar fue mucho más duro que mi cáncer»",
-    "source": "ABC",
-    "date": "2026-12-30T00:08:24.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWjlZZjQzQUtyQ3pZZUVRQWM0aXVpNW9lUzRvMER0OW5FeTJQLS1welpNaG5WZ1BtYWtTb0c4YVkwT0J2UU9scGhiVUhvb1ZieE9DczdseTlfZVNfeGRCU0FtQTliU0R5eGdyaS1VVWRTRVQwUjU4V2NEZTF5Z01PSG1ER0FqZE1jb2NlR0dDdDRkOVNMQ1o3eNIBngFBVV95cUxOblc3MVlOOWZYM2tWRUgxVThLd29JYnEyeTd5WHU3VW94VnhXTjdIYnFjdmYtLTNLT0xwdXhtTGtHVGNydWpTeDNuZVlHWmprMXBycUZRc0UwOFMxY3ZicHZtcGwzcUo0eHV2dDl5ZHkxbUZQaFU5TXNpZ0hSVWl6Q1JoX21TQ096VHIyZ1BRT3I5UlhUZExkMGxNMlJoQQ?oc=5"
    }
   ],
   "rtve": [
@@ -4379,6 +4379,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Gaceta Médica",
+   "source": "Gaceta Médica",
+   "date": "2027-01-01T08:37:16.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40RkpsNzNzaXVKQnlmVTFXdlRjc1Nxek5rbU1lRVFpWVY0cGM5RTNDaV9URW90T0lnTlNGVWhvZGdPQVNUbkdWd2RLLU5jbW1oNzkxUm1XSlo4Y2ZUdGUxTy1BSEZkNXB3eUE?oc=5",
+   "outlet": "Gaceta Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Ensayos clínicos en 70 días y adiós al prospecto en papel: la AEMPS acelera su modernización en 2026",
    "source": "ConSalud",
    "date": "2027-01-01T06:00:02.000Z",
@@ -4400,6 +4408,14 @@
    "date": "2026-12-31T16:32:09.000Z",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbDVQWTNGLWowZGNGMXlKU05Fek1uYjBrbFQ0VnF0YTdybmtITkwzZWlXOGJWZERvS2phdzBXcnllNXl2RmdCbko2cG1kdnhZSlhuWWJkVG9ycDZMY3h2VG85bHZyM1BVc0pGbGE2eFhmc2RhLUpPQ250dWpuVGtoWEdYZ1pWLXVTNXl6MjFUMzVqd3JNc2Z1Ynd5X1U1bXpuNGRLTFJHVlRfQTRCeFE3NG1GNlIzQ0kxc2NaVXdnNWxwX2dmbmNxMWdaSmpGUWNQRUhhWDVVZ3JGOElmNkg1U0hJTWdpcVIzN3IyVUR1dWZId0g5V3hKMnRKcXBwSTVUcS1odmxsMjFvZnpw0gGSAkFVX3lxTFBzNTlkbUYzd3RFRzFYaVhzUDNkNnZFdmxtUlpzZnp3eThYdS1Kc0lsbXNLYUw2d1NGSVRfeE9VdTFxQ1dlZXFQZGdMOGhPeU5xaUpxQVA2N1p6OEVIb2VsY3ZCcmgyV0lpaWJxOHFmRVBNOXhhS1BGeDB4X1JLNXpuSFdJcmtBQVNqRS0wek5hTnBHS2Z5NUdCVFQ5RFpKaFByTTdDZnY4bUFHeENxemROd1lZTDQ1Q3VCNmFfZVZZcV9fRmI5NmxSTEdoeVZnbEV4NFIyWjlJOVNObXdvRVByMVlDOEViZkZhTG9IMHdQNmd1VE90SVV0clhoVW9KY1lrNlJxTUJhY01uZXBVZkJCaUE?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "innovacion",
+   "title": "La inteligencia artificial busca desvelar por qué reaparece el cáncer cerebral infantil",
+   "source": "ConSalud",
+   "date": "2026-12-31T15:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQzFMYXNFeU40UVgwNWJPSEZhMVlyYkREX3VlZDRFOElfNnN4VjlGVnpkX2plUnhnMFFUa0hUd1FhZkMxUXZJMFhSRTB5ZXpJMjZZMmkxSi1jVjlYSmFJSk5POGZCalowdVIteWpXYXlQbkx1NDlIdFh6blZaMG10cXZtVjNhcWtTZEFXR0JqSmlDcmExd0oyLW1RbDdUUWdXSmZOMTF0OEdNNFJJWEJhZ3lDb25oOHp0NFRPWDlqZXY3Rm5vWk0yazkzdm5IN0x5b3AtemJJM2FidFJW?oc=5",
+   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4531,6 +4547,14 @@
   },
   {
    "kind": "noticia",
+   "title": "Artículos escritos por Julia Roiz",
+   "source": "Redacción Médica",
+   "date": "2026-12-30T17:31:04.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5URV9ZLXBMVUY4Y2I1SG0tclB2WXBlVDgtTGxxN3E2MGdIcHA5czRaWFppQTJickRHeUVwRlo3dVhscDQ5dlBhd0sxY2Q1NnR0M3phZ1Y1VlAxYzV1bzl3eg?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Los XXI Premios Científicos de AMA reconocen la coordinación entre médicos y farmacéuticos",
    "source": "Gaceta Médica",
    "date": "2026-12-30T17:14:14.000Z",
@@ -4560,22 +4584,6 @@
    "date": "2026-12-30T16:22:37.000Z",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVE5sRmZ4QnQzNUtjX05KcG9HOUswem5vVzVITWlnRDBnT1F3cmpuLW5zTmJYTGlTeDhFSU9ZX2NaNmRHU3FaSjBzLW1NY2tmR2VhMElZemt6X1dXMDNDRkFDZWpVczJIUjRrdnZCRFZzMWJQelhVY3dLZHR5TDZjZWh1UHNqSE0taTdocUl3OWFGcWhfaUJxZWNDaTdtaWdud2VlUHBZeG90dTlsYW1kQmIxckkzaDJIekNiYmZBTTRFdk02X0NxbGpXTjdNS1QtWWxhWVRVUG5kWlFC0gHiAUFVX3lxTFBja01ab3hsNktkRzMwUmxCSFUzc1oxUFE5LVlURmttdFZoVmRHS1RPR0gyWjNEbEY1RzR5TlFHdDRLcXNzOUdRV1U2RFJNVW5uSG85VTI1blZqeFJ0U1VNZGU1ZnN4VVZJZThSU05lLTNaOWF5Z0RtdzZ5ODV6UVFMbkxYdG1fTVlCN3VvbDlac1VFTDZyekp5MVRZMnoyNlpBMGtqNVJEQnJnRjJsN0M5X3d0LU1KSTNKSEJ6eGhkYmNTR1J6VEl5TFlEd1JLN0JmZEs2dVpwQmJHc3ZiSWxPWFE?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Proyecto pionero en la Comunidad Valenciana para asegurar el rescate y protección de animales en emergencias",
-   "source": "Redacción Médica",
-   "date": "2026-12-30T15:51:29.000Z",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUW5EWTB1Z0d6ekRrSHlWNk1UUFlXd1NhZXZyclVoZnExOTNzNEQyeVB1QXE0YkJKaWNFTmRUaWM5aEFESXVXb0FEYUJMQl9tcEtjdDgxRllVanVOOGgzRnRZNGx6SHMzRjJzaEdsUlZWT0F1MlpBek1OczB2NTVZS1RvWW1RVGlYRkR4b3FwcU56VUVsVXJ3dGlxdHJySUVvVnl1TnpHVi1NLUVSNlhsdVJxSm00a2NVaU1ULXRabjB1YjNVblRlcEpsLWdkMVJZekdPRlVBVnZ5NHFvWno2VWNPY2g5bk1PQi1Fc0JpTTI5RzA1Vjc0QU9IM3BTM3ly0gGGAkFVX3lxTE5ZX2dsTXJ2WGFQX0NzYkVjM0VxLW9oWE9oZTJKQVVXb1pQUURzQWRWUnZFVlN0RUcxYnBFWWtscUZ3R2hyZHdaYlZUQk9DVWpmYnpsRzZDb1NnbmY2WjYwOGZHSlJheVFEYVFlRDNMZ2Rzd0VWRldZTHVoODlWNVRtSGQzb1NyZm5xYlZzWlQ2UE5ybHRWLUJVM3lZS1E3dGlyVi0yRjlSOVpVM0lfRDZQWHRFUDZEaUdQekZWaWR6RVRJVjZFQ1AxaXlKTmJLUXkxYnBvWFN3c2lRaERHTDl4RzRIUlRySlQ3Y3o2R2ZQelZlTUMtU1pqRU4xZXQ3NmgzQTRDc3c?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Canarias celebrará entre enero y marzo los exámenes para estabilizar más de 12.400 plazas sanitarias",
-   "source": "ConSalud",
-   "date": "2026-12-30T15:46:37.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb0VSWUdpYTdXSm9yZThFSTNwRDZRY1pvYi13LTF4bWdBT2JOWTJLQUFaY0I5dU8tcjE5TFk0YUNJTVdLTl9ZZk1QYm1yeWhqMHUzNUdNenp4Q1RpRTYxaTVXY3RJS2tlWGpuUFEzSWJKV09XeWpXUWZLWEh0STFSb1MwTDBjWjl5bTRrZXlmYkdpSlpQUnZRdnBoNHdTZWVFZ0Q3SS1kTkVEcUpGQnNfOUpzajhtNUJ6VXFVbGRPbExtSGRIRzlVNGVjSnZ4WDhTZGQw?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
