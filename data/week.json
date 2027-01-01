@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:16:00.049Z",
+ "generated": "2027-01-01T21:04:57.891Z",
  "since": "2026-12-25",
  "until": "2027-01-01",
  "sedes": {
@@ -867,6 +867,13 @@
    }
   ],
   "getafe": [
+   {
+    "kind": "noticia",
+    "title": "Una explosión en la planta baja de un edificio de Carabanchel deja nueve atendidos y tres viviendas afectadas",
+    "source": "MONCLOA.COM",
+    "date": "2026-12-31T07:10:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGI2S3JWS2tTUGhPYVBvR05HRUVGVHNtUmNMaXVGdkJvRlBiUHdvMEdHUHctREpkOW14SjRacEtZRW9qc0hKeE1ld1FDeVFSSmpSSXM1ejRaQWpiOFNXZVR3RU9XUW45Q2ItMi1Vb2ZabzVWdzlyVXNUaFlWaUc3U1UzWnA1bm83amhBNVVn?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "La Cámara de Cuentas afea a Madrid el abuso de contratos menores para abortar",
@@ -2774,17 +2781,17 @@
    },
    {
     "kind": "innovacion",
-    "title": "El Ministerio de Ciencia, Innovación y Universidades distingue a Coseba por su desarrollo tecnológico propio",
-    "source": "SegurosNews",
-    "date": "2026-12-21T10:17:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUFByX3otTXpvS3BmRmVnaDZERmwxQzFLTUtkYmY3M3hwbm14OERyM2lwazFUaWhPbnR2VzZuMm5FSW8taUJFNjNxNWFRNjRpVlZnaHhOaDVjU0FXbnJiWVZxTnZSUmFpTlVWOVdMZ29lakxKdTZDRE43dC1XVl9TV3lfVURMUnY2eXV2OG9LNVcwU09lTExacTRTMFI4SXJlZ2lzSFhEbGNlaUFZbXN2eWhMUmhHRktvYnhDNnk5blBpblhhNDBFUGlDM0l4U09jb3l3V0I3ajQ?oc=5"
-   },
-   {
-    "kind": "innovacion",
     "title": "Actualidad Universitaria - Cuatro graduados de la Universidad de Córdoba consiguen el Premio Nacional de Fin de Carrera del Ministerio de Ciencia, Innovación y Universidades",
     "source": "Universidad de Córdoba (UCO)",
     "date": "2026-12-21T08:23:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPcTVuRTRieHoyR190bFNWZEJ2VHRzS25mLUNZaURlazA3Q3gwZEFfVFJUY0lSdFEwbXFqbElJanUxTUhkQ3c1a2s1Mkg2YnNKYWd4VkhNanlPWURsZkNPRlV4NkdERzJzYU1yVkpKdjJPa2wwNFpMdFltZXVEVy1DcjcySHJoS09MeWtzbF9hbTZYb1phdzdQejBfTG5ELVEzMkR0b0dDUldlU1lSWEJCTl9hTnlLQ0N6MFlER3BuRXRlM0tsNjNPT1pjWi1KTEVKTlo3NmpZMWVRWUhERG55MEQ5b2pxZ1liRnRDcUZ0YTRaR2RTaTFnWFNqQlg5Z1IxS1djNkw4em5tMHM0ZGcyZmsyaFg2N2tLd0hCOUdmX2Nwb0VLMkNjLThFdUhoOXZjQXczVW5XUDE5LUs4RklYeQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Oropesa del Mar renueva su distinción como «Ciudad de la Ciencia y la Innovación»",
+    "source": "Ayuntamiento de Oropesa del Mar",
+    "date": "2026-12-17T07:30:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0pOU2NfLXlEcTdoY3dWUU1UVXB3NzlqNkJTUHNtbk5HYzA3UE5yOTJkdEJialZWUmUxMGRNQ0JkVVBpZ0FEdkxEdjFYV1NMZ00yX003V0M1ampseUZRZUV1Y1ppR2lDNHNnXzVCRlZiY2ZrZnA0OFpHYlhENmRtaWRjYTFLMW9fQ0FSTjBqb2lXanhLaVFEaXdIXzZLaGxXRlFzZWs4MEd5Q1hOSm1MU2w3NXN2Nk51ZkxSQg?oc=5"
    },
    {
     "kind": "noticia",
@@ -4383,12 +4390,28 @@
  },
  "prensa": [
   {
+   "kind": "innovacion",
+   "title": "2027, el año del ultimátum sanitario: las profesiones exigen al Gobierno rescatar el Estatuto Marco, la Ley del Medicamento y la LOPS",
+   "source": "Redacción Médica",
+   "date": "2027-01-01T16:31:19.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOM29rbHkyT0tiM19rUUpvcW1sVXRuTzIzSnUyWmVXalNuRDlSdU1OWTExekFSOUNLWGhTWF9rMTdRa01mcWR4TjZxRWtQMm9qWmlDaWVSN3FMWUx5aF9ENXB3NGNGSFZtWGpKV2ZpSWFUdDZXa194ZWs4UzZfSXJrNHlSYWVyeElURE4xQ3c2cnRrM1RWRVplTTVvc0RsbHVHXzNCaF9OcmZoUFpQWGhiZWpDTTFKcVFTeGY3QmhHTTZubVRGRW5wZm41LXc1TFdhaXJhNTcyOTZnVW4ydW9TSDFBdmJCSUY4QjlDaXF4cFM4NmtoV2hyZW9pWHRKOWJkZWY2NEwyWWpRU2VaUHBF0gGUAkFVX3lxTE5Cb0ZraVVMV3lGb2hURDVqLVVqWF9XUEhCeEZXazlKSHV3Z2FSb2hmdG83UkloWUh1TUhENjJYWkJKTVN0TVZrSDZkd1k3TXBGY04zTUVDS3JYYjdvOTlUWDJRcUZwQlMxMEQ0OEVPRTVEQlhiSlY3QTVwM3k5eTBXVklETFNhWEV4alZMenJuOEtFdjdxUjNsbG8yTEJteUxWTXNzbG1JcVJ2OHlNYjlLcXhNM0R2Z3ZkMXMyZGNTLVc5a0ppZHVWcXNmNUZmM3R3aXNDMENmazVIS09qNHotc281ZW80UFhQNDZCcGFpb1hsdTkyQjJIb1AwT3Ayc2ltZzJycVh2ektjS2Q0amlicnBtZg?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "noticia",
    "title": "La sanidad española pone rumbo a 2027 con ocho frentes abiertos sobre la mesa del nuevo Gobierno",
    "source": "ConSalud",
    "date": "2027-01-01T10:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR1ZfQURRN28wQkhlc3FLSm1MZUtJUHNFY256UGY0Y3J2UUFrYUlwc1VwV0hvSzU5OWszM21MandYb00xUENFREhtcF9QNFBnOUpGeEVvWjVVOFlaQWlsVUtCU0JsLUU1cFptQ1h3VTh2WTVkc2JCdk1RTlhfQ09VclJ0Q1hvWmhxTHBqVVYxLUFxTUpNQ25qWGxQX3FNRmgtZHl2U3MyS0swdlcwQUJKU1RKRWt2VXdDUk9uOUNFZ3llRHFQQnpBa3BxbTdCLTA?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "¿Caerá el sueldo médico con los 30.000 extranjeros homologados?: \"El problema vendrá cuando desaparezca la prioridad del especialista\"",
+   "source": "Redacción Médica",
+   "date": "2027-01-01T09:07:35.000Z",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQV2o1MjgyMktQYjg3M00tenp6R0J3UjFlMW5tUEpWSXNicmVzeEh2blpVOHQzNS1rYmVzY0Q5Q2NMcjA0bUZja2FJUzVaOTFYbGRoU2c2UGtTbGUyQVdWS2p2eFJlWEdfWFM0NnJJNnFaeWFMYlVST0tEb2s5amJCdjVUQm5EUjZOdTZEcEZnMTYzMVVvWjBCLW9kaGJrbUNVR2h0S3VSZ2pvelhrQ25YcjdYcGdPc0lPSkFnSmVidVlBN2EyREVoY0xtYTQtSFB3eG0tajdScDlHakI5MXd5LXl2TVBOWkQ4aXZXblBmdXcwZTlyQVpicnRkT0xRc0hZLVdwYm9XNlhNbUNvSUVfMHZFREZlSVJ0Rm5iY3NVdXk2enl5WjZR0gGsAkFVX3lxTFBvQUdjVE9zNU50djRMcUQ1WGVEdUpTUzJFOFp1cFduNWtRLVBiZWpoY2lsVXk5dEUtandXaDI0NGNxcGFYV2d5YlE1eW1nQnhXMTZ1dF9nNTFLYUN1ZGlPS0ZTclVKQXBJdkkzT1pxT3B5TXRMMzBoRTlqUi1yVTBlMGVWMkZ2RWtKa2JTRHZQT0tnMlFjdWctZzFWMktqbnRRWU9PNWQxZFJpNThnZzBTdEhVb3EydXZ6OHNIdm5DWXNnUzlIOXFXM1VQU0hXMzNiUzlVNmdzMmR1eEVPVUp1RzgxckRtQVNsalJVNGpvZWlKYUlBc1czMVFsTnFpRElJRGNxMHk0Q0lDcEhCdkhNY1ZqNDVzcU1oTzAySmRFWF8yUEV4a2dzTFI0dQ?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -4408,11 +4431,27 @@
   },
   {
    "kind": "noticia",
+   "title": "El próximo ministro/a",
+   "source": "Redacción Médica",
+   "date": "2027-01-01T04:02:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQUhGUUhmdjM4Vml5MEdibC1tUkpNMnNSTURPSC1qYllHSjhVS291SGdLNzIxN3NnS3QzU2pzOHRfY0lrbHUwQzh1cS1jbWhlRWhIbmhBd1FWWXQzSTgzcUIxNGFfcWRBOUt3ZVVaaUpWMUgtZGpjVUhXWFV6TmRrN2JNLXYxa1ZjVzRVSNIBkgFBVV95cUxNUXlGd0lTOE45Ykt3Q3JsUnZIa3dBUXF1eHJNNmZaODdTbkpWU1Jzbm0tNXA5TWczNzBBdkFKYjloaTFOQjJ0NFRGX29SUENwekVTb2ZISVR0N2M4UG5GcWhIQk1LakZvN1hHVG10SDVic1NLSUZ5a1hFdGxRQW93N3NJd2VTVkJLWXR2VklOenloZw?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Ayuso y los médicos mejor pagados de España por guardia",
    "source": "iSanidad",
    "date": "2027-01-01T03:21:01.000Z",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQVVBLWhkeEpKMTNzX0JtQUtBMTFtUGpIdDlXMUlDeHJNRHVtbGFjWFc3aUY2WVdjVDNUQlRlRmlWMmwxb3BiaTVMajBreHBrcmMtdXEtemlwUnVkWTNzNGFsdWNDQUJVZ0RBMlQ0Ui1tNHpjMENxSmIzdzNEMWJPWm5TTTlKUnlUN0ZiOWxjbWpfMUliN3oxSUJ4eVU1OHJpcnpvclNPdHJyTWZ3TnVXOTdqOEh1dEg3NjE2Q3o3ZUhKUms?oc=5",
    "outlet": "iSanidad"
+  },
+  {
+   "kind": "noticia",
+   "title": "Cuidar sin romperse: la profesión sanitaria reclama mejores plantillas, más especialidades y mayor estabilidad para 2027",
+   "source": "Redacción Médica",
+   "date": "2026-12-31T16:32:09.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbDVQWTNGLWowZGNGMXlKU05Fek1uYjBrbFQ0VnF0YTdybmtITkwzZWlXOGJWZERvS2phdzBXcnllNXl2RmdCbko2cG1kdnhZSlhuWWJkVG9ycDZMY3h2VG85bHZyM1BVc0pGbGE2eFhmc2RhLUpPQ250dWpuVGtoWEdYZ1pWLXVTNXl6MjFUMzVqd3JNc2Z1Ynd5X1U1bXpuNGRLTFJHVlRfQTRCeFE3NG1GNlIzQ0kxc2NaVXdnNWxwX2dmbmNxMWdaSmpGUWNQRUhhWDVVZ3JGOElmNkg1U0hJTWdpcVIzN3IyVUR1dWZId0g5V3hKMnRKcXBwSTVUcS1odmxsMjFvZnpw0gGSAkFVX3lxTFBzNTlkbUYzd3RFRzFYaVhzUDNkNnZFdmxtUlpzZnp3eThYdS1Kc0lsbXNLYUw2d1NGSVRfeE9VdTFxQ1dlZXFQZGdMOGhPeU5xaUpxQVA2N1p6OEVIb2VsY3ZCcmgyV0lpaWJxOHFmRVBNOXhhS1BGeDB4X1JLNXpuSFdJcmtBQVNqRS0wek5hTnBHS2Z5NUdCVFQ5RFpKaFByTTdDZnY4bUFHeENxemROd1lZTDQ1Q3VCNmFfZVZZcV9fRmI5NmxSTEdoeVZnbEV4NFIyWjlJOVNObXdvRVByMVlDOEViZkZhTG9IMHdQNmd1VE90SVV0clhoVW9KY1lrNlJxTUJhY01uZXBVZkJCaUE?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "innovacion",
@@ -4432,6 +4471,14 @@
   },
   {
    "kind": "noticia",
+   "title": "\"Estamos renovando junto a Primaria el documento de consenso para abordar la enfermedad renal crónica\"",
+   "source": "Redacción Médica",
+   "date": "2026-12-31T11:06:10.000Z",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbkxSc3d4RDU2OENQTkVWNFp4LWFpU1FWZ2ZUM0p6dzJfR1hHVWdheEx2dFplQnNiTTJWUlI5X2c4Q0pyZWRMZXU3RlZfOU9IZTBkMmdPUGF1bnFxZkd1RVNuX21jcmtEQVgyVFpxY190RXZDS1NkcHJDQkg0SmtkYmxpN0p0VnVjRzZRQzFOb2ttT2VHZlNlM0k1SnFvWTRGUjVfZW0wdUZ4dWg1eGQwRTh2bzBKdjZIajd3MXhGSGU0VFg4UDZlU0lIUUN1cUlaaWV5bmtYUlBjb0RSMXNQdmVGcWR2YkN6dTFUVzlhSU15QlpYU1RhQ2doQmlKdGVndjZWdWE0N080dHp6bHhwcnAzakJBamRjRUHSAZ8CQVVfeXFMTmdjel9vY1pjRkVubXNwRkZsRk9zdVZYXzhucHhySlZsb0VSa1lhQU11UlFIN0U3ODhPMEJUVkFwYTB4QV9fNTZmUDNmVnNNd2tIYVVoZEpuNjFSU3BvemdFS3JwS0Y0VDhEcU4tSE9DT2RNMFZIazhNa2lydDBJLXpET1UtOGxlamNFNzlGMW9yWFRMXy1pSmdkWXJOc2xtMHhWazExR1ZDTlJYbWRhLVExaFBmUFdDenZ4bmRqWi1wbEszMTZFb21qVUU2RFA2VHByY3YwOGI4YlIwUDZ4R3hKZHUzT3hBNG1MemV0dVdqajFSTUZiOEtjY2NUR2xpYkJzNG1kQlFCb0xQNlNDQ0dVQmZweDNjV1VKY1ZzVGM?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "OPINIÓN - Balance de 2026 y los grandes retos del próximo titular de Sanidad en 2027",
    "source": "ConSalud",
    "date": "2026-12-31T11:04:54.000Z",
@@ -4447,12 +4494,36 @@
    "outlet": "ConSalud"
   },
   {
+   "kind": "innovacion",
+   "title": "Sanidad digital en 2026: el año en el que le pusimos nombre a los sesgos y a los riesgos de la IA",
+   "source": "Redacción Médica",
+   "date": "2026-12-31T09:04:23.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcktKLXJSSG1LUGxxSlN5VEp5N0wzY3BBYzAwMFEtSGc3VVdnbWhGcGtXQk9YaE41c05qeUNnMm10bzJuVkN0RDZzTzN6YmR6SGwzWVFmSkY5QXZ2TVJFZG8weE9iZURHWGg5WHpQbTJwcXlEcUJEZlhmaG5lNXpqZEFWRWhVTkU5YjZWQmRJWTZISHRJTGFnWTNGWnRJSTQ1dWpoMHJPem9wQjZtM0RNZjhuQU54bzdpQUM4dUcwUzZESGNvMmw0UVVfU2laZjlDSmRRSFFYdmRZS3Ffa2Y1Yy1xWGcwdF9YOXZLRkFn0gHzAUFVX3lxTE9wbGhMUER6ZWQ0ZFpaNWdxYWFyei1WbW9uRE9SY1VTUFgyV2NoSjFIOWhXOVVZWjdYWEpiOFBYb2sxSU96Nmh0RzRlcU1ZaE5uSDRCY1NTaG9VeGdxQzRNVG1XX0Nwc3hIS29kVDRXa0tVQXNiZnZBNVR2WUlzeEdhUkFHSWpId3lGOUZLZjdvMWVLTU9nYWxoRTQteHp1NmVaaktweFNveWtPZ3ZRVGFwdmhTNHMyUEFVVVFaalFJM1lQTVk3YlF4MmlTZFZsZW5EQXlRN2FoVGZkRDJTdU1qRTJGcWRvb3JKaDJrWVQtMnhCNA?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
    "kind": "noticia",
    "title": "Los estudiantes de Psicología abogan por un grado de cinco años: “El máster se ha convertido en una barrera económica injusta”",
    "source": "ConSalud",
    "date": "2026-12-31T06:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa0VZVGZuWFdDN0VreU9Tc1JCS0t5aDN1a2RzYlNrZlV0dDQ3MjRqSzNuY01FdmxyVVExRm9ZbktsRWcwaXBfN0J0RGdNNnh5UjF4elFuT3dUTDF5bUNLS09vb290SUVNNUFrSUoyTHIwMEd5SGhYbld3OC1BQ0lhVWtQSllwb1pDcnJnWHdmbms2b1RmdHVfSG9lbkFraXFKSHRiYnFTek55ZG85OFdJdVZHalh3MjFHWGJET3I3TU02QkdtSnpaMDVBMnZtWnlVcGM4cmhhMTB2d0Q5dDlUVWZvbWZtRzA2d2pOaUNDX0NVQTN4eVZiN1cwRzhwNEE0dHVIQzR2TzA?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Muface experimenta un aumento de la demanda de sus servicios de urgencias en pleno debate por la inclusión en el 112",
+   "source": "Redacción Médica",
+   "date": "2026-12-31T04:05:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVE5FY2lJeGRFZHlwLWMwZUlyaXAzRHlCR2pESnNVcG80eXh4OS1rYUFmS2xqRFFtbDBKWHpOa3RFeC13UkpqbHJJcXZMbkpkOXk0WTM0OEFUYVJMNlpMV2Vsb0hieWYxci1pNHJtakZWMk9ZRmxselp0SVRPUGJtQmRRVndGYU92eUFfNUJkSjVlVHdiSkhHNGNWWVk4ODJqVlZRc2tkYUFJUVFuVHpQdmwwcUo4RlVtdGRGQWJYYklJdXRIVmd5ZzNkRXZKSWFkRzFGTXpQaGJERW82V3ZsUDFyZHZWUGpHTEZWYmd0M1JuYTROUnlIelE5cE92cF8y0gGGAkFVX3lxTE9zMHBmNWNsVUd6a2lMb1hpOTZFamo2UGNkMXZSTUhKcFdTWkEzdTNvNzhPWTlMaWh4NVpVRENkSnFqcU9UUzI0d2RVZlJpdjd3V2tPT3ctT1o5UnBVVXdGd2JCR0oxNmVJQWN0bDB2OHhRekE0WHg3OXZFbVhxUk9QekNPeTFKQ2pCMG94b0VEakFZcXdKWkdmMHJpRG5pek1FUHotekh5eUp6QlFpS2drMUhlMGFzdEFWUWdtRDBKN3V4SnkyX0pmLXpsX0U4dEktMkFvN3VzLXptbnlzLURyTE5lWGpLWjItbDk3bmZremRDZ1gzQVEzNGNVUm9Gd1AtdXNlSWc?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "'In memoriam' de la sanidad 2026: profesionales que nos han dejado este año",
+   "source": "Redacción Médica",
+   "date": "2026-12-31T04:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUgyQ0tDR1NmMkJoZ2lNYlB4SWN2eExjTFN4ZDNQLUJzNjcyZERWdjVwUkxzMS1SUWM2MER4dzdEU19neFVPWV93bDZ0RHd2VDZmLTlweWZNa04zRzZVckU3X3dZSkJTR3pPMlc5dFRSWFZhSkY5dmxlUnZ1VnBwa1FoRi1ndEdLUjNyS1RsODZCT1Q0SUd6V2ZUUmQ5WEZCaXZ1WUk2T1dnUGowSFdCUFIwd3VBU3VxRWs5clJWLWNjVGNhaktJV0lQenpRazV4dW1uQ1EyTGRIRFXSAeABQVVfeXFMT1ZRY29OazN4ZlBsbmJQNUQtQy04ZVd6QTlYd1lROHIydlFNMlVHY2R2aUlVcDdZMGxTcVliemtfazZYRnRYMTdxUmZNXzY4ZlBpa3dfeHVwUUNZVW00XzVleThJQzFIZ2s0V2tQMWp6SlZNUWRyUVY5UmVKWUdoUDNhVmpvMkVVdVd3dWhDYXJBS1M5YW5LZ2VmRWJOWGMtSlpoS0ZOUkRISk5iY25sRHpDMGtBS09UaVNaYXplS1VVb19fYUdzem9GN1VpeWlzTHNqbU1JbWxpQ0FjVnB5LTE?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
