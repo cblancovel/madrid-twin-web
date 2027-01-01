@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:50:01.199Z",
+ "generated": "2027-01-01T18:38:37.415Z",
  "since": "2026-12-25",
  "until": "2027-01-01",
  "sedes": {
@@ -1523,6 +1523,13 @@
    }
   ],
   "vithas": [
+   {
+    "kind": "noticia",
+    "title": "Alberto, el primer bebé que nace en el Hospital Vithas Sevilla con el Equipo del Dr. Chacón",
+    "source": "Vithas",
+    "date": "2027-01-01T17:59:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS2ZhbHlOYllxMWJXeDNTQW1BYUpfSlRJaDJnWXFTa0I0VHJRMmVDUTlZMW1oWVVGa3paWmZPd2U2R0RLOFAySDkyVGhfYUpJSi10eDJHWmVmM09rNXV0QVJ2M0F5U21wNzh4eEEwMlloNXhWZ0pIcXJBYzBMYTNXaUl0SmF3ek9CT2VoNldoWWRSS2FGTVpqZDVMbVRubk5GM01MUnpkR1hGLTMtS3M3ZGpiR1NEX0tzdWJ3emZEZ3JqSUR2eXpUVk1NU1A?oc=5"
+   },
    {
     "kind": "publicacion",
     "title": "Is There an Association Between Symptoms Expansion and Function of the Pronociceptive and Antinociceptive Mechanisms in Carpal Tunnel Syndrome? A Secondary Analysis of a Case-Control Study.",
@@ -4409,6 +4416,14 @@
   },
   {
    "kind": "noticia",
+   "title": "El próximo ministro/a",
+   "source": "Redacción Médica",
+   "date": "2027-01-01T04:02:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQUhGUUhmdjM4Vml5MEdibC1tUkpNMnNSTURPSC1qYllHSjhVS291SGdLNzIxN3NnS3QzU2pzOHRfY0lrbHUwQzh1cS1jbWhlRWhIbmhBd1FWWXQzSTgzcUIxNGFfcWRBOUt3ZVVaaUpWMUgtZGpjVUhXWFV6TmRrN2JNLXYxa1ZjVzRVSNIBkgFBVV95cUxNUXlGd0lTOE45Ykt3Q3JsUnZIa3dBUXF1eHJNNmZaODdTbkpWU1Jzbm0tNXA5TWczNzBBdkFKYjloaTFOQjJ0NFRGX29SUENwekVTb2ZISVR0N2M4UG5GcWhIQk1LakZvN1hHVG10SDVic1NLSUZ5a1hFdGxRQW93N3NJd2VTVkJLWXR2VklOenloZw?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Ayuso y los médicos mejor pagados de España por guardia",
    "source": "iSanidad",
    "date": "2027-01-01T03:21:01.000Z",
@@ -4421,14 +4436,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-31T16:32:09.000Z",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbDVQWTNGLWowZGNGMXlKU05Fek1uYjBrbFQ0VnF0YTdybmtITkwzZWlXOGJWZERvS2phdzBXcnllNXl2RmdCbko2cG1kdnhZSlhuWWJkVG9ycDZMY3h2VG85bHZyM1BVc0pGbGE2eFhmc2RhLUpPQ250dWpuVGtoWEdYZ1pWLXVTNXl6MjFUMzVqd3JNc2Z1Ynd5X1U1bXpuNGRLTFJHVlRfQTRCeFE3NG1GNlIzQ0kxc2NaVXdnNWxwX2dmbmNxMWdaSmpGUWNQRUhhWDVVZ3JGOElmNkg1U0hJTWdpcVIzN3IyVUR1dWZId0g5V3hKMnRKcXBwSTVUcS1odmxsMjFvZnpw0gGSAkFVX3lxTFBzNTlkbUYzd3RFRzFYaVhzUDNkNnZFdmxtUlpzZnp3eThYdS1Kc0lsbXNLYUw2d1NGSVRfeE9VdTFxQ1dlZXFQZGdMOGhPeU5xaUpxQVA2N1p6OEVIb2VsY3ZCcmgyV0lpaWJxOHFmRVBNOXhhS1BGeDB4X1JLNXpuSFdJcmtBQVNqRS0wek5hTnBHS2Z5NUdCVFQ5RFpKaFByTTdDZnY4bUFHeENxemROd1lZTDQ1Q3VCNmFfZVZZcV9fRmI5NmxSTEdoeVZnbEV4NFIyWjlJOVNObXdvRVByMVlDOEViZkZhTG9IMHdQNmd1VE90SVV0clhoVW9KY1lrNlJxTUJhY01uZXBVZkJCaUE?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "¿Cuánto cobrarán los médicos y enfermeras a partir del 1 de enero de 2027? Así se aplica su subida salarial",
-   "source": "Redacción Médica",
-   "date": "2026-12-31T15:06:19.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc3p4amcyN1NoS1FFWk0xRUw2X201RU5ITDdUQ0ltUTRfeTF2enNZeUIyRnlUZENzWXMtYkFMR2xYRWphWmVTTDRwblR4Q2J2YnAyV0plSVFHckNCSmlILTluX1VSUlp5a0NtMmdPQm0zY0RVYTBzZmowUnFMS2NyZGtJaExIMnp2TGhnN2xQd3ZIYzJ2VDh3MkpuMm9XM0dqLXM2LUFyeG9ld3BnaGVmVTBmZkRYRGpaZFRHVkpuOVl3R0Vwamh0cHlpRlFhak1JQWtJWnFNVVhCOWdZMVBfX3BBa0tBdER0U3NF0gHwAUFVX3lxTE9vLUVFTVBSRmM0SHNOdy1kaTdKM3p5M1BrYXgtTFk2WU95VE1NNW9tdVdvTkdTTzlTbXExaWg0UDEtWkxmTU1HT1pJbXNMbWN0bHNvc1g5MEdIUU95MHJtSWdhZXZOY1RSbzhxei1YeENRclh1NloxUVdBdF9PdGUyOEwzLUNyN2JHUTN6MDlYcDl0OGFiS1hwQ1VXeUxFNDhxNUtNcnRkRFd1R2ZtYXlaY2JPQjhObXp6d2liT19KY1FQaHVudjI2Njg0QVdRRWRZSlBONF9xSEhFWTRwNHM1S3ZCU25pOGs0OGFoR0xGLQ?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -4536,19 +4543,11 @@
    "outlet": "iSanidad"
   },
   {
-   "kind": "noticia",
-   "title": "La AEMPS crea una web sobre los kits de autotoma",
+   "kind": "innovacion",
+   "title": "La Agencia del Medicamento crea una web sobre el uso de los kits de autotoma de muestras",
    "source": "iSanidad",
    "date": "2026-12-30T19:24:27.000Z",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1U4V3diRG82aVJvdmh0bVdiNlNpdzE2X3BWbWhoSTZTdXB0eGNxcTVhQWJ1YVRsaXdTU3lrOXkxV2pjMGVyNVBtcTJvbDFIRXpKblZCQ0RTTkt4SWlEZ0VnR0U1Y1FlLWo2LWpyTjQ1dEpLVURTVlZURDhTVE5FVFl6ME53MHE5VGlmTVdtZVhUVlZ0b1J5UUY5UmtCZFBESFFrY1dJa0NhLTFBYzJHYXUyUWlTT0Jv?oc=5",
-   "outlet": "iSanidad"
-  },
-  {
-   "kind": "noticia",
-   "title": "La sanidad que el Rey no nombró en su discurso",
-   "source": "iSanidad",
-   "date": "2026-12-30T18:14:17.000Z",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSVB5UjNraUw2dVhSSTNZMEVmZHp6c2xXS2dHTGRabmpQNm00M1ZlQXhEWnh4eWFyOFhvalFNTlVrenhaanp2aWRFSk9PWTUtWHV4aGItRk1IWk9wZzNtbEFuMURnWWRfbmxydQ?oc=5",
    "outlet": "iSanidad"
   }
  ]
