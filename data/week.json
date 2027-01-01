@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:17:05.621Z",
+ "generated": "2027-01-01T07:37:47.636Z",
  "since": "2026-12-25",
  "until": "2027-01-01",
  "sedes": {
@@ -983,6 +983,13 @@
    }
   ],
   "fuenla": [
+   {
+    "kind": "noticia",
+    "title": "Ayuso promete construir 2.500 viviendas más de alquiler asequible en su mensaje de fin de año",
+    "source": "El Distrito",
+    "date": "2026-12-31T21:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93UURKRkhfcmVyNWRqM09SdndwNjhRdUNHOGpyTEg4WDNvQk5LT21TelNRbC1pRlhjejk1NEMzd1ZsUWlqUlFVMmFvRmhCSm03SW9SN3ZXMnk0QmFHSXh1Z1pWT2xFQjdWZXdBb3hzbi1WOFVoVkx5S1NnTG83U00?oc=5"
+   },
    {
     "kind": "noticia",
     "title": "FUENLABRADA | El cierre de Vivanta deja 408 tratamientos pagados y pendientes",
@@ -2251,7 +2258,7 @@
     "title": "El CNIO cierra 2026 con avances en inmunoterapia y nuevos hallazgos para combatir el cáncer de próstata y la metástasis cerebral",
     "source": "Servimedia",
     "date": "2026-12-30T12:16:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTVZYU1k1VmlZZmxoZm5qN3RtX2wyYVp3LW5NWjBxbzVCeFJDOEJ0cW9BbWlMa2xkY3RNOEtkQnRzMXJiaUVONzhBcU5oSEZJUEpkakRJQ3ZfX3ZDSkNyVVFDQTNpdm9TZnRpN1NCeHlqdnhvNjhxUTh3cmxZMm5KNk9iVjc4c2JTVDBaQklmWUFnYkxERXVRTVhSOTFPWk5CY1RfaDJGTS16SlQ3aEcycWg5d2FVMGhjZ0FTZXNLdktaLVNKTVA1aldQdlN2T2o5UXZmOTVrQmVxUDVXcEJOZkg5bTBDUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdlg0aXVJWWNLVV9QZmh5NlR1UkI5TXV6SXZtS25KbmVRZWFLM3o1QjZrSlRqVkNhTVFFMnh0UktabnNaT29LWmxKN1k5Yk11U2NkcU9USkJSTjRBWm5SQmVKRlFFakMyeVVPV1VtdHhPbmxxbFdZYTBmaWZ0NDQwS0hnNVpYdVBfQUJqRTFLU3J5VVlXeVZGZXFORDJ0ZlZCQWZ2LUJDT0x1UGJ5SzdqY3o1WUNTRVZvU1lBdmlyRElFNVBxOTRfZFhXbmtDMjItaEZDdU1sNjltTGtHcXdPSXdNT3o0Q3hzT3dJdWpZRkR2eDg?oc=5"
    },
    {
     "kind": "innovacion",
@@ -3948,6 +3955,13 @@
   "abc": [
    {
     "kind": "noticia",
+    "title": "Javier Urra, psicólogo: «Me ayuda más que alguien me diga que está conmigo que escuchar que voy a curarme del cáncer»",
+    "source": "ABC",
+    "date": "2027-01-01T00:15:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDF2ZXpjbGZXVjhqVFROUldNUm9FVVdzb3dWNlJwNlZ3b2Nhdk5MRlBNdWlFYjJOTV9nUlZoZzJCZ3VKOUNMM1dWNTJGWHVCTFRBZzlydFl5TnVsRXFyOXhrWGdjRnBnLUJYWnR3akk3Rmp0MUFmeW5NNkl0UTY2bjE5ZDVNdWoxTnZLWDlfRTNNU2pTOUg3Wkl6RmFOcmd3Nkhz0gGoAUFVX3lxTE1qeGl1T1p2dEM1S1g1MEFabFhER1ZzLUszY01aczJMblpqdUNrQ3R3V25vTHdNVzhIeWwycENCNFF4YjVpSFpxRl9YNzN3TVRjTXJQNzNXLUx3X3ZYeXc4S0hTOWQ5SXVVNUlmcFJKSVNBNmQ2eU9UNmJmRjVNSTNITTRJV1BDVVkxRW4xSnVBSTdiY1VtS1AyenZTTnIteXhHU1pMaVY2bg?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "salud, últimas noticias - ABC - Página 1046",
     "source": "ABC",
     "date": "2026-12-31T18:09:38.000Z",
@@ -4050,13 +4064,6 @@
     "source": "ABC",
     "date": "2026-12-29T19:48:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalU5cGR4LU5QdThfdnd2aWxMWU1MS0c5YlhISF9DU05KdkUwZklaZm9TNHhSdHNOc1ZpMTgzZmlZN0N5VTJtS1RJYXpSbDUtd1RvVmswNVJBTjFYVzJCN3F0bjBKZWJZSlhfMng0V3k0bnB2MTBwdXpvdW1yMkhNMS1kNjZjU096UkpuSUVkVXpROWdzMTkzMzVVV1FEbUlNVVF6bnNDU2tMMERrMjlSWXcxZGFsN1pNNUHSAb8BQVVfeXFMT0VZVFRpOHBaYlZ5NTRzcG1kWV9wUGlsTXpMSFZuTWUtMDJNSWF4QkVUbkZMc05rUmZHVVJvODFRM2ZPSXExbGJKLWtsa3c1TXF2dTk4amtzWFFoS04xVV9FdFZxSEdnTXRfa2VucnhHUy1pbzNvS2txYTNJRUowRERsWVZpVDdQNHlUSjZsQVJ4d2EzQWxuQXlzWUpOVHk0R1JoWUk2cHhWMkRXMzUxekI5UTJWWUhNSnFjMGl0YWM?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Aragón mejora las condiciones laborales de sus médicos: 10 euros más por guardia y progresión en la carrera profesional",
-    "source": "ABC",
-    "date": "2026-12-29T18:00:42.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNE5ZLVg1dmQyWDVGUEVkeWg2NjRab2JTSTFYc1FRSnBfZGdKbTFsUjlxMnZvYnRLR1VQNWwzY05LRTJEVkJzRDNrQnNHRnJYUTd1TGhfSW82ZUJTR3g5Q1FmVk0yMjNsdEhqNHJyZ2dVVHA3NVFtVzRlVUg4cXN1MlJaUEd1SExkQ2QtbnJqc3JjSEFmc2FhVndleTI3LWlBY0tfTENUeTNGZkNGa0VwVmZQc9IBuAFBVV95cUxQQ0ZlUzYwRmhJSTFEN0piX1c5LUNwRURael9SYVZ3OHZ4bFZjV2dGSzRnaV9JWE80eUVPejBfcEhGbGRWMVNQRk1iZU81dEpveEFPc2JUcU1lWXB2VmdfOHhtQjNPd1VqNDI2YU1FREFVWVhuUkU5UU91QkFIU2RYRl9NYzBfQkd2a2hITW9Gcy0tSmk3TXZTUkVLRjV0Y1JBbWNtVDlVa3FabHdhX016emozQnJYX2xz?oc=5"
    }
   ],
   "rtve": [
