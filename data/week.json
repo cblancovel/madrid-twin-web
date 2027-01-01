@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:58:09.192Z",
+ "generated": "2027-01-01T14:35:11.255Z",
  "since": "2026-12-25",
  "until": "2027-01-01",
  "sedes": {
@@ -3882,6 +3882,13 @@
   ],
   "elmundo": [
    {
+    "kind": "noticia",
+    "title": "El nutricionista de 82 años que tiene la clave para recuperarse de los excesos de Nochevieja",
+    "source": "El Mundo",
+    "date": "2027-01-01T11:41:26.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nUmpQTklLVTE0bXJ2djA1cFA0U2FLV0J1bFZ1aG9DQjRZM0NCQTlXYzdfSUd4VUt4c1JFQVRFbUpzV0FNOTdTVXRzUThpTkI3UDZaTnpHVnJNOFgxNTJPc0xmc3J0eVlOUHJNNHpqYTRnR0NYT1VhQ9IBeEFVX3lxTE1BTFRQNVdjdlNBU2xRY1lzeTFDLXBmVEw3VjZIMkVCVXAtM2FWNE52U0QyRGZ1dmR0ZUQwQ1AtNEVSU0xpZVhYUS03UlJJeEVzb3dqbzhqYWtWZlg0dkRXZV9CZVhtN3JqS1hCRWx1aW4tLTh1MGxDbA?oc=5"
+   },
+   {
     "kind": "innovacion",
     "title": "Caso Andic, dos años después: el papel de la terapeuta y la ruta en Collbató, en el epicentro de la investigación",
     "source": "El Mundo",
@@ -3984,13 +3991,6 @@
     "title": "La UME y el Hospital General de Castellón se coordinan ante accidentes de buceo",
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-28T18:03:28.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZm5IQWREUjdSZi1wM241NjFZeDBfUmdBNkowczJ0QUxpb25MWEhzOVB3M1M2YjlMaEFCOFh0bzk4SXhHMWVVaGtDd3BWU0xVVDhCUlR1WDR3OTVpZU4yU3dEbGh1OV9HYkJ2emY3eVR4aFVCcVdLTTBZdmNsbmU5WEVFcmFLX3IxSUdhajdNbmdfTHVud3dF?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "La UME y el General de Castellón se coordinan ante accidentes de buceo",
-    "source": "castellonaldia.elmundo.es",
-    "date": "2026-12-28T18:01:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZm5IQWREUjdSZi1wM241NjFZeDBfUmdBNkowczJ0QUxpb25MWEhzOVB3M1M2YjlMaEFCOFh0bzk4SXhHMWVVaGtDd3BWU0xVVDhCUlR1WDR3OTVpZU4yU3dEbGh1OV9HYkJ2emY3eVR4aFVCcVdLTTBZdmNsbmU5WEVFcmFLX3IxSUdhajdNbmdfTHVud3dF?oc=5"
    }
   ],
@@ -4376,6 +4376,14 @@
    "date": "2027-01-01T09:07:35.000Z",
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQV2o1MjgyMktQYjg3M00tenp6R0J3UjFlMW5tUEpWSXNicmVzeEh2blpVOHQzNS1rYmVzY0Q5Q2NMcjA0bUZja2FJUzVaOTFYbGRoU2c2UGtTbGUyQVdWS2p2eFJlWEdfWFM0NnJJNnFaeWFMYlVST0tEb2s5amJCdjVUQm5EUjZOdTZEcEZnMTYzMVVvWjBCLW9kaGJrbUNVR2h0S3VSZ2pvelhrQ25YcjdYcGdPc0lPSkFnSmVidVlBN2EyREVoY0xtYTQtSFB3eG0tajdScDlHakI5MXd5LXl2TVBOWkQ4aXZXblBmdXcwZTlyQVpicnRkT0xRc0hZLVdwYm9XNlhNbUNvSUVfMHZFREZlSVJ0Rm5iY3NVdXk2enl5WjZR0gGsAkFVX3lxTFBvQUdjVE9zNU50djRMcUQ1WGVEdUpTUzJFOFp1cFduNWtRLVBiZWpoY2lsVXk5dEUtandXaDI0NGNxcGFYV2d5YlE1eW1nQnhXMTZ1dF9nNTFLYUN1ZGlPS0ZTclVKQXBJdkkzT1pxT3B5TXRMMzBoRTlqUi1yVTBlMGVWMkZ2RWtKa2JTRHZQT0tnMlFjdWctZzFWMktqbnRRWU9PNWQxZFJpNThnZzBTdEhVb3EydXZ6OHNIdm5DWXNnUzlIOXFXM1VQU0hXMzNiUzlVNmdzMmR1eEVPVUp1RzgxckRtQVNsalJVNGpvZWlKYUlBc1czMVFsTnFpRElJRGNxMHk0Q0lDcEhCdkhNY1ZqNDVzcU1oTzAySmRFWF8yUEV4a2dzTFI0dQ?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Gaceta Médica",
+   "source": "Gaceta Médica",
+   "date": "2027-01-01T08:37:16.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40RkpsNzNzaXVKQnlmVTFXdlRjc1Nxek5rbU1lRVFpWVY0cGM5RTNDaV9URW90T0lnTlNGVWhvZGdPQVNUbkdWd2RLLU5jbW1oNzkxUm1XSlo4Y2ZUdGUxTy1BSEZkNXB3eUE?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
