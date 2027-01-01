@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:43:05.707Z",
+ "generated": "2027-01-01T10:31:42.539Z",
  "since": "2026-12-25",
  "until": "2027-01-01",
  "sedes": {
@@ -141,17 +141,17 @@
    },
    {
     "kind": "noticia",
+    "title": "El Hospital 12 de Octubre entra en el Top Ten de los mejores hospitales de España",
+    "source": "Espacio Diario",
+    "date": "2026-12-30T21:44:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1V5N2pMNldGNFBWQnlyN1g4Z0NoQjVQSUdKRFZ1bGxlNkszYTRjWU9zb1VON2I0d2E0Y1YwdEd6R1dtcjZfZUs4NUVWWFlqT04zVUg5bDVhUVpzSkxPdE5FVTE1aGVjVVU4aTBldzVCbVJ6OFItNnk4Z1RLa2NLc2l1cTlwM3ZDenZOVFBLMTFUOV92LW1ZVnN5SzZhYzNwdHo4bTZ4YUlvTHdl?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "\"Después de Nochevieja, los hospitales se van a desbordar\": sanitarios alertan de otro invierno con Urgencias al límite",
     "source": "Diario Público",
     "date": "2026-12-30T19:15:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQnNzVlBUa2R4OXRsNDJNNEh3TVhLU1g2N29SUy1LdkY4UnkzbFFrdGFXZmNGYV9GMGxCYl9Fb1dUMVdlQnVCUFVnZndDbm1HajB0NGZkcVJQcWFha05sdWkxcXhaTGo0NkNjZFBSaHJKaWhTYkZMZmsxd2hhUFd4TUNEdVlNMlR0ektWdmZ2MURpNVlJT1U3RlZWeTljSnBKWFMxbEJBN2JveDhENGJ6V3M2SGxrSS1HaVVCcWFqWEtFWF85RHBuWNIBzgFBVV95cUxOREN3cGl5ZjRjTnlaUC0zZDVUVG8zSGh2TEZtWE9JbE5ZRDhsUEZGTHhsV3dlVjc3cnRIbEFJOVVJaXJzM25RcTh4cG41Z05KSVgwTzlVZXQ5VTkzUTQzVTBjR1pKV2VBM2YtajhQcWJOU1FfR1l1eTV2eURrMEg1eFpPcHBPU2tacFBaLTFUaFJPV1h5Q0loSktmMTlTZmx1WTc5MmZRU3FCRjdCT1F2NDNsSW16WWktQ01KZ0l0MTlQQmd4elJCMnkxWExBZw?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Hospital 12 de Octubre entra en el Top Ten de los mejores hospitales de España",
-    "source": "La Voz de Madrid",
-    "date": "2026-12-30T10:21:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY2g1R1JLblFIdzk2aVNMUmdITERQLWlISkJrOGNIM2Y4RHg2WGdrdzN0aEE3dXdtTkJHZGk0b1FieTk2aTVaUWlqU0t5WC1vSFIwbzFnclRaYlRsaXFUc1RKUFdFejR0dEV5cWp1Q2ZScGMzSW1qRU1WeUZDdllNRW1ONkRKOVpULXBHaVk1TklEMmhJUWFHb1Y3Nm4yV1AyV19kMXhPRDRDN3E1bDNEeTllNlNCZUh4bzBMU3VaTXBNMkcz?oc=5"
    },
    {
     "kind": "noticia",
@@ -3705,7 +3705,7 @@
    {
     "kind": "noticia",
     "title": "La Universidad de Alcalá celebra la Semana de la Ciencia",
-    "source": "Universidad de Alcalá (UAH)",
+    "source": "Portal de Comunicación UAH",
     "date": "2026-11-12T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlhUzNqU2ZLWnZPMXQ4MDhVdjlFakVnQjEwdVM3U2QzUzEzRVJhck5FMWF1elQ3NElwbzFRb3ZHYkF1akVKWTJVa0VjYUdUcWdpRFA5YVAxQmN4eUFtQzF3aEZnY3dwd1IxV0ItS1VtaHpBRmExNWhzbXI0VUFuN2NVTjhZektIZHNmTy1MNlNORnZqdnNPOWFaenhHZ0ppbXZRcXYzYkFIdEhJQUhPc1lEdDNyQ0E5?oc=5"
    },
@@ -3766,6 +3766,13 @@
     "source": "EL PAÍS",
     "date": "2026-12-31T04:30:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUmY5RUpEbzdqbUw0VE5qSGltM3R1bXdOZGc2ZG9qU2xyOVZkWjFqdDFLRWVUUWVWVVl6NTZMak1zQV9lc2w0bnFnSjAyclZmaXBuSHRkX3JZY05sU0I2cWFkV3hpZkpfSDFTdGYtbFFHaFlvZV9HOTdGa1JsM2ZTYy0xdTliWWJ4M2N2aUVtSkZNdFV2UkZaU0N2MERkT1MtYTh1a2U4TVFaLUo5bGpXdFZ6ZXlpQk1FNFV0bGVrWk5fTmNMa2NIalhvV3NTdThvZng5a3ZCNUJqeVRLMjRrSjJ2ZTdyLTBDbGxLdnZZOTdxNmxJQWkwUHBwbk16Z1FBMlJxSWM5aXh1QXItMTF2TWQwdmxTWmozWXpTRVJ30gGyAkFVX3lxTE9hTXBGTzFEMVBkbm9ON091RVJyODhscGRnVHBaT2xkV29TMHc5ZHBoeGVPb0J5RHJsX2JTSjh1dEo4b1pWbXNrNHdXOVdfc2RqXzdLZHhzTmVqdTNuZ1JuVk5tTGxnZXUxbTF3Zy1GZFlyNW5pUjM3TTJzTFVTSzBmd3B2eUM4dWVTVmZIUUYyd05XQTNtQmhiRXkySUttVmZHdFZTMlg4Mmh0bG9iSmo3cWFVSUdPNmJjLVZpcldiY3ZFMFFicVM4U0s4MGV4QWt4TnNhQ0t5SnZRWUZ0a3BCQjE1UF9DUGNpMzhQMTRncllKaHZoRk4xV3haeFJWYzlWRDVmcC1VR2tIMnV6UGg3YXlET1FQUnU1QXIxT2ZRVWNlM0tQTFVXSGtFZEd4UXRkQQ?oc=5"
+   },
+   {
+    "kind": "innovacion",
+    "title": "Aviones híbridos, microbios útiles y compañeros robots: lo que podría traer 2027",
+    "source": "EL PAÍS",
+    "date": "2026-12-31T04:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcHhRalZOWnh2U283MmljRjdfU2xtTkxUbXNTa3Z6cHh6RGE0Yk1uQTV0WGQzQ3pqak5oTURIZll2UXljSGhBbGRIakc5X0JoVmNMZFZZWEZpT0NRbXRPZDJwNTI0ZWJZbzlLT2xNUW9fNm5CNW1VeHpjbEoxZng2cThPYloyVU5iZkZoMzI5cm5qMVJRT3lPZlBIeGNYamR2TU1kY1ZkcDQ4eWZWc3BBX0lLTE5vQ0ViV1g5dXVB0gHSAUFVX3lxTE5UelBUeklWNC1ZV1pSZnM4OTRlcHBzMVhVUFp1a051d0kwbHpCR29kcVJuYTFjZVcwb1IzRl9QZFBQS0JiQXVKQjNfQzJXMHl3YkFLWi1INUVla1J0TE02SFVVc0phX0F0TFRJODFjX0V1RWhuMmlYbVlOTnJ1TUQ0VkdUZ1N3TGlrTXpoMEZDV0NtWV9LUkNMaWx6NjJVVWJMQUlScTlrMHo5WVh3NXNjOHI2bU1uV3Z1Vl9FTjBEekU4TUl1dWJCMUVQTnVqVW84dw?oc=5"
    },
    {
     "kind": "noticia",
@@ -3850,13 +3857,6 @@
     "source": "EL PAÍS",
     "date": "2026-12-25T05:55:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOF91QTg4bEtxZEFtZnVOSGlTb2xDUDUzS2hMNE9IRnozbGxGd2R6SDkyYnJlMXotUGdmdVljTWZYZmlSeEVHaElhVDNBdXFjcWFQd3Bzc2tpNWZKT0RXUE13cEMyakgybmdDM1NDQmJyN3FUeXlMc0RFYmlKYW5XbDl1NjN0aWdmRmtCSVBYeDU3TnlEcEwwX3ltU3VNTGhfMmgtcXpXeElSOWgtUHhCT0NHN1ZFWjRQallUM2ktTWExYWxTZEUyM05sY1N5YnJfV0QtNDNsQW5qRWhIMm0tZ1RwUzk0c0Y0U01N?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "¿Es fiable pedir consejos médicos a la IA?",
-    "source": "EL PAÍS",
-    "date": "2026-12-25T05:55:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0F3ZlVic0xuNE1fcE1HMmR1Ty1aX2UtY1h1b3RrMHJtOGEyRGpranNVNVZqaEpQX25QUzJLTVhXenQ3WjBYemdvWFhrOGlwcGFNSldmcUswbmRPNUVTTjJHLVpjSUY4M3pfWUNBMVNyXzdXRWF5cUhiSm8wcDA3Zml4R1lzM2lvZnc?oc=5"
    }
   ],
   "elmundo": [
@@ -4335,6 +4335,14 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "¿Caerá el sueldo médico con los 30.000 extranjeros homologados?: \"El problema vendrá cuando desaparezca la prioridad del especialista\"",
+   "source": "Redacción Médica",
+   "date": "2027-01-01T09:07:35.000Z",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQV2o1MjgyMktQYjg3M00tenp6R0J3UjFlMW5tUEpWSXNicmVzeEh2blpVOHQzNS1rYmVzY0Q5Q2NMcjA0bUZja2FJUzVaOTFYbGRoU2c2UGtTbGUyQVdWS2p2eFJlWEdfWFM0NnJJNnFaeWFMYlVST0tEb2s5amJCdjVUQm5EUjZOdTZEcEZnMTYzMVVvWjBCLW9kaGJrbUNVR2h0S3VSZ2pvelhrQ25YcjdYcGdPc0lPSkFnSmVidVlBN2EyREVoY0xtYTQtSFB3eG0tajdScDlHakI5MXd5LXl2TVBOWkQ4aXZXblBmdXcwZTlyQVpicnRkT0xRc0hZLVdwYm9XNlhNbUNvSUVfMHZFREZlSVJ0Rm5iY3NVdXk2enl5WjZR0gGsAkFVX3lxTFBvQUdjVE9zNU50djRMcUQ1WGVEdUpTUzJFOFp1cFduNWtRLVBiZWpoY2lsVXk5dEUtandXaDI0NGNxcGFYV2d5YlE1eW1nQnhXMTZ1dF9nNTFLYUN1ZGlPS0ZTclVKQXBJdkkzT1pxT3B5TXRMMzBoRTlqUi1yVTBlMGVWMkZ2RWtKa2JTRHZQT0tnMlFjdWctZzFWMktqbnRRWU9PNWQxZFJpNThnZzBTdEhVb3EydXZ6OHNIdm5DWXNnUzlIOXFXM1VQU0hXMzNiUzlVNmdzMmR1eEVPVUp1RzgxckRtQVNsalJVNGpvZWlKYUlBc1czMVFsTnFpRElJRGNxMHk0Q0lDcEhCdkhNY1ZqNDVzcU1oTzAySmRFWF8yUEV4a2dzTFI0dQ?oc=5",
+   "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
    "title": "Ayuso y los médicos mejor pagados de España por guardia",
    "source": "iSanidad",
    "date": "2027-01-01T03:21:01.000Z",
@@ -4398,6 +4406,14 @@
    "outlet": "iSanidad"
   },
   {
+   "kind": "noticia",
+   "title": "Los 20 hitos de la farmacia española en 2026",
+   "source": "iSanidad",
+   "date": "2026-12-30T19:24:52.000Z",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBadmJjNVZjazdNNTBIbU1sb213LVF3WFN0THF1a0FoSV9kYUpYT29KUlh3c2dBeXE2SHM0QzlSaDlnWUtYX3ZlT29oVGRVMXFGa0txdHdjVDRycTBleUxRQWVxUFdiRmdNNzVZZFRfUjRnaUktTjZmdDFnSlh3UQ?oc=5",
+   "outlet": "iSanidad"
+  },
+  {
    "kind": "innovacion",
    "title": "PlaqueSAM, un sistema basado en IA para detectar placa dental en niños en edad preescolar mediante teléfonos móviles",
    "source": "iSanidad",
@@ -4451,14 +4467,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-30T15:51:29.000Z",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUW5EWTB1Z0d6ekRrSHlWNk1UUFlXd1NhZXZyclVoZnExOTNzNEQyeVB1QXE0YkJKaWNFTmRUaWM5aEFESXVXb0FEYUJMQl9tcEtjdDgxRllVanVOOGgzRnRZNGx6SHMzRjJzaEdsUlZWT0F1MlpBek1OczB2NTVZS1RvWW1RVGlYRkR4b3FwcU56VUVsVXJ3dGlxdHJySUVvVnl1TnpHVi1NLUVSNlhsdVJxSm00a2NVaU1ULXRabjB1YjNVblRlcEpsLWdkMVJZekdPRlVBVnZ5NHFvWno2VWNPY2g5bk1PQi1Fc0JpTTI5RzA1Vjc0QU9IM3BTM3ly0gGGAkFVX3lxTE5ZX2dsTXJ2WGFQX0NzYkVjM0VxLW9oWE9oZTJKQVVXb1pQUURzQWRWUnZFVlN0RUcxYnBFWWtscUZ3R2hyZHdaYlZUQk9DVWpmYnpsRzZDb1NnbmY2WjYwOGZHSlJheVFEYVFlRDNMZ2Rzd0VWRldZTHVoODlWNVRtSGQzb1NyZm5xYlZzWlQ2UE5ybHRWLUJVM3lZS1E3dGlyVi0yRjlSOVpVM0lfRDZQWHRFUDZEaUdQekZWaWR6RVRJVjZFQ1AxaXlKTmJLUXkxYnBvWFN3c2lRaERHTDl4RzRIUlRySlQ3Y3o2R2ZQelZlTUMtU1pqRU4xZXQ3NmgzQTRDc3c?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Del laboratorio al paciente: nueve inventos buscan su sitio en la sanidad catalana",
-   "source": "Redacción Médica",
-   "date": "2026-12-30T15:07:23.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2hEVlRFQkxDaFVpSmtyaGZjZ2FacmtBYU4tckhGaS1NUTN1VUpCSWZpQ1lpVFdHcmNKQ3p6R0lSeklNazRQcW1BbWJtVGI1Qmh6OC0yYjBzR3h6SWh4REg5Q0o4Z0wxN01sbWNKSE9IQVU3bHFFVThGcUFYTXFuOXdkT0dtS0YtaUlFY2NIOWR5cXplbFJTdk8zZEVtWWlhNGlyS2dFZmVkNzVpMGZXVUVWSHRROHFTb0dQRkZ4NG5MNXJWelY2Uy1IV0k5RmVnQ0J4Q3NONlZqSHhTV1NLN3BYUEFKWTBnMUlQVGxR0gHzAUFVX3lxTE03c2dsdDFIT1lvZFU2NTVUOUNoSExBNWl0aTBXMDZUWDlvQm5RSHIwMkxwbm96VEF3bWZDZEdkS0JqdWtGc3FwR1A3Q3RTQ1kxRkQyODQ3Zkg0RUFtcUU3ek1CQnV0b21fZnA0eHlBWldLTndSaWhrRktGMTR1N1dsa0tTb3EzQjROZlhYLWFidENaV29ZakpYcjdFNXlINlctWkJJZlFiN0o3TnNuN2t4RHFBT2M5NWxRYV9vOWp1bFp4WjB0SlpVQ3FrSEwxRWlJUXhNMVotSU1jV3lZb2VPTk5MbXJJZk9NZHlGMkJxRkVDYw?oc=5",
    "outlet": "Redacción Médica"
   },
   {
@@ -4564,14 +4572,6 @@
    "date": "2026-12-30T11:52:24.000Z",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnlNeVFvcThLbVM4czFXTy1HcUloMi10REFLTndSMGJKMGlaQWpRQ1o1dG01dGE0cEM0cjZmcDBiZUh1TzdqZHdYMmNjSHNIZW9qa28waVdaS092d0tmbWZ1bWt4M1RDQW9QWGZJZnVWQkZUQ2pjYVZSdVFJSlhxbkprRjFnb1c2aENLYTFFNUM4Ui13N3VXV3NsaWF6MlJ3M0wyRw?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "innovacion",
-   "title": "Descubren mecanismos celulares que podrían ayudar a prevenir la leucemia infantil",
-   "source": "ConSalud",
-   "date": "2026-12-30T11:45:53.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR01MaXo4ZDAtVEpxUk1tUklYWThuQ0xySm1VR1NQWGdSRVFOcXg3S0hRa1ZLZ1hkT2dyc0x5ZGNMTGJ5LTlvNHFwX2dmVUhCdWJFWTAwTTRqSlAwemZsRWp0Vm5IcGFNd2lUYjh0Njc1cEdvX1NwUVZCZmV5WUs0VVk0ek55b3UzOGdNYS1BaERnUTNZRWtZUzZ3UkJSRGN1S0xjQ29UU0t3dWxqa0g3Sm95aE9zdmlvQkVvRXYwcTAxUQ?oc=5",
-   "outlet": "ConSalud"
   }
  ]
 }
