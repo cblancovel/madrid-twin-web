@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:36:44.971Z",
+ "generated": "2027-01-02T08:25:28.158Z",
  "since": "2026-12-26",
  "until": "2027-01-02",
  "sedes": {
@@ -662,6 +662,13 @@
   "phierro": [
    {
     "kind": "noticia",
+    "title": "Vera y Adriana, las primeras bebés nacidas en Madrid de 2027",
+    "source": "Telemadrid",
+    "date": "2027-01-01T11:41:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHVpbGtZTVBaVXFXSDIxdTJPd09EMWd3QTc1M3hybFFubDl4M2puRTBUOW9YVkNJdERMWlliaGZTenNzZUt2MTY0SERQR2VEQ1E5YXprLTM2Z1M3V2dNODc4ZHFCYXpYUUxYQkRITS05Y0RVYm90bU01THJsV0FWVzBMekpMZ0NUYTRDLXBPYzc2NVVp0gGaAUFVX3lxTE9qT0NGSWQ5NlhnZTZ5U2NLWFhCeG5EbjVQb1J2OE5tRXR5QUUzQkZBdkd2U1BfckhtMm1mbm1zZkdvc011TGV0Y0w4bUhVbUZwcUtSTkFNcWtzT2UtU2V5SXIwWDRpX3NDTXVTOXZsMHF2Snlwd1BRYS0yek9MekJiRnR1STJ5enl0LUVIWHh6M2tZSDc5QUFxbnc?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Vera, el primer bebé en nacer durante 2027 en Madrid a las 00.00 horas en el hospital Puerta de Hierro de Majadahonda",
     "source": "20 Minutos",
     "date": "2027-01-01T11:19:12.000Z",
@@ -764,13 +771,6 @@
     "source": "ClinicalTrials.gov · NCT06393374 · recruiting",
     "date": "2026-12-28",
     "url": "https://clinicaltrials.gov/study/NCT06393374"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Phase 2 EL219 Versus Liposomal Amphotericin B or Voriconazole for Early Antifungal Therapy",
-    "source": "ClinicalTrials.gov · NCT07215273 · recruiting",
-    "date": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT07215273"
    }
   ],
   "princesa": [
@@ -3905,6 +3905,13 @@
   "elmundo": [
    {
     "kind": "noticia",
+    "title": "Salud mental de los influencers: ansiedad, presión y el lado oculto de crear contenido",
+    "source": "El Mundo",
+    "date": "2027-01-01T23:04:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd0pRXzV5QXBpZHNJZzRlS3hRNXMtOVYzWkxkYnNySlZkVXVJOFYwZTd2NmZPZ2VOYlR6VnBPQUNUT2lWREhsRVRMOF9fWTQteVJPQ2tJTzdsVW9lZGZwTEZJU0YzTTRSem45emdHOGV4WkVyMEU4YmMycmZ4VGlGLUdmUXRVZi1FRXZqZzV3?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Por qué ser influencer pasa factura a la salud mental: el desgaste detrás de las redes",
     "source": "El Mundo",
     "date": "2027-01-01T23:04:00.000Z",
@@ -4007,13 +4014,6 @@
     "source": "castellonaldia.elmundo.es",
     "date": "2026-12-29T06:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1dEb0NPSHAtSHFETzhraENaakVHQndFNFZWZnJ1SUZoWTYxcGFabjFIdnItX0gzWUpib05qeE5jNTViQUZXWG85V1NfenhSQVQzOC1DY1NWcVFiS2lOd0NocUVjOHVXb09BeTFJX2NQM0NBa1czUWk4alN3REE5clM3QWNUVjgxejBuY1QzOXFscHRFenE4WmVvWFZCUkdQZ1MydEVoeXppQUUwbmNGUkFQTXc3ODJSTnlWTWpUTnRqb2c?oc=5"
-   },
-   {
-    "kind": "innovacion",
-    "title": "La tecnología revoluciona el cuidado de la salud: una medicina más personalizada, preventiva y conectada con el paciente",
-    "source": "El Mundo",
-    "date": "2026-12-28T22:54:38.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxS1V6TXBpODJYWEI3YXNOYl8tS0tweks1SEQzZ096NkxLbFF2UW1BNmVHV3VXcFRyRUVyNTFxYVRkN3NvQnRRTldZSTRMZ05CY0wyT3RVbWc4RFZ3UWc?oc=5"
    }
   ],
   "abc": [
@@ -4247,6 +4247,13 @@
   "efe": [
    {
     "kind": "noticia",
+    "title": "Una segunda piel electrónica para mostrar datos de salud",
+    "source": "EFE Salud",
+    "date": "2027-01-02T08:17:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rX29ueVZoclBuNnl4dlNaM09FaVhuU2tRaVh3T3FfQnFJMDhIdTJxdGZGOXFaT05fLVc0OEYycWJkNnZteDVEMWl0Skp0MFlGZktvdGJVa2UxX2pzQ0dN?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Irai, primer nacimiento de 2027 en la sanidad pública navarra",
     "source": "EFE - Agencia de noticias",
     "date": "2027-01-01T16:18:45.000Z",
@@ -4354,6 +4361,13 @@
   "diariomedico": [
    {
     "kind": "noticia",
+    "title": "Vocablos médicos olvidados (X)",
+    "source": "Diario Médico",
+    "date": "2027-01-02T07:51:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlZwQ2VlNm9ieUpBMlFHRElFbmEtYklnYmNxNG5MbTVOd1dPV0k4ZWt1emZrYktHaDY4Q3RSZEpTQWM0aUxhZ3UxNl9wVVFRMXJpcUc2cm1lLW1vdFRoNjhIaEdQWU1nT1dtbF81UlBiWXMxcWtsZkxsS19fQU5XRXZlY2dLM3E4QTZUM3FWaFM?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Laboratorio 2026: lo más destacado del año",
     "source": "Diario Médico",
     "date": "2026-12-31T07:32:00.000Z",
@@ -4383,6 +4397,14 @@
   ]
  },
  "prensa": [
+  {
+   "kind": "noticia",
+   "title": "Un patrón de comportamientos repetitivos y restringidos puede apoyar la autorregulación de niños con autismo",
+   "source": "ConSalud",
+   "date": "2027-01-02T07:00:03.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLU81cC1wbmJJeHQ4MDF6Tkw3eFhQQ3FWYnpqRHpLbFE3Rl9DV1VTYkVodzZNUHpDMHdkdFZzSXpnejlYeFFyZ2ZNbjh1bHRqU0EyalpkWVZ3cGtUbWRBcWo5WXpGN04tTmZNQXZ3VXozZ1NOUi1sRm5oVXFXajdWa1haTlV6NXliSzd2dEx5VGdFbjdvenZoNXpjSnp2YmJfVXQ2dE1NR0dlZVhVbDh5aENmT2ZOTTR1U3E0QUw1NHdwX3ZrM18yMXVuVTIwaS1Fa3ZhNk5NUDVWTjRTc2lLcw?oc=5",
+   "outlet": "ConSalud"
+  },
   {
    "kind": "noticia",
    "title": "Hemeroteca Archives - Página 597 de 789",
@@ -4430,14 +4452,6 @@
    "date": "2027-01-01T08:37:16.000Z",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40RkpsNzNzaXVKQnlmVTFXdlRjc1Nxek5rbU1lRVFpWVY0cGM5RTNDaV9URW90T0lnTlNGVWhvZGdPQVNUbkdWd2RLLU5jbW1oNzkxUm1XSlo4Y2ZUdGUxTy1BSEZkNXB3eUE?oc=5",
    "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "Ensayos clínicos en 70 días y adiós al prospecto en papel: la AEMPS acelera su modernización en 2026",
-   "source": "ConSalud",
-   "date": "2027-01-01T06:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeFJXbXA3N25ack1jU00tVGh3R29OMXBza3lEWWlHY1ZwNGJfeHYtMmp2RzRYS0wxdVE3T29jOU5pV0VHYm5RZWRIVnpDbWc3blJ1SUliT0pjUGIwNlRJdXFXMkRqUEV1OVhLQlIxaHo5WXhxNTRkaGFTOVVaUGFPV2g0SnNqbVNVV0MyTVB1cjdQU3NGc2RiNE5fVW9Na3FIX3NXdHE1ZV9sT2RrVGhaX091eGxkYXVxSU81b0dxRWNSeGdJVTMtbmRCOENOdXl5RFk0cA?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
@@ -4505,19 +4519,19 @@
   },
   {
    "kind": "noticia",
+   "title": "La luz natural por la mañana, clave para regular el reloj biológico y mejorar el descanso durante el invierno",
+   "source": "ConSalud",
+   "date": "2026-12-31T11:29:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeXdTMExIR3JoeVhfYVdRQ1ozYi0xTTQxNVctaDBUVVNDeTJjbThXYWtTcEFMZUZiVG5ud1lxUlI5bXFUbExsLWxGT3RxclNRb1hhd0xVcnA1NzNDd1k5Wkk1Ni1TckRsNTlhMXhCeVJTX2syVGZaMDlJcUpNNU5VUmV4SGlpNFdhNXhqQl82MVBsOFhUY1NMNS1hMjhmQ19qaGZ0TG5wWjZGTXctOVlQNWpSX3o2bkpuajF1eUQ1R0lrZ21WR2pzejV0ODZCRmxxRHB4R1JwY21rYnB5MzV6Rg?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "\"Estamos renovando junto a Primaria el documento de consenso para abordar la enfermedad renal crónica\"",
    "source": "Redacción Médica",
    "date": "2026-12-31T11:06:10.000Z",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbkxSc3d4RDU2OENQTkVWNFp4LWFpU1FWZ2ZUM0p6dzJfR1hHVWdheEx2dFplQnNiTTJWUlI5X2c4Q0pyZWRMZXU3RlZfOU9IZTBkMmdPUGF1bnFxZkd1RVNuX21jcmtEQVgyVFpxY190RXZDS1NkcHJDQkg0SmtkYmxpN0p0VnVjRzZRQzFOb2ttT2VHZlNlM0k1SnFvWTRGUjVfZW0wdUZ4dWg1eGQwRTh2bzBKdjZIajd3MXhGSGU0VFg4UDZlU0lIUUN1cUlaaWV5bmtYUlBjb0RSMXNQdmVGcWR2YkN6dTFUVzlhSU15QlpYU1RhQ2doQmlKdGVndjZWdWE0N080dHp6bHhwcnAzakJBamRjRUHSAZ8CQVVfeXFMTmdjel9vY1pjRkVubXNwRkZsRk9zdVZYXzhucHhySlZsb0VSa1lhQU11UlFIN0U3ODhPMEJUVkFwYTB4QV9fNTZmUDNmVnNNd2tIYVVoZEpuNjFSU3BvemdFS3JwS0Y0VDhEcU4tSE9DT2RNMFZIazhNa2lydDBJLXpET1UtOGxlamNFNzlGMW9yWFRMXy1pSmdkWXJOc2xtMHhWazExR1ZDTlJYbWRhLVExaFBmUFdDenZ4bmRqWi1wbEszMTZFb21qVUU2RFA2VHByY3YwOGI4YlIwUDZ4R3hKZHUzT3hBNG1MemV0dVdqajFSTUZiOEtjY2NUR2xpYkJzNG1kQlFCb0xQNlNDQ0dVQmZweDNjV1VKY1ZzVGM?oc=5",
    "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "OPINIÓN - Balance de 2026 y los grandes retos del próximo titular de Sanidad en 2027",
-   "source": "ConSalud",
-   "date": "2026-12-31T11:04:54.000Z",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0RnRUlHZ2N6S0RwZnNmN2RSSlozY1RVRU9EcGVULU14SW9lVnQwT0lIWXUtbHN4SnBvY3c0M3ctRVJtNk1ReDhaOUNpc2RYVzZ0TkJDQkV3X2E4T2NnRld0OC1YM3JHTm0yR1c3SWhlVGMwZ3piT0hvS0hsQi1PeDlxaHNpeFAtMXZUdnBzVS1yYzE0MkFiLUlKOU8xNHJPTUZjWjFyMGN5Ujg4Q0lFZXdDYlJMbkVCQlN3b2RxYjQwUmlOUVhfX2luQ2RSdw?oc=5",
-   "outlet": "ConSalud"
   },
   {
    "kind": "noticia",
