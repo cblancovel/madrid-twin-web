@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:05:38.003Z",
+ "generated": "2027-01-02T07:36:44.971Z",
  "since": "2026-12-26",
  "until": "2027-01-02",
  "sedes": {
@@ -141,6 +141,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Hospital 12 de Octubre Destacado en el Top 10 de Excelencia en España Según Índice 2026",
+    "source": "Noticias.madrid",
+    "date": "2026-12-31T02:50:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUJHV3k0UUd6aTYzbWM4OExBTXFqVEpwekk2eXFJZ2hhZnNWU3pkREtlRHVvSlRzTjN3b1REVnJHdWZ3cHdqbWY0bFp1Rk5QeTNTSFJRclMwQU1LTkJfS0FJSTkxQ2lpODZBanF6OTVNaHZycDBDWVhwNW4xbm15aEVuNWlCQXRseXZrbkxubUV0NkZlaVlrMDZNLXUzZVlKeDFqUEY0Y1RSTE5RcG5teFVn?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "El Hospital 12 de Octubre entra en el Top Ten de los mejores hospitales de España",
     "source": "Espacio Diario",
     "date": "2026-12-30T21:44:59.000Z",
@@ -222,13 +229,6 @@
     "source": "Actas Dermosifiliogr",
     "date": "2026-12-28",
     "url": "https://doi.org/10.1016/j.ad.2026.104815"
-   },
-   {
-    "kind": "ensayo",
-    "title": "Remote Monitoring and Optimization of Heart Failure Therapy",
-    "source": "ClinicalTrials.gov · NCT07622472 · recruiting",
-    "date": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT07622472"
    }
   ],
   "gmaranon": [
@@ -4422,6 +4422,14 @@
    "date": "2027-01-01T09:07:35.000Z",
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQV2o1MjgyMktQYjg3M00tenp6R0J3UjFlMW5tUEpWSXNicmVzeEh2blpVOHQzNS1rYmVzY0Q5Q2NMcjA0bUZja2FJUzVaOTFYbGRoU2c2UGtTbGUyQVdWS2p2eFJlWEdfWFM0NnJJNnFaeWFMYlVST0tEb2s5amJCdjVUQm5EUjZOdTZEcEZnMTYzMVVvWjBCLW9kaGJrbUNVR2h0S3VSZ2pvelhrQ25YcjdYcGdPc0lPSkFnSmVidVlBN2EyREVoY0xtYTQtSFB3eG0tajdScDlHakI5MXd5LXl2TVBOWkQ4aXZXblBmdXcwZTlyQVpicnRkT0xRc0hZLVdwYm9XNlhNbUNvSUVfMHZFREZlSVJ0Rm5iY3NVdXk2enl5WjZR0gGsAkFVX3lxTFBvQUdjVE9zNU50djRMcUQ1WGVEdUpTUzJFOFp1cFduNWtRLVBiZWpoY2lsVXk5dEUtandXaDI0NGNxcGFYV2d5YlE1eW1nQnhXMTZ1dF9nNTFLYUN1ZGlPS0ZTclVKQXBJdkkzT1pxT3B5TXRMMzBoRTlqUi1yVTBlMGVWMkZ2RWtKa2JTRHZQT0tnMlFjdWctZzFWMktqbnRRWU9PNWQxZFJpNThnZzBTdEhVb3EydXZ6OHNIdm5DWXNnUzlIOXFXM1VQU0hXMzNiUzlVNmdzMmR1eEVPVUp1RzgxckRtQVNsalJVNGpvZWlKYUlBc1czMVFsTnFpRElJRGNxMHk0Q0lDcEhCdkhNY1ZqNDVzcU1oTzAySmRFWF8yUEV4a2dzTFI0dQ?oc=5",
    "outlet": "Redacción Médica"
+  },
+  {
+   "kind": "noticia",
+   "title": "Gaceta Médica",
+   "source": "Gaceta Médica",
+   "date": "2027-01-01T08:37:16.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40RkpsNzNzaXVKQnlmVTFXdlRjc1Nxek5rbU1lRVFpWVY0cGM5RTNDaV9URW90T0lnTlNGVWhvZGdPQVNUbkdWd2RLLU5jbW1oNzkxUm1XSlo4Y2ZUdGUxTy1BSEZkNXB3eUE?oc=5",
+   "outlet": "Gaceta Médica"
   },
   {
    "kind": "noticia",
