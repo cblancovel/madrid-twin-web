@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:07:45.526Z",
+ "generated": "2027-01-02T01:56:21.626Z",
  "since": "2026-12-26",
  "until": "2027-01-02",
  "sedes": {
@@ -1449,7 +1449,15 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mbGlEVXd0MTRSVHk0ZnA4cGJkVXMzTHpoSzVKTjNGUUpjUG9fRHJoTzFiWnNrTE1WY196U3RuVmNfemsyNW40Q3ZUVjdKWUhoWVY2MjVKVEQ1WnJCTVJ5OTRsNk16QXAtb2xUWURn?oc=5"
    }
   ],
-  "hla": [],
+  "hla": [
+   {
+    "kind": "noticia",
+    "title": "Los profesionales de la sanidad privada urgen a Feijóo: “No se puede pedir vocación sin unas condiciones dignas”",
+    "source": "Redacción Médica",
+    "date": "2027-01-01T11:08:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaHJ5aGZ1VW92dGt0NGozRXhCVzQ5NDV4b0tGSnc3bUp4RmtfWGVGSl9hX2JxX0NHT3ZSb2Z5SzZjSFFITDUtMjY0UnppbFkyTWg0NUtEbVRMRnZrVEk0OThOamNiMmdIQklkNVA4VnUzenRKZFh6eVFnYXhreEJHZDFxZVFFSERkZURFa0JDdmN1V0hERTFYaFZxY2lSbmVJYkcxTGQ1aWZpMkxZZ0Vnb3o5VktNeGxtVjJaVDZuNzVDZ2RaMmRVTEhhcm12QXBuUTQ4UTNsQkx4ZFhDd1V5SzhSRUx4TktSNTBlLVNUcFBqbjZCeUVBekJFNXVpdVo4QVJoMUpFdmtVUnI1dHNsNDFSNkR5d9IBmwJBVV95cUxNY3g1bXpXcW9hdDhjd1NaUVdVR0dieUloNUZoM2ttQ1hfQUt6Y1BvUndnOEtCQllPdldZNWExWV8yWmFxRzM1UUMxajcyRmJpTElQNUNTMDIxN0tDMTl5eEpKNEhXM3lzTlJMY08yRWJLdklZY0pJTHhBdm1iRGZ6SGRYck04dV9rbW1PU3FfZm4ydThOYU5GbXB3SGgwN3ljaFotUUtOMEdXYUUyX3ppZm5DeThCTTNOaG9kWHgxbTV1blJBYm5fLU9zQUU2bkgxQXRXTlNzbmc1Mm5JS01kd3dWQUxzS2FFX0M2TjR0amJoeFJESzN4WHVDMFdsZFphWVU2QnU4OUR2eW5ET3RiOEpzNHZGNG56RWdJ?oc=5"
+   }
+  ],
   "hmsanchinarro": [
    {
     "kind": "innovacion",
@@ -4403,19 +4411,19 @@
   },
   {
    "kind": "noticia",
-   "title": "Gaceta Médica",
-   "source": "Gaceta Médica",
-   "date": "2027-01-01T08:37:16.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40RkpsNzNzaXVKQnlmVTFXdlRjc1Nxek5rbU1lRVFpWVY0cGM5RTNDaV9URW90T0lnTlNGVWhvZGdPQVNUbkdWd2RLLU5jbW1oNzkxUm1XSlo4Y2ZUdGUxTy1BSEZkNXB3eUE?oc=5",
-   "outlet": "Gaceta Médica"
-  },
-  {
-   "kind": "noticia",
    "title": "Ensayos clínicos en 70 días y adiós al prospecto en papel: la AEMPS acelera su modernización en 2026",
    "source": "ConSalud",
    "date": "2027-01-01T06:00:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeFJXbXA3N25ack1jU00tVGh3R29OMXBza3lEWWlHY1ZwNGJfeHYtMmp2RzRYS0wxdVE3T29jOU5pV0VHYm5RZWRIVnpDbWc3blJ1SUliT0pjUGIwNlRJdXFXMkRqUEV1OVhLQlIxaHo5WXhxNTRkaGFTOVVaUGFPV2g0SnNqbVNVV0MyTVB1cjdQU3NGc2RiNE5fVW9Na3FIX3NXdHE1ZV9sT2RrVGhaX091eGxkYXVxSU81b0dxRWNSeGdJVTMtbmRCOENOdXl5RFk0cA?oc=5",
    "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
+   "title": "Santiago, el futuro médico que combina el fonendo con su grupo de música: \"Nos hace estar vivos\"",
+   "source": "Redacción Médica",
+   "date": "2027-01-01T04:04:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd1I3aDAyZGV2Y2k4RktOcVZjU21TUWc2OXZxOXI0SklWR1I4T09TT09EY1Azd1hjSktWcHIzVl82dWoxRWhjLUhkSEVPQWU5MnNCdjdORl9teF9vQkJrM2NPRUVLNnJpZWo5Yy1FYTJ6NHF5ZzlsZHVjMjRYcnpSSkdqc0pSZTFWbnN6LTE4eUw4WHdXUWN0NDB4U2hhRGI3Q3diZm1aN2RhVmRPaUgwdDdXUjlTZXZNTXBsZDYyRFN1MGJsdDN3OUZmY1hoX05XVGdORXFvRTJyandES2NNd0RrRXBMMzhMZWpYdDJqczhobXZSYWZSeWt30gH_AUFVX3lxTE54MHFVeV9lNEstX3YyU2FaUDRYd1ZSelh4MHRwMFJhbElYLVZtM3pWY29CQXRKZEpaREFXaVNzZTdFUkdBR3dEcEtGN2JOMVBRMXlkLW5zVUN5U3dUeGtRMzc4RVRxUmdydmFBUEVGdXJGbVVKaUV3RFIzeGNBNnlRQlluX2xfcGlPOTI1T3JrOVpoOUllR1ZKRkRvd2JGcnFVdi1pUjk5M29mbGxpMnVEYThZTU5qSVBzQW9aMjI3X3hqLTJQVXBZOXlWME9VOUNfRWdMamxQeENZR0IyQl9zTFhzcG5QR2ZsRi1zazV4NV84QzM0WmVPVkgtR25KVQ?oc=5",
+   "outlet": "Redacción Médica"
   },
   {
    "kind": "noticia",
@@ -4495,14 +4503,6 @@
    "source": "Redacción Médica",
    "date": "2026-12-31T04:05:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVE5FY2lJeGRFZHlwLWMwZUlyaXAzRHlCR2pESnNVcG80eXh4OS1rYUFmS2xqRFFtbDBKWHpOa3RFeC13UkpqbHJJcXZMbkpkOXk0WTM0OEFUYVJMNlpMV2Vsb0hieWYxci1pNHJtakZWMk9ZRmxselp0SVRPUGJtQmRRVndGYU92eUFfNUJkSjVlVHdiSkhHNGNWWVk4ODJqVlZRc2tkYUFJUVFuVHpQdmwwcUo4RlVtdGRGQWJYYklJdXRIVmd5ZzNkRXZKSWFkRzFGTXpQaGJERW82V3ZsUDFyZHZWUGpHTEZWYmd0M1JuYTROUnlIelE5cE92cF8y0gGGAkFVX3lxTE9zMHBmNWNsVUd6a2lMb1hpOTZFamo2UGNkMXZSTUhKcFdTWkEzdTNvNzhPWTlMaWh4NVpVRENkSnFqcU9UUzI0d2RVZlJpdjd3V2tPT3ctT1o5UnBVVXdGd2JCR0oxNmVJQWN0bDB2OHhRekE0WHg3OXZFbVhxUk9QekNPeTFKQ2pCMG94b0VEakFZcXdKWkdmMHJpRG5pek1FUHotekh5eUp6QlFpS2drMUhlMGFzdEFWUWdtRDBKN3V4SnkyX0pmLXpsX0U4dEktMkFvN3VzLXptbnlzLURyTE5lWGpLWjItbDk3bmZremRDZ1gzQVEzNGNVUm9Gd1AtdXNlSWc?oc=5",
-   "outlet": "Redacción Médica"
-  },
-  {
-   "kind": "noticia",
-   "title": "'In memoriam' de la sanidad 2026: profesionales que nos han dejado este año",
-   "source": "Redacción Médica",
-   "date": "2026-12-31T04:00:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUgyQ0tDR1NmMkJoZ2lNYlB4SWN2eExjTFN4ZDNQLUJzNjcyZERWdjVwUkxzMS1SUWM2MER4dzdEU19neFVPWV93bDZ0RHd2VDZmLTlweWZNa04zRzZVckU3X3dZSkJTR3pPMlc5dFRSWFZhSkY5dmxlUnZ1VnBwa1FoRi1ndEdLUjNyS1RsODZCT1Q0SUd6V2ZUUmQ5WEZCaXZ1WUk2T1dnUGowSFdCUFIwd3VBU3VxRWs5clJWLWNjVGNhaktJV0lQenpRazV4dW1uQ1EyTGRIRFXSAeABQVVfeXFMT1ZRY29OazN4ZlBsbmJQNUQtQy04ZVd6QTlYd1lROHIydlFNMlVHY2R2aUlVcDdZMGxTcVliemtfazZYRnRYMTdxUmZNXzY4ZlBpa3dfeHVwUUNZVW00XzVleThJQzFIZ2s0V2tQMWp6SlZNUWRyUVY5UmVKWUdoUDNhVmpvMkVVdVd3dWhDYXJBS1M5YW5LZ2VmRWJOWGMtSlpoS0ZOUkRISk5iY25sRHpDMGtBS09UaVNaYXplS1VVb19fYUdzem9GN1VpeWlzTHNqbU1JbWxpQ0FjVnB5LTE?oc=5",
    "outlet": "Redacción Médica"
   },
   {
