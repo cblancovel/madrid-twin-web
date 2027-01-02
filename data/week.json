@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T10:02:50.322Z",
+ "generated": "2027-01-02T10:51:37.143Z",
  "since": "2026-12-26",
  "until": "2027-01-02",
  "sedes": {
@@ -2062,7 +2062,7 @@
     "kind": "noticia",
     "title": "¿Quiénes son los más ricos de España en 2026? Conoce a los 100 grandes millonarios del país",
     "source": "Bankinter",
-    "date": "2026-12-30T16:38:17.000Z",
+    "date": "2026-12-31T13:00:13.000Z",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZQ0JkSDFUaTNwRjN4WHVFZmZIYWZPMFdrZXF4VG1FeFU3M0dueUtZWEhXYURaR2hMRWtvSmxWdzVZUGJiYlZJTDBWeXphaFI1eDhXUUszZ3ZEQ21MakFEYnpMWV9JWUJnRTJJTUs3cklFYl9GTkpZ?oc=5"
    },
    {
@@ -2190,6 +2190,13 @@
   "abbott": [],
   "isciii": [
    {
+    "kind": "innovacion",
+    "title": "Una nueva terapia con células madre reduce las fracturas en mujeres con osteoporosis avanzada",
+    "source": "Diario Siglo XXI",
+    "date": "2027-01-02T10:44:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQckIyOUFhbGRKMzZxdVJQYk5YZVAyVGkxQnAtMkhKWGgxSzNkLWlxVmhMeWxNUEtGTTZvSGlpWlJWc1V1SjRlUURxdzk3cXNqdHFVUHhRaXpqTFBVQjIxTVExRXlDbDRqeExVVDJyTzR0S2l1M3RES1hvMXlvWHI1dnRaYlhIdVFfN0NuZFRXTFp5VUY0U05fdHhudlpLSmlRN1JsV1Y2WEM1Q1NYcXFjNk95aFUwaGZrZGZOclJja01LR21LVzlfZFhzdEU0OWh1VUdj?oc=5"
+   },
+   {
     "kind": "noticia",
     "title": "El Sescam firma un acuerdo con el Instituto de Salud Carlos III para mejorar los cuidados que reciben los pacientes",
     "source": "El Digital de Albacete",
@@ -2293,13 +2300,6 @@
     "source": "SALAMANCArtv AL DÍA",
     "date": "2026-12-29T11:55:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeTBCTDVlVTEyNThtcEtiNzdXS2dTVE5hdHl6dUgzYnlOQjdja2lUNU12WXI1eXc3Q2NPUkdyeHBVSjhHSjJldmxWQU9SYnd5V2RUUldSdVFNdHBfQlh5OWN6a0RYZEc5TmhRbGJyX0RYVTQxczFpZzcyYkpRa1ZWT0RJWFdLTFlBSU43ejBxOUZodmhWZHRWWEtuRUZrVUhNd1Q4QUwxV3phdkJpdk9Ld2pFTWJsR1pzOW9fR3pVZ1ZLMVo0NG5ZUTY0bXV4ZFhja1ctY0dGQTVkNktsOTZCb1dNWEdMaWJz?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "Del hantavirus a las enfermedades transmitidas por vectores: Los hitos del Instituto de Salud Carlos III en 2026",
-    "source": "Animal’s Health",
-    "date": "2026-12-29T09:31:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaXRUYzVjcTlEcUxBMmpsZjZid3pGdTcwY091bWk3aEt0XzJScmZuMUFOanhWcEZ4T2UwXzFmMF9jOXFHLVBrejFzNkRzeFhKT0dZeExWMEVDakR1eDNOY0ltc3N6MURSSzBvcDhfOUhGNHR1b1VJcWNjZjlxdm00NC1iT1BBZ1o5d2gtUEJheXJJUl9Rb1JwdnNYdkZpdzZaV255QjI5ZXZReEN0Mlc1Z29TRWQ1NW8xODJBb3dIYkJydDk50gHKAUFVX3lxTE1WODd3NUdleDVuVTVScTVEdVhtLXBZREpxS0N2d085YTdwMzE2alM4WVFqemFwRzQtQ192UkdyclQzRGR4MHd0cXV0Rzh5Q1VkSE84ejZEQUw5ZmRUejRuWUx4Sk9zRC1GOGJoXzFQZHhCWnNPZDRBd2VuT2pZTzhXd1ktOHlqXzZfejY4Z3FId2NFRk1fRXNrdzFsTHJfZDRuaDNCTExtdGtOT1QzTzVxaUFvcUQ2SXdldG9wTm95THI4em5tWWtvT0E?oc=5"
    }
   ],
   "cnio": [
@@ -4047,6 +4047,13 @@
    },
    {
     "kind": "noticia",
+    "title": "Las bacterias también ponen en hora nuestro reloj biológico",
+    "source": "ABC",
+    "date": "2027-01-01T19:00:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZmlJSDB2a3F4UnpfakJ6TTlVV3V4dlJhdjluMUpSalM4RnR2bjhEM0tDcUJqM3psREdJY2hnd2xNbWRqMlRqdng2RkNiMy10SHhmUzc3RWxtYzRyZml6VkFQWS1VQTFyRDZBa1p0R1oyUDNEYlhaN2VfYmVHb3VIOVI1NFVFd3kzWVh5eNIBkgFBVV95cUxNSDJwS24zQllnOFl1RVo1THNYUm9teFI2RzZoNE1CVDVzZFdNSXRaMlAwcDRtUnNWNmgxVE1xV3NvNEJ4bXduOUZPdnBvNVRmN29iLTJXM0VHS05SbWhBWW1JcFRhaU5fbmZodVM5a1JqMVllVUFkeHU2cThsTDM1MTFYOVEybVBpOW5HcUJSOTVLZw?oc=5"
+   },
+   {
+    "kind": "noticia",
     "title": "Blanca, la primera bebé del 2027 en Castilla-La Mancha, nace en el Hospital Universitario de Toledo",
     "source": "ABC",
     "date": "2027-01-01T12:39:17.000Z",
@@ -4142,13 +4149,6 @@
     "source": "ABC",
     "date": "2026-12-30T14:45:31.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMFA4NUNwYzJCREdOMVpCMC1pblRobmVfdjE0d2o3WnYybDdHVTdXMVhGbUpHRzV4QUpWS0ZUbHJzZW9XeFpsMVlWTnhqaGJpRUJuazBWbUtveVFiYXZIODd0SzZhZHpEQUMxbGJ1ZGI4N1pvZlowbndkNDNjRF9OVVRMem9jNG9wWnc0U0h2ek4tdDRhcEk5MjJKd2xhSjhXcVlyM3JiWURlZVBOOUpxR1E3X3RGeDlHM1phYUFtMGc0d2tFSXdyN1RlNnlsZzlQUlJNNEg3ejZSLTZPaHFJY01R0gHnAUFVX3lxTE1DaXNnYW1KMjB4ZDZwcDBJMDQ2WllDZkJuUjlLdVoxQUF6eXcybU11Y1ktbW1ocDFDRW5zbl80aUt4T1hGVFlYY0lSUGl3V3VjbGtCU3ZkWFdHcGRIWmpqcENGNXBTTlJYMEtYZnlxZWpheExnMGNZNmRrRzQ5Z3J5QXlPeHpTTEsxS2NfTEJNUnF1RkZNVGNGWmdsbUVHcTFnVkRYNHRBNThoU292TWY3UnBZWUg3RUx1Zkk2ZWljbF9iWEN2U29PRnVMY2RlSVIydC1DZHR4S0lZRnJyNE03bXBvOTh6QQ?oc=5"
-   },
-   {
-    "kind": "noticia",
-    "title": "El Servicio Andaluz de Salud (SAS) refuerza el sistema de ascensos de su personal",
-    "source": "ABC",
-    "date": "2026-12-30T13:25:13.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWVuczZqcnZDa3YwRzVBcEUzVU5wc3ItdlZueUtUOG1EaFFZaVNwNzhmWDBIVFhSZ1dlaGlTNi1NeWZVVy1TNDBZb1U1eTlaMkZFbjNzWFJaWDdwcEdsSG1TUHY0VjdLMFJWX3RSeG15QnVNRFQxZTZHTTdwdWFua3V3aVllM0M0ZTZtZXI4dGxsdEZvcWx0YV9xOUJlYUVEMGpNdFZrYjRGN1RUd1I4cm130gG3AUFVX3lxTE9JSk1OZmFVNTBzODNWNWlFcnJmVlE4ZUFCVmo0SHhOLTNtT0JGUEM4YkdPVjVwVFd4NDI3ME9hVzFBSFhxenkwOEZ5ZUJjeWJiaWtZUkxLVnFDZDN3MFoySXhsM0kxNWc0TVEtR040b1dmLUdxdFlDbDVjT3J0RG9mWERKSWJKSUhraWZ2QTEyWWZ1TWpybzZtMEtMTjhhZWhEdnRiUHN5SmR5YjlZaGEtWmZsTmladw?oc=5"
    }
   ],
   "rtve": [
@@ -4420,6 +4420,22 @@
  "prensa": [
   {
    "kind": "noticia",
+   "title": "El nuevo Gobierno hereda una sanidad con más preocupación ciudadana y mayores listas de espera",
+   "source": "ConSalud",
+   "date": "2027-01-02T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUDdXMFlPMkJnUXFkd0M2d1JVb0pmeFN0azh5dkM5eTNIT196bzlnMkhUNHFNNlhDTEpqUmZYR2liZWxFRFF6dEZGRndWbTF5SjBVWVNXdThOT2JTNkJ5LWRvNUZ2RjU2VWFCMTRwdm5Uc1NmMVhDNzB5N2Z1S2VnMTV6NTBXZnBDaHBhQzdqWk1PYm5HcmViampJWUp2dHJ6NGRfNmJOZHl1ZWlqTHFhTXVUVHE5M3hvTlNzWElfMkpUenVHaUlLdVRNcHg?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "innovacion",
+   "title": "Los expertos tumban los mitos asociados al TDAH: factores genéticos, frecuencia y desigualdad",
+   "source": "ConSalud",
+   "date": "2027-01-02T10:00:02.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNHF4ZnJ5SHZscThneW1qS3pYMUh0MFJSeWJNRDd1cU93SEF5LS0zTWgxYVhFVkxqTjFqdU1aNWtYakpBUjdCUEFremRuZVRkQjl5YlNoM21yUTdLbzF1ZDBEX3YxMG1aMkVBTzY4c0k3OHMxT3pETTFJMlJyeGJnb3ZjRHBoUzUzOGNtcHNwaU9kWHFSYXAtaFFuRTZocURUMWZoRVdXZWljdnNmc1VSVlp3TmNkeFBDakdIVEM1WS1RMENKdkYzVW9R?oc=5",
+   "outlet": "ConSalud"
+  },
+  {
+   "kind": "noticia",
    "title": "Hemeroteca Archives - Página 597 de 789",
    "source": "Gaceta Médica",
    "date": "2027-01-01T22:33:55.000Z",
@@ -4531,27 +4547,11 @@
    "outlet": "Redacción Médica"
   },
   {
-   "kind": "innovacion",
-   "title": "La inteligencia artificial busca desvelar por qué reaparece el cáncer cerebral infantil",
-   "source": "ConSalud",
-   "date": "2026-12-31T15:00:02.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQzFMYXNFeU40UVgwNWJPSEZhMVlyYkREX3VlZDRFOElfNnN4VjlGVnpkX2plUnhnMFFUa0hUd1FhZkMxUXZJMFhSRTB5ZXpJMjZZMmkxSi1jVjlYSmFJSk5POGZCalowdVIteWpXYXlQbkx1NDlIdFh6blZaMG10cXZtVjNhcWtTZEFXR0JqSmlDcmExd0oyLW1RbDdUUWdXSmZOMTF0OEdNNFJJWEJhZ3lDb25oOHp0NFRPWDlqZXY3Rm5vWk0yazkzdm5IN0x5b3AtemJJM2FidFJW?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
    "kind": "noticia",
    "title": "Evaluación, precios y suministro: los tres hitos normativos del sector farma en 2026",
    "source": "ConSalud",
    "date": "2026-12-31T13:30:02.000Z",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3RSZHJrNFM5VWcxNmtObHNsM1g4SWEzVFdzWHlRTnM5Y1JJVmQ1MkpEV0liRFA1X0tYcFF5eVZveVBxYjFHbXFNQTZUbXRGM2plamN4bGRPWjJ3eHctMm9oYlpkcXIyQ1QxOFRYYzNyTXc5SkJlVzdCT1FuOUlWQjBHdUVmYUVLOExpRGRCTllMRVdmYnVrNURHUlMzcG9DNGxwdWRuX01UZFQwcHZUdnAxZU1weWJPQWxEVDZn?oc=5",
-   "outlet": "ConSalud"
-  },
-  {
-   "kind": "noticia",
-   "title": "Sanidad advierte: \"No se garantiza la seguridad de los alimentos afectados por semillas tóxicas incluso cocinándolos\"",
-   "source": "ConSalud",
-   "date": "2026-12-31T12:21:13.000Z",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZWlMSGZyWEZzbUFENDNoN3dzS0ZFTTMteDlXNG0wZTJ2MHNwZWZZT3JjMHBHU1hZZXNTQTg2bmpPVnpNNXY3SlZZdUdrRUxhd3FSbVZ4bUx1MjZaMXRVNlh2R29lWnJPWmNaS01teHdxbk9ITlc5UUR5Y3pBYmZOSm4tWnZ1M0xaYUw1anpCNEpjXzVKQzNmVkpqR3pHQUk4UC1UZ3N6VW5TVGpDR3Z1WUJmY3M3UDNrS0oyYkhtdVVpTm5oMURES2pTUkpETEstY3NZeEE2S1hMRDJENXJGRU42U2hadDRtZ00wcVExQlVhUkxi?oc=5",
    "outlet": "ConSalud"
   },
   {
